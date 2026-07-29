@@ -1,0 +1,524 @@
+{
+  "case_id": "vasp__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-vasp/lib/1.14.0,bioconda_recipes/bioconductor-vasp/lib/1.18.0,bioconductor/vasp/lib/1.19.0,bioconductor/vasp/lib/1.23.0,github/VaSP/None/None",
+    "data": {
+      "name": "bioconductor-vasp",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.14.0",
+        "1.18.0",
+        "1.23.0",
+        "1.19.0"
+      ],
+      "label": [
+        "bioconductor-vasp",
+        "VaSP"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/yuhuihui2011/VaSP",
+        "https://bioconductor.org/packages/3.18/bioc/html/VaSP.html",
+        "https://bioconductor.org/packages/3.20/bioc/html/VaSP.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/VaSP_1.18.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/VaSP_1.18.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/VaSP_1.14.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/VaSP_1.14.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-vasp/bioconductor-vasp_1.14.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/VaSP/VaSP_1.18.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-vasp/bioconductor-vasp_1.18.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/VaSP/VaSP_1.14.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/VaSP",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/yuhuihui2011/VaSP",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/VaSP_1.18.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/VaSP_1.18.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/VaSP_1.14.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/VaSP_1.14.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-vasp/bioconductor-vasp_1.14.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/VaSP/VaSP_1.18.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-vasp/bioconductor-vasp_1.18.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/VaSP/VaSP_1.14.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Quantification and Visualization of Variations of Splicing in Population.",
+        "Discovery of genome-wide variable alternative splicing events from short-read RNA-seq data and visualizations of gene splicing information for publication-quality multi-panel figures in a population. (Warning: The visualizing function is removed due to the dependent package Sushi deprecated. If you want to use it, please change back to an older version.)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bioconductor-genomicalignments >=1.38.0,<1.39.0",
+        "bioconductor-ballgown >=2.38.0,<2.39.0",
+        "methods",
+        "r-cluster",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "bioconductor-ballgown >=2.34.0,<2.35.0",
+        "bioconductor-genomeinfodb >=1.38.0,<1.39.0",
+        "cluster",
+        "GenomicAlignments",
+        "bioconductor-iranges >=2.40.0,<2.41.0",
+        "GenomeInfoDb",
+        "parallel",
+        "bioconductor-genomicranges >=1.58.0,<1.59.0",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "graphics",
+        "R (>= 4.0)",
+        "bioconductor-rsamtools >=2.22.0,<2.23.0",
+        "Rsamtools",
+        "bioconductor-genomicalignments >=1.42.0,<1.43.0",
+        "stats",
+        "GenomicRanges",
+        "IRanges",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "matrixStats",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "r-matrixstats",
+        "r-base",
+        "ballgown",
+        "bioconductor-genomeinfodb >=1.42.0,<1.43.0",
+        "bioconductor-rsamtools >=2.18.0,<2.19.0",
+        "S4Vectors"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-vasp/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-vasp/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/yuhuihui2011/VaSP/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL (>= 2.0)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Huihui Yu",
+          "email": "yuhuihui2011@foxmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0003-2725-1937"
+        },
+        {
+          "type": "Person",
+          "name": "Qian Du",
+          "email": "djyjin@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0003-3864-8745"
+        },
+        {
+          "type": "Person",
+          "name": "Chi Zhang",
+          "email": "czhang5@unl.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0002-1827-8137"
+        },
+        {
+          "type": "Person",
+          "name": "Hervé Pagès",
+          "email": "hpages.on.github@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "rna-seq",
+          "uri": "https://github.com/topics/rna-seq"
+        },
+        {
+          "vocabulary": "",
+          "term": "alternative-splicing",
+          "uri": "https://github.com/topics/alternative-splicing"
+        },
+        {
+          "vocabulary": "",
+          "term": "statistics",
+          "uri": "https://github.com/topics/statistics"
+        },
+        {
+          "vocabulary": "",
+          "term": "visualization",
+          "uri": "https://github.com/topics/visualization"
+        },
+        {
+          "vocabulary": "",
+          "term": "splicing",
+          "uri": "https://github.com/topics/splicing"
+        },
+        {
+          "vocabulary": "",
+          "term": "ballgown",
+          "uri": "https://github.com/topics/ballgown"
+        },
+        {
+          "vocabulary": "",
+          "term": "sqtl",
+          "uri": "https://github.com/topics/sqtl"
+        },
+        {
+          "vocabulary": "",
+          "term": "3s-scores",
+          "uri": "https://github.com/topics/3s-scores"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "vasp",
+        "VaSP"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/yuhuihui2011/VaSP",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:06:21.757119+00:00",
+      "repo_metadata": {
+        "id": 244968462,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNDQ5Njg0NjI=",
+        "name": "VaSP",
+        "full_name": "yuhuihui2011/VaSP",
+        "private": false,
+        "owner": {
+          "login": "yuhuihui2011",
+          "id": 61707734,
+          "node_id": "MDQ6VXNlcjYxNzA3NzM0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/61707734?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/yuhuihui2011",
+          "html_url": "https://github.com/yuhuihui2011",
+          "followers_url": "https://api.github.com/users/yuhuihui2011/followers",
+          "following_url": "https://api.github.com/users/yuhuihui2011/following{/other_user}",
+          "gists_url": "https://api.github.com/users/yuhuihui2011/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/yuhuihui2011/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/yuhuihui2011/subscriptions",
+          "organizations_url": "https://api.github.com/users/yuhuihui2011/orgs",
+          "repos_url": "https://api.github.com/users/yuhuihui2011/repos",
+          "events_url": "https://api.github.com/users/yuhuihui2011/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/yuhuihui2011/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/yuhuihui2011/VaSP",
+        "description": "Quantification and Visualization of Variations of Splicing in Population",
+        "fork": false,
+        "url": "https://api.github.com/repos/yuhuihui2011/VaSP",
+        "forks_url": "https://api.github.com/repos/yuhuihui2011/VaSP/forks",
+        "keys_url": "https://api.github.com/repos/yuhuihui2011/VaSP/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/yuhuihui2011/VaSP/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/yuhuihui2011/VaSP/teams",
+        "hooks_url": "https://api.github.com/repos/yuhuihui2011/VaSP/hooks",
+        "issue_events_url": "https://api.github.com/repos/yuhuihui2011/VaSP/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/yuhuihui2011/VaSP/events",
+        "assignees_url": "https://api.github.com/repos/yuhuihui2011/VaSP/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/yuhuihui2011/VaSP/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/yuhuihui2011/VaSP/tags",
+        "blobs_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/yuhuihui2011/VaSP/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/yuhuihui2011/VaSP/languages",
+        "stargazers_url": "https://api.github.com/repos/yuhuihui2011/VaSP/stargazers",
+        "contributors_url": "https://api.github.com/repos/yuhuihui2011/VaSP/contributors",
+        "subscribers_url": "https://api.github.com/repos/yuhuihui2011/VaSP/subscribers",
+        "subscription_url": "https://api.github.com/repos/yuhuihui2011/VaSP/subscription",
+        "commits_url": "https://api.github.com/repos/yuhuihui2011/VaSP/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/yuhuihui2011/VaSP/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/yuhuihui2011/VaSP/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/yuhuihui2011/VaSP/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/yuhuihui2011/VaSP/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/yuhuihui2011/VaSP/merges",
+        "archive_url": "https://api.github.com/repos/yuhuihui2011/VaSP/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/yuhuihui2011/VaSP/downloads",
+        "issues_url": "https://api.github.com/repos/yuhuihui2011/VaSP/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/yuhuihui2011/VaSP/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/yuhuihui2011/VaSP/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/yuhuihui2011/VaSP/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/yuhuihui2011/VaSP/labels{/name}",
+        "releases_url": "https://api.github.com/repos/yuhuihui2011/VaSP/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/yuhuihui2011/VaSP/deployments",
+        "created_at": "2020-03-04T17:58:35Z",
+        "updated_at": "2023-10-12T14:45:52Z",
+        "pushed_at": "2022-01-07T17:14:36Z",
+        "git_url": "git://github.com/yuhuihui2011/VaSP.git",
+        "ssh_url": "git@github.com:yuhuihui2011/VaSP.git",
+        "clone_url": "https://github.com/yuhuihui2011/VaSP.git",
+        "svn_url": "https://github.com/yuhuihui2011/VaSP",
+        "homepage": "",
+        "size": 9413,
+        "stargazers_count": 3,
+        "watchers_count": 3,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "3s-scores",
+          "alternative-splicing",
+          "ballgown",
+          "rna-seq",
+          "splicing",
+          "sqtl",
+          "statistics",
+          "visualization"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 3,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "<img src=\"README_files/VaSP_logo_s.jpg\" align='right' alt=\"logo\" width=\"120\" \n style=\"vertical-align:middle;margin:20px\" />\n\n# VaSP: Quantification and Visualization of Variations of Splicing in Population \n\n<!-- badges: start -->\n[ Release ](http://bioconductor.org/packages/release/bioc/html/VaSP.html) ![in Bioc](http://bioconductor.org/shields/years-in-bioc/VaSP.svg) ![platform](http://bioconductor.org/shields/availability/release/VaSP.svg) [![Bioconductor-release Build Status](http://bioconductor.org/shields/build/release/bioc/VaSP.svg)](http://bioconductor.org/checkResults/release/bioc-LATEST/VaSP) ![update](http://bioconductor.org/shields/lastcommit/release/bioc/VaSP.svg) \n<!-- badges: end -->\n\n<br>\n\n## Table of contents\n- [Introduction](#introduction)\n- [Installation](#installation)\n- [Data input](#data-input)\n- [Quick start](#quick-start)\n- [Features](#features)\n- [Contributors](#contributors)\n- [License](#license)\n- [Citation](#citation)\n\n\n## Introduction\n\n**VaSP** is an R package for discovery of genome-wide variable alternative splicing events from short-read RNA-seq data and visualizations of gene splicing information for publication-quality multi-panel figures. (Warning: The visualizing function is removed due to the dependent package Sushi\ndeprecated. If you want to use it, please change back to an older version.)\n\n![](README_files/VaSP.png)\n\n**Figure 1. Overview of VaSP**. **(A)**. The workflow and functions of [VaSP](https://github.com/yuhuihui2011/VaSP). The input is an R data object ballgown (see `?ballgown`) produced by a standard RNA-seq data analysis protocol, including mapping with HISAT2, assembling with StringTie, and collecting expression information with R package [Ballgown](https://github.com/alyssafrazee/ballgown). VaSP calculates the Single Splicing Strength (3S) scores for all splicing junctions in the genome (`?spliceGenome`) or in a particular gene (`?spliceGene`), identifies genotype-specific splicing (GSS) events (`?BMfinder`), and displays differential splicing information (`?splicePlot`. This function is currently deprecated). The 3S scores can be also used for other analyses, such as differential splicing analysis or splicing QTL identification. **(B)**. VaSP estimates 3S scores based on junction-read counts normalized by gene-level read coverage. In this example, VaSP calculates the splicing scores of four introns in a gene X with two transcript isoforms. Only the fourth intron is a full usage intron excised by both the two isoforms and the other three are alternative donor site (AltD) sites or Intron Retention (IntronR), respectively. **(C)**. Visualization of splicing information in gene MSTRG.183 (LOC_Os01g03070), whole gene without splicing scores. **(D)**. Visualization of differential splicing region of the gene MSTRG.183 with splicing score displaying. In C and D, the y-axes are read depths and the arcs (lines between exons) indicate exon-exon junctions (introns). The dotted arcs indicate no junction-reads spanning the intron (3S = 0) and solid arcs indicate 3S > 0. The transcripts labeled beginning with ‘LOC_Os’ indicate annotated transcripts by reference genome annotation and the ones beginning with “MSTRG” are transcripts assembled by StringTie. ([Yu et al., 2021](#citation))\n\n## Installation\n\nStart R (>= 4.0) and run:\n\n```{r,eval=FALSE}\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\nBiocManager::install(\"VaSP\")\nvignette('VaSP')\n```\n\nIf you use an older version of R (>= 3.5), enter:\n\n```{r,eval=FALSE}\nBiocManager::install(\"yuhuihui2011/VaSP\", build_vignettes=TRUE)\nvignette('VaSP')\n```\n\n## Data input\n\nUsers need to follow the manual of R package Ballgown (<https://github.com/alyssafrazee/ballgown>) to creat a ballgown object as an input for the VaSP package. See `?ballgown` for detailed information on creating Ballgown objects. The object can be stored in a `.RDate` file by `save()` . Here is an example of constructing rice.bg object from HISAT2+StringTie output\n\n```{r,eval=FALSE}\nlibrary(VaSP)\n?ballgown\npath<-system.file('extdata', package='VaSP')\nrice.bg<-ballgown(samples = list.dirs(path = path,recursive = F) )\n```\n\n## Quick start\n\nCalculate 3S (Single Splicing Strength) scores, find GSS (genotype-specific splicing) events and display the splicing information.\n\n-   Calculating 3S scores:\n\n<!-- -->\n\n    library(VaSP)\n    #> Loading required package: ballgown\n    #> \n    #> Attaching package: 'ballgown'\n    #> The following object is masked from 'package:base':\n    #> \n    #>     structure\n    data(rice.bg)\n    ?rice.bg\n    rice.bg\n    #> ballgown instance with 33 transcripts and 6 samples\n    score<-spliceGene(rice.bg, gene=\"MSTRG.183\", junc.type = \"score\")\n    tail(round(score,2),2)\n    #>    Sample_027 Sample_042 Sample_102 Sample_137 Sample_237 Sample_272\n    #> 58          0       0.02       0.22       0.23       0.23       0.23\n    #> 59          0       0.00       0.00       0.12       0.12       0.12\n\n-   Discovering GSS:\n\n<!-- -->\n\n    gss <- BMfinder(score, cores = 1) \n    #> Warning in BMfinder(score, cores = 1): sample size < 30, the result should be\n    #> further tested!\n    #> ---BMfinder: 16 features * 6 samples\n    #> ---Completed:  a total of 4 bimodal distrubition features found!\n    gss\n    #>    Sample_027 Sample_042 Sample_102 Sample_137 Sample_237 Sample_272\n    #> 55          2          2          1          1          1          1\n    #> 57          1          1          2          2          2          2\n    #> 58          1          1          2          2          2          2\n    #> 59          1          1          1          2          2          2\n\n-   Extracing intron information\n\n<!-- -->\n\n    gss_intron<-structure(rice.bg)$intron\n    (gss_intron<-gss_intron[gss_intron$id%in%rownames(gss)])\n    #> GRanges object with 4 ranges and 2 metadata columns:\n    #>       seqnames          ranges strand |        id transcripts\n    #>          <Rle>       <IRanges>  <Rle> | <integer> <character>\n    #>   [1]     Chr1 1179011-1179226      - |        55       15:16\n    #>   [2]     Chr1 1179011-1179134      - |        57          17\n    #>   [3]     Chr1 1179011-1179110      - |        58          18\n    #>   [4]     Chr1 1179011-1179106      - |        59          19\n    #>   -------\n    #>   seqinfo: 1 sequence from an unspecified genome; no seqlengths\n    range(gss_intron)\n    #> GRanges object with 1 range and 0 metadata columns:\n    #>       seqnames          ranges strand\n    #>          <Rle>       <IRanges>  <Rle>\n    #>   [1]     Chr1 1179011-1179226      -\n    #>   -------\n    #>   seqinfo: 1 sequence from an unspecified genome; no seqlengths\n\n-   Showing the splicing information (this function is currently deprecated)\n\n<!-- -->\n\n    splicePlot(rice.bg,gene='MSTRG.183',samples = sampleNames(rice.bg)[c(1,3,5)],\n               start = 1179000, end = 1179300)\n    #> [1] \"yes\"\n![](README_files/splicePlot-1.png)\n\n## Features\n\nDetailed usage examples are available in the [Vignette](README_files/VaSP.md).\n\n## Contributors\n\n* [Huihui Yu](https://github.com/yuhuihui2011)\n* [Qian Du](https://github.com/purod)\n* Chi Zhang\n  \n## License\n\nThe code is freely available under the GPL (>= 2.0) license\n\n## Citation\n\nYu, H., Du, Q., Campbell, M., Yu, B., Walia, H. and Zhang, C. (2021), \nGenome‐wide discovery of natural variation in pre‐mRNA splicing and prioritising\ncausal alternative splicing to salt stress response in rice. ***New Phytol***. 230: \n1273-1287. https://doi.org/10.1111/nph.17189\n<br />\n<br />\n"
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/VaSP.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:06:23.229550+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[VaSP](/packages/VaSP/)\n.\n## Quantification and Visualization of Variations of Splicing in Population\n**Bioconductor version:**\n3.18\nDiscovery of genome-wide variable alternative splicing events from short-read RNA-seq data and visualizations of gene splicing information for publication-quality multi-panel figures in a population. (Warning: The visualizing function is removed due to the dependent package Sushi deprecated. If you want to use it, please change back to an older version.)\n**Author:**\nHuihui Yu [aut, cre]\n<https://orcid.org/0000-0003-2725-1937>\n, Qian Du [aut]\n<https://orcid.org/0000-0003-3864-8745>\n, Chi Zhang [aut]\n<https://orcid.org/0000-0002-1827-8137>\n**Maintainer:**\nHuihui Yu <yuhuihui2011 at foxmail.com>\n**Citation (from within R, entercitation(\"VaSP\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"VaSP\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"VaSP\")\n### Details\nbiocViews\n[AlternativeSplicing](../../BiocViews.html#___AlternativeSplicing)\n,\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[DifferentialSplicing](../../BiocViews.html#___DifferentialSplicing)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[KEGG](../../BiocViews.html#___KEGG)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[StatisticalMethod](../../BiocViews.html#___StatisticalMethod)\n,\n[Visualization](../../BiocViews.html#___Visualization)\nVersion\n1.14.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (3.5 years)\nLicense\nGPL (>= 2.0)\nDepends\nR (>= 4.0),\n[ballgown](../../bioc/html/ballgown.html)\nImports\n[IRanges](../../bioc/html/IRanges.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, parallel, matrixStats,\n[GenomicAlignments](../../bioc/html/GenomicAlignments.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n,\n[Rsamtools](../../bioc/html/Rsamtools.html)\n, cluster, stats, graphics, methods\nSystem Requirements\nURL\n[https://github.com/yuhuihui2011/VaSP](https://github.com/yuhuihui2011/VaSP)\nBug Reports\n[https://github.com/yuhuihui2011/VaSP/issues](https://github.com/yuhuihui2011/VaSP/issues)\nSee More\nSuggests\nknitr, rmarkdown\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/VaSP/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/VaSP.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:06:25.153485+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[VaSP](/packages/VaSP/)\n.\n## Quantification and Visualization of Variations of Splicing in Population\n**Bioconductor version:**\n3.20\nDiscovery of genome-wide variable alternative splicing events from short-read RNA-seq data and visualizations of gene splicing information for publication-quality multi-panel figures in a population. (Warning: The visualizing function is removed due to the dependent package Sushi deprecated. If you want to use it, please change back to an older version.)\n**Author:**\nHuihui Yu [aut, cre]\n[ORCID: 0000-0003-2725-1937](https://orcid.org/0000-0003-2725-1937)\n, Qian Du [aut]\n[ORCID: 0000-0003-3864-8745](https://orcid.org/0000-0003-3864-8745)\n, Chi Zhang [aut]\n[ORCID: 0000-0002-1827-8137](https://orcid.org/0000-0002-1827-8137)\n**Maintainer:**\nHuihui Yu <yuhuihui2011 at foxmail.com>\n**Citation (from within R, entercitation(\"VaSP\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"VaSP\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"VaSP\")\n### Details\nbiocViews\n[AlternativeSplicing](../../BiocViews.html#___AlternativeSplicing)\n,\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[DifferentialSplicing](../../BiocViews.html#___DifferentialSplicing)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[KEGG](../../BiocViews.html#___KEGG)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[StatisticalMethod](../../BiocViews.html#___StatisticalMethod)\n,\n[Visualization](../../BiocViews.html#___Visualization)\nVersion\n1.18.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (4.5 years)\nLicense\nGPL (>= 2.0)\nDepends\nR (>= 4.0),\n[ballgown](../../bioc/html/ballgown.html)\nImports\n[IRanges](../../bioc/html/IRanges.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, parallel,\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[GenomicAlignments](../../bioc/html/GenomicAlignments.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n,\n[Rsamtools](../../bioc/html/Rsamtools.html)\n,\n[cluster](http://cran.rstudio.com/web/packages/cluster/index.html)\n, stats, graphics, methods\nSystem Requirements\nURL\n[https://github.com/yuhuihui2011/VaSP](https://github.com/yuhuihui2011/VaSP)\nBug Reports\n[https://github.com/yuhuihui2011/VaSP/issues](https://github.com/yuhuihui2011/VaSP/issues)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/VaSP",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T19:06:27.367604+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-vasp/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:06:27.879605+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nvasp\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nvasp\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nvasp\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nvasp\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nvasp\n:\n<\ntag\n>\n(see\n[bioconductor-vasp/tags](https://quay.io/repository/biocontainers/bioconductor-vasp?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-vasp/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-vasp/README.html)"
+    },
+    {
+      "url": "https://github.com/yuhuihui2011/VaSP/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:06:30.169993+00:00",
+      "repo_metadata": {
+        "id": 244968462,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNDQ5Njg0NjI=",
+        "name": "VaSP",
+        "full_name": "yuhuihui2011/VaSP",
+        "private": false,
+        "owner": {
+          "login": "yuhuihui2011",
+          "id": 61707734,
+          "node_id": "MDQ6VXNlcjYxNzA3NzM0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/61707734?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/yuhuihui2011",
+          "html_url": "https://github.com/yuhuihui2011",
+          "followers_url": "https://api.github.com/users/yuhuihui2011/followers",
+          "following_url": "https://api.github.com/users/yuhuihui2011/following{/other_user}",
+          "gists_url": "https://api.github.com/users/yuhuihui2011/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/yuhuihui2011/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/yuhuihui2011/subscriptions",
+          "organizations_url": "https://api.github.com/users/yuhuihui2011/orgs",
+          "repos_url": "https://api.github.com/users/yuhuihui2011/repos",
+          "events_url": "https://api.github.com/users/yuhuihui2011/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/yuhuihui2011/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/yuhuihui2011/VaSP",
+        "description": "Quantification and Visualization of Variations of Splicing in Population",
+        "fork": false,
+        "url": "https://api.github.com/repos/yuhuihui2011/VaSP",
+        "forks_url": "https://api.github.com/repos/yuhuihui2011/VaSP/forks",
+        "keys_url": "https://api.github.com/repos/yuhuihui2011/VaSP/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/yuhuihui2011/VaSP/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/yuhuihui2011/VaSP/teams",
+        "hooks_url": "https://api.github.com/repos/yuhuihui2011/VaSP/hooks",
+        "issue_events_url": "https://api.github.com/repos/yuhuihui2011/VaSP/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/yuhuihui2011/VaSP/events",
+        "assignees_url": "https://api.github.com/repos/yuhuihui2011/VaSP/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/yuhuihui2011/VaSP/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/yuhuihui2011/VaSP/tags",
+        "blobs_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/yuhuihui2011/VaSP/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/yuhuihui2011/VaSP/languages",
+        "stargazers_url": "https://api.github.com/repos/yuhuihui2011/VaSP/stargazers",
+        "contributors_url": "https://api.github.com/repos/yuhuihui2011/VaSP/contributors",
+        "subscribers_url": "https://api.github.com/repos/yuhuihui2011/VaSP/subscribers",
+        "subscription_url": "https://api.github.com/repos/yuhuihui2011/VaSP/subscription",
+        "commits_url": "https://api.github.com/repos/yuhuihui2011/VaSP/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/yuhuihui2011/VaSP/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/yuhuihui2011/VaSP/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/yuhuihui2011/VaSP/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/yuhuihui2011/VaSP/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/yuhuihui2011/VaSP/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/yuhuihui2011/VaSP/merges",
+        "archive_url": "https://api.github.com/repos/yuhuihui2011/VaSP/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/yuhuihui2011/VaSP/downloads",
+        "issues_url": "https://api.github.com/repos/yuhuihui2011/VaSP/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/yuhuihui2011/VaSP/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/yuhuihui2011/VaSP/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/yuhuihui2011/VaSP/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/yuhuihui2011/VaSP/labels{/name}",
+        "releases_url": "https://api.github.com/repos/yuhuihui2011/VaSP/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/yuhuihui2011/VaSP/deployments",
+        "created_at": "2020-03-04T17:58:35Z",
+        "updated_at": "2023-10-12T14:45:52Z",
+        "pushed_at": "2022-01-07T17:14:36Z",
+        "git_url": "git://github.com/yuhuihui2011/VaSP.git",
+        "ssh_url": "git@github.com:yuhuihui2011/VaSP.git",
+        "clone_url": "https://github.com/yuhuihui2011/VaSP.git",
+        "svn_url": "https://github.com/yuhuihui2011/VaSP",
+        "homepage": "",
+        "size": 9413,
+        "stargazers_count": 3,
+        "watchers_count": 3,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "3s-scores",
+          "alternative-splicing",
+          "ballgown",
+          "rna-seq",
+          "splicing",
+          "sqtl",
+          "statistics",
+          "visualization"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 3,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "<img src=\"README_files/VaSP_logo_s.jpg\" align='right' alt=\"logo\" width=\"120\" \n style=\"vertical-align:middle;margin:20px\" />\n\n# VaSP: Quantification and Visualization of Variations of Splicing in Population \n\n<!-- badges: start -->\n[ Release ](http://bioconductor.org/packages/release/bioc/html/VaSP.html) ![in Bioc](http://bioconductor.org/shields/years-in-bioc/VaSP.svg) ![platform](http://bioconductor.org/shields/availability/release/VaSP.svg) [![Bioconductor-release Build Status](http://bioconductor.org/shields/build/release/bioc/VaSP.svg)](http://bioconductor.org/checkResults/release/bioc-LATEST/VaSP) ![update](http://bioconductor.org/shields/lastcommit/release/bioc/VaSP.svg) \n<!-- badges: end -->\n\n<br>\n\n## Table of contents\n- [Introduction](#introduction)\n- [Installation](#installation)\n- [Data input](#data-input)\n- [Quick start](#quick-start)\n- [Features](#features)\n- [Contributors](#contributors)\n- [License](#license)\n- [Citation](#citation)\n\n\n## Introduction\n\n**VaSP** is an R package for discovery of genome-wide variable alternative splicing events from short-read RNA-seq data and visualizations of gene splicing information for publication-quality multi-panel figures. (Warning: The visualizing function is removed due to the dependent package Sushi\ndeprecated. If you want to use it, please change back to an older version.)\n\n![](README_files/VaSP.png)\n\n**Figure 1. Overview of VaSP**. **(A)**. The workflow and functions of [VaSP](https://github.com/yuhuihui2011/VaSP). The input is an R data object ballgown (see `?ballgown`) produced by a standard RNA-seq data analysis protocol, including mapping with HISAT2, assembling with StringTie, and collecting expression information with R package [Ballgown](https://github.com/alyssafrazee/ballgown). VaSP calculates the Single Splicing Strength (3S) scores for all splicing junctions in the genome (`?spliceGenome`) or in a particular gene (`?spliceGene`), identifies genotype-specific splicing (GSS) events (`?BMfinder`), and displays differential splicing information (`?splicePlot`. This function is currently deprecated). The 3S scores can be also used for other analyses, such as differential splicing analysis or splicing QTL identification. **(B)**. VaSP estimates 3S scores based on junction-read counts normalized by gene-level read coverage. In this example, VaSP calculates the splicing scores of four introns in a gene X with two transcript isoforms. Only the fourth intron is a full usage intron excised by both the two isoforms and the other three are alternative donor site (AltD) sites or Intron Retention (IntronR), respectively. **(C)**. Visualization of splicing information in gene MSTRG.183 (LOC_Os01g03070), whole gene without splicing scores. **(D)**. Visualization of differential splicing region of the gene MSTRG.183 with splicing score displaying. In C and D, the y-axes are read depths and the arcs (lines between exons) indicate exon-exon junctions (introns). The dotted arcs indicate no junction-reads spanning the intron (3S = 0) and solid arcs indicate 3S > 0. The transcripts labeled beginning with ‘LOC_Os’ indicate annotated transcripts by reference genome annotation and the ones beginning with “MSTRG” are transcripts assembled by StringTie. ([Yu et al., 2021](#citation))\n\n## Installation\n\nStart R (>= 4.0) and run:\n\n```{r,eval=FALSE}\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\nBiocManager::install(\"VaSP\")\nvignette('VaSP')\n```\n\nIf you use an older version of R (>= 3.5), enter:\n\n```{r,eval=FALSE}\nBiocManager::install(\"yuhuihui2011/VaSP\", build_vignettes=TRUE)\nvignette('VaSP')\n```\n\n## Data input\n\nUsers need to follow the manual of R package Ballgown (<https://github.com/alyssafrazee/ballgown>) to creat a ballgown object as an input for the VaSP package. See `?ballgown` for detailed information on creating Ballgown objects. The object can be stored in a `.RDate` file by `save()` . Here is an example of constructing rice.bg object from HISAT2+StringTie output\n\n```{r,eval=FALSE}\nlibrary(VaSP)\n?ballgown\npath<-system.file('extdata', package='VaSP')\nrice.bg<-ballgown(samples = list.dirs(path = path,recursive = F) )\n```\n\n## Quick start\n\nCalculate 3S (Single Splicing Strength) scores, find GSS (genotype-specific splicing) events and display the splicing information.\n\n-   Calculating 3S scores:\n\n<!-- -->\n\n    library(VaSP)\n    #> Loading required package: ballgown\n    #> \n    #> Attaching package: 'ballgown'\n    #> The following object is masked from 'package:base':\n    #> \n    #>     structure\n    data(rice.bg)\n    ?rice.bg\n    rice.bg\n    #> ballgown instance with 33 transcripts and 6 samples\n    score<-spliceGene(rice.bg, gene=\"MSTRG.183\", junc.type = \"score\")\n    tail(round(score,2),2)\n    #>    Sample_027 Sample_042 Sample_102 Sample_137 Sample_237 Sample_272\n    #> 58          0       0.02       0.22       0.23       0.23       0.23\n    #> 59          0       0.00       0.00       0.12       0.12       0.12\n\n-   Discovering GSS:\n\n<!-- -->\n\n    gss <- BMfinder(score, cores = 1) \n    #> Warning in BMfinder(score, cores = 1): sample size < 30, the result should be\n    #> further tested!\n    #> ---BMfinder: 16 features * 6 samples\n    #> ---Completed:  a total of 4 bimodal distrubition features found!\n    gss\n    #>    Sample_027 Sample_042 Sample_102 Sample_137 Sample_237 Sample_272\n    #> 55          2          2          1          1          1          1\n    #> 57          1          1          2          2          2          2\n    #> 58          1          1          2          2          2          2\n    #> 59          1          1          1          2          2          2\n\n-   Extracing intron information\n\n<!-- -->\n\n    gss_intron<-structure(rice.bg)$intron\n    (gss_intron<-gss_intron[gss_intron$id%in%rownames(gss)])\n    #> GRanges object with 4 ranges and 2 metadata columns:\n    #>       seqnames          ranges strand |        id transcripts\n    #>          <Rle>       <IRanges>  <Rle> | <integer> <character>\n    #>   [1]     Chr1 1179011-1179226      - |        55       15:16\n    #>   [2]     Chr1 1179011-1179134      - |        57          17\n    #>   [3]     Chr1 1179011-1179110      - |        58          18\n    #>   [4]     Chr1 1179011-1179106      - |        59          19\n    #>   -------\n    #>   seqinfo: 1 sequence from an unspecified genome; no seqlengths\n    range(gss_intron)\n    #> GRanges object with 1 range and 0 metadata columns:\n    #>       seqnames          ranges strand\n    #>          <Rle>       <IRanges>  <Rle>\n    #>   [1]     Chr1 1179011-1179226      -\n    #>   -------\n    #>   seqinfo: 1 sequence from an unspecified genome; no seqlengths\n\n-   Showing the splicing information (this function is currently deprecated)\n\n<!-- -->\n\n    splicePlot(rice.bg,gene='MSTRG.183',samples = sampleNames(rice.bg)[c(1,3,5)],\n               start = 1179000, end = 1179300)\n    #> [1] \"yes\"\n![](README_files/splicePlot-1.png)\n\n## Features\n\nDetailed usage examples are available in the [Vignette](README_files/VaSP.md).\n\n## Contributors\n\n* [Huihui Yu](https://github.com/yuhuihui2011)\n* [Qian Du](https://github.com/purod)\n* Chi Zhang\n  \n## License\n\nThe code is freely available under the GPL (>= 2.0) license\n\n## Citation\n\nYu, H., Du, Q., Campbell, M., Yu, B., Walia, H. and Zhang, C. (2021), \nGenome‐wide discovery of natural variation in pre‐mRNA splicing and prioritising\ncausal alternative splicing to salt stress response in rice. ***New Phytol***. 230: \n1273-1287. https://doi.org/10.1111/nph.17189\n<br />\n<br />\n"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "case_id": "xipp__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/xipp/undefined/None",
+    "created_at": "2025-04-02T12:52:09.379740",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:43:07.548180",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/xipp/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "xipp",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "XIPP"
+      ],
+      "links": [],
+      "webpage": [
+        "https://spin.niddk.nih.gov/dgarrett/Xipp/xipp.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Multi-dimensional NMR analysis software.\n\nXipp (pronounced zip) is an NMR analysis software package created and supported by Dr. Daniel S. Garrett in the lab of Dr. G. Marius Clore. This software package is designed to study labeled proteins and nucleotides and is a complete re-write and extension of the PIPP package using Java. Xipp uses the same file format for Peak-Pick files and assignment tables as was used in PIPP. In addition many of the keyboard and mouse commands are the same as used by PIPP. The primary differences between PIPP and Xipp is that Xipp allows multiple NMR experiments to be viewed and overlayed at same and has built-in ability to aid in backbone assignment. The most important difference is that PIPP is no longer supported while Xipp is actively supported."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "NMR",
+          "uri": "http://edamontology.org/topic_0593"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein interactions",
+          "uri": "http://edamontology.org/topic_0128"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Experimental design and studies",
+          "uri": "http://edamontology.org/topic_3678"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Spectral analysis",
+          "uri": "http://edamontology.org/operation_3214"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein structure assignment",
+          "uri": "http://edamontology.org/operation_0320"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c832d610e2f3aa0b3bb4e9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/xipp/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://spin.niddk.nih.gov/dgarrett/Xipp/xipp.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:31:48.925157+00:00",
+      "content": "**Xipp**\n**(Version 1.21.7)**\n**(Created July 2021)**\n**Purpose /Background**\nXipp\n(pronounced zip) is an NMR analysis software package created and\nsupported by\n[Dr. Daniel S. Garrett](contact.html)\nin the\nlab of\n[Dr. G. Marius\nClore](http://spin.niddk.nih.gov/clore/)\n. This software package is designed to study labeled\nproteins and nucleotides and is a complete re-write and extension of\nthe PIPP package using Java. Xipp uses the same file format for\nPeak-Pick files and assignment tables as was used in PIPP. In\naddition many of the keyboard and mouse commands are the same as used\nby PIPP. The primary differences between PIPP and Xipp is that Xipp\nallows multiple NMR experiments to be viewed and overlayed at same\nand has built-in ability to aid in backbone assignment. The most\nimportant difference is that PIPP is no longer supported while Xipp\nis actively supported.\nXipp\ngroups related NMR experiments in a Study such as:\nBackbone Assign\nSidechain Assign\nNoesy Assign\nFast Exchange\nExperiment Series (typically\nseries of 2D\n15\nN-HSQC spectra)\nGeneric Series\n(plots/tabulates intensities)\nTwo-Point & MultiPoint\nRate (T1, T2 & T1p)\nTwo-Point & MultiPoint PRE\nTwo-Point & MultiPoint\nDelta Rate\nCPMG Dispersion\nJHN RDC ARTSY\n**Documentation**\nThe\nPDF files shown below are also installed with the Software Package\nunder v1/Documentation.\n**Documents**\n[ChangeLog](Documentation/ChangelLog.pdf)\nDescribes\nchanges to Xipp from previous versions.\n[Create / Set Studies](Documentation/createSetStudies.pdf)\nDescribes\nhow to start Xipp under Linux and MacOS and describes how to create\nand set the properties for every type of Study. The properties for\neach Study are saved in *.xipp files.\n[Xipp Commands](Documentation/Xipp_Commands.pdf)\nDescribes\nthe menus, tool-bars, dialogs, commands and buttons in Xipp.\n[Backbone Assign Study](Documentation/backboneAssignStudy.pdf)\nDescribes\nin the form of a tutorial using Xipp to make backbone assignments\nwith the 85 residue protein HPr.\n[NOESY Assign Study](Documentation/noesyAssignStudy.pdf)\nXipp tutorial on\nmaking NOESY assignments with the 85 residue protein HPr.\n[Series Studues](Documentation/seriesAssignStudies.pdf)\nXipp tutorial Assigning Series Experiments using a vareity \nof proteins.\n**Download / Install\nLatest Versions**\nThe\nsoftware is developed and initially tested under Linux and as such\nperforms best under the Linux OS. At this time only Linux and MacOS\ncomputers are supported. Windows support is planned but not\nguaranteed. The packages below were created using Install4J and\ninstall easily on every system tested.\n**General\nInstallation Instructions**\nDownload\nand install the Software Package for your computer type. The Software\nPackage must be installed first and contains the Java classes, source\ncode and Jython library to run Xipp under any system that supports\nJava. Included is the Java runtime for the OS and a single\n15\nN\nHSQC example. Detailed install instructions for each OS are listed\nbelow.\nAccept\nall defaults when installing the Software and Example Data Packages\nuntil you are familiar with the software and know what you are doing.\nThe Software package expects the Example Data Package to be installed\nin the same directory as the Software Package and the Examples will\nnot work if the Example Data are put into a different directory than\nthe Software. The default directory is ~/Xipp which is created when\nXipp is installed.\nThe\nExample Data Package labeled *_ALL3D.sh includes all of the Example\ndata excluding 4D data. The *_ALL3D.sh Example Data Package is a\nlarge file and will take more than 5 minutes to download. The\nseparate Example Packages for individual Studies exist in order to\ndownload smaller images. If you install the Exmpl_*_ALL3D.sh package\nyou only need to install the Exmpl_*_NOE4D.sh to have all of the\nexamples.\n**Each\nuser must install their own copy of the Software and Example Data.\nThere is no network install option.**\n**Linux**\nTo\ninstall the Software and Example Packages under Linux open a terminal\nand run the package. You will most likely have to make the package\nexecutable with the chmod +x command. The packages are executable\nshell scripts under Linux/Unix. This will start the Install4J\ninstaller.\nMust\ninstall the Software Package before the Example data Packages.\n**Software Package**\n[xipp_Linux_1_21_7.sh](MediaFiles/unix/xipp_Linux_1_21_7.sh)\n(54 MB)\n**Example Data Packages**\n[Exmpl_Linux_ALL3D.sh](MediaFiles/unix/Exmpl_Linux_All3D.sh)\n(1.1 GB)\n[Exmpl_Linux_Artsy.sh](MediaFiles/unix/Exmpl_Linux_Artsy.sh)\n(24 MB)\n[Exmpl_Linux_Backbone.sh](MediaFiles/unix/Exmpl_Linux_Backbone.sh)\n(180 MB)\n[Exmpl_Linux_HCCH.sh](MediaFiles/unix/Exmpl_Linux_HCCH.sh)\n(120 MB)\n[Exmpl_Linux_NOE3D.sh](MediaFiles/unix/Exmpl_Linux_Noe3D.sh)\n(616 MB)\n[Exmpl_Linux_Relaxation.sh](MediaFiles/unix/Exmpl_Linux_Relaxation.sh)\n(131 MB)\n[Exmpl_Linux_Titration.sh](MediaFiles/unix/Exmpl_Linux_Titration.sh)\n(6 MB)\n[Exmpl_Linux_NOE4D.sh](MediaFiles/unix/Exmpl_Linux_Noe4D.sh)\n(1.8 GB)\n**MacOS X**\nTo\ninstall the Software and Example Packages under Mac double click the\ndownloaded file which is a Mac Disk Image file. This will open a new\nfinder with a single entry. In the new finder window is an entry\nlabeled xipp Installer for the Software Package. Hold the Control Key\ndown while clicking the â€œxipp Installerâ€ and select Open in the\npopup menu. This is required because from Apples point of view I am\nan unidentified developer. Click Open in the warning dialog to start\nthe Install4J install process. The *_Pre_Lion Software package should\nbe used on MacOS Versions 10.5 Leopard and 10.6 Snow Leopard. In\nMacOS Version 10.7 Lion and later the Java runtime became unbundled\nfrom the MacOS so it has to be installed with the software.\nMust\ninstall the Software Package before the Example Data Packages.\n**Software\nPackages**\n[xipp_macos_1_21_7.dmg](MediaFiles/macos/xipp_macos_1_21_7.dmg)\n(56 MB)\n[xipp_macos_1_21_7_Pre_Lion.dmg](MediaFiles/macos/xipp_macos_1_21_7_Pre_Lion.dmg)\n(27 MB)\n**Example Data Packages**\n[Exmpl_Mac_ALL3D.dmg](MediaFiles/macos/Exmpl_Mac_All3D.dmg)\n(1.1 GB)\n[Exmpl_Mac_Artsy.dmg](MediaFiles/macos/Exmpl_Mac_Artsy.dmg)\n(29 MB)\n[Exmpl_Mac_Backbone.dmg](MediaFiles/macos/Exmpl_Mac_Backbone.dmg)\n(185 MB)\n[Exmpl_Mac_HCCH.dmg](MediaFiles/macos/Exmpl_Mac_HCCH.dmg)\n(125 MB)\n[Exmpl_Mac_NOE3D.dmg](MediaFiles/macos/Exmpl_Mac_Noe3D.dmg)\n(621 MB)\n[Exmpl_Mac_Relaxation.dmg](MediaFiles/macos/Exmpl_Mac_Relaxation.dmg)\n(136 MB)\n[Exmpl_Mac_Titration.dmg](MediaFiles/macos/Exmpl_Mac_Titration.dmg)\n(11 MB)\n[Exmpl_Mac_NOE4D.dmg](MediaFiles/macos/Exmpl_Mac_Noe4D.dmg)\n(1.9 GB)\n**Previous Versions**\n[Version 1.19.6](Versions/Ver_1_19_6/xipp.html)\n(Created June 2019)\n[Version 1.18.10](Versions/Ver_1_18_10/xipp.html)\n(Created October 2018)\n[Version 1.17.11](Versions/Ver_1_17_11/xipp.html)\n(Created November 2017)\n[Version 1.14.10](Versions/Ver_1_14_10/xipp.html)\n(Created October 2014)"
+    }
+  ]
+}

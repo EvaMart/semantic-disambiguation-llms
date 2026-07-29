@@ -1,0 +1,127 @@
+{
+  "case_id": "bioschemas__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "sourceforge/bioschemas/None/None",
+    "created_at": "2025-04-02T15:43:31.372003",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:35:20.409208",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/bioschemas//",
+        "source_url": "https://sourceforge.net/projects/bioschemas"
+      }
+    ],
+    "data": {
+      "name": "bioschemas",
+      "type": null,
+      "version": [],
+      "label": [
+        "bioschemas"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bioschemas.org/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/bioschemas"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/bioschemas",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The BioSchemas project develops XML schemas for the exchange of biological data e.g. through SOAP-based web services. It is a collaborative and open  project intended to increase the interoperability between bioinformatics applications."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/bioschemas/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bioschemas.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:44:07.657707+00:00",
+      "content": "# What is Bioschemas?\nBioschemas aims to improve the Findability on the Web of life sciences resources such as datasets, software, and training materials. It does this by encouraging people in the life sciences to use Schema.org markup in their websites so that they are indexable by search engines and other services. Bioschemas encourages the consistent use of markup to ease the consumption of the contained markup across many sites. This structured information then makes it easier to discover, collate, and analyse distributed resources.\nBioschemas is making two main contributions:\n* Proposing[new types and properties](/types)to Schema.org to allow for the description of life science resources.\n* Defining usage[profiles](/profiles)over the Schema.org types that identify the essential properties to use in describing a resource.\n### Endorsement of Bioschemas\nIncluding Bioschemas markup within a web resource is a simple first step to making your data Findable, c.f. the\n[FAIR Principles](https://en.wikipedia.org/wiki/FAIR_data#Findable)\n. In particular, search engines index markup from webpages to populate their registries, e.g.\n[Google Dataset Search](https://datasetsearch.research.google.com/)\n.\nUse of Bioschemas to make resources more discoverable has been endorsed by the European Research Council in their\n[Open Research Data and Data Management Plans](https://erc.europa.eu/sites/default/files/document/file/ERC_info_document-Open_Research_Data_and_Data_Management_Plans.pdf)\npolicy ('metadata' section, page 11). Including Bioschemas markup in a resource's metadata means that you meet some of the Findability criteria of the FAIR Data Principles.\nBioschemas is a flagship policy of\n[ELIXIR](https://elixir-europe.org/)\n(the European life-sciences Infrastructure for biological Information), and a key component of their\n[2024-2028 Scientific Programme](https://elixir-europe.org/about-us/what-we-do/elixir-programme)\n.\nThe use of Bioschemas markup is also recommended by the\n[International Society for Biocuration](https://www.biocuration.org/curate-now/)\nin order to help make resources more discoverable.\n### Bioschemas Community\nBioschemas started as a community effort in November 2015. It operates as an open community initiative with\n[representatives](/people/)\nfrom a wide variety of institutions. You are welcome to\n[join the community](community/howtojoin)\n.\nFor details about related community efforts, please see our\n[related communities page](/community/related)\n.\n## Schema.org\n[Schema.org](https://schema.org)\nis a community effort supported by the main search engines, and is already widely implemented across the web.\nSchema.org provides a way to add semantic markup to web pages. It describes ‘types’ of information, which then have ‘properties’. The types are things that we can talk about and the properties are the things that we can say about the type.\n            For example,\n[Event](https://schema.org/Event)\nis a type that has properties like\n[startDate](https://schema.org/startDate)\n,\n[endDate](https://schema.org/endDate)\n, and\n[description](https://schema.org/description)\n.\nIf types or properties needed in the life sciences are missing, then Bioschemas is developing proposals for\n[new types and properties](/types)\nto be included into Schema.org.\n## Bioschema Profiles\nTo simplify the marking up of web resources, and to provide consistency of markup within the life sciences community, Bioschemas are defining\n[profiles](/profiles)\nover types that state which properties must be used (minimum), should be used (recommended), and could be used (optional). The profiles also state the cardinality of usage of a property, and identify domain ontologies to use for the value of properties.\nFor example, if we look at the\n[schema.org/Dataset](https://schema.org/Dataset)\ntype there are over 100 properties available to use. The\n[Bioschemas profile over Dataset](/profiles/Dataset/)\nbrings this down to a more manageable number, with 5 mandatory properties and 8 recommended properties. Many of the other properties have little relevance for a Dataset. The dataset markup properties that Bioschemas specifies as mandatory will also make them findable by\n[Google's Dataset Search tool](/software/index.html#googleDatasetSearch)\n.\nThe Bioschemas community are defining profiles over relevant existing Schema.org types, e.g.\n[DataCatalog](/profiles/DataCatalog/)\n,\n[Course](/profiles/Course/)\n, and\n[SoftwareApplication](/profiles/Tool/)\n, and over the new types being defined for the life sciences, e.g.\n[Gene](/profiles/Gene/)\n,\n[Protein](/profiles/Protein/)\n, and\n[Taxon](/profiles/Taxon/)\n.\n## Funding\nThe Bioschemas Community have received funding through the ELIXIR-EXCELERATE grant and ELIXIR Implementation Studies. Full details of funding can be on our\n[funding page](/about/funders)\n."
+    },
+    {
+      "url": "https://sourceforge.net/projects/bioschemas",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:44:09.809174+00:00",
+      "project_metadata": {
+        "description": "The BioSchemas project develops XML schemas for the exchange of biological data e.g. through SOAP-based web services. It is a collaborative and open  project intended to increase the interoperability between bioinformatics applications.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/bioschemas/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fbioschemas%2F",
+              "/p/bioschemas/activity/"
+            ]
+          },
+          {
+            "text": "Categories\nXML\n,\nSOAP\n,\nBio-Informatics\nLicense\nApache License V2.0",
+            "hrefs": [
+              "/directory/bio-informatics/",
+              "/directory/xml/",
+              "/directory/soap/"
+            ]
+          },
+          {
+            "text": "Follow BioSchemas\nBioSchemas Web Site",
+            "hrefs": [
+              "http://www.bioschemas.org"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof BioSchemas!",
+            "hrefs": [
+              "/projects/bioschemas/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nDevelopers, Healthcare Industry, Science/Research\nRegistered\n2006-04-10",
+            "hrefs": []
+          }
+        ]
+      }
+    }
+  ]
+}

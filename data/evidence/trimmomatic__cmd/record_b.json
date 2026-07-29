@@ -1,0 +1,144 @@
+{
+  "case_id": "trimmomatic__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy/trimmomatic/cmd/0.36.5,galaxy/trimmomatic/cmd/0.36.0,galaxy_metadata/trimmomatic/cmd/0.36.4,bioconda_recipes/trimmomatic/cmd/0.39,bioconda_recipes/trimmomatic/cmd/0.35,bioconda_recipes/trimmomatic/cmd/0.33,bioconda_recipes/trimmomatic/cmd/0.32,toolshed/trimmomatic/cmd/0.36.4,toolshed/trimmomatic/cmd/1.0,toolshed/trimmomatic/cmd/1.1",
+    "data": {
+      "name": "trimmomatic",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.35",
+        "1.1",
+        "1.0",
+        "0.39",
+        "0.36.5",
+        "0.36.4",
+        "0.32",
+        "0.36.0",
+        "0.33"
+      ],
+      "label": [
+        "Trimmomatic",
+        "Remove DNA duplicates",
+        "trimmomatic"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.usadellab.org/cms/?page=trimmomatic",
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpjbriggs%2Ftrimmomatic%2Ftrimmomatic%2F0.36.5",
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpjbriggs%2Ftrimmomatic%2Ftrimmomatic%2F0.36.0"
+      ],
+      "download": [
+        "http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.35.zip",
+        "http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.33.zip",
+        "http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.39.zip",
+        "http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.32.zip"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.35.zip",
+        "http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.33.zip",
+        "http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.39.zip",
+        "http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.32.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy",
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A flexible read trimming tool for Illumina NGS data.",
+        "Flexible read trimming tool for Illumina NGS data."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "python",
+        "openjdk >=8",
+        "openjdk"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/trimmomatic/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/trimmomatic/README.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n.. class:: infomark\n\n**What it does**\n\nTrimmomatic performs a variety of useful trimming tasks for illumina paired-end and\nsingle ended data.\n\nThis tool allows the following trimming steps to be performed:\n\n * **ILLUMINACLIP:** Cut adapter and other illumina-specific sequences from the read\n\n   * If **Always keep both reads (PE specific/palindrome mode)** is True, the reverse read will also be retained in palindrome mode.\n     After read-though has been detected by palindrome mode, and the adapter sequence removed,\n     the reverse read contains the same sequence information as the forward read, albeit in reverse complement.\n     For this reason, the default behaviour is to entirely drop the reverse read.\n     Retaining the reverse read may be useful e.g. if the downstream tools cannot handle a combination of paired and unpaired reads.\n * **SLIDINGWINDOW:** Perform a sliding window trimming, cutting once the average\n   quality within the window falls below a threshold\n * **MINLEN:** Drop the read if it is below a specified length\n * **LEADING:** Cut bases off the start of a read, if below a threshold quality\n * **TRAILING:** Cut bases off the end of a read, if below a threshold quality\n * **CROP:** Cut the read to a specified length\n * **HEADCROP:** Cut the specified number of bases from the start of the read\n * **AVGQUAL:** Drop the read if the average quality is below a specified value\n * **MAXINFO:** Trim reads adaptively, balancing read length and error rate to\n   maximise the value of each read\n\nIf ILLUMINACLIP is requested then it is always performed first; subsequent options\ncan be mixed and matched and will be performed in the order that they have been\nspecified.\n\n.. class:: warningmark\n\nNote that trimming operation order is important.\n\n-------------\n\n.. class:: infomark\n\n**Inputs**\n\nFor single-end data this Trimmomatic tool accepts a single FASTQ file; for\npaired-end data it will accept either two FASTQ files (R1 and R2), or a\ndataset collection containing the R1/R2 FASTQ pair.\n\n.. class:: infomark\n\n**Outputs**\n\nFor paired-end data a particular strength of Trimmomatic is that it retains the\npairing of reads (from R1 and R2) in the filtered output files:\n\n * Two FASTQ files (R1-paired and R2-paired) contain one read from each pair where\n   both have survived filtering.\n * Additionally two FASTQ files (R1-unpaired and R2-unpaired) contain reads where\n   one of the pair failed the filtering steps.\n\n.. class:: warningmark\n\nIf the input consists of a dataset collection with the R1/R2 FASTQ pair then\nthe outputs will also inclue two dataset collections: one for the 'paired'\noutputs and one for the 'unpaired' (as described above)\n\nRetaining the same order and number of reads in the filtered output fastq files is\nessential for many downstream analysis tools.\n\nFor single-end data the output is a single FASTQ file containing just the filtered\nreads.\n\n-------------\n\n.. class:: infomark\n\n**Credits**\n\nThis Galaxy tool has been developed within the Bioinformatics Core Facility at the\nUniversity of Manchester, with contributions from Peter van Heusden, Marius\nvan den Beek, Jelle Scholtalbers and Charles Girardot.\n\nIt runs the Trimmomatic program which has been developed\nwithin Bjorn Usadel's group at RWTH Aachen university.\n\nTrimmomatic website (including documentation):\n\n * http://www.usadellab.org/cms/index.php?page=trimmomatic\n\nThe reference for Trimmomatic is:\n\n * Bolger, A.M., Lohse, M., &amp; Usadel, B. (2014). Trimmomatic: A flexible trimmer\n   for Illumina Sequence Data. Bioinformatics, btu170.\n\nPlease kindly acknowledge both this Galaxy tool and the Trimmomatic program if you\nuse it.\n  "
+        }
+      ],
+      "license": [
+        {
+          "name": "GPLv3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c7a689d3b8acd1a2f9b604"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [],
+      "operating_systems": [
+        "macOS",
+        "Linux"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://www.usadellab.org/cms/?page=trimmomatic",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:47:38.763826+00:00",
+      "content": "## Trimmomatic: A flexible read trimming tool for Illumina NGS data\n### Citations\nBolger, A. M., Lohse, M., & Usadel, B. (2014). Trimmomatic: A flexible trimmer for Illumina Sequence Data.\n_Bioinformatics_\n, btu170.\n###\n### Downloading Trimmomatic\n**starting on version 0.401 please refer to our[github page](https://github.com/usadellab/Trimmomatic)(as well as older versions). 0.40 is faster using parallel zipping.**\nVersion 0.39:\n[binary](uploads/supplementary/Trimmomatic/Trimmomatic-0.39.zip)\n,\n[source](uploads/supplementary/Trimmomatic/Trimmomatic-Src-0.39.zip)\nand\n[manual](uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)\nVersion 0.36:\n[binary](uploads/supplementary/Trimmomatic/Trimmomatic-0.36.zip)\nand\n[source](uploads/supplementary/Trimmomatic/Trimmomatic-Src-0.36.zip)\n###\n### Quick start\n#### Paired End:\nWith most new data sets you can use gentle quality trimming and adapter clipping.\nYou often don't need leading and traling clipping. Also in general setting\n_keepBothReads_\nto True can be useful when working with paired end data, you will keep even redunfant information but this likely makes your pipelines more manageable. Note the additional :2 in front of True (for keepBothReads) this is the minimum adapter length in palindrome mode, you can even set this to 1. (Default is a very conservative 8)\nIf you have questions please don't hesitate to contact us, this is not necessarily one size fits all. (e.g. RNAseq expression analysis vs DNA assembly).\njava -jar trimmomatic-0.39.jar PE input_forward.fq.gz input_reverse.fq.gz output_forward_paired.fq.gz output_forward_unpaired.fq.gz output_reverse_paired.fq.gz output_reverse_unpaired.fq.gz ILLUMINACLIP:TruSeq3-PE.fa:2:30:10:2:True\nLEADING:3 TRAILING:3\nMINLEN:36\nfor reference only (less sensitive for adapters)\njava -jar trimmomatic-0.35.jar PE -phred33 input_forward.fq.gz input_reverse.fq.gz output_forward_paired.fq.gz output_forward_unpaired.fq.gz output_reverse_paired.fq.gz output_reverse_unpaired.fq.gz ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36\nThis will perform the following:\n* Remove adapters (ILLUMINACLIP:TruSeq3-PE.fa:2:30:10)\n* Remove leading low quality or N bases (below quality 3) (LEADING:3)\n* Remove trailing low quality or N bases (below quality 3) (TRAILING:3)\n* Scan the read with a 4-base wide sliding window, cutting when the average quality per base drops below 15 (SLIDINGWINDOW:4:15)\n* Drop reads below the 36 bases long (MINLEN:36)\n#### Single End:\njava -jar trimmomatic-0.35.jar SE -phred33 input.fq.gz output.fq.gz ILLUMINACLIP:TruSeq3-SE:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36\nThis will perform the same steps, using the single-ended adapter file\n### Description\nTrimmomatic performs a variety of useful trimming tasks for illumina paired-end and single ended data.The selection of trimming steps and their associated parameters are supplied on the command line.\nThe current trimming steps are:\n* ILLUMINACLIP: Cut adapter and other illumina-specific sequences from the read.\n* SLIDINGWINDOW: Perform a sliding window trimming, cutting once the average quality within the window falls below a threshold.\n* LEADING: Cut bases off the start of a read, if below a threshold quality\n* TRAILING: Cut bases off the end of a read, if below a threshold quality\n* CROP: Cut the read to a specified length\n* HEADCROP: Cut the specified number of bases from the start of the read\n* MINLEN: Drop the read if it is below a specified length\n* TOPHRED33: Convert quality scores to Phred-33\n* TOPHRED64: Convert quality scores to Phred-64\nIt works with FASTQ (using phred + 33 or phred + 64 quality scores, depending on the Illumina pipeline used), either uncompressed or gzipp'ed FASTQ. Use of gzip format is determined based on the .gz extension.\nFor single-ended data, one input and one output file are specified, plus the processing steps. For paired-end data, two input files are specified, and 4 output files, 2 for the 'paired' output where both reads survived the processing, and 2 for corresponding 'unpaired' output where a read survived, but the partner read did not.\n###\n### Running Trimmomatic\nSince version 0.27, trimmomatic can be executed using -jar. The 'old' method, using the explicit class, continues to work.\n#### Paired End Mode:\njava -jar <path to trimmomatic.jar> PE [-threads <threads] [-phred33 | -phred64] [-trimlog <logFile>] <input 1> <input 2> <paired output 1> <unpaired output 1> <paired output 2> <unpaired output 2> <step 1> ...\nor\njava -classpath <path to trimmomatic jar> org.usadellab.trimmomatic.TrimmomaticPE [-threads <threads>] [-phred33 | -phred64] [-trimlog <logFile>] <input 1> <input 2> <paired output 1> <unpaired output 1> <paired output 2> <unpaired output 2> <step 1> ...\n#### Single End Mode:\njava -jar <path to trimmomatic jar> SE [-threads <threads>] [-phred33 | -phred64] [-trimlog <logFile>] <input> <output> <step 1> ...\nor\njava -classpath <path to trimmomatic jar> org.usadellab.trimmomatic.TrimmomaticSE [-threads <threads>] [-phred33 | -phred64] [-trimlog <logFile>] <input> <output> <step 1> ...\nIf no quality score is specified, phred-64 is the default. This will be changed to an 'autodetected' quality score in a future version.\nSpecifying a trimlog file creates a log of all read trimmings, indicating the following details:\n* the read name\n* the surviving sequence length\n* the location of the first surviving base, aka. the amount trimmed from the start\n* the location of the last surviving base in the original read\n* the amount trimmed from the end\nMultiple steps can be specified as required, by using additional arguments at the end.\nMost steps take one or more settings, delimited by ':' (a colon)\nStep options:\n* ILLUMINACLIP:<fastaWithAdaptersEtc>:<seed mismatches>:<palindrome clip threshold>:<simple clip threshold>fastaWithAdaptersEtc: specifies the path to a fasta file containing all the adapters, PCR sequences etc. The naming of the various sequences within this file determines how they are used. See below.seedMismatches: specifies the maximum mismatch count which will still allow a full match to be performedpalindromeClipThreshold: specifies how accurate the match between the two 'adapter ligated' reads must be for PE palindrome read alignment.simpleClipThreshold: specifies how accurate the match between any adapter etc. sequence must be against a read.\n* SLIDINGWINDOW:<windowSize>:<requiredQuality>windowSize: specifies the number of bases to average acrossrequiredQuality: specifies the average quality required.\n* LEADING:<quality>quality: Specifies the minimum quality required to keep a base.\n* TRAILING:<quality>quality: Specifies the minimum quality required to keep a base.\n* CROP:<length>length: The number of bases to keep, from the start of the read.\n* HEADCROP:<length>length: The number of bases to remove from the start of the read.\n* MINLEN:<length>length: Specifies the minimum length of reads to be kept.\n### Trimming Order\nTrimming occurs in the order which the steps are specified on the command line. It is recommended in most cases that adapter clipping, if required, is done as early as possible.\n###\n### The Adapter Fasta\nIllumina adapter and other technical sequences are copyrighted by Illumina,but we have been granted permission to distribute them with Trimmomatic. Suggested adapter sequences are provided for TruSeq2 (as used in GAII machines) and TruSeq3 (as used by HiSeq and MiSeq machines), for both single-end and paired-end mode. These sequences have not been extensively tested, and depending on specific issues which may occur in library preparation, other sequences may work better for a given dataset.\nTo make a custom version of fasta, you must first understand how it will be used. Trimmomatic uses two strategies for adapter trimming: Palindrome and Simple\nWith 'simple' trimming, each adapter sequence is tested against the reads, and if a sufficiently accurate match is detected, the read is clipped appropriately.\n'Palindrome' trimming is specifically designed for the case of 'reading through' a short fragment into the adapter sequence on the other end. In this approach, the appropriate adapter sequences are 'in silico ligated' onto the start of the reads, and the combined adapter+read sequences, forward and reverse are aligned. If they align in a manner which indicates 'read-through', the forward read is clipped and the reverse read dropped (since it contains no new data).\nNaming of the sequences indicates how they should be used. For 'Palindrome' clipping, the sequence names should both start with 'Prefix', and end in '/1' for the forward adapter and '/2' for the reverse adapter. All other sequences are checked using 'simple' mode. Sequences with names ending in '/1' or '/2' will be checked only against the forward or reverse read. Sequences not ending in '/1' or '/2' will be checked against both the forward and reverse read. If you want to check for the reverse-complement of a specific sequence, you need to specifically include the reverse-complemented form of the sequence as well, with another name.\nThe thresholds used are a simplified log-likelihood approach. Each matching base adds just over 0.6, while each mismatch reduces the alignment score by Q/10. Therefore, a perfect match of a 12 base sequence will score just over 7, while 25 bases are needed to score 15. As such we recommend values between 7 - 15 for this parameter. For palindromic matches, a longer alignment is possible - therefore this threshold can be higher, in the range of 30. The 'seed mismatch' parameter is used to make alignments more efficient, specifying the maximum base mismatch count in the 'seed' (16 bases). Typical values here are 1 or 2.\n###\n### Contacts\n[Anthony Bolger]()"
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpjbriggs%2Ftrimmomatic%2Ftrimmomatic%2F0.36.5",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:47:41.139660+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpjbriggs%2Ftrimmomatic%2Ftrimmomatic%2F0.36.0",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:47:44.432480+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/trimmomatic/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:47:47.725925+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\ntrimmomatic\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\ntrimmomatic\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ntrimmomatic\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ntrimmomatic\n:\n<\ntag\n>\n(see\n[trimmomatic/tags](https://quay.io/repository/biocontainers/trimmomatic?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/trimmomatic/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/trimmomatic/README.html)"
+    }
+  ]
+}

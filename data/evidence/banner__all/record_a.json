@@ -1,0 +1,136 @@
+{
+  "case_id": "banner__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/banner/None/None",
+    "created_at": "2025-04-02T15:43:46.218745",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:33:54.302946",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/banner//",
+        "source_url": "https://sourceforge.net/projects/banner"
+      }
+    ],
+    "data": {
+      "name": "banner",
+      "type": null,
+      "version": [],
+      "label": [
+        "banner"
+      ],
+      "links": [],
+      "webpage": [
+        "http://banner.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/banner"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/banner",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "BANNER is a named entity recognition system intended primarily for biomedical text. It uses conditional random fields as the primary recognition engine and includes a wide survey of the best techniques described in recent literature."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/banner/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://banner.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:20:51.342905+00:00",
+      "content": "# BANNER Named Entity Recognition System\nBANNER is a named entity recognition system, primarily intended for biomedical text. It is a machine-learning system based on conditional random fields and contains a wide survey of the best features in recent literature on biomedical named entity recognition (NER). BANNER is portable and is designed to maximize domain independence by not employing semantic features or rule-based processing steps. It is therefore useful to developers as an extensible NER implementation, to researchers as a standard for comparing innovative techniques, and to biologists requiring the ability to find novel entities in large amounts of text.\nBANNER is released under the\n[Common Public License 1.0](http://www.opensource.org/licenses/cpl1.0.php)\nand can be\n[tested online](http://cbioc.eas.asu.edu/banner/)\nor\n[downloaded](http://sourceforge.net/projects/banner/)\nfrom the releases page, though the\n[CVS repository](http://banner.cvs.sourceforge.net/banner/)\ncontains more recent updates. BANNER is constantly being improved, so you may wish to subscribe to the\n[updates mailing list](http://lists.sourceforge.net/mailman/listinfo/banner-updates)\nto be notified of new releases and bug fixes.\nBANNER was written and is maintained by\n[Bob Leaman](http://www.fulton.asu.edu/~bioai/people.html#Bob)\nand is advised by\n[Dr. Graciela Gonzalez](http://www.fulton.asu.edu/~bioai/people.html#Gonzalez)\n, both members of the\n[BioAI lab](http://www.fulton.asu.edu/~bioai/)\nat Arizona State University.\nWe have compared BANNER to the official results of the Second BioCreative Challenge Evaluation. Following the protocol for the BioCreative 2 gene mention task, BANNER was trained for this evaluation on the entire BioCreative 2 gene mention task training set and tested on the test set, both of which can be downloaded from the\n[BioCreative 2 datasets](http://sourceforge.net/project/showfiles.php?group_id=156383&package_id=194069&release_id=428496)\n. A difference of 1.23 or more f-measure is statistically significant, a difference of 0.35 or less is not (p < 0.05). Both the version of BANNER as published and the current version of BANNER, which includes a dictionary feature and is available in the CVS repository, are listed.\nSystem or author\nRank at BioCreative 2\nPrecision (%)\nRecall (%)\nF-Measure\nAndo\n1\n88.48\n85.97\n87.21\nBANNER (current)\n-\n88.66\n84.32\n86.43\nBANNER (as published)\n-\n87.18\n82.78\n84.92\nVlachos\n9\n86.28\n79.66\n82.84\nBaumgartner et. al.\n11 (median)\n85.54\n76.83\n80.95\nNERBio\n13\n92.67\n68.91\n79.05\nWe have also compared BANNER to\n[ABNER](http://pages.cs.wisc.edu/~bsettles/abner/)\nand\n[LingPipe](http://www.alias-i.com/lingpipe/)\n(existing freely-available software), on two different corpora, using 5x2 cross-validation.\nCorpus:\nBioCreative 2 gene mention task (Training)\nBioText disease/treatment (diseases only)\nSystem\nPrecision (%)\nRecall (%)\nF-Measure\nPrecision (%)\nRecall (%)\nF-Measure\nBANNER\n85.09\n79.06\n81.96\n68.89\n45.55\n54.84\nABNER\n83.21\n73.94\n78.30\n66.08\n44.86\n53.44\nLingPipe\n60.34\n70.32\n64.95\n55.41\n47.50\n51.15\nBANNER is the subject of the following paper:\nLeaman, R. & Gonzalez G. (2008)\n_[BANNER: An executable survey of advances in biomedical named entity recognition](http://psb.stanford.edu/psb-online/proceedings/psb08/leaman.pdf)_\n. Pacific Symposium on Biocomputing 13:652-663(2008)\nThanks to SourceForge for providing hosting:\n<http://sourceforge.net>"
+    },
+    {
+      "url": "https://sourceforge.net/projects/banner",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T19:20:53.456440+00:00",
+      "project_metadata": {
+        "description": "BANNER is a named entity recognition system intended primarily for biomedical text. It uses conditional random fields as the primary recognition engine and includes a wide survey of the best techniques described in recent literature.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/banner/activity/feed",
+              "/p/banner/activity/",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fbanner%2F"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\n,\nLinguistics\nLicense\nCommon Public License 1.0",
+            "hrefs": [
+              "/directory/bio-informatics/",
+              "/directory/linguistics/"
+            ]
+          },
+          {
+            "text": "Follow BANNER Named Entity Recognition System\nBANNER Named Entity Recognition System Web Site",
+            "hrefs": [
+              "http://banner.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof BANNER Named Entity Recognition System!",
+            "hrefs": [
+              "/projects/banner/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nLanguages\nEnglish\nIntended Audience\nAdvanced End Users, Developers\nProgramming Language\nJava\nRelated Categories\nJava Bio-Informatics Software\n,\nJava Linguistics Software\nRegistered\n2007-09-14",
+            "hrefs": [
+              "/directory/linguistics/java/",
+              "/directory/java/",
+              "/directory/bio-informatics/java/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

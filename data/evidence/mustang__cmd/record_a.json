@@ -1,0 +1,120 @@
+{
+  "case_id": "mustang__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/mustang/cmd/None",
+    "created_at": "2025-04-02T12:04:48.667034",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:18:40.779993",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/mustang/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mustang",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MUSTANG"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.csse.monash.edu.au/~karun/Site/mustang.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Softwear for the alignment of multiple protein structures."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://lcb.infotech.monash.edu.au/mustang/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Arun Konagurthu",
+          "email": "arun.konagurthu@monash.edu",
+          "maintainer": false,
+          "url": "http://www.csse.monash.edu.au/~karun/Site/Home.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein structure analysis",
+          "uri": "http://edamontology.org/topic_2814"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteins",
+          "uri": "http://edamontology.org/topic_0078"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure alignment",
+          "uri": "http://edamontology.org/operation_0295"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a27cd3b8acd1a2f9b525"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/mustang/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.csse.monash.edu.au/~karun/Site/mustang.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:13:50.738839+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://lcb.infotech.monash.edu.au/mustang/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:13:57.391581+00:00",
+      "content": "##### Instructions for building MUSTANG\nDependencies: GNUMake or equivalent. A modern C++ compiler. MUSTANG is known to build with G++ >=4.1.2.  If these dependencies are met, follow these instructions:\n* Download the source code from the[link](mustang_v3.2.4.tgz)above.\n* Extract the archive with:tar -zxvf mustang_v3.2.4.tgz\n* Type:cd MUSTANG_v3.2.4\n* Build MUSTANG with:make\n* The built binary will appear in thebin/subdirectory.\n* Test the binary by running fromMUSTANG_v3.2.4/directory:./bin/mustang-3.2.3 -f data/test/test_zf-CCHH\n* This should produce the following files:results.htmlresults.html\n##### Copyright license\nCopyright (c) 2005-, Arun Konagurthu, Monash University.\n arun DOT konagurthu AT monash DOT edu\n http://lcb.infotech.monash.edu.au/mustang\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without modification,\n are permitted provided that the following conditions are met:\n\n * Redistributions of source code must retain the above copyright notice, this\n list of conditions and the following disclaimer.\n * Redistributions in binary form must reproduce the above copyright notice, this\n list of conditions and the following disclaimer in the documentation and/or\n other materials provided with the distribution.\n * Neither the name of the University of Melbourne nor the names of its\n contributors may be used to endorse or promote products derived from this\n software without specific prior written permission.\n\n THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\n ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\n WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR\n ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\n LOSS OF USE, DATA, OR PROFITS; OR BUSINESSINTERRUPTION) HOWEVER CAUSED AND ON\n ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,OR TORT\n (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS\n SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+    }
+  ]
+}

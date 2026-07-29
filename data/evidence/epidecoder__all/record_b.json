@@ -1,0 +1,483 @@
+{
+  "case_id": "epidecoder__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-epidecoder/lib/1.10.0,bioconductor/epidecoder/lib/1.15.0,bioconductor/epidecoder/lib/1.19.0,github/epidecodeR/None/None",
+    "data": {
+      "name": "bioconductor-epidecoder",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.19.0",
+        "1.15.0",
+        "1.10.0"
+      ],
+      "label": [
+        "epidecodeR",
+        "bioconductor-epidecoder"
+      ],
+      "links": [],
+      "webpage": [
+        "https://epidecoder.shinyapps.io/shinyapp/",
+        "https://github.com/kandarpRJ/epidecodeR",
+        "https://epidecoder.shinyapps.io/shinyapp",
+        "https://bioconductor.org/packages/3.18/bioc/html/epidecodeR.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/epidecodeR_1.10.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/epidecodeR/epidecodeR_1.10.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-epidecoder/bioconductor-epidecoder_1.10.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/epidecodeR_1.10.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/epidecodeR",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/kandarpRJ/epidecodeR",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/epidecodeR_1.10.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/epidecodeR/epidecodeR_1.10.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-epidecoder/bioconductor-epidecoder_1.10.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/epidecodeR_1.10.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "EpidecodeR is a package capable of analysing impact of degree of DNA/RNA epigenetic chemical modifications on dysregulation of genes or proteins. This package integrates chemical modification data generated from a host of epigenomic or epitranscriptomic techniques such as ChIP-seq, ATAC-seq, m6A-seq, etc. and dysregulated gene lists in the form of differential gene expression, ribosome occupancy or differential protein translation and identify impact of dysregulation of genes caused due to varying degrees of chemical modifications associated with the genes. epidecodeR generates cumulative distribution function (CDF) plots showing shifts in trend of overall log2FC between genes divided into groups based on the degree of modification associated with the genes. The tool also tests for significance of difference in log2FC between groups of genes.",
+        "Online version of tool is live."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "r-rstatix",
+        "bioconductor-rtracklayer >=1.62.0,<1.63.0",
+        "r-dplyr",
+        "methods",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "rtracklayer",
+        "rstatix",
+        "utils",
+        "r-envstats",
+        "EnvStats",
+        "r-ggpubr",
+        "ggplot2",
+        "R (>= 3.1.0)",
+        "stats",
+        "GenomicRanges",
+        "IRanges",
+        "dplyr",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "ggpubr",
+        "r-base"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-epidecoder/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-epidecoder/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/kandarpRJ/epidecodeR/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Kandarp Joshi",
+          "email": "kandarpbioinfo@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Dan Ohtan Wang",
+          "email": "ohtan@riken.jp",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "kandarp",
+          "email": "kandarpbioinfo@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "epitranscriptomics",
+          "uri": "https://github.com/topics/epitranscriptomics"
+        },
+        {
+          "vocabulary": "",
+          "term": "epigenetics",
+          "uri": "https://github.com/topics/epigenetics"
+        },
+        {
+          "vocabulary": "",
+          "term": "differential-expression",
+          "uri": "https://github.com/topics/differential-expression"
+        },
+        {
+          "vocabulary": "",
+          "term": "genomics",
+          "uri": "https://github.com/topics/genomics"
+        },
+        {
+          "vocabulary": "",
+          "term": "genomics-visualization",
+          "uri": "https://github.com/topics/genomics-visualization"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "epidecodeR",
+        "epidecoder"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://epidecoder.shinyapps.io/shinyapp/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:04:03.801133+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/kandarpRJ/epidecodeR",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:04:07.961984+00:00",
+      "repo_metadata": {
+        "id": 347852300,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzNDc4NTIzMDA=",
+        "name": "epidecodeR",
+        "full_name": "kandarpRJ/epidecodeR",
+        "private": false,
+        "owner": {
+          "login": "kandarpRJ",
+          "id": 18654381,
+          "node_id": "MDQ6VXNlcjE4NjU0Mzgx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/18654381?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/kandarpRJ",
+          "html_url": "https://github.com/kandarpRJ",
+          "followers_url": "https://api.github.com/users/kandarpRJ/followers",
+          "following_url": "https://api.github.com/users/kandarpRJ/following{/other_user}",
+          "gists_url": "https://api.github.com/users/kandarpRJ/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/kandarpRJ/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/kandarpRJ/subscriptions",
+          "organizations_url": "https://api.github.com/users/kandarpRJ/orgs",
+          "repos_url": "https://api.github.com/users/kandarpRJ/repos",
+          "events_url": "https://api.github.com/users/kandarpRJ/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/kandarpRJ/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/kandarpRJ/epidecodeR",
+        "description": "Online version of tool is live",
+        "fork": false,
+        "url": "https://api.github.com/repos/kandarpRJ/epidecodeR",
+        "forks_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/forks",
+        "keys_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/teams",
+        "hooks_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/hooks",
+        "issue_events_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/events",
+        "assignees_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/tags",
+        "blobs_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/languages",
+        "stargazers_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/stargazers",
+        "contributors_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/contributors",
+        "subscribers_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/subscribers",
+        "subscription_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/subscription",
+        "commits_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/merges",
+        "archive_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/downloads",
+        "issues_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/deployments",
+        "created_at": "2021-03-15T05:50:42Z",
+        "updated_at": "2024-03-23T01:51:35Z",
+        "pushed_at": "2021-06-03T02:45:53Z",
+        "git_url": "git://github.com/kandarpRJ/epidecodeR.git",
+        "ssh_url": "git@github.com:kandarpRJ/epidecodeR.git",
+        "clone_url": "https://github.com/kandarpRJ/epidecodeR.git",
+        "svn_url": "https://github.com/kandarpRJ/epidecodeR",
+        "homepage": "https://epidecoder.shinyapps.io/shinyapp/",
+        "size": 2419,
+        "stargazers_count": 5,
+        "watchers_count": 5,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "differential-expression",
+          "epigenetics",
+          "epitranscriptomics",
+          "genomics",
+          "genomics-visualization"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 5,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "# epidecodeR\n\nepidecodeR, an R package capable of integrating DNA/RNA epigenetic data generated from a host of epigenomic or epitranscriptomic techniques such as ChIP-seq, ATAC-seq, m6A-seq, etc. and dysregulated gene lists in the form of differential gene expression, ribosome occupancy or differential protein translation and identify impact of dysregulation of genes caused due to varying degrees of DNA/RNA chemical modifications associated with the genes. epidecodeR generates cumulative distribution function (CDF) plots showing shifts in trend of overall log2FC between genes divided into groups based on the degree of modification associated with the genes. The tool also tests for significance of difference in log2FC between groups of genes.\n\n## Installation procedure  \n#It is recommended to run following steps in RStudio after installing R and Rstudio\n\n### 1) Install R\n\nChoose the CRAN mirror nearest to you (https://cran.r-project.org/mirrors.html)\n\n### 2) Install RStudio # Recommended but not necessary \n\nInstall RStudio for your OS (https://rstudio.com/products/rstudio/)\n\n### 3) Install bioconductor and devtools packages required for installing epidecodeR and its dependencies \n#epidecodeR depends on following packages, which must be installed prior to installing epidecodeR. NOTE: except rtracklayer and GenomicRanges other packages will install automatically during installation of epidecodeR.\n\n#### Dependencies:<br/>\n  a. EnvStats<br/>\n  b. ggplot2<br/>\n  c. rtracklayer<br/>\n  d. GenomicRanges<br/>\n  e. rstatix<br/>\n  f. ggpubr<br/>\n\nif (!require(\"BiocManager\")) {<br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;install.packages(\"BiocManager\")<br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;library(BiocManager)<br/>\n}\n<br/>\n\n### 4) Install epidecodeR from github (https://github.com/kandarpRJ/epidecodeR)\n\nBiocManager::install(\"epidecodeR\")<br/>\nlibrary (epidecodeR)\n\n## Toy example\n\n`events<-system.file(\"extdata\", \"NOMO-1_ref_peaks.bed\", package=\"epidecodeR\")`\n\n`deg<-system.file(\"extdata\", \"FTOi.txt\", package=\"epidecodeR\")`\n\n`epiobj <- epidecodeR(events = events, deg = deg, pval=0.05, param = 3, ints=c(2,4))`\n\n`makeplot(epiobj, lim = c(-10,10), title = \"m6A mediated dysregulation after FTO inhibitor treatment\", xlab = \"log2FC\")`\n\n`plot_test(epiobj, title = \"m6A mediated dysregulation after FTO inhibitor treatment\", ylab = \"log2FC\")`\n"
+    },
+    {
+      "url": "https://epidecoder.shinyapps.io/shinyapp",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:04:16.252606+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/epidecodeR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:04:21.100271+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[epidecodeR](/packages/epidecodeR/)\n.\n## epidecodeR: a functional exploration tool for epigenetic and epitranscriptomic regulation\n**Bioconductor version:**\n3.18\nepidecodeR is a package capable of analysing impact of degree of DNA/RNA epigenetic chemical modifications on dysregulation of genes or proteins. This package integrates chemical modification data generated from a host of epigenomic or epitranscriptomic techniques such as ChIP-seq, ATAC-seq, m6A-seq, etc. and dysregulated gene lists in the form of differential gene expression, ribosome occupancy or differential protein translation and identify impact of dysregulation of genes caused due to varying degrees of chemical modifications associated with the genes. epidecodeR generates cumulative distribution function (CDF) plots showing shifts in trend of overall log2FC between genes divided into groups based on the degree of modification associated with the genes. The tool also tests for significance of difference in log2FC between groups of genes.\n**Author:**\nKandarp Joshi [aut, cre], Dan Ohtan Wang [aut]\n**Maintainer:**\nKandarp Joshi <kandarpbioinfo at gmail.com>\n**Citation (from within R, entercitation(\"epidecodeR\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"epidecodeR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"epidecodeR\")\nepidecodeR: a functional exploration tool for epigenetic and epitranscriptomic regulation\n[HTML](../vignettes/epidecodeR/inst/doc/epidecodeR.html)\n[R Script](../vignettes/epidecodeR/inst/doc/epidecodeR.R)\nReference Manual\n[PDF](../manuals/epidecodeR/man/epidecodeR.pdf)\n### Details\nbiocViews\n[ChipOnChip](../../BiocViews.html#___ChipOnChip)\n,\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[Epigenetics](../../BiocViews.html#___Epigenetics)\n,\n[Epitranscriptomics](../../BiocViews.html#___Epitranscriptomics)\n,\n[FunctionalGenomics](../../BiocViews.html#___FunctionalGenomics)\n,\n[FunctionalPrediction](../../BiocViews.html#___FunctionalPrediction)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[GeneRegulation](../../BiocViews.html#___GeneRegulation)\n,\n[HistoneModification](../../BiocViews.html#___HistoneModification)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[SystemsBiology](../../BiocViews.html#___SystemsBiology)\n,\n[Transcription](../../BiocViews.html#___Transcription)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\nVersion\n1.10.0\nIn Bioconductor since\nBioC 3.13 (R-4.1) (3 years)\nLicense\nGPL-3\nDepends\nR (>= 3.1.0)\nImports\nEnvStats, ggplot2,\n[rtracklayer](../../bioc/html/rtracklayer.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n, rstatix, ggpubr, methods, stats, utils, dplyr\nSystem Requirements\nURL\n[https://github.com/kandarpRJ/epidecodeR](https://github.com/kandarpRJ/epidecodeR)\n[https://epidecoder.shinyapps.io/shinyapp](https://epidecoder.shinyapps.io/shinyapp)\nBug Reports\n[https://github.com/kandarpRJ/epidecodeR/issues](https://github.com/kandarpRJ/epidecodeR/issues)\nSee More\nSuggests\nknitr, rmarkdown\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/epidecodeR/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/epidecodeR",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T22:04:23.468325+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-epidecoder/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:04:23.980384+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nepidecoder\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nepidecoder\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nepidecoder\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nepidecoder\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nepidecoder\n:\n<\ntag\n>\n(see\n[bioconductor-epidecoder/tags](https://quay.io/repository/biocontainers/bioconductor-epidecoder?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-epidecoder/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-epidecoder/README.html)"
+    },
+    {
+      "url": "https://github.com/kandarpRJ/epidecodeR/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:04:26.146456+00:00",
+      "repo_metadata": {
+        "id": 347852300,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzNDc4NTIzMDA=",
+        "name": "epidecodeR",
+        "full_name": "kandarpRJ/epidecodeR",
+        "private": false,
+        "owner": {
+          "login": "kandarpRJ",
+          "id": 18654381,
+          "node_id": "MDQ6VXNlcjE4NjU0Mzgx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/18654381?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/kandarpRJ",
+          "html_url": "https://github.com/kandarpRJ",
+          "followers_url": "https://api.github.com/users/kandarpRJ/followers",
+          "following_url": "https://api.github.com/users/kandarpRJ/following{/other_user}",
+          "gists_url": "https://api.github.com/users/kandarpRJ/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/kandarpRJ/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/kandarpRJ/subscriptions",
+          "organizations_url": "https://api.github.com/users/kandarpRJ/orgs",
+          "repos_url": "https://api.github.com/users/kandarpRJ/repos",
+          "events_url": "https://api.github.com/users/kandarpRJ/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/kandarpRJ/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/kandarpRJ/epidecodeR",
+        "description": "Online version of tool is live",
+        "fork": false,
+        "url": "https://api.github.com/repos/kandarpRJ/epidecodeR",
+        "forks_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/forks",
+        "keys_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/teams",
+        "hooks_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/hooks",
+        "issue_events_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/events",
+        "assignees_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/tags",
+        "blobs_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/languages",
+        "stargazers_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/stargazers",
+        "contributors_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/contributors",
+        "subscribers_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/subscribers",
+        "subscription_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/subscription",
+        "commits_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/merges",
+        "archive_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/downloads",
+        "issues_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/kandarpRJ/epidecodeR/deployments",
+        "created_at": "2021-03-15T05:50:42Z",
+        "updated_at": "2024-03-23T01:51:35Z",
+        "pushed_at": "2021-06-03T02:45:53Z",
+        "git_url": "git://github.com/kandarpRJ/epidecodeR.git",
+        "ssh_url": "git@github.com:kandarpRJ/epidecodeR.git",
+        "clone_url": "https://github.com/kandarpRJ/epidecodeR.git",
+        "svn_url": "https://github.com/kandarpRJ/epidecodeR",
+        "homepage": "https://epidecoder.shinyapps.io/shinyapp/",
+        "size": 2419,
+        "stargazers_count": 5,
+        "watchers_count": 5,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "differential-expression",
+          "epigenetics",
+          "epitranscriptomics",
+          "genomics",
+          "genomics-visualization"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 5,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "# epidecodeR\n\nepidecodeR, an R package capable of integrating DNA/RNA epigenetic data generated from a host of epigenomic or epitranscriptomic techniques such as ChIP-seq, ATAC-seq, m6A-seq, etc. and dysregulated gene lists in the form of differential gene expression, ribosome occupancy or differential protein translation and identify impact of dysregulation of genes caused due to varying degrees of DNA/RNA chemical modifications associated with the genes. epidecodeR generates cumulative distribution function (CDF) plots showing shifts in trend of overall log2FC between genes divided into groups based on the degree of modification associated with the genes. The tool also tests for significance of difference in log2FC between groups of genes.\n\n## Installation procedure  \n#It is recommended to run following steps in RStudio after installing R and Rstudio\n\n### 1) Install R\n\nChoose the CRAN mirror nearest to you (https://cran.r-project.org/mirrors.html)\n\n### 2) Install RStudio # Recommended but not necessary \n\nInstall RStudio for your OS (https://rstudio.com/products/rstudio/)\n\n### 3) Install bioconductor and devtools packages required for installing epidecodeR and its dependencies \n#epidecodeR depends on following packages, which must be installed prior to installing epidecodeR. NOTE: except rtracklayer and GenomicRanges other packages will install automatically during installation of epidecodeR.\n\n#### Dependencies:<br/>\n  a. EnvStats<br/>\n  b. ggplot2<br/>\n  c. rtracklayer<br/>\n  d. GenomicRanges<br/>\n  e. rstatix<br/>\n  f. ggpubr<br/>\n\nif (!require(\"BiocManager\")) {<br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;install.packages(\"BiocManager\")<br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;library(BiocManager)<br/>\n}\n<br/>\n\n### 4) Install epidecodeR from github (https://github.com/kandarpRJ/epidecodeR)\n\nBiocManager::install(\"epidecodeR\")<br/>\nlibrary (epidecodeR)\n\n## Toy example\n\n`events<-system.file(\"extdata\", \"NOMO-1_ref_peaks.bed\", package=\"epidecodeR\")`\n\n`deg<-system.file(\"extdata\", \"FTOi.txt\", package=\"epidecodeR\")`\n\n`epiobj <- epidecodeR(events = events, deg = deg, pval=0.05, param = 3, ints=c(2,4))`\n\n`makeplot(epiobj, lim = c(-10,10), title = \"m6A mediated dysregulation after FTO inhibitor treatment\", xlab = \"log2FC\")`\n\n`plot_test(epiobj, title = \"m6A mediated dysregulation after FTO inhibitor treatment\", ylab = \"log2FC\")`\n"
+    }
+  ]
+}

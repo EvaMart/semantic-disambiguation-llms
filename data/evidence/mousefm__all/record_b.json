@@ -1,0 +1,519 @@
+{
+  "case_id": "mousefm__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-mousefm/lib/1.12.0,bioconductor/mousefm/lib/1.17.0,bioconductor/mousefm/lib/1.21.0,github/MouseFM/None/None",
+    "data": {
+      "name": "bioconductor-mousefm",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.21.0",
+        "1.17.0",
+        "1.12.0"
+      ],
+      "label": [
+        "MouseFM",
+        "bioconductor-mousefm"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/MouseFM",
+        "https://bioconductor.org/packages/3.18/bioc/html/MouseFM.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/MouseFM_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/MouseFM/MouseFM_1.12.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/MouseFM_1.12.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-mousefm/bioconductor-mousefm_1.12.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/MouseFM",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/matmu/MouseFM",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/MouseFM_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/MouseFM/MouseFM_1.12.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/MouseFM_1.12.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-mousefm/bioconductor-mousefm_1.12.0_src_all.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This package provides methods for genetic finemapping in inbred mice by taking advantage of their very high homozygosity rate (>95%).",
+        "In-silico methods for finemapping of genetic regions in inbred mice."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "r-data.table",
+        "rlist",
+        "jsonlite",
+        "r-dplyr",
+        "r-rlist",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "biomaRt",
+        "methods",
+        "r-httr",
+        "gtools",
+        "bioconductor-genomeinfodb >=1.38.0,<1.39.0",
+        "curl",
+        "data.table",
+        "r-scales",
+        "GenomeInfoDb",
+        "reshape2",
+        "r-reshape2",
+        "r-jsonlite",
+        "bioconductor-biomart >=2.58.0,<2.59.0",
+        "ggplot2",
+        "httr",
+        "stats",
+        "r-tidyr",
+        "GenomicRanges",
+        "tidyr",
+        "IRanges",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "dplyr",
+        "scales",
+        "r-gtools",
+        "Seqinfo",
+        "r-base",
+        "R (>= 4.0.0)",
+        "r-curl"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-mousefm/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-mousefm/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/matmu/MouseFM/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Matthias Munz",
+          "email": "matthias.munz@gmx.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0002-4728-3357"
+        },
+        {
+          "type": "Person",
+          "name": "Inken Wohlers",
+          "email": "inken.wohlers@uni-luebeck.de.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0003-4004-0464"
+        },
+        {
+          "type": "Person",
+          "name": "Hauke Busch",
+          "email": "hauke.busch@uni-luebeck.de.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0003-4763-4521"
+        },
+        {
+          "type": "Person",
+          "name": "J Wokaty",
+          "email": "jwokaty@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Lori Shepherd",
+          "email": "lori.shepherd@roswellpark.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "mouse",
+          "uri": "https://github.com/topics/mouse"
+        },
+        {
+          "vocabulary": "",
+          "term": "qtl",
+          "uri": "https://github.com/topics/qtl"
+        },
+        {
+          "vocabulary": "",
+          "term": "qtl-mapping",
+          "uri": "https://github.com/topics/qtl-mapping"
+        },
+        {
+          "vocabulary": "",
+          "term": "finemap",
+          "uri": "https://github.com/topics/finemap"
+        },
+        {
+          "vocabulary": "",
+          "term": "gene-candidates",
+          "uri": "https://github.com/topics/gene-candidates"
+        },
+        {
+          "vocabulary": "",
+          "term": "inbred-strains",
+          "uri": "https://github.com/topics/inbred-strains"
+        },
+        {
+          "vocabulary": "",
+          "term": "inbred-mice",
+          "uri": "https://github.com/topics/inbred-mice"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "MouseFM",
+        "mousefm"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/MouseFM",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:56:28.729217+00:00",
+      "content": "# MouseFM\nThis is the\n**released**\nversion of MouseFM; for the devel version, see\n[MouseFM](/packages/devel/bioc/html/MouseFM.html)\n.\n## In-silico methods for genetic finemapping in inbred mice\n**Bioconductor version:**\nRelease (3.23)\nThis package provides methods for genetic finemapping in inbred mice by taking advantage of their very high homozygosity rate (>95%).\n**Author:**\nMatthias Munz [aut, cre]\n[ORCID: 0000-0002-4728-3357](https://orcid.org/0000-0002-4728-3357)\n, Inken Wohlers [aut]\n[ORCID: 0000-0003-4004-0464](https://orcid.org/0000-0003-4004-0464)\n, Hauke Busch [aut]\n[ORCID: 0000-0003-4763-4521](https://orcid.org/0000-0003-4763-4521)\n**Maintainer:**\nMatthias Munz <matthias.munz at gmx.de>\n**Citation (from within R, entercitation(\"MouseFM\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"MouseFM\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"MouseFM\")\n### Details\nbiocViews\n[BiomedicalInformatics](../../BiocViews.html#___BiomedicalInformatics)\n,\n[FunctionalGenomics](../../BiocViews.html#___FunctionalGenomics)\n,\n[GenePrediction](../../BiocViews.html#___GenePrediction)\n,\n[GeneTarget](../../BiocViews.html#___GeneTarget)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[GenomicVariation](../../BiocViews.html#___GenomicVariation)\n,\n[MathematicalBiology](../../BiocViews.html#___MathematicalBiology)\n,\n[MultipleComparison](../../BiocViews.html#___MultipleComparison)\n,\n[PatternLogic](../../BiocViews.html#___PatternLogic)\n,\n[SNP](../../BiocViews.html#___SNP)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[SystemsBiology](../../BiocViews.html#___SystemsBiology)\n,\n[VariantAnnotation](../../BiocViews.html#___VariantAnnotation)\nVersion\n1.22.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (5.5 years)\nLicense\nGPL-3\nDepends\nR (>= 4.0.0)\nImports\n[httr](http://cran.rstudio.com/web/packages/httr/index.html)\n,\n[curl](http://cran.rstudio.com/web/packages/curl/index.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[reshape2](http://cran.rstudio.com/web/packages/reshape2/index.html)\n,\n[scales](http://cran.rstudio.com/web/packages/scales/index.html)\n,\n[gtools](http://cran.rstudio.com/web/packages/gtools/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n,\n[data.table](http://cran.rstudio.com/web/packages/data.table/index.html)\n,\n[jsonlite](http://cran.rstudio.com/web/packages/jsonlite/index.html)\n,\n[rlist](http://cran.rstudio.com/web/packages/rlist/index.html)\n,\n[Seqinfo](../../bioc/html/Seqinfo.html)\n, methods,\n[biomaRt](../../bioc/html/biomaRt.html)\n, stats,\n[IRanges](../../bioc/html/IRanges.html)\nSystem Requirements\nURL\n<>\nBug Reports\n[https://github.com/matmu/MouseFM/issues](https://github.com/matmu/MouseFM/issues)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/MouseFM.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:56:31.277942+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[MouseFM](/packages/MouseFM/)\n.\n## In-silico methods for genetic finemapping in inbred mice\n**Bioconductor version:**\n3.18\nThis package provides methods for genetic finemapping in inbred mice by taking advantage of their very high homozygosity rate (>95%).\n**Author:**\nMatthias Munz [aut, cre]\n<https://orcid.org/0000-0002-4728-3357>\n, Inken Wohlers [aut]\n<https://orcid.org/0000-0003-4004-0464>\n, Hauke Busch [aut]\n<https://orcid.org/0000-0003-4763-4521>\n**Maintainer:**\nMatthias Munz <matthias.munz at gmx.de>\n**Citation (from within R, entercitation(\"MouseFM\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"MouseFM\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"MouseFM\")\n### Details\nbiocViews\n[BiomedicalInformatics](../../BiocViews.html#___BiomedicalInformatics)\n,\n[FunctionalGenomics](../../BiocViews.html#___FunctionalGenomics)\n,\n[GenePrediction](../../BiocViews.html#___GenePrediction)\n,\n[GeneTarget](../../BiocViews.html#___GeneTarget)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[GenomicVariation](../../BiocViews.html#___GenomicVariation)\n,\n[MathematicalBiology](../../BiocViews.html#___MathematicalBiology)\n,\n[MultipleComparison](../../BiocViews.html#___MultipleComparison)\n,\n[PatternLogic](../../BiocViews.html#___PatternLogic)\n,\n[SNP](../../BiocViews.html#___SNP)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[SystemsBiology](../../BiocViews.html#___SystemsBiology)\n,\n[VariantAnnotation](../../BiocViews.html#___VariantAnnotation)\nVersion\n1.12.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (3.5 years)\nLicense\nGPL-3\nDepends\nR (>= 4.0.0)\nImports\nhttr, curl,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n, dplyr, ggplot2, reshape2, scales, gtools, tidyr, data.table, jsonlite, rlist,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n, methods,\n[biomaRt](../../bioc/html/biomaRt.html)\n, stats,\n[IRanges](../../bioc/html/IRanges.html)\nSystem Requirements\nURL\n<>\nBug Reports\n[https://github.com/matmu/MouseFM/issues](https://github.com/matmu/MouseFM/issues)\nSee More\nSuggests\n[BiocStyle](../../bioc/html/BiocStyle.html)\n, testthat, knitr, rmarkdown\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/MouseFM/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/MouseFM",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T20:56:33.544220+00:00"
+    },
+    {
+      "url": "https://github.com/matmu/MouseFM",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:56:34.725744+00:00",
+      "repo_metadata": {
+        "id": 263058329,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNjMwNTgzMjk=",
+        "name": "MouseFM",
+        "full_name": "matmu/MouseFM",
+        "private": false,
+        "owner": {
+          "login": "matmu",
+          "id": 94687,
+          "node_id": "MDQ6VXNlcjk0Njg3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/94687?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/matmu",
+          "html_url": "https://github.com/matmu",
+          "followers_url": "https://api.github.com/users/matmu/followers",
+          "following_url": "https://api.github.com/users/matmu/following{/other_user}",
+          "gists_url": "https://api.github.com/users/matmu/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/matmu/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/matmu/subscriptions",
+          "organizations_url": "https://api.github.com/users/matmu/orgs",
+          "repos_url": "https://api.github.com/users/matmu/repos",
+          "events_url": "https://api.github.com/users/matmu/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/matmu/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/matmu/MouseFM",
+        "description": "In-silico methods for finemapping of genetic regions in inbred mice",
+        "fork": false,
+        "url": "https://api.github.com/repos/matmu/MouseFM",
+        "forks_url": "https://api.github.com/repos/matmu/MouseFM/forks",
+        "keys_url": "https://api.github.com/repos/matmu/MouseFM/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/matmu/MouseFM/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/matmu/MouseFM/teams",
+        "hooks_url": "https://api.github.com/repos/matmu/MouseFM/hooks",
+        "issue_events_url": "https://api.github.com/repos/matmu/MouseFM/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/matmu/MouseFM/events",
+        "assignees_url": "https://api.github.com/repos/matmu/MouseFM/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/matmu/MouseFM/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/matmu/MouseFM/tags",
+        "blobs_url": "https://api.github.com/repos/matmu/MouseFM/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/matmu/MouseFM/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/matmu/MouseFM/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/matmu/MouseFM/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/matmu/MouseFM/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/matmu/MouseFM/languages",
+        "stargazers_url": "https://api.github.com/repos/matmu/MouseFM/stargazers",
+        "contributors_url": "https://api.github.com/repos/matmu/MouseFM/contributors",
+        "subscribers_url": "https://api.github.com/repos/matmu/MouseFM/subscribers",
+        "subscription_url": "https://api.github.com/repos/matmu/MouseFM/subscription",
+        "commits_url": "https://api.github.com/repos/matmu/MouseFM/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/matmu/MouseFM/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/matmu/MouseFM/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/matmu/MouseFM/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/matmu/MouseFM/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/matmu/MouseFM/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/matmu/MouseFM/merges",
+        "archive_url": "https://api.github.com/repos/matmu/MouseFM/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/matmu/MouseFM/downloads",
+        "issues_url": "https://api.github.com/repos/matmu/MouseFM/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/matmu/MouseFM/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/matmu/MouseFM/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/matmu/MouseFM/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/matmu/MouseFM/labels{/name}",
+        "releases_url": "https://api.github.com/repos/matmu/MouseFM/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/matmu/MouseFM/deployments",
+        "created_at": "2020-05-11T13:58:56Z",
+        "updated_at": "2026-03-22T16:17:01Z",
+        "pushed_at": "2026-03-22T16:19:45Z",
+        "git_url": "git://github.com/matmu/MouseFM.git",
+        "ssh_url": "git@github.com:matmu/MouseFM.git",
+        "clone_url": "https://github.com/matmu/MouseFM.git",
+        "svn_url": "https://github.com/matmu/MouseFM",
+        "homepage": "",
+        "size": 149,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "finemap",
+          "gene-candidates",
+          "inbred-mice",
+          "inbred-strains",
+          "mouse",
+          "qtl",
+          "qtl-mapping"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "# MouseFM: In-silico methods for finemapping of genetic regions in inbred mice\n[![Twitter](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://twitter.com/intent/tweet?hashtags=asd&url=https://www.biorxiv.org/content/...)\n\n&nbsp;+ [Introduction](#Introduction)\\\n&nbsp;+ [Available inbred strains](#Available-inbred-strains)\\\n&nbsp;+ [Installation](#Installation)\\\n&nbsp;+ [Help pages](#Help-pages)\\\n&nbsp;+ [Authors](#Authors)\\\n&nbsp;+ [License](#License)\n\n\n## Introduction\nThis **R** package provides methods for **genetic finemapping** in **inbred mice** by taking advantage of their **very high homozygosity rate** (>95%). \n\nFor one ore more chromosomal regions (**GRCm38**), method `finemap` extracts homozygous single nucleotide variants (SNVs) for which the allele differs between two sets of strains (e.g. case vs controls) and outputs respective causal SNV/gene candidates.\n\nMethod `prio` allows to select strain combinations which best refine a specified genetic region. E.g. if a crossing experiment with two inbred mouse strains 'strain1' and 'strain2' resulted in a QTL, the outputted strain combinations can be used to refine the respective region in further crossing experiments for selecting causal SNP/gene candidates.\n\nMethod `fetch` allows to fetch genotypes for a specific region of interest.\n\n\n## Available inbred strains\n| No | Strain             | No | Strain    | No | Strain      |\n|----|--------------------|----|-----------|----|-------------|\n| 1  | 129P2/OlaHsd       | 14 | C57BR/cdJ | 27 | NOD/ShiLtJ  |\n| 2  | 129S1/SvImJ        | 15 | C57L/J    | 28 | NZB/B1NJ    |\n| 3  | 129S5/SvEvBrd      | 16 | C58/J     | 29 | NZO/HlLtJ   |\n| 4  | A/J                | 17 | CAST/EiJ  | 30 | NZW/LacJ    |\n| 5  | AKR/J              | 18 | CBA/J     | 31 | PWK/PhJ     |\n| 6  | BALB/cJ            | 19 | DBA/1J    | 32 | RF/J        |\n| 7  | BTBR T + Itpr3tf/J | 20 | DBA/2J    | 33 | SEA/GnJ     |\n| 8  | BUB/BnJ            | 21 | FVB/NJ    | 34 | SPRET/EiJ   |\n| 9  | C3H/HeH            | 22 | I/LnJ     | 35 | ST/bJ       |\n| 10 | C3H/HeJ            | 23 | KK/HiJ    | 36 | WSB/EiJ     |\n| 11 | C57BL/10J          | 24 | LEWES/EiJ | 37 | ZALENDE/EiJ |\n| 12 | C57BL/6            | 25 | LP/J      |    |             |\n| 13 | C57BL/6NJ          | 26 | MOLF/EiJ  |    |             |\n\nVariation data was taken from the **Mouse Genomes Project** (https://www.sanger.ac.uk/data/mouse-genomes-project/).\n\n\n## Installation\n```R\ndevtools::install_github('matmu/MouseFM', build_vignettes = TRUE)\n```\n\nLoading package\n```{r}\nlibrary(MouseFM)\n```\n\n**Please note**: A valid internet connection (HTTP port: 80) is required in order to install and use the package.\n\n\n## Help pages\nMultiple vignettes exist that guide you through general functionality of **MouseFM**.\n```R\nbrowseVignettes(\"MouseFM\")\n```\n\nTo see the help pages for each specific funtion:\n```R\nhelp(package=\"MouseFM\")\n```\n\n\n## Authors\nMatthias Munz [![](https://img.shields.io/twitter/follow/_MatthiasMunz?label=Follow&style=social)](https://img.shields.io/twitter/follow/_MatthiasMunz?label=Follow&style=social)\\\nUniversity of Lübeck, Germany\n\n\n## License\nGNU General Public License v3.0\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-mousefm/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:56:35.950051+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nmousefm\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nmousefm\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nmousefm\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nmousefm\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nmousefm\n:\n<\ntag\n>\n(see\n[bioconductor-mousefm/tags](https://quay.io/repository/biocontainers/bioconductor-mousefm?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-mousefm/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-mousefm/README.html)"
+    },
+    {
+      "url": "https://github.com/matmu/MouseFM/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:56:38.218920+00:00",
+      "repo_metadata": {
+        "id": 263058329,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNjMwNTgzMjk=",
+        "name": "MouseFM",
+        "full_name": "matmu/MouseFM",
+        "private": false,
+        "owner": {
+          "login": "matmu",
+          "id": 94687,
+          "node_id": "MDQ6VXNlcjk0Njg3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/94687?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/matmu",
+          "html_url": "https://github.com/matmu",
+          "followers_url": "https://api.github.com/users/matmu/followers",
+          "following_url": "https://api.github.com/users/matmu/following{/other_user}",
+          "gists_url": "https://api.github.com/users/matmu/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/matmu/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/matmu/subscriptions",
+          "organizations_url": "https://api.github.com/users/matmu/orgs",
+          "repos_url": "https://api.github.com/users/matmu/repos",
+          "events_url": "https://api.github.com/users/matmu/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/matmu/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/matmu/MouseFM",
+        "description": "In-silico methods for finemapping of genetic regions in inbred mice",
+        "fork": false,
+        "url": "https://api.github.com/repos/matmu/MouseFM",
+        "forks_url": "https://api.github.com/repos/matmu/MouseFM/forks",
+        "keys_url": "https://api.github.com/repos/matmu/MouseFM/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/matmu/MouseFM/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/matmu/MouseFM/teams",
+        "hooks_url": "https://api.github.com/repos/matmu/MouseFM/hooks",
+        "issue_events_url": "https://api.github.com/repos/matmu/MouseFM/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/matmu/MouseFM/events",
+        "assignees_url": "https://api.github.com/repos/matmu/MouseFM/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/matmu/MouseFM/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/matmu/MouseFM/tags",
+        "blobs_url": "https://api.github.com/repos/matmu/MouseFM/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/matmu/MouseFM/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/matmu/MouseFM/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/matmu/MouseFM/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/matmu/MouseFM/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/matmu/MouseFM/languages",
+        "stargazers_url": "https://api.github.com/repos/matmu/MouseFM/stargazers",
+        "contributors_url": "https://api.github.com/repos/matmu/MouseFM/contributors",
+        "subscribers_url": "https://api.github.com/repos/matmu/MouseFM/subscribers",
+        "subscription_url": "https://api.github.com/repos/matmu/MouseFM/subscription",
+        "commits_url": "https://api.github.com/repos/matmu/MouseFM/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/matmu/MouseFM/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/matmu/MouseFM/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/matmu/MouseFM/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/matmu/MouseFM/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/matmu/MouseFM/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/matmu/MouseFM/merges",
+        "archive_url": "https://api.github.com/repos/matmu/MouseFM/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/matmu/MouseFM/downloads",
+        "issues_url": "https://api.github.com/repos/matmu/MouseFM/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/matmu/MouseFM/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/matmu/MouseFM/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/matmu/MouseFM/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/matmu/MouseFM/labels{/name}",
+        "releases_url": "https://api.github.com/repos/matmu/MouseFM/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/matmu/MouseFM/deployments",
+        "created_at": "2020-05-11T13:58:56Z",
+        "updated_at": "2026-03-22T16:17:01Z",
+        "pushed_at": "2026-03-22T16:19:45Z",
+        "git_url": "git://github.com/matmu/MouseFM.git",
+        "ssh_url": "git@github.com:matmu/MouseFM.git",
+        "clone_url": "https://github.com/matmu/MouseFM.git",
+        "svn_url": "https://github.com/matmu/MouseFM",
+        "homepage": "",
+        "size": 149,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "finemap",
+          "gene-candidates",
+          "inbred-mice",
+          "inbred-strains",
+          "mouse",
+          "qtl",
+          "qtl-mapping"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "# MouseFM: In-silico methods for finemapping of genetic regions in inbred mice\n[![Twitter](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://twitter.com/intent/tweet?hashtags=asd&url=https://www.biorxiv.org/content/...)\n\n&nbsp;+ [Introduction](#Introduction)\\\n&nbsp;+ [Available inbred strains](#Available-inbred-strains)\\\n&nbsp;+ [Installation](#Installation)\\\n&nbsp;+ [Help pages](#Help-pages)\\\n&nbsp;+ [Authors](#Authors)\\\n&nbsp;+ [License](#License)\n\n\n## Introduction\nThis **R** package provides methods for **genetic finemapping** in **inbred mice** by taking advantage of their **very high homozygosity rate** (>95%). \n\nFor one ore more chromosomal regions (**GRCm38**), method `finemap` extracts homozygous single nucleotide variants (SNVs) for which the allele differs between two sets of strains (e.g. case vs controls) and outputs respective causal SNV/gene candidates.\n\nMethod `prio` allows to select strain combinations which best refine a specified genetic region. E.g. if a crossing experiment with two inbred mouse strains 'strain1' and 'strain2' resulted in a QTL, the outputted strain combinations can be used to refine the respective region in further crossing experiments for selecting causal SNP/gene candidates.\n\nMethod `fetch` allows to fetch genotypes for a specific region of interest.\n\n\n## Available inbred strains\n| No | Strain             | No | Strain    | No | Strain      |\n|----|--------------------|----|-----------|----|-------------|\n| 1  | 129P2/OlaHsd       | 14 | C57BR/cdJ | 27 | NOD/ShiLtJ  |\n| 2  | 129S1/SvImJ        | 15 | C57L/J    | 28 | NZB/B1NJ    |\n| 3  | 129S5/SvEvBrd      | 16 | C58/J     | 29 | NZO/HlLtJ   |\n| 4  | A/J                | 17 | CAST/EiJ  | 30 | NZW/LacJ    |\n| 5  | AKR/J              | 18 | CBA/J     | 31 | PWK/PhJ     |\n| 6  | BALB/cJ            | 19 | DBA/1J    | 32 | RF/J        |\n| 7  | BTBR T + Itpr3tf/J | 20 | DBA/2J    | 33 | SEA/GnJ     |\n| 8  | BUB/BnJ            | 21 | FVB/NJ    | 34 | SPRET/EiJ   |\n| 9  | C3H/HeH            | 22 | I/LnJ     | 35 | ST/bJ       |\n| 10 | C3H/HeJ            | 23 | KK/HiJ    | 36 | WSB/EiJ     |\n| 11 | C57BL/10J          | 24 | LEWES/EiJ | 37 | ZALENDE/EiJ |\n| 12 | C57BL/6            | 25 | LP/J      |    |             |\n| 13 | C57BL/6NJ          | 26 | MOLF/EiJ  |    |             |\n\nVariation data was taken from the **Mouse Genomes Project** (https://www.sanger.ac.uk/data/mouse-genomes-project/).\n\n\n## Installation\n```R\ndevtools::install_github('matmu/MouseFM', build_vignettes = TRUE)\n```\n\nLoading package\n```{r}\nlibrary(MouseFM)\n```\n\n**Please note**: A valid internet connection (HTTP port: 80) is required in order to install and use the package.\n\n\n## Help pages\nMultiple vignettes exist that guide you through general functionality of **MouseFM**.\n```R\nbrowseVignettes(\"MouseFM\")\n```\n\nTo see the help pages for each specific funtion:\n```R\nhelp(package=\"MouseFM\")\n```\n\n\n## Authors\nMatthias Munz [![](https://img.shields.io/twitter/follow/_MatthiasMunz?label=Follow&style=social)](https://img.shields.io/twitter/follow/_MatthiasMunz?label=Follow&style=social)\\\nUniversity of Lübeck, Germany\n\n\n## License\nGNU General Public License v3.0\n"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "case_id": "cnv__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/cnv/undefined/None",
+    "created_at": "2026-02-23T16:09:25.581604",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:46:20.790852",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/cnv/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "cnv",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PennCNV"
+      ],
+      "links": [],
+      "webpage": [
+        "https://penncnv.openbioinformatics.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PennCNV is a software tool for Copy Number Variation (CNV) detection from SNP genotyping arrays, handling Illumina and Affymetrix data and others with appropriate preparation. The tool is implemented in Snakemake and automates CNV detection and analysis, including quality control and frequency assessment."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Microarray experiment",
+          "uri": "http://edamontology.org/topic_3518"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Copy number variation",
+          "uri": "http://edamontology.org/topic_3958"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SNP detection",
+          "uri": "http://edamontology.org/operation_0484"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Copy number variation detection",
+          "uri": "http://edamontology.org/operation_3961"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6da54393fdfaf890bff8"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/cnv/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://penncnv.openbioinformatics.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:46:12.478578+00:00",
+      "content": "# PennCNV\nPennCNV is a free software tool for Copy Number Variation (CNV) detection from SNP genotyping arrays. Currently it can handle signal intensity data from Illumina and Affymetrix arrays. With appropriate preparation of file format, it can also handle other types of SNP arrays and oligonucleotide arrays.\nPennCNV implements a hidden Markov model (HMM) that integrates multiple sources of information to infer CNV calls for individual genotyped samples. It differs form segmentation-based algorithm in that it considered SNP allelic ratio distribution as well as other factors, in addition to signal intensity alone. In addition, PennCNV can optionally utilize family information to generate family-based CNV calls by several different algorithms. Furthermore, PennCNV can generate CNV calls given a specific set of candidate CNV regions, through a validation-calling algorithm.\nThis website is built for the \"original\" Perl/C-based PennCNV developed for SNP arrays (see references below). Other tools of the PennCNV family include\n[PennCNV2](https://github.com/WGLab/PennCNV2/)\n(C++ based PennCNV for tumor/NGS data) and\n[PennCNV3](https://github.com/WGLab/HadoopCNV)\n(Java/Hadoop-based PennCNV for NGS data).\n## What's new:\n* 20240519: If you use a Mac with M1/M2/M3 chips to run PennCNV, make sure to use a Docker installation that is compatible with new arm64 architecture.\n* 20221004: Docker image has been updated to help Singularity users in using the Docker image, with executables located at/home/userdirectory. Usedocker pull genomicslab/penncnvto get this image.\n* 20220314: In recent version of Linux distributions, PennCNV cannot be compiled by GCC. To avoid the complication of installing a lower version of GCC by the user, I made a PennCNV Docker image with CentOS 7 (GCC 4) and all tutorial datasets and the PennCNV-Affy library files. Description of the image is available at https://hub.docker.com/r/genomicslab/penncnv. (You can usedocker run -it -v /path/to/directory:/mounted genomicslab/penncnv:1.0.5to run this image)\n* 20190109: A slightly updated PennCNV is provided in v1.0.5, to improve compatibility with recent version of GCC and Perl. If users still have problems in installation, please follow \"last resort\" guide and just install a new Perl 5.14.2 to run PennCNV.\n* 20170606: Zoltan Kutalik shared an article on how to improve PENNCNV CNV calls[here](https://www.ncbi.nlm.nih.gov/pubmed/27402902). They defined a new quality score (QS) estimating the probability of a CNV called by PennCNV to be confirmed by other software.\n* 20161024: Prof. George Kirov shared a recently published paper reporting the use of PennCNV on Affy Axiom arrays[here](https://pubmed.ncbi.nlm.nih.gov/27773354/). Detailed procedure for CNV calling is given in the supplementary materials.\n* 20160805: PennCNV has been dockerized by Roman Hillje at the University of Zurich, Switzerland. The docker image is at https://hub.docker.com/r/romanhaa/penncnv/ (this is a bit outdated, please use the docker image above).\n## Reference:\n* Wang K, Li M, Hadley D, Liu R, Glessner J, Grant S, Hakonarson H, Bucan M.[PennCNV: an integrated hidden Markov model designed for high-resolution copy number variation detection in whole-genome SNP genotyping data](http://genome.cshlp.org/cgi/content/short/17/11/1665)_**Genome Research**_17:1665-1674, 2007\n* Diskin SJ, Li M, Hou C, Yang S, Glessner J, Hakonarson H, Bucan M, Maris JM, Wang K.[Adjustment of genomic waves in signal intensities from whole-genome SNP genotyping platforms](http://nar.oxfordjournals.org/cgi/content/short/36/19/e126)**Nucleic Acids Research**36:e126, 2008\n* Wang K, Chen Z, Tadesse MG, Glessner J, Grant SFA, Hakonarson H, Bucan M, Li M.[Modeling genetic inheritance of copy number variations](http://nar.oxfordjournals.org/cgi/content/short/36/21/e138)_**Nucleic Acids Research**_36:e138, 2008\nClick the menu to the left to navigate through the PennCNV website.\nFrom here you can search these documents. Enter your search terms below.\nKeys\nAction\n?\nOpen this help\nn\nNext page\np\nPrevious page\ns\nSearch"
+    }
+  ]
+}

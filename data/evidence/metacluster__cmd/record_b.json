@@ -1,0 +1,110 @@
+{
+  "case_id": "metacluster__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/metacluster/cmd/5.1",
+    "created_at": "2025-04-02T11:53:32.461026",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:51:58.541398",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/metacluster/cmd/5.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "metacluster",
+      "type": "cmd",
+      "version": [
+        "5.1"
+      ],
+      "label": [
+        "metacluster"
+      ],
+      "links": [],
+      "webpage": [
+        "http://i.cs.hku.hk/~alse/MetaCluster/"
+      ],
+      "download": [
+        "http://i.cs.hku.hk/~alse/MetaCluster/files/MetaCluster5.tar.bz2"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://i.cs.hku.hk/~alse/MetaCluster/files/MetaCluster5.tar.bz2"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "MetaCluster5.1 is an unsupervised binning method that can (1) samples with\nlow-abundance species, or (2) samples (even with high-abundance) with many\nextremely-low-abundance species. The input file should be in fasta format.\nEvery odd-number read and its next read are supposed to be pair-end reads."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/metacluster/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/metacluster/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPLv2",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a11bd3b8acd1a2f9b4c9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/metacluster/cmd/5.1"
+  },
+  "evidence": [
+    {
+      "url": "http://i.cs.hku.hk/~alse/MetaCluster/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:18:26.487842+00:00",
+      "content": "**MetaAnnotator**\nMetaAnnotator is a novel software for binning and annotating short paired-end reads.\n(1) Use a novel annotating method;\n(2) Incorporate different reference databases;\n(2) Annotate more accurately, comparing to existing tools e.g MEGAN5, TANGO and MetaCluster-TA;\n(4) Cost much less time.\n**MetaCluster-TA**\nMetaCluster-TA is a new software for binning and annotating short paired-end reads.\n(1) improved clustering/binning performance, comparing to MetaCluster5.0;\n(2) more annotated reads and more accurate annotation, comparing to MEGAN4;\n*Usage information can be found in README file in the package(see in download tab).\n**MetaCluster 5.0**\nMetaCluster5.0 is an unsupervised binning method that can\n(1) samples with low-abundance species, or\n(2) samples (even with high-abundance) with many extremely-low-abundance species.\n**Release Package Information**\nThe version 5.0.1 release \n\tpackage contains the C++ source code of \"MetaCluster 5.0 version\". Download from\n[here](download.html)\n.\n**Runtime Environment**\nThis software is suitable for all unix-like 64-bit system with gcc installed.\n\tIt is not necessary but highly recommanded to install openmp for muilt-cpu machine.\n**Compile \n\tCode**\n1.Extract the package.\n2.Use the command :\n$ ./configure\n$ make\n3.After compiling, the tools 'MetaCluster5_1' & 'MetaCluster5_2' are in the directory: ./bin\n**Command Format**\nPlease refer to the README file in the package.\n**MetaCluster 4.0.6 version**\nMetaCluster4.0 is an unsupervised binning method that can\n(1) deal with short reads(75bp),\n(2) deal with species of similar abundance ratios as well as extreme ratios,\n(3) determine the number of species automatically, and\n(4) have acceptable performance even when the species number is much larger than 10.\n**Release Package Information**\nThe version 4.0.6 release \n\tpackage contains the C++ source code of \"MetaCluster 4.0.6\". Download from\n[here](download.html)\n.\n**Runtime Environment**\nThis software is suitable for all unix-like 64-bit system with gcc installed.\n\tIt is not necessary but highly recommanded to install openmp for muilt-cpu machine.\n**Compile \n\tCode**\n1.Extract the package.\n2.Use the command :\n$ ./configure\n$ make\n3.After compiling, the tool 'MetaCluster4' is in the directory: ./bin\n**Command Format**\nThe typical command format of MetaCluster 4 is:\nMetaCluster4 input-file [options]\nFor the details of [options], please refer to the README file in the package.\n**Input & Output**\nThe input of MetaCluster 4 should be in fasta format.\n\t\tEvery odd-number read and its next read are supposed to be pair-end reads.\nThe default format output file is FATSA file with binning-label, e.g.:\nCluster : 0\n>read2_35/1\n>read2_35/2\n>read2_96/1\n>read2_96/2\nCluster : 1\n>read1_10/1\n>read1_10/2\n>read1_55/1\n>read1_55/2\n**MetaCluster 3.0**\nMetaCluster 3.0 is an unsupervised binning method for \n\tmetagenomic sequences.Existing binning methods based on sequence similarity \n\tand sequence composition markers rely heavily on the reference genomes of \n\tknown microorganisms and phylogenetic markers. While MetaCluster 3.0 is an \n\tintegrated binning method based on the unsupervised top-down separation and \n\tbottom-up merging strategy. It can bin metagenomic sequencing datasets with \n\tmixed complex species abundance ratios from the exactly equal situation to \n\tthe extremely unbalance situation with consistently higher accuracy when \n\tcompared with other recently reported methods.\n**Release Package Information**\nThe version 3.0 release \n\tpackage contains the C++ source code of \"MetaCluster 3.0\". Download from\n[here](download.html)\n.\n**Runtime Environment**\n64-bit processor and 1G or \n\tmore memory is highly recommended for better performance or solving large \n\tdataset. MetaCluster 3.0 is developed and tested under Ubuntu 10.04 64bit \n\tversion and Debian 6.0 64bit version and should be suitable for all Linux \n\tenvironments.\n**Compile \n\tCode**\n1.Decompress the package.\n2.Use the command :\n#make\nSo that \n\tfiles will be compiled.\n3.After compiling, the tools 'metaCluster-3.0' is \n\tin the directory: /bin\n**Command Format**\nThe typical command format of MetaCluster 3.0 is:\nmetacluster input-file \n\t[--threshold]\ninput-file:\nThe  input file you want to bin. This is the compulsory parameter.\n[--threshold]:\nThe threshold for \n\tthe bottom-up merge step. The default value for t is 0.9.\n**Input & Output**\nThe input of MetaCluster 3.0 should be a sequencing dataset, say\ntest.fa\n, contains several DNA fragments with FASTA format, e.g.\n>read0001\nTACGCGGACTTCGATGCG\nGCTAGGCTGACG\n>read0002\nGCCTGCGAAGCGCGATTT\nAGCTGAGGCGTC\nThe default format output files only contain the FATSA comments, e.g.:\n>read0001\n>read0002\n**Samples**\nmetaCluster-3.0 \n\ttest.fa\nmetaCluster-3.0 test.fa --threshold 0.83\nCopyright 2010-2014, Department of Computer Science, The University of Hong Kong. & Mr. WANG YI\nMetaAnnotator beta version is released!\n**If you have any questions, please contact ywang@cs.hku.hk**"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metacluster/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:18:29.544335+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmetacluster\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nmetacluster\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmetacluster\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmetacluster\n:\n<\ntag\n>\n(see\n[metacluster/tags](https://quay.io/repository/biocontainers/metacluster?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/metacluster/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/metacluster/README.html)"
+    }
+  ]
+}

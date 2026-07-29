@@ -1,0 +1,127 @@
+{
+  "case_id": "tax2tree__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/tax2tree/cmd/1.0",
+    "created_at": "2025-04-02T12:52:54.995395",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:37:53.277921",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/tax2tree/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "tax2tree",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "tax2tree"
+      ],
+      "links": [],
+      "webpage": [
+        "https://knightlab.ucsd.edu/wordpress/?p=194"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tool for automatically decorating taxonomy onto a phylogenetic tree. An improved Greengenes taxonomy with explicit ranks for ecological and evolutionary analyses of bacteria and archaea."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://tax2tree.sourceforge.net/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://knightlab.ucsd.edu/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Taxonomy",
+          "uri": "http://edamontology.org/topic_0637"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetics",
+          "uri": "http://edamontology.org/topic_3293"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Evolutionary biology",
+          "uri": "http://edamontology.org/topic_3299"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic inference",
+          "uri": "http://edamontology.org/operation_0323"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82b6410e2f3aa0b3b9517"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/tax2tree/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://knightlab.ucsd.edu/wordpress/?p=194",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:34:39.806232+00:00",
+      "content": "tax2tree is a tool for automatically decorating taxonomy onto a phylogenetic tree. An improved Greengenes taxonomy with explicit ranks for ecological and evolutionary analyses of bacteria and archaea. McDonald D, Price MN, Goodrich J, Nawrocki EP, DeSantis TZ, Probst A, Andersen GL, Knight R, Hugenholtz P; ISME J., 2012; doi: 10.1038/ismej.2011.139. Epub 2011 Dec 1.\nhttp://tax2tree.sourceforge.net"
+    },
+    {
+      "url": "http://tax2tree.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:34:44.489579+00:00",
+      "content": "# Welcome to tax2tree’s documentation!\n# Downloading tax2tree: Latest stable release\nYou can download the latest stable release of\n[tax2tree here](https://sourceforge.net/projects/tax2tree/files/latest/download)\n.\n# Downloading tax2tree: Development version\nIf you’d like to access the current development version of tax2tree, you can checkout the subversion repository with:\nsvn co https://tax2tree.svn.sourceforge.net/svnroot/tax2tree/trunk tax2tree\n# Installing tax2tree\nNotes on installing tax2tree can be found\n[here](install_v1.0.html)\n.\n# About tax2tree\nThe tax2tree software package was developed in collaboration with\n[Greengenes](http://http://greengenes.lbl.gov/)\nfor the purpose of transferring a taxonomy from one tree to another. Specifically, the motivation was to reduce the manual curation effort necessary for each release of Greengenes by automating the decoration of taxonomy.\n# Citing tax2tree\nIf you make use of tax2tree in a published work, please cite:\n**An improved Greengenes taxonomy with explicit ranks for ecological and evolutionary analyses of bacteria and archaea.**\nDaniel McDonald, Morgan N Price, Julia Goodrich, Eric P Nawrocki, Todd Z DeSantis, Alexander Probst, Gary L Andersen, Rob Knight and Philip Hugenholtz. December 1, 2011, doi:10.1038/ismej.2011.139. The ISME Journal 6: 610-618."
+    }
+  ]
+}

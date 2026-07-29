@@ -1,0 +1,118 @@
+{
+  "case_id": "remurna__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/remurna/cmd/1.0",
+    "created_at": "2025-04-02T11:45:04.348215",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:44:15.819842",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/remurna/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "remurna",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "remurna"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html"
+      ],
+      "download": [
+        "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna/remuRNA.zip"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna/remuRNA.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Measurement of Single-Nucleotide Polymorphism-induced Changes of RNA Conformation."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "libgomp",
+        "llvm-openmp"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/remurna/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/remurna/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "LicenseRef-HHS-Public-Domain",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82bcb10e2f3aa0b3b9697"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/remurna/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:13:08.482982+00:00",
+      "content": "# remuRNA\n## Measurement of Single-Nucleotide Polymorphism-induced Changes of RNA Conformation\nSingle-nucleotide polymorphisms (SNPs) are often linked to critical phenotypes such as diseases or responses to vaccines, medications and environmental factors. However, the specific molecular mechanisms by which a causal SNP acts is usually not obvious. Changes in RNA secondary structure emerge as a possible explanation necessitating the development of methods to measure the impact of single-nucleotide variation on RNA structure. To answer this need, remuRNA commutes the relative entropy between the Boltzmann ensembles of the native and a mutant structure.\n<software/images/remurna1.gif>\nImpact of SNPs on RNA structural ensembles. Both the G32C and C90T SNPs, in the 5'UTR of the L-ferritin (FTL) gene are associated with hereditary hyperferritinemia-cataract syndrome. Projection using Multi-Dimensional Scaling (MDS) of sampled ensembles of wild-type FTL 5'UTR is displayed in blue, the G32C mutant in red, and the C90T mutant in green. Each circle represents an RNA secondary structure and the size of the circle is proportional to the probability of the structure in the corresponding ensemble. A remuRNA is able to detect that the G32C mutant introduces more drastic changes to the probability distribution than the C90T mutant.\n## Download\n## References"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/remurna/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:13:16.154079+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nremurna\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nremurna\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nremurna\n:\n<\ntag\n>\n(see\n[remurna/tags](https://quay.io/repository/biocontainers/remurna?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/remurna/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/remurna/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "case_id": "biobase__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/biobase/cmd/2.34.0,biotools/biobase/lib/2.34.0,bioconductor/biobase/lib/2.67.0,bioconductor/biobase/lib/2.71.0,bioconda_recipes/bioconductor-biobase/lib/2.62.0,github/Biobase/None/None",
+    "data": {
+      "name": "biobase",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "2.67.0",
+        "2.34.0",
+        "2.71.0",
+        "2.62.0"
+      ],
+      "label": [
+        "Biobase",
+        "bioconductor-biobase"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/bioc/html/Biobase.html",
+        "http://bioconductor.org/packages/release/bioc/html/Biobase.html",
+        "https://bioconductor.org/packages/Biobase"
+      ],
+      "download": [
+        "https://bioarchive.galaxyproject.org/Biobase_2.62.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/Biobase/Biobase_2.62.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-biobase/bioconductor-biobase_2.62.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Biobase_2.62.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/Biobase",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/Bioconductor/Biobase",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioarchive.galaxyproject.org/Biobase_2.62.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/Biobase/Biobase_2.62.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-biobase/bioconductor-biobase_2.62.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Biobase_2.62.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Functions that are needed by many other packages or which replace R functions.",
+        "Biobase: Base functions for Bioconductor."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "R (>= 2.10)",
+        "methods",
+        "BiocGenerics (>= 0.27.1)",
+        "r-base",
+        "utils"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "BioConductor"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/html/Biobase.html",
+          "content": null
+        },
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-biobase/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-biobase/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/Bioconductor/Biobase/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "BioConductor Package Maintainer",
+          "email": "maintainer@bioconductor.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Wolfgang Huber",
+          "email": "wolfgang.huber@embl.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "R. Gentleman",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "V. Carey",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "M. Morgan",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "S. Falcon",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Haleema Khan",
+          "email": "hsadia538@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Bioconductor Package Maintainer",
+          "email": "maintainer@bioconductor.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "A Wokaty",
+          "email": "andres.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hervé Pagès",
+          "email": "hpages.on.github@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "J Wokaty",
+          "email": "jennifer.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Kevin Ushey",
+          "email": "kevin@posit.co",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Jeroen Ooms",
+          "email": "jeroenooms@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "LiNk-NY",
+          "email": "marcel.ramosperez@roswellpark.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Martin Morgan",
+          "email": "Martin.Morgan@RoswellPark.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Kayla-Morrell",
+          "email": "Kayla.Morrell@roswellpark.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Henrik Bengtsson",
+          "email": "hb@aroma-project.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Michael Lawrence",
+          "email": "michafla@gene.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "vobencha",
+          "email": "vobencha@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Herve Pages",
+          "email": "hpages@fhcrc.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Dan Tenenbaum",
+          "email": "dtenenba@fhcrc.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Database management",
+          "uri": "http://edamontology.org/topic_3489"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biological databases",
+          "uri": "http://edamontology.org/topic_3071"
+        },
+        {
+          "vocabulary": "",
+          "term": "core-package",
+          "uri": "https://github.com/topics/core-package"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioconductor-package",
+          "uri": "https://github.com/topics/bioconductor-package"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Deposition",
+          "uri": "http://edamontology.org/operation_3431"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c79b54d3b8acd1a2f9b394"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "Biobase",
+        "bioconductor-biobase"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/Biobase.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:02:17.276181+00:00",
+      "content": "Suggests\ntools,\n[tkWidgets](../../bioc/html/tkWidgets.html)\n,\n[ALL](../../data/experiment/html/ALL.html)\n, RUnit,\n[golubEsets](../../data/experiment/html/golubEsets.html)\n,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n, knitr\nLinking To\nEnhances\nDepends On Me\n[ACME](../../bioc/html/ACME.html)\n,\n[affy](../../bioc/html/affy.html)\n,\n[affycomp](../../bioc/html/affycomp.html)\n,\n[affycompData](../../data/experiment/html/affycompData.html)\n,\n[affyContam](../../bioc/html/affyContam.html)\n,\n[affycoretools](../../bioc/html/affycoretools.html)\n,\n[affyPLM](../../bioc/html/affyPLM.html)\n,\n[AGDEX](../../bioc/html/AGDEX.html)\n,\n[AgiMicroRna](../../bioc/html/AgiMicroRna.html)\n,\n[AIMS](../../bioc/html/AIMS.html)\n,\n[ALL](../../data/experiment/html/ALL.html)\n,\n[altcdfenvs](../../bioc/html/altcdfenvs.html)\n,\n[annaffy](../../bioc/html/annaffy.html)\n,\n[AnnotationDbi](../../bioc/html/AnnotationDbi.html)\n,\n[AnnotationForge](../../bioc/html/AnnotationForge.html)\n,\n[antiProfilesData](../../data/experiment/html/antiProfilesData.html)\n,\n[ArrayExpress](../../bioc/html/ArrayExpress.html)\n,\n[arrayMvout](../../bioc/html/arrayMvout.html)\n,\n[BAGS](../../bioc/html/BAGS.html)\n,\n[bandle](../../bioc/html/bandle.html)\n,\n[bcellViper](../../data/experiment/html/bcellViper.html)\n,\n[beadarray](../../bioc/html/beadarray.html)\n,\n[beadarrayExampleData](../../data/experiment/html/beadarrayExampleData.html)\n,\n[beadarraySNP](../../bioc/html/beadarraySNP.html)\n,\n[bgx](../../bioc/html/bgx.html)\n,\n[BicARE](../../bioc/html/BicARE.html)\n,\n[bigmelon](../../bioc/html/bigmelon.html)\n,\n[bioDist](../../bioc/html/bioDist.html)\n,\n[BioMVCClass](../../bioc/html/BioMVCClass.html)\n,\n[BioQC](../../bioc/html/BioQC.html)\n,\n[bladderbatch](../../data/experiment/html/bladderbatch.html)\n,\n[BLMA](../../bioc/html/BLMA.html)\n,\n[borealis](../../bioc/html/borealis.html)\n,\n[brgedata](../../data/experiment/html/brgedata.html)\n,\n[CAMERA](../../bioc/html/CAMERA.html)\n,\n[cancerclass](../../bioc/html/cancerclass.html)\n,\n[cancerdata](../../data/experiment/html/cancerdata.html)\n,\n[casper](../../bioc/html/casper.html)\n,\n[Category](../../bioc/html/Category.html)\n,\n[categoryCompare](../../bioc/html/categoryCompare.html)\n,\n[CCl4](../../data/experiment/html/CCl4.html)\n,\n[CCPROMISE](../../bioc/html/CCPROMISE.html)\n,\n[cellHTS2](../../bioc/html/cellHTS2.html)\n,\n[CGHbase](../../bioc/html/CGHbase.html)\n,\n[CGHcall](../../bioc/html/CGHcall.html)\n,\n[CGHregions](../../bioc/html/CGHregions.html)\n,\n[clippda](../../bioc/html/clippda.html)\n,\n[CLL](../../data/experiment/html/CLL.html)\n,\n[clusterStab](../../bioc/html/clusterStab.html)\n,\n[CMA](../../bioc/html/CMA.html)\n,\n[cn.farms](../../bioc/html/cn.farms.html)\n,\n[codelink](../../bioc/html/codelink.html)\n,\n[colonCA](../../data/experiment/html/colonCA.html)\n,\n[convert](../../bioc/html/convert.html)\n,\n[copa](../../bioc/html/copa.html)\n,\n[covEB](../../bioc/html/covEB.html)\n,\n[covRNA](../../bioc/html/covRNA.html)\n,\n[CRCL18](../../data/experiment/html/CRCL18.html)\n,\n[curatedBreastData](../../data/experiment/html/curatedBreastData.html)\n,\n[curatedOvarianData](../../data/experiment/html/curatedOvarianData.html)\n,\n[davidTiling](../../data/experiment/html/davidTiling.html)\n,\n[DEXSeq](../../bioc/html/DEXSeq.html)\n,\n[DFP](../../bioc/html/DFP.html)\n,\n[diggit](../../bioc/html/diggit.html)\n,\n[diggitdata](../../data/experiment/html/diggitdata.html)\n,\n[DLBCL](../../data/experiment/html/DLBCL.html)\n,\n[doppelgangR](../../bioc/html/doppelgangR.html)\n,\n[dressCheck](../../data/experiment/html/dressCheck.html)\n,\n[DSS](../../bioc/html/DSS.html)\n,\n[dyebias](../../bioc/html/dyebias.html)\n,\n[EBarrays](../../bioc/html/EBarrays.html)\n,\n[EDASeq](../../bioc/html/EDASeq.html)\n,\n[edge](../../bioc/html/edge.html)\n,\n[EGSEA](../../bioc/html/EGSEA.html)\n,\n[epigenomix](../../bioc/html/epigenomix.html)\n,\n[epivizrData](../../bioc/html/epivizrData.html)\n,\n[etec16s](../../data/experiment/html/etec16s.html)\n,\n[EuPathDB](../../data/annotation/html/EuPathDB.html)\n,\n[ExiMiR](../../bioc/html/ExiMiR.html)\n,\n[ExpressionAtlas](../../bioc/html/ExpressionAtlas.html)\n,\n[fabia](../../bioc/html/fabia.html)\n,\n[fabiaData](../../data/experiment/html/fabiaData.html)\n,\n[factDesign](../../bioc/html/factDesign.html)\n,\n[fastseg](../../bioc/html/fastseg.html)\n,\n[fibroEset](../../data/experiment/html/fibroEset.html)\n,\n[flowBeads](../../bioc/html/flowBeads.html)\n,\n[frma](../../bioc/html/frma.html)\n,\n[gaga](../../bioc/html/gaga.html)\n,\n[gaschYHS](../../data/experiment/html/gaschYHS.html)\n,\n[GeneMeta](../../bioc/html/GeneMeta.html)\n,\n[geneplotter](../../bioc/html/geneplotter.html)\n,\n[geneRecommender](../../bioc/html/geneRecommender.html)\n,\n[GeneRegionScan](../../bioc/html/GeneRegionScan.html)\n,\n[GeneSelectMMD](../../bioc/html/GeneSelectMMD.html)\n,\n[geNetClassifier](../../bioc/html/geNetClassifier.html)\n,\n[GeoDiff](../../bioc/html/GeoDiff.html)\n,\n[GEOexplorer](../../bioc/html/GEOexplorer.html)\n,\n[GeomxTools](../../bioc/html/GeomxTools.html)\n,\n[GEOquery](../../bioc/html/GEOquery.html)\n,\n[GOexpress](../../bioc/html/GOexpress.html)\n,\n[golubEsets](../../data/experiment/html/golubEsets.html)\n,\n[goProfiles](../../bioc/html/goProfiles.html)\n,\n[GOstats](../../bioc/html/GOstats.html)\n,\n[GSE103322](../../data/experiment/html/GSE103322.html)\n,\n[GSE13015](../../data/experiment/html/GSE13015.html)\n,\n[GSE62944](../../data/experiment/html/GSE62944.html)\n,\n[GSEABase](../../bioc/html/GSEABase.html)\n,\n[GSEABenchmarkeR](../../bioc/html/GSEABenchmarkeR.html)\n,\n[GSEAlm](../../bioc/html/GSEAlm.html)\n,\n[GSVAdata](../../data/experiment/html/GSVAdata.html)\n,\n[GWASTools](../../bioc/html/GWASTools.html)\n,\n[hapFabia](../../bioc/html/hapFabia.html)\n,\n[harbChIP](../../data/experiment/html/harbChIP.html)\n,\n[HELP](../../bioc/html/HELP.html)\n,\n[Hiiragi2013](../../data/experiment/html/Hiiragi2013.html)\n,\n[hopach](../../bioc/html/hopach.html)\n,\n[HTqPCR](../../bioc/html/HTqPCR.html)\n,\n[HumanAffyData](../../data/experiment/html/HumanAffyData.html)\n,\n[humanStemCell](../../data/experiment/html/humanStemCell.html)\n,\n[HybridMTest](../../bioc/html/HybridMTest.html)\n,\n[iBMQ](../../bioc/html/iBMQ.html)\n,\n[iCheck](../../bioc/html/iCheck.html)\n,\n[IdeoViz](../../bioc/html/IdeoViz.html)\n,\n[idiogram](../../bioc/html/idiogram.html)\n,\n[INSPEcT](../../bioc/html/INSPEcT.html)\n,\n[isobar](../../bioc/html/isobar.html)\n,\n[iterativeBMA](../../bioc/html/iterativeBMA.html)\n,\n[IVAS](../../bioc/html/IVAS.html)\n,\n[Iyer517](../../data/experiment/html/Iyer517.html)\n,\n[kidpack](../../data/experiment/html/kidpack.html)\n,\n[leeBamViews](../../data/experiment/html/leeBamViews.html)\n,\n[leukemiasEset](../../data/experiment/html/leukemiasEset.html)\n,\n[lumi](../../bioc/html/lumi.html)\n,\n[lumiBarnes](../../data/experiment/html/lumiBarnes.html)\n,\n[lungExpression](../../data/experiment/html/lungExpression.html)\n,\n[macat](../../bioc/html/macat.html)\n,\n[made4](../../bioc/html/made4.html)\n,\n[maEndToEnd](../../workflows/html/maEndToEnd.html)\n,\n[mAPKL](../../bioc/html/mAPKL.html)\n,\n[MAQCsubset](../../data/experiment/html/MAQCsubset.html)\n,\n[MAQCsubsetILM](../../data/experiment/html/MAQCsubsetILM.html)\n,\n[massiR](../../bioc/html/massiR.html)\n,\n[MEAL](../../bioc/html/MEAL.html)\n,\n[metabomxtr](../../bioc/html/metabomxtr.html)\n,\n[metagenomeSeq](../../bioc/html/metagenomeSeq.html)\n,\n[MetaGxBreast](../../data/experiment/html/MetaGxBreast.html)\n,\n[MetaGxOvarian](../../data/experiment/html/MetaGxOvarian.html)\n,\n[MethPed](../../bioc/html/MethPed.html)\n,\n[methylumi](../../bioc/html/methylumi.html)\n,\n[Mfuzz](../../bioc/html/Mfuzz.html)\n,\n[MiChip](../../bioc/html/MiChip.html)\n,\n[microbiomeExplorer](../../bioc/html/microbiomeExplorer.html)\n,\n[mimager](../../bioc/html/mimager.html)\n,\n[MineICA](../../bioc/html/MineICA.html)\n,\n[MiRaGE](../../bioc/html/MiRaGE.html)\n,\n[miRcomp](../../bioc/html/miRcomp.html)\n,\n[miRNATarget](../../data/experiment/html/miRNATarget.html)\n,\n[MLInterfaces](../../bioc/html/MLInterfaces.html)\n,\n[MMDiff2](../../bioc/html/MMDiff2.html)\n,\n[monocle](../../bioc/html/monocle.html)\n,\n[msd16s](../../data/experiment/html/msd16s.html)\n,\n[MSnbase](../../bioc/html/MSnbase.html)\n,\n[Mulcom](../../bioc/html/Mulcom.html)\n,\n[MultiDataSet](../../bioc/html/MultiDataSet.html)\n,\n[multtest](../../bioc/html/multtest.html)\n,\n[mvoutData](../../data/experiment/html/mvoutData.html)\n,\n[NanoStringDiff](../../bioc/html/NanoStringDiff.html)\n,\n[NanoStringNCTools](../../bioc/html/NanoStringNCTools.html)\n,\n[NanoTube](../../bioc/html/NanoTube.html)\n,\n[Neve2006](../../data/experiment/html/Neve2006.html)\n,\n[NOISeq](../../bioc/html/NOISeq.html)\n,\n[nondetects](../../bioc/html/nondetects.html)\n,\n[normalize450K](../../bioc/html/normalize450K.html)\n,\n[NormqPCR](../../bioc/html/NormqPCR.html)\n,\n[octad](../../bioc/html/octad.html)\n,\n[oligo](../../bioc/html/oligo.html)\n,\n[omicRexposome](../../bioc/html/omicRexposome.html)\n,\n[OrderedList](../../bioc/html/OrderedList.html)\n,\n[OTUbase](../../bioc/html/OTUbase.html)\n,\n[PADOG](../../bioc/html/PADOG.html)\n,\n[pandaR](../../bioc/html/pandaR.html)\n,\n[panp](../../bioc/html/panp.html)\n,\n[pcaMethods](../../bioc/html/pcaMethods.html)\n,\n[pdInfoBuilder](../../bioc/html/pdInfoBuilder.html)\n,\n[pepStat](../../bioc/html/pepStat.html)\n,\n[phenoTest](../../bioc/html/phenoTest.html)\n,\n[PLPE](../../bioc/html/PLPE.html)\n,\n[POWSC](../../bioc/html/POWSC.html)\n,\n[PREDA](../../bioc/html/PREDA.html)\n,\n[PREDAsampledata](../../data/experiment/html/PREDAsampledata.html)\n,\n[ProData](../../data/experiment/html/ProData.html)\n,\n[pRolocGUI](../../bioc/html/pRolocGUI.html)\n,\n[PROMISE](../../bioc/html/PROMISE.html)\n,\n[prostateCancerCamcap](../../data/experiment/html/prostateCancerCamcap.html)\n,\n[prostateCancerGrasso](../../data/experiment/html/prostateCancerGrasso.html)\n,\n[prostateCancerStockholm](../../data/experiment/html/prostateCancerStockholm.html)\n,\n[prostateCancerTaylor](../../data/experiment/html/prostateCancerTaylor.html)\n,\n[prostateCancerVarambally](../../data/experiment/html/prostateCancerVarambally.html)\n,\n[pumadata](../../data/experiment/html/pumadata.html)\n,\n[qpcrNorm](../../bioc/html/qpcrNorm.html)\n,\n[qPLEXanalyzer](../../bioc/html/qPLEXanalyzer.html)\n,\n[R453Plus1Toolbox](../../bioc/html/R453Plus1Toolbox.html)\n,\n[RbcBook1](../../bioc/html/RbcBook1.html)\n,\n[rbsurv](../../bioc/html/rbsurv.html)\n,\n[rcellminer](../../bioc/html/rcellminer.html)\n,\n[rcellminerData](../../data/experiment/html/rcellminerData.html)\n,\n[ReadqPCR](../../bioc/html/ReadqPCR.html)\n,\n[RefPlus](../../bioc/html/RefPlus.html)\n,\n[rexposome](../../bioc/html/rexposome.html)\n,\n[Ringo](../../bioc/html/Ringo.html)\n,\n[Risa](../../bioc/html/Risa.html)\n,\n[Rmagpie](../../bioc/html/Rmagpie.html)\n,\n[Rnits](../../bioc/html/Rnits.html)\n,\n[RTCA](../../bioc/html/RTCA.html)\n,\n[RTopper](../../bioc/html/RTopper.html)\n,\n[RUVnormalizeData](../../data/experiment/html/RUVnormalizeData.html)\n,\n[RUVSeq](../../bioc/html/RUVSeq.html)\n,\n[safe](../../bioc/html/safe.html)\n,\n[SCAN.UPC](../../bioc/html/SCAN.UPC.html)\n,\n[SeqGSEA](../../bioc/html/SeqGSEA.html)\n,\n[SigCheck](../../bioc/html/SigCheck.html)\n,\n[siggenes](../../bioc/html/siggenes.html)\n,\n[singleCellTK](../../bioc/html/singleCellTK.html)\n,\n[SpeCond](../../bioc/html/SpeCond.html)\n,\n[SPEM](../../bioc/html/SPEM.html)\n,\n[SpikeInSubset](../../data/experiment/html/SpikeInSubset.html)\n,\n[spkTools](../../bioc/html/spkTools.html)\n,\n[splineTimeR](../../bioc/html/splineTimeR.html)\n,\n[STROMA4](../../bioc/html/STROMA4.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[TCGAcrcmiRNA](../../data/experiment/html/TCGAcrcmiRNA.html)\n,\n[TCGAcrcmRNA](../../data/experiment/html/TCGAcrcmRNA.html)\n,\n[tigre](../../bioc/html/tigre.html)\n,\n[tilingArray](../../bioc/html/tilingArray.html)\n,\n[topGO](../../bioc/html/topGO.html)\n,\n[TPP](../../bioc/html/TPP.html)\n,\n[tRanslatome](../../bioc/html/tRanslatome.html)\n,\n[tweeDEseqCountData](../../data/experiment/html/tweeDEseqCountData.html)\n,\n[twilight](../../bioc/html/twilight.html)\n,\n[UNDO](../../bioc/html/UNDO.html)\n,\n[VegaMC](../../bioc/html/VegaMC.html)\n,\n[viper](../../bioc/html/viper.html)\n,\n[vsn](../../bioc/html/vsn.html)\n,\n[wateRmelon](../../bioc/html/wateRmelon.html)\n,\n[webbioc](../../bioc/html/webbioc.html)\n,\n[XDE](../../bioc/html/XDE.html)\n,\n[yarn](../../bioc/html/yarn.html)\n,\n[yeastCC](../../data/experiment/html/yeastCC.html)\nImports Me\n[a4Base](../../bioc/html/a4Base.html)\n,\n[a4Classif](../../bioc/html/a4Classif.html)\n,\n[a4Core](../../bioc/html/a4Core.html)\n,\n[a4Preproc](../../bioc/html/a4Preproc.html)\n,\n[ABarray](../../bioc/html/ABarray.html)\n,\n[ACE](../../bioc/html/ACE.html)\n,\n[aCGH](../../bioc/html/aCGH.html)\n,\n[adSplit](../../bioc/html/adSplit.html)\n,\n[affyILM](../../bioc/html/affyILM.html)\n,\n[AgiMicroRna](../../bioc/html/AgiMicroRna.html)\n,\n[ANF](../../bioc/html/ANF.html)\n,\n[annmap](../../bioc/html/annmap.html)\n,\n[annotate](../../bioc/html/annotate.html)\n,\n[AnnotationHubData](../../bioc/html/AnnotationHubData.html)\n,\n[annotationTools](../../bioc/html/annotationTools.html)\n,\n[arrayQualityMetrics](../../bioc/html/arrayQualityMetrics.html)\n,\n[attract](../../bioc/html/attract.html)\n,\n[ballgown](../../bioc/html/ballgown.html)\n,\n[BASiCS](../../bioc/html/BASiCS.html)\n,\n[BayesKnockdown](../../bioc/html/BayesKnockdown.html)\n,\n[BgeeDB](../../bioc/html/BgeeDB.html)\n,\n[biobroom](../../bioc/html/biobroom.html)\n,\n[bioCancer](../../bioc/html/bioCancer.html)\n,\n[biocViews](../../bioc/html/biocViews.html)\n,\n[BioNet](../../bioc/html/BioNet.html)\n,\n[biosigner](../../bioc/html/biosigner.html)\n,\n[biscuiteer](../../bioc/html/biscuiteer.html)\n,\n[BiSeq](../../bioc/html/BiSeq.html)\n,\n[blima](../../bioc/html/blima.html)\n,\n[BloodCancerMultiOmics2017](../../data/experiment/html/BloodCancerMultiOmics2017.html)\n,\n[bnem](../../bioc/html/bnem.html)\n,\n[BSgenomeForge](../../bioc/html/BSgenomeForge.html)\n,\n[bsseq](../../bioc/html/bsseq.html)\n,\n[BubbleTree](../../bioc/html/BubbleTree.html)\n,\n[CAFE](../../bioc/html/CAFE.html)\n,\n[canceR](../../bioc/html/canceR.html)\n,\n[Cardinal](../../bioc/html/Cardinal.html)\n,\n[ccTutorial](../../data/experiment/html/ccTutorial.html)\n,\n[CellScore](../../bioc/html/CellScore.html)\n,\n[CellTrails](../../bioc/html/CellTrails.html)\n,\n[cfdnakit](../../bioc/html/cfdnakit.html)\n,\n[CGHnormaliter](../../bioc/html/CGHnormaliter.html)\n,\n[ChIPQC](../../bioc/html/ChIPQC.html)\n,\n[ChIPXpress](../../bioc/html/ChIPXpress.html)\n,\n[ChromHeatMap](../../bioc/html/ChromHeatMap.html)\n,\n[cicero](../../bioc/html/cicero.html)\n,\n[clipper](../../bioc/html/clipper.html)\n,\n[CluMSID](../../bioc/html/CluMSID.html)\n,\n[cn.mops](../../bioc/html/cn.mops.html)\n,\n[COCOA](../../bioc/html/COCOA.html)\n,\n[cogena](../../bioc/html/cogena.html)\n,\n[combi](../../bioc/html/combi.html)\n,\n[CompoundDb](../../bioc/html/CompoundDb.html)\n,\n[ConsensusClusterPlus](../../bioc/html/ConsensusClusterPlus.html)\n,\n[consensusDE](../../bioc/html/consensusDE.html)\n,\n[consensusOV](../../bioc/html/consensusOV.html)\n,\n[coRdon](../../bioc/html/coRdon.html)\n,\n[CoreGx](../../bioc/html/CoreGx.html)\n,\n[crlmm](../../bioc/html/crlmm.html)\n,\n[crossmeta](../../bioc/html/crossmeta.html)\n,\n[cummeRbund](../../bioc/html/cummeRbund.html)\n,\n[cyanoFilter](../../bioc/html/cyanoFilter.html)\n,\n[cycle](../../bioc/html/cycle.html)\n,\n[cydar](../../bioc/html/cydar.html)\n,\n[CytoML](../../bioc/html/CytoML.html)\n,\n[DAPAR](../../bioc/html/DAPAR.html)\n,\n[ddCt](../../bioc/html/ddCt.html)\n,\n[debCAM](../../bioc/html/debCAM.html)\n,\n[deco](../../bioc/html/deco.html)\n,\n[DEGreport](../../bioc/html/DEGreport.html)\n,\n[DESeq2](../../bioc/html/DESeq2.html)\n,\n[DeSousa2013](../../data/experiment/html/DeSousa2013.html)\n,\n[destiny](../../bioc/html/destiny.html)\n,\n[DExMA](../../bioc/html/DExMA.html)\n,\n[DExMAdata](../../data/experiment/html/DExMAdata.html)\n,\n[discordant](../../bioc/html/discordant.html)\n,\n[easyRNASeq](../../bioc/html/easyRNASeq.html)\n,\n[EBarrays](../../bioc/html/EBarrays.html)\n,\n[ecolitk](../../bioc/html/ecolitk.html)\n,\n[EGAD](../../bioc/html/EGAD.html)\n,\n[ENmix](../../bioc/html/ENmix.html)\n,\n[ensembldb](../../bioc/html/ensembldb.html)\n,\n[EpiMix](../../bioc/html/EpiMix.html)\n,\n[erma](../../bioc/html/erma.html)\n,\n[esetVis](../../bioc/html/esetVis.html)\n,\n[ExiMiR](../../bioc/html/ExiMiR.html)\n,\n[ExpHunterSuite](../../workflows/html/ExpHunterSuite.html)\n,\n[ExpressionNormalizationWorkflow](../../workflows/html/ExpressionNormalizationWorkflow.html)\n,\n[farms](../../bioc/html/farms.html)\n,\n[ffpe](../../bioc/html/ffpe.html)\n,\n[Fletcher2013a](../../data/experiment/html/Fletcher2013a.html)\n,\n[flowClust](../../bioc/html/flowClust.html)\n,\n[flowCore](../../bioc/html/flowCore.html)\n,\n[flowFP](../../bioc/html/flowFP.html)\n,\n[flowMatch](../../bioc/html/flowMatch.html)\n,\n[flowMeans](../../bioc/html/flowMeans.html)\n,\n[flowSpecs](../../bioc/html/flowSpecs.html)\n,\n[flowStats](../../bioc/html/flowStats.html)\n,\n[flowViz](../../bioc/html/flowViz.html)\n,\n[flowWorkspace](../../bioc/html/flowWorkspace.html)\n,\n[FRASER](../../bioc/html/FRASER.html)\n,\n[frma](../../bioc/html/frma.html)\n,\n[frmaTools](../../bioc/html/frmaTools.html)\n,\n[gCrisprTools](../../bioc/html/gCrisprTools.html)\n,\n[gcrma](../../bioc/html/gcrma.html)\n,\n[GCSscore](../../bioc/html/GCSscore.html)\n,\n[gemma.R](../../bioc/html/gemma.R.html)\n,\n[genbankr](../../bioc/html/genbankr.html)\n,\n[geneClassifiers](../../bioc/html/geneClassifiers.html)\n,\n[GeneExpressionSignature](../../bioc/html/GeneExpressionSignature.html)\n,\n[genefilter](../../bioc/html/genefilter.html)\n,\n[GeneMeta](../../bioc/html/GeneMeta.html)\n,\n[geneRecommender](../../bioc/html/geneRecommender.html)\n,\n[GeneRegionScan](../../bioc/html/GeneRegionScan.html)\n,\n[GENESIS](../../bioc/html/GENESIS.html)\n,\n[GenomicFeatures](../../bioc/html/GenomicFeatures.html)\n,\n[GenomicInteractions](../../bioc/html/GenomicInteractions.html)\n,\n[GenomicScores](../../bioc/html/GenomicScores.html)\n,\n[GenomicSuperSignature](../../bioc/html/GenomicSuperSignature.html)\n,\n[GeoMxWorkflows](../../workflows/html/GeoMxWorkflows.html)\n,\n[GEOsubmission](../../bioc/html/GEOsubmission.html)\n,\n[gep2pep](../../bioc/html/gep2pep.html)\n,\n[gespeR](../../bioc/html/gespeR.html)\n,\n[ggbio](../../bioc/html/ggbio.html)\n,\n[girafe](../../bioc/html/girafe.html)\n,\n[GISPA](../../bioc/html/GISPA.html)\n,\n[GlobalAncova](../../bioc/html/GlobalAncova.html)\n,\n[globaltest](../../bioc/html/globaltest.html)\n,\n[gmapR](../../bioc/html/gmapR.html)\n,\n[GSE13015](../../data/experiment/html/GSE13015.html)\n,\n[GSRI](../../bioc/html/GSRI.html)\n,\n[GSVA](../../bioc/html/GSVA.html)\n,\n[Gviz](../../bioc/html/Gviz.html)\n,\n[Harshlight](../../bioc/html/Harshlight.html)\n,\n[HEM](../../bioc/html/HEM.html)\n,\n[hermes](../../bioc/html/hermes.html)\n,\n[hgu133plus2CellScore](../../data/experiment/html/hgu133plus2CellScore.html)\n,\n[HTqPCR](../../bioc/html/HTqPCR.html)\n,\n[HTSFilter](../../bioc/html/HTSFilter.html)\n,\n[IHWpaper](../../data/experiment/html/IHWpaper.html)\n,\n[imageHTS](../../bioc/html/imageHTS.html)\n,\n[ImmuneSpaceR](../../bioc/html/ImmuneSpaceR.html)\n,\n[infinityFlow](../../bioc/html/infinityFlow.html)\n,\n[InPAS](../../bioc/html/InPAS.html)\n,\n[InTAD](../../bioc/html/InTAD.html)\n,\n[IsoformSwitchAnalyzeR](../../bioc/html/IsoformSwitchAnalyzeR.html)\n,\n[isomiRs](../../bioc/html/isomiRs.html)\n,\n[iterClust](../../bioc/html/iterClust.html)\n,\n[katdetectr](../../bioc/html/katdetectr.html)\n,\n[KEGGandMetacoreDzPathwaysGEO](../../data/experiment/html/KEGGandMetacoreDzPathwaysGEO.html)\n,\n[KEGGdzPathwaysGEO](../../data/experiment/html/KEGGdzPathwaysGEO.html)\n,\n[kissDE](../../bioc/html/kissDE.html)\n,\n[lapmix](../../bioc/html/lapmix.html)\n,\n[LiquidAssociation](../../bioc/html/LiquidAssociation.html)\n,\n[LRBaseDbi](../../bioc/html/LRBaseDbi.html)\n,\n[MAGeCKFlute](../../bioc/html/MAGeCKFlute.html)\n,\n[makecdfenv](../../bioc/html/makecdfenv.html)\n,\n[maSigPro](../../bioc/html/maSigPro.html)\n,\n[MAST](../../bioc/html/MAST.html)\n,\n[mastR](../../bioc/html/mastR.html)\n,\n[mBPCR](../../bioc/html/mBPCR.html)\n,\n[mcsurvdata](../../data/experiment/html/mcsurvdata.html)\n,\n[MeSHDbi](../../bioc/html/MeSHDbi.html)\n,\n[metaseqR2](../../bioc/html/metaseqR2.html)\n,\n[MethylAid](../../bioc/html/MethylAid.html)\n,\n[methylCC](../../bioc/html/methylCC.html)\n,\n[methylclock](../../bioc/html/methylclock.html)\n,\n[methylumi](../../bioc/html/methylumi.html)\n,\n[mfa](../../bioc/html/mfa.html)\n,\n[MiChip](../../bioc/html/MiChip.html)\n,\n[microbiomeDASim](../../bioc/html/microbiomeDASim.html)\n,\n[microbiomeMarker](../../bioc/html/microbiomeMarker.html)\n,\n[minfi](../../bioc/html/minfi.html)\n,\n[MinimumDistance](../../bioc/html/MinimumDistance.html)\n,\n[MiPP](../../bioc/html/MiPP.html)\n,\n[MIRA](../../bioc/html/MIRA.html)\n,\n[miRSM](../../bioc/html/miRSM.html)\n,\n[missMethyl](../../bioc/html/missMethyl.html)\n,\n[MLSeq](../../bioc/html/MLSeq.html)\n,\n[MMAPPR2](../../bioc/html/MMAPPR2.html)\n,\n[mogsa](../../bioc/html/mogsa.html)\n,\n[Moonlight2R](../../bioc/html/Moonlight2R.html)\n,\n[MoonlightR](../../bioc/html/MoonlightR.html)\n,\n[MOSim](../../bioc/html/MOSim.html)\n,\n[MSnID](../../bioc/html/MSnID.html)\n,\n[MultiAssayExperiment](../../bioc/html/MultiAssayExperiment.html)\n,\n[MultiRNAflow](../../bioc/html/MultiRNAflow.html)\n,\n[multiscan](../../bioc/html/multiscan.html)\n,\n[mzR](../../bioc/html/mzR.html)\n,\n[ncdfFlow](../../bioc/html/ncdfFlow.html)\n,\n[netZooR](../../bioc/html/netZooR.html)\n,\n[NormalyzerDE](../../bioc/html/NormalyzerDE.html)\n,\n[npGSEA](../../bioc/html/npGSEA.html)\n,\n[nucleR](../../bioc/html/nucleR.html)\n,\n[oligoClasses](../../bioc/html/oligoClasses.html)\n,\n[omicade4](../../bioc/html/omicade4.html)\n,\n[omicsViewer](../../bioc/html/omicsViewer.html)\n,\n[ontoProc](../../bioc/html/ontoProc.html)\n,\n[openCyto](../../bioc/html/openCyto.html)\n,\n[oposSOM](../../bioc/html/oposSOM.html)\n,\n[oppar](../../bioc/html/oppar.html)\n,\n[OrganismDbi](../../bioc/html/OrganismDbi.html)\n,\n[panp](../../bioc/html/panp.html)\n,\n[phantasus](../../bioc/html/phantasus.html)\n,\n[phantasusLite](../../bioc/html/phantasusLite.html)\n,\n[PharmacoGx](../../bioc/html/PharmacoGx.html)\n,\n[phemd](../../bioc/html/phemd.html)\n,\n[phenomis](../../bioc/html/phenomis.html)\n,\n[phyloseq](../../bioc/html/phyloseq.html)\n,\n[piano](../../bioc/html/piano.html)\n,\n[plethy](../../bioc/html/plethy.html)\n,\n[plgem](../../bioc/html/plgem.html)\n,\n[plier](../../bioc/html/plier.html)\n,\n[podkat](../../bioc/html/podkat.html)\n,\n[prebs](../../bioc/html/prebs.html)\n,\n[PrInCE](../../bioc/html/PrInCE.html)\n,\n[progeny](../../bioc/html/progeny.html)\n,\n[pRoloc](../../bioc/html/pRoloc.html)\n,\n[pRolocdata](../../data/experiment/html/pRolocdata.html)\n,\n[PROMISE](../../bioc/html/PROMISE.html)\n,\n[PROPS](../../bioc/html/PROPS.html)\n,\n[protGear](../../bioc/html/protGear.html)\n,\n[PSEA](../../bioc/html/PSEA.html)\n,\n[psygenet2r](../../bioc/html/psygenet2r.html)\n,\n[ptairMS](../../bioc/html/ptairMS.html)\n,\n[puma](../../bioc/html/puma.html)\n,\n[PureCN](../../bioc/html/PureCN.html)\n,\n[pvac](../../bioc/html/pvac.html)\n,\n[pvca](../../bioc/html/pvca.html)\n,\n[pwOmics](../../bioc/html/pwOmics.html)\n,\n[qcmetrics](../../bioc/html/qcmetrics.html)\n,\n[QDNAseq](../../bioc/html/QDNAseq.html)\n,\n[QFeatures](../../bioc/html/QFeatures.html)\n,\n[qpgraph](../../bioc/html/qpgraph.html)\n,\n[quantiseqr](../../bioc/html/quantiseqr.html)\n,\n[quantro](../../bioc/html/quantro.html)\n,\n[QuasR](../../bioc/html/QuasR.html)\n,\n[qusage](../../bioc/html/qusage.html)\n,\n[RadioGx](../../bioc/html/RadioGx.html)\n,\n[randPack](../../bioc/html/randPack.html)\n,\n[ReportingTools](../../bioc/html/ReportingTools.html)\n,\n[restfulSE](../../bioc/html/restfulSE.html)\n,\n[RIVER](../../bioc/html/RIVER.html)\n,\n[Rmagpie](../../bioc/html/Rmagpie.html)\n,\n[RMassBank](../../bioc/html/RMassBank.html)\n,\n[RNAinteract](../../bioc/html/RNAinteract.html)\n,\n[RNAinteractMAPK](../../data/experiment/html/RNAinteractMAPK.html)\n,\n[RNAseqCovarImpute](../../bioc/html/RNAseqCovarImpute.html)\n,\n[roastgsa](../../bioc/html/roastgsa.html)\n,\n[rols](../../bioc/html/rols.html)\n,\n[ropls](../../bioc/html/ropls.html)\n,\n[ROTS](../../bioc/html/ROTS.html)\n,\n[rqubic](../../bioc/html/rqubic.html)\n,\n[rScudo](../../bioc/html/rScudo.html)\n,\n[Rtpca](../../bioc/html/Rtpca.html)\n,\n[Rtreemix](../../bioc/html/Rtreemix.html)\n,\n[RUVnormalize](../../bioc/html/RUVnormalize.html)\n,\n[scmap](../../bioc/html/scmap.html)\n,\n[scTGIF](../../bioc/html/scTGIF.html)\n,\n[seqc](../../data/experiment/html/seqc.html)\n,\n[SeqVarTools](../../bioc/html/SeqVarTools.html)\n,\n[shinyMethyl](../../bioc/html/shinyMethyl.html)\n,\n[ShortRead](../../bioc/html/ShortRead.html)\n,\n[signatureSearchData](../../data/experiment/html/signatureSearchData.html)\n,\n[SigsPack](../../bioc/html/SigsPack.html)\n,\n[sigsquared](../../bioc/html/sigsquared.html)\n,\n[SimBindProfiles](../../bioc/html/SimBindProfiles.html)\n,\n[singscore](../../bioc/html/singscore.html)\n,\n[sitadela](../../bioc/html/sitadela.html)\n,\n[SMITE](../../bioc/html/SMITE.html)\n,\n[SomaticSignatures](../../bioc/html/SomaticSignatures.html)\n,\n[SpatialDecon](../../bioc/html/SpatialDecon.html)\n,\n[SpatialOmicsOverlay](../../bioc/html/SpatialOmicsOverlay.html)\n,\n[spkTools](../../bioc/html/spkTools.html)\n,\n[SPONGE](../../bioc/html/SPONGE.html)\n,\n[standR](../../bioc/html/standR.html)\n,\n[STATegRa](../../bioc/html/STATegRa.html)\n,\n[subSeq](../../bioc/html/subSeq.html)\n,\n[synapter](../../bioc/html/synapter.html)\n,\n[TDbasedUFEadv](../../bioc/html/TDbasedUFEadv.html)\n,\n[TEQC](../../bioc/html/TEQC.html)\n,\n[TFBSTools](../../bioc/html/TFBSTools.html)\n,\n[timecourse](../../bioc/html/timecourse.html)\n,\n[TMixClust](../../bioc/html/TMixClust.html)\n,\n[TnT](../../bioc/html/TnT.html)\n,\n[topdownr](../../bioc/html/topdownr.html)\n,\n[ToxicoGx](../../bioc/html/ToxicoGx.html)\n,\n[tradeSeq](../../bioc/html/tradeSeq.html)\n,\n[traviz](../../bioc/html/traviz.html)\n,\n[TTMap](../../bioc/html/TTMap.html)\n,\n[twilight](../../bioc/html/twilight.html)\n,\n[uSORT](../../bioc/html/uSORT.html)\n,\n[VanillaICE](../../bioc/html/VanillaICE.html)\n,\n[variancePartition](../../bioc/html/variancePartition.html)\n,\n[VariantAnnotation](../../bioc/html/VariantAnnotation.html)\n,\n[VariantFiltering](../../bioc/html/VariantFiltering.html)\n,\n[VariantTools](../../bioc/html/VariantTools.html)\n,\n[vidger](../../bioc/html/vidger.html)\n,\n[vulcan](../../bioc/html/vulcan.html)\n,\n[wateRmelon](../../bioc/html/wateRmelon.html)\n,\n[wpm](../../bioc/html/wpm.html)\n,\n[xcms](../../bioc/html/xcms.html)\n,\n[Xeva](../../bioc/html/Xeva.html)\nSuggests Me\n[AUCell](../../bioc/html/AUCell.html)\n,\n[BiocCheck](../../bioc/html/BiocCheck.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[BiocOncoTK](../../bioc/html/BiocOncoTK.html)\n,\n[biotmleData](../../data/experiment/html/biotmleData.html)\n,\n[breastCancerMAINZ](../../data/experiment/html/breastCancerMAINZ.html)\n,\n[breastCancerNKI](../../data/experiment/html/breastCancerNKI.html)\n,\n[breastCancerTRANSBIG](../../data/experiment/html/breastCancerTRANSBIG.html)\n,\n[breastCancerUNT](../../data/experiment/html/breastCancerUNT.html)\n,\n[breastCancerUPP](../../data/experiment/html/breastCancerUPP.html)\n,\n[breastCancerVDX](../../data/experiment/html/breastCancerVDX.html)\n,\n[BSgenome](../../bioc/html/BSgenome.html)\n,\n[ccTutorial](../../data/experiment/html/ccTutorial.html)\n,\n[CellMapper](../../bioc/html/CellMapper.html)\n,\n[clustComp](../../bioc/html/clustComp.html)\n,\n[coseq](../../bioc/html/coseq.html)\n,\n[DART](../../bioc/html/DART.html)\n,\n[dcanr](../../bioc/html/dcanr.html)\n,\n[dearseq](../../bioc/html/dearseq.html)\n,\n[dorothea](../../data/experiment/html/dorothea.html)\n,\n[dyebiasexamples](../../data/experiment/html/dyebiasexamples.html)\n,\n[edgeR](../../bioc/html/edgeR.html)\n,\n[EnMCB](../../bioc/html/EnMCB.html)\n,\n[EpiDISH](../../bioc/html/EpiDISH.html)\n,\n[epivizr](../../bioc/html/epivizr.html)\n,\n[epivizrChart](../../bioc/html/epivizrChart.html)\n,\n[epivizrStandalone](../../bioc/html/epivizrStandalone.html)\n,\n[farms](../../bioc/html/farms.html)\n,\n[genefu](../../bioc/html/genefu.html)\n,\n[GENIE3](../../bioc/html/GENIE3.html)\n,\n[GenomicPlot](../../bioc/html/GenomicPlot.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[GSAR](../../bioc/html/GSAR.html)\n,\n[GSgalgoR](../../bioc/html/GSgalgoR.html)\n,\n[Heatplus](../../bioc/html/Heatplus.html)\n,\n[HMP16SData](../../data/experiment/html/HMP16SData.html)\n,\n[HMP2Data](../../data/experiment/html/HMP2Data.html)\n,\n[interactiveDisplay](../../bioc/html/interactiveDisplay.html)\n,\n[kebabs](../../bioc/html/kebabs.html)\n,\n[les](../../bioc/html/les.html)\n,\n[limma](../../bioc/html/limma.html)\n,\n[M3Drop](../../bioc/html/M3Drop.html)\n,\n[mammaPrintData](../../data/experiment/html/mammaPrintData.html)\n,\n[mAPKLData](../../data/experiment/html/mAPKLData.html)\n,\n[mCSEA](../../bioc/html/mCSEA.html)\n,\n[messina](../../bioc/html/messina.html)\n,\n[msa](../../bioc/html/msa.html)\n,\n[multiClust](../../bioc/html/multiClust.html)\n,\n[OSAT](../../bioc/html/OSAT.html)\n,\n[PCAtools](../../bioc/html/PCAtools.html)\n,\n[RcisTarget](../../bioc/html/RcisTarget.html)\n,\n[ReactomeGSA](../../bioc/html/ReactomeGSA.html)\n,\n[RegParallel](../../data/experiment/html/RegParallel.html)\n,\n[rheumaticConditionWOLLBOLD](../../data/experiment/html/rheumaticConditionWOLLBOLD.html)\n,\n[ROC](../../bioc/html/ROC.html)\n,\n[RTCGA](../../bioc/html/RTCGA.html)\n,\n[scater](../../bioc/html/scater.html)\n,\n[scmeth](../../bioc/html/scmeth.html)\n,\n[scran](../../bioc/html/scran.html)\n,\n[SeqArray](../../bioc/html/SeqArray.html)\n,\n[seventyGeneData](../../data/experiment/html/seventyGeneData.html)\n,\n[sparrow](../../bioc/html/sparrow.html)\n,\n[spatialHeatmap](../../bioc/html/spatialHeatmap.html)\n,\n[stageR](../../bioc/html/stageR.html)\n,\n[survcomp](../../bioc/html/survcomp.html)\n,\n[TargetScore](../../bioc/html/TargetScore.html)\n,\n[TCGAbiolinks](../../bioc/html/TCGAbiolinks.html)\n,\n[TFutils](../../bioc/html/TFutils.html)\n,\n[tkWidgets](../../bioc/html/tkWidgets.html)\n,\n[TOP](../../bioc/html/TOP.html)\n,\n[TypeInfo](../../bioc/html/TypeInfo.html)\n,\n[vbmp](../../bioc/html/vbmp.html)\n,\n[widgetTools](../../bioc/html/widgetTools.html)\n,\n[yeastExpData](../../data/experiment/html/yeastExpData.html)\n,\n[yeastRNASeq](../../data/experiment/html/yeastRNASeq.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/Biobase/)"
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/Biobase.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:02:19.430537+00:00",
+      "content": "Suggests\ntools,\n[tkWidgets](../../bioc/html/tkWidgets.html)\n,\n[ALL](../../data/experiment/html/ALL.html)\n,\n[RUnit](http://cran.rstudio.com/web/packages/RUnit/index.html)\n,\n[golubEsets](../../data/experiment/html/golubEsets.html)\n,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n,\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n,\n[limma](../../bioc/html/limma.html)\nLinking To\nEnhances\nDepends On Me\n[ACME](../../bioc/html/ACME.html)\n,\n[affy](../../bioc/html/affy.html)\n,\n[affycomp](../../bioc/html/affycomp.html)\n,\n[affyContam](../../bioc/html/affyContam.html)\n,\n[affycoretools](../../bioc/html/affycoretools.html)\n,\n[affyPLM](../../bioc/html/affyPLM.html)\n,\n[AGDEX](../../bioc/html/AGDEX.html)\n,\n[AIMS](../../bioc/html/AIMS.html)\n,\n[altcdfenvs](../../bioc/html/altcdfenvs.html)\n,\n[annaffy](../../bioc/html/annaffy.html)\n,\n[AnnotationDbi](../../bioc/html/AnnotationDbi.html)\n,\n[AnnotationForge](../../bioc/html/AnnotationForge.html)\n,\n[ArrayExpress](../../bioc/html/ArrayExpress.html)\n,\n[arrayMvout](../../bioc/html/arrayMvout.html)\n,\n[BAGS](../../bioc/html/BAGS.html)\n,\n[bandle](../../bioc/html/bandle.html)\n,\n[beadarray](../../bioc/html/beadarray.html)\n,\n[BicARE](../../bioc/html/BicARE.html)\n,\n[bigmelon](../../bioc/html/bigmelon.html)\n,\n[BioMVCClass](../../bioc/html/BioMVCClass.html)\n,\n[BioQC](../../bioc/html/BioQC.html)\n,\n[BLMA](../../bioc/html/BLMA.html)\n,\n[borealis](../../bioc/html/borealis.html)\n,\n[CAMERA](../../bioc/html/CAMERA.html)\n,\n[cancerclass](../../bioc/html/cancerclass.html)\n,\n[casper](../../bioc/html/casper.html)\n,\n[Category](../../bioc/html/Category.html)\n,\n[categoryCompare](../../bioc/html/categoryCompare.html)\n,\n[CCPROMISE](../../bioc/html/CCPROMISE.html)\n,\n[CGHbase](../../bioc/html/CGHbase.html)\n,\n[CGHcall](../../bioc/html/CGHcall.html)\n,\n[CGHregions](../../bioc/html/CGHregions.html)\n,\n[clippda](../../bioc/html/clippda.html)\n,\n[clusterStab](../../bioc/html/clusterStab.html)\n,\n[CMA](../../bioc/html/CMA.html)\n,\n[cn.farms](../../bioc/html/cn.farms.html)\n,\n[codelink](../../bioc/html/codelink.html)\n,\n[convert](../../bioc/html/convert.html)\n,\n[copa](../../bioc/html/copa.html)\n,\n[covEB](../../bioc/html/covEB.html)\n,\n[covRNA](../../bioc/html/covRNA.html)\n,\n[CytoMDS](../../bioc/html/CytoMDS.html)\n,\n[DEXSeq](../../bioc/html/DEXSeq.html)\n,\n[DFP](../../bioc/html/DFP.html)\n,\n[diggit](../../bioc/html/diggit.html)\n,\n[doppelgangR](../../bioc/html/doppelgangR.html)\n,\n[DSS](../../bioc/html/DSS.html)\n,\n[dyebias](../../bioc/html/dyebias.html)\n,\n[EBarrays](../../bioc/html/EBarrays.html)\n,\n[EDASeq](../../bioc/html/EDASeq.html)\n,\n[edge](../../bioc/html/edge.html)\n,\n[EGSEA](../../bioc/html/EGSEA.html)\n,\n[epigenomix](../../bioc/html/epigenomix.html)\n,\n[epivizrData](../../bioc/html/epivizrData.html)\n,\n[ExiMiR](../../bioc/html/ExiMiR.html)\n,\n[ExpressionAtlas](../../bioc/html/ExpressionAtlas.html)\n,\n[fabia](../../bioc/html/fabia.html)\n,\n[factDesign](../../bioc/html/factDesign.html)\n,\n[fastseg](../../bioc/html/fastseg.html)\n,\n[flowBeads](../../bioc/html/flowBeads.html)\n,\n[frma](../../bioc/html/frma.html)\n,\n[gaga](../../bioc/html/gaga.html)\n,\n[GeneMeta](../../bioc/html/GeneMeta.html)\n,\n[geneplotter](../../bioc/html/geneplotter.html)\n,\n[geneRecommender](../../bioc/html/geneRecommender.html)\n,\n[GeneRegionScan](../../bioc/html/GeneRegionScan.html)\n,\n[GeneSelectMMD](../../bioc/html/GeneSelectMMD.html)\n,\n[geNetClassifier](../../bioc/html/geNetClassifier.html)\n,\n[GeoDiff](../../bioc/html/GeoDiff.html)\n,\n[GeomxTools](../../bioc/html/GeomxTools.html)\n,\n[GEOquery](../../bioc/html/GEOquery.html)\n,\n[GOexpress](../../bioc/html/GOexpress.html)\n,\n[goProfiles](../../bioc/html/goProfiles.html)\n,\n[GOstats](../../bioc/html/GOstats.html)\n,\n[GSEABase](../../bioc/html/GSEABase.html)\n,\n[GSEABenchmarkeR](../../bioc/html/GSEABenchmarkeR.html)\n,\n[GSEAlm](../../bioc/html/GSEAlm.html)\n,\n[GWASTools](../../bioc/html/GWASTools.html)\n,\n[hapFabia](../../bioc/html/hapFabia.html)\n,\n[HELP](../../bioc/html/HELP.html)\n,\n[hopach](../../bioc/html/hopach.html)\n,\n[HTqPCR](../../bioc/html/HTqPCR.html)\n,\n[HybridMTest](../../bioc/html/HybridMTest.html)\n,\n[iCheck](../../bioc/html/iCheck.html)\n,\n[IdeoViz](../../bioc/html/IdeoViz.html)\n,\n[idiogram](../../bioc/html/idiogram.html)\n,\n[INSPEcT](../../bioc/html/INSPEcT.html)\n,\n[isobar](../../bioc/html/isobar.html)\n,\n[iterativeBMA](../../bioc/html/iterativeBMA.html)\n,\n[IVAS](../../bioc/html/IVAS.html)\n,\n[lumi](../../bioc/html/lumi.html)\n,\n[made4](../../bioc/html/made4.html)\n,\n[massiR](../../bioc/html/massiR.html)\n,\n[MEAL](../../bioc/html/MEAL.html)\n,\n[metagenomeSeq](../../bioc/html/metagenomeSeq.html)\n,\n[MethPed](../../bioc/html/MethPed.html)\n,\n[methylumi](../../bioc/html/methylumi.html)\n,\n[Mfuzz](../../bioc/html/Mfuzz.html)\n,\n[MiChip](../../bioc/html/MiChip.html)\n,\n[microbiomeExplorer](../../bioc/html/microbiomeExplorer.html)\n,\n[mimager](../../bioc/html/mimager.html)\n,\n[MiRaGE](../../bioc/html/MiRaGE.html)\n,\n[miRcomp](../../bioc/html/miRcomp.html)\n,\n[MLInterfaces](../../bioc/html/MLInterfaces.html)\n,\n[MMDiff2](../../bioc/html/MMDiff2.html)\n,\n[monocle](../../bioc/html/monocle.html)\n,\n[MSnbase](../../bioc/html/MSnbase.html)\n,\n[Mulcom](../../bioc/html/Mulcom.html)\n,\n[MultiDataSet](../../bioc/html/MultiDataSet.html)\n,\n[multtest](../../bioc/html/multtest.html)\n,\n[NanoStringDiff](../../bioc/html/NanoStringDiff.html)\n,\n[NanoStringNCTools](../../bioc/html/NanoStringNCTools.html)\n,\n[NanoTube](../../bioc/html/NanoTube.html)\n,\n[NOISeq](../../bioc/html/NOISeq.html)\n,\n[nondetects](../../bioc/html/nondetects.html)\n,\n[normalize450K](../../bioc/html/normalize450K.html)\n,\n[NormqPCR](../../bioc/html/NormqPCR.html)\n,\n[octad](../../bioc/html/octad.html)\n,\n[oligo](../../bioc/html/oligo.html)\n,\n[omicRexposome](../../bioc/html/omicRexposome.html)\n,\n[OrderedList](../../bioc/html/OrderedList.html)\n,\n[OTUbase](../../bioc/html/OTUbase.html)\n,\n[pandaR](../../bioc/html/pandaR.html)\n,\n[panp](../../bioc/html/panp.html)\n,\n[pcaMethods](../../bioc/html/pcaMethods.html)\n,\n[pdInfoBuilder](../../bioc/html/pdInfoBuilder.html)\n,\n[pepStat](../../bioc/html/pepStat.html)\n,\n[phenoTest](../../bioc/html/phenoTest.html)\n,\n[PLPE](../../bioc/html/PLPE.html)\n,\n[POWSC](../../bioc/html/POWSC.html)\n,\n[PREDA](../../bioc/html/PREDA.html)\n,\n[pRolocGUI](../../bioc/html/pRolocGUI.html)\n,\n[PROMISE](../../bioc/html/PROMISE.html)\n,\n[qpcrNorm](../../bioc/html/qpcrNorm.html)\n,\n[qPLEXanalyzer](../../bioc/html/qPLEXanalyzer.html)\n,\n[R453Plus1Toolbox](../../bioc/html/R453Plus1Toolbox.html)\n,\n[RbcBook1](../../bioc/html/RbcBook1.html)\n,\n[rbsurv](../../bioc/html/rbsurv.html)\n,\n[rcellminer](../../bioc/html/rcellminer.html)\n,\n[ReadqPCR](../../bioc/html/ReadqPCR.html)\n,\n[rexposome](../../bioc/html/rexposome.html)\n,\n[Rmagpie](../../bioc/html/Rmagpie.html)\n,\n[Rnits](../../bioc/html/Rnits.html)\n,\n[RTopper](../../bioc/html/RTopper.html)\n,\n[RUVSeq](../../bioc/html/RUVSeq.html)\n,\n[safe](../../bioc/html/safe.html)\n,\n[SCAN.UPC](../../bioc/html/SCAN.UPC.html)\n,\n[SeqGSEA](../../bioc/html/SeqGSEA.html)\n,\n[SigCheck](../../bioc/html/SigCheck.html)\n,\n[siggenes](../../bioc/html/siggenes.html)\n,\n[singleCellTK](../../bioc/html/singleCellTK.html)\n,\n[SpeCond](../../bioc/html/SpeCond.html)\n,\n[SPEM](../../bioc/html/SPEM.html)\n,\n[spkTools](../../bioc/html/spkTools.html)\n,\n[splineTimeR](../../bioc/html/splineTimeR.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[tigre](../../bioc/html/tigre.html)\n,\n[tilingArray](../../bioc/html/tilingArray.html)\n,\n[topGO](../../bioc/html/topGO.html)\n,\n[TPP](../../bioc/html/TPP.html)\n,\n[tRanslatome](../../bioc/html/tRanslatome.html)\n,\n[UNDO](../../bioc/html/UNDO.html)\n,\n[VegaMC](../../bioc/html/VegaMC.html)\n,\n[viper](../../bioc/html/viper.html)\n,\n[vsn](../../bioc/html/vsn.html)\n,\n[wateRmelon](../../bioc/html/wateRmelon.html)\n,\n[webbioc](../../bioc/html/webbioc.html)\n,\n[XDE](../../bioc/html/XDE.html)\n,\n[yarn](../../bioc/html/yarn.html)\n,\n[EuPathDB](../../data/annotation/html/EuPathDB.html)\n,\n[affycompData](../../data/experiment/html/affycompData.html)\n,\n[ALL](../../data/experiment/html/ALL.html)\n,\n[bcellViper](../../data/experiment/html/bcellViper.html)\n,\n[beadarrayExampleData](../../data/experiment/html/beadarrayExampleData.html)\n,\n[bladderbatch](../../data/experiment/html/bladderbatch.html)\n,\n[brgedata](../../data/experiment/html/brgedata.html)\n,\n[cancerdata](../../data/experiment/html/cancerdata.html)\n,\n[CCl4](../../data/experiment/html/CCl4.html)\n,\n[CLL](../../data/experiment/html/CLL.html)\n,\n[colonCA](../../data/experiment/html/colonCA.html)\n,\n[CRCL18](../../data/experiment/html/CRCL18.html)\n,\n[curatedBreastData](../../data/experiment/html/curatedBreastData.html)\n,\n[curatedCRCData](../../data/experiment/html/curatedCRCData.html)\n,\n[curatedOvarianData](../../data/experiment/html/curatedOvarianData.html)\n,\n[davidTiling](../../data/experiment/html/davidTiling.html)\n,\n[diggitdata](../../data/experiment/html/diggitdata.html)\n,\n[DLBCL](../../data/experiment/html/DLBCL.html)\n,\n[dressCheck](../../data/experiment/html/dressCheck.html)\n,\n[etec16s](../../data/experiment/html/etec16s.html)\n,\n[fabiaData](../../data/experiment/html/fabiaData.html)\n,\n[fibroEset](../../data/experiment/html/fibroEset.html)\n,\n[gaschYHS](../../data/experiment/html/gaschYHS.html)\n,\n[golubEsets](../../data/experiment/html/golubEsets.html)\n,\n[GSE103322](../../data/experiment/html/GSE103322.html)\n,\n[GSE13015](../../data/experiment/html/GSE13015.html)\n,\n[GSE62944](../../data/experiment/html/GSE62944.html)\n,\n[GSVAdata](../../data/experiment/html/GSVAdata.html)\n,\n[harbChIP](../../data/experiment/html/harbChIP.html)\n,\n[HumanAffyData](../../data/experiment/html/HumanAffyData.html)\n,\n[humanStemCell](../../data/experiment/html/humanStemCell.html)\n,\n[Iyer517](../../data/experiment/html/Iyer517.html)\n,\n[kidpack](../../data/experiment/html/kidpack.html)\n,\n[leeBamViews](../../data/experiment/html/leeBamViews.html)\n,\n[leukemiasEset](../../data/experiment/html/leukemiasEset.html)\n,\n[lumiBarnes](../../data/experiment/html/lumiBarnes.html)\n,\n[lungExpression](../../data/experiment/html/lungExpression.html)\n,\n[MAQCsubset](../../data/experiment/html/MAQCsubset.html)\n,\n[MetaGxBreast](../../data/experiment/html/MetaGxBreast.html)\n,\n[MetaGxOvarian](../../data/experiment/html/MetaGxOvarian.html)\n,\n[miRNATarget](../../data/experiment/html/miRNATarget.html)\n,\n[msd16s](../../data/experiment/html/msd16s.html)\n,\n[mvoutData](../../data/experiment/html/mvoutData.html)\n,\n[Neve2006](../../data/experiment/html/Neve2006.html)\n,\n[PREDAsampledata](../../data/experiment/html/PREDAsampledata.html)\n,\n[ProData](../../data/experiment/html/ProData.html)\n,\n[prostateCancerCamcap](../../data/experiment/html/prostateCancerCamcap.html)\n,\n[prostateCancerGrasso](../../data/experiment/html/prostateCancerGrasso.html)\n,\n[prostateCancerStockholm](../../data/experiment/html/prostateCancerStockholm.html)\n,\n[prostateCancerTaylor](../../data/experiment/html/prostateCancerTaylor.html)\n,\n[prostateCancerVarambally](../../data/experiment/html/prostateCancerVarambally.html)\n,\n[pumadata](../../data/experiment/html/pumadata.html)\n,\n[rcellminerData](../../data/experiment/html/rcellminerData.html)\n,\n[RUVnormalizeData](../../data/experiment/html/RUVnormalizeData.html)\n,\n[SpikeInSubset](../../data/experiment/html/SpikeInSubset.html)\n,\n[TCGAcrcmiRNA](../../data/experiment/html/TCGAcrcmiRNA.html)\n,\n[TCGAcrcmRNA](../../data/experiment/html/TCGAcrcmRNA.html)\n,\n[tweeDEseqCountData](../../data/experiment/html/tweeDEseqCountData.html)\n,\n[yeastCC](../../data/experiment/html/yeastCC.html)\n,\n[coreheat](http://cran.rstudio.com/web/packages/coreheat/index.html)\n,\n[crmn](http://cran.rstudio.com/web/packages/crmn/index.html)\n,\n[eLNNpairedCov](http://cran.rstudio.com/web/packages/eLNNpairedCov/index.html)\n,\n[GWASbyCluster](http://cran.rstudio.com/web/packages/GWASbyCluster/index.html)\n,\n[heatmapFlex](http://cran.rstudio.com/web/packages/heatmapFlex/index.html)\n,\n[lmQCM](http://cran.rstudio.com/web/packages/lmQCM/index.html)\n,\n[MM2Sdata](http://cran.rstudio.com/web/packages/MM2Sdata/index.html)\n,\n[MMDvariance](http://cran.rstudio.com/web/packages/MMDvariance/index.html)\n,\n[propOverlap](http://cran.rstudio.com/web/packages/propOverlap/index.html)\nImports Me\n[a4Base](../../bioc/html/a4Base.html)\n,\n[a4Classif](../../bioc/html/a4Classif.html)\n,\n[a4Core](../../bioc/html/a4Core.html)\n,\n[a4Preproc](../../bioc/html/a4Preproc.html)\n,\n[ABarray](../../bioc/html/ABarray.html)\n,\n[ACE](../../bioc/html/ACE.html)\n,\n[aCGH](../../bioc/html/aCGH.html)\n,\n[adSplit](../../bioc/html/adSplit.html)\n,\n[affyILM](../../bioc/html/affyILM.html)\n,\n[AgiMicroRna](../../bioc/html/AgiMicroRna.html)\n,\n[ANF](../../bioc/html/ANF.html)\n,\n[annmap](../../bioc/html/annmap.html)\n,\n[annotate](../../bioc/html/annotate.html)\n,\n[AnnotationHubData](../../bioc/html/AnnotationHubData.html)\n,\n[annotationTools](../../bioc/html/annotationTools.html)\n,\n[arrayQualityMetrics](../../bioc/html/arrayQualityMetrics.html)\n,\n[attract](../../bioc/html/attract.html)\n,\n[ballgown](../../bioc/html/ballgown.html)\n,\n[BASiCS](../../bioc/html/BASiCS.html)\n,\n[BayesKnockdown](../../bioc/html/BayesKnockdown.html)\n,\n[BgeeDB](../../bioc/html/BgeeDB.html)\n,\n[biobroom](../../bioc/html/biobroom.html)\n,\n[bioCancer](../../bioc/html/bioCancer.html)\n,\n[biocViews](../../bioc/html/biocViews.html)\n,\n[BioNet](../../bioc/html/BioNet.html)\n,\n[biosigner](../../bioc/html/biosigner.html)\n,\n[biscuiteer](../../bioc/html/biscuiteer.html)\n,\n[BiSeq](../../bioc/html/BiSeq.html)\n,\n[blima](../../bioc/html/blima.html)\n,\n[bnem](../../bioc/html/bnem.html)\n,\n[BreastSubtypeR](../../bioc/html/BreastSubtypeR.html)\n,\n[BSgenomeForge](../../bioc/html/BSgenomeForge.html)\n,\n[bsseq](../../bioc/html/bsseq.html)\n,\n[CAFE](../../bioc/html/CAFE.html)\n,\n[canceR](../../bioc/html/canceR.html)\n,\n[Cardinal](../../bioc/html/Cardinal.html)\n,\n[CellTrails](../../bioc/html/CellTrails.html)\n,\n[cfdnakit](../../bioc/html/cfdnakit.html)\n,\n[CGHnormaliter](../../bioc/html/CGHnormaliter.html)\n,\n[ChIPQC](../../bioc/html/ChIPQC.html)\n,\n[ChIPXpress](../../bioc/html/ChIPXpress.html)\n,\n[ChromHeatMap](../../bioc/html/ChromHeatMap.html)\n,\n[cicero](../../bioc/html/cicero.html)\n,\n[clipper](../../bioc/html/clipper.html)\n,\n[CluMSID](../../bioc/html/CluMSID.html)\n,\n[cn.mops](../../bioc/html/cn.mops.html)\n,\n[COCOA](../../bioc/html/COCOA.html)\n,\n[cogena](../../bioc/html/cogena.html)\n,\n[combi](../../bioc/html/combi.html)\n,\n[CompoundDb](../../bioc/html/CompoundDb.html)\n,\n[ConsensusClusterPlus](../../bioc/html/ConsensusClusterPlus.html)\n,\n[consensusOV](../../bioc/html/consensusOV.html)\n,\n[coRdon](../../bioc/html/coRdon.html)\n,\n[CoreGx](../../bioc/html/CoreGx.html)\n,\n[crlmm](../../bioc/html/crlmm.html)\n,\n[cyanoFilter](../../bioc/html/cyanoFilter.html)\n,\n[cycle](../../bioc/html/cycle.html)\n,\n[cydar](../../bioc/html/cydar.html)\n,\n[CytoML](../../bioc/html/CytoML.html)\n,\n[DAPAR](../../bioc/html/DAPAR.html)\n,\n[ddCt](../../bioc/html/ddCt.html)\n,\n[DEGreport](../../bioc/html/DEGreport.html)\n,\n[DESeq2](../../bioc/html/DESeq2.html)\n,\n[destiny](../../bioc/html/destiny.html)\n,\n[DExMA](../../bioc/html/DExMA.html)\n,\n[discordant](../../bioc/html/discordant.html)\n,\n[easyRNASeq](../../bioc/html/easyRNASeq.html)\n,\n[EBarrays](../../bioc/html/EBarrays.html)\n,\n[ecolitk](../../bioc/html/ecolitk.html)\n,\n[EGAD](../../bioc/html/EGAD.html)\n,\n[ensembldb](../../bioc/html/ensembldb.html)\n,\n[EpiMix](../../bioc/html/EpiMix.html)\n,\n[esetVis](../../bioc/html/esetVis.html)\n,\n[ExiMiR](../../bioc/html/ExiMiR.html)\n,\n[ffpe](../../bioc/html/ffpe.html)\n,\n[findIPs](../../bioc/html/findIPs.html)\n,\n[flowClust](../../bioc/html/flowClust.html)\n,\n[flowCore](../../bioc/html/flowCore.html)\n,\n[flowFP](../../bioc/html/flowFP.html)\n,\n[flowMatch](../../bioc/html/flowMatch.html)\n,\n[flowMeans](../../bioc/html/flowMeans.html)\n,\n[flowSpecs](../../bioc/html/flowSpecs.html)\n,\n[flowStats](../../bioc/html/flowStats.html)\n,\n[flowViz](../../bioc/html/flowViz.html)\n,\n[flowWorkspace](../../bioc/html/flowWorkspace.html)\n,\n[FRASER](../../bioc/html/FRASER.html)\n,\n[frma](../../bioc/html/frma.html)\n,\n[frmaTools](../../bioc/html/frmaTools.html)\n,\n[gCrisprTools](../../bioc/html/gCrisprTools.html)\n,\n[gcrma](../../bioc/html/gcrma.html)\n,\n[gemma.R](../../bioc/html/gemma.R.html)\n,\n[geneClassifiers](../../bioc/html/geneClassifiers.html)\n,\n[GeneExpressionSignature](../../bioc/html/GeneExpressionSignature.html)\n,\n[genefilter](../../bioc/html/genefilter.html)\n,\n[GeneMeta](../../bioc/html/GeneMeta.html)\n,\n[geneRecommender](../../bioc/html/geneRecommender.html)\n,\n[GeneRegionScan](../../bioc/html/GeneRegionScan.html)\n,\n[GENESIS](../../bioc/html/GENESIS.html)\n,\n[GenomicInteractions](../../bioc/html/GenomicInteractions.html)\n,\n[GenomicScores](../../bioc/html/GenomicScores.html)\n,\n[GenomicSuperSignature](../../bioc/html/GenomicSuperSignature.html)\n,\n[GEOsubmission](../../bioc/html/GEOsubmission.html)\n,\n[gep2pep](../../bioc/html/gep2pep.html)\n,\n[ggbio](../../bioc/html/ggbio.html)\n,\n[GlobalAncova](../../bioc/html/GlobalAncova.html)\n,\n[globaltest](../../bioc/html/globaltest.html)\n,\n[gmapR](../../bioc/html/gmapR.html)\n,\n[GSRI](../../bioc/html/GSRI.html)\n,\n[GSVA](../../bioc/html/GSVA.html)\n,\n[Gviz](../../bioc/html/Gviz.html)\n,\n[HEM](../../bioc/html/HEM.html)\n,\n[hermes](../../bioc/html/hermes.html)\n,\n[HTqPCR](../../bioc/html/HTqPCR.html)\n,\n[HTSFilter](../../bioc/html/HTSFilter.html)\n,\n[infinityFlow](../../bioc/html/infinityFlow.html)\n,\n[IsoformSwitchAnalyzeR](../../bioc/html/IsoformSwitchAnalyzeR.html)\n,\n[isomiRs](../../bioc/html/isomiRs.html)\n,\n[katdetectr](../../bioc/html/katdetectr.html)\n,\n[kissDE](../../bioc/html/kissDE.html)\n,\n[LiquidAssociation](../../bioc/html/LiquidAssociation.html)\n,\n[LRBaseDbi](../../bioc/html/LRBaseDbi.html)\n,\n[makecdfenv](../../bioc/html/makecdfenv.html)\n,\n[MAPFX](../../bioc/html/MAPFX.html)\n,\n[maSigPro](../../bioc/html/maSigPro.html)\n,\n[MAST](../../bioc/html/MAST.html)\n,\n[mastR](../../bioc/html/mastR.html)\n,\n[mBPCR](../../bioc/html/mBPCR.html)\n,\n[MeSHDbi](../../bioc/html/MeSHDbi.html)\n,\n[metaseqR2](../../bioc/html/metaseqR2.html)\n,\n[MethylAid](../../bioc/html/MethylAid.html)\n,\n[methylCC](../../bioc/html/methylCC.html)\n,\n[methylclock](../../bioc/html/methylclock.html)\n,\n[methylumi](../../bioc/html/methylumi.html)\n,\n[MiChip](../../bioc/html/MiChip.html)\n,\n[microbiomeDASim](../../bioc/html/microbiomeDASim.html)\n,\n[minfi](../../bioc/html/minfi.html)\n,\n[MinimumDistance](../../bioc/html/MinimumDistance.html)\n,\n[MiPP](../../bioc/html/MiPP.html)\n,\n[MIRA](../../bioc/html/MIRA.html)\n,\n[miRSM](../../bioc/html/miRSM.html)\n,\n[missMethyl](../../bioc/html/missMethyl.html)\n,\n[MLSeq](../../bioc/html/MLSeq.html)\n,\n[mogsa](../../bioc/html/mogsa.html)\n,\n[Moonlight2R](../../bioc/html/Moonlight2R.html)\n,\n[MoonlightR](../../bioc/html/MoonlightR.html)\n,\n[MSnID](../../bioc/html/MSnID.html)\n,\n[MultiAssayExperiment](../../bioc/html/MultiAssayExperiment.html)\n,\n[MultiRNAflow](../../bioc/html/MultiRNAflow.html)\n,\n[multiscan](../../bioc/html/multiscan.html)\n,\n[mzR](../../bioc/html/mzR.html)\n,\n[npGSEA](../../bioc/html/npGSEA.html)\n,\n[nucleR](../../bioc/html/nucleR.html)\n,\n[OAtools](../../bioc/html/OAtools.html)\n,\n[oligoClasses](../../bioc/html/oligoClasses.html)\n,\n[omicade4](../../bioc/html/omicade4.html)\n,\n[omicsViewer](../../bioc/html/omicsViewer.html)\n,\n[omXplore](../../bioc/html/omXplore.html)\n,\n[ontoProc](../../bioc/html/ontoProc.html)\n,\n[openCyto](../../bioc/html/openCyto.html)\n,\n[oposSOM](../../bioc/html/oposSOM.html)\n,\n[oppar](../../bioc/html/oppar.html)\n,\n[OrganismDbi](../../bioc/html/OrganismDbi.html)\n,\n[panp](../../bioc/html/panp.html)\n,\n[phantasus](../../bioc/html/phantasus.html)\n,\n[phantasusLite](../../bioc/html/phantasusLite.html)\n,\n[PharmacoGx](../../bioc/html/PharmacoGx.html)\n,\n[phyloseq](../../bioc/html/phyloseq.html)\n,\n[piano](../../bioc/html/piano.html)\n,\n[plgem](../../bioc/html/plgem.html)\n,\n[plier](../../bioc/html/plier.html)\n,\n[podkat](../../bioc/html/podkat.html)\n,\n[prebs](../../bioc/html/prebs.html)\n,\n[PrInCE](../../bioc/html/PrInCE.html)\n,\n[proBatch](../../bioc/html/proBatch.html)\n,\n[progeny](../../bioc/html/progeny.html)\n,\n[pRoloc](../../bioc/html/pRoloc.html)\n,\n[PROMISE](../../bioc/html/PROMISE.html)\n,\n[PRONE](../../bioc/html/PRONE.html)\n,\n[PROPS](../../bioc/html/PROPS.html)\n,\n[Prostar](../../bioc/html/Prostar.html)\n,\n[protGear](../../bioc/html/protGear.html)\n,\n[ptairMS](../../bioc/html/ptairMS.html)\n,\n[puma](../../bioc/html/puma.html)\n,\n[PureCN](../../bioc/html/PureCN.html)\n,\n[pvac](../../bioc/html/pvac.html)\n,\n[pvca](../../bioc/html/pvca.html)\n,\n[qcmetrics](../../bioc/html/qcmetrics.html)\n,\n[QDNAseq](../../bioc/html/QDNAseq.html)\n,\n[QFeatures](../../bioc/html/QFeatures.html)\n,\n[qpgraph](../../bioc/html/qpgraph.html)\n,\n[quantiseqr](../../bioc/html/quantiseqr.html)\n,\n[quantro](../../bioc/html/quantro.html)\n,\n[QuasR](../../bioc/html/QuasR.html)\n,\n[qusage](../../bioc/html/qusage.html)\n,\n[RadioGx](../../bioc/html/RadioGx.html)\n,\n[randPack](../../bioc/html/randPack.html)\n,\n[ReactomeGSA](../../bioc/html/ReactomeGSA.html)\n,\n[RIVER](../../bioc/html/RIVER.html)\n,\n[Rmagpie](../../bioc/html/Rmagpie.html)\n,\n[RMassBank](../../bioc/html/RMassBank.html)\n,\n[RNAseqCovarImpute](../../bioc/html/RNAseqCovarImpute.html)\n,\n[roastgsa](../../bioc/html/roastgsa.html)\n,\n[rols](../../bioc/html/rols.html)\n,\n[ropls](../../bioc/html/ropls.html)\n,\n[ROTS](../../bioc/html/ROTS.html)\n,\n[rqubic](../../bioc/html/rqubic.html)\n,\n[rScudo](../../bioc/html/rScudo.html)\n,\n[Rtpca](../../bioc/html/Rtpca.html)\n,\n[RUVnormalize](../../bioc/html/RUVnormalize.html)\n,\n[scmap](../../bioc/html/scmap.html)\n,\n[scTGIF](../../bioc/html/scTGIF.html)\n,\n[SeqVarTools](../../bioc/html/SeqVarTools.html)\n,\n[shinyMethyl](../../bioc/html/shinyMethyl.html)\n,\n[ShortRead](../../bioc/html/ShortRead.html)\n,\n[SigsPack](../../bioc/html/SigsPack.html)\n,\n[sigsquared](../../bioc/html/sigsquared.html)\n,\n[singscore](../../bioc/html/singscore.html)\n,\n[sitadela](../../bioc/html/sitadela.html)\n,\n[sketchR](../../bioc/html/sketchR.html)\n,\n[SmartPhos](../../bioc/html/SmartPhos.html)\n,\n[SomaticSignatures](../../bioc/html/SomaticSignatures.html)\n,\n[SpatialDecon](../../bioc/html/SpatialDecon.html)\n,\n[SpatialFeatureExperiment](../../bioc/html/SpatialFeatureExperiment.html)\n,\n[SpatialOmicsOverlay](../../bioc/html/SpatialOmicsOverlay.html)\n,\n[spkTools](../../bioc/html/spkTools.html)\n,\n[SplineDV](../../bioc/html/SplineDV.html)\n,\n[SPONGE](../../bioc/html/SPONGE.html)\n,\n[standR](../../bioc/html/standR.html)\n,\n[STATegRa](../../bioc/html/STATegRa.html)\n,\n[subSeq](../../bioc/html/subSeq.html)\n,\n[TDbasedUFEadv](../../bioc/html/TDbasedUFEadv.html)\n,\n[TEQC](../../bioc/html/TEQC.html)\n,\n[TFBSTools](../../bioc/html/TFBSTools.html)\n,\n[tidyFlowCore](../../bioc/html/tidyFlowCore.html)\n,\n[timecourse](../../bioc/html/timecourse.html)\n,\n[TMixClust](../../bioc/html/TMixClust.html)\n,\n[TnT](../../bioc/html/TnT.html)\n,\n[topdownr](../../bioc/html/topdownr.html)\n,\n[ToxicoGx](../../bioc/html/ToxicoGx.html)\n,\n[tradeSeq](../../bioc/html/tradeSeq.html)\n,\n[TTMap](../../bioc/html/TTMap.html)\n,\n[twilight](../../bioc/html/twilight.html)\n,\n[txdbmaker](../../bioc/html/txdbmaker.html)\n,\n[uSORT](../../bioc/html/uSORT.html)\n,\n[VanillaICE](../../bioc/html/VanillaICE.html)\n,\n[variancePartition](../../bioc/html/variancePartition.html)\n,\n[VariantAnnotation](../../bioc/html/VariantAnnotation.html)\n,\n[VariantFiltering](../../bioc/html/VariantFiltering.html)\n,\n[VariantTools](../../bioc/html/VariantTools.html)\n,\n[vidger](../../bioc/html/vidger.html)\n,\n[vulcan](../../bioc/html/vulcan.html)\n,\n[wateRmelon](../../bioc/html/wateRmelon.html)\n,\n[wpm](../../bioc/html/wpm.html)\n,\n[xcms](../../bioc/html/xcms.html)\n,\n[Xeva](../../bioc/html/Xeva.html)\n,\n[BloodCancerMultiOmics2017](../../data/experiment/html/BloodCancerMultiOmics2017.html)\n,\n[DeSousa2013](../../data/experiment/html/DeSousa2013.html)\n,\n[DExMAdata](../../data/experiment/html/DExMAdata.html)\n,\n[Fletcher2013a](../../data/experiment/html/Fletcher2013a.html)\n,\n[GSE13015](../../data/experiment/html/GSE13015.html)\n,\n[hgu133plus2CellScore](../../data/experiment/html/hgu133plus2CellScore.html)\n,\n[Hiiragi2013](../../data/experiment/html/Hiiragi2013.html)\n,\n[IHWpaper](../../data/experiment/html/IHWpaper.html)\n,\n[KEGGandMetacoreDzPathwaysGEO](../../data/experiment/html/KEGGandMetacoreDzPathwaysGEO.html)\n,\n[KEGGdzPathwaysGEO](../../data/experiment/html/KEGGdzPathwaysGEO.html)\n,\n[mcsurvdata](../../data/experiment/html/mcsurvdata.html)\n,\n[pRolocdata](../../data/experiment/html/pRolocdata.html)\n,\n[seqc](../../data/experiment/html/seqc.html)\n,\n[signatureSearchData](../../data/experiment/html/signatureSearchData.html)\n,\n[ExpHunterSuite](../../workflows/html/ExpHunterSuite.html)\n,\n[ExpressionNormalizationWorkflow](../../workflows/html/ExpressionNormalizationWorkflow.html)\n,\n[GeoMxWorkflows](../../workflows/html/GeoMxWorkflows.html)\n,\n[AnnoProbe](http://cran.rstudio.com/web/packages/AnnoProbe/index.html)\n,\n[bapred](http://cran.rstudio.com/web/packages/bapred/index.html)\n,\n[CIARA](http://cran.rstudio.com/web/packages/CIARA/index.html)\n,\n[ClassComparison](http://cran.rstudio.com/web/packages/ClassComparison/index.html)\n,\n[ClassDiscovery](http://cran.rstudio.com/web/packages/ClassDiscovery/index.html)\n,\n[D4TAlink.light](http://cran.rstudio.com/web/packages/D4TAlink.light/index.html)\n,\n[FMradio](http://cran.rstudio.com/web/packages/FMradio/index.html)\n,\n[geneExpressionFromGEO](http://cran.rstudio.com/web/packages/geneExpressionFromGEO/index.html)\n,\n[GSEMA](http://cran.rstudio.com/web/packages/GSEMA/index.html)\n,\n[IntegratedJM](http://cran.rstudio.com/web/packages/IntegratedJM/index.html)\n,\n[maGUI](http://cran.rstudio.com/web/packages/maGUI/index.html)\n,\n[nlcv](http://cran.rstudio.com/web/packages/nlcv/index.html)\n,\n[NMF](http://cran.rstudio.com/web/packages/NMF/index.html)\n,\n[PCAPAM50](http://cran.rstudio.com/web/packages/PCAPAM50/index.html)\n,\n[RCPA](http://cran.rstudio.com/web/packages/RCPA/index.html)\n,\n[RobLox](http://cran.rstudio.com/web/packages/RobLox/index.html)\n,\n[RPPanalyzer](http://cran.rstudio.com/web/packages/RPPanalyzer/index.html)\n,\n[SCdeconR](http://cran.rstudio.com/web/packages/SCdeconR/index.html)\n,\n[scPOEM](http://cran.rstudio.com/web/packages/scPOEM/index.html)\n,\n[ssizeRNA](http://cran.rstudio.com/web/packages/ssizeRNA/index.html)\n,\n[TailRank](http://cran.rstudio.com/web/packages/TailRank/index.html)\nSuggests Me\n[AUCell](../../bioc/html/AUCell.html)\n,\n[autonomics](../../bioc/html/autonomics.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[CellMapper](../../bioc/html/CellMapper.html)\n,\n[clustComp](../../bioc/html/clustComp.html)\n,\n[ClusterGVis](../../bioc/html/ClusterGVis.html)\n,\n[coseq](../../bioc/html/coseq.html)\n,\n[cypress](../../bioc/html/cypress.html)\n,\n[dar](../../bioc/html/dar.html)\n,\n[DART](../../bioc/html/DART.html)\n,\n[dcanr](../../bioc/html/dcanr.html)\n,\n[dearseq](../../bioc/html/dearseq.html)\n,\n[DeconvoBuddies](../../bioc/html/DeconvoBuddies.html)\n,\n[DspikeIn](../../bioc/html/DspikeIn.html)\n,\n[edgeR](../../bioc/html/edgeR.html)\n,\n[EnMCB](../../bioc/html/EnMCB.html)\n,\n[EpiDISH](../../bioc/html/EpiDISH.html)\n,\n[epivizr](../../bioc/html/epivizr.html)\n,\n[epivizrChart](../../bioc/html/epivizrChart.html)\n,\n[epivizrStandalone](../../bioc/html/epivizrStandalone.html)\n,\n[genefu](../../bioc/html/genefu.html)\n,\n[GENIE3](../../bioc/html/GENIE3.html)\n,\n[GenomicPlot](../../bioc/html/GenomicPlot.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[GSAR](../../bioc/html/GSAR.html)\n,\n[GSgalgoR](../../bioc/html/GSgalgoR.html)\n,\n[Heatplus](../../bioc/html/Heatplus.html)\n,\n[kebabs](../../bioc/html/kebabs.html)\n,\n[les](../../bioc/html/les.html)\n,\n[limma](../../bioc/html/limma.html)\n,\n[M3Drop](../../bioc/html/M3Drop.html)\n,\n[mCSEA](../../bioc/html/mCSEA.html)\n,\n[messina](../../bioc/html/messina.html)\n,\n[mitology](../../bioc/html/mitology.html)\n,\n[MOSim](../../bioc/html/MOSim.html)\n,\n[msa](../../bioc/html/msa.html)\n,\n[multiClust](../../bioc/html/multiClust.html)\n,\n[OSAT](../../bioc/html/OSAT.html)\n,\n[pathMED](../../bioc/html/pathMED.html)\n,\n[PCAtools](../../bioc/html/PCAtools.html)\n,\n[PLSDAbatch](../../bioc/html/PLSDAbatch.html)\n,\n[RFGeneRank](../../bioc/html/RFGeneRank.html)\n,\n[ribosomeProfilingQC](../../bioc/html/ribosomeProfilingQC.html)\n,\n[ROC](../../bioc/html/ROC.html)\n,\n[RTCGA](../../bioc/html/RTCGA.html)\n,\n[scater](../../bioc/html/scater.html)\n,\n[scmeth](../../bioc/html/scmeth.html)\n,\n[SeqArray](../../bioc/html/SeqArray.html)\n,\n[sparrow](../../bioc/html/sparrow.html)\n,\n[spatialHeatmap](../../bioc/html/spatialHeatmap.html)\n,\n[stageR](../../bioc/html/stageR.html)\n,\n[survcomp](../../bioc/html/survcomp.html)\n,\n[TargetScore](../../bioc/html/TargetScore.html)\n,\n[TCGAbiolinks](../../bioc/html/TCGAbiolinks.html)\n,\n[TFutils](../../bioc/html/TFutils.html)\n,\n[tkWidgets](../../bioc/html/tkWidgets.html)\n,\n[TOP](../../bioc/html/TOP.html)\n,\n[vbmp](../../bioc/html/vbmp.html)\n,\n[widgetTools](../../bioc/html/widgetTools.html)\n,\n[biotmleData](../../data/experiment/html/biotmleData.html)\n,\n[breastCancerMAINZ](../../data/experiment/html/breastCancerMAINZ.html)\n,\n[breastCancerNKI](../../data/experiment/html/breastCancerNKI.html)\n,\n[breastCancerTRANSBIG](../../data/experiment/html/breastCancerTRANSBIG.html)\n,\n[breastCancerUNT](../../data/experiment/html/breastCancerUNT.html)\n,\n[breastCancerUPP](../../data/experiment/html/breastCancerUPP.html)\n,\n[breastCancerVDX](../../data/experiment/html/breastCancerVDX.html)\n,\n[dorothea](../../data/experiment/html/dorothea.html)\n,\n[dyebiasexamples](../../data/experiment/html/dyebiasexamples.html)\n,\n[HMP16SData](../../data/experiment/html/HMP16SData.html)\n,\n[HMP2Data](../../data/experiment/html/HMP2Data.html)\n,\n[mammaPrintData](../../data/experiment/html/mammaPrintData.html)\n,\n[mtbls2](../../data/experiment/html/mtbls2.html)\n,\n[RegParallel](../../data/experiment/html/RegParallel.html)\n,\n[rheumaticConditionWOLLBOLD](../../data/experiment/html/rheumaticConditionWOLLBOLD.html)\n,\n[seventyGeneData](../../data/experiment/html/seventyGeneData.html)\n,\n[yeastExpData](../../data/experiment/html/yeastExpData.html)\n,\n[yeastRNASeq](../../data/experiment/html/yeastRNASeq.html)\n,\n[amap](http://cran.rstudio.com/web/packages/amap/index.html)\n,\n[aroma.affymetrix](http://cran.rstudio.com/web/packages/aroma.affymetrix/index.html)\n,\n[BaseSet](http://cran.rstudio.com/web/packages/BaseSet/index.html)\n,\n[CimpleG](http://cran.rstudio.com/web/packages/CimpleG/index.html)\n,\n[clValid](http://cran.rstudio.com/web/packages/clValid/index.html)\n,\n[CrossValidate](http://cran.rstudio.com/web/packages/CrossValidate/index.html)\n,\n[distrDoc](http://cran.rstudio.com/web/packages/distrDoc/index.html)\n,\n[GenAlgo](http://cran.rstudio.com/web/packages/GenAlgo/index.html)\n,\n[ggpicrust2](http://cran.rstudio.com/web/packages/ggpicrust2/index.html)\n,\n[hexbin](http://cran.rstudio.com/web/packages/hexbin/index.html)\n,\n[HTSCluster](http://cran.rstudio.com/web/packages/HTSCluster/index.html)\n,\n[isatabr](http://cran.rstudio.com/web/packages/isatabr/index.html)\n,\n[MetabolSSMF](http://cran.rstudio.com/web/packages/MetabolSSMF/index.html)\n,\n[mi4p](http://cran.rstudio.com/web/packages/mi4p/index.html)\n,\n[Modeler](http://cran.rstudio.com/web/packages/Modeler/index.html)\n,\n[multiclassPairs](http://cran.rstudio.com/web/packages/multiclassPairs/index.html)\n,\n[NACHO](http://cran.rstudio.com/web/packages/NACHO/index.html)\n,\n[omicsTools](http://cran.rstudio.com/web/packages/omicsTools/index.html)\n,\n[ordinalbayes](http://cran.rstudio.com/web/packages/ordinalbayes/index.html)\n,\n[Patterns](http://cran.rstudio.com/web/packages/Patterns/index.html)\n,\n[rsconnect](http://cran.rstudio.com/web/packages/rsconnect/index.html)\n,\n[Seurat](http://cran.rstudio.com/web/packages/Seurat/index.html)\n,\n[sigminer](http://cran.rstudio.com/web/packages/sigminer/index.html)\n,\n[SomaDataIO](http://cran.rstudio.com/web/packages/SomaDataIO/index.html)\n,\n[tinyarray](http://cran.rstudio.com/web/packages/tinyarray/index.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Biobase/)"
+    },
+    {
+      "url": "https://bioconductor.org/packages/Biobase",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:02:21.835665+00:00",
+      "content": "Suggests\ntools,\n[tkWidgets](../../bioc/html/tkWidgets.html)\n,\n[ALL](../../data/experiment/html/ALL.html)\n,\n[RUnit](http://cran.rstudio.com/web/packages/RUnit/index.html)\n,\n[golubEsets](../../data/experiment/html/golubEsets.html)\n,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n,\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n,\n[limma](../../bioc/html/limma.html)\nLinking To\nEnhances\nDepends On Me\n[ACME](../../bioc/html/ACME.html)\n,\n[affy](../../bioc/html/affy.html)\n,\n[affycomp](../../bioc/html/affycomp.html)\n,\n[affyContam](../../bioc/html/affyContam.html)\n,\n[affycoretools](../../bioc/html/affycoretools.html)\n,\n[affyPLM](../../bioc/html/affyPLM.html)\n,\n[AGDEX](../../bioc/html/AGDEX.html)\n,\n[AIMS](../../bioc/html/AIMS.html)\n,\n[altcdfenvs](../../bioc/html/altcdfenvs.html)\n,\n[annaffy](../../bioc/html/annaffy.html)\n,\n[AnnotationDbi](../../bioc/html/AnnotationDbi.html)\n,\n[AnnotationForge](../../bioc/html/AnnotationForge.html)\n,\n[ArrayExpress](../../bioc/html/ArrayExpress.html)\n,\n[arrayMvout](../../bioc/html/arrayMvout.html)\n,\n[BAGS](../../bioc/html/BAGS.html)\n,\n[bandle](../../bioc/html/bandle.html)\n,\n[beadarray](../../bioc/html/beadarray.html)\n,\n[BicARE](../../bioc/html/BicARE.html)\n,\n[bigmelon](../../bioc/html/bigmelon.html)\n,\n[BioMVCClass](../../bioc/html/BioMVCClass.html)\n,\n[BioQC](../../bioc/html/BioQC.html)\n,\n[BLMA](../../bioc/html/BLMA.html)\n,\n[borealis](../../bioc/html/borealis.html)\n,\n[CAMERA](../../bioc/html/CAMERA.html)\n,\n[cancerclass](../../bioc/html/cancerclass.html)\n,\n[casper](../../bioc/html/casper.html)\n,\n[Category](../../bioc/html/Category.html)\n,\n[categoryCompare](../../bioc/html/categoryCompare.html)\n,\n[CCPROMISE](../../bioc/html/CCPROMISE.html)\n,\n[CGHbase](../../bioc/html/CGHbase.html)\n,\n[CGHcall](../../bioc/html/CGHcall.html)\n,\n[CGHregions](../../bioc/html/CGHregions.html)\n,\n[clippda](../../bioc/html/clippda.html)\n,\n[clusterStab](../../bioc/html/clusterStab.html)\n,\n[CMA](../../bioc/html/CMA.html)\n,\n[cn.farms](../../bioc/html/cn.farms.html)\n,\n[codelink](../../bioc/html/codelink.html)\n,\n[convert](../../bioc/html/convert.html)\n,\n[copa](../../bioc/html/copa.html)\n,\n[covEB](../../bioc/html/covEB.html)\n,\n[covRNA](../../bioc/html/covRNA.html)\n,\n[CytoMDS](../../bioc/html/CytoMDS.html)\n,\n[DEXSeq](../../bioc/html/DEXSeq.html)\n,\n[DFP](../../bioc/html/DFP.html)\n,\n[diggit](../../bioc/html/diggit.html)\n,\n[doppelgangR](../../bioc/html/doppelgangR.html)\n,\n[DSS](../../bioc/html/DSS.html)\n,\n[dyebias](../../bioc/html/dyebias.html)\n,\n[EBarrays](../../bioc/html/EBarrays.html)\n,\n[EDASeq](../../bioc/html/EDASeq.html)\n,\n[edge](../../bioc/html/edge.html)\n,\n[EGSEA](../../bioc/html/EGSEA.html)\n,\n[epigenomix](../../bioc/html/epigenomix.html)\n,\n[epivizrData](../../bioc/html/epivizrData.html)\n,\n[ExiMiR](../../bioc/html/ExiMiR.html)\n,\n[ExpressionAtlas](../../bioc/html/ExpressionAtlas.html)\n,\n[fabia](../../bioc/html/fabia.html)\n,\n[factDesign](../../bioc/html/factDesign.html)\n,\n[fastseg](../../bioc/html/fastseg.html)\n,\n[flowBeads](../../bioc/html/flowBeads.html)\n,\n[frma](../../bioc/html/frma.html)\n,\n[gaga](../../bioc/html/gaga.html)\n,\n[GeneMeta](../../bioc/html/GeneMeta.html)\n,\n[geneplotter](../../bioc/html/geneplotter.html)\n,\n[geneRecommender](../../bioc/html/geneRecommender.html)\n,\n[GeneRegionScan](../../bioc/html/GeneRegionScan.html)\n,\n[GeneSelectMMD](../../bioc/html/GeneSelectMMD.html)\n,\n[geNetClassifier](../../bioc/html/geNetClassifier.html)\n,\n[GeoDiff](../../bioc/html/GeoDiff.html)\n,\n[GeomxTools](../../bioc/html/GeomxTools.html)\n,\n[GEOquery](../../bioc/html/GEOquery.html)\n,\n[GOexpress](../../bioc/html/GOexpress.html)\n,\n[goProfiles](../../bioc/html/goProfiles.html)\n,\n[GOstats](../../bioc/html/GOstats.html)\n,\n[GSEABase](../../bioc/html/GSEABase.html)\n,\n[GSEABenchmarkeR](../../bioc/html/GSEABenchmarkeR.html)\n,\n[GSEAlm](../../bioc/html/GSEAlm.html)\n,\n[GWASTools](../../bioc/html/GWASTools.html)\n,\n[hapFabia](../../bioc/html/hapFabia.html)\n,\n[HELP](../../bioc/html/HELP.html)\n,\n[hopach](../../bioc/html/hopach.html)\n,\n[HTqPCR](../../bioc/html/HTqPCR.html)\n,\n[HybridMTest](../../bioc/html/HybridMTest.html)\n,\n[iCheck](../../bioc/html/iCheck.html)\n,\n[IdeoViz](../../bioc/html/IdeoViz.html)\n,\n[idiogram](../../bioc/html/idiogram.html)\n,\n[INSPEcT](../../bioc/html/INSPEcT.html)\n,\n[isobar](../../bioc/html/isobar.html)\n,\n[iterativeBMA](../../bioc/html/iterativeBMA.html)\n,\n[IVAS](../../bioc/html/IVAS.html)\n,\n[lumi](../../bioc/html/lumi.html)\n,\n[made4](../../bioc/html/made4.html)\n,\n[massiR](../../bioc/html/massiR.html)\n,\n[MEAL](../../bioc/html/MEAL.html)\n,\n[metagenomeSeq](../../bioc/html/metagenomeSeq.html)\n,\n[MethPed](../../bioc/html/MethPed.html)\n,\n[methylumi](../../bioc/html/methylumi.html)\n,\n[Mfuzz](../../bioc/html/Mfuzz.html)\n,\n[MiChip](../../bioc/html/MiChip.html)\n,\n[microbiomeExplorer](../../bioc/html/microbiomeExplorer.html)\n,\n[mimager](../../bioc/html/mimager.html)\n,\n[MiRaGE](../../bioc/html/MiRaGE.html)\n,\n[miRcomp](../../bioc/html/miRcomp.html)\n,\n[MLInterfaces](../../bioc/html/MLInterfaces.html)\n,\n[MMDiff2](../../bioc/html/MMDiff2.html)\n,\n[monocle](../../bioc/html/monocle.html)\n,\n[MSnbase](../../bioc/html/MSnbase.html)\n,\n[Mulcom](../../bioc/html/Mulcom.html)\n,\n[MultiDataSet](../../bioc/html/MultiDataSet.html)\n,\n[multtest](../../bioc/html/multtest.html)\n,\n[NanoStringDiff](../../bioc/html/NanoStringDiff.html)\n,\n[NanoStringNCTools](../../bioc/html/NanoStringNCTools.html)\n,\n[NanoTube](../../bioc/html/NanoTube.html)\n,\n[NOISeq](../../bioc/html/NOISeq.html)\n,\n[nondetects](../../bioc/html/nondetects.html)\n,\n[normalize450K](../../bioc/html/normalize450K.html)\n,\n[NormqPCR](../../bioc/html/NormqPCR.html)\n,\n[octad](../../bioc/html/octad.html)\n,\n[oligo](../../bioc/html/oligo.html)\n,\n[omicRexposome](../../bioc/html/omicRexposome.html)\n,\n[OrderedList](../../bioc/html/OrderedList.html)\n,\n[OTUbase](../../bioc/html/OTUbase.html)\n,\n[pandaR](../../bioc/html/pandaR.html)\n,\n[panp](../../bioc/html/panp.html)\n,\n[pcaMethods](../../bioc/html/pcaMethods.html)\n,\n[pdInfoBuilder](../../bioc/html/pdInfoBuilder.html)\n,\n[pepStat](../../bioc/html/pepStat.html)\n,\n[phenoTest](../../bioc/html/phenoTest.html)\n,\n[PLPE](../../bioc/html/PLPE.html)\n,\n[POWSC](../../bioc/html/POWSC.html)\n,\n[PREDA](../../bioc/html/PREDA.html)\n,\n[pRolocGUI](../../bioc/html/pRolocGUI.html)\n,\n[PROMISE](../../bioc/html/PROMISE.html)\n,\n[qpcrNorm](../../bioc/html/qpcrNorm.html)\n,\n[qPLEXanalyzer](../../bioc/html/qPLEXanalyzer.html)\n,\n[R453Plus1Toolbox](../../bioc/html/R453Plus1Toolbox.html)\n,\n[RbcBook1](../../bioc/html/RbcBook1.html)\n,\n[rbsurv](../../bioc/html/rbsurv.html)\n,\n[rcellminer](../../bioc/html/rcellminer.html)\n,\n[ReadqPCR](../../bioc/html/ReadqPCR.html)\n,\n[rexposome](../../bioc/html/rexposome.html)\n,\n[Rmagpie](../../bioc/html/Rmagpie.html)\n,\n[Rnits](../../bioc/html/Rnits.html)\n,\n[RTopper](../../bioc/html/RTopper.html)\n,\n[RUVSeq](../../bioc/html/RUVSeq.html)\n,\n[safe](../../bioc/html/safe.html)\n,\n[SCAN.UPC](../../bioc/html/SCAN.UPC.html)\n,\n[SeqGSEA](../../bioc/html/SeqGSEA.html)\n,\n[SigCheck](../../bioc/html/SigCheck.html)\n,\n[siggenes](../../bioc/html/siggenes.html)\n,\n[singleCellTK](../../bioc/html/singleCellTK.html)\n,\n[SpeCond](../../bioc/html/SpeCond.html)\n,\n[SPEM](../../bioc/html/SPEM.html)\n,\n[spkTools](../../bioc/html/spkTools.html)\n,\n[splineTimeR](../../bioc/html/splineTimeR.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[tigre](../../bioc/html/tigre.html)\n,\n[tilingArray](../../bioc/html/tilingArray.html)\n,\n[topGO](../../bioc/html/topGO.html)\n,\n[TPP](../../bioc/html/TPP.html)\n,\n[tRanslatome](../../bioc/html/tRanslatome.html)\n,\n[UNDO](../../bioc/html/UNDO.html)\n,\n[VegaMC](../../bioc/html/VegaMC.html)\n,\n[viper](../../bioc/html/viper.html)\n,\n[vsn](../../bioc/html/vsn.html)\n,\n[wateRmelon](../../bioc/html/wateRmelon.html)\n,\n[webbioc](../../bioc/html/webbioc.html)\n,\n[XDE](../../bioc/html/XDE.html)\n,\n[yarn](../../bioc/html/yarn.html)\n,\n[EuPathDB](../../data/annotation/html/EuPathDB.html)\n,\n[affycompData](../../data/experiment/html/affycompData.html)\n,\n[ALL](../../data/experiment/html/ALL.html)\n,\n[bcellViper](../../data/experiment/html/bcellViper.html)\n,\n[beadarrayExampleData](../../data/experiment/html/beadarrayExampleData.html)\n,\n[bladderbatch](../../data/experiment/html/bladderbatch.html)\n,\n[brgedata](../../data/experiment/html/brgedata.html)\n,\n[cancerdata](../../data/experiment/html/cancerdata.html)\n,\n[CCl4](../../data/experiment/html/CCl4.html)\n,\n[CLL](../../data/experiment/html/CLL.html)\n,\n[colonCA](../../data/experiment/html/colonCA.html)\n,\n[CRCL18](../../data/experiment/html/CRCL18.html)\n,\n[curatedBreastData](../../data/experiment/html/curatedBreastData.html)\n,\n[curatedCRCData](../../data/experiment/html/curatedCRCData.html)\n,\n[curatedOvarianData](../../data/experiment/html/curatedOvarianData.html)\n,\n[davidTiling](../../data/experiment/html/davidTiling.html)\n,\n[diggitdata](../../data/experiment/html/diggitdata.html)\n,\n[DLBCL](../../data/experiment/html/DLBCL.html)\n,\n[dressCheck](../../data/experiment/html/dressCheck.html)\n,\n[etec16s](../../data/experiment/html/etec16s.html)\n,\n[fabiaData](../../data/experiment/html/fabiaData.html)\n,\n[fibroEset](../../data/experiment/html/fibroEset.html)\n,\n[gaschYHS](../../data/experiment/html/gaschYHS.html)\n,\n[golubEsets](../../data/experiment/html/golubEsets.html)\n,\n[GSE103322](../../data/experiment/html/GSE103322.html)\n,\n[GSE13015](../../data/experiment/html/GSE13015.html)\n,\n[GSE62944](../../data/experiment/html/GSE62944.html)\n,\n[GSVAdata](../../data/experiment/html/GSVAdata.html)\n,\n[harbChIP](../../data/experiment/html/harbChIP.html)\n,\n[HumanAffyData](../../data/experiment/html/HumanAffyData.html)\n,\n[humanStemCell](../../data/experiment/html/humanStemCell.html)\n,\n[Iyer517](../../data/experiment/html/Iyer517.html)\n,\n[kidpack](../../data/experiment/html/kidpack.html)\n,\n[leeBamViews](../../data/experiment/html/leeBamViews.html)\n,\n[leukemiasEset](../../data/experiment/html/leukemiasEset.html)\n,\n[lumiBarnes](../../data/experiment/html/lumiBarnes.html)\n,\n[lungExpression](../../data/experiment/html/lungExpression.html)\n,\n[MAQCsubset](../../data/experiment/html/MAQCsubset.html)\n,\n[MetaGxBreast](../../data/experiment/html/MetaGxBreast.html)\n,\n[MetaGxOvarian](../../data/experiment/html/MetaGxOvarian.html)\n,\n[miRNATarget](../../data/experiment/html/miRNATarget.html)\n,\n[msd16s](../../data/experiment/html/msd16s.html)\n,\n[mvoutData](../../data/experiment/html/mvoutData.html)\n,\n[Neve2006](../../data/experiment/html/Neve2006.html)\n,\n[PREDAsampledata](../../data/experiment/html/PREDAsampledata.html)\n,\n[ProData](../../data/experiment/html/ProData.html)\n,\n[prostateCancerCamcap](../../data/experiment/html/prostateCancerCamcap.html)\n,\n[prostateCancerGrasso](../../data/experiment/html/prostateCancerGrasso.html)\n,\n[prostateCancerStockholm](../../data/experiment/html/prostateCancerStockholm.html)\n,\n[prostateCancerTaylor](../../data/experiment/html/prostateCancerTaylor.html)\n,\n[prostateCancerVarambally](../../data/experiment/html/prostateCancerVarambally.html)\n,\n[pumadata](../../data/experiment/html/pumadata.html)\n,\n[rcellminerData](../../data/experiment/html/rcellminerData.html)\n,\n[RUVnormalizeData](../../data/experiment/html/RUVnormalizeData.html)\n,\n[SpikeInSubset](../../data/experiment/html/SpikeInSubset.html)\n,\n[TCGAcrcmiRNA](../../data/experiment/html/TCGAcrcmiRNA.html)\n,\n[TCGAcrcmRNA](../../data/experiment/html/TCGAcrcmRNA.html)\n,\n[tweeDEseqCountData](../../data/experiment/html/tweeDEseqCountData.html)\n,\n[yeastCC](../../data/experiment/html/yeastCC.html)\n,\n[coreheat](http://cran.rstudio.com/web/packages/coreheat/index.html)\n,\n[crmn](http://cran.rstudio.com/web/packages/crmn/index.html)\n,\n[eLNNpairedCov](http://cran.rstudio.com/web/packages/eLNNpairedCov/index.html)\n,\n[GWASbyCluster](http://cran.rstudio.com/web/packages/GWASbyCluster/index.html)\n,\n[heatmapFlex](http://cran.rstudio.com/web/packages/heatmapFlex/index.html)\n,\n[lmQCM](http://cran.rstudio.com/web/packages/lmQCM/index.html)\n,\n[MM2Sdata](http://cran.rstudio.com/web/packages/MM2Sdata/index.html)\n,\n[MMDvariance](http://cran.rstudio.com/web/packages/MMDvariance/index.html)\n,\n[propOverlap](http://cran.rstudio.com/web/packages/propOverlap/index.html)\nImports Me\n[a4Base](../../bioc/html/a4Base.html)\n,\n[a4Classif](../../bioc/html/a4Classif.html)\n,\n[a4Core](../../bioc/html/a4Core.html)\n,\n[a4Preproc](../../bioc/html/a4Preproc.html)\n,\n[ABarray](../../bioc/html/ABarray.html)\n,\n[ACE](../../bioc/html/ACE.html)\n,\n[aCGH](../../bioc/html/aCGH.html)\n,\n[adSplit](../../bioc/html/adSplit.html)\n,\n[affyILM](../../bioc/html/affyILM.html)\n,\n[AgiMicroRna](../../bioc/html/AgiMicroRna.html)\n,\n[ANF](../../bioc/html/ANF.html)\n,\n[annmap](../../bioc/html/annmap.html)\n,\n[annotate](../../bioc/html/annotate.html)\n,\n[AnnotationHubData](../../bioc/html/AnnotationHubData.html)\n,\n[annotationTools](../../bioc/html/annotationTools.html)\n,\n[arrayQualityMetrics](../../bioc/html/arrayQualityMetrics.html)\n,\n[attract](../../bioc/html/attract.html)\n,\n[ballgown](../../bioc/html/ballgown.html)\n,\n[BASiCS](../../bioc/html/BASiCS.html)\n,\n[BayesKnockdown](../../bioc/html/BayesKnockdown.html)\n,\n[BgeeDB](../../bioc/html/BgeeDB.html)\n,\n[biobroom](../../bioc/html/biobroom.html)\n,\n[bioCancer](../../bioc/html/bioCancer.html)\n,\n[biocViews](../../bioc/html/biocViews.html)\n,\n[BioNet](../../bioc/html/BioNet.html)\n,\n[biosigner](../../bioc/html/biosigner.html)\n,\n[biscuiteer](../../bioc/html/biscuiteer.html)\n,\n[BiSeq](../../bioc/html/BiSeq.html)\n,\n[blima](../../bioc/html/blima.html)\n,\n[bnem](../../bioc/html/bnem.html)\n,\n[BreastSubtypeR](../../bioc/html/BreastSubtypeR.html)\n,\n[BSgenomeForge](../../bioc/html/BSgenomeForge.html)\n,\n[bsseq](../../bioc/html/bsseq.html)\n,\n[CAFE](../../bioc/html/CAFE.html)\n,\n[canceR](../../bioc/html/canceR.html)\n,\n[Cardinal](../../bioc/html/Cardinal.html)\n,\n[CellTrails](../../bioc/html/CellTrails.html)\n,\n[cfdnakit](../../bioc/html/cfdnakit.html)\n,\n[CGHnormaliter](../../bioc/html/CGHnormaliter.html)\n,\n[ChIPQC](../../bioc/html/ChIPQC.html)\n,\n[ChIPXpress](../../bioc/html/ChIPXpress.html)\n,\n[ChromHeatMap](../../bioc/html/ChromHeatMap.html)\n,\n[cicero](../../bioc/html/cicero.html)\n,\n[clipper](../../bioc/html/clipper.html)\n,\n[CluMSID](../../bioc/html/CluMSID.html)\n,\n[cn.mops](../../bioc/html/cn.mops.html)\n,\n[COCOA](../../bioc/html/COCOA.html)\n,\n[cogena](../../bioc/html/cogena.html)\n,\n[combi](../../bioc/html/combi.html)\n,\n[CompoundDb](../../bioc/html/CompoundDb.html)\n,\n[ConsensusClusterPlus](../../bioc/html/ConsensusClusterPlus.html)\n,\n[consensusOV](../../bioc/html/consensusOV.html)\n,\n[coRdon](../../bioc/html/coRdon.html)\n,\n[CoreGx](../../bioc/html/CoreGx.html)\n,\n[crlmm](../../bioc/html/crlmm.html)\n,\n[cyanoFilter](../../bioc/html/cyanoFilter.html)\n,\n[cycle](../../bioc/html/cycle.html)\n,\n[cydar](../../bioc/html/cydar.html)\n,\n[CytoML](../../bioc/html/CytoML.html)\n,\n[DAPAR](../../bioc/html/DAPAR.html)\n,\n[ddCt](../../bioc/html/ddCt.html)\n,\n[DEGreport](../../bioc/html/DEGreport.html)\n,\n[DESeq2](../../bioc/html/DESeq2.html)\n,\n[destiny](../../bioc/html/destiny.html)\n,\n[DExMA](../../bioc/html/DExMA.html)\n,\n[discordant](../../bioc/html/discordant.html)\n,\n[easyRNASeq](../../bioc/html/easyRNASeq.html)\n,\n[EBarrays](../../bioc/html/EBarrays.html)\n,\n[ecolitk](../../bioc/html/ecolitk.html)\n,\n[EGAD](../../bioc/html/EGAD.html)\n,\n[ensembldb](../../bioc/html/ensembldb.html)\n,\n[EpiMix](../../bioc/html/EpiMix.html)\n,\n[esetVis](../../bioc/html/esetVis.html)\n,\n[ExiMiR](../../bioc/html/ExiMiR.html)\n,\n[ffpe](../../bioc/html/ffpe.html)\n,\n[findIPs](../../bioc/html/findIPs.html)\n,\n[flowClust](../../bioc/html/flowClust.html)\n,\n[flowCore](../../bioc/html/flowCore.html)\n,\n[flowFP](../../bioc/html/flowFP.html)\n,\n[flowMatch](../../bioc/html/flowMatch.html)\n,\n[flowMeans](../../bioc/html/flowMeans.html)\n,\n[flowSpecs](../../bioc/html/flowSpecs.html)\n,\n[flowStats](../../bioc/html/flowStats.html)\n,\n[flowViz](../../bioc/html/flowViz.html)\n,\n[flowWorkspace](../../bioc/html/flowWorkspace.html)\n,\n[FRASER](../../bioc/html/FRASER.html)\n,\n[frma](../../bioc/html/frma.html)\n,\n[frmaTools](../../bioc/html/frmaTools.html)\n,\n[gCrisprTools](../../bioc/html/gCrisprTools.html)\n,\n[gcrma](../../bioc/html/gcrma.html)\n,\n[gemma.R](../../bioc/html/gemma.R.html)\n,\n[geneClassifiers](../../bioc/html/geneClassifiers.html)\n,\n[GeneExpressionSignature](../../bioc/html/GeneExpressionSignature.html)\n,\n[genefilter](../../bioc/html/genefilter.html)\n,\n[GeneMeta](../../bioc/html/GeneMeta.html)\n,\n[geneRecommender](../../bioc/html/geneRecommender.html)\n,\n[GeneRegionScan](../../bioc/html/GeneRegionScan.html)\n,\n[GENESIS](../../bioc/html/GENESIS.html)\n,\n[GenomicInteractions](../../bioc/html/GenomicInteractions.html)\n,\n[GenomicScores](../../bioc/html/GenomicScores.html)\n,\n[GenomicSuperSignature](../../bioc/html/GenomicSuperSignature.html)\n,\n[GEOsubmission](../../bioc/html/GEOsubmission.html)\n,\n[gep2pep](../../bioc/html/gep2pep.html)\n,\n[ggbio](../../bioc/html/ggbio.html)\n,\n[GlobalAncova](../../bioc/html/GlobalAncova.html)\n,\n[globaltest](../../bioc/html/globaltest.html)\n,\n[gmapR](../../bioc/html/gmapR.html)\n,\n[GSRI](../../bioc/html/GSRI.html)\n,\n[GSVA](../../bioc/html/GSVA.html)\n,\n[Gviz](../../bioc/html/Gviz.html)\n,\n[HEM](../../bioc/html/HEM.html)\n,\n[hermes](../../bioc/html/hermes.html)\n,\n[HTqPCR](../../bioc/html/HTqPCR.html)\n,\n[HTSFilter](../../bioc/html/HTSFilter.html)\n,\n[infinityFlow](../../bioc/html/infinityFlow.html)\n,\n[IsoformSwitchAnalyzeR](../../bioc/html/IsoformSwitchAnalyzeR.html)\n,\n[isomiRs](../../bioc/html/isomiRs.html)\n,\n[katdetectr](../../bioc/html/katdetectr.html)\n,\n[kissDE](../../bioc/html/kissDE.html)\n,\n[LiquidAssociation](../../bioc/html/LiquidAssociation.html)\n,\n[LRBaseDbi](../../bioc/html/LRBaseDbi.html)\n,\n[makecdfenv](../../bioc/html/makecdfenv.html)\n,\n[MAPFX](../../bioc/html/MAPFX.html)\n,\n[maSigPro](../../bioc/html/maSigPro.html)\n,\n[MAST](../../bioc/html/MAST.html)\n,\n[mastR](../../bioc/html/mastR.html)\n,\n[mBPCR](../../bioc/html/mBPCR.html)\n,\n[MeSHDbi](../../bioc/html/MeSHDbi.html)\n,\n[metaseqR2](../../bioc/html/metaseqR2.html)\n,\n[MethylAid](../../bioc/html/MethylAid.html)\n,\n[methylCC](../../bioc/html/methylCC.html)\n,\n[methylclock](../../bioc/html/methylclock.html)\n,\n[methylumi](../../bioc/html/methylumi.html)\n,\n[MiChip](../../bioc/html/MiChip.html)\n,\n[microbiomeDASim](../../bioc/html/microbiomeDASim.html)\n,\n[minfi](../../bioc/html/minfi.html)\n,\n[MinimumDistance](../../bioc/html/MinimumDistance.html)\n,\n[MiPP](../../bioc/html/MiPP.html)\n,\n[MIRA](../../bioc/html/MIRA.html)\n,\n[miRSM](../../bioc/html/miRSM.html)\n,\n[missMethyl](../../bioc/html/missMethyl.html)\n,\n[MLSeq](../../bioc/html/MLSeq.html)\n,\n[mogsa](../../bioc/html/mogsa.html)\n,\n[Moonlight2R](../../bioc/html/Moonlight2R.html)\n,\n[MoonlightR](../../bioc/html/MoonlightR.html)\n,\n[MSnID](../../bioc/html/MSnID.html)\n,\n[MultiAssayExperiment](../../bioc/html/MultiAssayExperiment.html)\n,\n[MultiRNAflow](../../bioc/html/MultiRNAflow.html)\n,\n[multiscan](../../bioc/html/multiscan.html)\n,\n[mzR](../../bioc/html/mzR.html)\n,\n[npGSEA](../../bioc/html/npGSEA.html)\n,\n[nucleR](../../bioc/html/nucleR.html)\n,\n[OAtools](../../bioc/html/OAtools.html)\n,\n[oligoClasses](../../bioc/html/oligoClasses.html)\n,\n[omicade4](../../bioc/html/omicade4.html)\n,\n[omicsViewer](../../bioc/html/omicsViewer.html)\n,\n[omXplore](../../bioc/html/omXplore.html)\n,\n[ontoProc](../../bioc/html/ontoProc.html)\n,\n[openCyto](../../bioc/html/openCyto.html)\n,\n[oposSOM](../../bioc/html/oposSOM.html)\n,\n[oppar](../../bioc/html/oppar.html)\n,\n[OrganismDbi](../../bioc/html/OrganismDbi.html)\n,\n[panp](../../bioc/html/panp.html)\n,\n[phantasus](../../bioc/html/phantasus.html)\n,\n[phantasusLite](../../bioc/html/phantasusLite.html)\n,\n[PharmacoGx](../../bioc/html/PharmacoGx.html)\n,\n[phyloseq](../../bioc/html/phyloseq.html)\n,\n[piano](../../bioc/html/piano.html)\n,\n[plgem](../../bioc/html/plgem.html)\n,\n[plier](../../bioc/html/plier.html)\n,\n[podkat](../../bioc/html/podkat.html)\n,\n[prebs](../../bioc/html/prebs.html)\n,\n[PrInCE](../../bioc/html/PrInCE.html)\n,\n[proBatch](../../bioc/html/proBatch.html)\n,\n[progeny](../../bioc/html/progeny.html)\n,\n[pRoloc](../../bioc/html/pRoloc.html)\n,\n[PROMISE](../../bioc/html/PROMISE.html)\n,\n[PRONE](../../bioc/html/PRONE.html)\n,\n[PROPS](../../bioc/html/PROPS.html)\n,\n[Prostar](../../bioc/html/Prostar.html)\n,\n[protGear](../../bioc/html/protGear.html)\n,\n[ptairMS](../../bioc/html/ptairMS.html)\n,\n[puma](../../bioc/html/puma.html)\n,\n[PureCN](../../bioc/html/PureCN.html)\n,\n[pvac](../../bioc/html/pvac.html)\n,\n[pvca](../../bioc/html/pvca.html)\n,\n[qcmetrics](../../bioc/html/qcmetrics.html)\n,\n[QDNAseq](../../bioc/html/QDNAseq.html)\n,\n[QFeatures](../../bioc/html/QFeatures.html)\n,\n[qpgraph](../../bioc/html/qpgraph.html)\n,\n[quantiseqr](../../bioc/html/quantiseqr.html)\n,\n[quantro](../../bioc/html/quantro.html)\n,\n[QuasR](../../bioc/html/QuasR.html)\n,\n[qusage](../../bioc/html/qusage.html)\n,\n[RadioGx](../../bioc/html/RadioGx.html)\n,\n[randPack](../../bioc/html/randPack.html)\n,\n[ReactomeGSA](../../bioc/html/ReactomeGSA.html)\n,\n[RIVER](../../bioc/html/RIVER.html)\n,\n[Rmagpie](../../bioc/html/Rmagpie.html)\n,\n[RMassBank](../../bioc/html/RMassBank.html)\n,\n[RNAseqCovarImpute](../../bioc/html/RNAseqCovarImpute.html)\n,\n[roastgsa](../../bioc/html/roastgsa.html)\n,\n[rols](../../bioc/html/rols.html)\n,\n[ropls](../../bioc/html/ropls.html)\n,\n[ROTS](../../bioc/html/ROTS.html)\n,\n[rqubic](../../bioc/html/rqubic.html)\n,\n[rScudo](../../bioc/html/rScudo.html)\n,\n[Rtpca](../../bioc/html/Rtpca.html)\n,\n[RUVnormalize](../../bioc/html/RUVnormalize.html)\n,\n[scmap](../../bioc/html/scmap.html)\n,\n[scTGIF](../../bioc/html/scTGIF.html)\n,\n[SeqVarTools](../../bioc/html/SeqVarTools.html)\n,\n[shinyMethyl](../../bioc/html/shinyMethyl.html)\n,\n[ShortRead](../../bioc/html/ShortRead.html)\n,\n[SigsPack](../../bioc/html/SigsPack.html)\n,\n[sigsquared](../../bioc/html/sigsquared.html)\n,\n[singscore](../../bioc/html/singscore.html)\n,\n[sitadela](../../bioc/html/sitadela.html)\n,\n[sketchR](../../bioc/html/sketchR.html)\n,\n[SmartPhos](../../bioc/html/SmartPhos.html)\n,\n[SomaticSignatures](../../bioc/html/SomaticSignatures.html)\n,\n[SpatialDecon](../../bioc/html/SpatialDecon.html)\n,\n[SpatialFeatureExperiment](../../bioc/html/SpatialFeatureExperiment.html)\n,\n[SpatialOmicsOverlay](../../bioc/html/SpatialOmicsOverlay.html)\n,\n[spkTools](../../bioc/html/spkTools.html)\n,\n[SplineDV](../../bioc/html/SplineDV.html)\n,\n[SPONGE](../../bioc/html/SPONGE.html)\n,\n[standR](../../bioc/html/standR.html)\n,\n[STATegRa](../../bioc/html/STATegRa.html)\n,\n[subSeq](../../bioc/html/subSeq.html)\n,\n[TDbasedUFEadv](../../bioc/html/TDbasedUFEadv.html)\n,\n[TEQC](../../bioc/html/TEQC.html)\n,\n[TFBSTools](../../bioc/html/TFBSTools.html)\n,\n[tidyFlowCore](../../bioc/html/tidyFlowCore.html)\n,\n[timecourse](../../bioc/html/timecourse.html)\n,\n[TMixClust](../../bioc/html/TMixClust.html)\n,\n[TnT](../../bioc/html/TnT.html)\n,\n[topdownr](../../bioc/html/topdownr.html)\n,\n[ToxicoGx](../../bioc/html/ToxicoGx.html)\n,\n[tradeSeq](../../bioc/html/tradeSeq.html)\n,\n[TTMap](../../bioc/html/TTMap.html)\n,\n[twilight](../../bioc/html/twilight.html)\n,\n[txdbmaker](../../bioc/html/txdbmaker.html)\n,\n[uSORT](../../bioc/html/uSORT.html)\n,\n[VanillaICE](../../bioc/html/VanillaICE.html)\n,\n[variancePartition](../../bioc/html/variancePartition.html)\n,\n[VariantAnnotation](../../bioc/html/VariantAnnotation.html)\n,\n[VariantFiltering](../../bioc/html/VariantFiltering.html)\n,\n[VariantTools](../../bioc/html/VariantTools.html)\n,\n[vidger](../../bioc/html/vidger.html)\n,\n[vulcan](../../bioc/html/vulcan.html)\n,\n[wateRmelon](../../bioc/html/wateRmelon.html)\n,\n[wpm](../../bioc/html/wpm.html)\n,\n[xcms](../../bioc/html/xcms.html)\n,\n[Xeva](../../bioc/html/Xeva.html)\n,\n[BloodCancerMultiOmics2017](../../data/experiment/html/BloodCancerMultiOmics2017.html)\n,\n[DeSousa2013](../../data/experiment/html/DeSousa2013.html)\n,\n[DExMAdata](../../data/experiment/html/DExMAdata.html)\n,\n[Fletcher2013a](../../data/experiment/html/Fletcher2013a.html)\n,\n[GSE13015](../../data/experiment/html/GSE13015.html)\n,\n[hgu133plus2CellScore](../../data/experiment/html/hgu133plus2CellScore.html)\n,\n[Hiiragi2013](../../data/experiment/html/Hiiragi2013.html)\n,\n[IHWpaper](../../data/experiment/html/IHWpaper.html)\n,\n[KEGGandMetacoreDzPathwaysGEO](../../data/experiment/html/KEGGandMetacoreDzPathwaysGEO.html)\n,\n[KEGGdzPathwaysGEO](../../data/experiment/html/KEGGdzPathwaysGEO.html)\n,\n[mcsurvdata](../../data/experiment/html/mcsurvdata.html)\n,\n[pRolocdata](../../data/experiment/html/pRolocdata.html)\n,\n[seqc](../../data/experiment/html/seqc.html)\n,\n[signatureSearchData](../../data/experiment/html/signatureSearchData.html)\n,\n[ExpHunterSuite](../../workflows/html/ExpHunterSuite.html)\n,\n[ExpressionNormalizationWorkflow](../../workflows/html/ExpressionNormalizationWorkflow.html)\n,\n[GeoMxWorkflows](../../workflows/html/GeoMxWorkflows.html)\n,\n[AnnoProbe](http://cran.rstudio.com/web/packages/AnnoProbe/index.html)\n,\n[bapred](http://cran.rstudio.com/web/packages/bapred/index.html)\n,\n[CIARA](http://cran.rstudio.com/web/packages/CIARA/index.html)\n,\n[ClassComparison](http://cran.rstudio.com/web/packages/ClassComparison/index.html)\n,\n[ClassDiscovery](http://cran.rstudio.com/web/packages/ClassDiscovery/index.html)\n,\n[D4TAlink.light](http://cran.rstudio.com/web/packages/D4TAlink.light/index.html)\n,\n[FMradio](http://cran.rstudio.com/web/packages/FMradio/index.html)\n,\n[geneExpressionFromGEO](http://cran.rstudio.com/web/packages/geneExpressionFromGEO/index.html)\n,\n[GSEMA](http://cran.rstudio.com/web/packages/GSEMA/index.html)\n,\n[IntegratedJM](http://cran.rstudio.com/web/packages/IntegratedJM/index.html)\n,\n[maGUI](http://cran.rstudio.com/web/packages/maGUI/index.html)\n,\n[nlcv](http://cran.rstudio.com/web/packages/nlcv/index.html)\n,\n[NMF](http://cran.rstudio.com/web/packages/NMF/index.html)\n,\n[PCAPAM50](http://cran.rstudio.com/web/packages/PCAPAM50/index.html)\n,\n[RCPA](http://cran.rstudio.com/web/packages/RCPA/index.html)\n,\n[RobLox](http://cran.rstudio.com/web/packages/RobLox/index.html)\n,\n[RPPanalyzer](http://cran.rstudio.com/web/packages/RPPanalyzer/index.html)\n,\n[SCdeconR](http://cran.rstudio.com/web/packages/SCdeconR/index.html)\n,\n[scPOEM](http://cran.rstudio.com/web/packages/scPOEM/index.html)\n,\n[ssizeRNA](http://cran.rstudio.com/web/packages/ssizeRNA/index.html)\n,\n[TailRank](http://cran.rstudio.com/web/packages/TailRank/index.html)\nSuggests Me\n[AUCell](../../bioc/html/AUCell.html)\n,\n[autonomics](../../bioc/html/autonomics.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[CellMapper](../../bioc/html/CellMapper.html)\n,\n[clustComp](../../bioc/html/clustComp.html)\n,\n[ClusterGVis](../../bioc/html/ClusterGVis.html)\n,\n[coseq](../../bioc/html/coseq.html)\n,\n[cypress](../../bioc/html/cypress.html)\n,\n[dar](../../bioc/html/dar.html)\n,\n[DART](../../bioc/html/DART.html)\n,\n[dcanr](../../bioc/html/dcanr.html)\n,\n[dearseq](../../bioc/html/dearseq.html)\n,\n[DeconvoBuddies](../../bioc/html/DeconvoBuddies.html)\n,\n[DspikeIn](../../bioc/html/DspikeIn.html)\n,\n[edgeR](../../bioc/html/edgeR.html)\n,\n[EnMCB](../../bioc/html/EnMCB.html)\n,\n[EpiDISH](../../bioc/html/EpiDISH.html)\n,\n[epivizr](../../bioc/html/epivizr.html)\n,\n[epivizrChart](../../bioc/html/epivizrChart.html)\n,\n[epivizrStandalone](../../bioc/html/epivizrStandalone.html)\n,\n[genefu](../../bioc/html/genefu.html)\n,\n[GENIE3](../../bioc/html/GENIE3.html)\n,\n[GenomicPlot](../../bioc/html/GenomicPlot.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[GSAR](../../bioc/html/GSAR.html)\n,\n[GSgalgoR](../../bioc/html/GSgalgoR.html)\n,\n[Heatplus](../../bioc/html/Heatplus.html)\n,\n[kebabs](../../bioc/html/kebabs.html)\n,\n[les](../../bioc/html/les.html)\n,\n[limma](../../bioc/html/limma.html)\n,\n[M3Drop](../../bioc/html/M3Drop.html)\n,\n[mCSEA](../../bioc/html/mCSEA.html)\n,\n[messina](../../bioc/html/messina.html)\n,\n[mitology](../../bioc/html/mitology.html)\n,\n[MOSim](../../bioc/html/MOSim.html)\n,\n[msa](../../bioc/html/msa.html)\n,\n[multiClust](../../bioc/html/multiClust.html)\n,\n[OSAT](../../bioc/html/OSAT.html)\n,\n[pathMED](../../bioc/html/pathMED.html)\n,\n[PCAtools](../../bioc/html/PCAtools.html)\n,\n[PLSDAbatch](../../bioc/html/PLSDAbatch.html)\n,\n[RFGeneRank](../../bioc/html/RFGeneRank.html)\n,\n[ribosomeProfilingQC](../../bioc/html/ribosomeProfilingQC.html)\n,\n[ROC](../../bioc/html/ROC.html)\n,\n[RTCGA](../../bioc/html/RTCGA.html)\n,\n[scater](../../bioc/html/scater.html)\n,\n[scmeth](../../bioc/html/scmeth.html)\n,\n[SeqArray](../../bioc/html/SeqArray.html)\n,\n[sparrow](../../bioc/html/sparrow.html)\n,\n[spatialHeatmap](../../bioc/html/spatialHeatmap.html)\n,\n[stageR](../../bioc/html/stageR.html)\n,\n[survcomp](../../bioc/html/survcomp.html)\n,\n[TargetScore](../../bioc/html/TargetScore.html)\n,\n[TCGAbiolinks](../../bioc/html/TCGAbiolinks.html)\n,\n[TFutils](../../bioc/html/TFutils.html)\n,\n[tkWidgets](../../bioc/html/tkWidgets.html)\n,\n[TOP](../../bioc/html/TOP.html)\n,\n[vbmp](../../bioc/html/vbmp.html)\n,\n[widgetTools](../../bioc/html/widgetTools.html)\n,\n[biotmleData](../../data/experiment/html/biotmleData.html)\n,\n[breastCancerMAINZ](../../data/experiment/html/breastCancerMAINZ.html)\n,\n[breastCancerNKI](../../data/experiment/html/breastCancerNKI.html)\n,\n[breastCancerTRANSBIG](../../data/experiment/html/breastCancerTRANSBIG.html)\n,\n[breastCancerUNT](../../data/experiment/html/breastCancerUNT.html)\n,\n[breastCancerUPP](../../data/experiment/html/breastCancerUPP.html)\n,\n[breastCancerVDX](../../data/experiment/html/breastCancerVDX.html)\n,\n[dorothea](../../data/experiment/html/dorothea.html)\n,\n[dyebiasexamples](../../data/experiment/html/dyebiasexamples.html)\n,\n[HMP16SData](../../data/experiment/html/HMP16SData.html)\n,\n[HMP2Data](../../data/experiment/html/HMP2Data.html)\n,\n[mammaPrintData](../../data/experiment/html/mammaPrintData.html)\n,\n[mtbls2](../../data/experiment/html/mtbls2.html)\n,\n[RegParallel](../../data/experiment/html/RegParallel.html)\n,\n[rheumaticConditionWOLLBOLD](../../data/experiment/html/rheumaticConditionWOLLBOLD.html)\n,\n[seventyGeneData](../../data/experiment/html/seventyGeneData.html)\n,\n[yeastExpData](../../data/experiment/html/yeastExpData.html)\n,\n[yeastRNASeq](../../data/experiment/html/yeastRNASeq.html)\n,\n[amap](http://cran.rstudio.com/web/packages/amap/index.html)\n,\n[aroma.affymetrix](http://cran.rstudio.com/web/packages/aroma.affymetrix/index.html)\n,\n[BaseSet](http://cran.rstudio.com/web/packages/BaseSet/index.html)\n,\n[CimpleG](http://cran.rstudio.com/web/packages/CimpleG/index.html)\n,\n[clValid](http://cran.rstudio.com/web/packages/clValid/index.html)\n,\n[CrossValidate](http://cran.rstudio.com/web/packages/CrossValidate/index.html)\n,\n[distrDoc](http://cran.rstudio.com/web/packages/distrDoc/index.html)\n,\n[GenAlgo](http://cran.rstudio.com/web/packages/GenAlgo/index.html)\n,\n[ggpicrust2](http://cran.rstudio.com/web/packages/ggpicrust2/index.html)\n,\n[hexbin](http://cran.rstudio.com/web/packages/hexbin/index.html)\n,\n[HTSCluster](http://cran.rstudio.com/web/packages/HTSCluster/index.html)\n,\n[isatabr](http://cran.rstudio.com/web/packages/isatabr/index.html)\n,\n[MetabolSSMF](http://cran.rstudio.com/web/packages/MetabolSSMF/index.html)\n,\n[mi4p](http://cran.rstudio.com/web/packages/mi4p/index.html)\n,\n[Modeler](http://cran.rstudio.com/web/packages/Modeler/index.html)\n,\n[multiclassPairs](http://cran.rstudio.com/web/packages/multiclassPairs/index.html)\n,\n[NACHO](http://cran.rstudio.com/web/packages/NACHO/index.html)\n,\n[omicsTools](http://cran.rstudio.com/web/packages/omicsTools/index.html)\n,\n[ordinalbayes](http://cran.rstudio.com/web/packages/ordinalbayes/index.html)\n,\n[Patterns](http://cran.rstudio.com/web/packages/Patterns/index.html)\n,\n[rsconnect](http://cran.rstudio.com/web/packages/rsconnect/index.html)\n,\n[Seurat](http://cran.rstudio.com/web/packages/Seurat/index.html)\n,\n[sigminer](http://cran.rstudio.com/web/packages/sigminer/index.html)\n,\n[SomaDataIO](http://cran.rstudio.com/web/packages/SomaDataIO/index.html)\n,\n[tinyarray](http://cran.rstudio.com/web/packages/tinyarray/index.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Biobase/)"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/Biobase",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:02:24.299595+00:00"
+    },
+    {
+      "url": "https://github.com/Bioconductor/Biobase",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:02:25.440917+00:00",
+      "repo_metadata": {
+        "id": 102149757,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMDIxNDk3NTc=",
+        "name": "Biobase",
+        "full_name": "Bioconductor/Biobase",
+        "private": false,
+        "owner": {
+          "login": "Bioconductor",
+          "id": 2286807,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjIyODY4MDc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2286807?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Bioconductor",
+          "html_url": "https://github.com/Bioconductor",
+          "followers_url": "https://api.github.com/users/Bioconductor/followers",
+          "following_url": "https://api.github.com/users/Bioconductor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Bioconductor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Bioconductor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Bioconductor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Bioconductor/orgs",
+          "repos_url": "https://api.github.com/users/Bioconductor/repos",
+          "events_url": "https://api.github.com/users/Bioconductor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Bioconductor/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Bioconductor/Biobase",
+        "description": "Biobase: Base functions for Bioconductor",
+        "fork": false,
+        "url": "https://api.github.com/repos/Bioconductor/Biobase",
+        "forks_url": "https://api.github.com/repos/Bioconductor/Biobase/forks",
+        "keys_url": "https://api.github.com/repos/Bioconductor/Biobase/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Bioconductor/Biobase/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Bioconductor/Biobase/teams",
+        "hooks_url": "https://api.github.com/repos/Bioconductor/Biobase/hooks",
+        "issue_events_url": "https://api.github.com/repos/Bioconductor/Biobase/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Bioconductor/Biobase/events",
+        "assignees_url": "https://api.github.com/repos/Bioconductor/Biobase/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Bioconductor/Biobase/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Bioconductor/Biobase/tags",
+        "blobs_url": "https://api.github.com/repos/Bioconductor/Biobase/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Bioconductor/Biobase/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Bioconductor/Biobase/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Bioconductor/Biobase/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Bioconductor/Biobase/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Bioconductor/Biobase/languages",
+        "stargazers_url": "https://api.github.com/repos/Bioconductor/Biobase/stargazers",
+        "contributors_url": "https://api.github.com/repos/Bioconductor/Biobase/contributors",
+        "subscribers_url": "https://api.github.com/repos/Bioconductor/Biobase/subscribers",
+        "subscription_url": "https://api.github.com/repos/Bioconductor/Biobase/subscription",
+        "commits_url": "https://api.github.com/repos/Bioconductor/Biobase/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Bioconductor/Biobase/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Bioconductor/Biobase/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Bioconductor/Biobase/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Bioconductor/Biobase/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Bioconductor/Biobase/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Bioconductor/Biobase/merges",
+        "archive_url": "https://api.github.com/repos/Bioconductor/Biobase/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Bioconductor/Biobase/downloads",
+        "issues_url": "https://api.github.com/repos/Bioconductor/Biobase/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Bioconductor/Biobase/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Bioconductor/Biobase/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Bioconductor/Biobase/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Bioconductor/Biobase/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Bioconductor/Biobase/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Bioconductor/Biobase/deployments",
+        "created_at": "2017-09-01T20:16:32Z",
+        "updated_at": "2026-04-28T23:03:01Z",
+        "pushed_at": "2026-04-28T23:02:56Z",
+        "git_url": "git://github.com/Bioconductor/Biobase.git",
+        "ssh_url": "git@github.com:Bioconductor/Biobase.git",
+        "clone_url": "https://github.com/Bioconductor/Biobase.git",
+        "svn_url": "https://github.com/Bioconductor/Biobase",
+        "homepage": "https://bioconductor.org/packages/Biobase",
+        "size": 5896,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 10,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 2,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioconductor-package",
+          "core-package"
+        ],
+        "visibility": "public",
+        "forks": 10,
+        "open_issues": 2,
+        "watchers": 9,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "Bioconductor",
+          "id": 2286807,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjIyODY4MDc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2286807?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Bioconductor",
+          "html_url": "https://github.com/Bioconductor",
+          "followers_url": "https://api.github.com/users/Bioconductor/followers",
+          "following_url": "https://api.github.com/users/Bioconductor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Bioconductor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Bioconductor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Bioconductor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Bioconductor/orgs",
+          "repos_url": "https://api.github.com/users/Bioconductor/repos",
+          "events_url": "https://api.github.com/users/Bioconductor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Bioconductor/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 10,
+        "subscribers_count": 6
+      },
+      "readme_content": "[<img src=\"https://www.bioconductor.org/images/logo/jpg/bioconductor_logo_rgb.jpg\" width=\"200\" align=\"right\"/>](https://bioconductor.org/)\n\n**Biobase** is an R/Bioconductor package that implements base functions for Bioconductor.\n\nSee https://bioconductor.org/packages/Biobase for more information including how to install the release version of the package (please refrain from installing directly from GitHub).\n\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-biobase/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:02:26.968344+00:00",
+      "content": "2.70.0-0\n,\n2.66.0-0\n,\n2.62.0-3\n,\n2.62.0-2\n,\n2.62.0-1\n,\n2.62.0-0\n,\n2.60.0-0\n,\n2.58.0-1\n,\n2.58.0-0\n,\n2.70.0-0\n,\n2.66.0-0\n,\n2.62.0-3\n,\n2.62.0-2\n,\n2.62.0-1\n,\n2.62.0-0\n,\n2.60.0-0\n,\n2.58.0-1\n,\n2.58.0-0\n,\n2.54.0-2\n,\n2.54.0-1\n,\n2.54.0-0\n,\n2.52.0-0\n,\n2.50.0-1\n,\n2.50.0-0\n,\n2.48.0-0\n,\n2.46.0-0\n,\n2.44.0-1\n,\n2.42.0-1\n,\n2.42.0-0\n,\n2.40.0-1\n,\n2.40.0-0\n,\n2.38.0-1\n,\n2.38.0-0\n,\n2.36.2-0\n,\n2.34.0-0\n,\n2.32.0-0\n,\n2.30.0-0"
+    },
+    {
+      "url": "https://github.com/Bioconductor/Biobase/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:02:29.457187+00:00",
+      "repo_metadata": {
+        "id": 102149757,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMDIxNDk3NTc=",
+        "name": "Biobase",
+        "full_name": "Bioconductor/Biobase",
+        "private": false,
+        "owner": {
+          "login": "Bioconductor",
+          "id": 2286807,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjIyODY4MDc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2286807?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Bioconductor",
+          "html_url": "https://github.com/Bioconductor",
+          "followers_url": "https://api.github.com/users/Bioconductor/followers",
+          "following_url": "https://api.github.com/users/Bioconductor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Bioconductor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Bioconductor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Bioconductor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Bioconductor/orgs",
+          "repos_url": "https://api.github.com/users/Bioconductor/repos",
+          "events_url": "https://api.github.com/users/Bioconductor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Bioconductor/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Bioconductor/Biobase",
+        "description": "Biobase: Base functions for Bioconductor",
+        "fork": false,
+        "url": "https://api.github.com/repos/Bioconductor/Biobase",
+        "forks_url": "https://api.github.com/repos/Bioconductor/Biobase/forks",
+        "keys_url": "https://api.github.com/repos/Bioconductor/Biobase/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Bioconductor/Biobase/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Bioconductor/Biobase/teams",
+        "hooks_url": "https://api.github.com/repos/Bioconductor/Biobase/hooks",
+        "issue_events_url": "https://api.github.com/repos/Bioconductor/Biobase/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Bioconductor/Biobase/events",
+        "assignees_url": "https://api.github.com/repos/Bioconductor/Biobase/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Bioconductor/Biobase/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Bioconductor/Biobase/tags",
+        "blobs_url": "https://api.github.com/repos/Bioconductor/Biobase/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Bioconductor/Biobase/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Bioconductor/Biobase/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Bioconductor/Biobase/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Bioconductor/Biobase/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Bioconductor/Biobase/languages",
+        "stargazers_url": "https://api.github.com/repos/Bioconductor/Biobase/stargazers",
+        "contributors_url": "https://api.github.com/repos/Bioconductor/Biobase/contributors",
+        "subscribers_url": "https://api.github.com/repos/Bioconductor/Biobase/subscribers",
+        "subscription_url": "https://api.github.com/repos/Bioconductor/Biobase/subscription",
+        "commits_url": "https://api.github.com/repos/Bioconductor/Biobase/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Bioconductor/Biobase/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Bioconductor/Biobase/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Bioconductor/Biobase/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Bioconductor/Biobase/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Bioconductor/Biobase/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Bioconductor/Biobase/merges",
+        "archive_url": "https://api.github.com/repos/Bioconductor/Biobase/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Bioconductor/Biobase/downloads",
+        "issues_url": "https://api.github.com/repos/Bioconductor/Biobase/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Bioconductor/Biobase/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Bioconductor/Biobase/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Bioconductor/Biobase/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Bioconductor/Biobase/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Bioconductor/Biobase/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Bioconductor/Biobase/deployments",
+        "created_at": "2017-09-01T20:16:32Z",
+        "updated_at": "2026-04-28T23:03:01Z",
+        "pushed_at": "2026-04-28T23:02:56Z",
+        "git_url": "git://github.com/Bioconductor/Biobase.git",
+        "ssh_url": "git@github.com:Bioconductor/Biobase.git",
+        "clone_url": "https://github.com/Bioconductor/Biobase.git",
+        "svn_url": "https://github.com/Bioconductor/Biobase",
+        "homepage": "https://bioconductor.org/packages/Biobase",
+        "size": 5896,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 10,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 2,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioconductor-package",
+          "core-package"
+        ],
+        "visibility": "public",
+        "forks": 10,
+        "open_issues": 2,
+        "watchers": 9,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "Bioconductor",
+          "id": 2286807,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjIyODY4MDc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2286807?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Bioconductor",
+          "html_url": "https://github.com/Bioconductor",
+          "followers_url": "https://api.github.com/users/Bioconductor/followers",
+          "following_url": "https://api.github.com/users/Bioconductor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Bioconductor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Bioconductor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Bioconductor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Bioconductor/orgs",
+          "repos_url": "https://api.github.com/users/Bioconductor/repos",
+          "events_url": "https://api.github.com/users/Bioconductor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Bioconductor/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 10,
+        "subscribers_count": 6
+      },
+      "readme_content": "[<img src=\"https://www.bioconductor.org/images/logo/jpg/bioconductor_logo_rgb.jpg\" width=\"200\" align=\"right\"/>](https://bioconductor.org/)\n\n**Biobase** is an R/Bioconductor package that implements base functions for Bioconductor.\n\nSee https://bioconductor.org/packages/Biobase for more information including how to install the release version of the package (please refrain from installing directly from GitHub).\n\n"
+    }
+  ]
+}

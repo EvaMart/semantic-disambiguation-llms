@@ -1,0 +1,140 @@
+{
+  "case_id": "gsearch__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gsearch/cmd/None",
+    "created_at": "2025-04-02T12:55:06.230604",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:53:35.110427",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gsearch/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gsearch",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "gSearch"
+      ],
+      "links": [],
+      "webpage": [
+        "http://ml.ssu.ac.kr/gSearch/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast and flexible general search tool for whole-genome sequencing."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://ml.ssu.ac.kr/gSearch/performance.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://ml.ssu.ac.kr/gSearch/manual.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Kyu-Baek Hwang",
+          "email": "kbhwang@ssu.ac.kr",
+          "maintainer": false,
+          "url": "http://ml.ssu.ac.kr/members",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Taemin Song",
+          "email": "tmsong@ml.ssu.ac.kr",
+          "maintainer": false,
+          "url": "http://ml.ssu.ac.kr/members",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Whole genome sequencing",
+          "uri": "http://edamontology.org/topic_3673"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biological databases",
+          "uri": "http://edamontology.org/topic_3071"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence database search",
+          "uri": "http://edamontology.org/operation_0338"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827db10e2f3aa0b3b7694"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gsearch/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:10:43.727097+00:00",
+      "content": "# gSearcha fast and flexible general search tool for whole-genome sequencing\n[Download »](download.html)\n# Contact\nSpecific questions regarding the use of gSearch may be sent to\n[Kyu-Baek Hwang](mailto:kbhwang@ssu.ac.kr)\nand\n[Taemin Song](mailto:tmsong@ml.ssu.ac.kr&cc=kbhwang@ssu.ac.kr)\n.\nGeneral inquiries may be addressed to\n[Kyu-Baek Hwang](mailto:kbhwang@ssu.ac.kr)\nand\n[Sek Won Kong](mailto:SekWon.Kong@childrens.harvard.edu)\n."
+    },
+    {
+      "url": "http://ml.ssu.ac.kr/gSearch/performance.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:10:47.862378+00:00",
+      "content": "GS12877 (3,830,403 lines, 380MB)\nRead data\n11.46\n7.30\n11.43\n7.24\n50.55\n51.10\nSort\n0.81\n0.50\n0.41\n0.27\n81.10\n90.96\nSearch\n1.73\n0.75\n0.64\n0.25\nWrite results\n5.02\n4.06\n4.72\n3.77\nSum\n19.02\n12.61\n17.20\n11.53\n131.65\n142.06\nGS12878 (3,904,269 lines, 387MB)\nRead data\n11.65\n7.48\n11.64\n7.41\n51.60\n51.00\nSort\n0.81\n0.51\n0.42\n0.27\n81.70\n92.48\nSearch\n1.75\n0.75\n0.66\n0.25\nWrite results\n5.07\n4.14\n4.88\n3.91\nSum\n19.28\n12.88\n17.59\n11.84\n133.30\n143.48\nGS12879 (3,909,320 lines, 388MB)\nRead data\n11.68\n7.50\n11.73\n7.55\n51.42\n51.00\nSort\n0.81\n0.51\n0.41\n0.27\n81.90\n92.78\nSearch\n1.74\n0.75\n0.65\n0.25\nWrite results\n5.10\n4.15\n4.78\n3.90\nSum\n19.33\n12.92\n17.57\n11.97\n133.32\n143.78\nGS12880 (3,901,545 lines, 387MB)\nRead data\n11.87\n7.41\n11.73\n7.36\n51.16\n51.10\nSort\n0.81\n0.51\n0.41\n0.27\n82.10\n92.43\nSearch\n1.74\n0.75\n0.64\n0.25\nWrite results\n5.06\n4.15\n4.86\n4.20\nSum\n19.48\n12.83\n17.65\n12.07\n133.26\n143.53\nGS12881 (3,888,670 linee, 386MB)\nRead data\n11.63\n7.41\n11.61\n7.40\n51.24\n51.00\nSort\n0.81\n0.51\n0.41\n0.27\n81.80\n92.32\nSearch\n1.74\n0.75\n0.65\n0.25\nWrite results\n5.11\n4.23\n5.05\n3.87\nSum\n19.28\n12.90\n17.72\n11.78\n133.04\n143.32\nGS12882 (3,898,677 lines, 387MB)\nRead data\n11.60\n7.38\n11.60\n7.52\n51.24\n51.10\nSort\n0.81\n0.51\n0.41\n0.27\n82.00\n92.26\nSearch\n1.75\n0.75\n0.65\n0.25\nWrite results\n5.12\n4.22\n4.80\n4.00\nSum\n19.28\n12.87\n17.47\n12.04\n133.24\n143.36\nGS12883 (3,883,072 lines, 385MB)\nRead data\n11.67\n7.48\n11.60\n7.35\n51.13\n51.40\nSort\n0.81\n0.51\n0.41\n0.27\n81.30\n91.66\nSearch\n1.74\n0.75\n0.65\n0.25\nWrite results\n5.04\n4.10\n4.87\n3.93\nSum\n19.26\n12.84\n17.53\n11.79\n132.43\n143.06\nGS12884 (3,822,445 lines, 379MB)\nRead data\n11.58\n7.35\n11.52\n7.26\n50.23\n51.00\nSort\n0.81\n0.50\n0.41\n0.26\n81.30\n90.85\nSearch\n1.72\n0.75\n0.64\n0.24\nWrite results\n4.98\n4.17\n4.74\n3.83\nSum\n19.09\n12.77\n17.31\n11.59\n131.53\n141.85\nGS12885 (3,801,784 lines, 377MB)\nRead data\n11.47\n7.28\n11.52\n7.49\n49.97\n51.20\nSort\n0.81\n0.49\n0.41\n0.25\n80.90\n90.23\nSearch\n1.70\n0.75\n0.63\n0.25\nWrite results\n4.99\n4.29\n4.73\n3.85\nSum\n18.97\n12.81\n17.29\n11.84\n130.87\n141.43\nGS12886 (3,747,040 lines, 371MB)\nRead data\n11.43\n7.34\n11.49\n7.23\n49.20\n51.10\nSort\n0.81\n0.48\n0.41\n0.25\n80.60\n89.28\nSearch\n1.69\n0.75\n0.63\n0.24\nWrite results\n4.87\n4.01\n4.79\n3.94\nSum\n18.79\n12.58\n17.32\n11.67\n129.80\n140.38\nGS12887 (3,762,638 lines, 373MB)\nRead data\n11.46\n7.25\n11.49\n7.32\n49.59\n51.30\nSort\n0.81\n0.49\n0.42\n0.26\n80.60\n89.41\nSearch\n1.68\n0.75\n0.62\n0.24\nWrite results\n4.92\n4.10\n4.85\n3.96\nSum\n18.88\n12.59\n17.38\n11.78\n130.19\n140.71\nGS12888 (3,866,738 lines, 384MB)\nRead data\n11.52\n7.34\n11.54\n7.40\n50.43\n51.10\nSort\n0.81\n0.50\n0.41\n0.27\n82.00\n91.68\nSearch\n1.73\n0.75\n0.64\n0.25\nWrite results\n5.14\n4.19\n5.12\n4.10\nSum\n19.20\n12.78\n17.72\n12.01\n132.43\n142.78\nGS12889 (3,643,266 lines, 361MB)\nRead data\n11.28\n7.13\n11.36\n7.16\n47.88\n51.10\nSort\n0.81\n0.47\n0.41\n0.24\n80.00\n86.88\nSearch\n1.64\n0.75\n0.62\n0.24\nWrite results\n4.61\n3.98\n4.61\n3.86\nSum\n18.34\n12.32\n17.00\n11.51\n127.88\n137.98\nGS12890 (3,906,044 lines, 388MB)\nRead data\n11.70\n7.42\n11.58\n7.56\n51.35\n51.20\nSort\n0.81\n0.51\n0.41\n0.27\n81.80\n92.41\nSearch\n1.75\n0.76\n0.65\n0.25\nWrite results\n5.19\n4.27\n4.95\n4.04\nSum\n19.44\n12.96\n17.60\n12.11\n133.15\n143.61\nGS12891 (3,879,467 lines, 385MB)\nRead data\n11.65\n7.42\n11.67\n7.60\n50.91\n51.30\nSort\n0.81\n0.50\n0.41\n0.26\n81.60\n91.80\nSearch\n1.74\n0.75\n0.65\n0.25\nWrite results\n5.07\n4.20\n4.91\n4.00\nSum\n19.27\n12.88\n17.64\n12.10\n132.51\n143.10\nGS12892 (3,827,308 lines, 380MB)\nRead data\n11.60\n7.37\n11.67\n7.44\n50.54\n51.60\nSort\n0.81\n0.50\n0.41\n0.26\n81.70\n90.60\nSearch\n1.71\n0.75\n0.63\n0.24\nWrite results\n4.97\n4.20\n4.80\n4.06\nSum\n19.10\n12.82\n17.51\n12.01\n132.24\n142.20\nGS12893 (3,894,582 lines, 386MB)\nRead data\n11.67\n7.45\n11.74\n7.39\n51.26\n51.30\nSort\n0.81\n0.51\n0.41\n0.27\n82.20\n92.06\nSearch\n1.74\n0.76\n0.65\n0.25\nWrite results\n5.14\n4.33\n4.95\n4.28\nSum\n19.37\n13.04\n17.75\n12.19\n133.46\n143.36\nAverage (3,845,133 lines, 381MB)\nRead data\n11.58\n7.37\n11.59\n7.39\n50.57\n51.17\nSort\n0.81\n0.50\n0.41\n0.26\n81.45\n91.18\nSearch\n1.72\n0.75\n0.64\n0.25\nWrite results\n5.02\n4.16\n4.85\n3.97\nSum\n19.14\n12.79\n17.49\n11.87\n132.02\n142.35"
+    },
+    {
+      "url": "http://ml.ssu.ac.kr/gSearch/manual.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:10:52.132756+00:00",
+      "content": "## Parameters\nName\nUsage\nDefault\nDescription\nInput\n-i <input.gvf|vcf>\nA list of query variants in GVF or VCF format. See\n-if\nfor supported input file formats.\nInput file format\n-if GVF|VCF\nGVF\n-if GVF\n:\n[Genome Variation Format](http://www.sequenceontology.org/resources/gvf.html)\n-if VCF\n:\n[Variant Call Format](http://vcftools.sourceforge.net/specs.html)\nOutput\n-o <output.gvf|vcf>\nA single GVF/VCF file (\n-s n\n) or two GVF/VCF files (\n-s y\n).\nSeparate matching and non-matching query variants\n-s y|n\n-s y\n: Separate matching and non-matching queries into two output files.\n-s n\n: Combine matching and non-matching queries into a single output file.\nReference\n-r <reference.txt>\nA list of reference variants or genomic regions with annotations. See\n-rf\nfor supported reference file formats.\nReference file format\n-rf GVF|GFF3|GTF|VCF|GSF|BED\nGVF\n-rf GVF\n:\n[Genome Variation Format](http://www.sequenceontology.org/resources/gvf.html)\n-rf GFF3\n:\n[Generic Feature Format version 3](http://www.sequenceontology.org/gff3.shtml)\n-rf GTF\n:\n[Gene Transfer Format](http://mblab.wustl.edu/GTF2.html)\n-rf VCF\n:\n[Variant Call Format](http://vcftools.sourceforge.net/specs.html)\n-rf BED\n:\n[Browser Extensible Data Format](http://genome.ucsc.edu/FAQ/FAQformat)\n-rf GSF\n: gSearch Format. Tab-delimited text file with seven columns: chromosome, start, end, reference sequence (defualt '.'), variant sequence (default '.'), annotation (default '.'), numerical value (default 0).\nSee also: if\n-v y\noption is used, score for a given annotation feature is required. For\n-rf GVF|GFF3|GTF|VCF\n, column 6 is used. For\n-rf BED\n, column 5 is used (if any). For\n-rf GSF\n, column 7 is used.\nAnnotation tag\n-tg <tag name>\ntag\nThe following suffixes are added to\ntag\n: _detail (with\n-a y\n), _overlap (with\n-l y\n), _avg_value (with\n-v y\n).\nSearch mode\n-m e|o\n-m e\n: Exact match only.\n              This will match the query variant with the reference variant only if all of the five attributes (chr, start, end, ref_seq, var_seq) are exactly the same.\n-m o\n: Allow overlap.\n              A match is found when there is any overlap between the query variant and the reference genomic regions based on only the three attributes (chr, start, end).\nAnnotation type\n-t s|c\n-t s\n: Single annotation.\n              The annotation column in the reference file contains a single annotation field. If a query variant matches to multiple reference regions, combine their annotations, separated by a comma (\",\").\n-t c\n: Composite annotation.\n              The annotation column in the reference file contains several annotation fields. If a query variant matches to multiple reference regions, do not combine their annotations but only use the annotation from the last match, and copy it as it is.\nReport annotation\n-a y|n\n-a y\n: Report annotation from the reference file. The annotation tag specified with\n-tg\nis suffixed with\n_detail\n.\n-a n\n: Do not report annotation from the reference file.\nReport overlap\n-l y|n\n-l y\n: Report the extent of overlap (ranged from 0 - 1) between the query and the reference regions. The annotation tag specified with\n-tg\nis suffixed with\n_overlap\n.\n-l n\n: Do not report overlap.\nReport average value\n-v y|n\n-v y\n: Report average value. The annotation tag specified with\n-tg\nis suffixed with\n_avg_value\n. See also:\n-rf\noption.\n-v n\n: Do not report average value.\nNumber of threads\n-nt 1..25\n1\nNumber of threads created by gSearch (1 to 25).\nBig data\n-b\nUse this option if the input (\n-i\n) or reference (\n-r\n) files are bigger than your main memory. Both files must be sorted by chromosome.\n## Examples\n### Exact search\n./gsearch -i\n[GS12877.gvf](http://ml.ssu.ac.kr/gSearch/data/GS12877.gvf.gz)\n-o GS12877.af_annotated.gvf -r\n[hg18.ref.1000g2010_CEU.txt](http://ml.ssu.ac.kr/gSearch/data/hg18.ref.1000g2010_CEU.txt.gz)\n-rf GSF -tg allele_freq_1000g_ceu -m e -s n -t s -a y -l n -v n -nt 4\n##gvf-version 1.05\n##file-version 1.0\n##feature-ontology http://sourceforge.net/projects/song/files/Sequence%20Ontology/so_2_4_4/so_2_4_4.obo/download\n##genome-build NCBI B36.3\n##sequence-region\n##technology-platform Complete Genomics WGS\n...\nchr1    CGI     SNV     729289  729289  73      +       .       ID=98;Reference_seq=A;Variant_seq=G;Genotype=homozygous;\nchr1    CGI     SNV     742429  742429  267     +       .       ID=99;Reference_seq=G;Variant_seq=A;Genotype=heterozygous;\nchr1    CGI     SNV     742584  742584  234     +       .       ID=100;Reference_seq=A;Variant_seq=G;Genotype=heterozygous;\nchr1    CGI     SNV     743132  743132  28      +       .       ID=101;Reference_seq=C;Variant_seq=G;Genotype=homozygous;\nchr1    CGI     deletion        743708  743709  76      +       .       ID=102;Reference_seq=CT;Variant_seq=-;Genotype=heterozygous;\nchr1    CGI     SNV     743712  743712  90      +       .       ID=103;Reference_seq=G;Variant_seq=T;Genotype=heterozygous;\n...\n#### Output (GS12877.af_annotated.gvf)\n##gvf-version 1.05\n##file-version 1.0\n##feature-ontology http://sourceforge.net/projects/song/files/Sequence%20Ontology/so_2_4_4/so_2_4_4.obo/download\n##genome-build NCBI B36.3\n##sequence-region\n##technology-platform Complete Genomics WGS\n...\nchr1    CGI     SNV     729289  729289  73      +       .       ID=98;Reference_seq=A;Variant_seq=G;Genotype=homozygous;\nchr1    CGI     SNV     742429  742429  267     +       .       ID=99;Reference_seq=G;Variant_seq=A;Genotype=heterozygous;\n**allele_freq_1000g_ceu_detail=0.858;**\nchr1    CGI     SNV     742584  742584  234     +       .       ID=100;Reference_seq=A;Variant_seq=G;Genotype=heterozygous;\n**allele_freq_1000g_ceu_detail=0.858;**\nchr1    CGI     SNV     743132  743132  28      +       .       ID=101;Reference_seq=C;Variant_seq=G;Genotype=homozygous;\nchr1    CGI     deletion        743708  743709  76      +       .       ID=102;Reference_seq=CT;Variant_seq=-;Genotype=heterozygous;\nchr1    CGI     SNV     743712  743712  90      +       .       ID=103;Reference_seq=G;Variant_seq=T;Genotype=heterozygous;\n**allele_freq_1000g_ceu_detail=0.292;**\n...\n...\n**chr1    742429  742429  G       A       0.858   0**\nchr1    742456  742456  T       G       0.033   0\n**chr1    742584  742584  A       G       0.858   0**\nchr1    743268  743268  C       A       0.883   0\nchr1    743288  743288  T       C       0.692   0\nchr1    743404  743404  G       A       0.100   0\n**chr1    743712  743712  G       T       0.292   0**\n...\n### Range search\n./gsearch -i\n[GS12877.gvf](data/GS12877.gvf.gz)\n-o GS12877.tf_annotated.gvf -r\n[hg18.ref.tfbs.txt](http://ml.ssu.ac.kr/gSearch/data/hg18.ref.tfbs.txt.gz)\n-rf GSF -tg tfbs -m o -s n -t s -a y -l y -v y -nt 4\n##gvf-version 1.05\n##file-version 1.0\n##feature-ontology http://sourceforge.net/projects/song/files/Sequence%20Ontology/so_2_4_4/so_2_4_4.obo/download\n##genome-build NCBI B36.3\n##sequence-region\n##technology-platform Complete Genomics WGS\n...\nchr1    CGI     SNV     42590   42590   102     +       .       ID=6;Reference_seq=C;Variant_seq=G;Genotype=heterozygous;\nchr1    CGI     SNV     43069   43069   119     +       .       ID=7;Reference_seq=G;Variant_seq=C;Genotype=heterozygous;\nchr1    CGI     SNV     45027   45027   59      +       .       ID=8;Reference_seq=C;Variant_seq=A;Genotype=homozygous;\n...\n#### Output (GS12877.tf_annotated.gvf)\n##gvf-version 1.05\n##file-version 1.0\n##feature-ontology http://sourceforge.net/projects/song/files/Sequence%20Ontology/so_2_4_4/so_2_4_4.obo/download\n##genome-build NCBI B36.3\n##sequence-region\n##technology-platform Complete Genomics WGS\n...\nchr1    CGI     SNV     42590   42590   102     +       .       ID=6;Reference_seq=C;Variant_seq=G;Genotype=heterozygous;\nchr1    CGI     SNV     43069   43069   119     +       .       ID=7;Reference_seq=G;Variant_seq=C;Genotype=heterozygous;\n**tfbs_detail=V$CDPCR3_01;tfbs_overlap=1.0000;tfbs_avg_value=816.0000;**\nchr1    CGI     SNV     45027   45027   59      +       .       ID=8;Reference_seq=C;Variant_seq=A;Genotype=homozygous;\n...\n...\nchr1    26297   26308   .       .       V$E4BP4_01      834\nchr1    26600   26615   .       .       V$FREAC7_01     890\n**chr1    43055   43069   .       .       V$CDPCR3_01     816**\nchr1    43111   43124   .       .       V$SOX9_B1       865\nchr1    43113   43122   .       .       V$SOX5_01       961\n...\n## File Format Conversion"
+    }
+  ]
+}

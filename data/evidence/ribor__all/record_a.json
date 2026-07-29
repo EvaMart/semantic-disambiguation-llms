@@ -1,0 +1,137 @@
+{
+  "case_id": "ribor__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/ribor/undefined/None",
+    "created_at": "2025-04-02T12:35:40.696525",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:04:25.684956",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ribor/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ribor",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RiboR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://ribosomeprofiling.github.io/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/ribosomeprofiling",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Ribo Ecosystem is a set of software tools, built around the ribo file format, to facilitate analyzing ribosome profiling data at ribosome protected footprint length resolution. It consists of a pipeline, RiboFlow, and two interfaces RiboR and RiboPy."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Cell biology",
+          "uri": "http://edamontology.org/topic_2229"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein expression",
+          "uri": "http://edamontology.org/topic_0108"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Aggregation",
+          "uri": "http://edamontology.org/operation_3436"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c832c210e2f3aa0b3bb428"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ribor/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://ribosomeprofiling.github.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:25:05.354396+00:00",
+      "content": "Ribo Ecosystem is a set of software tools, built around the ribo file format, to facilitate\nanalyzing ribosome profiling data at ribosome protected footprint length resolution.\nIt consists of a pipeline, RiboFlow, and two interfaces RiboR and RiboPy.\n## Steps for Data Analysis\nPlease follow these steps to process your ribosome profiling experiment(s):\n* **Have Your Data Ready:**Have your sequencing data ready in gzipped fastq format.\n* **Prepare Your Parameters File:**RiboFlow requires a parameters file. We provide a version that works with human ribosome profiling data[here](https://github.com/ribosomeprofiling/riboflow/blob/master/project.yaml).\n Please modify according to your needs.\n* **Generate Ribo Files:**Using[RiboFlow](https://github.com/ribosomeprofiling/riboflow),\n  you can process your data and generate a ribo file. The structure of the ribo file format is available in[RiboPy documentation](https://ribopy.readthedocs.io/en/latest/ribo_file_format.html).\n* **Analyze Your Data:**There are two alternatives to analyze ribo files.\n  R users can use[RiboR](https://github.com/ribosomeprofiling/ribor).\n  Python or command line users can use[RiboPy](https://github.com/ribosomeprofiling/ribopy).\n## RiboFlow\nRiboFlow is a pipeline that processes ribosome profiling data and\ncompiles the results into a ribo file.\n* Source code of RiboFlow is available on[Github](https://github.com/ribosomeprofiling/riboflow).\n* Documentation is available on[Github](https://github.com/ribosomeprofiling/riboflow).\n#### Installation and Requirements\nYou need the following software to run RiboFlow.\nIf you don’t have Docker, you can use\n[conda](https://conda.io/en/latest/miniconda.html)\nto install the required RiboFlow dependencies. See the\n[Github page](https://github.com/ribosomeprofiling/riboflow)\nfor instructions.\n#### Quick Start\nMake sure that you have\n[NextFlow](https://www.nextflow.io/)\nand\n[Docker](https://docs.docker.com/install/)\ninstalled.\n# Clone this repository in a new folder and change your working directory to the RiboFlow folder.\nmkdir rf_test_run && cd rf_test_run\ngit clone https://github.com/ribosomeprofiling/riboflow.git\ncd riboflow\n# Obtain a copy of the sample data in the working directory.\ngit clone https://github.com/ribosomeprofiling/rf_sample_data.git\n# Finally, you can run the pipeline.\nnextflow RiboFlow.groovy -params-file project.yaml -profile docker_local\n# Nextflow will print running times when finished.\nThe output files, e.g. alignment statistics and the ribo file,\nare created inside the folder named\n_output_\n.\nls output\nls output/ribo/all.ribo\nYou can also run RiboFlow without using Docker. See instructions on\n[Github](https://github.com/ribosomeprofiling/riboflow)\n.\n## RiboPy\nRiboPy is a Python and command line interface to read and write ribo files.\nRiboPy can be installed via pip:\nRiboPy comes with an application programming interface (API) and a command line\ninterface (CLI). A walk-through of the API is available\n[here](/ribopy/api_walkthrough.html)\n.\nFor the CLI, a separate walk-through is available in\n[this link](/ribopy/cli_walkthrough.html)\n.\n## RiboR\nRiboR is an R interface to read ribo files.\n* Source code is available on[Github](https://github.com/ribosomeprofiling/ribor).\nRiboR can be installed via devtools. Make sure your R version is 3.6 or higher.\n# Run this in an R Environment.\n\ninstall.packages(\"devtools\")\nlibrary(\"devtools\")\ninstall_github(\"ribosomeprofiling/ribor\")\nYou can continue your analysis by following this\n[walkthrough of RiboR](/ribor/ribor.html)\n## Citing\n[RiboFlow, RiboR and RiboPy: an ecosystem for analyzing ribosome profiling data at read length resolution, H. Ozadam, M. Geng, C. Cenik\nBioinformatics 36 (9), 2929-2931](https://academic.oup.com/bioinformatics/article/36/9/2929/5701654)\n@article\n{\nozadam2020riboflow\n,\ntitle\n=\n{RiboFlow, RiboR and RiboPy: an ecosystem for analyzing ribosome profiling data at read length resolution}\n,\nauthor\n=\n{Ozadam, Hakan and Geng, Michael and Cenik, Can}\n,\njournal\n=\n{Bioinformatics}\n,\nvolume\n=\n{36}\n,\nnumber\n=\n{9}\n,\npages\n=\n{2929--2931}\n,\nyear\n=\n{2020}\n,\npublisher\n=\n{Oxford University Press}\n}"
+    },
+    {
+      "url": "https://github.com/ribosomeprofiling",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:25:07.930791+00:00",
+      "content": "# Saved searches\n## Use saved searches to filter your results more quickly"
+    }
+  ]
+}

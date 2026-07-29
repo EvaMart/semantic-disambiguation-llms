@@ -1,0 +1,117 @@
+{
+  "case_id": "dice__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/dice/app/None",
+    "created_at": "2025-04-02T11:54:49.991117",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:24:51.237394",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/dice/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "dice",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "DICE"
+      ],
+      "links": [],
+      "webpage": [
+        "https://portal.if.usp.br/dice"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "DICE is a Monte Carlo molecular simulation software. It is a Monte Carlo code for molecular simulation including the configurational bias Monte Carlo method."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mathematics",
+          "uri": "http://edamontology.org/topic_3315"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular dynamics",
+          "uri": "http://edamontology.org/topic_0176"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular biology",
+          "uri": "http://edamontology.org/topic_3047"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecules",
+          "uri": "http://edamontology.org/topic_0154"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phasing",
+          "uri": "http://edamontology.org/operation_3454"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular dynamics",
+          "uri": "http://edamontology.org/operation_2476"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Forcefield parameterisation",
+          "uri": "http://edamontology.org/operation_3893"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82e4810e2f3aa0b3ba3c9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/dice/app/None"
+  },
+  "evidence": [
+    {
+      "url": "https://portal.if.usp.br/dice",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:44:11.920399+00:00",
+      "content": "Welcome to the official\npage of DICE [1,2], a Monte Carlo molecular simulation software.\nThis software performs simulations of pure liquids and liquids composed by different types of molecules using the Metropolis Monte Carlo (MC) method for rigid molecules and Configurations Bias Monte Carlo (CBMC) method for flexible molecules.\nThe first work published using this software was in 1993 for liquid benzene MC simulations [3], and since then it has been continuously updated. However, the name DICE was first cited in only in 1997 [4]. This software performs MC and CBMC simulations of molecules in gas and/or liquid phases, in the NVT or NPT ensembles with the molecular interaction described by the Lennard–Jones and Coulomb potentials. It uses standard procedures, such as random selection of one molecule for each MC step, translational displacements in Cartesian coordinates with an auto-adjusted maximum value, rotational movements around a random axis, isotropic volume re-scale (in the NPT ensemble), Metropolis sampling technique, periodic boundary condition, image method, neighbor list, cutoff radius and calculation of the long range correction of the energy with continuum model for the Lennard-Jones potential and reaction-field for the Coulomb potential. Additionally, there are some non-standard procedures: (i) hard sphere potential, (ii) preferential sampling with the one-over-r\nn\nalgorithm, and (iii) calculations of free energy differences using the Free Energy Perturbation (FEP).\nCheckout a Summary of the Program Capabilities\n**[here](?q=node/329).**\nDownload Software Package\n**[here](?q=node/333).**\n**References:**\n[1] H. M. Cezar, S. Canuto K. Coutinho, DICE version3.0: A Monte Carlo program for molecular liquid simulation, Universidade de São Paulo, Brazil (2018).\n[2] H. M. Cezar, S. Canuto, K. Coutinho, \"DICE: A Monte Carlo code for molecular simulation including Configurational Bias Monte Carlo method\",  J. Chem. Inf. Model. 60, 3472−3488 (2020). DOI: 10.1021/acs.jcim.0c00077\n[3] K. Coutinho and S. Canuto; “Theoretical Description of the Absorption Spectra of Solid and Liquid Benzene”, J. Mol. Structure (Theochem), 287, 99 (1993). DOI: 10.1016/0166-1280(93)87209-V\n[4] S. Canuto and K. Coutinho; “Solvent Effects from a Sequential Monte Carlo - Quantum Mechanical Approach”, Adv. Quantum Chem., 28, 89 (1997). DOI: 10.1016/S0065-3276(08)60209-9"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "case_id": "estscan__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/estscan/cmd/3.0,bioconda_recipes/perl-estscan1/cmd/1.3,bioconda_recipes/perl-estscan2/cmd/2.1,bioconda_recipes/perl-estscan1/lib/1.3,sourceforge/estscan/None/None",
+    "data": {
+      "name": "estscan",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "3.0",
+        "2.1",
+        "1.3"
+      ],
+      "label": [
+        "perl-estscan1",
+        "perl-estscan2",
+        "estscan"
+      ],
+      "links": [],
+      "webpage": [
+        "http://estscan.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/estscan/files/ESTScan1/1.3/ESTScan1-1.3.tar.gz",
+        "https://sourceforge.net/projects/estscan/files/estscan/3.0/estscan-3.0.tar.gz",
+        "https://sourceforge.net/projects/estscan",
+        "https://sourceforge.net/projects/estscan/files/ESTScan2/2.1/ESTScan2-2.1.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/estscan",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://sourceforge.net/projects/estscan/files/ESTScan1/1.3/ESTScan1-1.3.tar.gz",
+        "https://sourceforge.net/projects/estscan/files/estscan/3.0/estscan-3.0.tar.gz",
+        "https://sourceforge.net/projects/estscan/files/ESTScan2/2.1/ESTScan2-2.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Detects coding regions in DNA sequences even if they are of low quality.",
+        "ESTScan is a program that can detect coding regions in DNA/RNA sequences, even if they are of low quality (e.g. EST sequences). ESTScan will also detect and correct sequencing errors that lead to frameshifts.",
+        "Detects coding regions in DNA sequences even if they are of low quality. ESTScan.pm contains the Perl part of the code that reads in the matrices file. The C code that does the actual computation is located in estscan.c."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl-btlib",
+        "perl"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/estscan/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/estscan/README.html",
+          "content": null
+        },
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/perl-estscan1/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/perl-estscan1/README.html",
+          "content": null
+        },
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/perl-estscan2/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/perl-estscan2/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "open source",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "perl-estscan1",
+        "perl-estscan2"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://estscan.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:08:05.049828+00:00",
+      "content": "## ESTScan project\n### Description\n**ESTScan**\nis a program that can detect coding regions in DNA\nsequences, even if they are of low quality. ESTScan will also detect\nand correct sequencing errors that lead to frameshifts.\nESTScan is\n**not**\na gene prediction program , nor is it an open\nreading frame detector. In fact, its strength lies in the fact that it\ndoes not require an open reading frame to detect a coding region. As a\nresult, the program may miss a few translated amino acids at either\nthe N or the C terminus, but will detect coding regions with high\nselectivity and sensitivity.\n### Method\nESTScan takes advantages of the bias in hexanucleotide usage found\nin coding regions relative to non-coding regions. This bias is\nformalized as an inhomogeneous 3-periodic fifth-order Hidden Markov\nModel (HMM).  Additionally, the HMM of ESTScan has been extended to\nallows insertions and deletions when these improve the coding region\nstatistics.\n### Versions of ESTScan\n* **ESTScan 1.3**: the old versionIt works using false positive rate matrices. There is no particular\nreason to use this version unless you need to reproduce old results,\nor to compare it with newer versions.\n* **ESTScan 2.1**: the current versionThis version allows printing out text annotation to link exon splice\njunctions and protein sequences, through the -ft option.\n* **ESTScan 3.0**: the rewrite version of ESTScan2 in pure CThis version has the advantage that it does not require the Perl\nstuff, but lacks some feature. This version should be used in case of\ntroubles with Perl modules.\nThe two first versions are Perl modules, and require the BTLib\nPerl module.\nAll versions of ESTScan can be downloaded on\n[sourceforge](http://sourceforge.net/projects/estscan/)\npage.\n### Matrices for ESTScan\nThe use of ESTScan implies the creation of scores matrices which\nreflect the codons preferences in the studied organisms.\nThese matrices can be obtained by using some scripts, that can be\nfound in the new estscan-3.0 tar ball, or in the estscan-devel RPM\npackages. Those tools do require the BTLib module too.\nAs some people have problems to create the matrices, a user guide has\nbeen written and is available in the documentation part on\n[sourceforge](http://sourceforge.net/projects/estscan/)\npage.\nThis guide assist people during the first steps that lead to the\ngeneration of the matrices.\nThe creation of matrices requires writing a configuration file,\nthat looks as follows (more details in the user guide):\n################################################################################\n#\n#   Parameters for the mouse\n#   (use PERL syntax!)\n#\n$organism         = \"Mus musculus\";\n$dbfiles          = \"/db/refseq/release/mus*.gbff /db/refseq/new/mus*.gbff /db/embl/86/mus*.dat /db/embl/new/mus*.dat\";\n$ugdata           = \"/db/unigene/Mm.data\";\n$estdata          = \"/db/dbest/est_mus-??.seq\";\n$datadir          = \"/export/scratch/ludi/ESTScan/Mm\";\n$nb_isochores   = 2;\n$tuplesize        = 6;\n$minmask          = 30;\n#\n#   End of File\n#\n################################################################################\nMatrices for some organisms have been created and are available in the\ndownload section of the\n[sourceforge](http://sourceforge.net/projects/estscan/)\npage.\nSome experimenting has been done in order to facilitate the choice of\nparameters.  The details can be found in the Master's report of L. Rielle,\navailable in the same download section as the matrices.\n### Links\nInformation on the\n[sourceforge](http://sourceforge.net/projects/estscan/)\npage.\nAn online version is available on the\n[Swiss EMBNet\nnode](http://www.ch.embnet.org/software/ESTScan2.html)\n.\nThere also is a mailing list dedicated to ESTScan.  Info available\n[here](http://www.ch.embnet.org/pages/mailing.html)\n.\n### References\nLottaz C, Iseli C, Jongeneel CV, Bucher P. (2003)\nModeling sequencing errors by combining Hidden Markov models\n_Bioinformatics_\n**19**\n, 103-112.\nIseli C, Jongeneel CV, Bucher P. (1999)\nESTScan: a program for detecting, evaluating, and reconstructing\npotential coding regions in EST sequences.\n_Proc Int Conf Intell Syst Mol Biol._\n138-48.\nC. Lottaz, Master's\n[report](http://cmb.molgen.mpg.de/compdiag/docs/lottaz_master.pdf)\nWasmuth JD, Blaxter ML. (2004)\nprot4EST: Translating Expressed Sequence Tags from neglected genomes\n_BMC Bioinformatics_\n[5:187](http://www.biomedcentral.com/1471-2105/5/187)\n<http://sourceforge.net/projects/estscan>\n<http://validator.w3.org/check/referer>"
+    },
+    {
+      "url": "https://sourceforge.net/projects/estscan",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T21:08:07.362725+00:00",
+      "project_metadata": {
+        "description": "ESTScan is a program that can detect coding regions in DNA/RNA sequences, even if they are of low quality (e.g. EST sequences). ESTScan will also detect and correct sequencing errors that lead to frameshifts.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/estscan/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Festscan%2F",
+              "/p/estscan/activity/"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nOther License",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow ESTScan\nESTScan Web Site",
+            "hrefs": [
+              "http://estscan.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof ESTScan!",
+            "hrefs": [
+              "/projects/estscan/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nOperating Systems\nBSD\n,\nLinux\nLanguages\nEnglish\nIntended Audience\nAdvanced End Users, Science/Research\nUser Interface\nCommand-line\nProgramming Language\nC\nRelated Categories\nC Bio-Informatics Software\nRegistered\n2004-12-14",
+            "hrefs": [
+              "/directory/bsd/",
+              "/directory/bio-informatics/c/",
+              "/directory/c/",
+              "/directory/linux/"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/estscan/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:08:09.662776+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nestscan\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nestscan\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nestscan\n:\n<\ntag\n>\n(see\n[estscan/tags](https://quay.io/repository/biocontainers/estscan?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/estscan/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/estscan/README.html)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/perl-estscan1/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:08:11.560711+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nperl\n-\nestscan1\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nperl\n-\nestscan1\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nperl\n-\nestscan1\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nperl\n-\nestscan1\n:\n<\ntag\n>\n(see\n[perl-estscan1/tags](https://quay.io/repository/biocontainers/perl-estscan1?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/perl-estscan1/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/perl-estscan1/README.html)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/perl-estscan2/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:08:13.768142+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nperl\n-\nestscan2\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nperl\n-\nestscan2\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nperl\n-\nestscan2\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nperl\n-\nestscan2\n:\n<\ntag\n>\n(see\n[perl-estscan2/tags](https://quay.io/repository/biocontainers/perl-estscan2?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/perl-estscan2/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/perl-estscan2/README.html)"
+    }
+  ]
+}

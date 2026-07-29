@@ -1,0 +1,66 @@
+{
+  "case_id": "copyrighter__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/copyrighter/cmd/0.45,toolshed/copyrighter/cmd/0.45",
+    "data": {
+      "name": "copyrighter",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.45"
+      ],
+      "label": [
+        "CopyRighter"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Trait bias corrector for microbial profiles."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What CopyRighter does**\n\nThe genome of Bacteria and Archaea often contains several copies of the\n16S rRNA gene. This can lead to significant biases when estimating the\ncomposition of microbial communities using 16S rRNA amplicons or\nmicroarrays or their total abundance using 16S rRNA quantitative PCR,\nsince species with a large number of copies will contribute\ndisproportionally more 16S amplicons than species with a unique copy.\nFortunately, it is possible to infer the copy number of unsequenced\nmicrobial species, based on that of close relatives that have been fully\nsequenced. Using this information, CopyRigher corrects microbial\nrelative abundance by applying a weight proportional to the inverse of\nthe estimated copy number to each species.\n\nIn metagenomic surveys, a similar problem arises due to genome length\nvariations between species, and can be corrected by CopyRighter as well.\n\nIn all cases, a community file is used as input and a corrected community\nfile with trait-corrected (16S rRNA gene copy number or genome length)\nrelative abundances is generated. Total abundance can optionally be\nprovided, corrected and combined with relative abundance estimates to\nget the absolute abundance of each species. Also the average trait value\nin each community is reported on standard output.\n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

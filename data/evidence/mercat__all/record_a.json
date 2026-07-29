@@ -1,0 +1,230 @@
+{
+  "case_id": "mercat__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/mercat/cmd/None",
+    "created_at": "2025-04-02T12:03:52.036676",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:13:35.777659",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/mercat/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mercat",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MERCAT"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/zaandahl/mercat"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Visualising molecular epidemiology data combining genetic markers and drug resistance profiles.\n\nMolecular epidemiology uses genetic information from bacterial isolates to shed light on the population structure and dynamics of pathogens. Bacterial pathogens can now be studied by whole genome sequencing, but for some well-studied pathogens such as Mycobacterium tuberculosis a wealth of information is also available from other sources such as spoligotyping and multi-locus variable-number-tandem-repeats (VNTR). Isolates are also frequently tested for susceptibility to antibiotics. Methods of analysis are available for each type of data but it would be informative to combine multiple sources of information into a single analysis or visualisation. Here, we propose and implement a simple way to visualise genotypes along with drug resistance profiles for multiple drugs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Public health and epidemiology",
+          "uri": "http://edamontology.org/topic_3305"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Antimicrobial resistance prediction",
+          "uri": "http://edamontology.org/operation_3482"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82cf610e2f3aa0b3b9a2f"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/mercat/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/zaandahl/mercat",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:29:17.072056+00:00",
+      "repo_metadata": {
+        "id": 204364055,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMDQzNjQwNTU=",
+        "name": "mercat",
+        "full_name": "zaandahl/mercat",
+        "private": false,
+        "owner": {
+          "login": "zaandahl",
+          "id": 4592047,
+          "node_id": "MDQ6VXNlcjQ1OTIwNDc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/4592047?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/zaandahl",
+          "html_url": "https://github.com/zaandahl",
+          "followers_url": "https://api.github.com/users/zaandahl/followers",
+          "following_url": "https://api.github.com/users/zaandahl/following{/other_user}",
+          "gists_url": "https://api.github.com/users/zaandahl/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/zaandahl/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/zaandahl/subscriptions",
+          "organizations_url": "https://api.github.com/users/zaandahl/orgs",
+          "repos_url": "https://api.github.com/users/zaandahl/repos",
+          "events_url": "https://api.github.com/users/zaandahl/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/zaandahl/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/zaandahl/mercat",
+        "description": "MERCAT: Molecular Epidemiology Researcher's Collection of Analytical Tools",
+        "fork": false,
+        "url": "https://api.github.com/repos/zaandahl/mercat",
+        "forks_url": "https://api.github.com/repos/zaandahl/mercat/forks",
+        "keys_url": "https://api.github.com/repos/zaandahl/mercat/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/zaandahl/mercat/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/zaandahl/mercat/teams",
+        "hooks_url": "https://api.github.com/repos/zaandahl/mercat/hooks",
+        "issue_events_url": "https://api.github.com/repos/zaandahl/mercat/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/zaandahl/mercat/events",
+        "assignees_url": "https://api.github.com/repos/zaandahl/mercat/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/zaandahl/mercat/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/zaandahl/mercat/tags",
+        "blobs_url": "https://api.github.com/repos/zaandahl/mercat/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/zaandahl/mercat/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/zaandahl/mercat/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/zaandahl/mercat/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/zaandahl/mercat/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/zaandahl/mercat/languages",
+        "stargazers_url": "https://api.github.com/repos/zaandahl/mercat/stargazers",
+        "contributors_url": "https://api.github.com/repos/zaandahl/mercat/contributors",
+        "subscribers_url": "https://api.github.com/repos/zaandahl/mercat/subscribers",
+        "subscription_url": "https://api.github.com/repos/zaandahl/mercat/subscription",
+        "commits_url": "https://api.github.com/repos/zaandahl/mercat/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/zaandahl/mercat/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/zaandahl/mercat/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/zaandahl/mercat/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/zaandahl/mercat/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/zaandahl/mercat/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/zaandahl/mercat/merges",
+        "archive_url": "https://api.github.com/repos/zaandahl/mercat/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/zaandahl/mercat/downloads",
+        "issues_url": "https://api.github.com/repos/zaandahl/mercat/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/zaandahl/mercat/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/zaandahl/mercat/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/zaandahl/mercat/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/zaandahl/mercat/labels{/name}",
+        "releases_url": "https://api.github.com/repos/zaandahl/mercat/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/zaandahl/mercat/deployments",
+        "created_at": "2019-08-26T00:02:44Z",
+        "updated_at": "2025-02-05T03:42:28Z",
+        "pushed_at": "2023-11-07T03:14:57Z",
+        "git_url": "git://github.com/zaandahl/mercat.git",
+        "ssh_url": "git@github.com:zaandahl/mercat.git",
+        "clone_url": "https://github.com/zaandahl/mercat.git",
+        "svn_url": "https://github.com/zaandahl/mercat",
+        "homepage": "",
+        "size": 393,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 1,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 4
+      },
+      "readme_content": "<img src=\"mercat_logo_hex.png\" alt=\"MERCAT Hex Sticker\" width=\"200\" align=\"right\"/>\n\n# MERCAT\nMolecular Epidemiology Researcher's Collection of Analytical Tools\n\nMERCAT is an R package for analysing molecular epidemiological data. \nCopyright (C) 2019 Zach Aandahl, Natalia Vaudagnotto, Sangeeta Bhatia,\nArthur Street, Andrew Francis and Mark Tanaka\n\nThis library is free software; you can redistribute it and/or\nmodify it under the terms of the GNU Lesser General Public\nLicense as published by the Free Software Foundation; either\nversion 3.0 of the License, or (at your option) any later version.\n\nThis library is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU\nLesser General Public License for more details.\n\nYou should have received a copy of the GNU Lesser General Public\nLicense along with this library; if not, write to the Free Software\nFoundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA\n\n\n## Installing R and required R packages\nTo install MERCAT you first need to install R. If you are new to R we recommend \nusing RStudio. If you already have R we suggest upgrading to the latest version\nof R. Once you have installed R, you will need to install all of the following\npackages within R before installing MERCAT. \n\nThe following packages are required for the main mercat package:\n> install.packages(c(\"igraph\", \"dplyr\", \"rlang\", \"forcats\", \"stringr\", \"tidyr\", \"purrr\", \"reshape2\", \"ggplot2\", \"ggforce\", \"scales\", \"magrittr\", \"shiny\"))\n\nThe following packages are required to run m_interactive():\n> install.packages(c(\"shinyjs\", \"jsonlite\", \"ggthemes\", \"Cairo\", \"tools\"))\n\nNote: you may need to install these packages *before* installing mercat from \nsource. You may also need to install the packages one at a time if there are \nany compilation errors. \n\nIf you use OS X you will need to install the latest version of XQuartz (www.xquartz.org) for\nthe Cairo library (this provides printing functionality to m_interactive)\n\n## Installing MERCAT from GitHub\nYou need the devtools package for R to install MERCAT from GitHub:\n> install.packages(\"devtools\")\n\n> library(devtools)\n\nAfter you have installed devtools you can install MERCAT and the corresponding \nvignette with the following commands:\n\n> install.packages(\"knitr\")\n\n> install_github(\"zaandahl/mercat\", build_vignettes = TRUE, force = TRUE)\n\nYou may need to use this alternate syntax if the vignette does not build:\n\n> install_github(\"zaandahl/mercat\", build_opts = c(\"--no-resave-data\", \"--no-manual\"), force = TRUE)\n\nIf you do not wish to install the vignette you can simply use:\n> install_github(\"zaandahl/mercat\")\n\n## Installing MERCAT from a source tarfile\nDownload the latest version of MERCAT by saving the [mercat.tar.gz](http://www.tanakalab.unsw.edu.au/mercat/mercat.tar.gz) file to an accesible location on your computer (e.g. your Desktop).\n\nNote for Mac users: You may need to right click and choose \"Save as\" to prevent the\nfile from uncompressing after download. \n\nStart an R console from the same location where the file is located (or change your working \ndirectory with the setwd() command inside of R).\n\nInstall the mercat.tar.gz source tarfile with the following command in R:\n> install.packages(\"mercat.tar.gz\", repos = NULL, type = \"source\")\n\n\n## Loading MERCAT\nLoad the mercat library:\n> library(mercat)\n\n## MERCAT interactive\nMERCAT interactive is a full-featured browser-based Shiny application that \nallows you to examine data through a number of visualisations. Use the following \ncommand to run the interactive version of mercat:\n> m_interactive()\n\n## Simple Molecular Epidemiology Format (SMEF)\nThe main file format for MERCAT is Simple Molecular Epidemiology Format or\nSMEF. To learn more about this format and how you can get your data into \nMERCAT use the following command:\n> help(smef)\n\n## MERCAT help\nYou can get a list of commands available within MERCAT using the following command:\n> help(package = \"mercat\")\n\n## The MERCAT vignette\nMERCAT includes a vignette which will guide you through a number of the main\nfeatures included with the software. Use the following command to view the\nvignette:\n> vignette(\"mercat\")\n\n## Viewing the MERCAT license\nTo view the MERCAT license enter the following command:\n> file.show(system.file(\"extdata/lgpl-3.0.txt\", package = \"mercat\"))\n\n## Contacts\nZach Aandahl, z.aandahl@unsw.edu.au\n\nMark Tanaka, m.tanaka@unsw.edu.au\n\nNatalia Vaudagnotto, natvau@gmail.com\n\nSangeeta Bhatia, sangeetabhatia03@gmail.com\n\nArthur Street, arthur@racingtadpole.com \n\nAndrew Francis, a.francis@westernsydney.edu.au\n\n"
+    }
+  ]
+}

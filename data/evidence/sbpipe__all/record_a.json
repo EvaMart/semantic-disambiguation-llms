@@ -1,0 +1,126 @@
+{
+  "case_id": "sbpipe__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/sbpipe/cmd/None",
+    "created_at": "2025-04-02T12:37:35.675709",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:06:39.147861",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/sbpipe/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "sbpipe",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SBpipe"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pdp10.github.io/sbpipe/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Allows mathematical modellers to automatically repeat the tasks of model simulation and parameter estimation, and extract robustness information from these repeat sequences in a solid and consistent manner, facilitating model development and analysis."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://sbpipe.readthedocs.io/en/latest/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Piero Dallepezze",
+          "email": "piero.dallepezze@babraham.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Systems biology",
+          "uri": "http://edamontology.org/topic_2259"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Simulation experiment",
+          "uri": "http://edamontology.org/topic_3524"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Service composition",
+          "uri": "http://edamontology.org/operation_3762"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a3e9d3b8acd1a2f9b569"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/sbpipe/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pdp10.github.io/sbpipe/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:15.518901+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sbpipe.readthedocs.io/en/latest/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:17.785087+00:00",
+      "content": "# SBpipe\nSBpipe allows mathematical modellers to automatically repeat the tasks of model simulation\nand parameter estimation, and extract robustness information from these repeat sequences\nin a solid and consistent manner, facilitating model development and analysis.\nSBpipe can run models implemented in COPASI, Python or coded in any other programming\nlanguage using Python as a wrapper module.\nPipelines can run on multicore computers, Sun Grid Engine (SGE), Load Sharing Facility\n(LSF) clusters, or via Snakemake.\n**Project info**\nCopyright © 2015-2018, Piero Dalle Pezze\nAffiliation: The Babraham Institute, Cambridge, CB22 3AT, UK\nLicense: MIT License (\n[https://opensource.org/licenses/MIT](https://opensource.org/licenses/MIT)\n)\nHome Page:\n[http://sbpipe.readthedocs.io](http://sbpipe.readthedocs.io)\nAnaconda Cloud:\n[https://anaconda.org/bioconda/sbpipe](https://anaconda.org/bioconda/sbpipe)\nPyPI:\n[https://pypi.org/project/sbpipe](https://pypi.org/project/sbpipe)\nsbpiper (R dependency for data analysis):\n[https://cran.r-project.org/package=sbpiper](https://cran.r-project.org/package=sbpiper)\nsbpipe_snake (Snakemake workflows for SBpipe):\n[https://github.com/pdp10/sbpipe_snake](https://github.com/pdp10/sbpipe_snake)\nMailing list:\n[sbpipe@googlegroups.com](mailto:sbpipe%40googlegroups.com)\nForum:\n[https://groups.google.com/forum/#!forum/sbpipe](https://groups.google.com/forum/#!forum/sbpipe)\nGitHub (dev):\n[https://github.com/pdp10/sbpipe](https://github.com/pdp10/sbpipe)\nTravis-CI (dev):\n[https://travis-ci.org/pdp10/sbpipe](https://travis-ci.org/pdp10/sbpipe)\nIssues / Feature requests (dev):\n[https://github.com/pdp10/sbpipe/issues](https://github.com/pdp10/sbpipe/issues)\nCitation: Dalle Pezze P, Le Novère N. SBpipe: a collection of pipelines for automating repetitive\nsimulation and analysis tasks.\n_BMC Systems Biology_\n. 2017 Apr;11:46.\n[https://doi.org/10.1186/s12918-017-0423-3](https://doi.org/10.1186/s12918-017-0423-3)"
+    }
+  ]
+}

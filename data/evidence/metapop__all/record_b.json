@@ -1,0 +1,473 @@
+{
+  "case_id": "metapop__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/metapop/cmd/1.0.2,biotools/metapopr/workflow/None,github/metapop/None/v0.5_beta",
+    "data": {
+      "name": "metapop",
+      "type": [
+        "cmd",
+        "workflow"
+      ],
+      "version": [
+        "1.0.2",
+        "None",
+        "v0.5_beta"
+      ],
+      "label": [
+        "metapop",
+        "MetaPopR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://https//github.com/metaGmetapop/metapop",
+        "https://de.cyverse.org/apps/agave/MetaPop-1.0.0"
+      ],
+      "download": [
+        "https://github.com/jiarong/MetaPop/archive/v1.0.2.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/metaGmetapop/metapop",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/jiarong/MetaPop/archive/v1.0.2.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A pipeline for the macro- and micro-diversity analyses and visualization of metagenomic-derived populations."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "bioconductor-biostrings",
+        "r-data.table",
+        "r-vegan",
+        "r-base >=4.0,<4.1",
+        "bioconductor-rsamtools",
+        "bcftools",
+        "r-gggenes",
+        "r-doParallel",
+        "r-stringr",
+        "r-pheatmap",
+        "samtools",
+        "r-cowplot",
+        "r-bit64",
+        "r-rcolorbrewer",
+        "r-compositions"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/metapop/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/metapop/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/metaGmetapop/metapop/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        },
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "MIT License",
+          "url": "http://choosealicense.com/licenses/mit/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Matthew B. Sullivan",
+          "email": "sullivan.948@osu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Ann C. Gregory",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "metaGmetapop",
+          "email": "45126925+metaGmetapop@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "SNP detection",
+          "uri": "http://edamontology.org/operation_0484"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Codon usage bias calculation",
+          "uri": "http://edamontology.org/operation_2962"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c8354c10e2f3aa0b3bc256"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "metapopr"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://https//github.com/metaGmetapop/metapop",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:07:56.945987+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://de.cyverse.org/apps/agave/MetaPop-1.0.0",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:08:00.262239+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://github.com/metaGmetapop/metapop",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:08:05.828646+00:00",
+      "repo_metadata": {
+        "id": 158002337,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNTgwMDIzMzc=",
+        "name": "metapop",
+        "full_name": "metaGmetapop/metapop",
+        "private": false,
+        "owner": {
+          "login": "metaGmetapop",
+          "id": 45126925,
+          "node_id": "MDQ6VXNlcjQ1MTI2OTI1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/45126925?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/metaGmetapop",
+          "html_url": "https://github.com/metaGmetapop",
+          "followers_url": "https://api.github.com/users/metaGmetapop/followers",
+          "following_url": "https://api.github.com/users/metaGmetapop/following{/other_user}",
+          "gists_url": "https://api.github.com/users/metaGmetapop/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/metaGmetapop/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/metaGmetapop/subscriptions",
+          "organizations_url": "https://api.github.com/users/metaGmetapop/orgs",
+          "repos_url": "https://api.github.com/users/metaGmetapop/repos",
+          "events_url": "https://api.github.com/users/metaGmetapop/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/metaGmetapop/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/metaGmetapop/metapop",
+        "description": "A pipeline for the macro- and micro-diversity analyses and visualization of metagenomic-derived populations",
+        "fork": false,
+        "url": "https://api.github.com/repos/metaGmetapop/metapop",
+        "forks_url": "https://api.github.com/repos/metaGmetapop/metapop/forks",
+        "keys_url": "https://api.github.com/repos/metaGmetapop/metapop/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/metaGmetapop/metapop/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/metaGmetapop/metapop/teams",
+        "hooks_url": "https://api.github.com/repos/metaGmetapop/metapop/hooks",
+        "issue_events_url": "https://api.github.com/repos/metaGmetapop/metapop/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/metaGmetapop/metapop/events",
+        "assignees_url": "https://api.github.com/repos/metaGmetapop/metapop/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/metaGmetapop/metapop/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/metaGmetapop/metapop/tags",
+        "blobs_url": "https://api.github.com/repos/metaGmetapop/metapop/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/metaGmetapop/metapop/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/metaGmetapop/metapop/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/metaGmetapop/metapop/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/metaGmetapop/metapop/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/metaGmetapop/metapop/languages",
+        "stargazers_url": "https://api.github.com/repos/metaGmetapop/metapop/stargazers",
+        "contributors_url": "https://api.github.com/repos/metaGmetapop/metapop/contributors",
+        "subscribers_url": "https://api.github.com/repos/metaGmetapop/metapop/subscribers",
+        "subscription_url": "https://api.github.com/repos/metaGmetapop/metapop/subscription",
+        "commits_url": "https://api.github.com/repos/metaGmetapop/metapop/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/metaGmetapop/metapop/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/metaGmetapop/metapop/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/metaGmetapop/metapop/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/metaGmetapop/metapop/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/metaGmetapop/metapop/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/metaGmetapop/metapop/merges",
+        "archive_url": "https://api.github.com/repos/metaGmetapop/metapop/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/metaGmetapop/metapop/downloads",
+        "issues_url": "https://api.github.com/repos/metaGmetapop/metapop/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/metaGmetapop/metapop/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/metaGmetapop/metapop/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/metaGmetapop/metapop/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/metaGmetapop/metapop/labels{/name}",
+        "releases_url": "https://api.github.com/repos/metaGmetapop/metapop/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/metaGmetapop/metapop/deployments",
+        "created_at": "2018-11-17T16:19:16Z",
+        "updated_at": "2025-12-28T13:33:17Z",
+        "pushed_at": "2023-04-04T12:47:27Z",
+        "git_url": "git://github.com/metaGmetapop/metapop.git",
+        "ssh_url": "git@github.com:metaGmetapop/metapop.git",
+        "clone_url": "https://github.com/metaGmetapop/metapop.git",
+        "svn_url": "https://github.com/metaGmetapop/metapop",
+        "homepage": null,
+        "size": 231,
+        "stargazers_count": 44,
+        "watchers_count": 44,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 11,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 29,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 11,
+        "open_issues": 29,
+        "watchers": 44,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 11,
+        "subscribers_count": 0
+      },
+      "readme_content": "# MetaPop #\nA pipeline for the macro- and micro-diversity analyses and visualization of metagenomic-derived populations<br/><br/>\n\nPlease email gregory.392(at)osu.edu and kenji.gerhardt(at)gmail.com for issues.\n\n****2023: We're currently doing a major overhaul of the pipeline into Nextflow, so updates on this version have been stalled**** \n\nDescription\n---------------\n\nMetaPop is a pipeline designed to facilitate the processing of sets of short read data mapped to reference genomes with the twin aims of calculating sample-level diversity metrics such as abundance, population diversity, and similarity across multiple samples, and assessing within-species diversity through the assessment of nucleotide polymorphisms and amino acid substitutions. To further facilitate understanding, the pipeline also produces graphical summaries of its results.\n\nAlthough it can be run in a single command, MetaPop is divided into 4 modules: (1) Preprocessing, (2) Microdiversity, (3) Macrodiversity, and (4) Visualization. \n\nThe preprocessing module is mandatory for the other modules, but also independently allows for a user to filter their reads for length, quality of alignment as measured through percent identity, and to calculate the depth and breadth of coverage on genomes within each sample. More details on these processes  are available in section 4 of this document. \n\nThe macrodiversity module will calculate normalized abundances of species across all of the samples in a dataset and will calculate and visualize the results of a wide range of diversity indices. Included indices are available in section 4 of this document.\n\nThe microdiversity module identifies single nucleotide polymorphism (SNP) loci and performs quality assessments of these loci to ensure their accuracy. Where variant loci occur on predicted genes, MetaPop assigns the loci to all genes on which they fall, and updates the base calls of both the original reference genomes and gene calls to an all-sample consensus at each variant locus. Next, codons containing multiple SNP loci are assessed for co-occurrence to determine amino acid behavior more accurately, with more detail available in section 4. Finally, the result of these preparatory steps are used to calculate within-genome diversity measures per sample, details of which are available in section 4.\n\nThe visualization module contains a component designed to summarize preprocessing and a component designed to visualize microdiversity results. The preprocessing component includes a report of the counts of reads retained and removed in each sample, and a per-sample assessment of the depth and breadth of coverage of each genome within the sample. The microdiversity component contains plots of the depth of coverage over the length of each genome, nucleotide diversity statistics measured on each gene, and interpretations of selective pressure for each genome of each sample. It also produces a summary of codon usage bias observed in each genome to provide a starting point for assessing horizontally transferred genes.\n\nInstallation\n---------------\n\nMetaPop is a combination of python and R scripts which makes additional calls to a variety of external tools and command line utilities. It is expected to be run from within a unix environment. A unix environment can be accessed through a natively unix system, a virtual machine, or an appropriate platform such as the windows ubuntu terminal.\n\nIn order to run MetaPop, a user will require the following software:<br/>\nPython 3.6+<br/>\nR<br/>\nSamtools 1.9<br/>\nBCFTools<br/>\nProdigal<br/>\n\nThe following Python packages are required:<br/>\nPysam<br/>\nNumpy<br/>\n\nAdditionally, the following R packages are required:<br/>\ndoParallel<br/>\ndata.table<br/>\nstringr<br/>\nggplot2<br/>\nggrepel<br/>\ncowplot<br/>\nvegan<br/>\ncompositions<br/>\npheatmap<br/>\nRColorBrewer<br/>\nbit64<br/>\ngggenes<br/>\n\nMetaPop has been packaged with conda and pip. To use Metapop, we recommend first creating a conda environment. To set up a conda environment, the user must first install anaconda or miniconda (<https://docs.anaconda.com/anaconda/install/>) on your unix system. Then the user can create a conda environment. <br/>\n\n`conda create --name metapop python=3.7`<br/>\n`conda activate metapop`<br/>\n`conda install -y -c conda-forge mamba`<br/>\n`mamba install -y bcftools samtools prodigal numpy pysam r-ggrepel r-base r-data.table r-ggplot2 r-rcolorbrewer r-doparallel r-cowplot r-bit64 r-gggenes r-stringr r-vegan r-compositions r-pheatmap -c bioconda -c conda-forge -c r`<br/>\n`pip install metapop`<br/>\n\nMetaPop can also be used on iVirus, as part of Cyverse (<https://de.cyverse.org/apps/agave/MetaPop-1.0.0>)\n\nUsage\n---------------\n\nMetaPop’s function is contained within a python script designed to be run from the command line. Usage should always start with metapop, with arguments that follow:\n\n`metapop --input_samples [BAM file directory] --reference [path to reference genome file] --norm [library counts normalization file] [OPTIONS]`\n\nEntering this command on the command line will process the mapped reads in the directory specified by -dir, with the file the reads were mapped against specified by -assem, and a tab-delimited file containing sample names and library read counts with -ct.\n\nArguments:<br/>\n\nMandatory arguments:<br/>\n`--input_samples` : Directory containing mapped read files in BAM format (files do not need to be sorted and indexed)<br/>\n`--reference` : Absolute path to assembled contigs<br/>\n`--norm` : Absolute path to counts normalization file in tsv format (only mandatory if performing macrodiversity calculations)<br/>\n\nTo convert SAM to BAM files, you can use the following command once you activate your conda environment:<br/>\n`samtools view -S -b sample.sam > sample.bam`\n\nct file example <br/>\n(EXCLUDE *.bam* suffix & table headers below) <br/>\nBAM File Names  | Number Reads or Bps in Read Library\n------------- | -------------\nreadlibrary1  | 52000000 \nreadlibrary2 | 43000000\nreadlibrary3  | 73000000\n\nProgram options:<br/>\n`--preprocess_only` : Flag indicating to filter reads for %ID, length, and depth of coverage and stop.<br/>\n`--no_micro --no_macro` : 2 Flags indicating to only perform preprocess <br/>\n`--micro_only` : Flag indicating to perform only macrodiversity calculations. Assumes preprocess has been done.<br/>\n`--macro_only` : Flag indicating to perform only microdiversity calculations. Assumes preprocess has been done.<br/>\n`--viz_only` : Flag indicating to only produce visualizations. Assumes preprocess has been done.<br/>\n`--no_micro` : Flag indicating to skip microdiversity and only perform preprocess and macrodiversity<br/>\n`--no_macro`:  Flag indicating to skip macrodiversity and only perform preprocess and microdiversity<br/>\n`--no_viz` : Flag indicating to not attempt to visualize results.<br/>\n`--threads` INT : Number of threads to parallelize processes for. Default 4.<br/>\n\nPreprocessing Arguments:<br/>\n`--genes` : absolute path to prodigal FASTA format gene file for assembled contigs. May be left absent if you want metapop to generate this file. Please note if you supply your own gene file, the header for each gene in the fasta format neeeds to be in prodigal format.<br/><br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Prodigal FASTA header format example:<br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`>contig1234_1 # 2 # 181 # 1 # ID=1_1;partial=10;start_type=Edge;rbs_motif=None;rbs_spacer=None;gc_cont=0.628`<br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`>contig name_gene number # start position # end position # template(1) or antisense(-1) strand # NA`<br/><br/>\n`--id_min` INT : reads below this percent identity (mismatch/alignment length) are removed. Use -global to calculate as (mismatch/read length). Default 95.<br/>\n`--min_len` INT : reads with alignments shorter than this are removed. Default 30.<br/>\n`--min_cov` INT : contigs with breadth of coverage (#bases covered/contig length) less than this are removed from microdiversity. Default 20. <br/>\n`--min_dep` INT : contigs with truncated average depth of coverage (mean of the 10th - 90th percentile depths of coverage) less than this are removed from microdiversity. Default 10.<br/>\n`--trunc` INT : sets the percentiles at which depths of coverage will be truncated for depth. Default 10.<br/>\n`--global` FLAG : Flag indicating to calculate percent identity using read length instead of alignment length.<br/>\n\nVariant Calling Arguments:<br/>\n`--ref_sample` STRING : prefix of sample to be used as the SNP reference point for all other samples. A prefix is the set of characters before .bam extension in a sample, e.g. a_file.bam has prefix a_file.<br/>\n`--min_obs` INT : Minimum number of observations of a variant allele at a particular locus for it to be called a SNP. Default 4<br/>\n`--min_pct` INT : Minimum percent of the population a variant allele at a particular locus must represent for it to be called a SNP. Default 1<br/>\n`--min_qual` INT : Minimum PHRED score for a base to be used in initial variant calling. Default 20.<br/>\n\nMicrodiversity Arguments:<br/>\n`--subsample_size` INT : SNP loci will be subsampled proportionallydown to this depth of coverage for microdiversity calculations. Default 10.<br/>\n\nMacrodiversity Arguments:<br/>\n`--subsample_size` FLAG : Assumes that each contig supplied is a complete bacterial genome. Lowers the threshold of detection from 70% coverage to 20% coverage.<br/>\n`--minimum_bases_for_detection` INT : Minimum number of positions required to be covered for a contig to be considered detected. Default 5000.<br/>\n\nVisualization arguments:<br/>\n`--plot_all` FLAG : Metapop will print all contigs from microdiversity results. This will likely take a long time. Default prints top 3 genomes by highest % of genes under positive selection in each sample.<br/>\n`--snp_scale` [local, global, both] : Metapop will print microdiversity results using SNPs assessed at the local (per sample) or global (across all samples) levels, or both. Defaults to local.<br/>\n\nTest Data\n---------------\n\nA test dataset and the expected results are available on iVirus for download: <https://datacommons.cyverse.org/browse/iplant/home/shared/iVirus/MetaPop_Testdata><br/>\n\nFunction Details\n---------------\n\nSeveral sections of MetaPop’s code perform functions which are difficult to briefly describe. In order to organize this README better, more complete descriptions of complex function behavior and their relevant user arguments are placed here instead of with their briefer descriptions in other sections.\n\nPreprocessing Module:<br/>\nThe preprocessing component of MetaPop is aimed at filtering datasets for high quality reads, then identifying the genomes which are well-covered using only these reads.\n\nThe first filter applied is for alignment length. Reads which themselves are short, or which align only over small portions of their length are more likely to be spurious. MetaPop removes reads with alignments shorter than 30 bp by default, which can be modified with the -min option.\n\nPercent identity is then calculated on the remaining reads as the number of base pairs within a read which match the reference genome divided by the length of the alignment (or the entire length of the read if the -global flag is set). By default, reads mapping at less than 95% identity will be removed, but this value can be changed with the -id argument.\n\nDepth and breadth of coverage per genome are then calculated using only reads passing these initial two filters. Breadth of coverage is simply the percent bases in a genome covered by at least 1 read. Depth, however, is calculated as Truncated Average Depth (TAD) which is more complex.\n\nTo calculate TAD, depth is counted for every position in the genome (including zeroes), and then these counts are sorted. The bottom and top 10% of depths are removed (e.g. in a 100 bp genome, the lowest 10 and highest 10 depths would be removed) and the average is taken over the middle 80%. This approach provides for robustness against spurious read recruitment to highly conserved regions of the genome and toward genomes with low breadth of coverage. The quantiles at which reads are truncated (default 10) may be set at different values using the -trunc argument.\n\nMacrodiversity Indices:<br/>\nThe macrodiversity module calculates the following indices of sample-level diversity statistics from abundance data created during preprocessing:\n\nAlpha diversity:<br/>\n-Raw abundance counts<br/>\n-Abundance counts normalized across samples of different sizes<br/>\n-Chao diversity index<br/>\n-ACE index<br/>\n-Shannon’s H<br/>\n-Simpson’s index<br/>\n-Inverse Simpson’s<br/>\n-Fisher alpha diversity<br/>\n-Peilou’s J<br/>\n\nBeta diversity:<br/>\n-Bray-Curtis dissimilarity<br/>\n-Center Log Ratio Euclidean distances<br/>\n-Jaccard distances<br/>\n\nSNP Linking:<br/>\nDuring the calling of SNPs, MetaPop assigns SNPs to their respective genes, and notes their positions within each gene in terms of the codons to which they belong and their positions in the codons. While the positions within the codons are used to ensure that gene and SNP calls are behaving as expected and producing more SNPs in the 3rd positions of codons when compared the first or second positions, MetaPop also notes when 2 or more SNPs occur on the same codon.\n\nWhen two or more SNPs are located on the same codon of the same gene, MetaPop directly examines the reads in each sample to determine the precise behavior of that codon in each sample. Because even short reads are likely to fully contain individual codons, MetaPop is able to determine if the SNPs occurring on the same codon are occurring simultaneously on the same reads (indicating that the variant codon is the composite of these two SNP loci), or whether the SNPs are mutually exclusive (indicating two distinct variants), or whether they occasionally co-occur and occasional occur separately.\n\nThe amino acids resulting from the codons examined in this process are retained for the later calculation of the ratio of synonymous and non-synonymous mutations. This renders these calculations reflective of the actual behavior of the variant sites, rather than approximations.\n\nMicrodiversity Indices:<br/>\nThe microdiversity module of MetaPop utilizes the SNP calls and linked SNP data generated earlier to quantify nucleotide diversity within each genome and to assess evidence of selective pressures being applied to genes on each genome. \n\nMicrodiversity calculations are divided into local and global scales, with the local scale representing the set of variant loci identified independently within each sample, and the global scale representing the set of variant loci identified over a genome across all samples.\n\nMicrodiversity indices include:<br/>\n-Pi nucleotide diversity<br/>\n-Watterson’s Theta nucleotide diversity<br/>\n-Tajima’s D<br/>\n-pN/pS ratio of non-synonymous to synonymous mutations<br/>\n-Codon usage biases of genes on each genome<br/>\n-Fixation index (Fst) between samples where the same genome is observed at sufficient depth of coverage<br/>\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metapop/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:08:07.172977+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmetapop\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmetapop\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmetapop\n:\n<\ntag\n>\n(see\n[metapop/tags](https://quay.io/repository/biocontainers/metapop?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/metapop/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/metapop/README.html)"
+    },
+    {
+      "url": "https://github.com/metaGmetapop/metapop/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:08:09.456257+00:00",
+      "repo_metadata": {
+        "id": 158002337,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNTgwMDIzMzc=",
+        "name": "metapop",
+        "full_name": "metaGmetapop/metapop",
+        "private": false,
+        "owner": {
+          "login": "metaGmetapop",
+          "id": 45126925,
+          "node_id": "MDQ6VXNlcjQ1MTI2OTI1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/45126925?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/metaGmetapop",
+          "html_url": "https://github.com/metaGmetapop",
+          "followers_url": "https://api.github.com/users/metaGmetapop/followers",
+          "following_url": "https://api.github.com/users/metaGmetapop/following{/other_user}",
+          "gists_url": "https://api.github.com/users/metaGmetapop/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/metaGmetapop/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/metaGmetapop/subscriptions",
+          "organizations_url": "https://api.github.com/users/metaGmetapop/orgs",
+          "repos_url": "https://api.github.com/users/metaGmetapop/repos",
+          "events_url": "https://api.github.com/users/metaGmetapop/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/metaGmetapop/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/metaGmetapop/metapop",
+        "description": "A pipeline for the macro- and micro-diversity analyses and visualization of metagenomic-derived populations",
+        "fork": false,
+        "url": "https://api.github.com/repos/metaGmetapop/metapop",
+        "forks_url": "https://api.github.com/repos/metaGmetapop/metapop/forks",
+        "keys_url": "https://api.github.com/repos/metaGmetapop/metapop/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/metaGmetapop/metapop/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/metaGmetapop/metapop/teams",
+        "hooks_url": "https://api.github.com/repos/metaGmetapop/metapop/hooks",
+        "issue_events_url": "https://api.github.com/repos/metaGmetapop/metapop/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/metaGmetapop/metapop/events",
+        "assignees_url": "https://api.github.com/repos/metaGmetapop/metapop/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/metaGmetapop/metapop/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/metaGmetapop/metapop/tags",
+        "blobs_url": "https://api.github.com/repos/metaGmetapop/metapop/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/metaGmetapop/metapop/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/metaGmetapop/metapop/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/metaGmetapop/metapop/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/metaGmetapop/metapop/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/metaGmetapop/metapop/languages",
+        "stargazers_url": "https://api.github.com/repos/metaGmetapop/metapop/stargazers",
+        "contributors_url": "https://api.github.com/repos/metaGmetapop/metapop/contributors",
+        "subscribers_url": "https://api.github.com/repos/metaGmetapop/metapop/subscribers",
+        "subscription_url": "https://api.github.com/repos/metaGmetapop/metapop/subscription",
+        "commits_url": "https://api.github.com/repos/metaGmetapop/metapop/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/metaGmetapop/metapop/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/metaGmetapop/metapop/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/metaGmetapop/metapop/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/metaGmetapop/metapop/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/metaGmetapop/metapop/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/metaGmetapop/metapop/merges",
+        "archive_url": "https://api.github.com/repos/metaGmetapop/metapop/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/metaGmetapop/metapop/downloads",
+        "issues_url": "https://api.github.com/repos/metaGmetapop/metapop/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/metaGmetapop/metapop/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/metaGmetapop/metapop/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/metaGmetapop/metapop/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/metaGmetapop/metapop/labels{/name}",
+        "releases_url": "https://api.github.com/repos/metaGmetapop/metapop/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/metaGmetapop/metapop/deployments",
+        "created_at": "2018-11-17T16:19:16Z",
+        "updated_at": "2025-12-28T13:33:17Z",
+        "pushed_at": "2023-04-04T12:47:27Z",
+        "git_url": "git://github.com/metaGmetapop/metapop.git",
+        "ssh_url": "git@github.com:metaGmetapop/metapop.git",
+        "clone_url": "https://github.com/metaGmetapop/metapop.git",
+        "svn_url": "https://github.com/metaGmetapop/metapop",
+        "homepage": null,
+        "size": 231,
+        "stargazers_count": 44,
+        "watchers_count": 44,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 11,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 29,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 11,
+        "open_issues": 29,
+        "watchers": 44,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 11,
+        "subscribers_count": 0
+      },
+      "readme_content": "# MetaPop #\nA pipeline for the macro- and micro-diversity analyses and visualization of metagenomic-derived populations<br/><br/>\n\nPlease email gregory.392(at)osu.edu and kenji.gerhardt(at)gmail.com for issues.\n\n****2023: We're currently doing a major overhaul of the pipeline into Nextflow, so updates on this version have been stalled**** \n\nDescription\n---------------\n\nMetaPop is a pipeline designed to facilitate the processing of sets of short read data mapped to reference genomes with the twin aims of calculating sample-level diversity metrics such as abundance, population diversity, and similarity across multiple samples, and assessing within-species diversity through the assessment of nucleotide polymorphisms and amino acid substitutions. To further facilitate understanding, the pipeline also produces graphical summaries of its results.\n\nAlthough it can be run in a single command, MetaPop is divided into 4 modules: (1) Preprocessing, (2) Microdiversity, (3) Macrodiversity, and (4) Visualization. \n\nThe preprocessing module is mandatory for the other modules, but also independently allows for a user to filter their reads for length, quality of alignment as measured through percent identity, and to calculate the depth and breadth of coverage on genomes within each sample. More details on these processes  are available in section 4 of this document. \n\nThe macrodiversity module will calculate normalized abundances of species across all of the samples in a dataset and will calculate and visualize the results of a wide range of diversity indices. Included indices are available in section 4 of this document.\n\nThe microdiversity module identifies single nucleotide polymorphism (SNP) loci and performs quality assessments of these loci to ensure their accuracy. Where variant loci occur on predicted genes, MetaPop assigns the loci to all genes on which they fall, and updates the base calls of both the original reference genomes and gene calls to an all-sample consensus at each variant locus. Next, codons containing multiple SNP loci are assessed for co-occurrence to determine amino acid behavior more accurately, with more detail available in section 4. Finally, the result of these preparatory steps are used to calculate within-genome diversity measures per sample, details of which are available in section 4.\n\nThe visualization module contains a component designed to summarize preprocessing and a component designed to visualize microdiversity results. The preprocessing component includes a report of the counts of reads retained and removed in each sample, and a per-sample assessment of the depth and breadth of coverage of each genome within the sample. The microdiversity component contains plots of the depth of coverage over the length of each genome, nucleotide diversity statistics measured on each gene, and interpretations of selective pressure for each genome of each sample. It also produces a summary of codon usage bias observed in each genome to provide a starting point for assessing horizontally transferred genes.\n\nInstallation\n---------------\n\nMetaPop is a combination of python and R scripts which makes additional calls to a variety of external tools and command line utilities. It is expected to be run from within a unix environment. A unix environment can be accessed through a natively unix system, a virtual machine, or an appropriate platform such as the windows ubuntu terminal.\n\nIn order to run MetaPop, a user will require the following software:<br/>\nPython 3.6+<br/>\nR<br/>\nSamtools 1.9<br/>\nBCFTools<br/>\nProdigal<br/>\n\nThe following Python packages are required:<br/>\nPysam<br/>\nNumpy<br/>\n\nAdditionally, the following R packages are required:<br/>\ndoParallel<br/>\ndata.table<br/>\nstringr<br/>\nggplot2<br/>\nggrepel<br/>\ncowplot<br/>\nvegan<br/>\ncompositions<br/>\npheatmap<br/>\nRColorBrewer<br/>\nbit64<br/>\ngggenes<br/>\n\nMetaPop has been packaged with conda and pip. To use Metapop, we recommend first creating a conda environment. To set up a conda environment, the user must first install anaconda or miniconda (<https://docs.anaconda.com/anaconda/install/>) on your unix system. Then the user can create a conda environment. <br/>\n\n`conda create --name metapop python=3.7`<br/>\n`conda activate metapop`<br/>\n`conda install -y -c conda-forge mamba`<br/>\n`mamba install -y bcftools samtools prodigal numpy pysam r-ggrepel r-base r-data.table r-ggplot2 r-rcolorbrewer r-doparallel r-cowplot r-bit64 r-gggenes r-stringr r-vegan r-compositions r-pheatmap -c bioconda -c conda-forge -c r`<br/>\n`pip install metapop`<br/>\n\nMetaPop can also be used on iVirus, as part of Cyverse (<https://de.cyverse.org/apps/agave/MetaPop-1.0.0>)\n\nUsage\n---------------\n\nMetaPop’s function is contained within a python script designed to be run from the command line. Usage should always start with metapop, with arguments that follow:\n\n`metapop --input_samples [BAM file directory] --reference [path to reference genome file] --norm [library counts normalization file] [OPTIONS]`\n\nEntering this command on the command line will process the mapped reads in the directory specified by -dir, with the file the reads were mapped against specified by -assem, and a tab-delimited file containing sample names and library read counts with -ct.\n\nArguments:<br/>\n\nMandatory arguments:<br/>\n`--input_samples` : Directory containing mapped read files in BAM format (files do not need to be sorted and indexed)<br/>\n`--reference` : Absolute path to assembled contigs<br/>\n`--norm` : Absolute path to counts normalization file in tsv format (only mandatory if performing macrodiversity calculations)<br/>\n\nTo convert SAM to BAM files, you can use the following command once you activate your conda environment:<br/>\n`samtools view -S -b sample.sam > sample.bam`\n\nct file example <br/>\n(EXCLUDE *.bam* suffix & table headers below) <br/>\nBAM File Names  | Number Reads or Bps in Read Library\n------------- | -------------\nreadlibrary1  | 52000000 \nreadlibrary2 | 43000000\nreadlibrary3  | 73000000\n\nProgram options:<br/>\n`--preprocess_only` : Flag indicating to filter reads for %ID, length, and depth of coverage and stop.<br/>\n`--no_micro --no_macro` : 2 Flags indicating to only perform preprocess <br/>\n`--micro_only` : Flag indicating to perform only macrodiversity calculations. Assumes preprocess has been done.<br/>\n`--macro_only` : Flag indicating to perform only microdiversity calculations. Assumes preprocess has been done.<br/>\n`--viz_only` : Flag indicating to only produce visualizations. Assumes preprocess has been done.<br/>\n`--no_micro` : Flag indicating to skip microdiversity and only perform preprocess and macrodiversity<br/>\n`--no_macro`:  Flag indicating to skip macrodiversity and only perform preprocess and microdiversity<br/>\n`--no_viz` : Flag indicating to not attempt to visualize results.<br/>\n`--threads` INT : Number of threads to parallelize processes for. Default 4.<br/>\n\nPreprocessing Arguments:<br/>\n`--genes` : absolute path to prodigal FASTA format gene file for assembled contigs. May be left absent if you want metapop to generate this file. Please note if you supply your own gene file, the header for each gene in the fasta format neeeds to be in prodigal format.<br/><br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Prodigal FASTA header format example:<br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`>contig1234_1 # 2 # 181 # 1 # ID=1_1;partial=10;start_type=Edge;rbs_motif=None;rbs_spacer=None;gc_cont=0.628`<br/>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`>contig name_gene number # start position # end position # template(1) or antisense(-1) strand # NA`<br/><br/>\n`--id_min` INT : reads below this percent identity (mismatch/alignment length) are removed. Use -global to calculate as (mismatch/read length). Default 95.<br/>\n`--min_len` INT : reads with alignments shorter than this are removed. Default 30.<br/>\n`--min_cov` INT : contigs with breadth of coverage (#bases covered/contig length) less than this are removed from microdiversity. Default 20. <br/>\n`--min_dep` INT : contigs with truncated average depth of coverage (mean of the 10th - 90th percentile depths of coverage) less than this are removed from microdiversity. Default 10.<br/>\n`--trunc` INT : sets the percentiles at which depths of coverage will be truncated for depth. Default 10.<br/>\n`--global` FLAG : Flag indicating to calculate percent identity using read length instead of alignment length.<br/>\n\nVariant Calling Arguments:<br/>\n`--ref_sample` STRING : prefix of sample to be used as the SNP reference point for all other samples. A prefix is the set of characters before .bam extension in a sample, e.g. a_file.bam has prefix a_file.<br/>\n`--min_obs` INT : Minimum number of observations of a variant allele at a particular locus for it to be called a SNP. Default 4<br/>\n`--min_pct` INT : Minimum percent of the population a variant allele at a particular locus must represent for it to be called a SNP. Default 1<br/>\n`--min_qual` INT : Minimum PHRED score for a base to be used in initial variant calling. Default 20.<br/>\n\nMicrodiversity Arguments:<br/>\n`--subsample_size` INT : SNP loci will be subsampled proportionallydown to this depth of coverage for microdiversity calculations. Default 10.<br/>\n\nMacrodiversity Arguments:<br/>\n`--subsample_size` FLAG : Assumes that each contig supplied is a complete bacterial genome. Lowers the threshold of detection from 70% coverage to 20% coverage.<br/>\n`--minimum_bases_for_detection` INT : Minimum number of positions required to be covered for a contig to be considered detected. Default 5000.<br/>\n\nVisualization arguments:<br/>\n`--plot_all` FLAG : Metapop will print all contigs from microdiversity results. This will likely take a long time. Default prints top 3 genomes by highest % of genes under positive selection in each sample.<br/>\n`--snp_scale` [local, global, both] : Metapop will print microdiversity results using SNPs assessed at the local (per sample) or global (across all samples) levels, or both. Defaults to local.<br/>\n\nTest Data\n---------------\n\nA test dataset and the expected results are available on iVirus for download: <https://datacommons.cyverse.org/browse/iplant/home/shared/iVirus/MetaPop_Testdata><br/>\n\nFunction Details\n---------------\n\nSeveral sections of MetaPop’s code perform functions which are difficult to briefly describe. In order to organize this README better, more complete descriptions of complex function behavior and their relevant user arguments are placed here instead of with their briefer descriptions in other sections.\n\nPreprocessing Module:<br/>\nThe preprocessing component of MetaPop is aimed at filtering datasets for high quality reads, then identifying the genomes which are well-covered using only these reads.\n\nThe first filter applied is for alignment length. Reads which themselves are short, or which align only over small portions of their length are more likely to be spurious. MetaPop removes reads with alignments shorter than 30 bp by default, which can be modified with the -min option.\n\nPercent identity is then calculated on the remaining reads as the number of base pairs within a read which match the reference genome divided by the length of the alignment (or the entire length of the read if the -global flag is set). By default, reads mapping at less than 95% identity will be removed, but this value can be changed with the -id argument.\n\nDepth and breadth of coverage per genome are then calculated using only reads passing these initial two filters. Breadth of coverage is simply the percent bases in a genome covered by at least 1 read. Depth, however, is calculated as Truncated Average Depth (TAD) which is more complex.\n\nTo calculate TAD, depth is counted for every position in the genome (including zeroes), and then these counts are sorted. The bottom and top 10% of depths are removed (e.g. in a 100 bp genome, the lowest 10 and highest 10 depths would be removed) and the average is taken over the middle 80%. This approach provides for robustness against spurious read recruitment to highly conserved regions of the genome and toward genomes with low breadth of coverage. The quantiles at which reads are truncated (default 10) may be set at different values using the -trunc argument.\n\nMacrodiversity Indices:<br/>\nThe macrodiversity module calculates the following indices of sample-level diversity statistics from abundance data created during preprocessing:\n\nAlpha diversity:<br/>\n-Raw abundance counts<br/>\n-Abundance counts normalized across samples of different sizes<br/>\n-Chao diversity index<br/>\n-ACE index<br/>\n-Shannon’s H<br/>\n-Simpson’s index<br/>\n-Inverse Simpson’s<br/>\n-Fisher alpha diversity<br/>\n-Peilou’s J<br/>\n\nBeta diversity:<br/>\n-Bray-Curtis dissimilarity<br/>\n-Center Log Ratio Euclidean distances<br/>\n-Jaccard distances<br/>\n\nSNP Linking:<br/>\nDuring the calling of SNPs, MetaPop assigns SNPs to their respective genes, and notes their positions within each gene in terms of the codons to which they belong and their positions in the codons. While the positions within the codons are used to ensure that gene and SNP calls are behaving as expected and producing more SNPs in the 3rd positions of codons when compared the first or second positions, MetaPop also notes when 2 or more SNPs occur on the same codon.\n\nWhen two or more SNPs are located on the same codon of the same gene, MetaPop directly examines the reads in each sample to determine the precise behavior of that codon in each sample. Because even short reads are likely to fully contain individual codons, MetaPop is able to determine if the SNPs occurring on the same codon are occurring simultaneously on the same reads (indicating that the variant codon is the composite of these two SNP loci), or whether the SNPs are mutually exclusive (indicating two distinct variants), or whether they occasionally co-occur and occasional occur separately.\n\nThe amino acids resulting from the codons examined in this process are retained for the later calculation of the ratio of synonymous and non-synonymous mutations. This renders these calculations reflective of the actual behavior of the variant sites, rather than approximations.\n\nMicrodiversity Indices:<br/>\nThe microdiversity module of MetaPop utilizes the SNP calls and linked SNP data generated earlier to quantify nucleotide diversity within each genome and to assess evidence of selective pressures being applied to genes on each genome. \n\nMicrodiversity calculations are divided into local and global scales, with the local scale representing the set of variant loci identified independently within each sample, and the global scale representing the set of variant loci identified over a genome across all samples.\n\nMicrodiversity indices include:<br/>\n-Pi nucleotide diversity<br/>\n-Watterson’s Theta nucleotide diversity<br/>\n-Tajima’s D<br/>\n-pN/pS ratio of non-synonymous to synonymous mutations<br/>\n-Codon usage biases of genes on each genome<br/>\n-Fixation index (Fst) between samples where the same genome is observed at sufficient depth of coverage<br/>\n"
+    }
+  ]
+}

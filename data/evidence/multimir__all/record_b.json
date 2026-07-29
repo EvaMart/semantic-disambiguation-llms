@@ -1,0 +1,560 @@
+{
+  "case_id": "multimir__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-multimir/lib/1.24.0,bioconductor/multimir/lib/1.29.0,bioconductor/multimir/lib/1.33.0,github/multiMiR/None/None",
+    "data": {
+      "name": "bioconductor-multimir",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.33.0",
+        "1.24.0",
+        "1.29.0"
+      ],
+      "label": [
+        "bioconductor-multimir",
+        "multiMiR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/KechrisLab/multiMiR",
+        "https://bioconductor.org/packages/3.18/bioc/html/multiMiR.html"
+      ],
+      "download": [
+        "https://depot.galaxyproject.org/software/bioconductor-multimir/bioconductor-multimir_1.24.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/multiMiR/multiMiR_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/multiMiR_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/multiMiR_1.24.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/multiMiR",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/KechrisLab/multiMiR",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://depot.galaxyproject.org/software/bioconductor-multimir/bioconductor-multimir_1.24.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/multiMiR/multiMiR_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/multiMiR_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/multiMiR_1.24.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A collection of microRNAs/targets from external resources, including validated microRNA-target databases (miRecords, miRTarBase and TarBase), predicted microRNA-target databases (DIANA-microT, ElMMo, MicroCosm, miRanda, miRDB, PicTar, PITA and TargetScan) and microRNA-disease/drug databases (miR2Disease, Pharmaco-miR VerSe and PhenomiR).",
+        "Development repository for the multiMiR database's R API."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-purrr >=0.2.2",
+        "purrr (>= 0.2.2)",
+        "RCurl",
+        "r-tibble >=1.2",
+        "bioconductor-annotationdbi >=1.64.0,<1.65.0",
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "stats",
+        "r-rcurl",
+        "AnnotationDbi",
+        "XML",
+        "r-dplyr",
+        "methods",
+        "r-xml",
+        "tibble (>= 2.0)",
+        "r-base",
+        "BiocGenerics",
+        "dplyr",
+        "R (>= 3.4)"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-multimir/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-multimir/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/KechrisLab/multiMiR/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "Other",
+          "url": "http://choosealicense.com/licenses/other/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Yuanbin Ru",
+          "email": "ruyuanbin@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Matt Mulvahill",
+          "email": "matt.mulvahill@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Spencer Mahaffey",
+          "email": "Spencer.Mahaffey@cuanschutz.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Katerina Kechris",
+          "email": "Katerina.Kechris@ucdenver.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Matt",
+          "email": "c-matthew.mulvahill@charter.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "vobencha",
+          "email": "vobencha@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "LiNk-NY",
+          "email": "marcel.ramosperez@roswellpark.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hervé Pagès",
+          "email": "hpages@fredhutch.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Matt Mulvahill (MtEvans)",
+          "email": "matthew.mulvahill@ucdenver.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "r",
+          "uri": "https://github.com/topics/r"
+        },
+        {
+          "vocabulary": "",
+          "term": "sql",
+          "uri": "https://github.com/topics/sql"
+        },
+        {
+          "vocabulary": "",
+          "term": "microrna-sequence",
+          "uri": "https://github.com/topics/microrna-sequence"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "multimir",
+        "multiMiR"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/KechrisLab/multiMiR",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:42:49.143352+00:00",
+      "repo_metadata": {
+        "id": 75900291,
+        "node_id": "MDEwOlJlcG9zaXRvcnk3NTkwMDI5MQ==",
+        "name": "multiMiR",
+        "full_name": "KechrisLab/multiMiR",
+        "private": false,
+        "owner": {
+          "login": "KechrisLab",
+          "id": 19806625,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE5ODA2NjI1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19806625?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/KechrisLab",
+          "html_url": "https://github.com/KechrisLab",
+          "followers_url": "https://api.github.com/users/KechrisLab/followers",
+          "following_url": "https://api.github.com/users/KechrisLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/KechrisLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/KechrisLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/KechrisLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/KechrisLab/orgs",
+          "repos_url": "https://api.github.com/users/KechrisLab/repos",
+          "events_url": "https://api.github.com/users/KechrisLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/KechrisLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/KechrisLab/multiMiR",
+        "description": "Development repository for the multiMiR database's R API",
+        "fork": false,
+        "url": "https://api.github.com/repos/KechrisLab/multiMiR",
+        "forks_url": "https://api.github.com/repos/KechrisLab/multiMiR/forks",
+        "keys_url": "https://api.github.com/repos/KechrisLab/multiMiR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/KechrisLab/multiMiR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/KechrisLab/multiMiR/teams",
+        "hooks_url": "https://api.github.com/repos/KechrisLab/multiMiR/hooks",
+        "issue_events_url": "https://api.github.com/repos/KechrisLab/multiMiR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/KechrisLab/multiMiR/events",
+        "assignees_url": "https://api.github.com/repos/KechrisLab/multiMiR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/KechrisLab/multiMiR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/KechrisLab/multiMiR/tags",
+        "blobs_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/KechrisLab/multiMiR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/KechrisLab/multiMiR/languages",
+        "stargazers_url": "https://api.github.com/repos/KechrisLab/multiMiR/stargazers",
+        "contributors_url": "https://api.github.com/repos/KechrisLab/multiMiR/contributors",
+        "subscribers_url": "https://api.github.com/repos/KechrisLab/multiMiR/subscribers",
+        "subscription_url": "https://api.github.com/repos/KechrisLab/multiMiR/subscription",
+        "commits_url": "https://api.github.com/repos/KechrisLab/multiMiR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/KechrisLab/multiMiR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/KechrisLab/multiMiR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/KechrisLab/multiMiR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/KechrisLab/multiMiR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/KechrisLab/multiMiR/merges",
+        "archive_url": "https://api.github.com/repos/KechrisLab/multiMiR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/KechrisLab/multiMiR/downloads",
+        "issues_url": "https://api.github.com/repos/KechrisLab/multiMiR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/KechrisLab/multiMiR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/KechrisLab/multiMiR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/KechrisLab/multiMiR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/KechrisLab/multiMiR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/KechrisLab/multiMiR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/KechrisLab/multiMiR/deployments",
+        "created_at": "2016-12-08T03:41:37Z",
+        "updated_at": "2026-04-16T06:18:09Z",
+        "pushed_at": "2024-08-28T20:55:04Z",
+        "git_url": "git://github.com/KechrisLab/multiMiR.git",
+        "ssh_url": "git@github.com:KechrisLab/multiMiR.git",
+        "clone_url": "https://github.com/KechrisLab/multiMiR.git",
+        "svn_url": "https://github.com/KechrisLab/multiMiR",
+        "homepage": "",
+        "size": 582,
+        "stargazers_count": 24,
+        "watchers_count": 24,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 12,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "microrna-sequence",
+          "r",
+          "sql"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 12,
+        "watchers": 24,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "KechrisLab",
+          "id": 19806625,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE5ODA2NjI1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19806625?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/KechrisLab",
+          "html_url": "https://github.com/KechrisLab",
+          "followers_url": "https://api.github.com/users/KechrisLab/followers",
+          "following_url": "https://api.github.com/users/KechrisLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/KechrisLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/KechrisLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/KechrisLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/KechrisLab/orgs",
+          "repos_url": "https://api.github.com/users/KechrisLab/repos",
+          "events_url": "https://api.github.com/users/KechrisLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/KechrisLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 3,
+        "subscribers_count": 5
+      },
+      "readme_content": "# multiMiR  \n\n[![Build Status](https://travis-ci.org/KechrisLab/multiMiR.svg?branch=master)](https://travis-ci.org/KechrisLab/multiMiR)\n[![codecov](https://codecov.io/gh/KechrisLab/multiMiR/branch/master/graph/badge.svg)](https://codecov.io/gh/KechrisLab/multiMiR)\n[![biocdownloads](https://bioconductor.org/shields/downloads/release/multiMiR.svg)](https://bioconductor.org/shields/downloads/release/multiMiR.svg)\n[![inBioc](https://bioconductor.org/shields/years-in-bioc/multiMiR.svg)](https://bioconductor.org/packages/release/bioc/html/multiMiR.html)\n---\n## DB update is available 8/28/24 (Thank you for your patience) \n\nThe [*multiMiR* web server](http://multimir.org) hosts a\ndatabase containing miRNA-target interactions from external databases. The\npackage *multiMiR* provides functions to communicate with the *multiMiR* web\nserver and its database.\n\nNote this repository is where active development occurs (think 'nightly'\nbuilds).  The recommended release and devel versions are available via\nBioconductor (as of Bioconductor 3.6).\n\n```{r}\n# To install multiMiR, use BiocManager::install()\nif (!requireNamespace(\"BiocManager\", quietly=TRUE))\n    install.packages(\"BiocManager\")\nBiocManager::install()\nBiocManager::install(\"multiMiR\")\n```\n\nTerminology used in package:\n- *sql components*: SELECT or FROM or ON or WHERE... etc. (mmsql\\_components class)\n- *sql features*: specific to this DB and the options used to generate meaningful\n  queries (i.e. mirna; conserved; table type: validated, predicted; etc.)\n- *sql*: a complete sql statement (mmsql class)\n- *query*: table result of sql statement (mmquery class), class includes sql\n  statement and parts.\n  \n### * Warning * There are issues with merging target IDs from older unmaintained databases.  Databases that have been updated more recently (1-2 years) use current versions of annotated IDs.  In each update these old target IDs are carried over due to a lack of a reliable method to disambiguate the original ID with current IDs.  Please keep this in mind with results from older databases that have not been updated.  We continue to look at methods to resolve these ambiguities and improve target agreement between databases. You can use the unique() R function to identify and then remove multiple target genes if needed.\n\n"
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/multiMiR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:42:50.817773+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[multiMiR](/packages/multiMiR/)\n.\n## Integration of multiple microRNA-target databases with their disease and drug associations\n**Bioconductor version:**\n3.18\nA collection of microRNAs/targets from external resources, including validated microRNA-target databases (miRecords, miRTarBase and TarBase), predicted microRNA-target databases (DIANA-microT, ElMMo, MicroCosm, miRanda, miRDB, PicTar, PITA and TargetScan) and microRNA-disease/drug databases (miR2Disease, Pharmaco-miR VerSe and PhenomiR).\n**Author:**\nYuanbin Ru [aut], Matt Mulvahill [cre, aut], Spencer Mahaffey [aut], Katerina Kechris [aut, cph, ths]\n**Maintainer:**\nMatt Mulvahill <matt.mulvahill at gmail.com>\n**Citation (from within R, entercitation(\"multiMiR\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"multiMiR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"multiMiR\")\n### Details\nbiocViews\n[Homo_sapiens_Data](../../BiocViews.html#___Homo_sapiens_Data)\n,\n[Mus_musculus_Data](../../BiocViews.html#___Mus_musculus_Data)\n,\n[OrganismData](../../BiocViews.html#___OrganismData)\n,\n[Rattus_norvegicus_Data](../../BiocViews.html#___Rattus_norvegicus_Data)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[miRNAData](../../BiocViews.html#___miRNAData)\nVersion\n1.24.0\nIn Bioconductor since\nBioC 3.6 (R-3.4) (6.5 years)\nLicense\nMIT + file\n[LICENSE](../licenses/multiMiR/LICENSE)\nDepends\nR (>= 3.4)\nImports\nstats, XML, RCurl, purrr (>= 0.2.2), tibble (>= 1.2), methods,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[AnnotationDbi](../../bioc/html/AnnotationDbi.html)\n, dplyr\nSystem Requirements\nURL\n[https://github.com/KechrisLab/multiMiR](https://github.com/KechrisLab/multiMiR)\nBug Reports\n[https://github.com/KechrisLab/multiMiR/issues](https://github.com/KechrisLab/multiMiR/issues)\nSee More\nSuggests\n[BiocStyle](../../bioc/html/BiocStyle.html)\n,\n[edgeR](../../bioc/html/edgeR.html)\n, knitr, rmarkdown, testthat (>= 1.0.2)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\n[EpiMix](../../bioc/html/EpiMix.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/multiMiR/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/multiMiR",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:42:53.231984+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-multimir/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:42:53.794524+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nmultimir\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nmultimir\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nmultimir\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nmultimir\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nmultimir\n:\n<\ntag\n>\n(see\n[bioconductor-multimir/tags](https://quay.io/repository/biocontainers/bioconductor-multimir?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-multimir/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-multimir/README.html)"
+    },
+    {
+      "url": "https://github.com/KechrisLab/multiMiR/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:42:56.007400+00:00",
+      "repo_metadata": {
+        "id": 75900291,
+        "node_id": "MDEwOlJlcG9zaXRvcnk3NTkwMDI5MQ==",
+        "name": "multiMiR",
+        "full_name": "KechrisLab/multiMiR",
+        "private": false,
+        "owner": {
+          "login": "KechrisLab",
+          "id": 19806625,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE5ODA2NjI1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19806625?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/KechrisLab",
+          "html_url": "https://github.com/KechrisLab",
+          "followers_url": "https://api.github.com/users/KechrisLab/followers",
+          "following_url": "https://api.github.com/users/KechrisLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/KechrisLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/KechrisLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/KechrisLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/KechrisLab/orgs",
+          "repos_url": "https://api.github.com/users/KechrisLab/repos",
+          "events_url": "https://api.github.com/users/KechrisLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/KechrisLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/KechrisLab/multiMiR",
+        "description": "Development repository for the multiMiR database's R API",
+        "fork": false,
+        "url": "https://api.github.com/repos/KechrisLab/multiMiR",
+        "forks_url": "https://api.github.com/repos/KechrisLab/multiMiR/forks",
+        "keys_url": "https://api.github.com/repos/KechrisLab/multiMiR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/KechrisLab/multiMiR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/KechrisLab/multiMiR/teams",
+        "hooks_url": "https://api.github.com/repos/KechrisLab/multiMiR/hooks",
+        "issue_events_url": "https://api.github.com/repos/KechrisLab/multiMiR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/KechrisLab/multiMiR/events",
+        "assignees_url": "https://api.github.com/repos/KechrisLab/multiMiR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/KechrisLab/multiMiR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/KechrisLab/multiMiR/tags",
+        "blobs_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/KechrisLab/multiMiR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/KechrisLab/multiMiR/languages",
+        "stargazers_url": "https://api.github.com/repos/KechrisLab/multiMiR/stargazers",
+        "contributors_url": "https://api.github.com/repos/KechrisLab/multiMiR/contributors",
+        "subscribers_url": "https://api.github.com/repos/KechrisLab/multiMiR/subscribers",
+        "subscription_url": "https://api.github.com/repos/KechrisLab/multiMiR/subscription",
+        "commits_url": "https://api.github.com/repos/KechrisLab/multiMiR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/KechrisLab/multiMiR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/KechrisLab/multiMiR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/KechrisLab/multiMiR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/KechrisLab/multiMiR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/KechrisLab/multiMiR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/KechrisLab/multiMiR/merges",
+        "archive_url": "https://api.github.com/repos/KechrisLab/multiMiR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/KechrisLab/multiMiR/downloads",
+        "issues_url": "https://api.github.com/repos/KechrisLab/multiMiR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/KechrisLab/multiMiR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/KechrisLab/multiMiR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/KechrisLab/multiMiR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/KechrisLab/multiMiR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/KechrisLab/multiMiR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/KechrisLab/multiMiR/deployments",
+        "created_at": "2016-12-08T03:41:37Z",
+        "updated_at": "2026-04-16T06:18:09Z",
+        "pushed_at": "2024-08-28T20:55:04Z",
+        "git_url": "git://github.com/KechrisLab/multiMiR.git",
+        "ssh_url": "git@github.com:KechrisLab/multiMiR.git",
+        "clone_url": "https://github.com/KechrisLab/multiMiR.git",
+        "svn_url": "https://github.com/KechrisLab/multiMiR",
+        "homepage": "",
+        "size": 582,
+        "stargazers_count": 24,
+        "watchers_count": 24,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 12,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "microrna-sequence",
+          "r",
+          "sql"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 12,
+        "watchers": 24,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "KechrisLab",
+          "id": 19806625,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE5ODA2NjI1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19806625?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/KechrisLab",
+          "html_url": "https://github.com/KechrisLab",
+          "followers_url": "https://api.github.com/users/KechrisLab/followers",
+          "following_url": "https://api.github.com/users/KechrisLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/KechrisLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/KechrisLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/KechrisLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/KechrisLab/orgs",
+          "repos_url": "https://api.github.com/users/KechrisLab/repos",
+          "events_url": "https://api.github.com/users/KechrisLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/KechrisLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 3,
+        "subscribers_count": 5
+      },
+      "readme_content": "# multiMiR  \n\n[![Build Status](https://travis-ci.org/KechrisLab/multiMiR.svg?branch=master)](https://travis-ci.org/KechrisLab/multiMiR)\n[![codecov](https://codecov.io/gh/KechrisLab/multiMiR/branch/master/graph/badge.svg)](https://codecov.io/gh/KechrisLab/multiMiR)\n[![biocdownloads](https://bioconductor.org/shields/downloads/release/multiMiR.svg)](https://bioconductor.org/shields/downloads/release/multiMiR.svg)\n[![inBioc](https://bioconductor.org/shields/years-in-bioc/multiMiR.svg)](https://bioconductor.org/packages/release/bioc/html/multiMiR.html)\n---\n## DB update is available 8/28/24 (Thank you for your patience) \n\nThe [*multiMiR* web server](http://multimir.org) hosts a\ndatabase containing miRNA-target interactions from external databases. The\npackage *multiMiR* provides functions to communicate with the *multiMiR* web\nserver and its database.\n\nNote this repository is where active development occurs (think 'nightly'\nbuilds).  The recommended release and devel versions are available via\nBioconductor (as of Bioconductor 3.6).\n\n```{r}\n# To install multiMiR, use BiocManager::install()\nif (!requireNamespace(\"BiocManager\", quietly=TRUE))\n    install.packages(\"BiocManager\")\nBiocManager::install()\nBiocManager::install(\"multiMiR\")\n```\n\nTerminology used in package:\n- *sql components*: SELECT or FROM or ON or WHERE... etc. (mmsql\\_components class)\n- *sql features*: specific to this DB and the options used to generate meaningful\n  queries (i.e. mirna; conserved; table type: validated, predicted; etc.)\n- *sql*: a complete sql statement (mmsql class)\n- *query*: table result of sql statement (mmquery class), class includes sql\n  statement and parts.\n  \n### * Warning * There are issues with merging target IDs from older unmaintained databases.  Databases that have been updated more recently (1-2 years) use current versions of annotated IDs.  In each update these old target IDs are carried over due to a lack of a reliable method to disambiguate the original ID with current IDs.  Please keep this in mind with results from older databases that have not been updated.  We continue to look at methods to resolve these ambiguities and improve target agreement between databases. You can use the unique() R function to identify and then remove multiple target genes if needed.\n\n"
+    }
+  ]
+}

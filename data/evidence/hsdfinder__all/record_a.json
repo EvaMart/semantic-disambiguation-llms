@@ -1,0 +1,151 @@
+{
+  "case_id": "hsdfinder__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/hsdfinder/web/None",
+    "created_at": "2025-04-02T12:00:41.591955",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:56:18.916567",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/hsdfinder/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "hsdfinder",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "HSDFinder"
+      ],
+      "links": [],
+      "webpage": [
+        "http://hsdfinder.com/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An integrated tool for predicting highly similar duplicates (HSDs) in eukaryotic genomes.\nHSDFinder aims to become a useful platform for the identification and analysis of HSDs in the eukaryotic genomes, which deepen our insights into the gene duplication mechanisms driving the genome adaptation."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Xi Zhang",
+          "email": "xzha25@uwo.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "David Roy Smith",
+          "email": "dsmit242@uwo.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Yining Hu",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Evolutionary biology",
+          "uri": "http://edamontology.org/topic_3299"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Cell biology",
+          "uri": "http://edamontology.org/topic_2229"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Duplication detection",
+          "uri": "http://edamontology.org/operation_3963"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome visualisation",
+          "uri": "http://edamontology.org/operation_3208"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Heat map generation",
+          "uri": "http://edamontology.org/operation_0531"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c836e810e2f3aa0b3bc910"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/hsdfinder/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://hsdfinder.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:30:18.464095+00:00",
+      "content": "**HSDFinder Online server Tutorial: Identification of highly similar duplicates in eukaryotic genomes.**\n1. Upload a protein BLAST search result file of your genome in tab-separated values (tsv) format as the first input file (File 1) of HSDFinder.\n2. Upload a InterProScan search result file of your genome in tab-separated values (tsv) format as the second input file (File 2) of HSDFinder.\n3. Yielding the output of HSDFinder with three personalized options.\n4. Visualizing the HSDFinder outputs via the Excel tools (optional).\n5. Upload the results of HSDFinder from your respective genomes.\n6. Upload a gene list with KO annotation from KEGG database.\n7. The output files of the online Heatmap Visualization tool.\n8. The heatmap of HSDs levels across species.\n**Webinars: Using Bioinformatics Tools to Predict, Collect and Visualize the Highly Similar Duplicates in Eukaryotic Genomes**\nVIDEO\n**HSDFinder**\n- an integrated tool to predict highly similar duplicates (HSDs) in eukaryotic genomes. (\n[http://hsdfinder.com](http://hsdfinder.com)\n)\nSeries 1: How to run HSDFinder?\nSeries 2: How to visualize HSDs in HSDFinder?\nSeries 3: How to run HSDFinder locally by downloading from GitHub?\nVIDEO\nVIDEO\nVIDEO\n**HSDatabase**\n- a database of highly similar duplicate genes in eukaryotic genomes. (\n[http://hsdfinder.com/database/](http://hsdfinder.com/database/)\n)\nSeries 4: How to use the HSDatabase - browse and search?\nSeries 5: How to use the HSDatabase - BLAST and KEGG?\nVIDEO\nVIDEO"
+    }
+  ]
+}

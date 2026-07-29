@@ -1,0 +1,144 @@
+{
+  "case_id": "prinseq__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/prinseq/web/None",
+    "created_at": "2025-04-02T12:16:37.109182",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:43:03.844531",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/prinseq/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "prinseq",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PRINSEQ"
+      ],
+      "links": [],
+      "webpage": [
+        "http://edwards.sdsu.edu/prinseq"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PRINSEQ is a sequence processing tool that can be used to filter, reformat and trim genomic and metagenomic sequence data. It generates summary statistics of the input in graphical and tabular formats that can be used for quality control steps. PRINSEQ is available as both standalone and web-based versions."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://prinseq.sourceforge.net/faq.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "PRINSEQ Support",
+          "email": "rschmieder@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Read pre-processing",
+          "uri": "http://edamontology.org/operation_3219"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence trimming",
+          "uri": "http://edamontology.org/operation_3192"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence contamination filtering",
+          "uri": "http://edamontology.org/operation_3187"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829d010e2f3aa0b3b887d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/prinseq/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://edwards.sdsu.edu/prinseq",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:26:40.866036+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://prinseq.sourceforge.net/faq.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:27:12.927854+00:00",
+      "content": "PRINSEQ.\n**PR**\neprocessing and\n**IN**\nformation of\n**SEQ**\nuence data.\n### What is PRINSEQ?\nPRINSEQ is a publicly available tool that is able to filter, reformat and trim your sequences and to provide you summary statistics for your sequence data. It is easily configurable and provides a user-friendly interface.\nThe interactive\n**web interface**\nfacilitates visualizations of the results and export functionality for subsequent data processing, and the latest version is available at\n[http://edwards.sdsu.edu/prinseq/](http://edwards.sdsu.edu/prinseq/)\nor by clicking on \"Use PRINSEQ\" in the menu above.\nThe\n**standalone**\nlite version (available under \"Downloads\") is written in Perl and does not require any non-core Perl modules. The lite version is primarily designed for data preprocessing and does not generate summary statistics in graphical form.\n### Why should I use PRINSEQ?\nNot only sequencing, but also data analysis costs money. Analyzing poor data wastes CPU time and interpreting the results from poor data wastes people time. The quality control step can be easily performed using the summary statistics generated by PRINSEQ and can help to choose parameters for data preprocessing. The filter, trim and reformat options provided by PRINSEQ can ensure that the data used for downstream analysis is not compromised of low-quality sequences or sequence artifacts that might lead to erroneous conclusions. PRINSEQ is free, fast, and does not require you to install any software.\n### How can I cite PRINSEQ?\nIf you use PRINSEQ, please cite:\nSchmieder R and Edwards R: Quality control and preprocessing of metagenomic datasets.\n_Bioinformatics_\n2011, 27:863-864.\n[PMID:\n[21278185](http://www.ncbi.nlm.nih.gov/pubmed/21278185)\n]\n@article{schmieder_prinseq,\n\ttitle = {Quality control and preprocessing of metagenomic datasets},\n\tvolume = {27},\n\tissn = {1367-4811},\n\turl = {http://www.ncbi.nlm.nih.gov/pubmed/21278185},\n\tdoi = {10.1093/bioinformatics/btr026},\n\tnumber = {6},\n\tjournal = {Bioinformatics {(Oxford,} England)},\n\tauthor = {Robert Schmieder and Robert Edwards},\n\tmonth = mar,\n\tyear = {2011},\n\tnote = {{PMID:} 21278185},\n\tpages = {863--864}\n}\n### What file formats does PRINSEQ support?\nYou can submit files in FASTA (and QUAL) or FASTQ format using the web version and download the data in either formats. The files can also be compressed in ZIP, GZIP or BZIP2 format.\n### What is the maximum number of sequences that I can submit through the web interface?\nThere is no limit on the number of sequences that you can submit. However, there is a limit for the file size that you can upload. The current web-service allows files up to 600 MB. If you compress your data, you can submit around 2 GB of sequence data.\n### Where can I set the filter and reformat options when using the web interface?\nThe PRINSEQ web interface does not require the setting of any parameters or options before the data is parsed. Instead, the parameters are set after the data is processed and the summary statistics were generated, which allows the user to choose parameters appropriate for their dataset and does not require them to submit and process the same data with modified parameters for several times. The options and parameters can be set by hand or using the parameter and option managing functionality.\n### What preprocessing options should I use?\nThe necessary data preprocessing steps highly depend on the type of library being sequenced (whole genome, transcriptome, 16S, metagenome, ...) and on the type of sequencing technology used to generate the data. There is no \"one-size-fits-all\" solution and each user must make informed decisions as to the appropriate parameters used for preprocessing. Take a look at the manual (\"Manual\" in menu on top) for some guidelines.\n### How long do you keep the data uploaded to the web interface?\nYou as the user can select if you want us to keep the data accessible for one day (24 hours) or one week (168 hours). You can also request to delete the data after you are done, or if you want us to keep it for a longer time period.\n### How can I use compressed files with PRINSEQ?\nUsing the piping feature in PRINSEQ you can use compressed input files (without the need to unzip and zip your input file):\ngzip -dc myinputfile.fastq.gz | perl prinseq-lite.pl -verbose -fastq stdin ...\nIf you want to compress the output file(s), then you can either use a semi-colon (\";\") and then the gzip command:\ngzip -dc myinputfile.fastq.gz | perl prinseq-lite.pl -verbose -fastq stdin -min_len 100 -out_good myoutputgood -out_bad myoutputbad; gzip myoutputgood.fastq myoutputbad.fastq\nor only keep the \"good\" (or \"bad\") output data from PRINSEQ and compress those using the pipe (\"|\") so it can be run in the background (\"&\"-sign at the end of the command):\ngzip -dc myinputfile.fastq.gz | perl prinseq-lite.pl -verbose -fastq stdin -min_len 100 -out_good stdout -out_bad null | gzip > myoutputgood.fastq.gz\nYou can also combine the \"stdout\" with normal output files (that will not be compressed):\ngzip -dc myinputfile.fastq.gz | perl prinseq-lite.pl -verbose -fastq stdin -min_len 100 -out_good stdout -out_bad myoutputbad | gzip > myoutputgood.fastq.gz\n### Why does the standalone version not generate an output file?\nThe standalone version does not generate output files if you use any of the statistics options (e.g. -stats_len). After removing all statistics options, PRINSEQ will generate the preprocessed output file(s).\n### In what order does the standalone version perform filtering and trimming?\nThe standalone version performs the processing of the available options in the following order: seq_num, trim_left, trim_right, trim_left_p, trim_right_p, trim_qual_left, trim_qual_right, trim_tail_left, trim_tail_right, trim_ns_left, trim_ns_right, trim_to_len, min_len, max_len, range_len, min_qual_score, max_qual_score, min_qual_mean, max_qual_mean, min_gc, max_gc, range_gc, ns_max_p, ns_max_n, noniupac, lc_method, derep, seq_id, seq_case, dna_rna, out_format\n### What is the link for generating the HTML report files from graph data files?\nThe standalone version can generate graph data files that can be used to create PNG files or a HTML report file using PRINSEQ-graphs (distributed with PRINSEQ-lite) or the online form at:\n[http://edwards.sdsu.edu/prinseq/ -> Get Report](http://edwards.sdsu.edu/prinseq/)\n### How can I report a problem or request a new feature?\nPlease use the Q&A forum (\n[https://groups.google.com/d/forum/edwardslabtools](https://groups.google.com/d/forum/edwardslabtools)\n) and tag the entry with PRINSEQ.\n### How do I install PRINSEQ?\nYou can use PRINSEQ-lite without the need of installing any third-party or Perl modules. If you want to generate the report PNG or HTML files with the prinseq-graphs.pl script, you will need to install the Cairo library (\n[http://cairographics.org/](http://cairographics.org/)\n) and some additional Perl modules (see the README file for details). If you want to install PRINSEQ under a Linux/Unix environment to your /usr/bin/ directory, you will need root permissions. The guys from Era7 Bioinformatics created a shell script that will do the installation for you (\n[https://github.com/era7bio/prinseq.install](https://github.com/era7bio/prinseq.install)\n). Please make sure that you change the shell script to use the latest version of PRINSEQ by simply opening the script in a text editor and changing the version numbers to the latest version.\n### How do I sort FASTQ files by their sequence identifier for paired-end processing in PRINSEQ?\nPRINSEQ requires sorted input files for paired-end or mate-pair data processing. If your two FASTQ files of a paired-end (or mate-pair) dataset need to be sorted by their sequence identifiers, you can use the following one-liner in Linux/Unix/OSX:\npaste - - - - < file_1.fastq | sort -k1,1 -t \" \" | tr \"\\t\" \"\n\" > file_1_sorted.fastq\npaste - - - - < file_2.fastq | sort -k1,1 -t \" \" | tr \"\\t\" \"\n\" > file_2_sorted.fastq\nThis will first join the 4 lines (paste - - - -) of a FASTQ entry into a single line (with each of the 4 original lines separated by tabs), then sort them by their sequence identifier (-k1,1 -t \" \" specifies everything before the first space for the sorting, which is our sequence identifier), and write each entry again in 4 lines by replacing the tabs with line breaks. The sorted entries are then saved in a new file specified after the \">\" sign.\n### How are duplicates defined in PRINSEQ for paired-end data?\nPRINSEQ defines duplicates in a slightly different way for single and pair-end data. For paired-end data, a duplicate is calculated using both reads. Having a pair (read1-read2) that would be considered a duplicate on read1, but not read2 is\nnot\nconsidered a paired-duplicate (it is most likely not an artificial and possibly not a biological duplicate). If a singleton is a duplicate of a read in a pair, then the singleton will be filtered out.\n### Is there a mailing list for updates and new releases?\nYes, there is a mailing list. You can sign up for updates and release emails at\n[https://lists.sourceforge.net/lists/listinfo/prinseq-news](https://lists.sourceforge.net/lists/listinfo/prinseq-news)\n. The mailing list archive can be accessed at\n[https://sourceforge.net/mailarchive/forum.php?forum_name=prinseq-news](https://sourceforge.net/mailarchive/forum.php?forum_name=prinseq-news)\n."
+    }
+  ]
+}

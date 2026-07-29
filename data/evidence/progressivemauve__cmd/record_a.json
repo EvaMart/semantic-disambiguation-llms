@@ -1,0 +1,106 @@
+{
+  "case_id": "progressivemauve__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/progressivemauve/cmd/snapshot_2015_02_13",
+    "created_at": "2025-04-02T11:49:51.809074",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:46:38.545743",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/progressivemauve/cmd/snapshot_2015_02_13",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "progressivemauve",
+      "type": "cmd",
+      "version": [
+        "snapshot_2015_02_13"
+      ],
+      "label": [
+        "progressivemauve"
+      ],
+      "links": [],
+      "webpage": [
+        "http://darlinglab.org/mauve/user-guide/progressivemauve.html"
+      ],
+      "download": [
+        "http://darlinglab.org/mauve/snapshots/2015/2015-02-13/linux-x64/mauve_linux_snapshot_2015-02-13.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://darlinglab.org/mauve/snapshots/2015/2015-02-13/linux-x64/mauve_linux_snapshot_2015-02-13.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "ProgressiveMauve computes multiple genome alignment with gene gain, loss and rearrangement."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/progressivemauve/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/progressivemauve/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU General Public License version 2.0 (GPLv2)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/progressivemauve/cmd/snapshot_2015_02_13"
+  },
+  "evidence": [
+    {
+      "url": "http://darlinglab.org/mauve/user-guide/progressivemauve.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:01:15.753850+00:00",
+      "content": "### Using progressiveMauve from the command-line\nprogressiveMauve also offers many command-line options to provide detailed control over alignment parameters.  This section gives a reference of the parameters and some examples regarding their usage.\nBefore running any of the example commands it will be necessary to locate the progressiveMauve binary on your system, as described in the\n[mauveAligner command-line page](/mauve/user-guide/mauvealigner.html)\n.\n#### Command-line paramter reference\n--apply-backbone=<file>\nRead an existing sequence alignment in XMFA format and apply backbone statistics to it\n--disable-backbone\nDisable backbone detection\n--mums\nFind MUMs only, do not attempt to determine locally collinear blocks (LCBs)\n--seed-weight=<number>\nUse the specified seed weight for calculating initial anchors\n--output=<file>\nOutput file name. Prints to screen by default\n--backbone-output=<file>\nBackbone output file name (optional).\n--match-input=<file>\nUse specified match file instead of searching for matches\n--input-id-matrix=<file>\nAn identity matrix describing similarity among all pairs of input sequences/alignments\n--max-gapped-aligner-length=<number>\nMaximum number of base pairs to attempt aligning with the gapped aligner\n--input-guide-tree=<file>\nA phylogenetic guide tree in NEWICK format that describes the order in which sequences will be aligned\n--output-guide-tree=<file>\nWrite out the guide tree used for alignment to a file\n--version\nDisplay software version information\n--debug\nRun in debug mode (perform internal consistency checks–very slow)\n--scratch-path-1=<path>\nDesignate a path that can be used for temporary data storage. Two or more paths should be specified.\n--scratch-path-2=<path>\nDesignate a path that can be used for temporary data storage. Two or more paths should be specified.\n--collinear\nAssume that input sequences are collinear–they have no rearrangements\n--scoring-scheme=<ancestral|sp_ancestral|sp>\nSelects the anchoring score function. Default is extant sum-of-pairs (sp).\n--no-weight-scaling\nDon’t scale LCB weights by conservation distance and breakpoint distance\n--max-breakpoint-distance-scale=<number [0,1]>\nSet the maximum weight scaling by breakpoint distance. Defaults to 0.9\n--conservation-distance-scale=<number [0,1]>\nScale conservation distances by this amount. Defaults to 1\n--skip-refinement\nDo not perform iterative refinement\n--skip-gapped-alignment\nDo not perform gapped alignment\n--bp-dist-estimate-min-score=<number>\nMinimum LCB score for estimating pairwise breakpoint distance\n--mem-clean\nSet this to true when debugging memory allocations\n--gap-open=<number>\nGap open penalty\n--gap-extend=<number>\nGap extend penalty\n--substitution-matrix=<file>\nNucleotide substitution matrix in NCBI format\n--weight=<number>\nMinimum pairwise LCB score\n--min-scaled-penalty=<number>\nMinimum breakpoint penalty after scaling the penalty by expected divergence\n--hmm-p-go-homologous=<number>\nProbability of transitioning from the unrelated to the homologous state [0.0001]\n--hmm-p-go-unrelated=<number>\nProbability of transitioning from the homologous to the unrelated state [0.000001]\n--seed-family\nUse a family of spaced seeds to improve sensitivity\n#### Examples of progressiveMauve usage\n**Example 1.**\nAlign three genomes from the input files genome_1.gbk, genome_2.gbk, and genome_3.gbk, saving the output to a file called threeway.xmfa\nprogressiveMauve --output=threeway.xmfa genome_1.gbk genome_2.gbk genome_3.gbk\n**Example 2.**\nAlign the same three genomes but also save the guide tree and produce a backbone file\nprogressiveMauve --output=threeway.xmfa --output-guide-tree=threeway.tree --backbone-output=threeway.backbone genome_1.gbk genome_2.gbk genome_3.gbk\n**Example 3.**\nAlign the same three genomes, but do not detect forced alignment of unrelated sequence and do not create a backbone file\nprogressiveMauve --output=threeway_no_backbone.xmfa --disable-backbone genome_1.gbk genome_2.gbk genome_3.gbk\n**Example 4.**\nDetect forced alignment of unrelated sequence in the alignment produced in Example 3.  Use custom Homology HMM transition parameters.  Save a backbone file.\nprogressiveMauve --apply-backbone=threeway_no_backbone.xmfa --output=threeway.xmfa --backbone-output=threeway.backbone --hmm-p-go-homologous=0.001 --hmm-p-go-unrelated=0.000005\n**Example 5.**\nCompute ungapped local-multiple alignments among the input sequences and save them to a file called threeway.mums\nprogressiveMauve --mums --output=threeway.mums genome_1.gbk genome_2.gbk genome_3.gbk\n**Example 6.**\nCompute an alignment of the same three genomes, using previously computed local-multiple alignments\nprogressiveMauve --match-input=threeway.mums --output=threeway.xmfa genome_1.gbk genome_2.gbk genome_3.gbk\n**Example 7.**\nSet a custom breakpoint penalty to cope with genomes where default penalty does not work.  The default penalty can be extracted from the program’s textual output, in this hypothetical example, the default penalty will be 100000.\nprogressiveMauve --output=threeway.xmfa --weight=50000 genome_1.gbk genome_2.gbk genome_3.gbk\n**Example 8.**\nSet a minimum scaled breakpoint penalty to cope with the case where most genomes are aligned correctly, but manual inspection reveals that a divergent genome has too many predicted rearrangements.\nprogressiveMauve --min-scaled-penalty=5000 --output=threeway.xmfa  genome_1.gbk genome_2.gbk genome_3.gbk\n**Example 9.**\nGlobally align a set of collinear virus genomes that reside in a single FastA file.  Use seed families to improve anchoring sensitivity in regions below 70% sequence identity.\nprogressiveMauve --collinear --seed-family --disable-backbone --output=virus.xmfa all_virii.fasta"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/progressivemauve/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:01:17.308965+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nprogressivemauve\nto add into an existing workspace instead, run:\npixi\nadd\nprogressivemauve\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nprogressivemauve\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nprogressivemauve\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nprogressivemauve\n:\n<\ntag\n>\n(see\n[progressivemauve/tags](https://quay.io/repository/biocontainers/progressivemauve?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/progressivemauve/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/progressivemauve/README.html)"
+    }
+  ]
+}

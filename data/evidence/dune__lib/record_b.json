@@ -1,0 +1,169 @@
+{
+  "case_id": "dune__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-dune/lib/1.14.0,bioconductor/dune/lib/1.19.0,bioconductor/dune/lib/1.23.0",
+    "data": {
+      "name": "bioconductor-dune",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.14.0",
+        "1.23.0",
+        "1.19.0"
+      ],
+      "label": [
+        "bioconductor-dune",
+        "Dune"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/Dune",
+        "https://bioconductor.org/packages/3.18/bioc/html/Dune.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Dune_1.14.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/Dune/Dune_1.14.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-dune/bioconductor-dune_1.14.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/Dune_1.14.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/Dune",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Dune_1.14.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/Dune/Dune_1.14.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-dune/bioconductor-dune_1.14.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/Dune_1.14.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Given a set of clustering labels, Dune merges pairs of clusters to increase mean ARI between labels, improving replicability."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "aricode",
+        "BiocParallel",
+        "r-dplyr",
+        "r-purrr",
+        "R (>= 3.6)",
+        "r-gganimate",
+        "utils",
+        "r-rcolorbrewer",
+        "gganimate",
+        "r-magrittr",
+        "ggplot2",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "tidyr",
+        "r-tidyr",
+        "dplyr",
+        "r-aricode",
+        "RColorBrewer",
+        "bioconductor-biocparallel >=1.36.0,<1.37.0",
+        "r-base",
+        "magrittr",
+        "purrr",
+        "SummarizedExperiment"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-dune/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-dune/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Hector Roux de Bezieux",
+          "email": "hector.rouxdebezieux@berkeley.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0002-1489-8339"
+        },
+        {
+          "type": null,
+          "name": "Kelly Street",
+          "email": "street.kelly@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "dune"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/Dune",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:06:13.477495+00:00",
+      "content": "# Dune\nThis is the\n**released**\nversion of Dune; for the devel version, see\n[Dune](/packages/devel/bioc/html/Dune.html)\n.\n## Improving replicability in single-cell RNA-Seq cell type discovery\n**Bioconductor version:**\nRelease (3.23)\nGiven a set of clustering labels, Dune merges pairs of clusters to increase mean ARI between labels, improving replicability.\n**Author:**\nHector Roux de Bezieux [aut, cre]\n[ORCID: 0000-0002-1489-8339](https://orcid.org/0000-0002-1489-8339)\n, Kelly Street [aut]\n**Maintainer:**\nHector Roux de Bezieux <hector.rouxdebezieux at berkeley.edu>\n**Citation (from within R, entercitation(\"Dune\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"Dune\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"Dune\")\n### Details\nbiocViews\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\n,\n[Visualization](../../BiocViews.html#___Visualization)\nVersion\n1.24.0\nIn Bioconductor since\nBioC 3.11 (R-4.0) (6 years)\nLicense\nMIT + file\n[LICENSE](../licenses/Dune/LICENSE)\nDepends\nR (>= 3.6)\nImports\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n, utils,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n,\n[magrittr](http://cran.rstudio.com/web/packages/magrittr/index.html)\n,\n[gganimate](http://cran.rstudio.com/web/packages/gganimate/index.html)\n,\n[purrr](http://cran.rstudio.com/web/packages/purrr/index.html)\n,\n[aricode](http://cran.rstudio.com/web/packages/aricode/index.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/Dune.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:06:16.299306+00:00",
+      "content": "# Dune\nThis package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[Dune](/packages/Dune/)\n.\n## Improving replicability in single-cell RNA-Seq cell type discovery\n**Bioconductor version:**\n3.18\nGiven a set of clustering labels, Dune merges pairs of clusters to increase mean ARI between labels, improving replicability.\n**Author:**\nHector Roux de Bezieux [aut, cre]\n<https://orcid.org/0000-0002-1489-8339>\n, Kelly Street [aut]\n**Maintainer:**\nHector Roux de Bezieux <hector.rouxdebezieux at berkeley.edu>\n**Citation (from within R, entercitation(\"Dune\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"Dune\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"Dune\")\n### Details\nbiocViews\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\n,\n[Visualization](../../BiocViews.html#___Visualization)\nVersion\n1.14.0\nIn Bioconductor since\nBioC 3.11 (R-4.0) (4 years)\nLicense\nMIT + file\n[LICENSE](../licenses/Dune/LICENSE)\nDepends\nR (>= 3.6)\nImports\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n, utils, ggplot2, dplyr, tidyr, RColorBrewer, magrittr, gganimate, purrr, aricode\nSystem Requirements\nURL\n<>\nSee More\nSuggests\nknitr, rmarkdown, testthat (>= 2.1.0)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/Dune/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/Dune",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T23:06:18.945066+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-dune/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:06:19.452598+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\ndune\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\ndune\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\ndune\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\ndune\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\ndune\n:\n<\ntag\n>\n(see\n[bioconductor-dune/tags](https://quay.io/repository/biocontainers/bioconductor-dune?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-dune/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-dune/README.html)"
+    }
+  ]
+}

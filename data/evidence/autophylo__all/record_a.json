@@ -1,0 +1,131 @@
+{
+  "case_id": "autophylo__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/auto-phylo/undefined/None",
+    "created_at": "2026-02-23T16:07:20.981972",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:58:17.807036",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/auto-phylo/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "auto-phylo",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Auto-phylo v2"
+      ],
+      "links": [],
+      "webpage": [
+        "http://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Auto-phylo v2 is a software resource for building advanced, flexible, and reusable pipelines for phylogenetic inferences, estimation of variability levels, and identification of positively selected amino acid sites. It includes a graphical user interface and supports various data types and workflows."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Jorge Vieira",
+          "email": "jbvieira@i3s.up.pt",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetics",
+          "uri": "http://edamontology.org/topic_3293"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecules",
+          "uri": "http://edamontology.org/topic_0154"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic tree editing",
+          "uri": "http://edamontology.org/operation_0326"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic inference",
+          "uri": "http://edamontology.org/operation_0323"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic tree annotation",
+          "uri": "http://edamontology.org/operation_0558"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d284393fdfaf890bb32"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/auto-phylo/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:55:14.100438+00:00",
+      "content": "# What is auto-phylo?\n**auto-phylo**\nis a pipeline maker software for phylogenetic studies. A Docker image is available at\n[this Docker Hub repository](https://hub.docker.com/r/pegi3s/auto-phylo)\n.\n**auto-phylo**\nconsists in a series of scripts designed for bash and therefore Linux is required (it has not been tested in the Windows Subsystem for Linux, for instance).\nIn addition, it uses Docker images to run any third-party software, thus Docker must be installed (see the official installation instructions\n[at the Docker manual](https://docs.docker.com/engine/install/)\n).\n# How to run auto-phylo\nTo run\n**auto-phylo**\n, you should adapt and run the following command:\ndocker run --rm -v /your/data/dir:/data -v /var/run/docker.sock:/var/run/docker.sock pegi3s/auto-phylo\nIn this command, you should replace\n/your/data/dir\nto point to the directory that contains the input directory with the files that you want to analyze, as well as the pipeline and config files:\n* In the pipeline file you must specify the auto-phylo modules to be invoked as well as the input and output directory names (one per line).\n* In the config file you must declare the path to the working directory as well as the SEDA version to be used, as well as any other parameters that are required by the modules being used.\nTo help in the creation of such files and to ease pipeline design, a graphical user interface called\n**auto-phylo-pipeliner**\n(see\n[Pipeliner (GUI)](pipeliner.html#pipeliner-gui)\n).\nNote\nPlease, note that in auto-phylo v2, the module parameters are declared in a different way than in\n[auto-phylo v1](http://evolution6.i3s.up.pt/static/auto-phylo/v1/docs/)\n. Now, module names are used as parameter prefixes to avoid duplicated parameter names."
+    }
+  ]
+}

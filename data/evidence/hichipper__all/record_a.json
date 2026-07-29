@@ -1,0 +1,183 @@
+{
+  "case_id": "hichipper__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/hichipper/cmd/None",
+    "created_at": "2025-04-02T12:55:27.406196",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:55:01.801708",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/hichipper/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "hichipper",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "hichipper"
+      ],
+      "links": [],
+      "webpage": [
+        "http://aryee.mgh.harvard.edu/hichipper/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Python package for HiChIP data processing and quality control pipeline."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "YAML",
+          "uri": "http://edamontology.org/format_3750",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence",
+            "uri": "http://edamontology.org/data_2977"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Structural profile",
+            "uri": "http://edamontology.org/data_0889"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Image format",
+          "uri": "http://edamontology.org/format_3547",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://hichipper.readthedocs.io/en/latest/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Caleb Lareau",
+          "email": "caleblareau@g.harvard.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Laboratory information management",
+          "uri": "http://edamontology.org/topic_0607"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Immunoprecipitation experiment",
+          "uri": "http://edamontology.org/topic_3656"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure visualisation",
+          "uri": "http://edamontology.org/operation_0570"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Validation",
+          "uri": "http://edamontology.org/operation_2428"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid folding analysis",
+          "uri": "http://edamontology.org/operation_0279"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8286a10e2f3aa0b3b7c17"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/hichipper/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://aryee.mgh.harvard.edu/hichipper/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:30:55.003033+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://hichipper.readthedocs.io/en/latest/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:30:57.811943+00:00",
+      "content": "# Calling loops from HiChIP data with hichipper\n<https://badge.fury.io/py/hichipper>\n<https://travis-ci.org/aryeelab/hichipper>\n<https://opensource.org/licenses/MIT>\n<https://www.biorxiv.org/content/early/2017/09/21/192302>\n# About\n**hichipper**\nis an open-source command-line toolkit that performs restriction fragment bias-aware\npreprocessing of\n[HiChIP](https://www.nature.com/nmeth/journal/v13/n11/full/nmeth.3999.html)\ndata.\nThis package takes output from a\n[HiC-Pro](https://github.com/nservant/HiC-Pro)\nrun and a sample manifest\nfile (\n.yaml\n) that coordinates optional high-quality peaks (identified through ChIP-Seq) and restriction\nfragment locations as input and produces output that can be used to 1) determine library quality, 2) identify\nand characterize DNA loops and 3) interactively visualize loops. Loops are assigned strength and confidence\nmetrics that can be used to evaluate samples individually or for differential analysis in\ndownstream tools.\n<_images/Overview.png>\n# Citation\nIf you use\n**hichipper**\nin your research, please cite our tool at the following URL:\nhttp://aryeelab.org/hichipper\n# Bugs / Errors\nPlease let us know if you find any errors/inconsistencies in the documentation or code\nby filing a new\n[Github Issue](https://github.com/aryeelab/hichipper/issues)\n."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "case_id": "aroma.affymetrix__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/aroma.affymetrix/script/None",
+    "created_at": "2025-04-02T12:52:34.763582",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:45:13.224318",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/aroma.affymetrix/script/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "aroma.affymetrix",
+      "type": "script",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "aroma.affymetrix"
+      ],
+      "links": [],
+      "webpage": [
+        "http://aroma-project.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "R package for analyzing large Affymetrix data sets which allows to analyze 100-1,000s of arrays of various chip types, e.g. expression arrays, SNP chips, exon arrays and so on."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://aroma-project.org/docs/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://aroma-project.org/about",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Population genetics",
+          "uri": "http://edamontology.org/topic_3056"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression data visualisation",
+          "uri": "http://edamontology.org/operation_0571"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a922d3b8acd1a2f9ba23"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/aroma.affymetrix/script/None"
+  },
+  "evidence": [
+    {
+      "url": "http://aroma-project.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:40:00.809561+00:00",
+      "content": "# An open-source R framework for your microarray analysis\nThe aroma.affymetrix package is an R package for analyzing small to\nextremely large Affymetrix data sets.  It allows you to analyze any number\nof arrays of various chip types, e.g. 10,000s of expression arrays, SNP chips,\nexon arrays and so on.\nHere are some of the features of aroma.affymetrix:\n* Number of arrays:**unlimited**.\n* System requirements: As low as**1 GiB RAM, any operating system**.\n* **Parallel processing**:[Single setting](/howtos/parallel_processing/index.html)to process data on multiple cores, in the background on multiple R sessions on the local machine, on a computer cluster etc.\n* Chip types:**all Affymetrix**[chip types](/chipTypes/index.html)with a CDF, e.g. gene expression, exon, SNP & CN, tiling arrays.\n* Immediate support for**custom CDFs**, e.g.[Brainarray](http://brainarray.mbni.med.umich.edu/Brainarray/Database/CustomCDF/genomic_curated_CDF.asp),[GeneAnnot](http://www.xlab.unimo.it/GA_CDF/)and[Wageningen University-NuGO](http://nmg-r.bioinformatics.nl/NuGO_R.html).\n* File formats: Works directly with**CEL and CDF files**(all\nversions; text/ASCII, binary/XDA, binary/Calvin).\n* Export to/Import from: Bioconductor, CNAG, CNAT & dChip.\n* Pre-processing: Background correction, allelic cross-talk\ncalibration, quantile normalization, nucleotide-position\nnormalization etc.\n* Probe-level modeling: RMA (log-additive), MBEI (multiplicative),\naffine (multiplicative with or without offset), ACNE (non-negative\nmatrix factorization).\n* Post-processing: PCR fragment-length and/or GC-content\nnormalization.\n* Paired & non-paired copy-number analysis: All generations, including\n10K, 100K, 500K, 5.0, 6.0, and CytoScanHD. Estimation of\nfull-resolution (raw) copy numbers using CRMA (10K-500K) and CRMAv2\n(10K-CytoScanHD). Combine data from multiple chip types.\nSegmentation methods such as CBS, GLAD and HaarSeg.\n* Genotyping: CRLMM (100K & 500K).\n* Alternative splicing: FIRMA.\n* **Dynamic HTML reports**:[ArrayExplorer & ChromosomeExplorer](/demos/index.html).\n* **Persistent memory**: Final and intermediate results and estimates\nare stored on the file system.\n* **Robustness**: Analysis picks up where last interrupted.  Only\ncomplete files are produced (even during power failures).\n* Reproducibility: Near**perfect replication**of RMA, GCRMA and\nSNPRMA (normalization & summarization) as implemented in the\naffyPLM, affy, gcrma and oligo packages, as well as CRLMM\n(genotyping) of oligo.\n* **Portable scripts**: All data sets and data files are referred to\nby their names - not by pathnames.\n* Design goals: usability, quality & extendibility."
+    },
+    {
+      "url": "http://aroma-project.org/docs/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:40:03.295297+00:00",
+      "content": ""
+    }
+  ]
+}

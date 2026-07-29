@@ -1,0 +1,131 @@
+{
+  "case_id": "bioword__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/bioword/app/None",
+    "created_at": "2025-04-02T11:47:29.516824",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:05:05.065576",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/bioword/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "bioword",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "BioWord"
+      ],
+      "links": [],
+      "webpage": [
+        "http://erilllab.umbc.edu/bioword-2/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Powerful biological sequence editor operating in the most convenient of places: inside your usual word-processor (Microsoft Word 2007 and 2010). Easy to install and embedded into a Microsoft Office Ribbon, BioWord allows instant access to most sequence manipulation and editing needs, such as reverse-complementing, translating or FASTA formatting, and features a full suite of sequence search methods, pair-wise alignment and motif discovery."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.biomedcentral.com/content/pdf/1471-2105-13-124.pdf",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ivan Erill",
+          "email": "erill@umbc.edu",
+          "maintainer": false,
+          "url": "http://erilllab.umbc.edu/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence alignment",
+          "uri": "http://edamontology.org/operation_0292"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence motif discovery",
+          "uri": "http://edamontology.org/operation_0238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a7f5d3b8acd1a2f9b826"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/bioword/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://erilllab.umbc.edu/bioword-2/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:00:40.073016+00:00",
+      "content": "<http://erilllab.umbc.edu/wp-content/uploads/sites/41/2016/05/BioWordLogosmall.jpg>\nBioWord is a powerful biological sequence editor operating in the most convenient of places: inside your usual word-processor (Microsoft Word 2007, 2010 and 2013). Easy to install and embedded into a Microsoft Office Ribbon, BioWord allows instant access to most sequence manipulation and editing needs, such as reverse-complementing, translating or FASTA formatting, and features a full suite of sequence search methods, pair-wise alignment and motif discovery. Check out the\n[BioWord paper](http://www.biomedcentral.com/content/pdf/1471-2105-13-124.pdf)\nfor further details.\n<http://erilllab.umbc.edu/wp-content/uploads/sites/41/2016/05/BioWord_ribbon.jpg>\nThe BioWord ribbon, with its full suite of sequence manipulation functions.\n# Consensus logos\nBioWord also allows generation of\n[consensus logos](http://en.wikipedia.org/wiki/Consensus_logo)\nto represent multiple sequence alignments (MSA). A cross between\n[sequence logos](http://en.wikipedia.org/wiki/Sequence_logo)\nand\n[consensus sequences](http://en.wikipedia.org/wiki/Consensus_sequence)\n, consensus logos provide a textual representation of a MSA (or more frequently a\n[sequence motif](http://en.wikipedia.org/wiki/Sequence_motif)\n) that explicitly depicts conservation using the heights of consensus characters. This allows embedding in text a richer representation of the motif than the basic consensus sequence.\n<http://erilllab.umbc.edu/wp-content/uploads/sites/41/2016/05/LexA_gram_positive_bacteria_consensus_logo.png>\nA consensus logo for the LexA-binding motif of several Gram-positive bacteria.\n# Installation\nTo install BioWord:\n* Download and save the BioWord.dotm file on your desktop\n* Right-click on the saved BioWord.dotm file, choose_Open_\n* When the BioBar.dotm file opens, click the_Install BioWord_button\n* Close Microsoft Word\n* Delete the BioWord.dotm file from your desktop\nThe BioWord ribbon should now be accessible whenever you open a Microsoft Word document. Refer to the manual for further installation instructions.\n# Download\nBioWord downloads:\n* On-site downloads\n* Off-site downloads\n# Source code\nThe source code for BioWord is embeded within the BioWord.dotm template and it is not password protected. You can reach it by clicking Alt+F11 within Microsoft Word to access the embeded Visual Basic for Applications development window.\nThe most up-to-date version of the code can be found at:\n[http://sourceforge.net/projects/bioword/](http://sourceforge.net/projects/bioword/)\n# Citation\nIf using BioWord for your research, please cite:\nAnzaldi, L. J. Muñoz-Fernández, D. & Erill, I. “BioWord: A sequence manipulation suite for Microsoft Word”, (2012)\n**BMC Bioinformatics**\n, 13:124. (\n[http://www.biomedcentral.com/1471-2105/13/124](http://www.biomedcentral.com/1471-2105/13/124)\n)"
+    },
+    {
+      "url": "http://www.biomedcentral.com/content/pdf/1471-2105-13-124.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:00:45.036933+00:00",
+      "content": ""
+    }
+  ]
+}

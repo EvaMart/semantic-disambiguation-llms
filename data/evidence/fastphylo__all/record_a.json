@@ -1,0 +1,128 @@
+{
+  "case_id": "fastphylo__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/fastphylo/None/None",
+    "created_at": "2025-04-02T15:44:54.771342",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:40:10.699654",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/fastphylo//",
+        "source_url": "https://sourceforge.net/projects/fastphylo"
+      }
+    ],
+    "data": {
+      "name": "fastphylo",
+      "type": null,
+      "version": [],
+      "label": [
+        "fastphylo"
+      ],
+      "links": [],
+      "webpage": [
+        "http://fastphylo.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/fastphylo"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/fastphylo",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Phylogenetic software that implements the algorithms \"Fast Computation of Distance Estimators\" and \"Fast Neighbor Joining\"."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/fastphylo/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://fastphylo.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:20:57.466587+00:00",
+      "content": "##### 3.3.2.1. Command line options\nType\n**fastprot --help**\nto see the command line options\n[user@saturn ~]$ fastprot --help\nfastprot 1.0.1\n\nUsage: fastprot [OPTIONS]... [FILE]...\n\nComputes distance matrices out of multialignments of protein sequences\n\n  -h, --help                    Print help and exit\n      --detailed-help           Print help, including all details and hidden\n                                  options, and exit\n  -V, --version                 Print version and exit\nIf FILE is not specified the input is read from stdin \n  -o, --outfile=filename        output filename. If not specified, output is\n                                  written to stdout\n  -I, --input-format=ENUM       input format. xml means the Fastphylo sequence\n                                  XML format  (possible values=\"fasta\",\n                                  \"phylip\", \"xml\" default=`fasta')\n  -e, --memory-efficient         memory efficient. Use less memory space and\n                                  fast implementation. Only used with fasta and\n                                  phylip format  (default=off)\n  -O, --output-format=ENUM      output format. xml means the Fastphylo distance\n                                  matrix XML format  (possible\n                                  values=\"phylip\", \"xml\", \"binary\"\n                                  default=`xml')\n  -b, --bootstraps=INT          Bootstrap num times and create matrix for each\n                                  (default=`0')\n  -k, --no-incl-orig            If the distance matrix from the original\n                                  sequences should NOT be included - for\n                                  bootstrapping  (default=off)\n  -R, --seed=INT                Random seed. If not specified the current\n                                  timestamp will be used\n  -D, --distance-function=ENUM  Distance function  (possible values=\"ID\",\n                                  \"JC\", \"JCK\", \"JCSS\", \"WAG\", \"JTT\",\n                                  \"DAY\", \"ARVE\", \"MVR\", \"LG\"\n                                  default=`WAG')\n  -F, --model-file=filename     Read matrix and equilibrium distribution from\n                                  file, when used --distance-function is\n                                  disregarded\n  -i, --remove-indels           Remove gap columns. A gap is denoted by '-'.\n                                  (default=off)\n  -m, --maximum-likelihood      Compute a Maximum Likelihood estimate instead.\n                                  Can not be used with --distance-function=ID,\n                                  JC, JCK or JCSS or --sd  (default=off)\n  -S, --sd                      Not yet implemented! Output a matrix with\n                                  standard deviations after the distance\n                                  matrix. Can not be used with\n                                  --distance-function=ID, JC, JCK or JCSS or\n                                  --maximum-likelihood  (default=off)\n  -p, --pfam                    use a normal distribution as distance prior,\n                                  estimated from Pfam 7.2  (default=off)\n  -s, --speed=INT               'Speed'. High speed results in low precision,\n                                  only affects ED calculations. Default is 5.\n                                  Valid range is [1,10].  (possible\n                                  values=\"1\", \"2\", \"3\", \"4\", \"5\",\n                                  \"6\", \"7\", \"8\" default=`4')\n  -P, --print-relaxng-input     print the Relax NG schema for the XML input\n                                  format ( Fastphylo protein sequence XML\n                                  format ) and then exit  (default=off)\n  -w, --print-relaxng-output    print the Relax NG schema for the XML output\n                                  format ( Fastphylo distance matrix XML format\n                                  ) and then exit.  (default=off)\n\nExample usage of this program can be found at its home page\nhttp://fastphylo.sourceforge.net/"
+    },
+    {
+      "url": "https://sourceforge.net/projects/fastphylo",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T20:20:59.556519+00:00",
+      "project_metadata": {
+        "description": "Phylogenetic software that implements the algorithms \"Fast Computation of Distance Estimators\" and \"Fast Neighbor Joining\".",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Ffastphylo%2F",
+              "/p/fastphylo/activity/",
+              "/p/fastphylo/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nMIT License",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow fastphylo\nfastphylo Web Site",
+            "hrefs": [
+              "http://fastphylo.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof fastphylo!",
+            "hrefs": [
+              "/projects/fastphylo/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nScience/Research\nUser Interface\nCommand-line\nProgramming Language\nC++\nRelated Categories\nC++ Bio-Informatics Software\nRegistered\n2008-03-04",
+            "hrefs": [
+              "/directory/bio-informatics/c++/",
+              "/directory/c-plus-plus/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

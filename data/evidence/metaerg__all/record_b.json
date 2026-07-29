@@ -1,0 +1,254 @@
+{
+  "case_id": "metaerg__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/metaerg/cmd/None",
+    "created_at": "2025-04-02T12:05:23.550501",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:21:37.031963",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/metaerg/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "metaerg",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MetaErg"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/xiaoli-dong/metaerg"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An Integrated Pipeline for Annotation and Visualization of Metagenomic Contigs.\n\nMetaErg is a stand-alone and fully automated metagenomic and metaproteomic data annotation pipeline. It bundles essential annotation tasks such as feature prediction, functional annotation with Hidden Markov Model (HMM) searches as well as blast and diamond searches. It estimates and visualizes quantitative taxonomic and pathway compositions of multiple metagenomic and proteomics samples using sequencing coverage and proteomics spectral counts, respectively. For visualization, MetaErg provides a HTML interface, bringing all annotation results together in sortable and searchable tables, collapsible trees, and other graphic representations, enabling intuitive navigation of complex data.\n\nAnalysis statistics: master.stats.txt.\n\nAnalysis annotation in gff format: master.gff.txt.\n\nMetaErg begins biological feature and element prediction by identifying CRISPR elements and non-coding RNA genes (tRNA, rRNA genes)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Xiaoli Dong",
+          "email": "xdong@ucalgary.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Sequence sites",
+          "uri": "http://edamontology.org/topic_0160"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network prediction",
+          "uri": "http://edamontology.org/operation_3439"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network visualisation",
+          "uri": "http://edamontology.org/operation_3083"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Taxonomic classification",
+          "uri": "http://edamontology.org/operation_3460"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome annotation",
+          "uri": "http://edamontology.org/operation_0362"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82d0d10e2f3aa0b3b9aeb"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/metaerg/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/xiaoli-dong/metaerg",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:39:14.948673+00:00",
+      "repo_metadata": {
+        "id": 198677275,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxOTg2NzcyNzU=",
+        "name": "metaerg",
+        "full_name": "xiaoli-dong/metaerg",
+        "private": false,
+        "owner": {
+          "login": "xiaoli-dong",
+          "id": 52679027,
+          "node_id": "MDQ6VXNlcjUyNjc5MDI3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/52679027?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/xiaoli-dong",
+          "html_url": "https://github.com/xiaoli-dong",
+          "followers_url": "https://api.github.com/users/xiaoli-dong/followers",
+          "following_url": "https://api.github.com/users/xiaoli-dong/following{/other_user}",
+          "gists_url": "https://api.github.com/users/xiaoli-dong/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/xiaoli-dong/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/xiaoli-dong/subscriptions",
+          "organizations_url": "https://api.github.com/users/xiaoli-dong/orgs",
+          "repos_url": "https://api.github.com/users/xiaoli-dong/repos",
+          "events_url": "https://api.github.com/users/xiaoli-dong/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/xiaoli-dong/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/xiaoli-dong/metaerg",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/xiaoli-dong/metaerg",
+        "forks_url": "https://api.github.com/repos/xiaoli-dong/metaerg/forks",
+        "keys_url": "https://api.github.com/repos/xiaoli-dong/metaerg/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/xiaoli-dong/metaerg/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/xiaoli-dong/metaerg/teams",
+        "hooks_url": "https://api.github.com/repos/xiaoli-dong/metaerg/hooks",
+        "issue_events_url": "https://api.github.com/repos/xiaoli-dong/metaerg/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/xiaoli-dong/metaerg/events",
+        "assignees_url": "https://api.github.com/repos/xiaoli-dong/metaerg/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/xiaoli-dong/metaerg/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/xiaoli-dong/metaerg/tags",
+        "blobs_url": "https://api.github.com/repos/xiaoli-dong/metaerg/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/xiaoli-dong/metaerg/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/xiaoli-dong/metaerg/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/xiaoli-dong/metaerg/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/xiaoli-dong/metaerg/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/xiaoli-dong/metaerg/languages",
+        "stargazers_url": "https://api.github.com/repos/xiaoli-dong/metaerg/stargazers",
+        "contributors_url": "https://api.github.com/repos/xiaoli-dong/metaerg/contributors",
+        "subscribers_url": "https://api.github.com/repos/xiaoli-dong/metaerg/subscribers",
+        "subscription_url": "https://api.github.com/repos/xiaoli-dong/metaerg/subscription",
+        "commits_url": "https://api.github.com/repos/xiaoli-dong/metaerg/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/xiaoli-dong/metaerg/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/xiaoli-dong/metaerg/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/xiaoli-dong/metaerg/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/xiaoli-dong/metaerg/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/xiaoli-dong/metaerg/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/xiaoli-dong/metaerg/merges",
+        "archive_url": "https://api.github.com/repos/xiaoli-dong/metaerg/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/xiaoli-dong/metaerg/downloads",
+        "issues_url": "https://api.github.com/repos/xiaoli-dong/metaerg/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/xiaoli-dong/metaerg/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/xiaoli-dong/metaerg/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/xiaoli-dong/metaerg/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/xiaoli-dong/metaerg/labels{/name}",
+        "releases_url": "https://api.github.com/repos/xiaoli-dong/metaerg/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/xiaoli-dong/metaerg/deployments",
+        "created_at": "2019-07-24T17:03:27Z",
+        "updated_at": "2026-01-31T01:23:59Z",
+        "pushed_at": "2021-02-14T17:08:58Z",
+        "git_url": "git://github.com/xiaoli-dong/metaerg.git",
+        "ssh_url": "git@github.com:xiaoli-dong/metaerg.git",
+        "clone_url": "https://github.com/xiaoli-dong/metaerg.git",
+        "svn_url": "https://github.com/xiaoli-dong/metaerg",
+        "homepage": null,
+        "size": 39508,
+        "stargazers_count": 42,
+        "watchers_count": 42,
+        "language": "Perl",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 17,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 42,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 17,
+        "open_issues": 42,
+        "watchers": 42,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 17,
+        "subscribers_count": 4
+      },
+      "readme_content": "\n# MetaErg\nMetaErg is a stand-alone and fully automated metagenomic and metaproteomic data annotation pipeline. It bundles essential annotation tasks such as feature prediction, functional annotation wit\nh Hidden Markov Model (HMM) searches as well as blast and diamond searches. It estimates and visualizes quantitative taxonomic and pathway compositions of multiple metagenomic and proteomics s\namples using sequencing coverage and proteomics spectral counts, respectively. For visualization, MetaErg provides a HTML interface, bringing all annotation results together in sortable and se\narchable tables, collapsible trees, and other graphic representations, enabling intuitive navigation of complex data.\n\nA MetaErg analysis output demo page can be found at: https://xiaoli-dong.github.io/metaerg/\n\nA MetaErg Docker application can be found here: https://hub.docker.com/r/xiaolidong/docker-metaerg\n\nPlease cite the following: [Dong X and Strous M (2019) An Integrated Pipeline for Annotation and Visualization of Metagenomic Contigs. Front. Genet. 10:999. doi: 10.3389/fgene.2019.00999](http\ns://www.frontiersin.org/articles/10.3389/fgene.2019.00999/full)\n\n# Required perl modules\nIf you do not use Docker, you will need to install perl modules. MetaErg requires Perl 5.6.0 or higher and runs on Linux platforms. Besides the perl core modules, it also requires the followin\ng perl modules to be installed:\n```\n* Archive::Extract;\n* Bio::Perl;\n* Bio::DB::EUtilities\n* DBD::SQLite\n* DBI;\n* File::Copy::Recursive\n* HTML::Entities\n* LWP::Protocol::https\n* SWISS::Entry;\n* SWISS::KW;\n```\n# Third-party software\nIf you do not use Docker, you will need to install the following 3rd party dependencies and make sure they are on your system path:\n\n* [ARAGORN](http://mbio-serv2.mbioekol.lu.se/ARAGORN):  a program to detect tRNA genes and tmRNA genes in nucleotide sequences\n* [BLAST+ executables](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download): The Basic Local Alignment Search Tool (BLAST) finds regions of  local similarity between\n sequences.\n* [DIAMOND](https://github.com/bbuchfink/diamond): a new high-throughput program for aligning DNA reads or protein sequences against a protein reference database\n* [Hmmer](http://hmmer.org): HMMER is used for searching sequence databases for sequence homologs, and for making sequence alignments.\n* [MinCED](https://github.com/ctSkennerton/minced): a program to find Clustered Regularly Interspaced Short Palindromic Repeats (CRISPRs) in full genomes or environmental datasets such as asse\nmbled contigs from metagenomes.\n* [MinPath](http://omics.informatics.indiana.edu/MinPath): a parsimony approach for biological pathway reconstructions using protein family predictions, achieving a more conservative, yet more\n faithful, estimation of the biological pathways for a query dataset.\n* [Prodigal](https://github.com/hyattpd/Prodigal): Fast, reliable protein-coding gene prediction for prokaryotic genomes.\n* [SignalP](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp): The program predicts the presence of signal peptides and the location of their cleavage sites in proteins from Archaea, Gram-\npositive Bacteria, Gram-negative Bacteria and Eukarya.\n* [TMHMM](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm): a method for predicting transmembrane helices based on a hidden Markov model\n\n# MetaErg reference DB\nMetaErg requires external databases that need to be downloaded and unarchived\n```\n# Retrieve the prebuilt database (The current database were generated on Jan. 8, 2021)\nwget http://ebg.ucalgary.ca/metaerg/db.tar.gz -P $HOME\ntar -xvzf $HOME/db.tar.gz\n```\nor built using the supplied script (see running with docker and installation sections).\n\nMetaErg databases were built based on the following publicly available databases:\n\n* [casgene.hmm](https://www.nature.com/articles/nature21059)\n* [FOAM](https://cbb.pnnl.gov/portal/software/FOAM.html)\n* [metabolic-hmms](https://github.com/banfieldlab/metabolic-hmms)\n* [Pfam](http://pfam.xfam.org)\n* [SwissProt](https://www.uniprot.org/)\n* [SILVA](https://www.arb-silva.de/download/archive/)\n* [TIGRFAMS](http://tigrfams.jcvi.org/cgi-bin/index.cgi)\n* [GTDBTK](https://github.com/Ecogenomics/GTDBTk)\n* [RefSeq](https://www.ncbi.nlm.nih.gov/refseq/)\n\n# Running with docker\nThe MetaErg docker image is hosted on the docker hub: https://hub.docker.com/r/xiaolidong/docker-metaerg. Due to licencing permissions, this image does not contain [SignalP](http://www.cbs.dtu\n.dk/cgi-bin/nph-sw_request?signalp) and [TMHMM](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm). When running with docker image, \"--sp --tm\" options cannot be enabled.\n```\n# Get the Docker image\ndocker pull xiaolidong/docker-metaerg\n\n# Databases and Docker\nWith Docker, you can either use the downloaded prebuilt database or build a database with the command below. Building the database process will take a while to run:\ndocker run --shm-size 2g --rm -u $(id -u):$(id -g) -it -v my_local_dir:/data/ xiaolidong/docker-metaerg setup_db.pl -o /data -v 132\n\n#Running MetaErg with default options\ndocker run --shm-size 2g --rm -u $(id -u):$(id -g) -it -v my_local_dir:/data/ xiaolidong/docker-metaerg metaerg.pl --dbdir /data/db --outdir /data/my_metaerg_output /data/contig.fasta\n```\n\n# Installation\n```\n# Install metaerg to your home directory\ngit clone https://github.com/xiaoli-dong/metaerg.git $HOME/metaerg\n\n# Using the downloaded prebuilt database\n# or build database using MetaErg supplied script and the building process will take a while to run\n$HOME/metaerg/bin/setup_db.pl -o $HOME -v 132\n```\n\n# Quick start:\nThe functionality provided by MetaErg can be accessed through the help menu:\n```\n>perl $HOME/metaerg/bin/metaerg.pl --help\n```\nRunning MetaErg with the default parameters will output the final and intermediate results into a directory named metaerg.pl_ddmmyyyy. Without --dbdir option, MetaErg will look for the databas\ne directory \"db\" inside the metaerg directory\n```\n>perl $HOME/metaerg/bin/metaerg.pl --dbdir $home/db contig.fasta\n```\nRunning MetaErg with user defined output directory and file names:\n```\n>perl $HOME/metaerg/bin/metaerg.pl --dbdir $home/db --outdir mydir --prefix mycontigs contig.fasta\n```\nWith a user provided \"depth file\", MetaErg can quantify the taxonomic, functional, and pathway compositions of multiple metagenomic samples. An example \"depth file\" is included in the \"example\n\" directory. The depth file was generated with the script \"jgi_summarize_bam_contig_depths\" from [MetaBat](https://bitbucket.org/berkeleylab/metabat) using BAM files. BAM files are created by\naligning the reads of each metagenomic sample to the assembled contigs, using a program such as BBMap or bwa.\n```\n>perl $HOME/metaerg/bin/metaerg.pl --dbdir $home/db --depth demo.depth.txt demo.fasta\n```\n<!--\nWith a user provided protein expression level profile, MetaErg can also quantify functional, pathway profiles based on actively expressed proteins. An example protein expression profile is als\no included in the \"example\" folder.\n```\n>perl $HOME/metaerg/bin/metaerg.pl --dbdir $home/db --plevel demo.proteomics.txt demo.fna\n```\n-->\n# Utility scripts\nMetaErg includes some utility perl scripts and they can be used to filter contigs by length, add bin identifiers to predicted coding sequences:\n```\n#Filter out contig sequences shorter than 500bp\n>perl $HOME/metaerg/bin/filterContigByLength.pl contig.fasta 500\n```\nLet's assume you have annotated all the contigs of your metagenome. MetaErg can extract the subset of annotation results and produce html summary pages for an individual bin as follows:\n```\n#Extract annotation results for individual bins\n#Step1, extracting the gff-format annotations for the contigs included in \"mybin.nt.fasta\" from the total metaerg dataset annotation:\n>perl $HOME/metaerg/bin/fastaContig2Gff.pl -c mybin.nt.fasta -g mydir/data/all.gff  > mybin.gff\n\n#Step 2, generating the html reports for the extracted contig subset\n>perl $HOME/metaerg/bin/output_reports.pl  -g mybin.gff -f subset.fasta -o mybindir\n```\nLet's assume mybindir contains many nucleotide fasta files, one for each bin: Bin.1.fa\", \"Bin.2.fa\", \"Bin.3.fa\"... files. The following commands will:\n\n```\n#Add bin id to the fasta format of the protein coding sequence and protein coding sequence id will be in the format of \"binid_geneid\"\n>perl $HOME/metaerg/bin/add_binid2cds.pl -d binning -c mydir/data/cds.faa -g mydir/data/all.gff\n\n#Add bin ids to master.tsv file, as the first column\n>perl $HOME/metaerg/bin/add_binid2master_dot_tsv.pl -d binning -t mydir/data/master.tsv\n```\n# MetaErg output directory layout\nMetaErg writes the output files into a user defined or MetaErg autogenerated output directory. An example of the MetaErg output directory layout is as following:\n\n| Output        | Description|\n|:--- |:--- |\n| \\*.fna | Reformated and filtered fasta format input contig sequences |\n| data | A directory containing all the MetaErg generated annotation summary files in different formats. Although the files have different suffixes, they are all text files and can be opened i\nn any text editor |\n| html | A directory containing all the HTML pages for various type of  HTML reports and visualizations |\n| images | A directory containing all the image files for the html reports such as logo, banner|\n| index.html | An interactive HTML summary report page, which links all the MetaErg annotations and visualizations together |\n| js | A directory containing all the required Javascript libraries for the interactive html reports |\n| style.css | A HTML style sheet, which controls the look of the html reports |\n| tmp | A dirctory containing all the MetaErg intermediate outputs. It is useful when MetaErg fails in the middle of the run. With this directory in place, when you restart metaerg using the e\nxact same parameters, MetaErg will start from the place it failed.  After a MetaErg job finishes successfully, this directory can be deleted before you transfer the results to your local compu\nters|\n\n# MetaErg data directory file descriptions\n\n| File|Description|\n|:---|:---|\n|all.gff| Total MetaErg annotation in  GFF3 format, It contains all the gene prediction, annotation information of the analysis|\n|master.gff.txt| Total MetaErg annotation in  GFF3 format, It's a simplified version of the all.gff file and can be viewed directly in Artemis or IGV|\n|master.tsv.txt| A tab-separated file including all the selected annotation fields |\n|master.tbl.txt| A total MetaErg annotation file in feature table format |\n|master.stats.txt | A statistic summary file relating to the annotated features found |\n|16SrRNA.ffn|FASTA format nucleotide sequence file of the 16S rRNA genes|\n|18SrRNA.ffn|FASTA format nucleotide sequence file of the 18S rRNA genes|\n|23SrRNA.ffn|FASTA format nucleotide sequence file of the 23S rRNA genes|\n|28SrRNA.ffn|FASTA format nucleotide sequence file of the 28S rRNA genes|\n|5SrRNA.ffn|FASTA format nucleotide sequence file of the 5S rRNA genes|\n|tRNA.ffn|FASTA format nucleotide sequence file of the tRNA genes|\n|cds.faa|FASTA format amino acid sequence file of the protein coding genes|\n|cds.ffn|FASTA format nucleotide sequence file of the protein coding genes|\n|crispr.ffn|FASTA format nucleotide sequence file of the CRISPRs|\n|crispr.tab.txt|Tab separated CRISPR summary file|\n|rRNA.tab.txt|Tab separated rRNA gene summary file|\n|tRNA.tab.txt|Tab separated tRNA gene summary file|\n|cds.gene2casgene.tab.txt|Protein coding gene annotation summary with casgene.hmm database searching|\n|cds.gene2ec.tab.txt|Protein coding gene annotation summary with enzyme assignments|\n|cds.gene2genomedb.tab.txt|Protein coding gene annotation summary with GenomeDB database searching|\n|cds.gene2go.tab.txt|Protein coding gene annotation summary with GO term assignments|\n|cds.gene2ko.tab.txt|Protein coding gene annotation summary with KEGG orthology assignments|\n|cds.gene2metabolic.tab.txt|Protein coding gene annotation summary with metabolic-hmms database searching|\n|cds.gene2pfam.tab.txt|Protein coding gene annotation summary with pfam database searching|\n|cds.gene2sprot.tab.txt|Protein coding gene annotation summary with swiss-prot database searching|\n|cds.gene2tigrfam.tab.txt|Protein coding gene annotation summary with tigrfams database searching|\n|cds.gene2kegg.tab.txt|Protein coding gene annotation summary with KEGG pathway assignments|\n|cds.gene2metacyc.tab.txt|Protein coding gene annotation summary with MetaCyc pathway assignments|\n|cds.gene2ec.mapping.txt|Protein coding gene to ec number mapping file, which was used for MetaCyc pathway prediction|\n|cds.gene2ko.mapping.txt|Protein coding gene to ec number mapping file, which was used for KEGG pathway prediction|\n|ec.cds.profile.tab.txt|Protein coding gene funciton profile based on enzyme assignments|\n|go.cds.profile.tab.txt|Protein coding gene funciton profile based on GO term assignments|\n|ko.cds.profile.tab.txt|Protein coding gene funciton profile based on KO assignments|\n|metabolic.cds.profile.tab.txt|Protein coding gene funciton profile based on the metabolic marker gene annotations|\n|pfam.cds.profile.tab.txt|Protein coding gene funciton profile based on pfam annotations|\n|taxon.cds.profile.tab.txt|Taxonomic profile based on protein coding gene taxonomic classification|\n|taxon.lsu.profile.tab.txt|Taxonomic profile based on LSU rNRA gene taxonomic classification|\n|taxon.ssu.profile.tab.txt|Taxonomic profile based on SSU rNRA gene taxonomic classification|\n|tigrfam.cds.profile.tab.txt|Protein coding gene funciton profile based on tigrfam annotations|\n|kegg.cds.profile.tab.txt|KEGG pathway profile predicated using MinPath program|\n|metacyc.cds.profile.tab.txt|MetaCyc pathway profile predicated using MinPath program|\n|cds.gene2ec.minpath|MinPath program output for predicting MetaCyc pathways, please refer to [how to read MinPath report](http://omics.informatics.indiana.edu/MinPath/readme.txt)|\n|cds.gene2ec.minpath.details|MinPath program output for predicting MetaCyc pathways, please refer to [how to read MinPath report](http://omics.informatics.indiana.edu/MinPath/readme.txt)|\n|cds.gene2ko.minpath|MinPath program output for predicting KEGG pathways, please refer to [how to read MinPath report](http://omics.informatics.indiana.edu/MinPath/readme.txt)|\n|cds.gene2ko.minpath.details|MinPath program output for predicting KEGG pathways, please refer to [how to read MinPath report](http://omics.informatics.indiana.edu/MinPath/readme.txt)|\n|\\*.json | Feature summary files in json formats, which are used to populate trees, tables, and sunburst visualizations in html reports|\n"
+    }
+  ]
+}

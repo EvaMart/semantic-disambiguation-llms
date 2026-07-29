@@ -1,0 +1,147 @@
+{
+  "case_id": "pairtools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pairtools/undefined/None",
+    "created_at": "2026-02-23T16:10:49.196181",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:05:37.081820",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pairtools/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pairtools",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "pairtools"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pairtools.readthedocs.io/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Pairtools is a suite of command-line tools for contact extraction and processing of sequencing data, particularly suited for Hi-C and related chromosome conformation capture protocols. It provides a flexible and high-performance pipeline for analyzing 3C+ data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ilya M. Flyamer",
+          "email": "ilia.fliamer@fmi.ch",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Aleksandra A. Galitsyna",
+          "email": "galitsyn@mit.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Anton Goloborodko",
+          "email": "anton.goloborodko@imba.oeaw.ac.at",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": null,
+          "uri": "http://edamontology.org/topic_4052"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence alignment",
+          "uri": "http://edamontology.org/operation_0292"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing quality control",
+          "uri": "http://edamontology.org/operation_3218"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Haplotype mapping",
+          "uri": "http://edamontology.org/operation_0487"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6df94393fdfaf890c315"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pairtools/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pairtools.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:05:20.037862+00:00",
+      "content": "dedup\nFind and remove PCR/optical duplicates.\nfilterbycov\nRemove pairs from regions of high coverage.\nflip\nFlip pairs to get an upper-triangular matrix.\nmarkasdup\nTag pairs as duplicates.\nmerge\nMerge sorted .pairs/.pairsam files.\nparse\nFind ligation junctions in .sam, make .pairs.\nphase\nPhase pairs mapped to a diploid genome.\nrestrict\nAssign restriction fragments to pairs.\nselect\nSelect pairs according to some condition.\nsort\nSort a .pairs/.pairsam file.\nsplit\nSplit a .pairsam file into .pairs and .sam.\nstats\nCalculate pairs statistics."
+    }
+  ]
+}

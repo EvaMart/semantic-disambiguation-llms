@@ -1,0 +1,147 @@
+{
+  "case_id": "ccpn__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/ccpn/app/1",
+    "created_at": "2025-04-02T11:52:56.009527",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T16:51:43.698249",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ccpn/app/1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ccpn",
+      "type": "app",
+      "version": [
+        "1"
+      ],
+      "label": [
+        "CcpNmr Analysis"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.ccpn.ac.uk/v3-software"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "http://www.ccpn.ac.uk/v2-software",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A graphical NMR assignment and data analysis program."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Instruct"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://www.ccpn.ac.uk/v3-software/tutorials",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "Instruct",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "ccisb@stfc.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structural biology",
+          "uri": "http://edamontology.org/topic_1317"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "NMR",
+          "uri": "http://edamontology.org/topic_0593"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure visualisation",
+          "uri": "http://edamontology.org/operation_0570"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7ab50d3b8acd1a2f9bde1"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ccpn/app/1"
+  },
+  "evidence": [
+    {
+      "url": "http://www.ccpn.ac.uk/v3-software",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:07:21.274310+00:00",
+      "content": "## ChemBuild\nChembuild is a graphical tool to construct chemical compound definitions for NMR. While there are many chemical structure drawing packages available ChemBuild was especially created to handle concepts such as protonation variants and magnetic equivalence which are required for NMR resonance assignment. Several different chemical file formats are supported, including PDB, .mol and .mol2, Smiles, as well as being able to read and write CCPN chemical component XML files, which store NMR-aware information.\n[Read about the features](https://ccpn.ac.uk/software/chembuild/)"
+    },
+    {
+      "url": "http://www.ccpn.ac.uk/v2-software",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:07:23.839390+00:00",
+      "content": "The CcpNmr Version-2 software suite is a series of programs for macromolecular NMR spectroscopy integrated with the CCP data model. Between programs written by the\n[CCPN team](https://ccpn.ac.uk/about/people/)\n, external contributions, and ‘outside’ programs integrated with the data model, it has been the intention to provide one suite of programs to carry out all tasks needed in macromolecular NMR spectroscopy. The nature of the data model guarantees that any other program or suite that interfaces with the data model can be used alongside or instead of the CcpNmr suite.\n**Please note that we will stop supporting Version 2 from January 2025. The software will still be available as is, but we will not be providing updated downloads for new operating systems or doing any bug fixes.**\n## CcpNmr Analysis\nCcpNmr Analysis is a graphics-based interactive NMR assignment and project management program. It was partly inspired by NMR assignment applications like ANSIG and Sparky. The program was written from the ground up and while it continues some of the strong traditions of other assignment programs it also provides novel ways to approach the analysis of NMR data. CcpNmr Analysis is not just an assignment program; it can be considered a platform for all the NMR data described by the Data Model. For example you can use it to measure relaxation rates, calculate distance constraints, co-ordinate structure generation, edit molecular information and use it as a starting point to develop new software and algorithms for NMR.\n## CcpNmr ChemBuild\nCcpNmr ChemBuild is a graphical tool to construct chemical compound definitions for NMR. While there are many chemical structure drawing packages available ChemBuild was especially created to handle concepts like protonation variants and magnetic equivalence which are required for NMR resonance assignment. Several different chemical file formats are supported, including PDB, Smiles, .mol and .mol2, but ChemBuild is special in its ability read and write CCPN chemical component XML files, which store NMR-aware information. We are continuing to develop ChemBuild as part of our\n[Version 3 software suite](https://ccpn.ac.uk/software/chembuild/)\n.\n## CcpNmr Format Converter\nThe FormatConverter is a menu-driven program to import sequences, peak lists, chemical shift lists, constraint lists etc. to the CCPN data model and re-export them to other formats. It can read in entire projects or fragments of them, and can connect atoms, assignments etc. from different files to a consistent whole (‘link resonances’). FormatConverter can also read in Bruker and Varian NMR spectra and set up processing for NMRPipe and Azara. The program is written in Python, and individual functionalities are accessible to direct function calls, bypassing the user interface. It was originally developed by\n[Wim Vranken](https://we.vub.ac.be/en/wim-vranken)\nwhile in the Molecular Structure Database group at the\n[European Bioinformatics Institute](https://www.ebi.ac.uk/)\n.\n## The CCPN Data Model\nThe CCP Data Model for macromolecular NMR is intended to cover all data needed for macromolecular NMR spectroscopy from the initial experimental data to the final validation. It serves for exchange of data between programs, for storage, data harvesting, and database deposition. The data model proper is an abstract description of the relevant data and their relationships – it is implemented in the modeling language\n[UML](http://www.uml.org/)\n. From this CCPN autogenerates interfaces (APIs) for various languages, format description and I/O routines, and documentation.\n## V2 Documentation\nDocumentation, tutorials and example data for CCPN Version-2 software\n## Protein NMR – A Practical Guide\nA website written by Vicky Higman, which contains experiment descriptions and tutorials covering assignment strategy for both solution and solid state spectra with V2.\n## Version 2 Experiment Types\nHere is a full list of all Experiment Types defined in V2."
+    },
+    {
+      "url": "https://www.ccpn.ac.uk/v3-software/tutorials",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:07:26.889186+00:00",
+      "content": "[Basics](#basics)\n|\n[Solution NMR](#solution-nmr)\n|\n[Solid-state NMR](#solid-state-nmr)\n|\n[Structure](#structure)\n|\n[NMR Exchange Format](#nef)\n|\n[Metabolomics](#metabolomics)\n|\n[Screening](#screening)\n|\n[Macro Writing](#macros)\n|\n[Old Version 3.0 Tutorials](https://ccpn.ac.uk/support/tutorials-3-0/)\n## Basics\n## Beginner Tutorial\nFind out how to load and display spectra, change contour levels, zoom, peak pick, work with strips and print spectra.\n## Introduction to NMR Tutorial\nLearn how to open and investigate some spectra and make peak assignments from an imported Chemical Shift List.\n## BMRB / NMR-STAR Import\nLearn how to download an NMR-STAR file from the BMRB, import it into Analysis and create a simulated peak list from the chemical shifts.\n## Solution NMR\n## Backbone Assignment Tutorial\nLearn how to do the semi-automated backbone assignment of a protein using our dedicated tools.\n## Side-chain Assignment Tutorial\nFind out how you can use a variety of features to help you assign the aliphatic side chains of a protein.\n## Chemical Shift Perturbation Analysis Tutorial\nLearn how to analyse titration data, plot chemical shift changes on a histogram, obtain binding curves and Kd values, and show your results on a structure in PyMOL.\n## Dynamics Tutorial\nThis tutorial introduces our new beta-version Relaxation module with which you can analyse T1, T2 and Heteronuclear NOE data and do reduced spectral density mapping.\n## Solid-state NMR\n## Sup35 Peptide Assignment Tutorial\nFind out how to use Analysis to assign a small uniformly labelled peptide using\n13\nC-detected spectra.\n## HETs Assignment Tutorial\nUse Analysis to assign uniformly labelled HETs218 using\n13\nC-detected spectra.\n## SH3 Assignment Tutorial\nLearn how to use AnalysisAssign to make manual assignments in solid-state NMR spectra, and assign a small protein using [1,3]-\n13\nC and [2]\n-13\nC labelled glycerol samples.\n## 1H Detection Assignment Tutorial\nLearn how to assign a protein using\n1\nH-detected spectra recorded with fast MAS.\n## Structure\n## Structure Tutorial\nLearn how to export structure calculation data to XPLOR and then import and analyse the results. You can follow this tutorial even if you don’t have XPLOR installed on your computer.\n## NMR Exchange Format (NEF)\n## How To Import/Export NEF files\nLearn how to use NEF to move data between CCPN projects.\n## How To Import Reference Mixtures from NEF\nFind out how to import Reference Mixture data stored in a NEF file, ready to start a analysing a new set of screening data.\n## How To Create a NEF file from Tabular Data\nInstructions for how to create a NEF file from old tabular data in order to import it into CcpNmr Analysis or other programs.\n## How To Manipulate Data with NEF Pipelines\nLearn how to export data to MARS or iPine for automatic assignment using the NEF Pipelines software written by Gary Thompson.\n## NEF Workshop\nWatch a recording of the demos from our online NEF Workshop in November 2022.\n## Import from NMRtist\nLearn how to import assignments from NMRtist using NEF files.\n## Profile by Reference Tutorial\nFind out how to build up a profile of compounds present in metabolomics samples from our CASMDB database of references.\n## Create Database Tutorial\nLearn how to add your own custom compound to your reference database.\n## Screening\n## Introductory Screen Tutorial\nLearn how to use AnalysisScreen, including data import from Excel, the use Pipelines and the Hit Analysis module.\n## Mixtures Tutorial\nFind out how to generate, analyse and edit compound mixtures for your screening library.\n## Macro Writing\n## Macro Writing Tutorial\nLearn how easily to write Python macros in CcpNmr Analysis Version 3, so you can create shortcuts and manipulate and analyse your data in bespoke ways.\n## GUI Macro Writing Tutorial\nFind out how to make your macros more user friendly by  adding a  Graphical User Interface (GUI) in the form of a pop-up dialog box."
+    }
+  ]
+}

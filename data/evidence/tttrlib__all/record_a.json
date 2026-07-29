@@ -1,0 +1,204 @@
+{
+  "case_id": "tttrlib__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/tttrlib/undefined/None",
+    "created_at": "2026-02-23T16:11:06.448379",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:15:44.795410",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/tttrlib/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "tttrlib",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "tttrlib"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pypi.org/project/tttrlib/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tttrlib is a modular software resource designed for integrating fluorescence spectroscopy, imaging, and molecular modeling data. It facilitates time-resolved data processing and development of analysis pipelines."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://docs.peulen.xyz/tttrlib",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Thomas-Otavio Peulen",
+          "email": "thomas.peulen@tu-dortmund.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Katrin G Heinze",
+          "email": "katrin.heinze@uni-wuerzburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "NMR",
+          "uri": "http://edamontology.org/topic_0593"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Data submission",
+          "uri": "http://edamontology.org/topic_0219"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Image analysis",
+          "uri": "http://edamontology.org/operation_3443"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data handling",
+          "uri": "http://edamontology.org/operation_2409"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6e0a4393fdfaf890c3c8"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/tttrlib/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pypi.org/project/tttrlib/",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-15T00:55:36.019815+00:00",
+      "project_metadata": {
+        "author_email": "Thomas-Otavio Peulen <thomas.otavio.peulen@gmail.com>",
+        "classifiers": [
+          "Intended Audience :: Science/Research",
+          "Operating System :: MacOS",
+          "Operating System :: Microsoft :: Windows",
+          "Operating System :: POSIX :: Linux",
+          "Programming Language :: C++",
+          "Programming Language :: Python :: 3",
+          "Topic :: Scientific/Engineering",
+          "Topic :: Scientific/Engineering :: Bio-Informatics",
+          "Topic :: Scientific/Engineering :: Chemistry",
+          "Topic :: Scientific/Engineering :: Image Processing",
+          "Topic :: Scientific/Engineering :: Physics",
+          "Topic :: Software Development",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "description": "# tttrlib\n\n[![Anaconda](https://anaconda.org/tpeulen/tttrlib/badges/version.svg)](https://anaconda.org/tpeulen/tttrlib)\n[![PyPI](https://badge.fury.io/py/tttrlib.svg)](https://pypi.org/project/tttrlib/)\n[![CI](https://github.com/Fluorescence-Tools/tttrlib/actions/workflows/ci.yml/badge.svg)](https://github.com/Fluorescence-Tools/tttrlib/actions/workflows/ci.yml)\n\n---\n\n## General description\ntttrlib is a file format agnostic high performance library to\nread, process, and write time-tagged-time resolved (TTTR) data acquired by\nPicoQuant (PQ) and Becker & Hickl measurement devices/cards or TTTR\nfiles in the open Photon-HDF format.\n\n**tttrlib** is a high-performance, file-format-agnostic library to read, process, and write **time-tagged time-resolved (TTTR)** data from\n**PicoQuant**, **Becker & Hickl**, and **Photon-HDF5** files.\n\nWritten in **C++** with **Python bindings**, it provides a fast, vendor-independent API for handling photon streams and enables integration into advanced data analysis pipelines for time-resolved fluorescence spectroscopy and imaging.\n\n![tttrlib FLIM][3]\n\n### Key Features\n\n* Fast TTTR file reading (IO-limited)\n* Multi-dimensional histogramming\n* Correlation analysis\n* Fluorescence decay generation and analysis\n* Photon distribution (FIDA/PCH)\n* Burst and time-window selection\n* FLIM and ISM image generation\n* Experimental ISM tools (Adaptive Pixel Reassignment, Focus-ISM background rejection)\n\n`tttrlib` typically outperforms pure Python implementations by\n~40× in decay histogramming and ~2–5× in burst selection.\n\n\n## Installation\n\n### pip (recommended)\n\n```bash\npip install tttrlib\n```\n\nPre-built wheels are available on [PyPI](https://pypi.org/project/tttrlib/) for\n**Linux** (x86_64), **macOS** (arm64, x86_64), and **Windows** (x86_64)\nacross Python 3.9–3.13.\n\n### Conda / Mamba\n\n**macOS / Linux** (via [bioconda](https://bioconda.github.io/recipes/tttrlib/README.html))\n\n```bash\nmamba install -c conda-forge -c bioconda tttrlib\n```\n\n**Windows** (via [tpeulen](https://anaconda.org/tpeulen/tttrlib))\n\n```bash\nmamba install -c tpeulen tttrlib\n```\n\nWe recommend [**Miniforge**](https://github.com/conda-forge/miniforge) with the\nfast **mamba** solver.\n\n### From Source\n\n```bash\ngit clone https://github.com/fluorescence-tools/tttrlib.git\ncd tttrlib\npip install -e .\n```\n\nPre-compiled packages are available for Windows, Linux (x86_64), and macOS (arm64, x86_64).\nLegacy 32-bit and Python 2.7 are not supported.\n\n---\n\n## Usage\n\nSee [**docs.peulen.xyz/tttrlib**](https://docs.peulen.xyz/tttrlib) for the full API and tutorials.\nBelow are minimal examples.\n\nDetailed build instructions for developers are available in [BUILDING.md](BUILDING.md).\n\n### Read TTTR data\n\n```python\nimport tttrlib\ndata = tttrlib.TTTR(\"photon_stream.ptu\")\n\nmacro = data.macro_times\nmicro = data.micro_times\nrouting = data.routing_channels\n```\n\n### Inspect header\n\n```python\nimport tttrlib\nfn = 'photon_stream.ptu'\ndata = tttrlib.TTTR(fn)\nprint(data.header.json)\nprint(data.header.to_csv())\n```\n\n### Cross-correlate photon streams\n\n```python\nimport tttrlib\nfn = 'photon_stream.ptu'\ndata = tttrlib.TTTR(fn)\ncorrelator = tttrlib.Correlator(\n    channels=([1], [2]),\n    tttr=data\n)\ntaus = correlator.x_axis,\ncorrelation_amplitude = correlator.correlation\n```\n\n### Create intensity images (CLSM)\n\n```python\nimport tttrlib\nfn = 'image.ptu'\ndata = tttrlib.TTTR(fn)\nclsm = tttrlib.CLSMImage(data)\nchannels = [0, 1]\nprompt_range = [0, 16000]\nclsm.fill(channels=channels, micro_time_ranges=[prompt_range])\nintensity_image = clsm.intensity\n\n# Alternatively\nclsm = tttrlib.CLSMImage(fn, fill=True)\nintensity_image = clsm.intensity\n\n```\n\n### Minimal burst search\n\n```python\nimport tttrlib\nimport numpy as np\n\nfn = 'photon_stream.ptu'\ntttr = tttrlib.TTTR(fn)\n\n# Bust selection\nL, m, T = 30, 10, 1e-3  # min photons, window photons, window time [s]\nranges = tttr.burst_search(L=L, m=m, T=T)  # flat [start, stop, start, stop, ...]\nbursts = list(zip(ranges[0::2], ranges[1::2]))\n```\n\nFor PIE/ALEX data, add micro-time gating before burst search; see the tutorial for donor/acceptor prompt examples.\nFor details, parameters, and plotting examples, see the Burst Analysis tutorial.\n\n## Supported File Formats\n\n* **PicoQuant:** PicoHarp/TimeHarp/HydraHarp (`ptu`, `ht3`, T2/T3)\n* **Becker & Hickl:** `spc132`, `spc630` (256 & 4096 mode)\n* **Photon-HDF5:** open standard format\n\n---\n\n## Contributing\n\nTo add support for a new format / microscope:\n\n1. Open a GitHub issue describing the format and instrument.\n2. Share a small demo file (<100 MB) with expected results.\n3. If relevant, document your workflow or analysis steps.\n\nWith this information, we can integrate and test the new format automatically.\n\n---\n\n## Design Goals\n\n* Low memory footprint for large datasets (e.g. FLIM)\n* Cross-platform C/C++ library with SWIG bindings (Python, C#, Java, etc.)\n* Modular and extendable design for fluorescence spectroscopy and imaging\n\n---\n\n## Citation\n\nIf you use this software, please cite:\n\n> **Thomas-Otavio Peulen**, Katherina Hemmen, Annemarie Greife, Benjamin M. Webb, Suren Felekyan, Andrej Sali, Claus A. M. Seidel, Hugo Sanabria, Katrin G. Heinze.\n> *“tttrlib: modular software for integrating fluorescence spectroscopy, imaging, and molecular modeling.”*\n> **Bioinformatics** 41 (2): btaf025 (2025).\n> [https://doi.org/10.1093/bioinformatics/btaf025](https://doi.org/10.1093/bioinformatics/btaf025)\n\n---\n\n## License\n\nCopyright 2007–2026 tttrlib developers\nLicensed under the **BSD-3-Clause** license.\n\n[3]: https://github.com/Fluorescence-Tools/tttrlib/blob/main/doc/logos/mashup.png?raw=true \"tttrlib FLIM\"\n\n",
+        "description_content_type": "text/markdown",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "keywords": "fluorescence, time-resolved, spectroscopy, imaging, microscopy",
+        "license": "BSD-3-Clause",
+        "name": "tttrlib",
+        "package_url": "https://pypi.org/project/tttrlib/",
+        "project_url": "https://pypi.org/project/tttrlib/",
+        "project_urls": {
+          "documentation": "https://docs.peulen.xyz/tttrlib",
+          "homepage": "https://github.com/fluorescence-tools/tttrlib",
+          "repository": "https://github.com/fluorescence-tools/tttrlib.git"
+        },
+        "provides_extra": [
+          "test",
+          "examples"
+        ],
+        "release_url": "https://pypi.org/project/tttrlib/0.26.2/",
+        "requires_dist": [
+          "numpy",
+          "pytest; extra == \"test\"",
+          "scipy; extra == \"test\"",
+          "pooch>=1.8.0; extra == \"test\"",
+          "matplotlib; extra == \"examples\"",
+          "scikit-image; extra == \"examples\"",
+          "click; extra == \"examples\"",
+          "click-didyoumean; extra == \"examples\"",
+          "tqdm; extra == \"examples\""
+        ],
+        "requires_python": ">=3.9",
+        "summary": "Read, write & process time-tagged time-resolved (TTTR) data.",
+        "version": "0.26.2",
+        "yanked": false,
+        "releases": [
+          "0.23.9",
+          "0.24.0",
+          "0.24.1",
+          "0.24.2",
+          "0.24.3",
+          "0.24.4",
+          "0.26.2"
+        ]
+      }
+    },
+    {
+      "url": "https://docs.peulen.xyz/tttrlib",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:55:38.718262+00:00",
+      "content": ""
+    }
+  ]
+}

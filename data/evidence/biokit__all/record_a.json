@@ -1,0 +1,192 @@
+{
+  "case_id": "biokit__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/biokit/lib/0.5.0",
+    "created_at": "2025-04-02T11:49:16.788838",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:46:33.897958",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/biokit/lib/0.5.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "biokit",
+      "type": "lib",
+      "version": [
+        "0.5.0"
+      ],
+      "label": [
+        "biokit"
+      ],
+      "links": [],
+      "webpage": [
+        "http://pypi.python.org/pypi/biokit"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/b/biokit/biokit-0.5.0.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/b/biokit/biokit-0.5.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Set of visualisation and analysis tools for biological data sets."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python",
+        "easydev >=0.9.34",
+        "pandas",
+        "bioservices >=1.4.16",
+        "colormap",
+        "scipy",
+        "xmltodict",
+        "numpydoc",
+        "bioservices",
+        "matplotlib-base",
+        "mesalib",
+        "biopython",
+        "pyyaml",
+        "colorlog"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/biokit/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/biokit/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "BSD",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/biokit/lib/0.5.0"
+  },
+  "evidence": [
+    {
+      "url": "http://pypi.python.org/pypi/biokit",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-14T20:45:08.843744+00:00",
+      "project_metadata": {
+        "author": "Thomas Cokelaer",
+        "author_email": "cokelaer@gmail.com",
+        "classifiers": [
+          "Development Status :: 1 - Planning",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Science/Research",
+          "License :: OSI Approved :: BSD License",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Topic :: Scientific/Engineering :: Bio-Informatics",
+          "Topic :: Scientific/Engineering :: Information Analysis",
+          "Topic :: Scientific/Engineering :: Mathematics",
+          "Topic :: Scientific/Engineering :: Physics",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "description": "BioKit\n==========\n\nGeneral Bioinformatics tools in Python\n\n\n.. image:: https://badge.fury.io/py/biokit.svg\n    :target: https://pypi.python.org/pypi/biokit\n\n.. image:: https://img.shields.io/pypi/pyversions/biokit.svg\n    :target: https://www.python.org\n\n.. image:: https://github.com/biokit/biokit/actions/workflows/main.yml/badge.svg\n    :target: https://github.com/biokit/biokit/actions/workflows/main.yml\n\n.. image:: https://coveralls.io/repos/biokit/biokit/badge.png?branch=master \n   :target: https://coveralls.io/r/biokit/biokit?branch=master \n\n.. image:: http://readthedocs.org/projects/biokit/badge/?version=master\n    :target: http://biokit.readthedocs.org/en/master/?badge=master\n    :alt: Documentation Status\n\n\n\n:note: BioKit is tested with Travis for the following Python version: 3.7, 3.8, 3.9\n\n:contributions: Please join https://github.com/biokit/biokit \n:issues: Please use https://github.com/biokit/biokit/issues\n\n\n.. image:: http://pythonhosted.org/biokit/_images/biokit.gif\n    :target: http://pythonhosted.org/biokit/_images/biokit.gif\n\nContents\n===============\n\nBioKit is a set of tools gathered from several other Python packages. The goal\nis to gather tools that should be useful to develop computational biology\nsoftware. Biokit contains a few plotting tools (viz module), some statistical\nanalysis (mixture model), some tools to access to Taxon and GO identifier, some basic tools to manipulate sequences and so on. It is linked to BioServices package to provide access to biological resources. Lots of biological software are developed in R. We have also added a module to ease the installation and usage of R tools within BioKit.\n\n**WARNING**: This package is maintained and used in production but its\ncontents are moving slowly to another project called sequana\n(sequana.readthedocs.io) (.e.g mixture model from biokit.stats and biokit.viz\nwill most probably be moved in the current of 2021-2022).\n\nInstallation\n==============\n\n::\n\n    pip install biokit\n\n\nor from bioconda::\n\n    conda install bioconda\n\n\n",
+        "description_content_type": "",
+        "docs_url": "https://pythonhosted.org/biokit/",
+        "download_url": "http://github.com/biokit/biokit",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "home_page": "http://github.com/biokit/biokit",
+        "keywords": "corrplot,heatmap",
+        "license": "BSD",
+        "maintainer": "Thomas Cokelaer",
+        "maintainer_email": "cokelaer@gmail.com",
+        "name": "biokit",
+        "package_url": "https://pypi.org/project/biokit/",
+        "platform": "Linux",
+        "project_url": "https://pypi.org/project/biokit/",
+        "project_urls": {
+          "Download": "http://github.com/biokit/biokit",
+          "Homepage": "http://github.com/biokit/biokit"
+        },
+        "release_url": "https://pypi.org/project/biokit/0.5.0/",
+        "requires_python": "",
+        "summary": "Set of tools related to Bioinformatics (e.g., visualisation)",
+        "version": "0.5.0",
+        "yanked": false,
+        "releases": [
+          "0.0.1",
+          "0.0.2",
+          "0.0.3",
+          "0.0.4",
+          "0.0.5",
+          "0.1.0",
+          "0.1.1",
+          "0.1.2",
+          "0.1.3",
+          "0.1.4",
+          "0.2.0",
+          "0.2.1",
+          "0.3.0",
+          "0.3.1",
+          "0.3.2",
+          "0.3.3",
+          "0.3.4",
+          "0.4.0",
+          "0.4.1",
+          "0.4.2",
+          "0.4.3",
+          "0.4.4",
+          "0.4.6",
+          "0.5.0"
+        ]
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/biokit/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:45:09.604365+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbiokit\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbiokit\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbiokit\n:\n<\ntag\n>\n(see\n[biokit/tags](https://quay.io/repository/biocontainers/biokit?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/biokit/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/biokit/README.html)"
+    }
+  ]
+}

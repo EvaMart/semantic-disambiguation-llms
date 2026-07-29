@@ -1,0 +1,66 @@
+{
+  "case_id": "mdust__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/mdust/cmd/1.0,toolshed/mdust/cmd/1.0",
+    "data": {
+      "name": "mdust",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "mdust"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast and symmetric DUST implementation to mask low-complexity DNA sequences."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nmdust new implementation of the DUST module that uses the same function to assign a complexity score to a sequence, but uses a different rule by which high-scoring sequences are masked.\n\n-----\n\n**Usage:** ::\n\n\tmdust [<fasta-file>] [-w <wsize>] [-v <cut-off>] [-m N|X|L] [-c] \n\t  if no <fasta-file> is given, a multi-fasta stream is expected at stdin\n\t  -v default <cut-off> value is 28 (lower values might mask more, \n\t  but possibly still useful sequence; > 64 will rarely mask poly-triplets)\n\t  -w set maximum word size to <wsize> (default 3)\n\t  -m if fasta output is not disabled by -c, set the masking letter type:\n\t     N ('N', default), X ('X'), L (make lowercase)\n\t  -c output masking coordinates only: \n\t     seq_name, seqlength, mask_start, mask_end  (tab delimited)\n\n-----\n\n**Reference:** ::\n\n  A fast and symmetric DUST implementation to mask low-complexity DNA sequences.\n  Morgulis A, Gertz EM, Schäffer AA, Agarwala R.\n  J Comput Biol. 2006 Jun;13(5):1028-40.\n  PMID:16796549\n\n\n\n\t"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

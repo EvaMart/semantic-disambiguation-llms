@@ -1,0 +1,66 @@
+{
+  "case_id": "proteomiqonpsmstatistics__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/proteomiqon_psmstatistics/cmd/0.0.8,toolshed/proteomiqon_psmstatistics/cmd/0.0.8",
+    "data": {
+      "name": "proteomiqon_psmstatistics",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.0.8"
+      ],
+      "label": [
+        "ProteomIQon PSMStatistics"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Utilizes semi supervised machine learning techniques to integrate search engine scores as well as the mentioned quality scores into one single consensus score."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \nWhat It Does\n------------\n**Disclaimer** Disclaimer this tool needs a `peptide database <https://csbiology.github.io/ProteomIQon/tools/PeptideDB.html>`_ and `peptide spectrum matches <https://csbiology.github.io/ProteomIQon/tools/PeptideSpectrumMatching.html>`_.\n\nAn established method to identify acquired MS/MS spectra is the comparison of each spectrum with peptides in a reference database.\n\nTo measure the similarity of in silico generated spectra and measured MS/MS scans we use our own implementations of three established search enginge scores: SEQUEST, Andromeda and XTandem. \nAdditionally, we also record quality control parameters such as the mass difference between the precursor ion and the theoretically calulated mass or the uniquness of each score in comparison to 'competing' peptides within the search space. \nThe PSMStatistics tool utilizes semi supervised machine learning techniques to integrate search engine scores as well as the mentioned quality scores into one single consensus score.\n\n.. image:: SemiSupervisedScoring.png\n            :width: 768pt\n            :height: 345pt\n\nSince the search space is extended by so called decoys - reversed counterparts of peptides within the search space - we can estimate the distribution of 'true negatives' and calculate local (PEP values) and global (Q values) false discovery rates at each consensus score. \nThe reported peptides at user defined local and global FDR cutoffs can then be used as inputs for any downstream analysis be it ProteinInference or PSMBasedQuantification.\n\nFurther Reading\n---------------\nAdditional information about the tool can be found in the `documentation <https://csbiology.github.io/ProteomIQon/tools/PSMStatistics.html>`_.  \n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "oppl__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/oppl/cmd/1.0.6,toolshed/oppl/cmd/1.0.6",
+    "data": {
+      "name": "oppl",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.6"
+      ],
+      "label": [
+        "Execute an OPPL file against an ontology"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "It executes an OPPL script against the input ontology and generates a new ontology with the changes described in the OPPL script."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**About OPPL-Galaxy**\n\n  OPPL-Galaxy can be used to execute an OPPL script against an ontology, generating a new ontology. OPPL (Ontology Pre Processor Language) is a high level scripting language, based in the Manchester OWL Syntax, to automate the manipulation of an ontology. An OPPL script (See test.oppl) defines a query to be performed against the ontology, and some actions (Adding or removing axioms) that affect the entities that will be retrieved. Those entities can be named or defined by a variable. OPPL is a powerful method for defining and executing modelling patterns that are repeated in an ontology, saving time and efforts.  \n\n**Formats**\n\n  OPPL-Galaxy uses the OWL API, and therefore it can load any ontology format that such API is able to load: OBO flat file, OWL (RDF/XML, OWL/XML, Functional, Manchester), turtle, and KRSS. The available output formats are OBO flat file and OWL (RDF/XML).\n\n**Usage**\n\n  An ontology and an OPPL file are needed (test.owl and test.oppl can be used as samples, both available in the bundle). Load both with Get Data >> Upload File from your computer. \n\n  Then execute the OPPL file against the OWL file with Ontology Pre Processor Language >> Execute an OPPL file against an OWL file. A new output ontology will be generated.\n\n  In case the loaded ontology includes OWL imports, a file that maps the imported ontologies' URIs to actual physical URIs is needed. The file (See the file test_URI_mappings provided in the bundle) follows the convention URI-tab-physical URI:\n  \n  http://purl.obolibrary.org/obo/CHEBI_ONTOLOGY_chebi_ontology\t/home/pik/UPM/OPPL_galaxy/oppl/OPPL/chebi.owl\n\n  http://purl.obolibrary.org/obo/UBERON_uberon\t/home/pik/UPM/OPPL_galaxy/oppl/OPPL/cell.owl\n\n  The output ontology can be OBO or OWL (RDF/XML).\n \n  The inferred subsumption axioms can be added to the output ontology as asserted axioms. \n\n  The reasoner can be Pellet, HermiT FaCT++. Sometimes, if an execution fails it can be fixed by using a different reasoner. \n\n  If OWL imports are used, all the ontologies (Main one and imported ones) can be merged in a single ontology for the output.\n\n**More information**\n\n  http://oppl.sf.net/\n\n  http://owlapi.sourceforge.net/\n\n  http://www.w3.org/TR/owl2-manchester-syntax/\n\n  http://clarkparsia.com/pellet\n\n  http://hermit-reasoner.com/\n  \n  http://code.google.com/p/factplusplus/\n\n**Contact**\n\n  Please send any request or comment to mikel.egana.aranguren@gmail.com.\n\n\t"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

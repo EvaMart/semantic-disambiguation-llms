@@ -1,0 +1,741 @@
+{
+  "case_id": "quasr__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-quasr/lib/1.42.1,bioconda_recipes/bioconductor-quasr/lib/1.46.0,biotools/quasr/cmd/1.14.0,biotools/quasr/lib/1.14.0,bioconductor/quasr/lib/1.47.2,bioconductor/quasr/lib/1.51.0,github/QuasR/None/None",
+    "data": {
+      "name": "bioconductor-quasr",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.51.0",
+        "1.46.0",
+        "1.47.2",
+        "1.14.0",
+        "1.42.1"
+      ],
+      "label": [
+        "QuasR",
+        "bioconductor-quasr"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/bioc/html/QuasR.html",
+        "https://bioconductor.org/packages/QuasR",
+        "https://fmicompbio.github.io/QuasR/",
+        "http://bioconductor.org/packages/release/bioc/html/QuasR.html",
+        "https://bioconductor.org/packages/3.20/bioc/html/QuasR.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/QuasR_1.46.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-quasr/bioconductor-quasr_1.42.1_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/QuasR_1.42.1.tar.gz",
+        "https://bioarchive.galaxyproject.org/QuasR_1.46.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/QuasR/QuasR_1.46.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-quasr/bioconductor-quasr_1.46.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/QuasR_1.42.1.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/QuasR/QuasR_1.42.1.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/QuasR",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/fmicompbio/QuasR",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/QuasR_1.46.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-quasr/bioconductor-quasr_1.42.1_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/QuasR_1.42.1.tar.gz",
+        "https://bioarchive.galaxyproject.org/QuasR_1.46.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/QuasR/QuasR_1.46.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-quasr/bioconductor-quasr_1.46.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/QuasR_1.42.1.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/QuasR/QuasR_1.42.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This package provides a framework for the quantification and analysis of Short Reads. It covers a complete workflow starting from raw sequence reads, over creation of alignments and quality control plots, to the quantification of genomic regions of interest.",
+        "This package provides a framework for the quantification and analysis of Short Reads. It covers a complete workflow starting from raw sequence reads, over creation of alignments and quality control plots, to the quantification of genomic regions of interest. Read alignments are either generated through Rbowtie (data from DNA/ChIP/ATAC/Bis-seq experiments) or Rhisat2 (data from RNA-seq experiments that require spliced alignments), or can be provided in the form of bam files."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bioconductor-rtracklayer >=1.62.0,<1.63.0",
+        "BiocParallel",
+        "bioconductor-txdbmaker >=1.2.0,<1.3.0",
+        "grDevices",
+        "AnnotationDbi",
+        "bioconductor-rbowtie >=1.42.0,<1.43.0",
+        "methods",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "bioconductor-genomicfiles >=1.42.0,<1.43.0",
+        "bioconductor-rbowtie >=1.46.0,<1.47.0",
+        "rtracklayer",
+        "tools",
+        "bioconductor-shortread >=1.60.0,<1.61.0",
+        "BiocGenerics",
+        "bioconductor-genomeinfodb >=1.38.0,<1.39.0",
+        "GenomicFiles",
+        "ShortRead",
+        "bioconductor-annotationdbi >=1.64.0,<1.65.0",
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "Biobase",
+        "bioconductor-iranges >=2.40.0,<2.41.0",
+        "parallel",
+        "GenomeInfoDb",
+        "txdbmaker",
+        "bioconductor-genomicranges >=1.58.0,<1.59.0",
+        "utils",
+        "bioconductor-biocparallel >=1.40.0,<1.41.0",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "bioconductor-biostrings >=2.74.0,<2.75.0",
+        "bioconductor-biobase >=2.62.0,<2.63.0",
+        "bioconductor-annotationdbi >=1.68.0,<1.69.0",
+        "bioconductor-rtracklayer >=1.66.0,<1.67.0",
+        "graphics",
+        "bioconductor-biocgenerics >=0.52.0,<0.53.0",
+        "bioconductor-rsamtools >=2.22.0,<2.23.0",
+        "bioconductor-bsgenome >=1.70.0,<1.71.0",
+        "bioconductor-rhtslib >=2.4.0,<2.5.0",
+        "BSgenome",
+        "bioconductor-biostrings >=2.70.0,<2.71.0",
+        "stats",
+        "GenomicRanges",
+        "IRanges",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "bioconductor-bsgenome >=1.74.0,<1.75.0",
+        "Biostrings",
+        "Rsamtools (>= 2.13.1)",
+        "bioconductor-genomicfeatures >=1.54.0,<1.55.0",
+        "R (>= 4.4)",
+        "Rbowtie",
+        "bioconductor-shortread >=1.64.0,<1.65.0",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "bioconductor-genomicfiles >=1.38.0,<1.39.0",
+        "GenomicFeatures",
+        "bioconductor-rhtslib >=3.2.0,<3.3.0",
+        "bioconductor-biocparallel >=1.36.0,<1.37.0",
+        "bioconductor-genomicfeatures >=1.58.0,<1.59.0",
+        "bioconductor-biobase >=2.66.0,<2.67.0",
+        "Seqinfo",
+        "r-base",
+        "bioconductor-genomeinfodb >=1.42.0,<1.43.0",
+        "bioconductor-rsamtools >=2.18.0,<2.19.0",
+        "S4Vectors"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "BioConductor"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "raw",
+          "uri": "http://edamontology.org/format_1957",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BAM",
+          "uri": "http://edamontology.org/format_2572",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SAM",
+          "uri": "http://edamontology.org/format_2573",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ",
+          "uri": "http://edamontology.org/format_1930",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "BAI",
+          "uri": "http://edamontology.org/format_3327",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-quasr/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-quasr/README.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/html/QuasR.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/fmicompbio/QuasR/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2",
+          "url": null
+        },
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Michael Stadler",
+          "email": "michael.stadler@fmi.ch",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0002-2269-4934"
+        },
+        {
+          "type": null,
+          "name": "Anita Lerch",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Adam Alexander Thil SMITH",
+          "email": "alex.smith@fmi.ch",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0003-4593-3042"
+        },
+        {
+          "type": "Person",
+          "name": "Charlotte Soneson",
+          "email": "charlottesoneson@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0003-3833-2169"
+        },
+        {
+          "type": null,
+          "name": "Dimos Gaidatzis",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "mbstadler",
+          "email": "stadler.michael@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "A Wokaty",
+          "email": "andres.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hervé Pagès",
+          "email": "hpages.on.github@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "J Wokaty",
+          "email": "jennifer.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hans-Rudolf Hotz",
+          "email": "hrhotz@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "skiaphrene",
+          "email": "alex.smith@fmi.ch",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Smith",
+          "email": "smitalex@xenon7.fmi.ch",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Microarray experiment",
+          "uri": "http://edamontology.org/topic_3518"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Read pre-processing",
+          "uri": "http://edamontology.org/operation_3219"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Read mapping",
+          "uri": "http://edamontology.org/operation_3198"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7a64fd3b8acd1a2f9b5f9"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "quasr",
+        "QuasR"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/QuasR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:14:43.648837+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[QuasR](/packages/QuasR/)\n.\n## Quantify and Annotate Short Reads in R\n**Bioconductor version:**\n3.18\nThis package provides a framework for the quantification and analysis of Short Reads. It covers a complete workflow starting from raw sequence reads, over creation of alignments and quality control plots, to the quantification of genomic regions of interest.\n**Author:**\nAnita Lerch [aut], Adam Alexander Thil SMITH [aut]\n<https://orcid.org/0000-0003-4593-3042>\n, Charlotte Soneson [aut]\n<https://orcid.org/0000-0003-3833-2169>\n, Dimos Gaidatzis [aut], Michael Stadler [aut, cre]\n<https://orcid.org/0000-0002-2269-4934>\n**Maintainer:**\nMichael Stadler <michael.stadler at fmi.ch>\n**Citation (from within R, entercitation(\"QuasR\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"QuasR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"QuasR\")\n### Details\nbiocViews\n[Alignment](../../BiocViews.html#___Alignment)\n,\n[ChIPSeq](../../BiocViews.html#___ChIPSeq)\n,\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[MethylSeq](../../BiocViews.html#___MethylSeq)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.42.1\nIn Bioconductor since\nBioC 2.12 (R-3.0) (11 years)\nLicense\nGPL-2\nDepends\nR (>= 4.3), parallel,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[Rbowtie](../../bioc/html/Rbowtie.html)\nImports\nmethods, grDevices, graphics, utils, stats, tools,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n,\n[Biobase](../../bioc/html/Biobase.html)\n,\n[Biostrings](../../bioc/html/Biostrings.html)\n,\n[BSgenome](../../bioc/html/BSgenome.html)\n,\n[Rsamtools](../../bioc/html/Rsamtools.html)\n(>= 2.13.1),\n[GenomicFeatures](../../bioc/html/GenomicFeatures.html)\n,\n[ShortRead](../../bioc/html/ShortRead.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n,\n[rtracklayer](../../bioc/html/rtracklayer.html)\n,\n[GenomicFiles](../../bioc/html/GenomicFiles.html)\n,\n[AnnotationDbi](../../bioc/html/AnnotationDbi.html)\nSystem Requirements\nGNU make\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/QuasR",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:14:45.765062+00:00",
+      "content": "This is the\n**released**\nversion of QuasR; for the devel version, see\n[QuasR](/packages/devel/bioc/html/QuasR.html)\n.\n## Quantify and Annotate Short Reads in R\n**Bioconductor version:**\nRelease (3.23)\nThis package provides a framework for the quantification and analysis of Short Reads. It covers a complete workflow starting from raw sequence reads, over creation of alignments and quality control plots, to the quantification of genomic regions of interest. Read alignments are either generated through Rbowtie (data from DNA/ChIP/ATAC/Bis-seq experiments) or Rhisat2 (data from RNA-seq experiments that require spliced alignments), or can be provided in the form of bam files.\n**Author:**\nAnita Lerch [aut], Adam Alexander Thil SMITH [aut]\n[ORCID: 0000-0003-4593-3042](https://orcid.org/0000-0003-4593-3042)\n, Charlotte Soneson [aut]\n[ORCID: 0000-0003-3833-2169](https://orcid.org/0000-0003-3833-2169)\n, Dimos Gaidatzis [aut], Michael Stadler [aut, cre]\n[ORCID: 0000-0002-2269-4934](https://orcid.org/0000-0002-2269-4934)\n**Maintainer:**\nMichael Stadler <michael.stadler at fmi.ch>\n**Citation (from within R, entercitation(\"QuasR\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"QuasR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"QuasR\")\n### Details\nbiocViews\n[Alignment](../../BiocViews.html#___Alignment)\n,\n[ChIPSeq](../../BiocViews.html#___ChIPSeq)\n,\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[MethylSeq](../../BiocViews.html#___MethylSeq)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.52.0\nIn Bioconductor since\nBioC 2.12 (R-3.0) (13 years)\nLicense\nGPL-2\nDepends\nR (>= 4.4), parallel,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[Rbowtie](../../bioc/html/Rbowtie.html)\nImports\nmethods, grDevices, graphics, utils, stats, tools,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n,\n[Biobase](../../bioc/html/Biobase.html)\n,\n[Biostrings](../../bioc/html/Biostrings.html)\n,\n[BSgenome](../../bioc/html/BSgenome.html)\n,\n[Rsamtools](../../bioc/html/Rsamtools.html)\n(>= 2.13.1),\n[GenomicFeatures](../../bioc/html/GenomicFeatures.html)\n,\n[txdbmaker](../../bioc/html/txdbmaker.html)\n,\n[ShortRead](../../bioc/html/ShortRead.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[Seqinfo](../../bioc/html/Seqinfo.html)\n,\n[rtracklayer](../../bioc/html/rtracklayer.html)\n,\n[GenomicFiles](../../bioc/html/GenomicFiles.html)\n,\n[AnnotationDbi](../../bioc/html/AnnotationDbi.html)\nSystem Requirements\nGNU make\nURL\n[https://bioconductor.org/packages/QuasR](https://bioconductor.org/packages/QuasR)\nBug Reports\n[https://github.com/fmicompbio/QuasR/issues](https://github.com/fmicompbio/QuasR/issues)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://fmicompbio.github.io/QuasR/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:14:48.009653+00:00",
+      "content": "## Overview<#overview>\nQuasR\naims to cover the whole analysis workflow of typical ultra-high throughput sequencing experiments, starting from the raw sequence reads, over pre-processing and alignment, up to quantification. A single\n**R**\nscript can contain all steps of a complete analysis, making it simple to document, reproduce or share the workflow containing all relevant details.\nThe\nQuasR\npackage integrates the functionality of several\n**R**\npackages (such as\nIRanges\nand\nRsamtools\n) and external software (e.g.\nbowtie\n, through the\nRbowtie\npackage).\nThe package was originally created for in house use at the Friedrich Miescher Institute. Current contributors include:\n## Functionality<#functionality>\nThe current\nQuasR\nrelease supports the analysis of single read and paired-end ChIP-seq (chromatin immuno-precipitation combined with sequencing), RNA-seq (gene expression profiling by sequencing of RNA) and Bis-seq (measurement of DNA methylation by sequencing of bisulfite-converted genomic DNA) experiments. Allele specific alignment and quantification is also supported in all of these experiment types.\nQuasR\nhas been successfully used with data from Illumina, 454 Life Technologies and SOLiD sequencers, the latter by using bam files created externally\nQuasR\n.\n## Software status<#software-status>\nGithub-Actions\nMultiple\n<https://github.com/fmicompbio/QuasR/actions>\n<https://codecov.io/github/fmicompbio/QuasR>\nBioc (\n[devel](http://bioconductor.org/packages/devel/bioc/html/QuasR.html)\n)\nMultiple\n<http://bioconductor.org/checkResults/devel/bioc-LATEST/QuasR>\n<https://codecov.io/github/fmicompbio/QuasR>\nBioc (\n[release](http://bioconductor.org/packages/release/bioc/html/QuasR.html)\n)\nMultiple\n<http://bioconductor.org/checkResults/release/bioc-LATEST/QuasR>\n<https://codecov.io/github/fmicompbio/QuasR>"
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/QuasR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:14:49.900916+00:00",
+      "content": "This is the\n**released**\nversion of QuasR; for the devel version, see\n[QuasR](/packages/devel/bioc/html/QuasR.html)\n.\n## Quantify and Annotate Short Reads in R\n**Bioconductor version:**\nRelease (3.23)\nThis package provides a framework for the quantification and analysis of Short Reads. It covers a complete workflow starting from raw sequence reads, over creation of alignments and quality control plots, to the quantification of genomic regions of interest. Read alignments are either generated through Rbowtie (data from DNA/ChIP/ATAC/Bis-seq experiments) or Rhisat2 (data from RNA-seq experiments that require spliced alignments), or can be provided in the form of bam files.\n**Author:**\nAnita Lerch [aut], Adam Alexander Thil SMITH [aut]\n[ORCID: 0000-0003-4593-3042](https://orcid.org/0000-0003-4593-3042)\n, Charlotte Soneson [aut]\n[ORCID: 0000-0003-3833-2169](https://orcid.org/0000-0003-3833-2169)\n, Dimos Gaidatzis [aut], Michael Stadler [aut, cre]\n[ORCID: 0000-0002-2269-4934](https://orcid.org/0000-0002-2269-4934)\n**Maintainer:**\nMichael Stadler <michael.stadler at fmi.ch>\n**Citation (from within R, entercitation(\"QuasR\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"QuasR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"QuasR\")\n### Details\nbiocViews\n[Alignment](../../BiocViews.html#___Alignment)\n,\n[ChIPSeq](../../BiocViews.html#___ChIPSeq)\n,\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[MethylSeq](../../BiocViews.html#___MethylSeq)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.52.0\nIn Bioconductor since\nBioC 2.12 (R-3.0) (13 years)\nLicense\nGPL-2\nDepends\nR (>= 4.4), parallel,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[Rbowtie](../../bioc/html/Rbowtie.html)\nImports\nmethods, grDevices, graphics, utils, stats, tools,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n,\n[Biobase](../../bioc/html/Biobase.html)\n,\n[Biostrings](../../bioc/html/Biostrings.html)\n,\n[BSgenome](../../bioc/html/BSgenome.html)\n,\n[Rsamtools](../../bioc/html/Rsamtools.html)\n(>= 2.13.1),\n[GenomicFeatures](../../bioc/html/GenomicFeatures.html)\n,\n[txdbmaker](../../bioc/html/txdbmaker.html)\n,\n[ShortRead](../../bioc/html/ShortRead.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[Seqinfo](../../bioc/html/Seqinfo.html)\n,\n[rtracklayer](../../bioc/html/rtracklayer.html)\n,\n[GenomicFiles](../../bioc/html/GenomicFiles.html)\n,\n[AnnotationDbi](../../bioc/html/AnnotationDbi.html)\nSystem Requirements\nGNU make\nURL\n[https://bioconductor.org/packages/QuasR](https://bioconductor.org/packages/QuasR)\nBug Reports\n[https://github.com/fmicompbio/QuasR/issues](https://github.com/fmicompbio/QuasR/issues)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/QuasR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:14:51.947044+00:00",
+      "content": "Gaidatzis D, Lerch A, Hahne F, Stadler MB (2015).\n“QuasR: Quantification and annotation of short reads in R.”\n_Bioinformatics_\n,\n**31**\n(7), 1130–1132.\n[doi:10.1093/bioinformatics/btu781](https://doi.org/10.1093/bioinformatics/btu781)\n, PMID:25417205.\nLangmead B, Trapnell C, Pop M, Salzberg SL (2009).\n“Ultrafast and memory-efficient alignment of short DNA sequences to the human genome.”\n_Genome Biology_\n,\n**10**\n(3), R25.\n[doi:10.1186/gb-2009-10-3-r25](https://doi.org/10.1186/gb-2009-10-3-r25)\n, PMID:19261174.\nAu KF, Jiang H, Lin L, Xing Y, Wong WH (2010).\n“Detection of splice junctions from paired-end RNA-seq data by SpliceMap.”\n_Nucleic Acids Research_\n,\n**38**\n(14), 4570–4578.\n[doi:10.1093/nar/gkq211](https://doi.org/10.1093/nar/gkq211)\n, PMID:20371516.\nKim D, Langmead B, Salzberg SL (2015).\n“HISAT: a fast spliced aligner with low memory requirements.”\n_Nature Methods_\n,\n**12**\n, 357–360.\n[doi:10.1038/nmeth.3317](https://doi.org/10.1038/nmeth.3317)\n, PMID:25751142."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/QuasR",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T18:14:54.525105+00:00"
+    },
+    {
+      "url": "https://github.com/fmicompbio/QuasR",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:14:55.770530+00:00",
+      "repo_metadata": {
+        "id": 156183967,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNTYxODM5Njc=",
+        "name": "QuasR",
+        "full_name": "fmicompbio/QuasR",
+        "private": false,
+        "owner": {
+          "login": "fmicompbio",
+          "id": 35133054,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjM1MTMzMDU0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/35133054?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/fmicompbio",
+          "html_url": "https://github.com/fmicompbio",
+          "followers_url": "https://api.github.com/users/fmicompbio/followers",
+          "following_url": "https://api.github.com/users/fmicompbio/following{/other_user}",
+          "gists_url": "https://api.github.com/users/fmicompbio/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/fmicompbio/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/fmicompbio/subscriptions",
+          "organizations_url": "https://api.github.com/users/fmicompbio/orgs",
+          "repos_url": "https://api.github.com/users/fmicompbio/repos",
+          "events_url": "https://api.github.com/users/fmicompbio/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/fmicompbio/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/fmicompbio/QuasR",
+        "description": "This package provides a framework for the quantification and analysis of Short Reads. It covers a complete workflow starting from raw sequence reads, over creation of alignments and quality control plots, to the quantification of genomic regions of interest.",
+        "fork": false,
+        "url": "https://api.github.com/repos/fmicompbio/QuasR",
+        "forks_url": "https://api.github.com/repos/fmicompbio/QuasR/forks",
+        "keys_url": "https://api.github.com/repos/fmicompbio/QuasR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/fmicompbio/QuasR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/fmicompbio/QuasR/teams",
+        "hooks_url": "https://api.github.com/repos/fmicompbio/QuasR/hooks",
+        "issue_events_url": "https://api.github.com/repos/fmicompbio/QuasR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/fmicompbio/QuasR/events",
+        "assignees_url": "https://api.github.com/repos/fmicompbio/QuasR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/fmicompbio/QuasR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/fmicompbio/QuasR/tags",
+        "blobs_url": "https://api.github.com/repos/fmicompbio/QuasR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/fmicompbio/QuasR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/fmicompbio/QuasR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/fmicompbio/QuasR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/fmicompbio/QuasR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/fmicompbio/QuasR/languages",
+        "stargazers_url": "https://api.github.com/repos/fmicompbio/QuasR/stargazers",
+        "contributors_url": "https://api.github.com/repos/fmicompbio/QuasR/contributors",
+        "subscribers_url": "https://api.github.com/repos/fmicompbio/QuasR/subscribers",
+        "subscription_url": "https://api.github.com/repos/fmicompbio/QuasR/subscription",
+        "commits_url": "https://api.github.com/repos/fmicompbio/QuasR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/fmicompbio/QuasR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/fmicompbio/QuasR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/fmicompbio/QuasR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/fmicompbio/QuasR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/fmicompbio/QuasR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/fmicompbio/QuasR/merges",
+        "archive_url": "https://api.github.com/repos/fmicompbio/QuasR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/fmicompbio/QuasR/downloads",
+        "issues_url": "https://api.github.com/repos/fmicompbio/QuasR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/fmicompbio/QuasR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/fmicompbio/QuasR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/fmicompbio/QuasR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/fmicompbio/QuasR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/fmicompbio/QuasR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/fmicompbio/QuasR/deployments",
+        "created_at": "2018-11-05T08:25:25Z",
+        "updated_at": "2026-04-29T14:49:37Z",
+        "pushed_at": "2026-04-29T15:15:56Z",
+        "git_url": "git://github.com/fmicompbio/QuasR.git",
+        "ssh_url": "git@github.com:fmicompbio/QuasR.git",
+        "clone_url": "https://github.com/fmicompbio/QuasR.git",
+        "svn_url": "https://github.com/fmicompbio/QuasR",
+        "homepage": "https://fmicompbio.github.io/QuasR/",
+        "size": 20001,
+        "stargazers_count": 7,
+        "watchers_count": 7,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 4,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 4,
+        "watchers": 7,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "fmicompbio",
+          "id": 35133054,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjM1MTMzMDU0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/35133054?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/fmicompbio",
+          "html_url": "https://github.com/fmicompbio",
+          "followers_url": "https://api.github.com/users/fmicompbio/followers",
+          "following_url": "https://api.github.com/users/fmicompbio/following{/other_user}",
+          "gists_url": "https://api.github.com/users/fmicompbio/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/fmicompbio/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/fmicompbio/subscriptions",
+          "organizations_url": "https://api.github.com/users/fmicompbio/orgs",
+          "repos_url": "https://api.github.com/users/fmicompbio/repos",
+          "events_url": "https://api.github.com/users/fmicompbio/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/fmicompbio/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 3,
+        "subscribers_count": 4
+      },
+      "readme_content": "<img src=\"vignettes/QuasR-logo.png\" align=\"left\" alt=\"\" />\n<br>\n\n# Quantify and annotate short reads in R \n\n<br>\n\n## Overview\n\n`QuasR` aims to cover the whole analysis workflow of typical ultra-high throughput\nsequencing experiments, starting from the raw sequence reads, over pre-processing and\nalignment, up to quantification. A single **R** script can contain all steps of a complete\nanalysis, making it simple to document, reproduce or share the workflow containing all\nrelevant details.\n\nThe `QuasR` package integrates the functionality of several **R** packages\n(such as `IRanges` and `Rsamtools`) and external software (e.g. `bowtie`,\nthrough the `Rbowtie` package).\n\nThe package was originally created for in house use at the Friedrich Miescher Institute.\nCurrent contributors include:\n\n- [Michael Stadler](https://github.com/mbstadler)\n- Dimos Gaidatzis\n- [Charlotte Soneson](https://github.com/csoneson)\n- Anita Lerch\n- Florian Hahne\n\n## Functionality\n\nThe current `QuasR` release supports the analysis of single read and\npaired-end ChIP-seq (chromatin immuno-precipitation combined with sequencing), RNA-seq\n(gene expression profiling by sequencing of RNA) and Bis-seq (measurement of DNA\nmethylation by sequencing of bisulfite-converted genomic DNA) experiments. Allele\nspecific alignment and quantification is also supported in all of these experiment\ntypes. `QuasR` has been successfully used with data from Illumina, 454 Life Technologies\nand SOLiD sequencers, the latter by using bam files created externally `QuasR`.\n\n## Reference\n`QuasR` has been described in:  \n\n\"QuasR: Quantify and Annotate Short Reads in R\"  \nGaidatzis, D. and Lerch, A. and Hahne, F. and Stadler, M.B.  \n*Bioinformatics* **2015**, 31(7):1130-1132.  \n[PubMed: 25417205](https://www.ncbi.nlm.nih.gov/pubmed/25417205), [doi: 10.1093/bioinformatics/btu781](https://doi.org/10.1093/bioinformatics/btu781)\n\n## Download from Bioconductor\n[QuasR download page](https://bioconductor.org/packages/QuasR/)\n\n## Software status\n\n| Platforms          |  OS              | R CMD check      | Coverage         | \n|:------------------:|:----------------:|:----------------:|:----------------:|\n| Github-Actions     | Multiple         |  [![R build status](https://github.com/fmicompbio/QuasR/workflows/R-CMD-check/badge.svg)](https://github.com/fmicompbio/QuasR/actions) | [![Codecov.io coverage status](https://codecov.io/github/fmicompbio/QuasR/coverage.svg?branch=master)](https://codecov.io/github/fmicompbio/QuasR) |\n| Bioc ([_devel_](http://bioconductor.org/packages/devel/bioc/html/QuasR.html)) | Multiple | [![Bioconductor-devel Build Status](http://bioconductor.org/shields/build/devel/bioc/QuasR.svg)](http://bioconductor.org/checkResults/devel/bioc-LATEST/QuasR) | [![Codecov.io coverage status](https://codecov.io/github/fmicompbio/QuasR/coverage.svg?branch=master)](https://codecov.io/github/fmicompbio/QuasR) |\n| Bioc ([_release_](http://bioconductor.org/packages/release/bioc/html/QuasR.html)) | Multiple | [![Bioconductor-release Build Status](http://bioconductor.org/shields/build/release/bioc/QuasR.svg)](http://bioconductor.org/checkResults/release/bioc-LATEST/QuasR) | [![Codecov.io coverage status](https://codecov.io/github/fmicompbio/QuasR/coverage.svg?branch=master)](https://codecov.io/github/fmicompbio/QuasR) |\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-quasr/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:14:57.329254+00:00",
+      "content": "* **on bioconductor-annotationdbi**>=1.72.0,<1.73.0\n* **on bioconductor-annotationdbi**>=1.72.0,<1.73.0a0\n* **on bioconductor-biobase**>=2.70.0,<2.71.0\n* **on bioconductor-biobase**>=2.70.0,<2.71.0a0\n* **on bioconductor-biocgenerics**>=0.56.0,<0.57.0\n* **on bioconductor-biocgenerics**>=0.56.0,<0.57.0a0\n* **on bioconductor-biocparallel**>=1.44.0,<1.45.0\n* **on bioconductor-biocparallel**>=1.44.0,<1.45.0a0\n* **on bioconductor-biostrings**>=2.78.0,<2.79.0\n* **on bioconductor-biostrings**>=2.78.0,<2.79.0a0\n* **on bioconductor-bsgenome**>=1.78.0,<1.79.0\n* **on bioconductor-bsgenome**>=1.78.0,<1.79.0a0\n* **on bioconductor-genomicfeatures**>=1.62.0,<1.63.0\n* **on bioconductor-genomicfeatures**>=1.62.0,<1.63.0a0\n* **on bioconductor-genomicfiles**>=1.46.0,<1.47.0\n* **on bioconductor-genomicfiles**>=1.46.0,<1.47.0a0\n* **on bioconductor-genomicranges**>=1.62.0,<1.63.0\n* **on bioconductor-genomicranges**>=1.62.1,<1.63.0a0\n* **on bioconductor-iranges**>=2.44.0,<2.45.0\n* **on bioconductor-iranges**>=2.44.0,<2.45.0a0\n* **on bioconductor-rbowtie**>=1.50.0,<1.51.0\n* **on bioconductor-rbowtie**>=1.50.0,<1.51.0a0\n* **on bioconductor-rhtslib**>=3.6.0,<3.7.0\n* **on bioconductor-rhtslib**>=3.6.0,<3.7.0a0\n* **on bioconductor-rsamtools**>=2.26.0,<2.27.0\n* **on bioconductor-rsamtools**>=2.26.0,<2.27.0a0\n* **on bioconductor-rtracklayer**>=1.70.0,<1.71.0\n* **on bioconductor-rtracklayer**>=1.70.1,<1.71.0a0\n* **on bioconductor-s4vectors**>=0.48.0,<0.49.0\n* **on bioconductor-s4vectors**>=0.48.0,<0.49.0a0\n* **on bioconductor-seqinfo**>=1.0.0,<1.1.0\n* **on bioconductor-seqinfo**>=1.0.0,<1.1.0a0\n* **on bioconductor-shortread**>=1.68.0,<1.69.0\n* **on bioconductor-shortread**>=1.68.0,<1.69.0a0\n* **on bioconductor-txdbmaker**>=1.6.0,<1.7.0\n* **on bioconductor-txdbmaker**>=1.6.2,<1.7.0a0\n* **on libblas**>=3.9.0,<4.0a0\n* **on libgcc**>=14\n* **on liblapack**>=3.9.0,<4.0a0\n* **on liblzma**>=5.8.2,<6.0a0\n* **on libstdcxx**>=14\n* **on libzlib**>=1.3.1,<2.0a0\n* **on r-base**>=4.5,<4.6.0a0"
+    },
+    {
+      "url": "https://github.com/fmicompbio/QuasR/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:14:59.789774+00:00",
+      "repo_metadata": {
+        "id": 156183967,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNTYxODM5Njc=",
+        "name": "QuasR",
+        "full_name": "fmicompbio/QuasR",
+        "private": false,
+        "owner": {
+          "login": "fmicompbio",
+          "id": 35133054,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjM1MTMzMDU0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/35133054?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/fmicompbio",
+          "html_url": "https://github.com/fmicompbio",
+          "followers_url": "https://api.github.com/users/fmicompbio/followers",
+          "following_url": "https://api.github.com/users/fmicompbio/following{/other_user}",
+          "gists_url": "https://api.github.com/users/fmicompbio/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/fmicompbio/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/fmicompbio/subscriptions",
+          "organizations_url": "https://api.github.com/users/fmicompbio/orgs",
+          "repos_url": "https://api.github.com/users/fmicompbio/repos",
+          "events_url": "https://api.github.com/users/fmicompbio/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/fmicompbio/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/fmicompbio/QuasR",
+        "description": "This package provides a framework for the quantification and analysis of Short Reads. It covers a complete workflow starting from raw sequence reads, over creation of alignments and quality control plots, to the quantification of genomic regions of interest.",
+        "fork": false,
+        "url": "https://api.github.com/repos/fmicompbio/QuasR",
+        "forks_url": "https://api.github.com/repos/fmicompbio/QuasR/forks",
+        "keys_url": "https://api.github.com/repos/fmicompbio/QuasR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/fmicompbio/QuasR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/fmicompbio/QuasR/teams",
+        "hooks_url": "https://api.github.com/repos/fmicompbio/QuasR/hooks",
+        "issue_events_url": "https://api.github.com/repos/fmicompbio/QuasR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/fmicompbio/QuasR/events",
+        "assignees_url": "https://api.github.com/repos/fmicompbio/QuasR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/fmicompbio/QuasR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/fmicompbio/QuasR/tags",
+        "blobs_url": "https://api.github.com/repos/fmicompbio/QuasR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/fmicompbio/QuasR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/fmicompbio/QuasR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/fmicompbio/QuasR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/fmicompbio/QuasR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/fmicompbio/QuasR/languages",
+        "stargazers_url": "https://api.github.com/repos/fmicompbio/QuasR/stargazers",
+        "contributors_url": "https://api.github.com/repos/fmicompbio/QuasR/contributors",
+        "subscribers_url": "https://api.github.com/repos/fmicompbio/QuasR/subscribers",
+        "subscription_url": "https://api.github.com/repos/fmicompbio/QuasR/subscription",
+        "commits_url": "https://api.github.com/repos/fmicompbio/QuasR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/fmicompbio/QuasR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/fmicompbio/QuasR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/fmicompbio/QuasR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/fmicompbio/QuasR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/fmicompbio/QuasR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/fmicompbio/QuasR/merges",
+        "archive_url": "https://api.github.com/repos/fmicompbio/QuasR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/fmicompbio/QuasR/downloads",
+        "issues_url": "https://api.github.com/repos/fmicompbio/QuasR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/fmicompbio/QuasR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/fmicompbio/QuasR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/fmicompbio/QuasR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/fmicompbio/QuasR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/fmicompbio/QuasR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/fmicompbio/QuasR/deployments",
+        "created_at": "2018-11-05T08:25:25Z",
+        "updated_at": "2026-04-29T14:49:37Z",
+        "pushed_at": "2026-04-29T15:15:56Z",
+        "git_url": "git://github.com/fmicompbio/QuasR.git",
+        "ssh_url": "git@github.com:fmicompbio/QuasR.git",
+        "clone_url": "https://github.com/fmicompbio/QuasR.git",
+        "svn_url": "https://github.com/fmicompbio/QuasR",
+        "homepage": "https://fmicompbio.github.io/QuasR/",
+        "size": 20001,
+        "stargazers_count": 7,
+        "watchers_count": 7,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 4,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 4,
+        "watchers": 7,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "fmicompbio",
+          "id": 35133054,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjM1MTMzMDU0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/35133054?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/fmicompbio",
+          "html_url": "https://github.com/fmicompbio",
+          "followers_url": "https://api.github.com/users/fmicompbio/followers",
+          "following_url": "https://api.github.com/users/fmicompbio/following{/other_user}",
+          "gists_url": "https://api.github.com/users/fmicompbio/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/fmicompbio/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/fmicompbio/subscriptions",
+          "organizations_url": "https://api.github.com/users/fmicompbio/orgs",
+          "repos_url": "https://api.github.com/users/fmicompbio/repos",
+          "events_url": "https://api.github.com/users/fmicompbio/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/fmicompbio/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 3,
+        "subscribers_count": 4
+      },
+      "readme_content": "<img src=\"vignettes/QuasR-logo.png\" align=\"left\" alt=\"\" />\n<br>\n\n# Quantify and annotate short reads in R \n\n<br>\n\n## Overview\n\n`QuasR` aims to cover the whole analysis workflow of typical ultra-high throughput\nsequencing experiments, starting from the raw sequence reads, over pre-processing and\nalignment, up to quantification. A single **R** script can contain all steps of a complete\nanalysis, making it simple to document, reproduce or share the workflow containing all\nrelevant details.\n\nThe `QuasR` package integrates the functionality of several **R** packages\n(such as `IRanges` and `Rsamtools`) and external software (e.g. `bowtie`,\nthrough the `Rbowtie` package).\n\nThe package was originally created for in house use at the Friedrich Miescher Institute.\nCurrent contributors include:\n\n- [Michael Stadler](https://github.com/mbstadler)\n- Dimos Gaidatzis\n- [Charlotte Soneson](https://github.com/csoneson)\n- Anita Lerch\n- Florian Hahne\n\n## Functionality\n\nThe current `QuasR` release supports the analysis of single read and\npaired-end ChIP-seq (chromatin immuno-precipitation combined with sequencing), RNA-seq\n(gene expression profiling by sequencing of RNA) and Bis-seq (measurement of DNA\nmethylation by sequencing of bisulfite-converted genomic DNA) experiments. Allele\nspecific alignment and quantification is also supported in all of these experiment\ntypes. `QuasR` has been successfully used with data from Illumina, 454 Life Technologies\nand SOLiD sequencers, the latter by using bam files created externally `QuasR`.\n\n## Reference\n`QuasR` has been described in:  \n\n\"QuasR: Quantify and Annotate Short Reads in R\"  \nGaidatzis, D. and Lerch, A. and Hahne, F. and Stadler, M.B.  \n*Bioinformatics* **2015**, 31(7):1130-1132.  \n[PubMed: 25417205](https://www.ncbi.nlm.nih.gov/pubmed/25417205), [doi: 10.1093/bioinformatics/btu781](https://doi.org/10.1093/bioinformatics/btu781)\n\n## Download from Bioconductor\n[QuasR download page](https://bioconductor.org/packages/QuasR/)\n\n## Software status\n\n| Platforms          |  OS              | R CMD check      | Coverage         | \n|:------------------:|:----------------:|:----------------:|:----------------:|\n| Github-Actions     | Multiple         |  [![R build status](https://github.com/fmicompbio/QuasR/workflows/R-CMD-check/badge.svg)](https://github.com/fmicompbio/QuasR/actions) | [![Codecov.io coverage status](https://codecov.io/github/fmicompbio/QuasR/coverage.svg?branch=master)](https://codecov.io/github/fmicompbio/QuasR) |\n| Bioc ([_devel_](http://bioconductor.org/packages/devel/bioc/html/QuasR.html)) | Multiple | [![Bioconductor-devel Build Status](http://bioconductor.org/shields/build/devel/bioc/QuasR.svg)](http://bioconductor.org/checkResults/devel/bioc-LATEST/QuasR) | [![Codecov.io coverage status](https://codecov.io/github/fmicompbio/QuasR/coverage.svg?branch=master)](https://codecov.io/github/fmicompbio/QuasR) |\n| Bioc ([_release_](http://bioconductor.org/packages/release/bioc/html/QuasR.html)) | Multiple | [![Bioconductor-release Build Status](http://bioconductor.org/shields/build/release/bioc/QuasR.svg)](http://bioconductor.org/checkResults/release/bioc-LATEST/QuasR) | [![Codecov.io coverage status](https://codecov.io/github/fmicompbio/QuasR/coverage.svg?branch=master)](https://codecov.io/github/fmicompbio/QuasR) |\n"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "case_id": "bioc__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/bio_c/cmd/1.0",
+    "created_at": "2025-04-02T11:45:48.005371",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T16:44:04.510081",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/bio_c/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "bio_c",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "Bio C"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.kofler.or.at/bioinformatics/biosharp.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Bio C# contains classes for handling fasta IO, Blast-search (using an own algorithm), local and global alignments, quality sequence IO, statistics (Mann-Whitney, Poisson Distribution), distribution of features along chromosomes, SNP-identification, gene expression statistics, 454-sequence handling, microsatellite search and basic sequence statistics."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.kofler.or.at/bioinformatics/index.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "69dfa4346ec017e1a4204e7a"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/bio_c/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "http://www.kofler.or.at/bioinformatics/biosharp.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:40:10.982854+00:00",
+      "content": "# Bio C# 1.0\n## Out Now!\nDuring my work with the two tools SciRoKo and PanGEA I created a flexible, highly reusable and comprehensive class library which could act as a starting point for a Bio C# project.\nDuring the development of this class library I spent lots of time developing efficient algorithm for this class library. However, good algorithm are worthless if they can not be easily incorporated into new software, therefore I spent even more time honing the design of this Bio C# framework.\nIn my opinion, the main advantage of C# are the beauty of the language itself, which facilitates creating reusable code and that user-friendly tools with a GUI can be easily created. This tools should work in Linux, Windows and Mac OsX (many thanks to the\n[Mono-project](http://www.mono-project.com/Main_Page)\n)\nAfter several years of effort, I believe, that I managed to develop a powerful and beautiful class library which can easily be used in other tools. The code can be easily  managed and extended. I used interfaces to keep the classes interchangable, used design pattern where appropriate and created unit tests for each  class using\n[NUnit](http://www.nunit.org/index.php)\n. This unit tests have the advantage that the number of bugs is vastly reduced (I still hope to zero) and additionally that examples how the classes may be used are readily available.\nThus I am convinced that this class library may be extremly useful for developers in Bioinformatics and Computititonal Biology.\nI decided to distribute this class library under the\n[MPL](http://www.mozilla.org/MPL/)\n.\nAs of now, Bio C# contains classes for handling fasta IO, Blast-search (using an own algorithm), local and global alignments, quality sequence IO, statistics (Mann-Whitney, Poisson Distribution), distribution of features along chromosomes, SNP-identification, gene expression statistics, 454-sequence handling, microsatellite search and basic sequence statistics\n[Download Bio C#](data/BioCSharp.zip)\n[Dowload the Unit-tests for Bio C#](data/BioCSharp_UnitTests.zip)"
+    }
+  ]
+}

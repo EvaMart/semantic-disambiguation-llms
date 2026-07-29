@@ -1,0 +1,261 @@
+{
+  "case_id": "repeatexplorer2__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/repeatexplorer2/undefined/2.3.8",
+    "created_at": "2025-08-26T15:38:49.998712",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:31:27.887608",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/repeatexplorer2/undefined/2.3.8",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "repeatexplorer2",
+      "type": "undefined",
+      "version": [
+        "2.3.8"
+      ],
+      "label": [
+        "repeatexplorer2"
+      ],
+      "links": [],
+      "webpage": [
+        "http://repeatexplorer.org/?page_id=818"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://bitbucket.org/petrnovak/repex_tarean/src/devel/",
+          "kind": "bitbucket",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "RepeatExplorer2 includes utilities for Graph-based clustering and characterization of repetitive sequences in next-generation sequencing data and tools for the detection of transposable element protein coding domains."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "training_material",
+          "url": "http://repeatexplorer.org/?page_id=125",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Petr Novak",
+          "email": null,
+          "maintainer": false,
+          "url": "http://w3lamc.umbr.cas.cz/lamc",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Tom Harrop",
+          "email": null,
+          "maintainer": false,
+          "url": "https://site.usegalaxy.org.au/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Sequence composition",
+          "uri": "http://edamontology.org/topic_0157"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "68adb8e9b94758ef79db0817"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/repeatexplorer2/undefined/2.3.8"
+  },
+  "evidence": [
+    {
+      "url": "http://repeatexplorer.org/?page_id=818",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:29:51.032925+00:00",
+      "content": "RepeatExplorer2 includes utilities for\n[Graph-based clustering and characterization of repetitive sequences in next-generation sequencing data](http://www.biomedcentral.com/1471-2105/11/378)\nand tools for the detection of transposable element protein coding domains.\n## How to user RepeatExplorer2:\n* RepeatExplorer2 can be used through Galaxy based web interface on our public server  at address[https://galaxy-elixir.cerit-sc.cz.](https://galaxy-elixir.cerit-sc.cz)This server is provided as part of the[Elixir CZ project](https://www.elixir-czech.cz/)and is maintained by[CESNET](https://www.cesnet.cz/)and[CERIT-SC](https://www.cerit-sc.cz/en/index.html)that are participants of this project.\n* Source code for local installation of RepeatExplorer2 can be found[here](https://bitbucket.org/petrnovak/repex_tarean/overview).  Basic documentation  can be found in[wiki](https://bitbucket.org/petrnovak/repex_tarean/wiki/RepeatExlorer2%20and%20Tarean%20Manual).\n* Step by step protocols were published in[Nature Protocols](http://dx.doi.org/10.1038/s41596-020-0400-y)(free link to the[full text](https://rdcu.be/b80Gr)). Protocols include detailed instruction how to perform:_De novo_repeat identiﬁcation in a single speciesComparative repeat analysis in a set of speciesDevelopment of satellite DNA probes for cytogenetic experimentsIdentiﬁcation of centromeric repeats based on ChIP-seq data\nSource code for the old version of RepeatExplorer server can be downloaded from\n[Bitbucket.](https://bitbucket.org/repeatexplorer/repeatexplorer)\n## Example of output from RepeatExplorer2:\nYou need to create user account on galaxy server to access example data The following datasets and processing were generated according above referenced protocols.\n## SeqGrapher\nSeqGrapheR is a program for vizualization in exploration of sequence based graphs generated in RepeatExplorer output. SeqGrapheR program is now deposited in\n[github repository](https://github.com/kavonrtep/SeqGrapheR)\n. See also our SeqGrapheR\n[manual](http://w3lamc.umbr.cas.cz/lamc/resources/manual.pdf)\nand\n[input data examples](http://w3lamc.umbr.cas.cz/lamc/resources/Example_Data.zip)\n.\n## References\n### The principles of RepeatExplorer approach are described in:\nNovak, P., Neumann, P., Macas, J. (2010) –\n[Graph-based clustering and characterization of repetitive sequences in next-generation sequencing data](http://www.biomedcentral.com/1471-2105/11/378)\n.\n_BMC Bioinformatics_\n**11**\n: 378.\nNovak, P., Neumann, P., Pech, J., Steinhaisl, J., Macas, J. (2013) –\n[RepeatExplorer: a Galaxy-based web server for genome-wide characterization of eukaryotic repetitive elements from next generation sequence reads.](http://bioinformatics.oxfordjournals.org/content/early/2013/02/01/bioinformatics.btt054.abstract)\n_Bioinformatics_\n### Examples of RepeatExplorer can be found in:\nMacas, J., Novak, P., Pellicer, J., Cizkova, J., Koblizkova, A., Neumann, P., Fukova, I., Dolezel, J., Kelly, L., Leitch, I. (2015) –\n[In depth characterization of repetitive DNA in 23 plant genomes reveals sources of genome size variation in the legume tribeFabeae.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0143424)\n_PLoS ONE_\n**10**\n: e0143424.\nDodsworth, S., Chase, M.W., Kelly, L.J., Leitch, I.J., Macas, J., Novak, P., Piednoël, M., Weiss-Schneeweiss, H., Leitch, A. (2015) –\n[Genomic repeat abundances contain phylogenetic signal](http://sysbio.oxfordjournals.org/content/64/1/112.full)\n.\n_Syst. Biol._\n**64**\n: 112-126.\nNovak, P., Hribova, E., Neumann, P., Koblizkova, A., Dolezel, J., Macas, J. (2014) –\n[Genome-wide analysis of repeat diversity across the family Musaceae](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0098918)\n.\n_PLoS ONE_\n**9**\n: e98918."
+    },
+    {
+      "url": "https://bitbucket.org/petrnovak/repex_tarean/src/devel/",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T21:29:54.145469+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "petrnovak/repex_tarean",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean"
+          },
+          "html": {
+            "href": "https://bitbucket.org/petrnovak/repex_tarean"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7Bd1a2fddb-7b45-4c64-a9fb-86ad1d15eeaa%7D?ts=2648104"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/petrnovak/repex_tarean.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:petrnovak/repex_tarean.git"
+            }
+          ],
+          "issues": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/issues"
+          },
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/petrnovak/repex_tarean/hooks"
+          }
+        },
+        "name": "repex_tarean",
+        "slug": "repex_tarean",
+        "description": "RepeatExplorer2 with TAREAN (Tandem Repeat Analyzer)",
+        "scm": "git",
+        "website": null,
+        "owner": {
+          "display_name": "Petr Novak",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7B653f7f5c-a494-4e02-b00c-665f1938ff7b%7D"
+            },
+            "avatar": {
+              "href": "https://secure.gravatar.com/avatar/145bf5698270e2f6fdff554354087d36?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FPN-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7B653f7f5c-a494-4e02-b00c-665f1938ff7b%7D/"
+            }
+          },
+          "type": "user",
+          "uuid": "{653f7f5c-a494-4e02-b00c-665f1938ff7b}",
+          "account_id": "557058:3b30e294-742b-43ce-9fe5-a08dba2bfd7d",
+          "nickname": "petrnovak"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{653f7f5c-a494-4e02-b00c-665f1938ff7b}",
+          "name": "Petr Novak",
+          "slug": "petrnovak",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/petrnovak/avatar/?ts=1543462262"
+            },
+            "html": {
+              "href": "https://bitbucket.org/petrnovak/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/petrnovak"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "REP",
+          "uuid": "{c195542e-1916-43af-aa79-4ca7310d9e46}",
+          "name": "RepeatExplorer",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/petrnovak/projects/REP"
+            },
+            "html": {
+              "href": "https://bitbucket.org/petrnovak/workspace/projects/REP"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/petrnovak/workspace/projects/REP/avatar/32?ts=1601887148"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2015-12-19T21:49:52.578219+00:00",
+        "updated_on": "2025-04-07T08:24:42.128665+00:00",
+        "size": 294629361,
+        "language": "",
+        "uuid": "{d1a2fddb-7b45-4c64-a9fb-86ad1d15eeaa}",
+        "mainbranch": {
+          "name": "devel",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": true,
+        "has_wiki": true
+      },
+      "readme_content": "# RepeatExplorer2 with TAREAN (Tandem Repeat Analyzer) #\n-------------------------------------------------------------------------------\n\n# NOTE: This repository was moved to  https://github.com/kavonrtep/repex_tarean\n\n\nNew version of RepeatExplorer with TAndem REpeat ANalyzer \n\n\n## Authors\nPetr Novak, Jiri Macas, Pavel Neumann\nBiology Centre CAS, Czech Republic\n\n\n## How to use RepeatExplorer2\n\nWe recommend to use RepeatExplorer2 through Galaxy based web interface on our\npublic server at address\n[https://galaxy-elixir.cerit-sc.cz](https://galaxy-elixir.cerit-sc.cz). This\nserver is provided as part of the [Elixir CZ project](https://www.elixir-czech.cz) and is maintained by CESNET\nand CERIT-SC that are participants of this project. Server provide sufficient\ncomputational resources for full scale RepeatExplorer2 or TAREAN analysis. This\nGalaxy server also include all necessary tools for data preprocessing and QC and\nsome additional tools for repeat annotation.\n\nStep by step protocols how to use RepeatExplorer on Galaxy server were published\nin [Nature Protocols](http://dx.doi.org/10.1038/s41596-020-0400-y)\n\nFree link to the full-text: [https://rdcu.be/b80Gr](https://rdcu.be/b80Gr)\n\nFour protocols are included:\n\n1. *De novo* repeat identiï¬cation in a single species\n2. Comparative repeat analysis in a set of species\n3. Development of satellite DNA probes for cytogenetic experiments\n4. Identiï¬cation of centromeric repeats based on ChIP-seq data\n\n\nIf you prefer to use command line version of RepeatExplorer2 and TAREAN, read the instruction below. \n\n## Change log\n\n[link](CHANGELOG.md)\n\n\n  \n## Installation ##\nTo use RepeatExplorer without installation, we recommend our freely\navailable Galaxy server at\n[https://repeatexplorer-elixir.cerit-sc.cz](https://repeatexplorer-elixir.cerit-sc.cz).\nThis server is provided in frame of the ELIXIR-CZ project. The Galaxy\nserver includes also additional tools useful for data preprocessing, quality control\nand genome annotation.\n\nFor installing command-line version, follow the instruction below:\n\n\nDownload source code using git command:\n\n\tgit clone https://bitbucket.org/petrnovak/repex_tarean.git\n\tcd repex_tarean\n    \nWe recommend to install dependencies using conda (conda can be installed using [miniconda](https://docs.conda.io/en/latest/miniconda.html)). The required environment can be prepared using command:\n\n    conda env create -f environment.yml\n\nThen activate the prepared environment using:\n   \n    conda activate repeatexplorer\n\nIn the `repex_tarean` direcory compile the source and prepare databases using:\n\n\tmake\n\nSupport for 32-bit executables is required. If you are using Ubuntu distribution you can add 32-bit support by running:\n\n    sudo dpkg --add-architecture i386\n    sudo apt-get update\n    sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386\n   \n\nTo verify the installation, run RepeatExplorer clustering on the provided example data:\n\n    ./seqclust -p -v tmp/clustering_output test_data/LAS_paired_10k.fas\n    \n\n### Running RepeatExplorer using Singularity:\nSingularity container is available from singularity hub. Multiple versions of\nrepeatexplorer are available. See [singularity](https://github.com/repeatexplorer/repex_tarean) conainted definiton for\navailable versions. To run latest version use:\n`shub://repeatexplorer/repex_tarean` or\n`shub://repeatexplorer/repex_tarean:latest`. To use specific version use e.g.\nshub://repeatexplorer/repex_tarean:0.3.8.dbaa07f\n\nExample of running RepeatExplorer2 using singularity:\n\nget help:\n\n    singularity exec shub://repeatexplorer/repex_tarean seqclust --help\n\n\nrun clustering in working directory:\n\n\n    mkdir working_dir && cd working_dir\n    # get test data - fasta file with paired reads in interlaced format\n    wget https://bitbucket.org/petrnovak/repex_tarean/raw/devel/test_data/LAS_paired_10k.fas\n    singularity exec --bind ${PWD}:/data/ shub://repeatexplorer/repex_tarean seqclust -p -v /data/re_output /data/LAS_paired_10k.fas\n    \n    \noutput will be locate in `working_dir/re_output`\n\n\n\n### Running RepeatExplorer using Docker container\nSingularity is prefered option but RepeatExplorer2 can be also run using Docker container((https://hub.docker.com/repository/docker/kavonrtep/repeatexplorer)) using following commands:\n\n\n    # see help:\n    docker run kavonrtep/repeatexplorer:2.3.8 /repex_tarean/seqclust --help\n    # create working directory\n    mkdir working_dir && cd working_dir\n    # get test data - fasta file withj paired reads in interlaced format\n    wget https://bitbucket.org/petrnovak/repex_tarean/raw/devel/test_data/LAS_paired_10k.fas\n    # run clustering on test data in working directory\n    docker run -v  ${PWD}:/data kavonrtep/repeatexplorer:2.3.8 /repex_tarean/seqclust -p -v /data/re_output /data/LAS_paired_10k.fas\n    # output will be locate in working_dir/re_output \n\n\n\n\n## Protein databases\n\nRepeatexplorer2 utilizes REXdb database of protein domains for repeat annotation and classification. Structure of the database is described at [http://repeatexplorer.org/](http://repeatexplorer.org/). REXdb is distributed together with RepeatExplorer source code (`database` directory)\n\n\n## RepeatExplorer command line options\n\n    usage: seqclust [-h] [-p] [-A] [-t] [-l LOGFILE] [-m {float range 0.0..100.0}]\n                    [-M {0,float range 0.1..1}] [-o {float range 30.0..80.0}]\n                    [-c CPU] [-s SAMPLE] [-P PREFIX_LENGTH] [-v OUTPUT_DIR]\n                    [-r MAX_MEMORY] [-d DATABASE DATABASE] [-C] [-k]\n                    [-a {2,3,4,5}]\n                    [-tax {VIRIDIPLANTAE3.0,VIRIDIPLANTAE2.2,METAZOA2.0,METAZOA3.0}]\n                    [-opt {ILLUMINA,ILLUMINA_DUST_OFF,ILLUMINA_SHORT,OXFORD_NANOPORE}]\n                    [-D {BLASTX_W2,BLASTX_W3,DIAMOND}]\n                    sequences\n    \n    RepeatExplorer:\n        Repetitive sequence discovery and clasification from NGS data\n    \n        \n    \n    positional arguments:\n      sequences\n    \n    optional arguments:\n      -h, --help            show this help message and exit\n      -p, --paired\n      -A, --automatic_filtering\n      -t, --tarean_mode     analyze only tandem reapeats without additional classification\n      -l LOGFILE, --logfile LOGFILE\n                            log file, logging goes to stdout if not defines\n      -m {float range 0.0..100.0}, --mincl {float range 0.0..100.0}\n      -M {0,float range 0.1..1}, --merge_threshold {0,float range 0.1..1}\n                            threshold for mate-pair based cluster merging, default 0 - no merging\n      -o {float range 30.0..80.0}, --min_lcov {float range 30.0..80.0}\n                            minimal overlap coverage - relative to longer sequence length, default 55\n      -c CPU, --cpu CPU     number of cpu to use, if 0 use max available\n      -s SAMPLE, --sample SAMPLE\n                            use only sample of input data[by default max reads is used\n      -P PREFIX_LENGTH, --prefix_length PREFIX_LENGTH\n                            If you wish to keep part of the sequences name,\n                             enter the number of characters which should be \n                            kept (1-10) instead of zero. Use this setting if\n                             you are doing comparative analysis\n      -v OUTPUT_DIR, --output_dir OUTPUT_DIR\n      -r MAX_MEMORY, --max_memory MAX_MEMORY\n                            Maximal amount of available RAM in kB if not set\n                            clustering tries to use whole available RAM\n      -d DATABASE DATABASE, --database DATABASE DATABASE\n                            fasta file with database for annotation and name of database\n      -C, --cleanup         remove unncessary large files from working directory\n      -k, --keep_names      keep sequence names, by default sequences are renamed\n      -a {2,3,4,5}, --assembly_min {2,3,4,5}\n                            Assembly is performed on individual clusters, by default \n                            clusters with size less then 5 are not assembled. If you \n                            want need assembly of smaller cluster set *assmbly_min* \n                            accordingly\n      -tax {VIRIDIPLANTAE3.0,VIRIDIPLANTAE2.2,METAZOA2.0,METAZOA3.0}, --taxon {VIRIDIPLANTAE3.0,VIRIDIPLANTAE2.2,METAZOA2.0,METAZOA3.0}\n                            Select taxon and protein database version\n      -opt {ILLUMINA,ILLUMINA_DUST_OFF,ILLUMINA_SHORT,OXFORD_NANOPORE}, --options {ILLUMINA,ILLUMINA_DUST_OFF,ILLUMINA_SHORT,OXFORD_NANOPORE}\n      -D {BLASTX_W2,BLASTX_W3,DIAMOND}, --domain_search {BLASTX_W2,BLASTX_W3,DIAMOND}\n                            Detection of protein domains can be performed by either blastx or\n                             diamond\" program. options are:\n                              BLASTX_W2 - blastx with word size 2 (slowest, the most sesitive)\n                              BLASTX_W3 - blastx with word size 3 (default)\n                              DIAMOND   - diamond program (significantly faster, less sensitive)\n                            To use this option diamond program must be installed in your PATH\n    \n\n\n## Galaxy toolshed\n\nRepeatExplorer can be installed on Galaxy server from toolshed repository [ https://toolshed.g2.bx.psu.edu/view/petr-novak/repeatexplorer2]( https://toolshed.g2.bx.psu.edu/view/petr-novak/repeatexplorer2).\n\n## Reproducibility\nTo make clustering reproducible between runs with the \nsame data, environment variable PYTHONHASHSEED must be set:\n\n\texport PYTHONHASHSEED=0\n    \n## Disk space requirements\nLarge sqlite database for temporal data is created in OS-specific temp directory- usually /tmp/ \nTo use alternative location, it is necessary to specify `TEMP` environment variable.\n\n## CPU and RAM requirements\n\nResources requirements can be set either from command line arguments `--max-memory` and `--cpu` or\nusing environment variables `TAREAN_MAX_MEM` and `TAREAN_CPU`. If not set, the pipeline will use all\navailable resources\n\n## How to cite\n\nIf you use RepeatExplorer for general repeat characterization in your work please cite:\n\n - [Novak, P., Neumann, P., Pech, J., Steinhaisl, J., Macas, J. (2013) - RepeatExplorer: a Galaxy-based web server for genome-wide characterization of eukaryotic repetitive elements from next generation sequence read. Bioinformatics 29:792-793](http://bioinformatics.oxfordjournals.org/content/29/6/792)\n\nor\n\n - [Novak, P., Neumann, P., Macas, J. (2010) - Graph-based clustering and characterization of repetitive sequences in next-generation sequencing data. BMC Bioinformatics 11 :37](http://www.biomedcentral.com/1471-2105/11/378)\n\nIf you use TAREAN for satellite detection and characterization please cite:\n\n - [Novak, P., Robledillo, L.A.,Koblizkova, A., Vrbova, I., Neumann, P., Macas, J. (2017) - TAREAN: a computational tool for identification and characterization of satellite DNA from unassembled short reads. Nucleic Acid Research](https://doi.org/10.1093/nar/gkx257)\n \n"
+    },
+    {
+      "url": "http://repeatexplorer.org/?page_id=125",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:29:55.522150+00:00",
+      "content": "## Presentations and training material from the 11th RepeatExplorer workshop (May 2023):\n## Presentations from the 10th RepeatExplorer workshop (May 2022):\n## Presentations from the 9th RepeatExplorer workshop (May/June 2021):\n### Video tutorials for practical training during the 9th RepeatExplorer workshop"
+    }
+  ]
+}

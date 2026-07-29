@@ -1,0 +1,117 @@
+{
+  "case_id": "splicemap__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/splicemap/cmd/3.3.5.2",
+    "created_at": "2025-04-02T11:55:29.262909",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:55:50.729735",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/splicemap/cmd/3.3.5.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "splicemap",
+      "type": "cmd",
+      "version": [
+        "3.3.5.2"
+      ],
+      "label": [
+        "splicemap"
+      ],
+      "links": [],
+      "webpage": [
+        "https://web.stanford.edu/group/wonglab/SpliceMap"
+      ],
+      "download": [
+        "https://web.stanford.edu/group/wonglab/SpliceMap/SpliceMap3352_linux-64.zip"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://web.stanford.edu/group/wonglab/SpliceMap/SpliceMap3352_linux-64.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Detects splice junctions from RNA-seq data. This method does not depend on any existing annotation of gene structures and is capable of finding novel splice junctions with high sensitivity and specificity. It can handle long reads (50–100 nt) and can exploit paired-read information to improve mapping accuracy."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bowtie"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/splicemap/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/splicemap/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://web.stanford.edu/group/wonglab/SpliceMap",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Custom",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a64fd3b8acd1a2f9b5f9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/splicemap/cmd/3.3.5.2"
+  },
+  "evidence": [
+    {
+      "url": "https://web.stanford.edu/group/wonglab/SpliceMap",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:01:02.155588+00:00",
+      "content": "# SpliceMap\n* SpliceMap is a_de novo_splice junction discoveryand alignment tool. It offers high sensitivity and supportfor arbitrary RNA-seq read lengths.\nLatest News: SpliceMap 3.3.5.2 -- Faster and more accurate ...\n[read more](index.html#news)\n## Getting Started\nThese simple steps will help you integrate SpliceMap into your transcriptomics analysis pipeline.\n* Read the[requirements](requirements.html)for running SpliceMap.\n* [Download](download.html)and set-up the SpliceMap package\n* Follow the[tutorial](tutorial.html)to see how SpliceMap works on some example data.\n* Check the[manual](manual.html)if anything is unclear.\n* You're ready, Happy SpliceMapping!\n## Publication\nKin Fai Au, Hui Jiang, Lan Lin, Yi Xing, and Wing Hung Wong\n**Detection of splice junctions from paired-end RNA-seq data by SpliceMap**\n_Nucleic Acids Research_\n, Advance access published on April 5, 2010. [\n[preprint](SpliceMap.pdf)\n]\n## Latest News\n### 10-23-2010: SpliceMap 3.3.5.2 Released\nThis release fixes a bug regarding multi-hits.\n* (another) Multi-hit bug fix\n### 10-1-2010: SpliceMap 3.3.5.1 Released\nThis release fixes a bug regarding multi-hits and has some new features.\n* Multi-hit bug fix\n* New option \"max_multi_hit\" specifies the maximum number of multi-hits allowed\n    in the seeding (not the full reads).\n* Small formatting issue in SAM/coveraege file fixed\n### 9-20-2010: SpliceMap 3.3.5 Released\nThis release has a large part re-implemented for increased reliability and speed. There are \n    also new options to improve the alignment. Future versions will focus on improving the alignment\n    sensitivity by rescuing some pair reads. In the next point release we will try to associate junctions\n    with an annotated gene name.\n* Able to set the number of maximum number of mismatches in each read\n* SAM output shows the number of mismatches in each read\n* SAM output shows where the mismatches lie\n* SAM output shows the number of soft clipped bases in each read\n* Able to set the number of maximum number of bases clipped in each read\n* SAM output shows the number multiple hits of each read\n* SAM output indicates the inferred insert size\n* SAM output correctly indicates if a pair is not mapped\n* Memory usage much less dependent on total number of reads\n* Non-unique coverage outputted by default, this is no longer an option and requires no extra memory\n* Includes latest version of Bowtie (0.12.7)\n### 9-5-2010: SpliceMap 3.3.3.2 Released\nThis release reduces the memory requirement significantly for large datasets, improves \n    stability and introduces some new features. The next version will further reduce \n    memory consumption.\n* Support for almost unlimited number of chromosomes and read files\n* Able to read concatenated genome files (you and even mix and match multiple FASTA reference files)\n* Checks bowtie index to make sure it is valid\n* Able to map 'bad' reads with residual adaptor sequences\n* Stability improvements\n* Reduced memory consumption\n### 8-23-2010: Memory usage issue\nNote that SpliceMap 3.3.3.1 uses over 50GB for 200 million reads. In the next version we\n    will reduce this requirement significantly.\n### 8-19-2010: SpliceMap 3.3.3.1 Released\nThis release fixed a bug in the SAM file output of quality scores.\n### 8-18-2010: SpliceMap 3.3.3 Released\nSpliceMap 3.3.3 bring a number of new features. Most notable is the support for uneven \n    read lengths in both pairs. For example, if reads in your pairs range from [50-73bp] due to trimming, SpliceMap\n    will happily align them. Upcoming features in future releases include a \"NM\" tag for each read \n    in the SAM file, support for concatenated genome files and options for extra specificity from long reads. \n    The changes in 3.3.3 are listed below:\n* Support for trimmed reads with uneven length\n* Option to run multiple chromosomes are the same time (at the cost of memory) [num_chromosome_together]\n* Read quality is now copied to the SAM file\n* Read names are copied to the SAM file\n* Option to change the location of \"temp\" and \"output\" folders\n* Non-unique hits are marked with MAPQ = 0 in the SAM file\n* Faster alignment by ignoring redundant reads\n* Bowtie index is automatically built, if it is not found\n* SAM file sorted properly for cufflinks\n* Less verbose, output logs redirected to \"debug_logs\" folder\n* More checking of reads/genome\n### 7-6-2010: SpliceMap 3.3.1.3 Released -- Single-read bug**fixed**\n[SpliceMap 3.3.1.3](download.html)\nfixes the single-read bug. Now, you may use single-read data just like pair-reads. \n    The next update of SpliceMap will be quite significant (so may take a while).\n* Also fixed a bug with the display of \"max_intron\" and \"min_intron\"\n### 7-2-2010: Single-read bug\nThere has been a bug discovered regarding the use of single-reads. When the new code was added \n    for improved long pair-reads, it was not updated for single-reads by me (John Mu). Very sorry about that!\n    There have been a number of problems as a result of this for people who use single-reads, including not\n    discovering many junctions.\nA fixed version will be out in a few days, with an announcement.\nPlease note: If you use pair-reads, there is nothing to be worried about. It is fine.\n### 6-30-2010: SpliceMap 3.3.1.2 Released\nSpliceMap 3.3.1.2 fixes some bugs and adresses compatibility issues. If you have an older system\n    and had problems running previous version of SpliceMap, this version might help. SAMtools now\n    works properly with the SAM output.\n* Removed trailing tab from the SAM output. If you have existing SAM files and do not want to\n    re-run SpliceMap, simply strip off the last tab character and the file will work with SAMtools.\n* Addressed a file handling issue with older versions of g++\n* Binaries are now compiled by default by an older version of g++ for maximum compatibility. If\n    you have a newer version of linux, I suggest you recompile the binaries with \"install.sh\" and\n    \"install-bowtie.sh\" for maximum performance.\n### 6-17-2010: SpliceMap 3.3.1 Released\nSpliceMap 3.3.1 is a bug fix release. There were some problems with the new wild-card expression\n    for chromosome files so we have reverted to the old one and added an option in the .cfg file.\n* Reverted to using \"chr*.fa\" to detect chromosome by default.\n* Added \"chromosome_wildcard\" option to the .cfg file for people with chromosome in different formats\nFor detailed information about this release, please see the\n[release notes](download.html#3.3.1)\n.\n### 6-14-2010: SpliceMap 3.3 Released\nSpliceMap 3.3 brings major improvements to sensitivity when aligning longer reads. The 3.3.x strain\n    will next add more reliable handling of file formats as well as handling of read quality. In future\n    versions we will add an option to use the extra information in the long reads to improve specificity\n    rather than sensitivity.\n* Up to**40%+**improved sensitivity when using long reads (100bp+) compared to SpliceMap 3.2.2, see the effect in[features](features.html)\n* Added a section describing the optional[filters](filters.html).\n* Added options in the[.cfg file](cfg.html):Intron sizeclipping of bases from the front (as well as end) of read\n* Some minor fixes to the SAM output\nFor detailed information about this release, please see the\n[release notes](download.html#3.3)\n.\n### 6-5-2010: SpliceMap 3.2.2 Released\nSpliceMap 3.2.2 is another minor release, it fixes some issues people had with compiling \n    on the latest version of g++ (4.4.3). The next version will include some fixes to improve sensitivity \n    with long reads (100bp+).\n* Added some libraries\n* Added better instructions on how to build from source (it seems that this is necessary for many non-mac users)\nFor detailed information about this release, please see the\n[release notes](download.html#3.2.2)\n.\n### 6-1-2010: SpliceMap 3.2.1 Released\nSpliceMap 3.2.1 fixes some minor problems. If you are not currently experiencing issues you can \n    skip this release.\nFor detailed information about this release, please see the\n[release notes](download.html#3.2.1)\n.\n### 5-31-2010: SpliceMap 3.2 Released\nSpliceMap 3.2 includes Bowtie support and usability improvements. The next version \n      will continue to add support for more read formats and mappers. Major changes for this version \n      include:\n* Fixed bug in SAM output flags\n* Bowtie support for reads mapping, much faster.\n* Mac OS X support. (This is experimental, but considering development was done on a Mac, you should be safe)\n* Support for FASTQ and FASTA file formats. However, read quality is not preserved. This will be added in the next version.\n* Uses configuration file, instead of command line input. Please see[tutorial](tutorial.html).\n* Updated manual to remove sections that end-users won't really need\n* Removed support for running SpliceMap on a single chromosome. However, you can still do this by \n      making your own Bowtie-index and genome directory for that chromosome.\nFor detailed information about this release, please see the\n[release notes](download.html#3.2)\n.\n### 5-18-2010: SpliceMap 3.1.1 Released\nSpliceMap 3.1.1 brings SAM output support and many general improvements. The next version \n      will add support for more read mappers such as Bowtie and BWA. Major changes for this version \n      include:\n* SAM format support, you may now select an option to output the read alignments in SAM\n      format as well as .bed format.\n* Optional filtering of the junctions outputted as outlined in the paper is included.\n* More accurate coverage output\n* .bed output is now colored for easy viewing\n* Executable name changed from \"SpliceMapCC\" to \"SpliceMap\"\n* Fixed bugs relating to the handling of long reads. If your data did to run properly before please try again.\nFor detailed information about this release, please see the\n[release notes](download.html#3.1.1)\n.\n### 5-15-2010: New Website!\nThe website has been completely redesigned for easy navigation. A new tutorial and getting started\n      guide is included for your convenience."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:01:05.003413+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nsplicemap\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nsplicemap\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nsplicemap\n:\n<\ntag\n>\n(see\n[splicemap/tags](https://quay.io/repository/biocontainers/splicemap?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/splicemap/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/splicemap/README.html)"
+    }
+  ]
+}

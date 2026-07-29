@@ -1,0 +1,428 @@
+{
+  "case_id": "cats__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/cats/suite/None,biotools/cats/web/None,github/CATS/None/None,bioconductor/cats/lib/0.99.0",
+    "data": {
+      "name": "cats",
+      "type": [
+        "lib",
+        "web",
+        "suite"
+      ],
+      "version": [
+        "None",
+        "0.99.0"
+      ],
+      "label": [
+        "CATS",
+        "Crop Analyis Tools Suite (CATS)"
+      ],
+      "links": [],
+      "webpage": [
+        "https://cats.ipk-gatersleben.de/",
+        "https://github.com/guldenolgun/CATS"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/guldenolgun/CATS",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://git.bioconductor.org/packages/CATS",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A unification of several software tools for sequence analysis developed at the IPK Gatersleben. The web BLAST server utilizes a homology search against the current cereal genome sequence resources (barley, rye and bread wheat). Kmasker plants is able to mask sequences originating from ten agronomically important plants based on mathematical defined repeats, furthermore, selection of sequences applicable for guideRNA construction for genome editing (CRISPR) or for fluorescence in situ hybridization is also possible. MISA web searches a nucleotide sequence for microsatellites and is able generate molecular markers or primer. Within BRIDGE the complete barley collection of the IPK genebank can be visually explored in an interactive manner through diversity, certain phenotyped traits, and based on sequence polymorphisms. The barley genome explorer (BARLEX) is a system to visually inspect the reference genome sequence of barley.",
+        "Cancer Specific Transcriptomic Signature.",
+        "Gene signature refers to a set of genes whose expression characterizes the activity of a specific biological process or a cell state, e.g., EMT, proliferation, stemness, etc. Gene signatures are widely used to infer the state of a biological system based on transcriptomic data. However, the available gene signatures lack tissue or cellular context. Here, we developed a tool - CATS (Cancer Specific Transcriptomic Signature) which, given a hallmark (or any other) context-agnostic reference geneset, and a specific cancer context, aims to identify a partially overlapping geneset that is likely to represent the activity of the hallmark process in the specific context. Such a contextualization, or mapping, is based on three premises: (1) preferential connectivity to the reference geneset in the PPI, (2) preferential co-expression with the reference geneset in the specific context, and additionally (3) differential upregulation of the gene in the particular context."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "stats",
+        "R (>= 4.4.0)",
+        "WGCNA",
+        "SummarizedExperiment"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "denbi-gcbn",
+        "de.NBI"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "readme",
+          "url": "https://github.com/guldenolgun/CATS/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Other",
+          "url": "http://choosealicense.com/licenses/other/"
+        },
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "info@ipk-gatersleben.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "guldenolgun",
+          "email": "32208882+guldenolgun@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Gulden Olgun",
+          "email": "gulden@cs.bilkent.edu.tr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Mahfuza Sharmin",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Sridhar Hannenhalli",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/operation_2403"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "CATS"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://cats.ipk-gatersleben.de/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:33:44.995160+00:00",
+      "content": "Crop Analysis Tools Suite"
+    },
+    {
+      "url": "https://github.com/guldenolgun/CATS",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:33:48.533896+00:00",
+      "repo_metadata": {
+        "id": 921821722,
+        "node_id": "R_kgDONvHiGg",
+        "name": "CATS",
+        "full_name": "guldenolgun/CATS",
+        "private": false,
+        "owner": {
+          "login": "guldenolgun",
+          "id": 32208882,
+          "node_id": "MDQ6VXNlcjMyMjA4ODgy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32208882?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/guldenolgun",
+          "html_url": "https://github.com/guldenolgun",
+          "followers_url": "https://api.github.com/users/guldenolgun/followers",
+          "following_url": "https://api.github.com/users/guldenolgun/following{/other_user}",
+          "gists_url": "https://api.github.com/users/guldenolgun/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/guldenolgun/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/guldenolgun/subscriptions",
+          "organizations_url": "https://api.github.com/users/guldenolgun/orgs",
+          "repos_url": "https://api.github.com/users/guldenolgun/repos",
+          "events_url": "https://api.github.com/users/guldenolgun/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/guldenolgun/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/guldenolgun/CATS",
+        "description": "Cancer Specific Transcriptomic Signature",
+        "fork": false,
+        "url": "https://api.github.com/repos/guldenolgun/CATS",
+        "forks_url": "https://api.github.com/repos/guldenolgun/CATS/forks",
+        "keys_url": "https://api.github.com/repos/guldenolgun/CATS/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/guldenolgun/CATS/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/guldenolgun/CATS/teams",
+        "hooks_url": "https://api.github.com/repos/guldenolgun/CATS/hooks",
+        "issue_events_url": "https://api.github.com/repos/guldenolgun/CATS/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/guldenolgun/CATS/events",
+        "assignees_url": "https://api.github.com/repos/guldenolgun/CATS/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/guldenolgun/CATS/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/guldenolgun/CATS/tags",
+        "blobs_url": "https://api.github.com/repos/guldenolgun/CATS/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/guldenolgun/CATS/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/guldenolgun/CATS/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/guldenolgun/CATS/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/guldenolgun/CATS/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/guldenolgun/CATS/languages",
+        "stargazers_url": "https://api.github.com/repos/guldenolgun/CATS/stargazers",
+        "contributors_url": "https://api.github.com/repos/guldenolgun/CATS/contributors",
+        "subscribers_url": "https://api.github.com/repos/guldenolgun/CATS/subscribers",
+        "subscription_url": "https://api.github.com/repos/guldenolgun/CATS/subscription",
+        "commits_url": "https://api.github.com/repos/guldenolgun/CATS/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/guldenolgun/CATS/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/guldenolgun/CATS/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/guldenolgun/CATS/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/guldenolgun/CATS/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/guldenolgun/CATS/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/guldenolgun/CATS/merges",
+        "archive_url": "https://api.github.com/repos/guldenolgun/CATS/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/guldenolgun/CATS/downloads",
+        "issues_url": "https://api.github.com/repos/guldenolgun/CATS/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/guldenolgun/CATS/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/guldenolgun/CATS/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/guldenolgun/CATS/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/guldenolgun/CATS/labels{/name}",
+        "releases_url": "https://api.github.com/repos/guldenolgun/CATS/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/guldenolgun/CATS/deployments",
+        "created_at": "2025-01-24T17:21:08Z",
+        "updated_at": "2026-03-28T12:40:42Z",
+        "pushed_at": "2026-03-28T12:40:39Z",
+        "git_url": "git://github.com/guldenolgun/CATS.git",
+        "ssh_url": "git@github.com:guldenolgun/CATS.git",
+        "clone_url": "https://github.com/guldenolgun/CATS.git",
+        "svn_url": "https://github.com/guldenolgun/CATS",
+        "homepage": null,
+        "size": 3826,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "Cancer Specific Transcriptomic Signature (CATS)\n================\n\n## General Information\n\nGene signature refers to a set of genes whose expression characterizes\nthe activity of a specific biological process or a cell state, e.g.,\nEMT, proliferation, stemness, etc. Gene signatures are widely used to\ninfer the state of a biological system based on transcriptomic data.\nHowever, the available gene signatures lack tissue or cellular context.\nHere, we developed a tool - CATS (Cancer Specific Transcriptomic\nSignature) which, given a hallmark (or any other) context-agnostic\nreference geneset, and a specific cancer context, aims to identify a\npartially overlapping geneset that is likely to represent the activity\nof the hallmark process in the specific context. Such a\ncontextualization, or mapping, is based on three premises: (1)\npreferential connectivity to the reference geneset in the PPI, (2)\npreferential co-expression with the reference geneset in the specific\ncontext, and additionally (3) differential upregulation of the gene in\nthe particular context.\n\n## Installation\n\nTo install and load CATS:\n\n``` r\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\n\nBiocManager::install(\"CATS\")\n```\n\nTo load the CATS:\n\n``` r\nlibrary(CATS)\n```\n\nTo load the data:\n\n``` r\ndata(\"gene_expression\", package = \"CATS\")\ndata(\"DE_genes\",        package = \"CATS\")\ndata(\"signature\",       package = \"CATS\")\ndata(\"human_PPIN\",      package = \"CATS\")\n```\n\nMoreover, CATS can be downloaded from the \\[GitHub repository\\]\n(<https://github.com/guldenolgun/CATS>).\n\n## Running the pipeline step-by-step\n\n### Step 0: Data preparation\n\nIn this step, we need to separate the signature gene expression from the\nrest of the gene expression.\n\n``` r\nstep0 <- getSignatureGenes(signature, gene_expression)\n```\n\n### Step 1: Context-Agnostic Expansion\n\nGiven the signature geneset and the PPI network, for each gene g not in\nsignature geneset, we calculated the ratio between the fraction of genes\nin the signature gene set that are connected with g and the fraction of\ngenes genome-wide that are connected with g. If the ratio is \\>= `FCCut`\nparameter and the g is connected to at least `pCut` parameter of the\ngiven signature set, we include gene g into a new expanded set called\nSig-PPI-Expanded.\n\n``` r\nstep1 <- ContextAgnosticExpansion(expressionList = step0, \n                                    PPI = human_PPIN,  \n                                    pCut = 0.001, \n                                    FCCut = 0.2)\n```\n\n### Step 2: Context-Specific Expansion\n\nTo construct a network based on gene-gene correlation, for a given\ncancer cohort, the correlation cut-off is based on the percentile that\nthe user provided in the `quantileCut` parameter of randomly sampled\n(sampling number is controlled by the `sizeOfSampling` parameter) gene\npairs must be calculated and constructed a co-expression network based\non this threshold.\n\n``` r\ncorr_cut <- getCorr(geneExp = gene_expression, \n                    sizeOfSampling = 100,\n                    quantileCut = 0.95)\n```\n\nSimilar to the step 1, for each gene g that is not in Sig-PPI-Expanded,\nthe user should calculate the ratio between the fraction of genes in\nSig-PPI-Expanded that are connected with g and the fraction of genes\ngenome-wide that are connected with g. If the ratio is \\>= `FCCut` and\nthe g is connected to at least `pCut` parameter of Sig-PPI-Expanded, we\ninclude gene g into a new expanded set called Sig-PPI-CoExp-Expanded.\n\n``` r\nstep2 <- ContextSpecificExpansion(expressionList = step1, \n                                    corCutOff = 0.3, \n                                    FCCut = 3, \n                                    fracCut = 0.05, \n                                    nThread = 5)\n```\n\n### Step 3: Pruning\n\nFinally, the user can prune the Sig-PPI-CoExp-Expanded by retaining only\nthe differentially expressed genes which is controlled by `DESet`.\n\n``` r\nstep3 <- getDEgenes(geneList = step2, DESet = DE_genes)\n```\n\n## Running the whole pipeline\n\nThe user can run the whole pipeline by calling `runCATS` function.\n\n``` r\nresult <- runCATS(signature = signature, \n                    geneExp = gene_expression, \n                    PPI = human_PPIN, \n                    DESet = DE_genes,\n                    pCut = 0.01)\n```\n\n## Session Info\n\n``` r\nsessionInfo()\n```\n"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/CATS",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T22:33:50.151601+00:00"
+    },
+    {
+      "url": "https://github.com/guldenolgun/CATS/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:33:51.270793+00:00",
+      "repo_metadata": {
+        "id": 921821722,
+        "node_id": "R_kgDONvHiGg",
+        "name": "CATS",
+        "full_name": "guldenolgun/CATS",
+        "private": false,
+        "owner": {
+          "login": "guldenolgun",
+          "id": 32208882,
+          "node_id": "MDQ6VXNlcjMyMjA4ODgy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32208882?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/guldenolgun",
+          "html_url": "https://github.com/guldenolgun",
+          "followers_url": "https://api.github.com/users/guldenolgun/followers",
+          "following_url": "https://api.github.com/users/guldenolgun/following{/other_user}",
+          "gists_url": "https://api.github.com/users/guldenolgun/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/guldenolgun/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/guldenolgun/subscriptions",
+          "organizations_url": "https://api.github.com/users/guldenolgun/orgs",
+          "repos_url": "https://api.github.com/users/guldenolgun/repos",
+          "events_url": "https://api.github.com/users/guldenolgun/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/guldenolgun/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/guldenolgun/CATS",
+        "description": "Cancer Specific Transcriptomic Signature",
+        "fork": false,
+        "url": "https://api.github.com/repos/guldenolgun/CATS",
+        "forks_url": "https://api.github.com/repos/guldenolgun/CATS/forks",
+        "keys_url": "https://api.github.com/repos/guldenolgun/CATS/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/guldenolgun/CATS/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/guldenolgun/CATS/teams",
+        "hooks_url": "https://api.github.com/repos/guldenolgun/CATS/hooks",
+        "issue_events_url": "https://api.github.com/repos/guldenolgun/CATS/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/guldenolgun/CATS/events",
+        "assignees_url": "https://api.github.com/repos/guldenolgun/CATS/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/guldenolgun/CATS/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/guldenolgun/CATS/tags",
+        "blobs_url": "https://api.github.com/repos/guldenolgun/CATS/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/guldenolgun/CATS/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/guldenolgun/CATS/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/guldenolgun/CATS/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/guldenolgun/CATS/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/guldenolgun/CATS/languages",
+        "stargazers_url": "https://api.github.com/repos/guldenolgun/CATS/stargazers",
+        "contributors_url": "https://api.github.com/repos/guldenolgun/CATS/contributors",
+        "subscribers_url": "https://api.github.com/repos/guldenolgun/CATS/subscribers",
+        "subscription_url": "https://api.github.com/repos/guldenolgun/CATS/subscription",
+        "commits_url": "https://api.github.com/repos/guldenolgun/CATS/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/guldenolgun/CATS/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/guldenolgun/CATS/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/guldenolgun/CATS/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/guldenolgun/CATS/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/guldenolgun/CATS/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/guldenolgun/CATS/merges",
+        "archive_url": "https://api.github.com/repos/guldenolgun/CATS/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/guldenolgun/CATS/downloads",
+        "issues_url": "https://api.github.com/repos/guldenolgun/CATS/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/guldenolgun/CATS/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/guldenolgun/CATS/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/guldenolgun/CATS/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/guldenolgun/CATS/labels{/name}",
+        "releases_url": "https://api.github.com/repos/guldenolgun/CATS/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/guldenolgun/CATS/deployments",
+        "created_at": "2025-01-24T17:21:08Z",
+        "updated_at": "2026-03-28T12:40:42Z",
+        "pushed_at": "2026-03-28T12:40:39Z",
+        "git_url": "git://github.com/guldenolgun/CATS.git",
+        "ssh_url": "git@github.com:guldenolgun/CATS.git",
+        "clone_url": "https://github.com/guldenolgun/CATS.git",
+        "svn_url": "https://github.com/guldenolgun/CATS",
+        "homepage": null,
+        "size": 3826,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "Cancer Specific Transcriptomic Signature (CATS)\n================\n\n## General Information\n\nGene signature refers to a set of genes whose expression characterizes\nthe activity of a specific biological process or a cell state, e.g.,\nEMT, proliferation, stemness, etc. Gene signatures are widely used to\ninfer the state of a biological system based on transcriptomic data.\nHowever, the available gene signatures lack tissue or cellular context.\nHere, we developed a tool - CATS (Cancer Specific Transcriptomic\nSignature) which, given a hallmark (or any other) context-agnostic\nreference geneset, and a specific cancer context, aims to identify a\npartially overlapping geneset that is likely to represent the activity\nof the hallmark process in the specific context. Such a\ncontextualization, or mapping, is based on three premises: (1)\npreferential connectivity to the reference geneset in the PPI, (2)\npreferential co-expression with the reference geneset in the specific\ncontext, and additionally (3) differential upregulation of the gene in\nthe particular context.\n\n## Installation\n\nTo install and load CATS:\n\n``` r\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\n\nBiocManager::install(\"CATS\")\n```\n\nTo load the CATS:\n\n``` r\nlibrary(CATS)\n```\n\nTo load the data:\n\n``` r\ndata(\"gene_expression\", package = \"CATS\")\ndata(\"DE_genes\",        package = \"CATS\")\ndata(\"signature\",       package = \"CATS\")\ndata(\"human_PPIN\",      package = \"CATS\")\n```\n\nMoreover, CATS can be downloaded from the \\[GitHub repository\\]\n(<https://github.com/guldenolgun/CATS>).\n\n## Running the pipeline step-by-step\n\n### Step 0: Data preparation\n\nIn this step, we need to separate the signature gene expression from the\nrest of the gene expression.\n\n``` r\nstep0 <- getSignatureGenes(signature, gene_expression)\n```\n\n### Step 1: Context-Agnostic Expansion\n\nGiven the signature geneset and the PPI network, for each gene g not in\nsignature geneset, we calculated the ratio between the fraction of genes\nin the signature gene set that are connected with g and the fraction of\ngenes genome-wide that are connected with g. If the ratio is \\>= `FCCut`\nparameter and the g is connected to at least `pCut` parameter of the\ngiven signature set, we include gene g into a new expanded set called\nSig-PPI-Expanded.\n\n``` r\nstep1 <- ContextAgnosticExpansion(expressionList = step0, \n                                    PPI = human_PPIN,  \n                                    pCut = 0.001, \n                                    FCCut = 0.2)\n```\n\n### Step 2: Context-Specific Expansion\n\nTo construct a network based on gene-gene correlation, for a given\ncancer cohort, the correlation cut-off is based on the percentile that\nthe user provided in the `quantileCut` parameter of randomly sampled\n(sampling number is controlled by the `sizeOfSampling` parameter) gene\npairs must be calculated and constructed a co-expression network based\non this threshold.\n\n``` r\ncorr_cut <- getCorr(geneExp = gene_expression, \n                    sizeOfSampling = 100,\n                    quantileCut = 0.95)\n```\n\nSimilar to the step 1, for each gene g that is not in Sig-PPI-Expanded,\nthe user should calculate the ratio between the fraction of genes in\nSig-PPI-Expanded that are connected with g and the fraction of genes\ngenome-wide that are connected with g. If the ratio is \\>= `FCCut` and\nthe g is connected to at least `pCut` parameter of Sig-PPI-Expanded, we\ninclude gene g into a new expanded set called Sig-PPI-CoExp-Expanded.\n\n``` r\nstep2 <- ContextSpecificExpansion(expressionList = step1, \n                                    corCutOff = 0.3, \n                                    FCCut = 3, \n                                    fracCut = 0.05, \n                                    nThread = 5)\n```\n\n### Step 3: Pruning\n\nFinally, the user can prune the Sig-PPI-CoExp-Expanded by retaining only\nthe differentially expressed genes which is controlled by `DESet`.\n\n``` r\nstep3 <- getDEgenes(geneList = step2, DESet = DE_genes)\n```\n\n## Running the whole pipeline\n\nThe user can run the whole pipeline by calling `runCATS` function.\n\n``` r\nresult <- runCATS(signature = signature, \n                    geneExp = gene_expression, \n                    PPI = human_PPIN, \n                    DESet = DE_genes,\n                    pCut = 0.01)\n```\n\n## Session Info\n\n``` r\nsessionInfo()\n```\n"
+    }
+  ]
+}

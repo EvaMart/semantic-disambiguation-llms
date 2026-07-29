@@ -1,0 +1,68 @@
+{
+  "case_id": "sshmm__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/sshmm/cmd/1.0.7,toolshed/sshmm/cmd/1.0.7",
+    "data": {
+      "name": "sshmm",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.7"
+      ],
+      "label": [
+        "ssHMM"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "- RNA sequence-structure motif finder."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n    ssHMM is an RNA motif finder that recovers sequence-structure motifs from RNA-binding protein data, such as CLIP-Seq data. The tool input consists of a BED file with genomic binding regions and the corresponding genome reference FASTA file. For structure prediction, the user can select between RNAshapes and RNAstructures. Advanced parameters can be set for both the preprocessing and the training stage.\n    \n    The output consists of a graph showing the found sequence motifs for the 5 structural contexts multiloop, hairpin, stem, internal loop, and exterior loop (output in .png format). The height of the nucleotides corresponds to their emission probabilities, while the thickness of the arrows corresponds to their transition probabilities. Additional files (intermediate, logo, model, raw) can be selected for output in the \"Output options\" section.\n\n    For more details have a look at the online documentation:\n\n    http://sshmm.readthedocs.io/en/latest/index.html\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e6c2db4737f097793371f9"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

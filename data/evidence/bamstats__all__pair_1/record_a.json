@@ -1,0 +1,163 @@
+{
+  "case_id": "bamstats__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/bamstats/web/1.0.0",
+    "created_at": "2025-04-02T12:52:39.922993",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:35:26.914567",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/bamstats/web/1.0.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "bamstats",
+      "type": "web",
+      "version": [
+        "1.0.0"
+      ],
+      "label": [
+        "bamstats"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.htslib.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Generate mapping statistics from the bam file."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "galaxyPasteur",
+        "SAMtools"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "BAM",
+          "uri": "http://edamontology.org/format_2572",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Galaxy Support Team",
+          "email": "galaxy@pasteur.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a6f3d3b8acd1a2f9b658"
+        },
+        {
+          "$oid": "67e2bc0c57d529f68e72a1ef"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/bamstats/web/1.0.0"
+  },
+  "evidence": [
+    {
+      "url": "http://www.htslib.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:22:23.249961+00:00",
+      "content": "# Samtools\nSamtools is a suite of programs for interacting with high-throughput sequencing data. It consists of three separate repositories:\nSamtools\nReading/writing/editing/indexing/viewing SAM/BAM/CRAM format\nBCFtools\nReading/writing BCF2/VCF/gVCF files and calling/filtering/summarising SNP and short indel sequence variants\nHTSlib\nA C library for reading/writing high-throughput sequencing data\nSamtools and BCFtools both use HTSlib internally, but these source packages contain their own copies of htslib so they can be built independently."
+    }
+  ]
+}

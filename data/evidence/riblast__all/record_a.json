@@ -1,0 +1,258 @@
+{
+  "case_id": "riblast__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/riblast/cmd/None",
+    "created_at": "2025-04-02T12:30:35.805600",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:59:34.679781",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/riblast/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "riblast",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RIblast"
+      ],
+      "links": [],
+      "webpage": [
+        "https://funpopgen.github.io/veqtl-mapper/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An ultrafast RNA–RNA interaction prediction system based on a seed-and-extension approach."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/fukunagatsu/RIblast",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Tsukasa Fukunag",
+          "email": "t.fukunaga@kurenai.waseda.jp",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Michiaki Hamada",
+          "email": "mhamada@waseda.jp",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acids",
+          "uri": "http://edamontology.org/topic_0077"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Residue contact prediction",
+          "uri": "http://edamontology.org/operation_0272"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a5910e2f3aa0b3b8ceb"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/riblast/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://funpopgen.github.io/veqtl-mapper/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:35:15.637665+00:00",
+      "content": "# veqtl-mapper\nGenetic loci which are associated with the variance, rather than the mean, of a trait are known as v-eQTL. These can indicate the presence of genetic interactions, gene-environment interactions, parent of origin effects, linkage with mean effect variants, or canalisation. This package provides a tool for discovering these loci affecting molecular phenotypes. A paper accompanying this software can be found\n[here](https://doi.org/10.1093/bioinformatics/btx273)\n.\n## Contents\n* [Downloading veqtl-mapper](#downloading-veqtl-mapper)\n* [Input data formats](#input-data-formats)\n* [Mapping v-eQTL](#mapping-v-eqtl)\n* [Mapping variance effects related to parent of origin eQTL](#mapping-variance-effects-related-to-parent-of-origin-eqtl)\n* [Processing results](#processing-results)\n* [Controlling for eQTLs](#controlling-for-eqtls)\n* [Controlling for covariates](#controlling-for-covariates)\n* [Building from source](#building-from-source)\n## Downloading veqtl-mapper\nveqtl-mapper binaries can be downloaded from here:\n<https://github.com/funpopgen/veqtl-mapper/releases>\n[https://github.com/funpopgen/veqtl-mapper/releases](https://github.com/funpopgen/veqtl-mapper/releases)\nThe standard binary is called veqtl-mapper. Use veqtl-mapper_CentOS if there is an error referring to GLIBC.\nveqtl-mapper requires tabix to be installed, tabix can be found here:\n<https://github.com/samtools/htslib>\n[https://github.com/samtools/htslib](https://github.com/samtools/htslib)\n.\nSometimes, permissions have been stripped from the binaries. If you get a \"Permission denied.\" error, this can be solved by running:\nchmod\n755\nveqtl-mapper\nIf there are any other issues, you can try\n[building from source](#building-from-source)\n, or contact\n[andrew.brown@unige.ch](mailto:andrew.brown@unige.ch)\n.\n## Input data formats\nveqtl-mapper uses the same data formats as fastQTL\n<http://fastqtl.sourceforge.net/>\n[http://fastqtl.sourceforge.net/](http://fastqtl.sourceforge.net/)\n, with the exception that the bed file should be uncompressed. To convert the fastQTL bed file run the following line:\ngunzip\nmyphenotypefile.bed.gz\n## Mapping v-eQTL\nv-eQTL, SNPs associated with the variance of gene expression, can be caused by epistasis, gene-environment interactions, and partial linkage with eQTL (\n[Brown et al., 2014](https://elifesciences.org/content/3/e01381)\n).\nTo run veqtl-mapper, all that is necessary is a bed file containing expression values (expression.bed) and a vcf file containing genotype values (genotype.vcf.gz, either the DS or GT field must be present).\nveqtl-mapper has been designed so that the full analysis can be broken up into chunks, which can be submitted as cluster jobs separately. This requires two flags (if neither are present the whole analysis will be submitted),\n--genes\nspecifies the number of genes to be analysed in each job,\n--job-number\nindexes the job. Therefore, if\n--genes 10\nis specified,\n--job-number 1\nwill analyse genes 1-10 in the bed file,\n--job-number 2\nwill process genes 11-20 and so on.\nTo submit a job array, with a bed file of 9,995 genes, where each job analyses 50 genes (9,995 / 50 = 199.9, so we need to run 200 jobs to cover all genes), we would submit the following command to an LSF cluster:\nbsub -o\nout\n-J\n\"veqtl[1-200]\"\n\\\n\"veqtl-mapper --bed expression.bed --vcf genotype.vcf.gz --genes 50 \\\n     --job-number \\$LSB_JOBINDEX --out results\\$LSB_JOBINDEX\"\nIn addition, the\n--perm\noption allows you to set the number of permutations used in the analysis, and optionally a seed. The\n--normal\nflag can also be passed to map phenotype data onto a normal distribution to remove mean-variance effects and outlier driven false positives.\nEach results file should look like this:\nThe first 5 columns indicate the gene and SNP (specified by chromosome, location, and reference and alternate alleles), then we report the Spearman correlation between the \"distance\" measure and genotype (positive indicates increased variance with the alternate allele), P value, permutation P value (not controlled for multiple testing), permutation P value controlled for multiple testing across the SNPs, and the beta approximation adjusted P value.\nParent of origin eQTL occur when the effect of a genetic variant on expression depends on whether the variant is inherited from the mother or the father. Such effects can be observed as an increase in variance in the heterozygote group (\n[Hoggart et al., 2014](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004508)\n). It is recommended that the genotype file only contain variants with reasonable numbers of minor allele homozygotes and heterozygotes if this analysis is run (we recommend more than 50 in both categories), as otherwise standard v-eQTL could mistakenly be discovered. The command to run this analysis is the same as the standard analysis, with the addition of the flag\n--het\n:\nbsub -o\nout\n-J\n\"parent[1-200]\"\n\\\n\"veqtl-mapper --bed expression.bed --vcf genotype.vcf.gz --genes 50 \\\n     --job-number \\$LSB_JOBINDEX --het --out results\\$LSB_JOBINDEX\"\n## Processing results\nRunning the commands described above will produce 200 results files, results1-results200. To concatenate them together run:\nawk\n'FNR>1||NR==1'\nresults* > results.all\nTo extract the most significant association for each gene, run the following command:\n(head -\n1\nresults.all; tail -n+\n2\nresults.all |  \\\n    awk\n'{if (best[$1]==\"\" || p_best[$1] > $7) {best[$1] = $0; p_best[$1]=$7}} \\\n    END{for (var in best) print best[var]}'\n) > results.best\nThe results are corrected for multiple testing across the SNPs. To correct for multiple testing across the genes as well, we can use the\n[qvalue package](http://genomine.org/papers/Storey_FDR_2011.pdf)\nin R.\nWithin R, load the data with the following command:\nresults\n<- read.table(file =\n\"results.best\"\n, header = T)\nA new object with adjusted P values can then be calculated:\nlibrary(qvalue)\nresults <- data.frame(results, Qvalues = qvalue(results\n$BETA\n)\n$qvalues\n)\nTo write out this table, run:\nwrite\n.table(results, file =\n\"results.adjusted\"\n, col.names = T, row.names = F, sep =\n'\\t'\n, quote = F)\nThe final column in results.adjusted now contains Q values, which sets a threshold for estimating the false discovery rate while accounting for all SNPs and genes tested.\n## Controlling for eQTLs\nVariance effects can be caused by SNPs being in partial linkage disequilibrium with an eQTL. To control for these effects, you can pass a list of eQTLs to remove when mapping v-eQTLs. This list should be a whitespace separated file, one row per eQTL, with 5 columns: gene, chromosome, base pair position, reference allele and alt allele. The file is passed with the\n--eqtl\nflag:\nbsub -o\nout\n-J\n\"eqtls[1-200]\"\n\\\n\"veqtl-mapper --bed expression.bed --vcf genotype.vcf.gz --genes 50 \\\n --job-number \\$LSB_JOBINDEX --eqtl eqtl_file --out results\\$LSB_JOBINDEX\"\n## Controlling for covariates\nA file containing a set of covariates can also be passed. This should be a whitespace delimited file, with a header with the subject IDs and one row per individual. All covariates should be numeric. The file is passed with the\n--cov\nflag:\nbsub -o\nout\n-J\n\"covariates[1-200]\"\n\\\n\"veqtl-mapper --bed expression.bed --vcf genotype.vcf.gz --genes 50 \\\n --job-number \\$LSB_JOBINDEX --cov covariates_file --out results\\$LSB_JOBINDEX\"\n## Building from source\nThis requires a D compiler and a version of the GNU scientific library to be installed. Running the command:\ngsl-config\nshould report the gsl version. If this fails, please follow the instructions\n[here](https://www.gnu.org/software/gsl/)\nto install the library, or contact your system administrator.\n### Cloning the repository\nFirst, clone the repository by running:\ngit\nclone\nhttps:\nThis should create a folder called veqtl-mapper. Inside this folder is a file called makefile, in the first two lines we can specify the location of the D compiler.\n### Download a D compiler\nThen, download a D compiler from either here:\n<https://github.com/ldc-developers/ldc/releases>\n[https://github.com/ldc-developers/ldc/releases](https://github.com/ldc-developers/ldc/releases)\nor here:\n<http://dlang.org/dmd-linux.html>\n[http://dlang.org/dmd-linux.html](http://dlang.org/dmd-linux.html)\n(ldc produces faster software, my experience is that dmd works better on older operating systems). Decompress the downloaded file, then edit either the first or second line of the makefile in the veqtl-mapper folder so that it contains the full path to the relevant compiler, i.e. either:\n**DMD := /path/to/dmd2/linux/bin64/dmd**\nor\n**LDC := /path/to/ldc2-1.1.0-beta2-linux-x86_64/bin/ldc2**\n### Building the software\nNow, to compile, run the following command:\nmake\ntest\n&& make\nThe veqtl-mapper binary should be within the bin folder in the veqtl-mapper directory, running\n./bin/veqtl-mapper\nshould bring up the help."
+    },
+    {
+      "url": "https://github.com/fukunagatsu/RIblast",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:35:18.305935+00:00",
+      "repo_metadata": {
+        "id": 67002552,
+        "node_id": "MDEwOlJlcG9zaXRvcnk2NzAwMjU1Mg==",
+        "name": "RIblast",
+        "full_name": "fukunagatsu/RIblast",
+        "private": false,
+        "owner": {
+          "login": "fukunagatsu",
+          "id": 19830735,
+          "node_id": "MDQ6VXNlcjE5ODMwNzM1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19830735?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/fukunagatsu",
+          "html_url": "https://github.com/fukunagatsu",
+          "followers_url": "https://api.github.com/users/fukunagatsu/followers",
+          "following_url": "https://api.github.com/users/fukunagatsu/following{/other_user}",
+          "gists_url": "https://api.github.com/users/fukunagatsu/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/fukunagatsu/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/fukunagatsu/subscriptions",
+          "organizations_url": "https://api.github.com/users/fukunagatsu/orgs",
+          "repos_url": "https://api.github.com/users/fukunagatsu/repos",
+          "events_url": "https://api.github.com/users/fukunagatsu/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/fukunagatsu/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/fukunagatsu/RIblast",
+        "description": "RIblast is ultrafast RNA-RNA interaction prediction software based on seed-and-extension algorithm for comprehensive lncRNA interactome analysis",
+        "fork": false,
+        "url": "https://api.github.com/repos/fukunagatsu/RIblast",
+        "forks_url": "https://api.github.com/repos/fukunagatsu/RIblast/forks",
+        "keys_url": "https://api.github.com/repos/fukunagatsu/RIblast/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/fukunagatsu/RIblast/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/fukunagatsu/RIblast/teams",
+        "hooks_url": "https://api.github.com/repos/fukunagatsu/RIblast/hooks",
+        "issue_events_url": "https://api.github.com/repos/fukunagatsu/RIblast/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/fukunagatsu/RIblast/events",
+        "assignees_url": "https://api.github.com/repos/fukunagatsu/RIblast/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/fukunagatsu/RIblast/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/fukunagatsu/RIblast/tags",
+        "blobs_url": "https://api.github.com/repos/fukunagatsu/RIblast/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/fukunagatsu/RIblast/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/fukunagatsu/RIblast/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/fukunagatsu/RIblast/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/fukunagatsu/RIblast/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/fukunagatsu/RIblast/languages",
+        "stargazers_url": "https://api.github.com/repos/fukunagatsu/RIblast/stargazers",
+        "contributors_url": "https://api.github.com/repos/fukunagatsu/RIblast/contributors",
+        "subscribers_url": "https://api.github.com/repos/fukunagatsu/RIblast/subscribers",
+        "subscription_url": "https://api.github.com/repos/fukunagatsu/RIblast/subscription",
+        "commits_url": "https://api.github.com/repos/fukunagatsu/RIblast/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/fukunagatsu/RIblast/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/fukunagatsu/RIblast/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/fukunagatsu/RIblast/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/fukunagatsu/RIblast/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/fukunagatsu/RIblast/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/fukunagatsu/RIblast/merges",
+        "archive_url": "https://api.github.com/repos/fukunagatsu/RIblast/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/fukunagatsu/RIblast/downloads",
+        "issues_url": "https://api.github.com/repos/fukunagatsu/RIblast/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/fukunagatsu/RIblast/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/fukunagatsu/RIblast/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/fukunagatsu/RIblast/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/fukunagatsu/RIblast/labels{/name}",
+        "releases_url": "https://api.github.com/repos/fukunagatsu/RIblast/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/fukunagatsu/RIblast/deployments",
+        "created_at": "2016-08-31T04:14:31Z",
+        "updated_at": "2026-02-28T07:12:58Z",
+        "pushed_at": "2023-05-09T08:03:26Z",
+        "git_url": "git://github.com/fukunagatsu/RIblast.git",
+        "ssh_url": "git@github.com:fukunagatsu/RIblast.git",
+        "clone_url": "https://github.com/fukunagatsu/RIblast.git",
+        "svn_url": "https://github.com/fukunagatsu/RIblast",
+        "homepage": "",
+        "size": 81,
+        "stargazers_count": 18,
+        "watchers_count": 18,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 10,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 10,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 10,
+        "open_issues": 10,
+        "watchers": 18,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 10,
+        "subscribers_count": 1
+      },
+      "readme_content": "# RIblast\nRIblast is ultrafast RNA-RNA interaction prediction software based on seed-and-extension algorithm for comprehensive lncRNA interactome analysis.\n\n## Version\nVersion 1.2.0 (2019/11/02)\n\n## Acknowledgements\nWe used BL* energy model as RNA secondary structure energy model.\nYou can download this energy model from  http://www.cs.ubc.ca/labs/beta/Projects/RNA-Params\nWe thank Dr. Mirela Andronescu for the development of this model.\n\n## Usage\nRIblast consists of database construction search step and rna interactin search step. Firstly, you have to generate formatted database files from FASTA fomatted RNA sequences file using RIblast \"db\" command. RIblast \"db\" command requires 2 options ([-i InputFastaFile] and [-o OutputDbName]). Then, you can search RNA-RNA interaction of a query seuence to database sequences using RIblast \"ris\" command. RIblast \"ris\" command requires 3 options ([-i InputFastaFile], [-o OutputFileName] and [-d DatabaseFileName]). \n\n## Example\n    ./RIblast db -i dbRNA.fa -o test_db\n    ./RIblast ris -i queryRNA.fa -o output.txt -d test_db\n\n## Command and Options\n    db: convert a FASTA file to RIblast database files  \n\n     RIblast db [-i InputFastaFile] [-o OutputDbName] [-r RepeatMaskingStyle]  \n                [-s LookupTableSize] [-w MaximalSpan] [-d MinAccessibleLength]  \n   \n    Options:\n    (Required)\n        -i STR    RNA sequences in FASTA format\n        -o STR    The database name\n        \n    (Optional) \n        -r INT    Designation of repeat masking style 0:hard-masking, 1:soft-masking, 2:no-masking [default:0]\n        -s INT    Lookup table size of short string search [default: 8]\n        -w INT    The constraint of maximal distance between the bases that form base pairs. This parameter have to be set to 20 and over. [default: 70]\n        -d INT    Minimum accessible length for accessibility approximation [defualt:5]\n        \n    ris: search RNA-RNA interaction between a query and database sequences\n    \n    RIblast ris [-i InputFastaFile] [-o OutputFileName] [-d DatabaseFileName]\n                [-l MaxSeedLength] [-e HybridizationEnergyThreshold] [-f InteractionEnergyThreshold]\n                [-x DropOutLengthInGappedExtension] [-y DropOutLengthInUngappedExtension]\n                [-g OutputEnergyThreshold] [-s OutputStyle]\n                \n    Options:\n    (Required)\n        -i STR    RNA sequences in FASTA format\n        -o STR    Output file name\n        -d STR    The database name\n        \n    (Optional)\n        -l INT    Max size of seed length [default:20]\n        -e DBL    Hybridization energy threshold for seed search [default: -6.0]\n        -f DBL    Interaction energy threshold for removal of the interaction candidate before gapped extension [default: -4.0]\n        -x INT    DropOut Length in gapped extension [defualt:16]\n        -y INT    DropOut Length in ungapped extension [defualt:5]\n        -g DBL    Energy threshold for output [defualt:-8.0]\n        -s INT    Designation of output format style 0:simplified output style, 1:detailed output style [defualt:0]\n\n## Output file format\nRIblast outputs detected interactions as follows.\nAn interaction is expressed in five columns.The first, second, third, fourth and fifth column of an interaction describes intearction id, name of query RNA, name of target RNA, interaction energy of the interaction, and interacted regions ([region in query]:[region in target]), respectively.\n\nExample:  \n\nRIblast ris result  \ninput:test_input.txt,database:test_db,RepeatFlag:0,MaximalSpan:100,MinAccessibleLength:3,MaxSeedLength:20,InteractionEnergyThreshold:0,HybridEnergyThreshold:3,FinalThreshold:0,DropOutLengthWoGap:5,DropOutLengthWGap:16  \nId,Query name, Query Length, Target name, Target Length, Accessibility Energy, Hybridization Energy, Interaction Energy, BasePair  \n0,qrna,100,target_rna1,200,9.44198,-19.66,-10.218,(4-21:30-13)  \n1,qrna,100,target_rna2,150,5.95465,-15.06,-9.10535,(72-83:185-170)  \n\nQuery Length and Target Length means the region of non-repeat region when repeat sequences are masked.  \nIf you need the information of interacted base pair, please designate the output format style as detailed output style.\n\n## License\nThis software is released under the MIT License, see LICENSE.txt.\n\n## Changelogs\n2019/11/02 Version 1.2.0 was released. The calculation speed is about twice as fast as before.  \n2017/11/30 Version 1.1.3 buf fix:calculation of dangling energy.  \n2017/07/06 Version 1.1.2 I changed output file format.  \n2016/12/07 Version 1.1.1 I changed output file format.  \n2016/11/21 Version 1.1.0 was released.  \n2016/10/10 Version 1.0.2 bug fix: I fixed a bug in accessibility calculation.  \n2016/09/27 Version 1.0.1 bug fix: I fixed a bug in loading fastafile and calculation of dangling energy. I also changed output file format.  \n2016/08/31 Version 1.0.0 was released.\n\n## Reference\nTsukasa Fukunaga and Michiaki Hamada. \"RIblast: An ultrafast RNA-RNA interaction prediction system based on a seed-and-extension approach.\" btx287, Bioinformatics (2017)\n"
+    }
+  ]
+}

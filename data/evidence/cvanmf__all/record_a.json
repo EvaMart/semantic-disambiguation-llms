@@ -1,0 +1,139 @@
+{
+  "case_id": "cvanmf__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/cvanmf/undefined/None",
+    "created_at": "2026-02-23T16:10:27.998118",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:49:27.137585",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/cvanmf/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "cvanmf",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "cvaNMF"
+      ],
+      "links": [],
+      "webpage": [
+        "https://cvanmf.readthedocs.io/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CvaNMF is a software package for decomposing large compositional data sets to capture gradients in co-occurring features, or 'signatures.' It leverages non-negative matrix factorization (NMF) for biological data analysis across diverse applications."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Anthony Duncan",
+          "email": "Anthony.Duncan@earlham.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Falk Hildebrand",
+          "email": "Falk.Hildebrand@quadram.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbial ecology",
+          "uri": "http://edamontology.org/topic_3697"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biodiversity",
+          "uri": "http://edamontology.org/topic_3050"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Essential dynamics",
+          "uri": "http://edamontology.org/operation_3891"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6de34393fdfaf890c253"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/cvanmf/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://cvanmf.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:53:31.943979+00:00",
+      "content": "# cvanmf\n<https://github.com/apduncan/cvanmf/actions/workflows/ci-cd.yml>\nAn implementation of bicrossvalidation for Non-negative Matrix Factorisation (NMF) rank selection, along with methods\nfor analysis and visualisation of NMF decomposition.\nFor details on the method, please see:\n* Detecting signatures underlying the composition of biological data, Duncan et al., Nucleic Acids Research 53, 2025 (https://doi.org/10.1093/nar/gkaf1388)\n* Enterosignatures define common bacterial guilds in the human gut microbiome, Frioux, Clémence et al., Cell Host & Microbe, Volume 31, Issue 7, 1111 - 1125.e6 (https://doi.org/10.1016/j.chom.2023.05.024)\n## Graphical Abstract\n<#./img/graphical_abstract_full.png>\nThe left section is a schematic depicting the procedures implemented in cvaNMF; on the right is a summary of results\nreported in the manuscript (in preparation).\n## Documentation\nDocumentation can be found at\n[readthedocs](https://cvanmf.readthedocs.io)\n.\n## Installation\ncvanmf is available from bioconda\nconda\ninstall\n--\nname\n{\nenvname\n}\n-\nc\nbioconda\n-\nc\nconda\n-\nforge\ncvanmf\nor pip\n## Overview\nNMF is an unsupervised machine learning techniques which provides a representation of a numeric input matrix\nas\na mixture of\nof underlying parts.\nIn this package we refer to each of these parts as a\n_signature_\n.\nEach signature can be described by how much each feature contributes to it.\nFor example, we can represent the abundance of bacteria in the human gut as a mixture of 5 signatures.\nThe number of signatures (or rank,\n) has to specified when performing NMF, and selecting an appropriate value for\nis an important step.\nWe implement bicrossvalidation with Gabriel style holdouts.\nBroadly speaking, this method holds out one block of the matrix (\n) and makes an estimate of it (\n) using the\nremainder of the matrix.\nHow closely\nresembles\nis used to identify and appropriate rank.\n## Input\nAny numeric matrix can be used as input, with samples on columns, and features on rows.\nEach row should describe something similar, e.g. each is the abundance of a microbe, or abundance of a transcript.\nA minimum of 2 samples is required.\nWhen number of samples\nis close to the number of signatures\n, signatures are likely to represent individual\nsamples rather than broad patterns.\n## Container\nWe provide a container image for linux/amd64 on through the Github Container Repository (GHCR), with the current\nversion being\nghcr.io/apduncan/cvanmf:latest/\n.\nThis is intended either for running cvanmf command-line tools, or using as a container for using cvanmf within\npipelines.\nPlease see the documentation for more details.\n## References\nIf you use this tool please cite:\nFor details on the method, please see:\n* Detecting signatures underlying the composition of biological data, Duncan et al., Nucleic Acids Research 53, 2025 (https://doi.org/10.1093/nar/gkaf1388)\n* Enterosignatures define common bacterial guilds in the human gut microbiome, Frioux, Clémence et al., Cell Host & Microbe, Volume 31, Issue 7, 1111 - 1125.e6 (https://doi.org/10.1016/j.chom.2023.05.024)\nFor background on  NMF see:\n* Lee & Seung, 1999 (https://doi.org/10.1038/44565) for the paper introducing NMF\n* Jiang et al, 2012 (https://doi.org/10.1007/s00285-011-0428-2) for a good description of the method and application to metagenomic data"
+    }
+  ]
+}

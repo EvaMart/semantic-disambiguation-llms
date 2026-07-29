@@ -1,0 +1,173 @@
+{
+  "case_id": "chiprnaseqpro__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/chip-rna-seqpro/cmd/1.1",
+    "created_at": "2025-04-02T11:51:20.740736",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T16:45:56.282043",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/chip-rna-seqpro/cmd/1.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "chip-rna-seqpro",
+      "type": "cmd",
+      "version": [
+        "1.1"
+      ],
+      "label": [
+        "CHIP-RNA-SEQPRO"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioinformaticstools.mayo.edu/research/chip-rna-seqpro/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "ChIP-RNA-seqPRO: A strategy for identifying regions of epigenetic deregulation associated with aberrant transcript splicing and RNA-editing sites."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://sourceforge.net/projects/chiprnaseqpro/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://bioinformaticstools.mayo.edu/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-on-chip",
+          "uri": "http://edamontology.org/topic_3179"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data handling",
+          "uri": "http://edamontology.org/operation_2409"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Editing",
+          "uri": "http://edamontology.org/operation_3096"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "69dfa4a36ec017e1a4204e7e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/chip-rna-seqpro/cmd/1.1"
+  },
+  "evidence": [
+    {
+      "url": "http://bioinformaticstools.mayo.edu/research/chip-rna-seqpro/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:36.573711+00:00",
+      "content": "Deregulation of epigenetic modifications either mimic the effects of genetic changes, or provide additional heritable alterations that contribute to the development and progression of many cancers.  We are only beginning to understand how disruptions of chromatin-based modifications contribute to tumorigenesis and how this knowledge can be leveraged to develop more potent treatment strategies that target specific isoforms or other products of the co/post-transcriptional regulation pathway.\nChIP-RNA-seqPRO is a resource motivated by this current need and provides a strategy that enables the user to profile regulatory associations between epigenomic modifications and co/post-transcriptional processes.  The modules inherent to the ChIP-RNA-seqPRO program are flexible and available as runnable Python scripts packaged together with customized annotation libraries and wrapped in an easy to run shell script.\n**Download**\nthe tool and annotation libraries from\n[sourceforge.net](https://sourceforge.net/projects/chiprnaseqpro/)\n.\nA limited number of fields are required for all of the input files, therefore, the user has the option to generate epigenomic mark enrichment, RNA variant, and transcript predictions from any preferred program source.  Comparative analysis of matched paired datasets can be applied broadly to include for example, tumor versus normal or parental versus drug-treated samples.  For tumor-versus-normal paired comparisons, outputs include :\n* identification of novel and known tumor-unique RNA editing sites\n* predicted tumor-unique novel transcript isoforms\n* annotation of tumor-unique isoforms and RNA editing sites that are proximal to Alu and non-Alu repetitive elements and associated with epigenetically regulated chromatin regions that are unique or altered in the tumor sample.\nThese results are summarized in parseable tab-delimited text files that include detailed annotations, as well as a matrix-style summary report that is ‘statistical-program ready’.  Outputs also include GTF files that can be visualized in a genome browser tool (e.g. IGV).\n**Primary contact:**\n[Mia Champion](mailto:Champion.Mia@mayo.edu)\n_Page last modified:_\nJanuary 7, 2018"
+    },
+    {
+      "url": "https://sourceforge.net/projects/chiprnaseqpro/",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T21:28:42.012952+00:00",
+      "project_metadata": {
+        "description": "ChIP-RNA-seqPRO: A strategy for identifying regions of epigenetic deregulation associated with aberrant transcript splicing and RNA-editing sites. Runnable python scripts packaged together with customized annotation libraries, demo data input and README guide.\n9/26 : v1.1 Updated MAIN_IV to debug error thrown by python pandas no longer supporting 'subset'.\nThis code will no longer be actively maintained/updated here.  A cloud-based resource for comparative analysis of epigenetic, sequence variation, and expression datasets is now available.  Please visit the Cloudomics, project for cloud-based resources:\nhttps://sourceforge.net/projects/cloudomics-for-aws/",
+        "sections": [
+          {
+            "text": "Features\nTool for comparative analysis of a broad variety of epigenomic (ChIPseq, MBDseq, etc.) and RNA-based sequencing paired sample datasets\nIf you use this tool or any of the annotation libraries please include the following reference:  Champion M., Hlady R., Yan H., Evans J., Nie J., Lee J., Bogenberger J., Nandakumar K., Davila J., Moore R., Nair A., O'Brien D., Zhu Y., Kortüm K., Ordog T., Zhang Z., Joseph R., Kocher J., Jonasch E., Robertson K., Tibes R. and  H. Ho T. (2015). Bioinformatics Strategies for Identifying Regions of Epigenetic Deregulation Associated with Aberrant Transcript Splicing and RNA-editing. In Proceedings of the International Conference on Bioinformatics Models, Methods and Algorithms, pages 163-170. DOI: 10.5220/0005248001630170",
+            "hrefs": []
+          },
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fchiprnaseqpro%2F",
+              "/p/chiprnaseqpro/activity/",
+              "/p/chiprnaseqpro/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 2.0 (GPLv2)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow ChIP-RNA-seqPRO\nChIP-RNA-seqPRO Web Site",
+            "hrefs": [
+              "https://sourceforge.net/projects/chiprnaseqpro/"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof ChIP-RNA-seqPRO!",
+            "hrefs": [
+              "/projects/chiprnaseqpro/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nScience/Research\nProgramming Language\nPython\n,\nUnix Shell\nRelated Categories\nUnix Shell Bio-Informatics Software\n,\nPython Bio-Informatics Software\nRegistered\n2014-04-07",
+            "hrefs": [
+              "/directory/bio-informatics/unix shell/",
+              "/directory/unix-shell/",
+              "/directory/bio-informatics/python/",
+              "/directory/python/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

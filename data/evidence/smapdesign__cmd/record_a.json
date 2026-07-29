@@ -1,0 +1,194 @@
+{
+  "case_id": "smapdesign__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/smap_design/cmd/None",
+    "created_at": "2025-04-02T12:40:49.637349",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:11:50.466617",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/smap_design/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "smap_design",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SMAP design"
+      ],
+      "links": [],
+      "webpage": [
+        "https://gitlab.com/ilvo/smap-design"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://gitlab.com/ilvo/smap",
+          "kind": "gitlab",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A multiplex PCR amplicon and gRNA design tool to screen for natural and CRISPR-induced genetic variation."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://ngs-smap.readthedocs.io/en/latest/design/index.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://ngs-smap.readthedocs.io/en/latest/design/index.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "AGPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Thomas B Jacobs",
+          "email": "thomas.jacobs@psb.ugent.be",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Tom Ruttink",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Ward Develtere",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Evelien Waegneer",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Probes and primers",
+          "uri": "http://edamontology.org/topic_0632"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PCR primer design",
+          "uri": "http://edamontology.org/operation_0308"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Read mapping",
+          "uri": "http://edamontology.org/operation_3198"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8377210e2f3aa0b3bcbd0"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/smap_design/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://gitlab.com/ilvo/smap-design",
+      "url_type": "gitlab",
+      "retrieved_at": "2026-05-14T21:20:02.597633+00:00",
+      "error": "401 Client Error: Unauthorized for url: https://gitlab.com/api/v4/projects/ilvo%2Fsmap-design"
+    },
+    {
+      "url": "https://gitlab.com/ilvo/smap",
+      "url_type": "gitlab",
+      "retrieved_at": "2026-05-14T21:20:03.662672+00:00",
+      "error": "401 Client Error: Unauthorized for url: https://gitlab.com/api/v4/projects/ilvo%2Fsmap"
+    },
+    {
+      "url": "https://ngs-smap.readthedocs.io/en/latest/design/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:20:04.886047+00:00",
+      "content": "This is the manual for the\n**SMAP design**\nmodule of the SMAP package.\n**SMAP design**\nwas created specifically to design primers for amplicon sequencing, in combination with gRNA design from third-party software such as\n[CRISPOR](http://crispor.tefor.net/)\nor\n[FlashFry](https://github.com/mckennalab/FlashFry)\n.\n**SMAP design**\ntakes one or more reference sequences (FASTA and GFF) as input and designs non-overlapping amplicons per reference taking target specificity into account.\n**SMAP design**\ncan be combined with gRNA sequences for CRISPR/Cas targeted mutagenesis of the reference sequences. As such,\n**SMAP design**\noverlaps these amplicons and gRNAs, and selects\n_n_\n(user-defined) non-overlapping amplicons with gRNAs according to several criteria such as number of gRNAs covered by the amplicon, specificity and efficiency scores.\nA clear illustration of the implementation and use of\n**SMAP design**\nis described in detail in\n[Develtere et al. (2022)](https://www.biorxiv.org/content/10.1101/2022.07.21.500617v1)\n.\nFor more information on optimal coverage of the combinatorial design space of multiplex CRISPR/Cas experiments, please see\n[Van Huffel et al. (2022)](https://www.frontiersin.org/articles/10.3389/fpls.2022.907095/abstract)\n."
+    }
+  ]
+}

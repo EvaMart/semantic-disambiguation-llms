@@ -1,0 +1,124 @@
+{
+  "case_id": "spark__all__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/spark/undefined/None",
+    "created_at": "2025-04-02T12:48:29.138179",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:23:37.041737",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/spark/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "spark",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Spark"
+      ],
+      "links": [],
+      "webpage": [
+        "http://spark.apache.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Apache Spark is a unified analytics engine for big data processing, with built-in modules for streaming, SQL, machine learning and graph processing. Melanoma expression analysis with Big Data technologies."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "IMPaCT-Data"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Immunoproteins and antigens",
+          "uri": "http://edamontology.org/topic_2830"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mathematics",
+          "uri": "http://edamontology.org/topic_3315"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Preclinical and clinical studies",
+          "uri": "http://edamontology.org/topic_3379"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide immunogenicity prediction",
+          "uri": "http://edamontology.org/operation_0252"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c832b910e2f3aa0b3bb3d7"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/spark/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://spark.apache.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:02:47.764255+00:00",
+      "content": "Run now\nInstall with 'pip'\n$ pip install pyspark\n$ pyspark\nUse the official Docker image\n$ docker run -it --rm spark:python3 /opt/spark/bin/pyspark\ndf\n=\nspark\n.\nread\n.\njson\n(\n\"logs.json\"\n)\ndf\n.\nwhere\n(\n\"age > 21\"\n).\nselect\n(\n\"name.first\"\n).\nshow\n()\n# Every record contains a label and feature vector\ndf\n=\nspark\n.\ncreateDataFrame\n(\ndata\n,\n[\n\"label\"\n,\n\"features\"\n])\n# Split the data into train/test datasets\ntrain_df\n,\ntest_df\n=\ndf\n.\nrandomSplit\n([.\n80\n,\n.\n20\n],\nseed\n=\n42\n)\n# Set hyperparameters for the algorithm\nrf\n=\nRandomForestRegressor\n(\nnumTrees\n=\n100\n)\n# Fit the model to the training data\nmodel\n=\nrf\n.\nfit\n(\ntrain_df\n)\n# Generate predictions on the test dataset.\nmodel\n.\ntransform\n(\ntest_df\n).\nshow\n()\ndf\n=\nspark\n.\nread\n.\ncsv\n(\n\"accounts.csv\"\n,\nheader\n=\nTrue\n)\n# Select subset of features and filter for balance > 0\nfiltered_df\n=\ndf\n.\nselect\n(\n\"AccountBalance\"\n,\n\"CountOfDependents\"\n).\nfilter\n(\n\"AccountBalance > 0\"\n)\n# Generate summary statistics\nfiltered_df\n.\nsummary\n().\nshow\n()\nRun now\n$ docker run -it --rm spark /opt/spark/bin/spark-sql\nspark-sql>\nSELECT\nname\n.\nfirst\nAS\nfirst_name\n,\nname\n.\nlast\nAS\nlast_name\n,\nage\nFROM\njson\n.\n`logs.json`\nWHERE\nage\n>\n21\n;\nRun now\n$ docker run -it --rm spark /opt/spark/bin/spark-shell\nscala>\nval\ndf\n=\nspark\n.\nread\n.\njson\n(\n\"logs.json\"\n)\ndf\n.\nwhere\n(\n\"age > 21\"\n)\n.\nselect\n(\n\"name.first\"\n).\nshow\n()\nRun now\n$ docker run -it --rm spark /opt/spark/bin/spark-shell\nscala>\nDataset\ndf\n=\nspark\n.\nread\n().\njson\n(\n\"logs.json\"\n);\ndf\n.\nwhere\n(\n\"age > 21\"\n)\n.\nselect\n(\n\"name.first\"\n).\nshow\n();\nRun now\n$ docker run -it --rm spark:r /opt/spark/bin/sparkR\n>\ndf\n<-\nread.json\n(\npath\n=\n\"logs.json\"\n)\ndf\n<-\nfilter\n(\ndf\n,\ndf\n$\nage\n>\n21\n)\nhead\n(\nselect\n(\ndf\n,\ndf\n$\nname.first\n))"
+    }
+  ]
+}

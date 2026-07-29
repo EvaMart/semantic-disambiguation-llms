@@ -1,0 +1,161 @@
+{
+  "case_id": "discosnp__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/discosnp/cmd/1.2.5",
+    "created_at": "2025-04-02T11:56:11.918576",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:22:08.485647",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/discosnp/cmd/1.2.5",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "discosnp",
+      "type": "cmd",
+      "version": [
+        "1.2.5"
+      ],
+      "label": [
+        "DiscoSNP"
+      ],
+      "links": [],
+      "webpage": [
+        "https://colibread.inria.fr/software/discosnp/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This software is designed for discovering Single Nucleotide Polymorphism (SNP) from raw set(s) of reads obtained with Next Generation Sequencers (NGS)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "GATB"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ-like format (text)",
+          "uri": "http://edamontology.org/format_2182",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence (raw)",
+            "uri": "http://edamontology.org/data_2975"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "VCF",
+          "uri": "http://edamontology.org/format_3016",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence variations",
+            "uri": "http://edamontology.org/data_3498"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://colibread.inria.fr/software/discosnp/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "CECILL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "GenOuest",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Pierre Peterlongo",
+          "email": "pierre.peterlongo@inria.fr",
+          "maintainer": false,
+          "url": "https://colibread.inria.fr/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "SNP detection",
+          "uri": "http://edamontology.org/operation_0484"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827b010e2f3aa0b3b74e9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/discosnp/cmd/1.2.5"
+  },
+  "evidence": [
+    {
+      "url": "https://colibread.inria.fr/software/discosnp/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:46:24.760815+00:00",
+      "content": "[page edited on June, 18, 2020] - github webpage\n**Important!**\n## DiscoSnp major update: DiscoSnp becomes DiscoSnp++\nMajor modifications were made on DiscoSnp these last few weeks. Improvements are the following:\n* Thanks to the recoding using the[GATB](http://gatb.inria.fr/)library:An even quicker execution speed, and the parallelization of the kissnp2 module.An improved progression messageA unique file for storing the graph. This file (.h5) may be used in any[GATB](http://gatb.inria.fr/)tool.\n* **DiscoSnp is no more limited to isolated SNP detection**:Up to P (parameter) close SNPs may be found within a unique bubbleInsertions and deletions of length lower or equal to D (parameter) are also detected.\nRegarding these modifications, and as DiscoSnp is not limited only to SNP prediction anymore, we decided to change also its name.\n**Thus DiscoSnp becomes DiscoSnp++**\n.\nPlease post feedbacks and comments on the\n[biostar](https://www.biostars.org/t/discosnp/)\nforum.\n## Tutorial\nA toturial can be followed from those slides\n[demo_discosnp](https://colibread.inria.fr/files/2013/10/demo_discoSnp.pdf)\n## Description\nSoftware\n**discoSnp++**\nis designed for\n**disco**\nvering\n**S**\ningle\n**N**\nucleotide\n**P**\nolymorphism (SNP) and insertions/deletions (indels) from raw set(s) of reads obtained with Next Generation Sequencers (NGS).\nNote that number of input read sets is not constrained, it can be one, two, or more. Note also that no other data as reference genome or annotations are needed.\nThe software is composed by two modules. First module,\n**kissnp2**\n, detects SNPs from read sets. A second module,\n**kissreads2**\n, enhance the kissnp2 results by computing per read set  and for each variant found  i/ its mean read coverage and ii/ the (phred) quality of reads generating the polymorphism.\nA VCF file using or not a reference genome is also created.\n## Input (what about read pairs?)\ndiscoSnp takes raw NGS datasets as inputs (fasta, fastq, gzipped or not). No reference genome is required.\n**Read pairs**\ncan be given, however the pair information are useless in this framework. The detected SNPs are output in the contig they belong to and the contig length does not depend on pairing information. By the way, two reaf files correspond to paired reads should belong to the same file of files. (see documentations)\n## Short presentation:\nHere are a few slides about discoSnp:\n[colloque_GE_2013_discoSnp](https://colibread.inria.fr/files/2013/11/colloque_GE_2013_discoSnp.pdf)\n## Paper & Citation\nUricaru, Raluca; Rizk, Guillaume; Lacroix, Vincent; Quillery, Elsa; Plantard, Olivier; Chikhi, Rayan; Lemaitre, Claire; Peterlongo, Pierre. (2014). Reference-free detection of isolated SNPs.\n_Nucleic Acids Research_\n.\n[doi:10.1093/nar/gku1187](http://nar.oxfordjournals.org/content/early/2014/11/16/nar.gku1187.full)\nC. Riou,  C. Lemaitre, and P. Peterlongo, “\n[VCF_creator: Mapping and VCF Creation features in DiscoSnp++](https://hal.inria.fr/hal-01176492/file/posterJOBIM29062015.pdf)\n”. Poster at Jobim 2015\n## Forum\nFor remark and question, please use the\n[biostar](https://www.biostars.org/t/discosnp/)\nforum\n## Download\n**github page:[https://github.com/GATB/DiscoSnp](https://github.com/GATB/DiscoSnp)**\n## Galaxy\n* discoSnp can be used on the[GenOuest galaxy server](http://galaxy.genouest.org/)\n* discoSnp can be integrated in your galaxy instance using the[GenOuest Toolshed](http://toolshed.genouest.org)(section Symbiose or Next generation Sequencing)directly via the toolshed (without authentification) by downloading the source code latest version (in zip, tar.gz or tar.bz2 format)by adding the GenOuest toolshed in the “tool_sheds_conf.xml” file in your Galaxy configuration and by installing discoSnp within the Admin panel (Search and browse tool sheds)\n## Packages debian and ubuntu:\ndiscoSnp is also available via\n[debian](https://packages.debian.org/fr/sid/main/discosnp)\nand\n[ubuntu](http://packages.ubuntu.com/fr/trusty/discosnp)\n## NAR Paper datasets\nWe believe that the datasets that were used for testing discoSnp may be useful for testing similar tools. All simulated datasets presented in the\n[NAR paper](http://nar.oxfordjournals.org/content/early/2014/11/16/nar.gku1187.full)\nare available from this web site.\n### _n_Coli datasets\n### Human dataset\n* VCF files used for generating SNPs:\n* Reference snp set (formatted as the discoSnp ouput)\n* Simulated read sets (2x4GB)\n* DiscoSnp predictions"
+    }
+  ]
+}

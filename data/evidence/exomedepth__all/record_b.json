@@ -1,0 +1,431 @@
+{
+  "case_id": "exomedepth__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/exomedepth/cmd/1.1.0,toolshed/exomedepth/cmd/1.1.0,bioconda_recipes/r-exomedepth/cmd/1.1.16,bioconda_recipes/r-exomedepth/cmd/1.1.18,github/ExomeDepth/None/v1.1.18",
+    "data": {
+      "name": "exomedepth",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.1.0",
+        "v1.1.18",
+        "1.1.18",
+        "1.1.16"
+      ],
+      "label": [
+        "ExomeDepth",
+        "r-exomedepth"
+      ],
+      "links": [],
+      "webpage": [
+        "https://cran.r-project.org/package=ExomeDepth"
+      ],
+      "download": [
+        "https://cloud.r-project.org/src/contrib/Archive/ExomeDepth/ExomeDepth_1.1.16.tar.gz",
+        "https://cloud.r-project.org/src/contrib/ExomeDepth_1.1.16.tar.gz",
+        "https://github.com/vplagnol/ExomeDepth/archive/refs/tags/v1.1.18.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/vplagnol/ExomeDepth",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://cloud.r-project.org/src/contrib/Archive/ExomeDepth/ExomeDepth_1.1.16.tar.gz",
+        "https://cloud.r-project.org/src/contrib/ExomeDepth_1.1.16.tar.gz",
+        "https://github.com/vplagnol/ExomeDepth/archive/refs/tags/v1.1.18.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "github",
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Calls copy number variants (CNVs) from targeted sequence data, typically exome sequencing experiments designed to identify the genetic basis of Mendelian disorders.",
+        "Calls copy number variants (CNVs) from targeted sequence data.",
+        "ExomeDepth R package for the detection of copy number variants in exomes and gene panels using high throughput DNA sequencing data."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "bioconductor-genomicranges >=1.23.0",
+        "bioconductor-genomicalignments",
+        "r-magrittr",
+        "bioconductor-rsamtools",
+        "r-vgam >=0.8.4",
+        "r-dplyr",
+        "r-base",
+        "bioconductor-biostrings",
+        "r-aod",
+        "bioconductor-iranges"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n.. class:: warningmark\n\n**Warning about counts for chromosome X**\n\nCalling CNVs on the X chromosome can create issues if the exome sample of interest and the reference exome\nsamples it is being compared to are not gender matched.\nMake sure that the genders are matched properly (i.e. do not use male as a reference for female\nsamples and vice versa).\n\n**What it does**\n\nThis tool uses ExomeDepth to call copy number variants (CNVs) from targeted sequence data.\n\n**Output format**\n\n=========== ========================\nColumn      Description\n----------- ------------------------\nchr         Chromosome\nstart       Start of CNV region\nend         End of CNV region\ntype        CNV type (deletion, duplication)\nsample      Name of the sample with CNV\ncorr        Correlation between reference and test counts. To get meaningful result, this correlation should really be above 0.97. If this is not the case, consider the output of ExomeDepth as less reliable (i.e. most likely a high false positive rate) \nnexons      Number of target regions covered by the CNV\nBF          Bayes factor. It quantifies the statistical support for each CNV. It is in fact the log10 of the likelihood ratio of data for the CNV call divided by the null (normal copy number). The higher that number, the more confident one can be about the presence of a CNV. While it is difficult to give an ideal threshold, and for short exons the Bayes Factor are bound to be unconvincing, the most obvious large calls should be easily flagged by ranking them according to this quantity\nreads.ratio Observed/expected reads ratio\n=========== ========================\n\n\n**What ExomeDepth does and does not do**\n\nExomeDepth uses read depth data to call CNVs from exome sequencing experiments. A key idea is that the test \nexome should be compared to a matched aggregate reference set. This aggregate reference set should combine \nexomes from the same batch and it should also be optimized for each exome. It will certainly differ from one exome \nto the next.\n\nImportantly, ExomeDepth assumes that the CNV of interest is absent from the aggregate reference set. Hence \nrelated individuals should be excluded from the aggregate reference. It also means that ExomeDepth can miss \ncommon CNVs, if the call is also present in the aggregate reference. ExomeDepth is really suited to detect rare \nCNV calls (typically for rare Mendelian disorder analysis).\n\nThe ideas used in this package are of course not specific to exome sequencing and could be applied to other \ntargeted sequencing datasets, as long as they contain a sufficiently large number of exons to estimate the parameters \n(at least 20 genes, say, but probably more would be useful). Also note that PCR based enrichment studies are often \nnot well suited for this type of read depth analysis. The reason is that as the number of cycles is often set to a high \nnumber in order to equalize the representation of each amplicon, which can discard the CNV information.\n    "
+        },
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/r-exomedepth/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/r-exomedepth/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/vplagnol/ExomeDepth/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Vincent Plagnol",
+          "email": "vincent.plagnol@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Aleksandr Voskoboinikov",
+          "email": "109810573+wwoskie@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "mpauper",
+          "email": "mpauper@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nigel Delaney",
+          "email": "nigel.delaney@outlook.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "CianMurphy",
+          "email": "cian.murphy.11@ucl.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Serena",
+          "email": "v.plagnol@ucl.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c829d710e2f3aa0b3b88b3",
+        "67c7ab9cd3b8acd1a2f9be51"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "ExomeDepth",
+        "r-exomedepth"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://cran.r-project.org/package=ExomeDepth",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:29:57.561944+00:00",
+      "content": "Package ‘ExomeDepth’ was removed from the CRAN repository.\nFormerly available versions can be obtained from the\n[archive](https://CRAN.R-project.org/src/contrib/Archive/ExomeDepth)\n.\nArchived on 2024-01-12 as issues were not corrected despite reminders.\nA summary of the most recent check results can be obtained from the\n[check results archive](https://cran-archive.R-project.org/web/checks/2024/2024-01-12_check_results_ExomeDepth.html)\n.\nPlease use the canonical form\n[https://CRAN.R-project.org/package=ExomeDepth](https://CRAN.R-project.org/package=ExomeDepth)\nto link to this page."
+    },
+    {
+      "url": "https://github.com/vplagnol/ExomeDepth",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:30:00.191959+00:00",
+      "repo_metadata": {
+        "id": 18439670,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxODQzOTY3MA==",
+        "name": "ExomeDepth",
+        "full_name": "vplagnol/ExomeDepth",
+        "private": false,
+        "owner": {
+          "login": "vplagnol",
+          "id": 977542,
+          "node_id": "MDQ6VXNlcjk3NzU0Mg==",
+          "avatar_url": "https://avatars.githubusercontent.com/u/977542?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/vplagnol",
+          "html_url": "https://github.com/vplagnol",
+          "followers_url": "https://api.github.com/users/vplagnol/followers",
+          "following_url": "https://api.github.com/users/vplagnol/following{/other_user}",
+          "gists_url": "https://api.github.com/users/vplagnol/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/vplagnol/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/vplagnol/subscriptions",
+          "organizations_url": "https://api.github.com/users/vplagnol/orgs",
+          "repos_url": "https://api.github.com/users/vplagnol/repos",
+          "events_url": "https://api.github.com/users/vplagnol/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/vplagnol/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/vplagnol/ExomeDepth",
+        "description": "ExomeDepth R package for the detection of copy number variants in exomes and gene panels using high throughput DNA sequencing data.",
+        "fork": false,
+        "url": "https://api.github.com/repos/vplagnol/ExomeDepth",
+        "forks_url": "https://api.github.com/repos/vplagnol/ExomeDepth/forks",
+        "keys_url": "https://api.github.com/repos/vplagnol/ExomeDepth/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/vplagnol/ExomeDepth/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/vplagnol/ExomeDepth/teams",
+        "hooks_url": "https://api.github.com/repos/vplagnol/ExomeDepth/hooks",
+        "issue_events_url": "https://api.github.com/repos/vplagnol/ExomeDepth/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/vplagnol/ExomeDepth/events",
+        "assignees_url": "https://api.github.com/repos/vplagnol/ExomeDepth/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/vplagnol/ExomeDepth/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/vplagnol/ExomeDepth/tags",
+        "blobs_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/vplagnol/ExomeDepth/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/vplagnol/ExomeDepth/languages",
+        "stargazers_url": "https://api.github.com/repos/vplagnol/ExomeDepth/stargazers",
+        "contributors_url": "https://api.github.com/repos/vplagnol/ExomeDepth/contributors",
+        "subscribers_url": "https://api.github.com/repos/vplagnol/ExomeDepth/subscribers",
+        "subscription_url": "https://api.github.com/repos/vplagnol/ExomeDepth/subscription",
+        "commits_url": "https://api.github.com/repos/vplagnol/ExomeDepth/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/vplagnol/ExomeDepth/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/vplagnol/ExomeDepth/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/vplagnol/ExomeDepth/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/vplagnol/ExomeDepth/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/vplagnol/ExomeDepth/merges",
+        "archive_url": "https://api.github.com/repos/vplagnol/ExomeDepth/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/vplagnol/ExomeDepth/downloads",
+        "issues_url": "https://api.github.com/repos/vplagnol/ExomeDepth/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/vplagnol/ExomeDepth/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/vplagnol/ExomeDepth/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/vplagnol/ExomeDepth/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/vplagnol/ExomeDepth/labels{/name}",
+        "releases_url": "https://api.github.com/repos/vplagnol/ExomeDepth/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/vplagnol/ExomeDepth/deployments",
+        "created_at": "2014-04-04T13:24:27Z",
+        "updated_at": "2026-02-04T07:27:14Z",
+        "pushed_at": "2025-06-30T13:36:52Z",
+        "git_url": "git://github.com/vplagnol/ExomeDepth.git",
+        "ssh_url": "git@github.com:vplagnol/ExomeDepth.git",
+        "clone_url": "https://github.com/vplagnol/ExomeDepth.git",
+        "svn_url": "https://github.com/vplagnol/ExomeDepth",
+        "homepage": "",
+        "size": 12573,
+        "stargazers_count": 78,
+        "watchers_count": 78,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 30,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 45,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 30,
+        "open_issues": 45,
+        "watchers": 78,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 30,
+        "subscribers_count": 6
+      },
+      "readme_content": "# What ExomeDepth does\n\nExomeDepth is a R package designed to detect inherited copy number variants (CNVs) using high throughput DNA sequence data.\nWhile Exome is included in the name of the package it in fact performs best on smaller panels, because the analytics of the package leverage the tight correlation structure between the (often) large number of samples being run in parallel. \nThese tight correlations is what ExomeDepth looks for when building a reference sample for each test sample and the quality of the output will typically vary depending on that correlation structure.\n\nNote that while it can be used in the context of tumour/control matched pairs, this is not the initial intent of the tools and the performances in that context are largely untested.\n\n# Build instructions\n\n``` bash\nmake build\n```\n\nshould create the relevant version of the ExomeDepth package and build.\nNote that ExomeDepth uses the package VGAM and apparently this package required R version 3.4.0 of greater, hence the new requirement that ExomeDepth is built using R 3.4 or greater.\n\n# Useful links\n\nThe key paper that describes ExomeDepth is: [A robust model for read count data in exome sequencing experiments and implications for copy number variant calling](https://academic.oup.com/bioinformatics/article/28/21/2747/236565).\n\nSome relevant publications:\n* [An evaluation of copy number variation detection tools for cancer using whole exome sequencing data](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1705-x)\n* [Validation of copy number variation analysis for next-generation sequencing diagnostics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5427176/)\n* [Comparative Study of Exome Copy Number Variation Estimation Tools Using Array Comparative Genomic Hybridization as Control](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835197/)\n\n\nNote that a slightly modified version of ExomeDepth is also used inside another CNV detection packaged called [DECoN](https://www.icr.ac.uk/our-research/research-divisions/division-of-genetics-and-epidemiology/genetic-susceptibility/genetic-data-and-software-resources/decon). \nSee the[ blog post on the topic](http://www.thetgmi.org/tgmi-news/detecting-tricky-gene-mutations/).\n\n\n# Release notes\n\n* ExomeDepth 1.1.16 has been released to CRAN in October 2022 to accommodate underlying library changes as well as a different citation mechanism for some of the GSL code under the hood.\n\n\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/r-exomedepth/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:30:01.688674+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nr\n-\nexomedepth\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nr\n-\nexomedepth\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nr\n-\nexomedepth\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nr\n-\nexomedepth\n:\n<\ntag\n>\n(see\n[r-exomedepth/tags](https://quay.io/repository/biocontainers/r-exomedepth?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/r-exomedepth/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/r-exomedepth/README.html)"
+    },
+    {
+      "url": "https://github.com/vplagnol/ExomeDepth/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:30:04.281409+00:00",
+      "repo_metadata": {
+        "id": 18439670,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxODQzOTY3MA==",
+        "name": "ExomeDepth",
+        "full_name": "vplagnol/ExomeDepth",
+        "private": false,
+        "owner": {
+          "login": "vplagnol",
+          "id": 977542,
+          "node_id": "MDQ6VXNlcjk3NzU0Mg==",
+          "avatar_url": "https://avatars.githubusercontent.com/u/977542?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/vplagnol",
+          "html_url": "https://github.com/vplagnol",
+          "followers_url": "https://api.github.com/users/vplagnol/followers",
+          "following_url": "https://api.github.com/users/vplagnol/following{/other_user}",
+          "gists_url": "https://api.github.com/users/vplagnol/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/vplagnol/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/vplagnol/subscriptions",
+          "organizations_url": "https://api.github.com/users/vplagnol/orgs",
+          "repos_url": "https://api.github.com/users/vplagnol/repos",
+          "events_url": "https://api.github.com/users/vplagnol/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/vplagnol/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/vplagnol/ExomeDepth",
+        "description": "ExomeDepth R package for the detection of copy number variants in exomes and gene panels using high throughput DNA sequencing data.",
+        "fork": false,
+        "url": "https://api.github.com/repos/vplagnol/ExomeDepth",
+        "forks_url": "https://api.github.com/repos/vplagnol/ExomeDepth/forks",
+        "keys_url": "https://api.github.com/repos/vplagnol/ExomeDepth/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/vplagnol/ExomeDepth/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/vplagnol/ExomeDepth/teams",
+        "hooks_url": "https://api.github.com/repos/vplagnol/ExomeDepth/hooks",
+        "issue_events_url": "https://api.github.com/repos/vplagnol/ExomeDepth/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/vplagnol/ExomeDepth/events",
+        "assignees_url": "https://api.github.com/repos/vplagnol/ExomeDepth/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/vplagnol/ExomeDepth/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/vplagnol/ExomeDepth/tags",
+        "blobs_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/vplagnol/ExomeDepth/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/vplagnol/ExomeDepth/languages",
+        "stargazers_url": "https://api.github.com/repos/vplagnol/ExomeDepth/stargazers",
+        "contributors_url": "https://api.github.com/repos/vplagnol/ExomeDepth/contributors",
+        "subscribers_url": "https://api.github.com/repos/vplagnol/ExomeDepth/subscribers",
+        "subscription_url": "https://api.github.com/repos/vplagnol/ExomeDepth/subscription",
+        "commits_url": "https://api.github.com/repos/vplagnol/ExomeDepth/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/vplagnol/ExomeDepth/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/vplagnol/ExomeDepth/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/vplagnol/ExomeDepth/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/vplagnol/ExomeDepth/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/vplagnol/ExomeDepth/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/vplagnol/ExomeDepth/merges",
+        "archive_url": "https://api.github.com/repos/vplagnol/ExomeDepth/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/vplagnol/ExomeDepth/downloads",
+        "issues_url": "https://api.github.com/repos/vplagnol/ExomeDepth/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/vplagnol/ExomeDepth/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/vplagnol/ExomeDepth/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/vplagnol/ExomeDepth/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/vplagnol/ExomeDepth/labels{/name}",
+        "releases_url": "https://api.github.com/repos/vplagnol/ExomeDepth/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/vplagnol/ExomeDepth/deployments",
+        "created_at": "2014-04-04T13:24:27Z",
+        "updated_at": "2026-02-04T07:27:14Z",
+        "pushed_at": "2025-06-30T13:36:52Z",
+        "git_url": "git://github.com/vplagnol/ExomeDepth.git",
+        "ssh_url": "git@github.com:vplagnol/ExomeDepth.git",
+        "clone_url": "https://github.com/vplagnol/ExomeDepth.git",
+        "svn_url": "https://github.com/vplagnol/ExomeDepth",
+        "homepage": "",
+        "size": 12573,
+        "stargazers_count": 78,
+        "watchers_count": 78,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 30,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 45,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 30,
+        "open_issues": 45,
+        "watchers": 78,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 30,
+        "subscribers_count": 6
+      },
+      "readme_content": "# What ExomeDepth does\n\nExomeDepth is a R package designed to detect inherited copy number variants (CNVs) using high throughput DNA sequence data.\nWhile Exome is included in the name of the package it in fact performs best on smaller panels, because the analytics of the package leverage the tight correlation structure between the (often) large number of samples being run in parallel. \nThese tight correlations is what ExomeDepth looks for when building a reference sample for each test sample and the quality of the output will typically vary depending on that correlation structure.\n\nNote that while it can be used in the context of tumour/control matched pairs, this is not the initial intent of the tools and the performances in that context are largely untested.\n\n# Build instructions\n\n``` bash\nmake build\n```\n\nshould create the relevant version of the ExomeDepth package and build.\nNote that ExomeDepth uses the package VGAM and apparently this package required R version 3.4.0 of greater, hence the new requirement that ExomeDepth is built using R 3.4 or greater.\n\n# Useful links\n\nThe key paper that describes ExomeDepth is: [A robust model for read count data in exome sequencing experiments and implications for copy number variant calling](https://academic.oup.com/bioinformatics/article/28/21/2747/236565).\n\nSome relevant publications:\n* [An evaluation of copy number variation detection tools for cancer using whole exome sequencing data](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1705-x)\n* [Validation of copy number variation analysis for next-generation sequencing diagnostics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5427176/)\n* [Comparative Study of Exome Copy Number Variation Estimation Tools Using Array Comparative Genomic Hybridization as Control](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835197/)\n\n\nNote that a slightly modified version of ExomeDepth is also used inside another CNV detection packaged called [DECoN](https://www.icr.ac.uk/our-research/research-divisions/division-of-genetics-and-epidemiology/genetic-susceptibility/genetic-data-and-software-resources/decon). \nSee the[ blog post on the topic](http://www.thetgmi.org/tgmi-news/detecting-tricky-gene-mutations/).\n\n\n# Release notes\n\n* ExomeDepth 1.1.16 has been released to CRAN in October 2022 to accommodate underlying library changes as well as a different citation mechanism for some of the GSL code under the hood.\n\n\n"
+    }
+  ]
+}

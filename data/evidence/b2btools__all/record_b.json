@@ -1,0 +1,319 @@
+{
+  "case_id": "b2btools__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/b2btools/cmd/3.0.6,bioconda_recipes/b2btools/lib/3.0.6,bioconda_recipes/b2btools/lib/3.0.7",
+    "data": {
+      "name": "b2btools",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "3.0.6",
+        "3.0.7"
+      ],
+      "label": [
+        "b2btools"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bio2byte.be/b2btools",
+        "https://bio2byte.be/"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/b/b2bTools/b2bTools-3.0.6.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://bitbucket.org/bio2byte/b2btools_releases",
+          "kind": "bitbucket",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/b/b2bTools/b2bTools-3.0.6.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This package provides you with structural predictions for protein sequences made by the Bio2Byte group which researches the relation between protein sequence and biophysical behavior.\nList of available predictors:\n  - Dynamine: Fast predictor of protein backbone dynamics using only sequence information as input. The version here also predicts side-chain dynamics and secondary structure predictors using the same principle.\n  - Disomine: Predicts protein disorder with recurrent neural networks not directly from the amino acid sequence, but instead from more generic predictions of key biophysical properties, here protein dynamics, secondary structure, and early folding.\n  - EfoldMine: Predicts from the primary amino acid sequence of a protein, which amino acids are likely involved in early folding events.\n  - AgMata: Single-sequence-based predictor of protein regions that are likely to cause beta-aggregation.\n  - PSPer: PSP (Phase Separating Protein) predicts whether a protein is likely to phase-separate with a particular mechanism involving RNA interacts (FUS-like proteins).",
+        "This package provides you with structural predictions for protein sequences made by the Bio2Byte group which researches the relation between protein sequence and biophysical behavior.\n\nList of available predictors:\n1. Dynamine: Fast predictor of protein backbone dynamics using only sequence information as input. The version here also predicts side-chain dynamics and secondary structure predictors using the same principle.\n2. Disomine: Predicts protein disorder with recurrent neural networks not directly from the amino acid sequence, but instead from more generic predictions of key biophysical properties, here protein dynamics, secondary structure, and early folding.\n3. EfoldMine: Predicts from the primary amino acid sequence of a protein, which amino acids are likely involved in early folding events.\n4. AgMata: Single-sequence-based predictor of protein regions that are likely to cause beta-aggregation.\n5. PSPer: PSP (Phase Separating Protein) predicts whether a protein is likely to phase-separate with a particular mechanism involving RNA interacts (FUS-like proteins).\n6. ShiftCrypt: Auto-encoding NMR chemical shifts from their native vector space to a residue-level biophysical index."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "idna ==3.4",
+        "biopython >=1.83,<2",
+        "numpy >=1.21.6,<1.27",
+        "pyparsing ==3.1.0",
+        "pillow ==9.5.0",
+        "certifi ==2023.5.7",
+        "t-coffee",
+        "tqdm ==4.65.0",
+        "biopython >=1.80,<2",
+        "scipy ==1.12.0",
+        "hmmer",
+        "urllib3 ==1.26.6",
+        "pluggy ==1.2.0",
+        "exceptiongroup ==1.1.1",
+        "numpy ==1.21.6",
+        "tomli ==2.0.1",
+        "requests >=2.31.0,<2.32",
+        "pandas >=1.1,<=1.2",
+        "importlib-metadata ==6.7.0",
+        "charset-normalizer ==3.1.0",
+        "matplotlib-base >=3.8.0",
+        "typing_extensions ==4.6.3",
+        "pyyaml",
+        "matplotlib-base ==3.5.3",
+        "scikit-learn ==1.0.1",
+        "packaging ==23.1",
+        "joblib >=0.9.0b4",
+        "pomegranate ==0.14.8",
+        "requests ==2.31.0",
+        "cycler ==0.11.0",
+        "python",
+        "networkx ==2.6.3",
+        "pandas >=1.1,<1.2",
+        "iniconfig ==2.0.0",
+        "threadpoolctl ==3.1.0",
+        "requests >=2.0",
+        "pandas >=1.5.3",
+        "biopython ==1.81",
+        "pytorch >=1.11.0,<=1.13.1",
+        "joblib ==1.2.0",
+        "urllib3 >=1.26.6,<1.27",
+        "python-dateutil ==2.8.2",
+        "zipp ==3.15.0",
+        "scikit-learn ==1.0.2",
+        "scipy ==1.7.3",
+        "networkx >=2.4",
+        "pytorch >=1.8.0",
+        "matplotlib-base >=3.5.3,<3.6",
+        "pytorch >1.13.1",
+        "scipy ==1.10.1",
+        "PyYAML ==6.0",
+        "kiwisolver ==1.4.4",
+        "scikit-learn",
+        "numpy ==1.24.4",
+        "pytz ==2023.3",
+        "fonttools ==4.38.0"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/b2btools/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/b2btools/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bio2byte.be/",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bio2byte.be/b2btools",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU General Public License v3 (GPLv3)",
+          "url": null
+        },
+        {
+          "name": "GPL-3.0-or-later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "69bad2b02f353da541e302d8"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bio2byte.be/b2btools",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:01:23.880680+00:00",
+      "content": "How to use\nHere you select your input file, then press 'Next step' to proceed to the selection of predictor(s).\n                    Currently, the system takes FASTA files, a range of multiple sequence alignment (MSA) formats, and the\n                    NEF and NMR-STAR formats for NMR chemical shift data.\nClick on 'Test examples' below to run predictions using an existing example file.\nClick on 'Download test examples' below to download example files for upload.\nTest examples\nSequence 1\nSequence 2\nMSA\nDownload test files\nNMR shifts 1\nNMR shifts 2\n# Bio2Byte tools web interface\nWe are pleased to announce that our infrastructure has migrated to the\n[Tier-1 Cloud](https://vscentrum.be/en/cloud-computing)\nprovided by the Flemish Supercomputer Center (\n[VSC](https://vscentrum.be/)\n), \n                offering faster response and prediction times, and increased capacity. \n                Although we backed up all data from the previous system, some entries may have been lost during the transition. \n                If your entry is missing, we apologise for the inconvenience and kindly ask you to resubmit your prediction.\nFor any issues, please contact us at\n[bio2byte@vub.be](mailto:bio2byte@vub.be)\n.\n#### About this page\nOur web interface gives integrated access to individual predictors, and includes a novel feature to explore prediction-based 'biophysical variation' of proteins from a multiple sequence alignment\n                (the complete list of the our software tools is available\n[here](/tool)\n).\nThis website is free and open to all users (including commercial users). \n                No login is needed, your prediction submission is related to a token saved in your browser session. \n                You can manage your token from the navigation bar. Read our\n[terms and conditions](/termsOfUse)\nfor further information.\n#### Online available tools\nDepending on the format of your input data, in the second step of this web interface, you will be able to select predictors from these list:\n#### Alternative methods\n#### Google Colab integration:\nWe are pleased to announce that we have recently published a collection of Jupyter Notebooks. These documents provide the opportunity for users to replicate and run the same predictions as found on our website, but utilizing the platform of Google Colab.\nThe list of notebooks is located at the following link:\n[Bio2Byte public notebooks](https://github.com/Bio2Byte/public_notebooks)\n.\nThis tools are also available directly through an REST API, find the guidelines and examples on the\n[API documentation](/b2btools/documentation/dynamine/)\nsection.\n            In addition, we provide a Python Package with all our tools (Single Sequence, MSA, and general tools such as parsing and plotting) to enable you to integrate these predictors in your pipelines.\n            For more information, please visit our site on the Python Package Index:\n[b2BTools package](https://pypi.org/project/b2bTools/)\n.\n#### Further information\nPlease read the usage guidelines provided on the\n[tutorial section](/b2btools/tutorial/singleseq/)\n.\n                If you have any feedback or found an issue, please contact us using the\n[feedback from](/b2btools/feedback/)\n.\n                Read our\n[Terms of use](/termsOfUse)\nif you are concerned with your privacy and how we handle personal information."
+    },
+    {
+      "url": "https://bio2byte.be/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:01:25.885365+00:00",
+      "content": "We are pleased to announce that our infrastructure has migrated to the\n[Tier-1 Cloud](https://vscentrum.be/en/cloud-computing)\nprovided by the Flemish Supercomputer Center (\n[VSC](https://vscentrum.be/)\n), \n                    offering faster response and prediction times, and increased capacity. \n                    Although we backed up all data from the previous system, some entries may have been lost during the transition. \n                    If your entry is missing, we apologise for the inconvenience and kindly ask you to resubmit your prediction.\nFor any issues, please contact us at\n[bio2byte@vub.be](mailto:bio2byte@vub.be)\n.\nProteins are the molecular machines that make cells work. They perform a wide variety of functions\n                        through interactions with each other and many additional molecules. Traditionally, proteins are\n                        described in a single static state (a picture). It is now increasingly recognised that many\n                        proteins can adopt multiple states and move between these conformational states dynamically (a\n                        movie).\nWe investigate how the dynamics, conformational states and available experimental data of proteins\n                        relates to their amino acid sequence. Underlying physical and chemical principles are\n                        computationally unravelled through data integration, analysis and machine learning, so\n                        connecting them to biological events and improving our understanding of the way proteins work."
+    },
+    {
+      "url": "https://bitbucket.org/bio2byte/b2btools_releases",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T23:01:28.331423+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "bio2byte/b2btools_releases",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases"
+          },
+          "html": {
+            "href": "https://bitbucket.org/bio2byte/b2btools_releases"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7B94019df9-dfd5-4e5c-93d8-899cfd1fd342%7D?ts=3566015"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/bio2byte/b2btools_releases.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:bio2byte/b2btools_releases.git"
+            }
+          ],
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/bio2byte/b2btools_releases/hooks"
+          }
+        },
+        "name": "b2btools_releases",
+        "slug": "b2btools_releases",
+        "description": "Public releases of the \"B2BTools\" packages: the Bio2Byte estimator suite of protein biophysical properties.",
+        "scm": "git",
+        "website": "https://bio2byte.be",
+        "owner": {
+          "display_name": "bio2byte",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/%7Ba7b80102-f7c2-434e-bb40-46a345d2be72%7D"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/account/bio2byte/avatar/"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Ba7b80102-f7c2-434e-bb40-46a345d2be72%7D/"
+            }
+          },
+          "type": "team",
+          "uuid": "{a7b80102-f7c2-434e-bb40-46a345d2be72}",
+          "username": "bio2byte"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{a7b80102-f7c2-434e-bb40-46a345d2be72}",
+          "name": "bio2byte",
+          "slug": "bio2byte",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/bio2byte/avatar/?ts=1676552634"
+            },
+            "html": {
+              "href": "https://bitbucket.org/bio2byte/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/bio2byte"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "B2BPUB",
+          "uuid": "{e87208df-4d27-4d32-97e1-9e79de789286}",
+          "name": "Bio2BytePublic",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/bio2byte/projects/B2BPUB"
+            },
+            "html": {
+              "href": "https://bitbucket.org/bio2byte/workspace/projects/B2BPUB"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/bio2byte/workspace/projects/B2BPUB/avatar/32?ts=1558353560"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2024-04-16T09:15:38.389578+00:00",
+        "updated_on": "2024-05-07T11:00:20.808623+00:00",
+        "size": 198886464,
+        "language": "python",
+        "uuid": "{94019df9-dfd5-4e5c-93d8-899cfd1fd342}",
+        "mainbranch": {
+          "name": "main",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": false,
+        "has_wiki": false
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/b2btools/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:01:31.507564+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nb2btools\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nb2btools\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nb2btools\n:\n<\ntag\n>\n(see\n[b2btools/tags](https://quay.io/repository/biocontainers/b2btools?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/b2btools/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/b2btools/README.html)"
+    }
+  ]
+}

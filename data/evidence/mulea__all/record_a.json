@@ -1,0 +1,136 @@
+{
+  "case_id": "mulea__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/mulea/undefined/None",
+    "created_at": "2026-02-23T16:10:46.444955",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:03:11.623951",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/mulea/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mulea",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "mulea"
+      ],
+      "links": [],
+      "webpage": [
+        "https://cran.r-project.org/web/packages/mulea/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Mulea is an R package for gene set enrichment analysis utilizing multiple ontologies and a progressive empirical false discovery rate method. It offers a comprehensive toolkit for functional enrichment analysis and includes pre-defined ontologies and gene sets for various model organisms."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Eszter Ari",
+          "email": "arieszter@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ontology and terminology",
+          "uri": "http://edamontology.org/topic_0089"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ontology comparison",
+          "uri": "http://edamontology.org/operation_3352"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene-set enrichment analysis",
+          "uri": "http://edamontology.org/operation_2436"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": null,
+          "uri": "http://edamontology.org/operation_4034"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6df64393fdfaf890c2fd"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/mulea/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://cran.r-project.org/web/packages/mulea/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:43:27.025397+00:00",
+      "content": "## mulea: Enrichment Analysis Using Multiple Ontologies and False\nDiscovery Rate\nBackground - Traditional gene set enrichment analyses are \n    typically limited to a few ontologies and do not account for the \n    interdependence of gene sets or terms, resulting in overcorrected p-values. \n    To address these challenges, we introduce mulea, an R package offering \n    comprehensive overrepresentation and functional enrichment analysis. \n    Results - mulea employs a progressive empirical false discovery rate \n    (eFDR) method, specifically designed for interconnected biological data, \n    to accurately identify significant terms within diverse ontologies. mulea \n    expands beyond traditional tools by incorporating a wide range of \n    ontologies, encompassing Gene Ontology, pathways, regulatory elements, \n    genomic locations, and protein domains. This flexibility enables \n    researchers to tailor enrichment analysis to their specific questions, \n    such as identifying enriched transcriptional regulators in gene expression \n    data or overrepresented protein domains in protein sets. To facilitate \n    seamless analysis, mulea provides gene sets (in standardised GMT format) \n    for 27 model organisms, covering 22 ontology types from 16 databases and \n    various identifiers resulting in almost 900 files. Additionally, the \n    muleaData ExperimentData Bioconductor package simplifies access to these \n    pre-defined ontologies. Finally, mulea's architecture allows for easy \n    integration of user-defined ontologies, or GMT files from external \n    sources (e.g., MSigDB or Enrichr), expanding its applicability across \n    diverse research areas. Conclusions - mulea is distributed as a CRAN R \n    package. It offers researchers a powerful and flexible toolkit for \n    functional enrichment analysis, addressing limitations of traditional \n    tools with its progressive eFDR and by supporting a variety of ontologies. \n    Overall, mulea fosters the exploration of diverse biological questions \n    across various model organisms.\nVersion:\n1.1.1\nDepends:\nR (≥ 4.0.0)\nImports:\n[data.table](../data.table/index.html)\n(≥ 1.13.0),\n[dplyr](../dplyr/index.html)\n,\n[fgsea](https://www.bioconductor.org/packages/release/bioc/html/fgsea.html)\n(≥ 1.0.2),\n[ggplot2](../ggplot2/index.html)\n,\n[ggraph](../ggraph/index.html)\n(≥ 2.0.3),\n[magrittr](../magrittr/index.html)\n(≥ 2.0.3),\n[methods](../../../doc/manuals/r-patched/packages/methods/refman/methods.html)\n,\n[parallel](../../../doc/manuals/r-patched/packages/parallel/refman/parallel.html)\n(≥\n4.0.2),\n[plyr](../plyr/index.html)\n(≥ 1.8.4),\n[Rcpp](../Rcpp/index.html)\n,\n[readr](../readr/index.html)\n,\n[rlang](../rlang/index.html)\n,\n[scales](../scales/index.html)\n,\n[stats](../../../doc/manuals/r-patched/packages/stats/refman/stats.html)\n,\n[stringi](../stringi/index.html)\n,\n[tibble](../tibble/index.html)\n,\n[tidygraph](../tidygraph/index.html)\n,\n[tidyverse](../tidyverse/index.html)\nLinkingTo:\n[Rcpp](../Rcpp/index.html)\nSuggests:\n[devtools](../devtools/index.html)\n,\n[knitr](../knitr/index.html)\n,\n[rmarkdown](../rmarkdown/index.html)\n,\n[testthat](../testthat/index.html)\n(≥ 3.1.4)\nPublished:\n2024-11-19\nDOI:\n[10.32614/CRAN.package.mulea](https://doi.org/10.32614/CRAN.package.mulea)\nAuthor:\nCezary Turek\n<https://orcid.org/0000-0002-1445-5378>\n[aut],\n  Marton Olbei\n<https://orcid.org/0000-0002-4903-6237>\n[aut],\n  Tamas Stirling\n<https://orcid.org/0000-0002-8964-6443>\n[aut, cre],\n  Gergely Fekete\n<https://orcid.org/0000-0001-9939-4860>\n[aut],\n  Ervin Tasnadi\n<https://orcid.org/0000-0002-4713-5397>\n[aut],\n  Leila Gul [aut],\n  Balazs Bohar\n<https://orcid.org/0000-0002-3033-5448>\n[aut],\n  Balazs Papp\n<https://orcid.org/0000-0003-3093-8852>\n[aut],\n  Wiktor Jurkowski\n<https://orcid.org/0000-0002-7820-1991>\n[aut],\n  Eszter Ari\n<https://orcid.org/0000-0001-7774-1067>\n[aut,\n    cph]\nMaintainer:\nTamas Stirling  <stirling.tamas at gmail.com>\nBugReports:\n[https://github.com/ELTEbioinformatics/mulea/issues](https://github.com/ELTEbioinformatics/mulea/issues)\nLicense:\n[GPL-2](../../licenses/GPL-2)\nURL:\n[https://github.com/ELTEbioinformatics/mulea](https://github.com/ELTEbioinformatics/mulea)\nNeedsCompilation:\nyes\nCitation:\n[mulea citation info](citation.html)\nMaterials:\n[NEWS](news/news.html)\nCRAN checks:\n[mulea results](../../checks/check_results_mulea.html)\n#### Documentation:\n#### Downloads:\n#### Linking:\nPlease use the canonical form\n[https://CRAN.R-project.org/package=mulea](https://CRAN.R-project.org/package=mulea)\nto link to this page."
+    }
+  ]
+}

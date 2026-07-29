@@ -1,0 +1,73 @@
+{
+  "case_id": "planttribesgenefamilyaligner__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/plant_tribes_gene_family_aligner/cmd/1.0.2,toolshed/plant_tribes_gene_family_aligner/cmd/1.0.2",
+    "data": {
+      "name": "plant_tribes_gene_family_aligner",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.2"
+      ],
+      "label": [
+        "GeneFamilyAligner"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Aligns integrated orthologous gene family clusters."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nThis tool is one of the PlantTribes collection of automated modular analysis pipelines for comparative and evolutionary\nanalyses of genome-scale gene families and transcriptomes. This tool estimates protein and codon multiple sequence alignments\nof integrated orthologous gene family fasta files produced by the GeneFamilyIntegrator tool.\n\n-----\n\n**Required options**\n\n * **Classified orthogroup fasta files** - orthogroup fasta files produced by the GeneFamilyClassifier tool selected from your history.  Depending on how the GeneFamilyClassifier tool was executed, these could either be proteins or proteins and their corresponding coding sequences.\n\n * **Multiple sequence alignment method** - method for estimating orthogroup multiple sequence alignments.  PlantTribes estimates alignments using either MAFFT's L-INS-i algorithm or the divide and conquer approach implemented in the PASTA pipeline for large alignments.\n\n  - **PASTA iteration limit** - number of PASTA iterations. By default, PASTA performs 3 iterations.\n\n * **Codon alignments** - select 'Yes' to create codon multiple sequence alignments.  This option requires protein and their corresponding coding sequences to be provided as input data.\n\n**Other options**\n\n * **Alignment post-processing configuration** - select 'Yes' to enable multiple sequence alignment post-processing configuration options.\n\n  - **Trimming method** - multiple sequence alignment trimming method.  PlantTribes trims alignments using two automated approaches implemented in trimAl.  Gap score based trimming removes alignments sites that do not achieve a user specified gap score.  For example, a setting of 0.1 removes sites that have gaps in 90% or more of the sequences in the multiple sequence alignment.  The automated heuristic trimming approach determines the best automated trimAl method to trim a given alignment as described in the trimAl tutorial `trimAl`_.\n\n    - **Gap score** - the fraction of sequences with gap allowed in an alignment site.  The score is restricted to the range 0.0 - 1.0.  Zero value has no effect.\n\n  - **Remove sequences** - select 'Yes' to remove sequences in multiple sequence alignments that do not achieve a user specified alignment coverage score.  For example, a setting of 0.7 removes sequences with more than 30% gaps in the alignment.  This option requires one of the trimming methods to be set.\n\n    - **Coverage score** - minimum fraction of sites without gaps for a sequence in a multiple sequence alignment.  The score is restricted to the range 0.0 - 1.0.  Zero value has no effect.\n\n    - **Realignment iteration limit** - number of iterations to perform trimming, removal of sequences, and realignment of orthogroup sequences.  Zero value has no effect.\n\n * **Output additional dataset collection of files** - selecting 'Yes' will produce an additional output dataset collection whose elements are copies of the directories of files (these elements can be viewed with visualization tools).\n\n.. _trimAl: http://trimal.cgenomics.org\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79631d3b8acd1a2f9b33f",
+        "67c79630d3b8acd1a2f9b33e",
+        "67c79631d3b8acd1a2f9b340",
+        "67c79630d3b8acd1a2f9b33c",
+        "67c7962fd3b8acd1a2f9b33a",
+        "67c79631d3b8acd1a2f9b341"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,708 @@
+{
+  "case_id": "rnaseqr__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/rnaseqr/workflow/None,bioconductor/rnaseqr/lib/1.17.0,github/RNASeqR/None/None",
+    "data": {
+      "name": "rnaseqr",
+      "type": [
+        "lib",
+        "workflow"
+      ],
+      "version": [
+        "None",
+        "1.17.0"
+      ],
+      "label": [
+        "RNASeqR",
+        "RNASEQR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/HowardChao/RNASeqR",
+        "https://bioconductor.org/packages/release/bioc/html/RNASeqR.html",
+        "https://doi.ieeecomputersociety.org/10.1109/TCBB.2019.2956708"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/RNASeqR",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/HowardChao/RNASeqR",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/Kuanhao-Chao/RNASeqR",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An R package for automated two-group RNA-Seq analysis workflow.\n\nThis R package is designed for case-control RNA-Seq analysis (two-group). There are six steps: \"RNASeqRParam S4 Object Creation\", \"Environment Setup\", \"Quality Assessment\", \"Reads Alignment & Quantification\", \"Gene-level Differential Analyses\" and \"Functional Analyses\". Each step corresponds to a function in this package. After running functions in order, a basic RNASeq analysis would be done easily.",
+        "This R package is designed for case-control RNA-Seq analysis (two-group).  There are six steps: \"RNASeqRParam S4 Object Creation\", \"Environment Setup\", \"Quality Assessment\", \"Reads Alignment & Quantification\", \"Gene-level Differential Analyses\" and \"Functional Analyses\".  Each step corresponds to a function in this package. After running functions in order, a basic RNASeq analysis would be done easily.",
+        "📊 An R package of RNA-seq workflow."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "factoextra",
+        "stringr",
+        "grDevices",
+        "methods",
+        "tools",
+        "org.Hs.eg.db",
+        "rafalib",
+        "parallel",
+        "reshape2",
+        "DOSE",
+        "utils",
+        "corrplot",
+        "FactoMineR",
+        "graphics",
+        "edgeR",
+        "pathview",
+        "clusterProfiler",
+        "ggplot2",
+        "R(>= 3.5.0)",
+        "reticulate",
+        "systemPipeRdata",
+        "Rsamtools",
+        "PerformanceAnalytics",
+        "stats",
+        "gridExtra",
+        "Biostrings",
+        "systemPipeR",
+        "org.Sc.sgd.db",
+        "pheatmap",
+        "ballgown",
+        "DESeq2"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://hood.systemsbiology.net/RNASEQR/RNASEQR_manual.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/HowardChao/RNASeqR/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Leroy E. Hood",
+          "email": "lchen@systemsbiology.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Kuan-Hao Chao",
+          "email": "ntueeb05howard@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "HowardChao",
+          "email": "ntueeb05howard@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "vobencha",
+          "email": "vobencha@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA splicing",
+          "uri": "http://edamontology.org/topic_3320"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "",
+          "term": "alignment",
+          "uri": "https://github.com/topics/alignment"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioconductor",
+          "uri": "https://github.com/topics/bioconductor"
+        },
+        {
+          "vocabulary": "",
+          "term": "differential-gene-expression",
+          "uri": "https://github.com/topics/differential-gene-expression"
+        },
+        {
+          "vocabulary": "",
+          "term": "enrichment-analysis",
+          "uri": "https://github.com/topics/enrichment-analysis"
+        },
+        {
+          "vocabulary": "",
+          "term": "quality-control",
+          "uri": "https://github.com/topics/quality-control"
+        },
+        {
+          "vocabulary": "",
+          "term": "r",
+          "uri": "https://github.com/topics/r"
+        },
+        {
+          "vocabulary": "",
+          "term": "rnq-seq",
+          "uri": "https://github.com/topics/rnq-seq"
+        },
+        {
+          "vocabulary": "",
+          "term": "pipeline",
+          "uri": "https://github.com/topics/pipeline"
+        },
+        {
+          "vocabulary": "",
+          "term": "workflow",
+          "uri": "https://github.com/topics/workflow"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Read mapping",
+          "uri": "http://edamontology.org/operation_3198"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Essential dynamics",
+          "uri": "http://edamontology.org/operation_3891"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Principal component visualisation",
+          "uri": "http://edamontology.org/operation_2939"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq quantification",
+          "uri": "http://edamontology.org/operation_3800"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Base-calling",
+          "uri": "http://edamontology.org/operation_3185"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq analysis",
+          "uri": "http://edamontology.org/operation_3680"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82a4e10e2f3aa0b3b8c96",
+        "69bb535e544fe2eedb0a3907"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "RNASeqR"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/HowardChao/RNASeqR",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:55:55.549302+00:00",
+      "repo_metadata": {
+        "id": 139509955,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMzk1MDk5NTU=",
+        "name": "RNASeqR",
+        "full_name": "Kuanhao-Chao/RNASeqR",
+        "private": false,
+        "owner": {
+          "login": "Kuanhao-Chao",
+          "id": 26069376,
+          "node_id": "MDQ6VXNlcjI2MDY5Mzc2",
+          "avatar_url": "https://avatars.githubusercontent.com/u/26069376?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Kuanhao-Chao",
+          "html_url": "https://github.com/Kuanhao-Chao",
+          "followers_url": "https://api.github.com/users/Kuanhao-Chao/followers",
+          "following_url": "https://api.github.com/users/Kuanhao-Chao/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Kuanhao-Chao/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Kuanhao-Chao/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Kuanhao-Chao/subscriptions",
+          "organizations_url": "https://api.github.com/users/Kuanhao-Chao/orgs",
+          "repos_url": "https://api.github.com/users/Kuanhao-Chao/repos",
+          "events_url": "https://api.github.com/users/Kuanhao-Chao/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Kuanhao-Chao/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Kuanhao-Chao/RNASeqR",
+        "description": "📊 An R package of RNA-seq workflow",
+        "fork": false,
+        "url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR",
+        "forks_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/forks",
+        "keys_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/teams",
+        "hooks_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/hooks",
+        "issue_events_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/events",
+        "assignees_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/tags",
+        "blobs_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/languages",
+        "stargazers_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/stargazers",
+        "contributors_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/contributors",
+        "subscribers_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/subscribers",
+        "subscription_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/subscription",
+        "commits_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/merges",
+        "archive_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/downloads",
+        "issues_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/deployments",
+        "created_at": "2018-07-03T00:51:18Z",
+        "updated_at": "2026-04-28T20:55:18Z",
+        "pushed_at": "2022-05-04T16:43:55Z",
+        "git_url": "git://github.com/Kuanhao-Chao/RNASeqR.git",
+        "ssh_url": "git@github.com:Kuanhao-Chao/RNASeqR.git",
+        "clone_url": "https://github.com/Kuanhao-Chao/RNASeqR.git",
+        "svn_url": "https://github.com/Kuanhao-Chao/RNASeqR",
+        "homepage": "https://doi.ieeecomputersociety.org/10.1109/TCBB.2019.2956708",
+        "size": 30986,
+        "stargazers_count": 16,
+        "watchers_count": 16,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "alignment",
+          "bioconductor",
+          "differential-gene-expression",
+          "enrichment-analysis",
+          "pipeline",
+          "quality-control",
+          "r",
+          "rnq-seq",
+          "workflow"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 0,
+        "watchers": 16,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 1
+      },
+      "readme_content": "# RNASeqR\nAn R package of RNA-seq workflow\n\n<br>\n\n***IEEE/ACM Transactions on Computational Biology and Bioinformatics* (preprint)**: [[link]](https://staging.computer.org/csdl/journal/tb/5555/01/08918337/1gKtF7iJZPq)\n\n**IEEE Xplore Digital Library**: [[PDF]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8918337)\n> K. Chao et al., \"RNASeqR: an R package for automated two-group RNA-Seq analysis workflow,\" in IEEE/ACM Transactions on Computational Biology and Bioinformatics.\ndoi: 10.1109/TCBB.2019.2956708\n\n<br>\n\n**Bioconductor Links:** \n* [RNASeqR](https://bioconductor.org/packages/release/bioc/html/RNASeqR.html)\n* [RNASeqRData](https://bioconductor.org/packages/release/data/experiment/html/RNASeqRData.html)\n* [Tutorial](https://bioconductor.org/packages/release/bioc/vignettes/RNASeqR/inst/doc/RNASeqR.html)\n\n"
+    },
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/RNASeqR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:55:56.794196+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://doi.ieeecomputersociety.org/10.1109/TCBB.2019.2956708",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:56:01.557597+00:00",
+      "content": "Copyright 2026 IEEE - All rights reserved. A public charity, IEEE is the world’s largest technical professional organization dedicated to advancing technology for the benefit of humanity."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/RNASeqR",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T23:56:04.748645+00:00"
+    },
+    {
+      "url": "https://github.com/Kuanhao-Chao/RNASeqR",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:56:05.196062+00:00",
+      "repo_metadata": {
+        "id": 139509955,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMzk1MDk5NTU=",
+        "name": "RNASeqR",
+        "full_name": "Kuanhao-Chao/RNASeqR",
+        "private": false,
+        "owner": {
+          "login": "Kuanhao-Chao",
+          "id": 26069376,
+          "node_id": "MDQ6VXNlcjI2MDY5Mzc2",
+          "avatar_url": "https://avatars.githubusercontent.com/u/26069376?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Kuanhao-Chao",
+          "html_url": "https://github.com/Kuanhao-Chao",
+          "followers_url": "https://api.github.com/users/Kuanhao-Chao/followers",
+          "following_url": "https://api.github.com/users/Kuanhao-Chao/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Kuanhao-Chao/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Kuanhao-Chao/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Kuanhao-Chao/subscriptions",
+          "organizations_url": "https://api.github.com/users/Kuanhao-Chao/orgs",
+          "repos_url": "https://api.github.com/users/Kuanhao-Chao/repos",
+          "events_url": "https://api.github.com/users/Kuanhao-Chao/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Kuanhao-Chao/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Kuanhao-Chao/RNASeqR",
+        "description": "📊 An R package of RNA-seq workflow",
+        "fork": false,
+        "url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR",
+        "forks_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/forks",
+        "keys_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/teams",
+        "hooks_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/hooks",
+        "issue_events_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/events",
+        "assignees_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/tags",
+        "blobs_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/languages",
+        "stargazers_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/stargazers",
+        "contributors_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/contributors",
+        "subscribers_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/subscribers",
+        "subscription_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/subscription",
+        "commits_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/merges",
+        "archive_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/downloads",
+        "issues_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/deployments",
+        "created_at": "2018-07-03T00:51:18Z",
+        "updated_at": "2026-04-28T20:55:18Z",
+        "pushed_at": "2022-05-04T16:43:55Z",
+        "git_url": "git://github.com/Kuanhao-Chao/RNASeqR.git",
+        "ssh_url": "git@github.com:Kuanhao-Chao/RNASeqR.git",
+        "clone_url": "https://github.com/Kuanhao-Chao/RNASeqR.git",
+        "svn_url": "https://github.com/Kuanhao-Chao/RNASeqR",
+        "homepage": "https://doi.ieeecomputersociety.org/10.1109/TCBB.2019.2956708",
+        "size": 30986,
+        "stargazers_count": 16,
+        "watchers_count": 16,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "alignment",
+          "bioconductor",
+          "differential-gene-expression",
+          "enrichment-analysis",
+          "pipeline",
+          "quality-control",
+          "r",
+          "rnq-seq",
+          "workflow"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 0,
+        "watchers": 16,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 1
+      },
+      "readme_content": "# RNASeqR\nAn R package of RNA-seq workflow\n\n<br>\n\n***IEEE/ACM Transactions on Computational Biology and Bioinformatics* (preprint)**: [[link]](https://staging.computer.org/csdl/journal/tb/5555/01/08918337/1gKtF7iJZPq)\n\n**IEEE Xplore Digital Library**: [[PDF]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8918337)\n> K. Chao et al., \"RNASeqR: an R package for automated two-group RNA-Seq analysis workflow,\" in IEEE/ACM Transactions on Computational Biology and Bioinformatics.\ndoi: 10.1109/TCBB.2019.2956708\n\n<br>\n\n**Bioconductor Links:** \n* [RNASeqR](https://bioconductor.org/packages/release/bioc/html/RNASeqR.html)\n* [RNASeqRData](https://bioconductor.org/packages/release/data/experiment/html/RNASeqRData.html)\n* [Tutorial](https://bioconductor.org/packages/release/bioc/vignettes/RNASeqR/inst/doc/RNASeqR.html)\n\n"
+    },
+    {
+      "url": "http://hood.systemsbiology.net/RNASEQR/RNASEQR_manual.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:56:08.384870+00:00",
+      "content": "An international team of researchers, including scientists from the Institute for Systems Biology, has conducted one of the most comprehensive molecular studies of human diversity to date. Published in\n_Cell_\n, the work reveals how ethnicity and geography influence metabolism, immunity, the microbiome, and biological aging — insights that could help advance precision medicine for diverse populations."
+    },
+    {
+      "url": "https://github.com/HowardChao/RNASeqR/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:56:12.450367+00:00",
+      "repo_metadata": {
+        "id": 139509955,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMzk1MDk5NTU=",
+        "name": "RNASeqR",
+        "full_name": "Kuanhao-Chao/RNASeqR",
+        "private": false,
+        "owner": {
+          "login": "Kuanhao-Chao",
+          "id": 26069376,
+          "node_id": "MDQ6VXNlcjI2MDY5Mzc2",
+          "avatar_url": "https://avatars.githubusercontent.com/u/26069376?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Kuanhao-Chao",
+          "html_url": "https://github.com/Kuanhao-Chao",
+          "followers_url": "https://api.github.com/users/Kuanhao-Chao/followers",
+          "following_url": "https://api.github.com/users/Kuanhao-Chao/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Kuanhao-Chao/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Kuanhao-Chao/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Kuanhao-Chao/subscriptions",
+          "organizations_url": "https://api.github.com/users/Kuanhao-Chao/orgs",
+          "repos_url": "https://api.github.com/users/Kuanhao-Chao/repos",
+          "events_url": "https://api.github.com/users/Kuanhao-Chao/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Kuanhao-Chao/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Kuanhao-Chao/RNASeqR",
+        "description": "📊 An R package of RNA-seq workflow",
+        "fork": false,
+        "url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR",
+        "forks_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/forks",
+        "keys_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/teams",
+        "hooks_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/hooks",
+        "issue_events_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/events",
+        "assignees_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/tags",
+        "blobs_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/languages",
+        "stargazers_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/stargazers",
+        "contributors_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/contributors",
+        "subscribers_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/subscribers",
+        "subscription_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/subscription",
+        "commits_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/merges",
+        "archive_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/downloads",
+        "issues_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Kuanhao-Chao/RNASeqR/deployments",
+        "created_at": "2018-07-03T00:51:18Z",
+        "updated_at": "2026-04-28T20:55:18Z",
+        "pushed_at": "2022-05-04T16:43:55Z",
+        "git_url": "git://github.com/Kuanhao-Chao/RNASeqR.git",
+        "ssh_url": "git@github.com:Kuanhao-Chao/RNASeqR.git",
+        "clone_url": "https://github.com/Kuanhao-Chao/RNASeqR.git",
+        "svn_url": "https://github.com/Kuanhao-Chao/RNASeqR",
+        "homepage": "https://doi.ieeecomputersociety.org/10.1109/TCBB.2019.2956708",
+        "size": 30986,
+        "stargazers_count": 16,
+        "watchers_count": 16,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "alignment",
+          "bioconductor",
+          "differential-gene-expression",
+          "enrichment-analysis",
+          "pipeline",
+          "quality-control",
+          "r",
+          "rnq-seq",
+          "workflow"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 0,
+        "watchers": 16,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 1
+      },
+      "readme_content": "# RNASeqR\nAn R package of RNA-seq workflow\n\n<br>\n\n***IEEE/ACM Transactions on Computational Biology and Bioinformatics* (preprint)**: [[link]](https://staging.computer.org/csdl/journal/tb/5555/01/08918337/1gKtF7iJZPq)\n\n**IEEE Xplore Digital Library**: [[PDF]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8918337)\n> K. Chao et al., \"RNASeqR: an R package for automated two-group RNA-Seq analysis workflow,\" in IEEE/ACM Transactions on Computational Biology and Bioinformatics.\ndoi: 10.1109/TCBB.2019.2956708\n\n<br>\n\n**Bioconductor Links:** \n* [RNASeqR](https://bioconductor.org/packages/release/bioc/html/RNASeqR.html)\n* [RNASeqRData](https://bioconductor.org/packages/release/data/experiment/html/RNASeqRData.html)\n* [Tutorial](https://bioconductor.org/packages/release/bioc/vignettes/RNASeqR/inst/doc/RNASeqR.html)\n\n"
+    }
+  ]
+}

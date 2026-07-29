@@ -1,0 +1,150 @@
+{
+  "case_id": "ghmm__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/ghmm/None/None",
+    "created_at": "2025-04-02T15:43:16.009223",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:36:34.809178",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/ghmm//",
+        "source_url": "https://sourceforge.net/projects/ghmm"
+      }
+    ],
+    "data": {
+      "name": "ghmm",
+      "type": null,
+      "version": [],
+      "label": [
+        "ghmm"
+      ],
+      "links": [],
+      "webpage": [
+        "http://ghmm.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/ghmm"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/ghmm",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The General Hidden Markov Model Library (GHMM) is a C library with additional Python bindings implementing a wide range of types of Hidden Markov Models and algorithms: discrete, continous emissions, basic training, HMM clustering, HMM mixtures."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/ghmm/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://ghmm.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:03:21.492110+00:00",
+      "content": "The General Hidden Markov Model library (GHMM) is a freely\navailable C library implementing efficient data structures and\nalgorithms for basic and extended HMMs with discrete and continous\nemissions. It comes with Python wrappers which provide a \nmuch nicer interface and added functionality. The GHMM is\nlicensed under the LGPL.\nDefining a HMM with two states which output either heads or tails (think\nof two coins which get exchanged occasionally) is\nas easy as this:\n> python\nPython 2.6.4 (r264:75706, Mar 16 2010, 09:46:46) \n[GCC 4.0.1 (Apple Inc. build 5490)] on darwin\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\n>>> import ghmm\n>>> sigma = ghmm.Alphabet(['h','t'])\n>>> m = HMMFromMatrices(sigma, ghmm.DiscreteDistribution(sigma),\n... [[0.9, 0.1], [0.3, 0.7]], [[0.5, 0.5], [0.2, 0.8]], [1.0, 0.0]) \n>>> print m\n...\n>>> help(m)\n...\nHere the last three arguments for\nHMMFromMatrices\nare the\ntransition matrix, the emission matrix, and the initial\ndistribution. For example\n0.9\nis the probability of staying\nin the first state. The first state uniformly emits heads or tails,\nthe second state produces tails with a probability of\n0.8\n.\nThe HMM always starts in the first state.\n#### Features\n* Discrete and continous emissions\n* Mixtures of PDFs for continous emissions\n* Non-homogenous Markov chains\n* Pair HMMs\n* Clustering and mixture modelling for HMMs\n* Graphical Editor[HMMEd](hmmed.html)\n* Python bindings\n* XML-based file format\n* Portable (autoconf, automake)\n#### Development\nThe GHMM is under active development by the\n[Alexander Schliep's group for\nbioinformatics](http://bioinformatics.rutgers.edu)\nat Rutgers University. The development is hosted at\nSourceforge\n[http://sourceforge.net/projects/ghmm/](http://sourceforge.net/projects/ghmm/)\n,\nwhere you have access to the Subversion repository, mailing lists and\nforums.\n#### Publications\nThe GHMM has been used in numerous scientific\npublications by the core group. A GHMM software publication is forthcoming.\nThe GHMM has also extensively used as a teaching tool in Bioinformatics\nand machine learning classes at the Freie Universität Berlin and at\nRutgers.\n**A. Schönhuth, I.G. Costa and\nA. Schliep.**\nSemi-supervised Clustering of Yeast Gene\nExpression. In\n_Cooperation in Classification and Data\nAnalysis_\n,\n_Springer_\n, 151–160, 2009.\n**Michael Seifert**\n_Analyzing Microarray Data Using\nHomogenous and Inhomogenous Hidden Markov Models._\nDiplomarbeit im\nStudiengang Bioinformatik, Martin-Luther-Universität Halle\n(2006)\n**A. Schliep, I. G.  Costa, C. Steinhoff,\nA. A. Schönhuth.**\n_Analyzing Gene Expression\nTime-Courses_\nIEEE/ACM Transactions on Computational Biology and\nBioinformatics ( Special Issue on Machine Learning for\nBioinformatics), 2005, 2(3):179-193.\n**Matthias Heinig**\n_Development of a Pair HMM based Gene Finder for the Paramecium Genome._\nMaster Thesis, FU Berlin (2005)\n**I. G. Costa, A. Schönhuth, A. Schliep.**\n_The\nGraphical Query Language: a tool for analysis of gene expression\ntime-courses_\n, Bioinformatics,  2005, 21(10):2544-2545.\n**A. Schliep, C. Steinhoff, A. Schönhuth.**\n_Robust\ninference of groups in gene expression time-courses using mixtures of\nHMM._\nProceedings of the ISMB 2004.\n**A. Schliep, B. Georgi, W. Rungsarityotin, I. G. Costa,\nA. Schönhuth**\n_The General Hidden Markov Model Library:\nAnalyzing Systems with Unobservable States_\n, Proceedings of the\nHeinz-Billing-Price 2004: 121-136,.\n**A. Schliep, A. Schönhuth, C. Steinhoff.**\n_Using\nHidden Markov Models to Analyze Gene Expression Time Course Data._\nProceedings of the ISMB 2003. Bioinformatics. 2003 Jul; 19 Suppl 1:\nI255-I263\n**B. Knab, A. Schliep, B. Steckemetz and\nB. Wichern**\n.  Model-Based Clustering With Hidden Markov Models\nand its Application to Financial Time-Series Data. In\n_Between Data\nScience and Applied Data Analysis_\n,\n_Springer_\n,\n561–569, 2003.\n**B. Georgi.**\n_A Graph-based Apporach to Clustering of\n Profile Hidden Markov Models_\nBachelor Thesis, FU Berlin.\n**A. Weisse.**\n_Detecting Circular Permutations in\nRemote Homologue Proteins._\nBachelor Thesis, FU Berlin.\n**Bernd Wichern.**\n_Hidden Markov Models for the\nanalysis of data from saving and loan banks_\nPh.D. Thesis. ZAIK,\nUniversity of Cologne, Germany (2001). In German.\n**Bernhard Knab.**\n_Extension of Hidden Markov\nModels for the analysis of financial time-series data_\nPh.D. Thesis. ZAIK, University of Cologne, Germany (2000). In German."
+    },
+    {
+      "url": "https://sourceforge.net/projects/ghmm",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T23:03:23.528321+00:00",
+      "project_metadata": {
+        "description": "The General Hidden Markov Model Library (GHMM) is a C library with additional Python bindings implementing a wide range of types of Hidden Markov Models and algorithms: discrete, continous emissions, basic training, HMM clustering, HMM mixtures.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fghmm%2F",
+              "/p/ghmm/activity/",
+              "/p/ghmm/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\n,\nArtificial Intelligence\n,\nMathematics\n,\nEducation\nLicense\nGNU Library or Lesser General Public License version 2.0 (LGPLv2)",
+            "hrefs": [
+              "/directory/bio-informatics/",
+              "/directory/mathematics/",
+              "/directory/artificial-intelligence/",
+              "/directory/education/"
+            ]
+          },
+          {
+            "text": "Follow General Hidden Markov Model Library\nGeneral Hidden Markov Model Library Web Site",
+            "hrefs": [
+              "http://ghmm.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof General Hidden Markov Model Library!",
+            "hrefs": [
+              "/projects/ghmm/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nDevelopers, Education, Science/Research\nUser Interface\nCommand-line, Tk\nProgramming Language\nC\n,\nC++\n,\nPython\nRelated Categories\nPython Bio-Informatics Software\n,\nPython Artificial Intelligence Software\n,\nPython Mathematics Software\n,\nPython Education Software\n,\nC++ Bio-Informatics Software\n,\nC++ Artificial Intelligence Software\n,\nC++ Mathematics Software\n,\nC++ Education Software\n,\nC Bio-Informatics Software\n,\nC Artificial Intelligence Software\n,\nC Mathematics Software\n,\nC Education Software\nRegistered\n2002-11-13",
+            "hrefs": [
+              "/directory/education/c++/",
+              "/directory/python/",
+              "/directory/education/python/",
+              "/directory/mathematics/c++/",
+              "/directory/artificial-intelligence/c/",
+              "/directory/bio-informatics/c/",
+              "/directory/artificial-intelligence/python/",
+              "/directory/c/",
+              "/directory/bio-informatics/c++/",
+              "/directory/mathematics/c/",
+              "/directory/education/c/",
+              "/directory/bio-informatics/python/",
+              "/directory/mathematics/python/",
+              "/directory/c-plus-plus/",
+              "/directory/artificial-intelligence/c++/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

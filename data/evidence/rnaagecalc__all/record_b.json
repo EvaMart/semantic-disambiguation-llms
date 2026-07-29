@@ -1,0 +1,499 @@
+{
+  "case_id": "rnaagecalc__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-rnaagecalc/lib/1.14.0,bioconda_recipes/bioconductor-rnaagecalc/lib/1.18.0,github/RNAAgeCalc/None/None,bioconductor/rnaagecalc/lib/1.19.0,bioconductor/rnaagecalc/lib/1.23.0",
+    "data": {
+      "name": "bioconductor-rnaagecalc",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.14.0",
+        "1.18.0",
+        "1.23.0",
+        "1.19.0"
+      ],
+      "label": [
+        "bioconductor-rnaagecalc",
+        "RNAAgeCalc"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/bioc/html/RNAAgeCalc.html",
+        "https://bioconductor.org/packages/3.20/bioc/html/RNAAgeCalc.html",
+        "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+        "https://github.com/reese3928/RNAAgeCalc"
+      ],
+      "download": [
+        "https://bioarchive.galaxyproject.org/RNAAgeCalc_1.18.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rnaagecalc/bioconductor-rnaagecalc_1.14.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/RNAAgeCalc/RNAAgeCalc_1.18.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rnaagecalc/bioconductor-rnaagecalc_1.18.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/RNAAgeCalc_1.14.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/RNAAgeCalc_1.18.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/RNAAgeCalc_1.14.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/RNAAgeCalc/RNAAgeCalc_1.14.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/reese3928/RNAAgeCalc",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://git.bioconductor.org/packages/RNAAgeCalc",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioarchive.galaxyproject.org/RNAAgeCalc_1.18.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rnaagecalc/bioconductor-rnaagecalc_1.14.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/RNAAgeCalc/RNAAgeCalc_1.18.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rnaagecalc/bioconductor-rnaagecalc_1.18.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/RNAAgeCalc_1.14.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/RNAAgeCalc_1.18.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/RNAAgeCalc_1.14.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/RNAAgeCalc/RNAAgeCalc_1.14.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "It has been shown that both DNA methylation and RNA transcription are linked to chronological age and age related diseases. Several estimators have been developed to predict human aging from DNA level and RNA level. Most of the human transcriptional age predictor are based on microarray data and limited to only a few tissues. To date, transcriptional studies on aging using RNASeq data from different human tissues is limited. The aim of this package is to provide a tool for across-tissue and tissue-specific transcriptional age calculation based on GTEx RNASeq data.",
+        "A multi-tissue transcriptional age calculator.",
+        "It has been shown that both DNA methylation and RNA transcription are linked to chronological age and age related diseases. Several estimators have been developed to predict human aging from DNA level and RNA level. Most of the human transcriptional age predictor are based on microarray data and limited to only a few tissues. To date, transcriptional studies on aging using RNASeq data from different human tissues is limited.  The aim of this package is to provide a tool for across-tissue and tissue-specific transcriptional age calculation based on GTEx RNASeq data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "bioconductor-org.hs.eg.db >=3.18.0,<3.19.0",
+        "AnnotationDbi",
+        "methods",
+        "org.Hs.eg.db",
+        "R (>= 3.6)",
+        "bioconductor-annotationdbi >=1.64.0,<1.65.0",
+        "bioconductor-impute >=1.76.0,<1.77.0",
+        "bioconductor-recount >=1.28.0,<1.29.0",
+        "bioconductor-org.hs.eg.db >=3.20.0,<3.21.0",
+        "bioconductor-annotationdbi >=1.68.0,<1.69.0",
+        "recount",
+        "ggplot2",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "bioconductor-impute >=1.80.0,<1.81.0",
+        "impute",
+        "stats",
+        "bioconductor-summarizedexperiment >=1.36.0,<1.37.0",
+        "r-base",
+        "bioconductor-recount >=1.32.0,<1.33.0",
+        "SummarizedExperiment"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-rnaagecalc/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-rnaagecalc/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/reese3928/RNAAgeCalc/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Xu Ren",
+          "email": "xuren2120@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Pei Fen Kuan",
+          "email": "peifen.kuan@stonybrook.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "rna-seq",
+          "uri": "https://github.com/topics/rna-seq"
+        },
+        {
+          "vocabulary": "",
+          "term": "biological-age",
+          "uri": "https://github.com/topics/biological-age"
+        },
+        {
+          "vocabulary": "",
+          "term": "prediction",
+          "uri": "https://github.com/topics/prediction"
+        },
+        {
+          "vocabulary": "",
+          "term": "elastic-net",
+          "uri": "https://github.com/topics/elastic-net"
+        },
+        {
+          "vocabulary": "",
+          "term": "regularized-regression",
+          "uri": "https://github.com/topics/regularized-regression"
+        },
+        {
+          "vocabulary": "",
+          "term": "gene-expression",
+          "uri": "https://github.com/topics/gene-expression"
+        },
+        {
+          "vocabulary": "",
+          "term": "genotype-tissue-expression",
+          "uri": "https://github.com/topics/genotype-tissue-expression"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "RNAAgeCalc",
+        "rnaagecalc"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/RNAAgeCalc.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:03:42.667694+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[RNAAgeCalc](/packages/RNAAgeCalc/)\n.\n## A multi-tissue transcriptional age calculator\n**Bioconductor version:**\n3.18\nIt has been shown that both DNA methylation and RNA transcription are linked to chronological age and age related diseases. Several estimators have been developed to predict human aging from DNA level and RNA level. Most of the human transcriptional age predictor are based on microarray data and limited to only a few tissues. To date, transcriptional studies on aging using RNASeq data from different human tissues is limited. The aim of this package is to provide a tool for across-tissue and tissue-specific transcriptional age calculation based on GTEx RNASeq data.\n**Author:**\nXu Ren [aut, cre], Pei Fen Kuan [aut]\n**Maintainer:**\nXu Ren <xuren2120 at gmail.com>\n**Citation (from within R, entercitation(\"RNAAgeCalc\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RNAAgeCalc\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RNAAgeCalc\")\n### Details\nSee More\nSuggests\nknitr, rmarkdown, testthat\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/RNAAgeCalc/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/RNAAgeCalc.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:03:44.580312+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[RNAAgeCalc](/packages/RNAAgeCalc/)\n.\n## A multi-tissue transcriptional age calculator\n**Bioconductor version:**\n3.20\nIt has been shown that both DNA methylation and RNA transcription are linked to chronological age and age related diseases. Several estimators have been developed to predict human aging from DNA level and RNA level. Most of the human transcriptional age predictor are based on microarray data and limited to only a few tissues. To date, transcriptional studies on aging using RNASeq data from different human tissues is limited. The aim of this package is to provide a tool for across-tissue and tissue-specific transcriptional age calculation based on GTEx RNASeq data.\n**Author:**\nXu Ren [aut, cre], Pei Fen Kuan [aut]\n**Maintainer:**\nXu Ren <xuren2120 at gmail.com>\n**Citation (from within R, entercitation(\"RNAAgeCalc\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RNAAgeCalc\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RNAAgeCalc\")\n### Details\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:03:46.859733+00:00",
+      "content": "This is the\n**released**\nversion of RNAAgeCalc; for the devel version, see\n[RNAAgeCalc](/packages/devel/bioc/html/RNAAgeCalc.html)\n.\n## A multi-tissue transcriptional age calculator\n**Bioconductor version:**\nRelease (3.23)\nIt has been shown that both DNA methylation and RNA transcription are linked to chronological age and age related diseases. Several estimators have been developed to predict human aging from DNA level and RNA level. Most of the human transcriptional age predictor are based on microarray data and limited to only a few tissues. To date, transcriptional studies on aging using RNASeq data from different human tissues is limited. The aim of this package is to provide a tool for across-tissue and tissue-specific transcriptional age calculation based on GTEx RNASeq data.\n**Author:**\nXu Ren [aut, cre], Pei Fen Kuan [aut]\n**Maintainer:**\nXu Ren <xuren2120 at gmail.com>\n**Citation (from within R, entercitation(\"RNAAgeCalc\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RNAAgeCalc\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RNAAgeCalc\")\n### Details\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://github.com/reese3928/RNAAgeCalc",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:03:49.747627+00:00",
+      "repo_metadata": {
+        "id": 240347487,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNDAzNDc0ODc=",
+        "name": "RNAAgeCalc",
+        "full_name": "reese3928/RNAAgeCalc",
+        "private": false,
+        "owner": {
+          "login": "reese3928",
+          "id": 13157014,
+          "node_id": "MDQ6VXNlcjEzMTU3MDE0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13157014?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/reese3928",
+          "html_url": "https://github.com/reese3928",
+          "followers_url": "https://api.github.com/users/reese3928/followers",
+          "following_url": "https://api.github.com/users/reese3928/following{/other_user}",
+          "gists_url": "https://api.github.com/users/reese3928/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/reese3928/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/reese3928/subscriptions",
+          "organizations_url": "https://api.github.com/users/reese3928/orgs",
+          "repos_url": "https://api.github.com/users/reese3928/repos",
+          "events_url": "https://api.github.com/users/reese3928/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/reese3928/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/reese3928/RNAAgeCalc",
+        "description": "A multi-tissue transcriptional age calculator",
+        "fork": false,
+        "url": "https://api.github.com/repos/reese3928/RNAAgeCalc",
+        "forks_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/forks",
+        "keys_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/teams",
+        "hooks_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/hooks",
+        "issue_events_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/events",
+        "assignees_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/tags",
+        "blobs_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/languages",
+        "stargazers_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/stargazers",
+        "contributors_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/contributors",
+        "subscribers_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/subscribers",
+        "subscription_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/subscription",
+        "commits_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/merges",
+        "archive_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/downloads",
+        "issues_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/labels{/name}",
+        "releases_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/deployments",
+        "created_at": "2020-02-13T19:50:00Z",
+        "updated_at": "2026-04-10T21:13:26Z",
+        "pushed_at": "2020-09-20T15:29:11Z",
+        "git_url": "git://github.com/reese3928/RNAAgeCalc.git",
+        "ssh_url": "git@github.com:reese3928/RNAAgeCalc.git",
+        "clone_url": "https://github.com/reese3928/RNAAgeCalc.git",
+        "svn_url": "https://github.com/reese3928/RNAAgeCalc",
+        "homepage": "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+        "size": 5770,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 3,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "biological-age",
+          "elastic-net",
+          "gene-expression",
+          "genotype-tissue-expression",
+          "prediction",
+          "regularized-regression",
+          "rna-seq"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 3,
+        "watchers": 9,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "RNAAgeCalc\n===========\n\n`RNAAgeCalc` is a multi-tissue transcriptionals age calculator. \n\nThe `RNAAgeCalc` paper can be found [here](https://doi.org/10.1371/journal.pone.0237006).   \nThe Bioconductor package can be found [here](https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html).    \nThe Bioconductor package vignette can be found [here](https://bioconductor.org/packages/release/bioc/vignettes/RNAAgeCalc/inst/doc/RNAAge-vignette.html).    \nAn interactive Shiny App can be found [here](https://xuren2120.shinyapps.io/RNAAgeCalcshiny/).    \nThe Shiny App demo can be found [here](http://www.ams.sunysb.edu/~pfkuan/RNAAgeCalc/instructions.html).    \nThe Python version of RNAAgeCalc can be found [here](https://pypi.org/project/racpy).\n\nPackage installation\n------------\n```{r}\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))  install.packages(\"BiocManager\")    \nBiocManager::install(\"RNAAgeCalc\")    \n```\n\nCitation\n------------\nRen, X., & Kuan, P. F. (2020). RNAAgeCalc: A multi-tissue transcriptional age calculator. PloS one, 15(8), e0237006. \n\n@article{ren2020rnaagecalc,    \ntitle={RNAAgeCalc: A multi-tissue transcriptional age calculator},    \nauthor={Ren, Xu and Kuan, Pei-Fen},    \njournal={PLOS ONE},    \nvolume={15},    \nnumber={8},    \npages={1-21},    \nyear={2020},    \npublisher={Public Library of Science}    \n}\n"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/RNAAgeCalc",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T23:03:51.382715+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-rnaagecalc/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:03:51.904943+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nrnaagecalc\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nrnaagecalc\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nrnaagecalc\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nrnaagecalc\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nrnaagecalc\n:\n<\ntag\n>\n(see\n[bioconductor-rnaagecalc/tags](https://quay.io/repository/biocontainers/bioconductor-rnaagecalc?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-rnaagecalc/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-rnaagecalc/README.html)"
+    },
+    {
+      "url": "https://github.com/reese3928/RNAAgeCalc/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:03:54.457679+00:00",
+      "repo_metadata": {
+        "id": 240347487,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNDAzNDc0ODc=",
+        "name": "RNAAgeCalc",
+        "full_name": "reese3928/RNAAgeCalc",
+        "private": false,
+        "owner": {
+          "login": "reese3928",
+          "id": 13157014,
+          "node_id": "MDQ6VXNlcjEzMTU3MDE0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13157014?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/reese3928",
+          "html_url": "https://github.com/reese3928",
+          "followers_url": "https://api.github.com/users/reese3928/followers",
+          "following_url": "https://api.github.com/users/reese3928/following{/other_user}",
+          "gists_url": "https://api.github.com/users/reese3928/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/reese3928/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/reese3928/subscriptions",
+          "organizations_url": "https://api.github.com/users/reese3928/orgs",
+          "repos_url": "https://api.github.com/users/reese3928/repos",
+          "events_url": "https://api.github.com/users/reese3928/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/reese3928/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/reese3928/RNAAgeCalc",
+        "description": "A multi-tissue transcriptional age calculator",
+        "fork": false,
+        "url": "https://api.github.com/repos/reese3928/RNAAgeCalc",
+        "forks_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/forks",
+        "keys_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/teams",
+        "hooks_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/hooks",
+        "issue_events_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/events",
+        "assignees_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/tags",
+        "blobs_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/languages",
+        "stargazers_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/stargazers",
+        "contributors_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/contributors",
+        "subscribers_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/subscribers",
+        "subscription_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/subscription",
+        "commits_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/merges",
+        "archive_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/downloads",
+        "issues_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/labels{/name}",
+        "releases_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/reese3928/RNAAgeCalc/deployments",
+        "created_at": "2020-02-13T19:50:00Z",
+        "updated_at": "2026-04-10T21:13:26Z",
+        "pushed_at": "2020-09-20T15:29:11Z",
+        "git_url": "git://github.com/reese3928/RNAAgeCalc.git",
+        "ssh_url": "git@github.com:reese3928/RNAAgeCalc.git",
+        "clone_url": "https://github.com/reese3928/RNAAgeCalc.git",
+        "svn_url": "https://github.com/reese3928/RNAAgeCalc",
+        "homepage": "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+        "size": 5770,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 3,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "biological-age",
+          "elastic-net",
+          "gene-expression",
+          "genotype-tissue-expression",
+          "prediction",
+          "regularized-regression",
+          "rna-seq"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 3,
+        "watchers": 9,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "RNAAgeCalc\n===========\n\n`RNAAgeCalc` is a multi-tissue transcriptionals age calculator. \n\nThe `RNAAgeCalc` paper can be found [here](https://doi.org/10.1371/journal.pone.0237006).   \nThe Bioconductor package can be found [here](https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html).    \nThe Bioconductor package vignette can be found [here](https://bioconductor.org/packages/release/bioc/vignettes/RNAAgeCalc/inst/doc/RNAAge-vignette.html).    \nAn interactive Shiny App can be found [here](https://xuren2120.shinyapps.io/RNAAgeCalcshiny/).    \nThe Shiny App demo can be found [here](http://www.ams.sunysb.edu/~pfkuan/RNAAgeCalc/instructions.html).    \nThe Python version of RNAAgeCalc can be found [here](https://pypi.org/project/racpy).\n\nPackage installation\n------------\n```{r}\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))  install.packages(\"BiocManager\")    \nBiocManager::install(\"RNAAgeCalc\")    \n```\n\nCitation\n------------\nRen, X., & Kuan, P. F. (2020). RNAAgeCalc: A multi-tissue transcriptional age calculator. PloS one, 15(8), e0237006. \n\n@article{ren2020rnaagecalc,    \ntitle={RNAAgeCalc: A multi-tissue transcriptional age calculator},    \nauthor={Ren, Xu and Kuan, Pei-Fen},    \njournal={PLOS ONE},    \nvolume={15},    \nnumber={8},    \npages={1-21},    \nyear={2020},    \npublisher={Public Library of Science}    \n}\n"
+    }
+  ]
+}

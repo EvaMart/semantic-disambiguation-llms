@@ -1,0 +1,323 @@
+{
+  "case_id": "manorm__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/manorm/cmd/1.3.0,galaxy_metadata/manorm/cmd/1.0.1,toolshed/manorm/cmd/1.0.1,bioconda_recipes/manorm/lib/1.3.0,github/MAnorm/None/v1.1.4",
+    "data": {
+      "name": "manorm",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "v1.1.4",
+        "1.0.1",
+        "v1.1.3",
+        "v1.1",
+        "v1.1.1",
+        "1.3.0"
+      ],
+      "label": [
+        "MAnorm",
+        "manorm"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/shao-lab/MAnorm",
+        "http://manorm.readthedocs.io/"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/M/MAnorm/MAnorm-1.3.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/shao-lab/MAnorm",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/M/MAnorm/MAnorm-1.3.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "github",
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Quantitative comparison of ChIP-Seq samples.",
+        "A robust model for quantitative comparison of ChIP-Seq data sets."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "pysam >=0.15.0",
+        "python >=3.6",
+        "matplotlib-base >=3.0.0",
+        "scikit-learn >=0.21.0",
+        "numpy"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/manorm/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/manorm/README.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nWhat it does?\n-------------\n\nMAnorm is a robust model for quantitative comparison of ChIP-Seq data sets. It uses the common peaks between two samples\nto fit a rescaling model for normalization and infers the binding difference in all peak regions.\n\nWorkflow of MAnorm:\n    - Classify peaks from given samples into unique/common peaks\n    - Take common peaks to fit a robust linear model to reflect the rescaling relationship between two samples\n    - Normalize all peaks with the fitted model\n    - Infer differential binding events by M-value (log2 fold change)\n\n\nDocumentation\n-------------\nTo see the full documentation of MAnorm, please refer to: http://manorm.readthedocs.io/en/latest/\n\n\nLinks\n-----\nThe Python version of MAnorm is developed by ShaoLab_ at `CAS-MPG Partner Institute for Computational Biology, SIBS, CAS`_.\n\nGitHub: https://github.com/shao-lab/MAnorm\n\n.. _ShaoLab: http://bioinfo.sibs.ac.cn/shaolab/\n.. _CAS-MPG Partner Institute for Computational Biology, SIBS, CAS: http://www.picb.ac.cn/picb/indexeng.jsp\n\n    "
+        }
+      ],
+      "license": [
+        {
+          "name": "BSD License",
+          "url": null
+        },
+        {
+          "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+          "url": "http://choosealicense.com/licenses/bsd-3-clause/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "haydensun",
+          "email": "hayden_sun@hotmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "bioinformatics",
+          "uri": "https://github.com/topics/bioinformatics"
+        },
+        {
+          "vocabulary": "",
+          "term": "chip-seq",
+          "uri": "https://github.com/topics/chip-seq"
+        },
+        {
+          "vocabulary": "",
+          "term": "normalization",
+          "uri": "https://github.com/topics/normalization"
+        },
+        {
+          "vocabulary": "",
+          "term": "differential-expression",
+          "uri": "https://github.com/topics/differential-expression"
+        },
+        {
+          "vocabulary": "",
+          "term": "ngs",
+          "uri": "https://github.com/topics/ngs"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c8289910e2f3aa0b3b7d91"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "MAnorm"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/shao-lab/MAnorm",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:44:09.740672+00:00",
+      "repo_metadata": {
+        "id": 107841476,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMDc4NDE0NzY=",
+        "name": "MAnorm",
+        "full_name": "shao-lab/MAnorm",
+        "private": false,
+        "owner": {
+          "login": "shao-lab",
+          "id": 32986271,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMyOTg2Mjcx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32986271?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/shao-lab",
+          "html_url": "https://github.com/shao-lab",
+          "followers_url": "https://api.github.com/users/shao-lab/followers",
+          "following_url": "https://api.github.com/users/shao-lab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/shao-lab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/shao-lab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/shao-lab/subscriptions",
+          "organizations_url": "https://api.github.com/users/shao-lab/orgs",
+          "repos_url": "https://api.github.com/users/shao-lab/repos",
+          "events_url": "https://api.github.com/users/shao-lab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/shao-lab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/shao-lab/MAnorm",
+        "description": "A robust model for quantitative comparison of ChIP-Seq data sets.",
+        "fork": false,
+        "url": "https://api.github.com/repos/shao-lab/MAnorm",
+        "forks_url": "https://api.github.com/repos/shao-lab/MAnorm/forks",
+        "keys_url": "https://api.github.com/repos/shao-lab/MAnorm/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/shao-lab/MAnorm/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/shao-lab/MAnorm/teams",
+        "hooks_url": "https://api.github.com/repos/shao-lab/MAnorm/hooks",
+        "issue_events_url": "https://api.github.com/repos/shao-lab/MAnorm/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/shao-lab/MAnorm/events",
+        "assignees_url": "https://api.github.com/repos/shao-lab/MAnorm/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/shao-lab/MAnorm/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/shao-lab/MAnorm/tags",
+        "blobs_url": "https://api.github.com/repos/shao-lab/MAnorm/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/shao-lab/MAnorm/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/shao-lab/MAnorm/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/shao-lab/MAnorm/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/shao-lab/MAnorm/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/shao-lab/MAnorm/languages",
+        "stargazers_url": "https://api.github.com/repos/shao-lab/MAnorm/stargazers",
+        "contributors_url": "https://api.github.com/repos/shao-lab/MAnorm/contributors",
+        "subscribers_url": "https://api.github.com/repos/shao-lab/MAnorm/subscribers",
+        "subscription_url": "https://api.github.com/repos/shao-lab/MAnorm/subscription",
+        "commits_url": "https://api.github.com/repos/shao-lab/MAnorm/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/shao-lab/MAnorm/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/shao-lab/MAnorm/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/shao-lab/MAnorm/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/shao-lab/MAnorm/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/shao-lab/MAnorm/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/shao-lab/MAnorm/merges",
+        "archive_url": "https://api.github.com/repos/shao-lab/MAnorm/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/shao-lab/MAnorm/downloads",
+        "issues_url": "https://api.github.com/repos/shao-lab/MAnorm/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/shao-lab/MAnorm/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/shao-lab/MAnorm/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/shao-lab/MAnorm/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/shao-lab/MAnorm/labels{/name}",
+        "releases_url": "https://api.github.com/repos/shao-lab/MAnorm/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/shao-lab/MAnorm/deployments",
+        "created_at": "2017-10-22T06:01:07Z",
+        "updated_at": "2026-05-01T18:39:12Z",
+        "pushed_at": "2020-05-18T12:49:58Z",
+        "git_url": "git://github.com/shao-lab/MAnorm.git",
+        "ssh_url": "git@github.com:shao-lab/MAnorm.git",
+        "clone_url": "https://github.com/shao-lab/MAnorm.git",
+        "svn_url": "https://github.com/shao-lab/MAnorm",
+        "homepage": "http://manorm.readthedocs.io/",
+        "size": 7199,
+        "stargazers_count": 22,
+        "watchers_count": 22,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 7,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 2,
+        "license": {
+          "key": "bsd-3-clause",
+          "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+          "spdx_id": "BSD-3-Clause",
+          "url": "https://api.github.com/licenses/bsd-3-clause",
+          "node_id": "MDc6TGljZW5zZTU="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "chip-seq",
+          "differential-expression",
+          "ngs",
+          "normalization"
+        ],
+        "visibility": "public",
+        "forks": 7,
+        "open_issues": 2,
+        "watchers": 22,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "shao-lab",
+          "id": 32986271,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMyOTg2Mjcx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32986271?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/shao-lab",
+          "html_url": "https://github.com/shao-lab",
+          "followers_url": "https://api.github.com/users/shao-lab/followers",
+          "following_url": "https://api.github.com/users/shao-lab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/shao-lab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/shao-lab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/shao-lab/subscriptions",
+          "organizations_url": "https://api.github.com/users/shao-lab/orgs",
+          "repos_url": "https://api.github.com/users/shao-lab/repos",
+          "events_url": "https://api.github.com/users/shao-lab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/shao-lab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 7,
+        "subscribers_count": 3
+      },
+      "readme_content": "MAnorm\n======\n\n|github-actions| |Documentation Status| |pypi| |pyversion| |install with bioconda| |codecov| |license|\n\n.. |github-actions| image:: https://github.com/shao-lab/MAnorm/workflows/Python%20package/badge.svg\n   :target: https://github.com/shao-lab/MAnorm/actions\n.. |Documentation Status| image:: https://readthedocs.org/projects/manorm/badge/?version=latest\n   :target: http://manorm.readthedocs.io/en/latest/?badge=latest\n.. |pypi| image:: https://img.shields.io/pypi/v/MAnorm.svg\n   :target: https://pypi.org/project/MAnorm/\n.. |pyversion| image:: https://img.shields.io/pypi/pyversions/MAnorm.svg\n   :target: https://pypi.org/project/MAnorm/\n.. |install with bioconda| image:: https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg\n   :target: http://bioconda.github.io/recipes/manorm/README.html\n.. |codecov| image:: https://codecov.io/gh/shao-lab/MAnorm/branch/master/graph/badge.svg\n   :target: https://codecov.io/gh/shao-lab/MAnorm\n.. |license| image:: https://img.shields.io/pypi/l/MAnorm.svg\n   :target: https://github.com/shao-lab/MAnorm/blob/master/LICENSE\n\nIntroduction\n------------\n\nChIP-Seq is widely used to characterize genome-wide binding patterns of\ntranscription factors and other chromatin-associated proteins. Although\ncomparison of ChIP-Seq data sets is critical for understanding cell\ntype-dependent and cell state-specific binding, and thus the study of\ncell-specific gene regulation, few quantitative approaches have been\ndeveloped.\n\nHere, we present a simple and effective method, MAnorm, for quantitative\ncomparison of ChIP-Seq data sets describing transcription factor binding\nsites and epigenetic modifications. The quantitative binding differences\ninferred by MAnorm showed strong correlation with both the changes in\nexpression of target genes and the binding of cell type-specific\nregulators.\n\nCitation\n--------\n\n`Shao Z, Zhang Y, Yuan GC, Orkin SH, Waxman DJ. MAnorm: a robust model for quantitative comparison of\nChIP-Seq data sets. Genome biology. 2012 Mar 16;13(3):R16.\n<https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-3-r16>`__\n\nDocumentation\n-------------\n\nTo see the full documentation of MAnorm, please refer to: http://manorm.readthedocs.io\n\nInstallation\n------------\n\nThe latest release of MAnorm is available at `PyPI <https://pypi.python.org/pypi/MAnorm>`__:\n\n::\n\n    $ pip install manorm\n\nOr you can install MAnorm via conda:\n\n::\n\n    $ conda install -c bioconda manorm\n\nGalaxy Installation\n-------------------\n\nMAnorm is also available on Galaxy_, you can incorporate MAnorm into your own Galaxy instance.\n\nPlease search and install MAnorm via the `Galaxy Tool Shed`_.\n\n.. _Galaxy: https://galaxyproject.org\n.. _`Galaxy Tool Shed`: https://toolshed.g2.bx.psu.edu/view/haydensun/manorm\n\nBasic Usage\n-----------\n\n::\n\n    $ manorm --p1 sample1_peaks.bed --p2 sample2_peaks.bed --r1 sample1_reads.bed --r2 sample2_reads.bed\n    --n1 name1 --n2 name2 -o output_dir\n\n**Note:** Using -h/--help for the details of all arguments.\n\nLicense\n-------\n\n`BSD 3-Clause\nLicense <https://github.com/shao-lab/MAnorm/blob/master/LICENSE>`__\n"
+    },
+    {
+      "url": "http://manorm.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:44:11.827828+00:00",
+      "content": "## How MAnorm works?\nMAnorm uses common peaks of two samples as a reference to build the rescaling model for normalization, which is based\non the empirical assumption that if a chromatin-associated protein has a substantial number of peaks shared in two\nconditions, the binding at these common regions will tend to be determined by similar mechanisms, and thus should\nexhibit similar global binding intensities across samples. The observed differences on common peaks are presumed to\nreflect the scaling relationship of ChIP-Seq signals between two samples, which can be applied to all peaks.\nThe normalized\n_M_\nvalue given by MAnorm was used as a\n**quantitative**\nmeasure of\n**differential binding**\nin each\npeak region between two samples, with peak regions associated with larger absolute\n_M_\nvalues exhibiting greater\nbinding differences between two samples.\nMAnorm is developed in Python with a command line interface, you can use it on Linux and macOS platforms.\nBasically, it requires a ChIP-seq peak file generated by some peak caller and a sequencing read file for\neach sample under comparison. MAnorm supports multiple commonly used input formats, including\nBED/MACS/MACS2/narrowPeak formats for peak files and BED/BEDPE/SAM/BAM formats for sequencing read files."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/manorm/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:44:14.376684+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmanorm\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmanorm\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmanorm\n:\n<\ntag\n>\n(see\n[manorm/tags](https://quay.io/repository/biocontainers/manorm?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/manorm/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/manorm/README.html)"
+    }
+  ]
+}

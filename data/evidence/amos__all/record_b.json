@@ -1,0 +1,169 @@
+{
+  "case_id": "amos__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/amos/cmd/3.1.0,sourceforge/amos/None/None",
+    "data": {
+      "name": "amos",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "3.1.0"
+      ],
+      "label": [
+        "amos"
+      ],
+      "links": [],
+      "webpage": [
+        "http://amos.sourceforge.net/wiki/index.php/AMOS"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/amos/files/amos/3.1.0/amos-3.1.0.tar.gz",
+        "https://sourceforge.net/projects/amos"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/amos",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://sourceforge.net/projects/amos/files/amos/3.1.0/amos-3.1.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Modular, Open-Source whole genome assembler.",
+        "AMOS is a collection of tools and class interfaces for the assembly of DNA reads. The package includes a robust infrastructure, modular assembly pipelines, and tools for overlapping, consensus generation, contigging, and assembly manipulation."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python",
+        "mummer",
+        "perl",
+        "perl-xml-parser",
+        "kmer-jellyfish",
+        "perl-dbi",
+        "perl-statistics-descriptive"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/amos/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/amos/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic License",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://amos.sourceforge.net/wiki/index.php/AMOS",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:01:08.403224+00:00",
+      "content": "The AMOS consortium is committed to the development of open-source whole genome assembly software. The project acronym (AMOS) represents our primary goal -- to produce A Modular, Open-Source whole genome assembler. Open-source so that everyone is welcome to contribute and help build outstanding assembly tools, and modular in nature so that new contributions can be easily inserted into an existing assembly pipeline. This modular design will foster the development of new assembly algorithms and allow the AMOS project to continually grow and improve in hopes of eventually becoming a widely accepted and deployed assembly infrastructure. In this sense, AMOS is both a design philosophy and a software system.\nQuick links:\n## Announcements\n## Documentation\n### Assemblers\n* [AMOScmp](/wiki/index.php/AMOScmp)- comparative assembler\n* [AMOScmp-shortReads](/wiki/index.php/AMOScmp-shortReads)- comparative assembler for short reads (Solexa,454)\n* [AMOScmp-shortReads-alignmentTrimmed](/wiki/index.php/AMOScmp-shortReads-alignmentTrimmed)- comparative assembler for short reads that uses alignment based trimming\n* [minimus](/wiki/index.php/Minimus)- basic genome assembler for small datasets\n* [Minimo](/wiki/index.php/Minimo)- the minimus assembler with many more options: short read support, variable stringency, strand-specificity, various outputs formats\n* [minimus2](/wiki/index.php/Minimus2)- basic genome assembler for two datasets; can also be used as an assembly merge pipeline\n* [minimus2-blat](/wiki/index.php?title=Minimus2-blat&action=edit&redlink=1)- Same as minimus2 but uses BLAT instead of Nucmer for added speed\n### Validation and Visualization\n### Scaffolding\n* [Bambus](/wiki/index.php/Bambus)- Open source standalone hierarchical scaffolding\n* [Bambus2](/wiki/index.php/Bambus2)- Scaffolding Polymorphic Genomes and Metagenomes\n### Trimming, Overlapping, & Error Correction\n### Utilities\n### AMOS Development\n### Assembly Tutorials\nAdditional documentation in development through the\n[AMOS Documentation Project](/wiki/index.php/AMOS_Documentation_Project)\n## Download\nThe AMOS source if freely available for download from the File Release Section of our SourceForge project page. Please refer to the COPYING license included in the package for a description of the Artistic License, the same OSI certified open source license used by Perl and countless other packages. Not all of the above packages are included with the standard AMOS distribution, please see the homepage for the software you wish to download to verify that it is included with the AMOS source distribution.\n[Download from SourceForge](http://sourceforge.net/project/showfiles.php?group_id=134326)\n## Consortium members\nThere have been numerous positive responses regarding the AMOS initiative, and we expect the list of involved organizations to grow significantly as the project matures. Please contact us if you want to join. The groups currently involved with the development of AMOS are listed below, along with their responsibilities and areas of expertise.\n* University of Maryland, Center for Bioinformatics and Computational Biologyproject organization and directioninfrastructureconsensusautomated sequence editingscaffoldingoverlap detectioncontig construction\n* The Institute for Genomic Researchproduction pipelinesautomated finishing toolserror correction\n* Karolinska Institutetoverlap detectionerror correction\n* Marine Biological Laboratory - Woods Holegraphical interfaceintegration of assembly data with analysis (gene, polymorphism, etc.) information\n## Join the consortium\nAll interested parties are welcome to join or aid the AMOS consortium. Please address all correspondence via Email to:\namos-help (at) lists (dot) sourceforge (dot) net\nTo receive information regarding new releases and developments, please subscribe to our moderated, low-traffic users' mailing list:\namos-users (at) lists (dot) sourceforge (dot) net\n## Bug reports and support\nFor AMOS bug reports or support requests, please browse our SourceForge project page or Email us at:\namos-help (at) lists (dot) sourceforge (dot) net\n## Acknowledgements\nThe AMOS consortium would like to thank the following organizations for their funding and/or support:\n* The National Institutes of Health - grants R01-LM06845, N01-AI-15447\n* The National Science Foundation - grants IIS-9902923, IIS-9820497\n* Department of Homeland Security - cooperative agreement W81XWH-05-2-0051\n* SourceForge.net"
+    },
+    {
+      "url": "https://sourceforge.net/projects/amos",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T19:01:11.279597+00:00",
+      "project_metadata": {
+        "description": "AMOS is a collection of tools and class interfaces for the assembly of DNA reads. The package includes a robust infrastructure, modular assembly pipelines, and tools for overlapping, consensus generation, contigging, and assembly manipulation.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/amos/activity/",
+              "/p/amos/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Famos%2F"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nArtistic License",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow AMOS\nAMOS Web Site",
+            "hrefs": [
+              "http://amos.sourceforge.net/wiki/index.php/AMOS"
+            ]
+          },
+          {
+            "text": "User Ratings\n4.2\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n10\n0\n1\n0\n2\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n1\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n1\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n1\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n1\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\nyoubingchen\nPosted 2014-08-22\nit's hard to install. it's introduction of installation is unclear. many errors of installation beyond introduction.\nkad-ecoli\nPosted 2014-03-20\nAmos is a piece of great soft. But it is terribly difficult to compile since it depends on so many different third part packages. Why can't the developer just release a pre-compiled binary (preferably 64 bit so that a large genome will not crash the software)?\nyifangt\nPosted 2013-05-31\nIs there a forum for beginners like me? Seqanswer is one, but it would be better to have amos threads there or here. Or, where to get the update information? \nIt seems there are some issues with the installation.  I am desparate to get some help. Thanks\ntfileme\nPosted 2013-05-27\nEasy for use.\n2\nusers\nfound this review helpful.\nemosim\nPosted 2013-03-21\nFree, very quick, easy to use and rock solid. A top quality application.\nRead more reviews >",
+            "hrefs": [
+              "/projects/amos/reviews/#reviews",
+              "#"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nOperating Systems\nBSD\n,\nLinux\nIntended Audience\nAdvanced End Users, Science/Research\nUser Interface\nCommand-line\nProgramming Language\nC\n,\nC++\n,\nPerl\nRelated Categories\nPerl Bio-Informatics Software\n,\nC++ Bio-Informatics Software\n,\nC Bio-Informatics Software\nRegistered\n2005-03-18",
+            "hrefs": [
+              "/directory/linux/",
+              "/directory/bio-informatics/c/",
+              "/directory/c/",
+              "/directory/bio-informatics/perl/",
+              "/directory/bio-informatics/c++/",
+              "/directory/perl/",
+              "/directory/c-plus-plus/",
+              "/directory/bsd/"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/amos/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:01:13.735784+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\namos\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\namos\n:\n<\ntag\n>\n(see\n[amos/tags](https://quay.io/repository/biocontainers/amos?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/amos/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/amos/README.html)"
+    }
+  ]
+}

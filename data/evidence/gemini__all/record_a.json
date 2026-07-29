@@ -1,0 +1,121 @@
+{
+  "case_id": "gemini__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gemini/cmd/None",
+    "created_at": "2025-04-02T11:58:48.101906",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:45:46.110322",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gemini/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gemini",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GEMINI"
+      ],
+      "links": [],
+      "webpage": [
+        "https://gemini.readthedocs.io/en/latest/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "GEMINI (GEnome MINIng) is a flexible framework for exploring genetic variation in the context of the wealth of genome annotations available for the human genome. By placing genetic variants, sample phenotypes and genotypes, as well as genome annotations into an integrated database framework, GEMINI provides a simple, flexible, and powerful system for exploring genetic variation for disease and population genetics."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://gemini.readthedocs.io/en/latest/index.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "arq5x@virginia.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/operation_2403"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation analysis",
+          "uri": "http://edamontology.org/operation_3197"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c79fc2d3b8acd1a2f9b458"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gemini/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://gemini.readthedocs.io/en/latest/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:21:15.136856+00:00",
+      "content": "# Overview\nGEMINI (GEnome MINIng) is a flexible framework for exploring genetic variation\nin the context of the wealth of genome annotations available for the human genome.\nBy placing genetic variants, sample phenotypes and genotypes, as well as genome\nannotations into an integrated database framework,\nGEMINI\nprovides a simple,\nflexible, and powerful system for exploring genetic variation for disease and\npopulation genetics.\nUsing the GEMINI framework begins by loading a VCF file (and an optional PED file) into a\ndatabase.  Each variant is automatically annotated by comparing it to several\ngenome annotations from source such as ENCODE tracks, UCSC tracks, OMIM, dbSNP,\nKEGG, and HPRD.  All of this information is stored in portable\nSQLite database that allows one to explore and interpret both coding and\nnon-coding variation using “off-the-shelf” tools or an enhanced SQL engine.\nPlease also see the original\n[manuscript](http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003153)\n.\nNote\n* GEMINI solely supports human genetic variation mapped to build 37 (aka hg19) of the human genome.\n* GEMINI is very strict about adherence to VCF format 4.1.\n* For best performance, load and query GEMINI databases on the fastest hard drive to which you have access.\n# Tutorials\nIn addition to the documentation, please review the following tutorials if you\nare new to GEMINI. We recommend that you follow these tutorials in order, as they\nintroduce concepts that build upon one another.\n* Introduction to GEMINI, basic variant querying and data exploration.[html](https://speakerdeck.com/arq5x/an-introduction-and-tutorial-for-variant-exploration-with-gemini)[pdf](https://s3.amazonaws.com/gemini-tutorials/Intro-To-Gemini.pdf)\n* Identifying de novo mutations underlying Mendelian disease[html](https://speakerdeck.com/arq5x/identifying-de-novo-mutations-with-gemini)[pdf](https://s3.amazonaws.com/gemini-tutorials/Gemini-DeNovo-Tutorial.pdf)\n* Identifying autosomal recessive variants underlying Mendelian disease[html](https://speakerdeck.com/arq5x/identifying-recessive-candidates-with-gemini)[pdf](https://s3.amazonaws.com/gemini-tutorials/Gemini-Recessive-Tutorial.pdf)\n* Identifying autosomal dominant variants underlying Mendelian disease[html](https://speakerdeck.com/arq5x/identifying-dominant-candidates-with-gemini)[pdf](https://s3.amazonaws.com/gemini-tutorials/Gemini-Dominant-Tutorial.pdf)\n* Other GEMINI tools[html](https://speakerdeck.com/arq5x/other-gemini-tools)[pdf](https://s3.amazonaws.com/gemini-tutorials/GEMINI-Other-Tools.pdf)\n# Latest news\n## New Installation\nIn version\n_0.18_\n, we have introduced a new installation procedure based on\n[conda](http://conda.pydata.org/docs/)\nthat\nshould make the installation more reliable.\nFor users with an existing installation with any trouble using\ngemini update –devel\n,\nwe suggest to do a fresh install using a command like:\nwget https://github.com/arq5x/gemini/raw/master/gemini/scripts/gemini_install.py\npython gemini_install.py\n$tools\n$data\nPATH\n=\n$tools\n/bin:\n$data\n/anaconda/bin:\n$PATH\nwhere\n$tools\nand\n$data\nare paths writable on your system.\nWith an existing\n$tool\nand\n$data\ndirectory from a previous install, you can use the installer to re-install the Python code with the new version, but leave the existing data in place. To do this, first remove the old anaconda directory:\nthen run the installation commands above.\n## New GEMINI Workflow\nAs version 0.12.2 of GEMINI it is required that your input VCF file undergo additional preprocessing such that multi-allelic variants are decomposed and normalized using the\n[vt](http://genome.sph.umich.edu/wiki/Vt)\ntoolset from\nthe\n[Abecasis lab](http://genome.sph.umich.edu/wiki/Main_Page)\n. Note that we have also decomposed and normalized all of the VCF-based annotation files (e.g., ExAC, dbSNP, ClinVar, etc.) so that variants and alleles are properly annotated and we minimize false negative and false positive annotations. For a great discussion of why this is necessary, please read\n[this blog post](http://www.cureffi.org/2014/04/24/converting-genetic-variants-to-their-minimal-representation/)\nfrom Eric Minikel in Daniel MacArthur’s lab.\nEssentially, VCF preprocessing for GEMINI now boils down to the following steps.\n* If working with GATK VCFs, you need to correct the AD INFO tag definition to play nicely withvt.\n* [Decompose](http://genome.sph.umich.edu/wiki/Vt#Decompose)the original VCF such that variants with multiple alleles are expanded into distinct variant records; one record for each REF/ALT combination.\n* [Normalize](http://genome.sph.umich.edu/wiki/Vt#Normalization)the decomposed VCF so that variants are left aligned and represented using the most parsimonious alleles.\n* Annotate with VEP or snpEff.\n* bgzip and tabix.\nA workflow for the above steps is given below.\n# setup\nVCF\n=\n/path/to/my.vcf\nNORMVCF\n=\n/path/to/my.norm.vcf.gz\nREF\n=\n/path/to/human.b37.fasta\nSNPEFFJAR\n=\n/path/to/snpEff.jar\n# decompose, normalize and annotate VCF with snpEff.\n# NOTE: can also swap snpEff with VEP\nzless\n$VCF\n\\\n|\nsed\n's/ID=AD,Number=./ID=AD,Number=R/'\n\\\n|\nvt decompose -s -\n\\\n|\nvt normalize -r\n$REF\n-\n\\\n|\njava -Xmx4G -jar\n$SNPEFFJAR\nGRCh37.75\n\\\n|\nbgzip -c >\n$NORMVCF\ntabix -p vcf\n$NORMVCF\n# load the pre-processed VCF into GEMINI\ngemini load --cores\n3\n-t snpEff -v\n$NORMVCF\n$db\n# query away\ngemini query -q\n\"select chrom, start, end, ref, alt, (gts).(*) from variants\"\n\\\n--gt-filter\n\"gt_types.mom == HET and \\\ngt_types.dad == HET and \\\ngt_types.kid == HOM_ALT\"\n\\\n$db"
+    }
+  ]
+}

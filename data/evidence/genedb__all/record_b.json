@@ -1,0 +1,157 @@
+{
+  "case_id": "genedb__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/genedb/db/None",
+    "created_at": "2025-04-02T11:59:42.739975",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:50:46.930069",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/genedb/db/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "genedb",
+      "type": "db",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GeneDB database"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.genedb.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Sequence data and annotation/curation for the whole range of organisms sequenced by the PSU (Sanger Institute Pathogen Sequencing Units)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "DRCAT"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Gene symbol",
+            "uri": "http://edamontology.org/data_1026"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Gene report",
+            "uri": "http://edamontology.org/data_0916"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.genedb.org/Page/genedbFAQ",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "Sanger Institute",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "DRCAT",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "genedb-help@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Query and retrieval",
+          "uri": "http://edamontology.org/operation_0224"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8280810e2f3aa0b3b7875"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/genedb/db/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.genedb.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:26:03.874195+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://www.genedb.org/Page/genedbFAQ",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:26:05.806270+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

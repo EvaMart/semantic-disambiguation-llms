@@ -1,0 +1,203 @@
+{
+  "case_id": "peptideprophet__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/peptideprophet/cmd/None",
+    "created_at": "2025-04-02T12:19:50.197081",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:46:40.790772",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/peptideprophet/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "peptideprophet",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PeptideProphet"
+      ],
+      "links": [],
+      "webpage": [
+        "http://peptideprophet.sourceforge.net/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Validation of peptide identifications by MS/MS and database searches."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "pepXML",
+          "uri": "http://edamontology.org/format_3655",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "pepXML",
+          "uri": "http://edamontology.org/format_3655",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://tools.proteomecenter.org/wiki/index.php?title=Software:PeptideProphet",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "nesvi@umich.edu",
+          "email": "nesvi@umich.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "akeller@systemsbiology.org",
+          "email": "akeller@systemsbiology.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical modelling",
+          "uri": "http://edamontology.org/operation_3664"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant filtering",
+          "uri": "http://edamontology.org/operation_3675"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide identification",
+          "uri": "http://edamontology.org/operation_3631"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Target-Decoy",
+          "uri": "http://edamontology.org/operation_3649"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8295210e2f3aa0b3b842b"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/peptideprophet/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://peptideprophet.sourceforge.net/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:49:30.266145+00:00",
+      "content": "This project is hosted at:\n<http://sourceforge.net>\n# Main\n## PeptideProphetTM\nPeptideProphet\nTM\nautomatically validates peptide assignments to MS/MS spectra made by database search programs such as SEQUEST.  From each dataset, it learns distributions of search scores and peptide properties among correct and incorrect peptides, and uses those distributions to compute for each result a probability that it is correct. Relevant peptide properties include the number of termini compatible with enzymatic cleavage (for unconstrained searches), the number of missed enzyme cleavages, the mass difference with respect to the precursor ion, the presence of light or heavy cysteine (for ICAT experiments), and the presence of an N-glycosylation motif (for N-glycosylation capture experiments).  PeptideProphet can be used as a second step following the analysis of MS/MS spectra generated from any type of mass spectrometer, and assigned peptides using any number of database search programs.\nThis software was developed at the\n[Institute for Systems Biology](http://www.systemsbiology.org)\nin Seattle and is described in\n[Analytical Chemistry2002, 74, 5383-5392](pep-proph.pdf)\n.\nTypically, PeptideProphet analysis is followed by\n[ProteinProphet](http://proteinprophet.sourceforge.net)\n, which groups peptides by their corresponding protein(s) to compute probabilities that those proteins were present in the original sample.\n## PeptideProphet is one component of the open source LC/MS/MS analysis pipeline developed at the ISB\nOther components include:\n## Why open source?\n* Open source software gives you a flexibility that cannot be equaled by any proprietary source software. It can be easily tailored to address your particular needs.\n* Open source software gives you full insight on how your data is being handled.\n* Open source software is probably the most democratic way to establish a widely accepted standard in data analysis.\n## How can I help?\nThere are many ways you can help us and you don't need to be a mass spectrometrist or a programmer in order to do it.\nThe easiest way to help us is to provide us with feedback on our tools!  Let us know if something doesn't work, if a change to a particular tool would make it more useful, if there's a useful tool or feature that's missing, etc.\nIf you think you are qualified to help us in more specific ways, write to us!  We'd love to add your name to the developers' section :)"
+    },
+    {
+      "url": "http://tools.proteomecenter.org/wiki/index.php?title=Software:PeptideProphet",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:49:32.454798+00:00",
+      "content": "### From SPCTools\n## Getting the software\n**This software is included in the current[TPP](/wiki/index.php?title=Software:TPP)distribution.**\n## In a nutshell\nPeptideProphet is a tool for generating statistical validation of MS/MS search engines' spectra-to-peptide sequence assignments.  This tool was orginally develped at the SPC, part of the ISB.  PeptideProphet is now a core part of the Trans-Proteomic Pipeline software distrubtion.\n## More info\nA robust and accurate statistical approach, based on the expectation maximization algorithm, for validation of peptide identifications made by tandem mass spectrometry (MS/MS) and database searching. By employing database search scores, number of tryptic termini, number of missed cleavages, and other information, the method learns to distinguish correctly from incorrectly assigned peptides in the data set and computes for each peptide assignment to an MS/MS spectrum a probability of being correct. We show that using the probabilities computed from the model, one can achieve much higher sensitivity for any given error rate compared to the results of using conventional filtering criteria. The method enables high-throughput analysis of proteomics data by eliminating the need to manually validate database search results. In addition, it can facilitate the benchmarking of various experimental procedures and serve as a common standard by which the results of different experimental groups can be compared.\n## Reference\nKeller A, Nesvizhskii AI, Kolker E, Aebersold R. (2002) \"Empirical statistical model to estimate the accuracy of peptide identifications made by MS/MS and database search.\" Anal Chem 74:5383-92.\n[download PDF](http://tools.proteomecenter.org/publications/Keller.AnalChem.02.pdf)"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "case_id": "citeviz__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconductor/citeviz/lib/0.99.9",
+    "created_at": "2025-04-02T15:37:36.297420",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T02:36:11.399080",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconductor/CITEViz/lib/0.99.9",
+        "source_url": "https://git.bioconductor.org/packages/CITEViz"
+      }
+    ],
+    "data": {
+      "name": "citeviz",
+      "type": "lib",
+      "version": [
+        "0.99.9"
+      ],
+      "label": [
+        "CITEViz"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/CITEViz"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/CITEViz",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CITEViz is an RShiny app that allows users to classify cell types in CITE-Seq data via cellular surface protein levels. Similar to flow cytometry, users can physically draw gates and filter on a mixture of cells, and the selected cells are immediately highlighted in dimensional reduction space (e.g. UMAP, tSNE, PCA). This workflow provides rapid feedback to the users to help classify cell types. Additional features of CITEViz includes assessment of quality control metrics, feature visualization (feature expression and co-expression), and plots of cell clusters (2D and optionally 3D). The input of CITEViz is a pre-processed Seurat/SingleCelExperiment object with assays containing normalized RNA/SCT (single-cell transform) and ADT (antibody-derived tag) count data, as well as data for at least one dimensional reduction (e.g. UMAP, PCA, etc.)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bslib",
+        "config (>= 0.3.1)",
+        "dplyr",
+        "DT",
+        "ggplot2",
+        "golem (>= 0.3.1)",
+        "grDevices",
+        "magrittr",
+        "methods",
+        "plotly",
+        "rlang",
+        "SeuratObject",
+        "shiny (>= 1.6.0)",
+        "SingleCellExperiment",
+        "stats",
+        "SummarizedExperiment",
+        "tibble",
+        "tidyselect (>= 1.2.0)",
+        "tools"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Garth Kong",
+          "email": "kongga2017@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Thai Nguyen",
+          "email": "tnguye14@uoregon.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Wesley Rosales",
+          "email": "wesleykrosales@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Anjali Panikar",
+          "email": "anjali.panikar@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "John Cheney",
+          "email": "John.h.cheney@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Sarah Carratt",
+          "email": "carratt@ohsu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Brittany Curtiss",
+          "email": "curtisbr@ohsu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Theodore Braun",
+          "email": "braunt@ohsu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Julia Maxson",
+          "email": "maxsonj@ohsu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconductor/citeviz/lib/0.99.9"
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/CITEViz",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:42:32.155571+00:00",
+      "content": "# Removed Packages\nA list of packages removed from Bioconductor along\nwith their last-available landing pages.\n## Packages deprecated in Bioconductor 3.23 (to be removed in 3.24)\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.23\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\n## Packages removed with Bioconductor 3.22 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\nWorkflow Packages:\n## Packages removed with Bioconductor 3.21 release\nSoftware Packages:\nNote:\n[zlibbioc](/packages/3.19/bioc/html/zlibbioc.html)\nis deprecated but will be given an extra 6 months\n(removed in 3.22) to allow multiple dependencies to adapt.\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.20 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.19 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.18 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.17 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.16 release\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.15 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.14 release\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.13 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.12 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.11 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.10 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.9 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.8 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.7 release\nSoftware Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.6 release\nSoftware Packages:\nExperimental Data Packages:\n## Packages removed with Bioconductor 3.5 release\nSoftware Packages:\nExperimental Data Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.4 release\nSoftware Packages:\nExperimental Data Packages:\n## Packages removed with Bioconductor 3.3 release\nNo packages were removed with this release.\n17 packages were marked as deprecated, to be removed in the next release.\n## Packages removed with Bioconductor 3.2 release\nNo packages were removed with this release.\n## Packages removed with Bioconductor 3.1 release\n## Packages removed with Bioconductor 3.0 release\n## Packages removed with Bioconductor 2.14 release\n## Packages removed with Bioconductor 2.13 release\n## Packages removed with Bioconductor 2.12 release\n## Packages removed with Bioconductor 2.11 release\n## Packages removed with Bioconductor 2.10 release\n## Packages removed with Bioconductor 2.9 release\n## Packages removed with Bioconductor 2.8 release\n## Packages removed with Bioconductor 2.7 release\n## Packages removed with Bioconductor 2.6 release\n## Packages removed with Bioconductor 2.5 release\n## Packages removed with Bioconductor 2.4 release\n## Packages removed with Bioconductor 2.3 release\n## Packages removed with Bioconductor 2.2 release\n## Packages removed with Bioconductor 2.1 release\n## Packages removed with Bioconductor 2.0 release\n## Packages removed with Bioconductor 1.9 release\n## Packages removed with Bioconductor 1.8 release\n## Packages removed with Bioconductor 1.7 release"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/CITEViz",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-15T00:42:34.737197+00:00"
+    }
+  ]
+}

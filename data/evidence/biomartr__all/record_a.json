@@ -1,0 +1,129 @@
+{
+  "case_id": "biomartr__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/biomartr/lib/None",
+    "created_at": "2025-04-02T11:47:40.953878",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:05:17.435078",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/biomartr/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "biomartr",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Biomartr"
+      ],
+      "links": [],
+      "webpage": [
+        "https://cran.r-project.org/web/packages/biomartr/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Perform metagenomic data retrieval and functional annotation retrieval. In detail, this package aims to provide users with a standardized way to automate genome, proteome, coding sequence ('CDS'), 'GFF', and metagenome retrieval from 'NCBI' and 'ENSEMBL' databases."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Proteomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://cran.r-project.org/web/packages/biomartr/biomartr.pdf",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Hajk-Georg Drost",
+          "email": "hgd23@cam.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data retrieval",
+          "uri": "http://edamontology.org/operation_2422"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a751d3b8acd1a2f9b6f0"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/biomartr/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:36:01.563800+00:00",
+      "content": "## biomartr: Genomic Data Retrieval\nPerform large scale genomic data retrieval and functional annotation retrieval. This package aims to provide users with a standardized\n                way to automate genome, proteome, 'RNA', coding sequence ('CDS'), 'GFF', and metagenome\n                retrieval from 'NCBI RefSeq', 'NCBI Genbank', 'ENSEMBL', \n                and 'UniProt' databases. Furthermore, an interface to the 'BioMart' database\n                (Smedley et al. (2009) <\n[doi:10.1186/1471-2164-10-22](https://doi.org/10.1186%2F1471-2164-10-22)\n>) allows users to retrieve\n                functional annotation for genomic loci. In addition, users can download entire databases such\n                as 'NCBI RefSeq' (Pruitt et al. (2007) <\n[doi:10.1093/nar/gkl842](https://doi.org/10.1093%2Fnar%2Fgkl842)\n>), 'NCBI nr',\n                'NCBI nt', 'NCBI Genbank' (Benson et al. (2013) <\n[doi:10.1093/nar/gks1195](https://doi.org/10.1093%2Fnar%2Fgks1195)\n>), etc. with only one command.\nVersion:\n1.0.7\nDepends:\nR (≥ 3.1.1)\nImports:\n[biomaRt](https://www.bioconductor.org/packages/release/bioc/html/biomaRt.html)\n,\n[Biostrings](https://www.bioconductor.org/packages/release/bioc/html/Biostrings.html)\n,\n[curl](../curl/index.html)\n,\n[tibble](../tibble/index.html)\n,\n[jsonlite](../jsonlite/index.html)\n,\n[data.table](../data.table/index.html)\n(≥\n1.9.4),\n[dplyr](../dplyr/index.html)\n(≥ 0.3.0),\n[readr](../readr/index.html)\n(≥ 1.4.0),\n[downloader](../downloader/index.html)\n(≥\n0.3),\n[RCurl](../RCurl/index.html)\n(≥ 1.95-4.5),\n[XML](../XML/index.html)\n(≥ 3.98-1.1),\n[httr](../httr/index.html)\n(≥ 0.6.1),\n[stringr](../stringr/index.html)\n(≥ 0.6.2),\n[purrr](../purrr/index.html)\n,\n[R.utils](../R.utils/index.html)\n,\n[philentropy](../philentropy/index.html)\n,\n[withr](../withr/index.html)\n,\n[fs](../fs/index.html)\nSuggests:\n[knitr](../knitr/index.html)\n(≥ 1.6),\n[rmarkdown](../rmarkdown/index.html)\n(≥ 0.3.3),\n[devtools](../devtools/index.html)\n(≥ 1.6.1),\n[testthat](../testthat/index.html)\n,\n[seqinr](../seqinr/index.html)\n,\n[magrittr](../magrittr/index.html)\nPublished:\n2023-12-02\nDOI:\n[10.32614/CRAN.package.biomartr](https://doi.org/10.32614/CRAN.package.biomartr)\nAuthor:\nHajk-Georg Drost\n<https://orcid.org/0000-0002-1567-306X>\n[aut, cre],\n  Haakon Tjeldnes [aut, ctb]\nMaintainer:\nHajk-Georg Drost  <hajk-georg.drost at tuebingen.mpg.de>\nBugReports:\n[https://github.com/ropensci/biomartr/issues](https://github.com/ropensci/biomartr/issues)\nLicense:\n[GPL-2](../../licenses/GPL-2)\nURL:\n[https://docs.ropensci.org/biomartr/](https://docs.ropensci.org/biomartr/)\n,\n[https://github.com/ropensci/biomartr](https://github.com/ropensci/biomartr)\nNeedsCompilation:\nyes\nCitation:\n[biomartr citation info](citation.html)\nMaterials:\n[README](readme/README.html)\n,\n[NEWS](news/news.html)\nIn views:\n[Omics](../../views/Omics.html)\nCRAN checks:\n[biomartr results](../../checks/check_results_biomartr.html)\n#### Documentation:\n#### Downloads:\n#### Reverse dependencies:\n#### Linking:\nPlease use the canonical form\n[https://CRAN.R-project.org/package=biomartr](https://CRAN.R-project.org/package=biomartr)\nto link to this page."
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/biomartr/biomartr.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:36:03.466482+00:00",
+      "content": ""
+    }
+  ]
+}

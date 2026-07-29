@@ -1,0 +1,116 @@
+{
+  "case_id": "provean__all__pair_1",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/provean/cmd/1.1.5",
+    "created_at": "2025-04-02T11:34:24.514743",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:39:06.010401",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/provean/cmd/1.1.5",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "provean",
+      "type": "cmd",
+      "version": [
+        "1.1.5"
+      ],
+      "label": [
+        "provean"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.jcvi.org/research/provean"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/provean/files/provean-1.1.5.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://sourceforge.net/projects/provean/files/provean-1.1.5.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PROVEAN (Protein Variation Effect Analyzer) is a software tool which predicts whether an amino acid substitution or indel has an impact on the biological function of a protein."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "blast <=2.9",
+        "cd-hit 4.8"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/provean/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/provean/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2dc0fac7ee6cb5789129a"
+        },
+        {
+          "$oid": "67c82a1210e2f3aa0b3b8a92"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/provean/cmd/1.1.5"
+  },
+  "evidence": [
+    {
+      "url": "https://www.jcvi.org/research/provean",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:12:52.707670+00:00",
+      "content": "The results below are based on PROVEAN v1.1.\nPROVEAN was developed to predict whether a protein sequence variation affects protein function.\nPROVEAN is able to provide predictions for any type of protein sequence variations including the following.\n* Single or multiple amino acid substitutions\n* Single or multiple amino acid insertions\n* Single or multiple amino acid deletions\n**(a) Overview**\nAn overview of the PROVEAN procedure is shown in Figure 1. Briefly, clustering of BLAST hits is performed by CD-HIT with a parameter of 75% global sequence identity. The top 30\n**clusters**\nof closely related sequences form the\n**supporting sequence set**\n, which will be used to generate the prediction.\nA\n**delta alignment score**\nis computed for each supporting sequence. The scores are then averaged within and across clusters to generate the final PROVEAN score. If the PROVEAN score is equal to or below a predefined threshold (e.g. -2.5), the protein variant is predicted to have a \"deleterious\" effect. If the PROVEAN score is above the threshold, the variant is predicted to have a \"neutral\" effect.\n**Figure 1. Computing the PROVEAN score.**\n**(b) Setting the PROVEAN score threshold**\nPROVEAN introduces a\n**delta alignment score**\nbased on the reference and variant versions of a protein query sequence with respect to sequence homologs collected from the NCBI NR protein database through BLAST. The PROVEAN score distribution of a set of 58K UniProt human protein variants with known functional outcome is shown in Figure 2.\nFor maximum separation of the deleterious and neutral variants for all 4 classes of human protein variants, the\n**default score threshold**\nis currently set at -2.5 for binary classification (i.e. deleterious vs neutral).\n**Figure 2. PROVEAN (v1.1) score distribution for 58K deleterious and neutral UniProt human protein variations.**\n**(c) How to increase stringency of detection**\nTo increase the specificity of detection (i.e. find deleterious variants with higher confidence), a lower score threshold can also be used (e.g. -4.1). To increase the sensitivity of detection (i.e. find more deleterious variants by including those with lower confidence), a higher score threshold can also be used (e.g. -1.3). A summary of specificity and sensitivity obtained using different score cutoffs is shown in Figure 3.\n**Figure 3. Sensitivity and specificity at different PROVEAN score cutoffs.**\n**(d) PROVEAN v1.1 compared to the previous version (v1.0)**\nIn order to refine the supporting sequence set, some conditions were added and parameters were changed accordingly in the process of selecting supporting sequences.\n* In order to be used as the supporting sequence, a sequence must be at least 30% of the length of query sequence.\n* While clustering, each sequence in a cluster must be at least 30% of the length of its representative sequence.\n* With 75% global sequence identity, top 30 clusters were selected.\nThe overall accuracy for binary classification of protein variants (deleterious or neutral, classification property is being deleterious):\n* 79.5% for UniProt human protein variations ([download](/system/files/assets/projects/provean/downloads/uniprot.human.variants.tsv.gz))\n* 77.9% for UniProt non-human protein variations (other mammals, plants, bacteria, etc.) ([download](/system/files/assets/projects/provean/downloads/uniprot.non-human.variants.tsv.gz))\n**Table 1. Number of human protein variations and prediction accuracy of PROVEAN v1.1.**\nVariant types\nFunctional outcome\nPeformance(%)\nDeleterious\nNeutral\nTotal\nSensitivity\nSpecificity\nAccuracy*\n**Balanced accuracy****\nSingle amino acid substitutions\n20821\n36825\n57646\n78.85\n79.55\n79.29\n79.20\nDeletions\n652\n77\n729\n96.78\n66.23\n93.55\n81.51\nInsertions\n110\n61\n171\n91.82\n78.69\n87.13\n85.25\nReplacements\n79\n59\n138\n93.67\n64.41\n81.16\n79.04\n**Total**\n21662\n37022\n**58684**\n79.51\n79.49\n79.50\n**79.50**\n**Table 2. Number of non-human protein variations and prediction accuracy of PROVEAN v1.1.**\nVariant types\nFunctional outcome\nPerformance (%)\nDeleterious\nNeutral\nTotal\nSensitivity\nSpecificity\nAccuracy*\n**Balanced accuracy****\nSingle amino acid substitutions\n14117\n16498\n30615\n80.33\n76.00\n78.00\n78.17\nDeletions\n142\n227\n369\n82.39\n61.23\n69.38\n71.81\nInsertions\n34\n137\n171\n76.47\n75.18\n75.44\n75.83\nReplacements\n886\n1029\n1915\n86.79\n63.46\n74.26\n75.13\n**Total**\n15179\n17891\n**33070**\n80.72\n75.09\n77.67\n**77.90**\nNote:\n* *Accuracy=(TP + TN)/(TP + TN + FP + FN); affected by potential unequal sizes of deleterious and neutral datasets\n* **Balanced Acurracy=(Sn + Sp)/2; unaffected by potential unequal sizes of deleterious and neutral datasets\n* A score threshold of -2.583 was used.\nTP: true positive; TN: true negative; FP: false positive; FN: false negative; Sn: sensitivity; Sp: specificity\n**(a) Prediction accuracy of different tools**\nThe performance of PROVEAN was compared with other prediction tools: Mutation Assessor, SIFT, PolyPhen-2, and Condel, using default score thresholds suggested by individual tools. Overall, the performance of PROVEAN is comparable to other tools as shown in Tables 3 and 4.\n**Table 3. Prediction accuracy of PROVEAN, Mutation Assessor, SIFT, PolyPhen-2, and Condel for the UniProt human protein variant datasets.**\nPrediction tools\nScore thresholds\nHuman dataset\nReferences\nSensitivity\nSpecificity\n**Accuracy***\n**Balanced accuracy****\nNo prediction\n**PROVEAN**\n-4.100\n(default)\n-2.500\n-1.300\n56.17\n79.76\n90.28\n90.34\n78.63\n61.65\n78.00\n79.04\n71.99\n73.25\n**79.19**\n75.96\n0\n[Choi et al., 2012](http://dx.plos.org/10.1371/journal.pone.0046688)\n;\n[web](http://provean.jcvi.org)\n**Mutation Assessor**\n0.800\n1.90\n96.54\n85.29\n40.59\n71.02\n60.90\n76.20\n68.57\n**78.15**\n317\n(0.55%)\n[Reva et al., 2011](http://www.ncbi.nlm.nih.gov/pubmed/21727090)\n;\n[web](http://mutationassessor.org)\n**SIFT**\n0.050\n85.03\n68.95\n74.77\n**76.99**\n1147\n(1.99%)\n[Kumar et al., 2009](http://www.ncbi.nlm.nih.gov/pubmed/19561590)\n;\n[web](http://sift.jcvi.org)\n**PolyPhen-2**\n0.432\n88.68\n62.45\n72.00\n**75.56**\n2279\n(3.95%)\n[Adzhubei et al., 2010](http://www.ncbi.nlm.nih.gov/pubmed/20354512)\n;\n[web](http://genetics.bwh.harvard.edu/pph2)\n**Condel web server**\n0.469\n93.84\n46.23\n64.67\n**70.04**\n7194\n(12.48%)\n[González-Pérez and López-Bigas, 2011](http://www.ncbi.nlm.nih.gov/pubmed/21457909)\n;\n[web](http://bg.upf.edu/condel)\n**Table 4. Prediction accuracy of PROVEAN, Mutation Assessor, SIFT, and PolyPhen-2 for the UniProt non-human protein variant datasets.**\nPrediction tools\nScore thresholds\nNon-human dataset\nSensitivity\nSpecificity\n**Accuracy***\n**Balanced accuracy****\nNo prediction\n**PROVEAN**\n-4.100\n(default)\n-2.500\n-1.300\n59.76\n81.11\n89.39\n86.67\n75.22\n61.63\n74.26\n77.94\n74.43\n73.22\n**78.17**\n75.51\n0\n**Mutation Assessor**\n0.800\n1.90\n93.17\n81.30\n45.13\n67.16\n67.07\n73.62\n69.15\n**74.23**\n732\n(2.39%)\n**SIFT**\n0.050\n87.47\n69.27\n77.88\n**78.37**\n1542\n(5.04%)\n**PolyPhen-2**\n0.432\n87.77\n65.81\n76.11\n**76.79**\n1499\n(4.90%)\nNote:\n* The UniProt[human](/system/files/assets/projects/provean/downloads/uniprot.human.variants.tsv.gz)and[non-human](/system/files/assets/projects/provean/downloads/uniprot.non-human.variants.tsv.gz)protein variant datasets were used.\n* The comparison was performed only for single amino acid substitutions because other tools do not handle other types of variation such as amino acid insertion or deletion.\n* The \"No prediction\" column shows the number of variants for which the corresponding tool fails to provide a prediction.\n* PROVEAN v1.1, Mutation Assessor web server v1.0, SIFT v4.0.3, PolyPhen-2 webserver v2.1.0, and Condel web server v1.4 were used.\n* *Accuracy=(TP + TN)/(TP + TN + FP + FN); affected by potential unequal sizes of deleterious and neutral datasets\n* **Balanced Acurracy=(Sn + Sp)/2; unaffected by potential unequal sizes of deleterious and neutral datasets\nTP: true positive; TN: true negative; FP: false positive; FN: false negative; Sn: sensitivity; Sp: specificity\n**(b) Prediction consistency among different tools**\nThe prediction results for the UniProt human protein variant dataset were obtained from multiple tools including PROVEAN, SIFT, and PolyPhen-2, and are summarized in Venn diagrams shown in Figure 4. Overall, the prediction results for 78.5% (15,618/19,898) of disease-associated variants and 46.8% (16,244/34,701) common variants are in agreement and shared by all three tools. In addition, each tool produces correct predictions for distinct subsets of disease or neutral variants. Combining prediction results from multiple tools can increase the chance of identifying functional variants that had been missed by other tools.\n**Figure 4. Venn diagrams showing predictions from PROVEAN, SIFT, and PolyPhen-2 for the UniProt human protein variant dataset (score thresholds used: PROVEAN, -1.3; SIFT, 0.05; PolyPhen-2, 0.432).**\nNote:\nThe number and percentage of correctly predicted variants are shown next to each tool."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/provean/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:12:55.476488+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nprovean\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nprovean\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nprovean\n:\n<\ntag\n>\n(see\n[provean/tags](https://quay.io/repository/biocontainers/provean?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/provean/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/provean/README.html)"
+    }
+  ]
+}

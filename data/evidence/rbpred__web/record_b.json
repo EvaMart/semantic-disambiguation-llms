@@ -1,0 +1,147 @@
+{
+  "case_id": "rbpred__web",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/rb-pred/web/None",
+    "created_at": "2025-04-02T12:28:59.702011",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:58:02.093582",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/rb-pred/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rb-pred",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RB-Pred"
+      ],
+      "links": [],
+      "webpage": [
+        "http://webs.iiitd.edu.in/raghava/rbpred/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Support Vector Machine-learned tool to predict rice blast severity based on weather factors."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://crdd.osdd.net/raghava/rbpred/home.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Dr. G.P.S. Raghava",
+          "email": "raghava@imtech.res.in",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathology",
+          "uri": "http://edamontology.org/topic_0634"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Experimental design and studies",
+          "uri": "http://edamontology.org/topic_3678"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Validation",
+          "uri": "http://edamontology.org/operation_2428"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene prediction",
+          "uri": "http://edamontology.org/operation_2454"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a5410e2f3aa0b3b8cc7"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/rb-pred/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://webs.iiitd.edu.in/raghava/rbpred/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:54:35.479251+00:00",
+      "content": ""
+    },
+    {
+      "url": "http://crdd.osdd.net/raghava/rbpred/home.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:54:38.534009+00:00",
+      "content": "#### **INTRODUCTION**\n**[Rice blast](lesion.jpg)(Pyricularia grisea) continues to be the most destructive disease of rice despite decades of research towards its control. Weather has a very important role to play in the appearance, multiplication and spread of the[blast fungus](cycle.jpg). Weather-based forecasting systems reduce the cost of production by optimizing the timing and frequency of application of control measures and ensure operator, consumer and environmental safety by reducing chemical usage. Thus, if a sound forewarning system is developed, the explosive nature of the disease could be prevented by timely application of the control measures.**\n**‘RB-Pred’ web-based server, a first of its kind worldwide, is an attempt for forecasting[leaf blast](leaf_blast.jpg)severity based on the weather variables which may help the farmers and plant pathologists in timely prediction of rice blast in their areas and ultimately, in their decision making process.**\n**[RB-Pred](submit.html)predicts rice leaf blast severity (%) based on the weather parameters input by the user. It uses the regression module called[support vector regression (SVR)](svr.jpg)of a powerful machine learning technique called[support vector machine (SVM)](http://www.cs.cornell.edu/People/tj/svm_light/). The SVM learns how to classify from a training set of feature vectors, whose expected outputs are already known. The training enables a binary classifying[SVM](svm.jpg)to define a plane in the feature space, which optimally separates the training vectors of two classes. When a new feature vector is inputted, its class is predicted on the basis of which side of the plane it maps.**\n**IMAGE GALLERY**\n<lesion.jpg>\n<data.jpg>\n<THP1.jpg>\n<AMS1.jpg>"
+    }
+  ]
+}

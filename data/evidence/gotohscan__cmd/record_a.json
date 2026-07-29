@@ -1,0 +1,145 @@
+{
+  "case_id": "gotohscan__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gotohscan/cmd/2.0",
+    "created_at": "2025-04-02T12:00:09.776058",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:34:06.260107",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gotohscan/cmd/2.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gotohscan",
+      "type": "cmd",
+      "version": [
+        "2.0"
+      ],
+      "label": [
+        "GotohScan"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bioinf.uni-leipzig.de/Software/GotohScan/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The GotohScan program is a search tool that finds shorter sequences (usually genes) in large database sequences (chromosomes, genomes, ..)by computing all semi-global alignments.  Thus, the query sequence is never truncated or split into subsequences, but always mapped to the database over its complete length. The alignment is computed via the Gotoh-alignment algorithm using affine gap costs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/README",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.bioinf.uni-leipzig.de/~jana/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene prediction",
+          "uri": "http://edamontology.org/operation_2454"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Global alignment",
+          "uri": "http://edamontology.org/operation_0496"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Alignment",
+          "uri": "http://edamontology.org/operation_2928"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Query and retrieval",
+          "uri": "http://edamontology.org/operation_0224"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "69dfafed6ec017e1a4204edc"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gotohscan/cmd/2.0"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:02:36.094392+00:00",
+      "content": "# Index of /Software/GotohScan"
+    },
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/README",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:02:38.318658+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "sparql__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/sparql/cmd/0.1,toolshed/sparql/cmd/0.1",
+    "data": {
+      "name": "sparql",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.1"
+      ],
+      "label": [
+        "SPARQL"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Runner (Jena ARQ)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nThis tool executes SPARQL query on a RDF file with Jena ARQ.\n\nTo setup Jena ARQ, please refer README.txt in this tool's directory.\n\n**Input RDF DATA**\n\nInput RDF data has to be N-Triples format.\n\nTo input multiple RDF files, concatenate tails to heads and merge them into one file.\n\n**SPARQL Tools**\n\nExample:\n\nSELECT * WHERE { ?s ?p ?o } LIMIT 10\n\n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

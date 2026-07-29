@@ -1,0 +1,139 @@
+{
+  "case_id": "segtools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/segtools/lib/None",
+    "created_at": "2025-04-02T12:45:55.064753",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:19:02.049983",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/segtools/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "segtools",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Segtools"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.pmgenomics.ca/hoffmanlab/proj/segtools/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tools for exploratory analysis of genomic segmentations."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "EBI Training Tools"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://hoffmanlab.org/proj/segtools/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://bitbucket.org/hoffmanlab/segtools/issues",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Sequence sites",
+          "uri": "http://edamontology.org/topic_0160"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome annotation",
+          "uri": "http://edamontology.org/operation_0362"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82ad510e2f3aa0b3b90d3"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/segtools/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://www.pmgenomics.ca/hoffmanlab/proj/segtools/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:44.700170+00:00",
+      "content": "# Segtools\nBuske OJ, Hoffman MM, Ponts N, Le Roch KG, Noble WS. Oct 2011.\n[Exploratory\nanalysis of genomic segmentations with Segtools.](http://www.biomedcentral.com/1471-2105/12/415)\n_BMC Bioinformatics_\n,\n**12**\n:415; doi:10.1186/1471-2105-12-415\n**Segtools is a Python package for analyzing genomic\nsegmentations.**\nThe\nsoftware efficiently calculates a variety of summary statistics and\nproduces corresponding publication quality visualizations. The overall\ngoal of Segtools is to provide a bird's-eye view of complex genomic\ndata sets, allowing researchers to easily generate and confirm hypotheses.\nSegmentations should be in BED4+ or GFF format, with the 'name' field of\n  each line used specifying the segment label of that line. The Segtools\n  commands allow you to compare the properties of the segment labels\n  with one another.\n* ## How to get Segtools\n####\n* Bioconda (recommended)\nAfter installing\n[Bioconda](https://bioconda.github.io/)\n, install Segtools with:\nconda install segtools\nto any conda environment of your choice.\n####\n* Manual installation\n#####\n* Install prerequisites\nSegtools requires the following prerequisites:\n* Python 3.7, with packages:RPy2 2.1.3+andGenomedata(optional)\n* Numpy 1.3+\n* R 2.10.0+with packages:latticeExtraandreshape\n#####\n* Install Segtools\nOnce these prerequisites are properly installed, install Segtools with:\npip install segtools\n####\n* Upgrade existing installation\nTo upgrade an existing Segtools installation to the latest version,\ntype the following command at the shell prompt:\npip install -U segtools\n* We have only tested this software on the following platforms. We\nwould love to extend our support to other systems in the future, and\nwe would gladly accept any contributions toward this end.\n* RHEL5/i686,x86_64\n* RHEL4/x86_64\n* Mac OS X/intel\n####\n* Virtual Machine\nAs a last resort, or for situation in which you want to try\nSegtools without dealing with the hassles of heterogeneous system\nconfigurations, we have created\na\n[VirtualBox](http://www.virtualbox.org/)\nVirtual Machine, loaded \nwith Segtools, some sample data, and all necessary prerequisites.\nWarning, this is a large (551 MB)\nfile:\n[VM for Segtools 1.1.6](VM_segtools-1.1.6.tar.gz)\n* ## Documentation\nThe application's documentation is available in three formats:\n* ## Source\n* ## Support\nTo stay informed of new releases and other important information,\n  please subscribe to\n  the\n[segtools-announce](https://listserv.utoronto.ca/cgi-bin/wa?A0=segtools-announce-l)\nmailing list.\nThere is also a\n[segtools-users mailing list](https://listserv.utoronto.ca/cgi-bin/wa?A0=segtools-l)\nfor general discussion and questions about the use of Segtools.\nIf you want to report a bug or request a feature, please do so using\n  the\n[Segtools\n    issue tracker](http://code.google.com/p/segtools/issues/)\n.\n* ## Changelog for version 1.X\n#### 1.3.0\n* dropped official python 2 support\n* all tools are now supported on python 3\n* updated build system and removed legacy installation scripts\n* added support for wheel distributions\n* latest docs now available on segtools.readthedocs.org\n* updated existing test cases\n* added runtime checks for genomedata in segtools-nucleotide-frequency and segtools-signal-distribution\n* added CITATION.cff for aiding in citation\n#### 1.2.4\n* fix rpy2 version 3 errors on Python 2\n* fix html output for Python 3\n#### 1.2.3\n* add support for rpy2 version 3\n#### 1.2.2\n* segtools-overlap: added compatibility with python 3\n#### 1.2.1\n* removed external dependencies when reading version information during setup\n#### 1.2\n* segtools-length-distribution: set same y-label for length-distribution and segment-sizes plots\n* segtools-gmtk-parameters: added compatibility with python 3\n* segtools-length-distribution: added compatibility with python 3\n* segtools-aggregation: added compatibility with python 3\n* segtools-feature-distance: added compatibility with python 3\n* segtools-preprocess: added compatibility with python 3\n#### 1.1.14\n* remove ez_setup from installation\n* remove setup information for data files requiring distutils and MANIFEST.in\n#### 1.1.13\n* segtools-feature-distance: fix feature distance only counting last chromosome\n* segtools-overlap: fix type casting bug\n#### 1.1.11\n* segtools-aggregation: fix bug: --mode gene option resulted in \"ufunc 'rint' output (typecode 'd') could not be coerced to provided output parameter (typecode 'l') according to the casting rule ''same_kind''\"\n* segtools-aggregation: fix bug described in the Issue #44: Segtools aggregate in gene mode not necessarily pick the longest transcript. (Mickael Mendez)\n* replaced deprecated rpy2 calls to \"set_writeconsole\"\n* segtools-signal-distribution: Switched to using \"longdouble\" precision, in order to provide more accurate mean and variance estimates. (Max Libbrecht)\n#### 1.1.10\n* add \"narrowPeak\" as synonym format for \"bed\"\n* segtools-overlap: fix bug where totals above 2**31 could not be\n  calculated on 32-bit machine\n* segtools-signal-distribution: fix bug: --indir option resulted in \"can't multiply sequence by non-int of type 'str'\" error\n* segtools-gmtk-parameters: add R transcripts\n* segtools-gmtk-parameters: unescape escaped tracknames from newer versions of Segway\n* segtools-relabel: add color support\n* add segtools.get_r_dirname() function\n* R transcripts: add #!/usr/bin/env Rscript at top\n* R transcripts now get source files using get_r_dirname()\n* move from use of reshape to reshape2\n* signal-distribution now gets a transformation as an option and apply it on data (Habil Zare)\n* A bug in signal-distribution is fixed that resulted in incorrect labeling. (Habil Zare)\n* support for Cairo (http://www.cairographics.org/) has been added for systems with the R Cairo package. Cairo does not require X11. (Jay Hesselberth & Paul Ellenbogen)\n#### 1.1.9\n* segtools-signal-distribution: cleaned up code and arguments to only support\n  accurate computation of statistics (and not histogram approximation)\n* segtools-signal-distribution: rewrote calculation loop to improve speed\n  (now takes ~2hrs for chr1 with 93 tracks)\n* progress bars now include ETA.\n#### 1.1.8\n* segtools-nucleotide-transition: significant (several-hundred-fold) speedup\n* segtools-transition: added R transcript\n* segtools-aggregation: added R transcript\n* segtools-overlap: Fixed bug in argument parsing that caused R\n  plotting to fail\n* docs: Added high-level structured summary of the output of each command\n* requirements: Genomedata package now only required to use \n  segtools-nucleotide-transition and segtools-signal-distribution,\n  not for unrelated commands\n* docs: Unified usage terminology to use \"annotation\" and \"feature\" \n  (instead of \"annotations\" and \"entries\", for example)\n* segtools-*: Added -R option to allow command-line specification of R\n  options to segtools commands that plot using R.\n#### 1.1.7\n* docs: automtically add --help output to every command\n* __init__.py: add gzipped pickles\n* __init__.py: _from_pickle: fix UnpickleError message\n* segtools-overlap: add R transcript\n* segtools-overlap: add --max-contrast option\n* segtools-length-distribution: allows more generic ANNOTATIONS as input\n* segtools-length-distribution: added --no-segments and --no-bases\n  flags to control display on size summary plot\n* segtools-nucleotide-frequency: improved speed by caching whole\n  chromosome sequence\n* segtools-relabel: added command to relabel a segmentation\n* segtools-feature-distance: added histogram visualization output\n* segtools-preprocess: if OUTFILE is specified, the .pkl.gz extension \n  is still added\n* common.R: fix a comment character-related bug\n#### 1.1.6\n* aggregation.R: fixed syntax error that caused segtools-aggregation to fail\n#### 1.1.5\n* common.R: print.image: create the filepath's parent directory, if it\n  doesn't already exist\n* fix bug related to: allow comment character of # in mnemonics files,\n  and automatically add a comment to generated mnemonic files\n* segtools-gmtk-parameters: fix bug related to: doesn't generate\n  hierarchical mnemonics when Segway subseg is used but has\n  cardinality 1\n#### 1.1.4\n(never publicly released)\n* allow comment character of # in mnemonics files, and automatically\n  add a comment to generated mnemonic files\n* segtools-html-report: fix some problem with os.path.samefile()\n  (maybe related to Python 2.7+)\n* segtools-gmtk-parameters: doesn't generate hierarchical mnemonics\n  when Segway subseg is used but has cardinality 1\n* add requirement of numpy>=1.3 (because histogram semantics change in\n  that version)\n#### 1.1.3\n* segtools-signal-distribution: added --order-tracks and --order-labels options\n* install-script: now sets R_HOME enviroment variable which fixes some issues\n* docs: fixed dead mnemonic file reference\n* bugfix: removed 'new' argument to 'histrogram' for compatibility with newer versions of numpy\n* bugfix: segtools-html-report no longer crashes when the mnemonic file is\n    already in the place where it would be copied\n* bugfix: fixed segtools-flatten unpacking error (when --filter option was not specified)\n#### 1.1.2\n* Docs: added workflow flowchart\n* segtools-flatten: added --filter option\n* Bug fix: segtools-flatten now works when some files specify strand\n  information and others don't.\n* Install script: now searches for R a little harder, program versions\n  are printed when found, and more errors are caught.\n* eliminated exclamation marks\n* new autogen stuff from Sphinx to allow man page generation\n#### 1.1.1\n* Plotting: No longer plots to screen. This makes plotting cleaner,\n  less error-prone, but slightly slower.\n* Documentation: Updated to include command syntax\n#### 1.1.0\n* Filled in large holes in documentation\n* Improved robustness of installation script\n* Renamed many of the Segtools commands for simplicity\n* Made BED/GFF files interchangable for most arguments\n* Added ability to pre-process segmentations with segtools-preprocess\n* Made aggregation significance non-default (since it is not yet\nmathematically sound).\n* Cleaned up command-line interfaces\n* Sped up aggregation"
+    },
+    {
+      "url": "https://hoffmanlab.org/proj/segtools/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:48.937352+00:00",
+      "content": "# Segtools\nBuske OJ, Hoffman MM, Ponts N, Le Roch KG, Noble WS. Oct 2011.\n[Exploratory\nanalysis of genomic segmentations with Segtools.](http://www.biomedcentral.com/1471-2105/12/415)\n_BMC Bioinformatics_\n,\n**12**\n:415; doi:10.1186/1471-2105-12-415\n**Segtools is a Python package for analyzing genomic\nsegmentations.**\nThe\nsoftware efficiently calculates a variety of summary statistics and\nproduces corresponding publication quality visualizations. The overall\ngoal of Segtools is to provide a bird's-eye view of complex genomic\ndata sets, allowing researchers to easily generate and confirm hypotheses.\nSegmentations should be in BED4+ or GFF format, with the 'name' field of\n  each line used specifying the segment label of that line. The Segtools\n  commands allow you to compare the properties of the segment labels\n  with one another.\n* ## How to get Segtools\n####\n* Bioconda (recommended)\nAfter installing\n[Bioconda](https://bioconda.github.io/)\n, install Segtools with:\nconda install segtools\nto any conda environment of your choice.\n####\n* Manual installation\n#####\n* Install prerequisites\nSegtools requires the following prerequisites:\n* Python 3.7, with packages:RPy2 2.1.3+andGenomedata(optional)\n* Numpy 1.3+\n* R 2.10.0+with packages:latticeExtraandreshape\n#####\n* Install Segtools\nOnce these prerequisites are properly installed, install Segtools with:\npip install segtools\n####\n* Upgrade existing installation\nTo upgrade an existing Segtools installation to the latest version,\ntype the following command at the shell prompt:\npip install -U segtools\n* We have only tested this software on the following platforms. We\nwould love to extend our support to other systems in the future, and\nwe would gladly accept any contributions toward this end.\n* RHEL5/i686,x86_64\n* RHEL4/x86_64\n* Mac OS X/intel\n####\n* Virtual Machine\nAs a last resort, or for situation in which you want to try\nSegtools without dealing with the hassles of heterogeneous system\nconfigurations, we have created\na\n[VirtualBox](http://www.virtualbox.org/)\nVirtual Machine, loaded \nwith Segtools, some sample data, and all necessary prerequisites.\nWarning, this is a large (551 MB)\nfile:\n[VM for Segtools 1.1.6](VM_segtools-1.1.6.tar.gz)\n* ## Documentation\nThe application's documentation is available in three formats:\n* ## Source\n* ## Support\nTo stay informed of new releases and other important information,\n  please subscribe to\n  the\n[segtools-announce](https://listserv.utoronto.ca/cgi-bin/wa?A0=segtools-announce-l)\nmailing list.\nThere is also a\n[segtools-users mailing list](https://listserv.utoronto.ca/cgi-bin/wa?A0=segtools-l)\nfor general discussion and questions about the use of Segtools.\nIf you want to report a bug or request a feature, please do so using\n  the\n[Segtools\n    issue tracker](http://code.google.com/p/segtools/issues/)\n.\n* ## Changelog for version 1.X\n#### 1.3.0\n* dropped official python 2 support\n* all tools are now supported on python 3\n* updated build system and removed legacy installation scripts\n* added support for wheel distributions\n* latest docs now available on segtools.readthedocs.org\n* updated existing test cases\n* added runtime checks for genomedata in segtools-nucleotide-frequency and segtools-signal-distribution\n* added CITATION.cff for aiding in citation\n#### 1.2.4\n* fix rpy2 version 3 errors on Python 2\n* fix html output for Python 3\n#### 1.2.3\n* add support for rpy2 version 3\n#### 1.2.2\n* segtools-overlap: added compatibility with python 3\n#### 1.2.1\n* removed external dependencies when reading version information during setup\n#### 1.2\n* segtools-length-distribution: set same y-label for length-distribution and segment-sizes plots\n* segtools-gmtk-parameters: added compatibility with python 3\n* segtools-length-distribution: added compatibility with python 3\n* segtools-aggregation: added compatibility with python 3\n* segtools-feature-distance: added compatibility with python 3\n* segtools-preprocess: added compatibility with python 3\n#### 1.1.14\n* remove ez_setup from installation\n* remove setup information for data files requiring distutils and MANIFEST.in\n#### 1.1.13\n* segtools-feature-distance: fix feature distance only counting last chromosome\n* segtools-overlap: fix type casting bug\n#### 1.1.11\n* segtools-aggregation: fix bug: --mode gene option resulted in \"ufunc 'rint' output (typecode 'd') could not be coerced to provided output parameter (typecode 'l') according to the casting rule ''same_kind''\"\n* segtools-aggregation: fix bug described in the Issue #44: Segtools aggregate in gene mode not necessarily pick the longest transcript. (Mickael Mendez)\n* replaced deprecated rpy2 calls to \"set_writeconsole\"\n* segtools-signal-distribution: Switched to using \"longdouble\" precision, in order to provide more accurate mean and variance estimates. (Max Libbrecht)\n#### 1.1.10\n* add \"narrowPeak\" as synonym format for \"bed\"\n* segtools-overlap: fix bug where totals above 2**31 could not be\n  calculated on 32-bit machine\n* segtools-signal-distribution: fix bug: --indir option resulted in \"can't multiply sequence by non-int of type 'str'\" error\n* segtools-gmtk-parameters: add R transcripts\n* segtools-gmtk-parameters: unescape escaped tracknames from newer versions of Segway\n* segtools-relabel: add color support\n* add segtools.get_r_dirname() function\n* R transcripts: add #!/usr/bin/env Rscript at top\n* R transcripts now get source files using get_r_dirname()\n* move from use of reshape to reshape2\n* signal-distribution now gets a transformation as an option and apply it on data (Habil Zare)\n* A bug in signal-distribution is fixed that resulted in incorrect labeling. (Habil Zare)\n* support for Cairo (http://www.cairographics.org/) has been added for systems with the R Cairo package. Cairo does not require X11. (Jay Hesselberth & Paul Ellenbogen)\n#### 1.1.9\n* segtools-signal-distribution: cleaned up code and arguments to only support\n  accurate computation of statistics (and not histogram approximation)\n* segtools-signal-distribution: rewrote calculation loop to improve speed\n  (now takes ~2hrs for chr1 with 93 tracks)\n* progress bars now include ETA.\n#### 1.1.8\n* segtools-nucleotide-transition: significant (several-hundred-fold) speedup\n* segtools-transition: added R transcript\n* segtools-aggregation: added R transcript\n* segtools-overlap: Fixed bug in argument parsing that caused R\n  plotting to fail\n* docs: Added high-level structured summary of the output of each command\n* requirements: Genomedata package now only required to use \n  segtools-nucleotide-transition and segtools-signal-distribution,\n  not for unrelated commands\n* docs: Unified usage terminology to use \"annotation\" and \"feature\" \n  (instead of \"annotations\" and \"entries\", for example)\n* segtools-*: Added -R option to allow command-line specification of R\n  options to segtools commands that plot using R.\n#### 1.1.7\n* docs: automtically add --help output to every command\n* __init__.py: add gzipped pickles\n* __init__.py: _from_pickle: fix UnpickleError message\n* segtools-overlap: add R transcript\n* segtools-overlap: add --max-contrast option\n* segtools-length-distribution: allows more generic ANNOTATIONS as input\n* segtools-length-distribution: added --no-segments and --no-bases\n  flags to control display on size summary plot\n* segtools-nucleotide-frequency: improved speed by caching whole\n  chromosome sequence\n* segtools-relabel: added command to relabel a segmentation\n* segtools-feature-distance: added histogram visualization output\n* segtools-preprocess: if OUTFILE is specified, the .pkl.gz extension \n  is still added\n* common.R: fix a comment character-related bug\n#### 1.1.6\n* aggregation.R: fixed syntax error that caused segtools-aggregation to fail\n#### 1.1.5\n* common.R: print.image: create the filepath's parent directory, if it\n  doesn't already exist\n* fix bug related to: allow comment character of # in mnemonics files,\n  and automatically add a comment to generated mnemonic files\n* segtools-gmtk-parameters: fix bug related to: doesn't generate\n  hierarchical mnemonics when Segway subseg is used but has\n  cardinality 1\n#### 1.1.4\n(never publicly released)\n* allow comment character of # in mnemonics files, and automatically\n  add a comment to generated mnemonic files\n* segtools-html-report: fix some problem with os.path.samefile()\n  (maybe related to Python 2.7+)\n* segtools-gmtk-parameters: doesn't generate hierarchical mnemonics\n  when Segway subseg is used but has cardinality 1\n* add requirement of numpy>=1.3 (because histogram semantics change in\n  that version)\n#### 1.1.3\n* segtools-signal-distribution: added --order-tracks and --order-labels options\n* install-script: now sets R_HOME enviroment variable which fixes some issues\n* docs: fixed dead mnemonic file reference\n* bugfix: removed 'new' argument to 'histrogram' for compatibility with newer versions of numpy\n* bugfix: segtools-html-report no longer crashes when the mnemonic file is\n    already in the place where it would be copied\n* bugfix: fixed segtools-flatten unpacking error (when --filter option was not specified)\n#### 1.1.2\n* Docs: added workflow flowchart\n* segtools-flatten: added --filter option\n* Bug fix: segtools-flatten now works when some files specify strand\n  information and others don't.\n* Install script: now searches for R a little harder, program versions\n  are printed when found, and more errors are caught.\n* eliminated exclamation marks\n* new autogen stuff from Sphinx to allow man page generation\n#### 1.1.1\n* Plotting: No longer plots to screen. This makes plotting cleaner,\n  less error-prone, but slightly slower.\n* Documentation: Updated to include command syntax\n#### 1.1.0\n* Filled in large holes in documentation\n* Improved robustness of installation script\n* Renamed many of the Segtools commands for simplicity\n* Made BED/GFF files interchangable for most arguments\n* Added ability to pre-process segmentations with segtools-preprocess\n* Made aggregation significance non-default (since it is not yet\nmathematically sound).\n* Cleaned up command-line interfaces\n* Sped up aggregation"
+    }
+  ]
+}

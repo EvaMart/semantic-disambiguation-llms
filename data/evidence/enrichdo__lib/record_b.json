@@ -1,0 +1,187 @@
+{
+  "case_id": "enrichdo__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconductor/enrichdo/lib/1.1.1,bioconductor/enrichdo/lib/1.5.0,bioconda_recipes/bioconductor-enrichdo/lib/1.0.0",
+    "data": {
+      "name": "enrichdo",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.5.0",
+        "1.1.1",
+        "1.0.0"
+      ],
+      "label": [
+        "EnrichDO",
+        "bioconductor-enrichdo"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+        "https://bioconductor.org/packages/EnrichDO"
+      ],
+      "download": [
+        "https://bioarchive.galaxyproject.org/EnrichDO_1.0.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-enrichdo/bioconductor-enrichdo_1.0.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/EnrichDO_1.0.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/EnrichDO/EnrichDO_1.0.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/EnrichDO",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioarchive.galaxyproject.org/EnrichDO_1.0.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-enrichdo/bioconductor-enrichdo_1.0.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/EnrichDO_1.0.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/EnrichDO/EnrichDO_1.0.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "To implement disease ontology (DO) enrichment analysis, this package is designed and presents a double weighted model based on the latest annotations of the human genome with DO terms, by integrating the DO graph topology on a global scale. This package exhibits high accuracy that it can identify more specific DO terms, which alleviates the over enriched problem. The package includes various statistical models and visualization schemes for discovering the associations between genes and diseases from biological big data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "bioconductor-graph >=1.84.0,<1.85.0",
+        "methods",
+        "r-dplyr",
+        "r-stringr",
+        "hash",
+        "r-purrr",
+        "BiocGenerics",
+        "bioconductor-rgraphviz >=2.50.0,<2.51.0",
+        "graph",
+        "S4Vectors",
+        "bioconductor-clusterprofiler >=4.14.0,<4.15.0",
+        "utils",
+        "r-rcolorbrewer",
+        "r-hash",
+        "graphics",
+        "r-magrittr",
+        "bioconductor-biocgenerics >=0.52.0,<0.53.0",
+        "clusterProfiler",
+        "ggplot2",
+        "Rgraphviz",
+        "r-pheatmap",
+        "stats",
+        "tidyr",
+        "r-tidyr",
+        "dplyr",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "pheatmap",
+        "r-readr",
+        "r-base",
+        "magrittr",
+        "purrr",
+        "R (>= 4.0.0)"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-enrichdo/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-enrichdo/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Liang Cheng",
+          "email": "liangcheng@hrbmu.edu.cn",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Haixiu Yang",
+          "email": "yanghaixiu@ems.hrbmu.edu.cn",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Hongyu Fu",
+          "email": "2287531995@qq.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "bioconductor-enrichdo"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:42:48.866198+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[EnrichDO](/packages/EnrichDO/)\n.\n## a Global Weighted Model for Disease Ontology Enrichment Analysis\n**Bioconductor version:**\n3.20\nTo implement disease ontology (DO) enrichment analysis, this package is designed and presents a double weighted model based on the latest annotations of the human genome with DO terms, by integrating the DO graph topology on a global scale. This package exhibits high accuracy that it can identify more specific DO terms, which alleviates the over enriched problem. The package includes various statistical models and visualization schemes for discovering the associations between genes and diseases from biological big data.\n**Author:**\nLiang Cheng [aut], Haixiu Yang [aut], Hongyu Fu [cre]\n**Maintainer:**\nHongyu Fu <2287531995 at qq.com>\n**Citation (from within R, entercitation(\"EnrichDO\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"EnrichDO\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"EnrichDO\")\n### Details\nbiocViews\n[Annotation](../../BiocViews.html#___Annotation)\n,\n[GeneSetEnrichment](../../BiocViews.html#___GeneSetEnrichment)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Visualization](../../BiocViews.html#___Visualization)\nVersion\n1.0.0\nIn Bioconductor since\nBioC 3.20 (R-4.4) (< 6 months)\nLicense\nMIT + file\n[LICENSE](../licenses/EnrichDO/LICENSE)\nDepends\nR (>= 3.5.0)\nImports\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[Rgraphviz](../../bioc/html/Rgraphviz.html)\n,\n[clusterProfiler](../../bioc/html/clusterProfiler.html)\n,\n[hash](http://cran.rstudio.com/web/packages/hash/index.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[graph](../../bioc/html/graph.html)\n,\n[magrittr](http://cran.rstudio.com/web/packages/magrittr/index.html)\n, methods,\n[pheatmap](http://cran.rstudio.com/web/packages/pheatmap/index.html)\n, graphics, utils,\n[purrr](http://cran.rstudio.com/web/packages/purrr/index.html)\n,\n[readr](http://cran.rstudio.com/web/packages/readr/index.html)\n,\n[stringr](http://cran.rstudio.com/web/packages/stringr/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n, grDevices, stats,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/EnrichDO",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:42:51.051707+00:00",
+      "content": "This is the\n**released**\nversion of EnrichDO; for the devel version, see\n[EnrichDO](/packages/devel/bioc/html/EnrichDO.html)\n.\n## a Global Weighted Model for Disease Ontology Enrichment Analysis\n**Bioconductor version:**\nRelease (3.23)\nTo implement disease ontology (DO) enrichment analysis, this package is designed and presents a double weighted model based on the latest annotations of the human genome with DO terms, by integrating the DO graph topology on a global scale. This package exhibits high accuracy that it can identify more specific DO terms, which alleviates the over enriched problem. The package includes various statistical models and visualization schemes for discovering the associations between genes and diseases from biological big data.\n**Author:**\nLiang Cheng [aut], Haixiu Yang [aut], Hongyu Fu [aut, cre]\n**Maintainer:**\nHongyu Fu <2287531995 at qq.com>\n**Citation (from within R, entercitation(\"EnrichDO\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"EnrichDO\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"EnrichDO\")\n### Details\nbiocViews\n[Annotation](../../BiocViews.html#___Annotation)\n,\n[GeneSetEnrichment](../../BiocViews.html#___GeneSetEnrichment)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Visualization](../../BiocViews.html#___Visualization)\nVersion\n1.6.0\nIn Bioconductor since\nBioC 3.20 (R-4.4) (1.5 years)\nLicense\nMIT + file\n[LICENSE](../licenses/EnrichDO/LICENSE)\nDepends\nR (>= 4.0.0)\nImports\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[Rgraphviz](../../bioc/html/Rgraphviz.html)\n,\n[hash](http://cran.rstudio.com/web/packages/hash/index.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[graph](../../bioc/html/graph.html)\n,\n[magrittr](http://cran.rstudio.com/web/packages/magrittr/index.html)\n, methods,\n[pheatmap](http://cran.rstudio.com/web/packages/pheatmap/index.html)\n, graphics, utils,\n[purrr](http://cran.rstudio.com/web/packages/purrr/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n, stats\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/EnrichDO",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-15T00:42:53.519638+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-enrichdo/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:42:54.133490+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nenrichdo\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nenrichdo\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nenrichdo\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nenrichdo\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nenrichdo\n:\n<\ntag\n>\n(see\n[bioconductor-enrichdo/tags](https://quay.io/repository/biocontainers/bioconductor-enrichdo?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-enrichdo/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-enrichdo/README.html)"
+    }
+  ]
+}

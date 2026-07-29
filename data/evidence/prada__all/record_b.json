@@ -1,0 +1,193 @@
+{
+  "case_id": "prada__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/prada/lib/1.50.0,bioconductor/prada/lib/1.67.0,biotools/prada/cmd/1.50.0",
+    "data": {
+      "name": "prada",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.67.0",
+        "1.50.0"
+      ],
+      "label": [
+        "prada"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioconductor.org/packages/release/bioc/html/prada.html",
+        "https://bioconductor.org/packages/prada"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/prada",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tools for analysing and navigating data from high-throughput phenotyping experiments based on cellular assays and fluorescent detection (flow cytometry (FACS), high-content screening microscopy)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "graphics",
+        "RColorBrewer",
+        "grid",
+        "MASS",
+        "Biobase",
+        "grDevices",
+        "R (>= 2.10)",
+        "methods",
+        "stats4",
+        "BiocGenerics",
+        "rrcov",
+        "utils"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "BioConductor"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Experimental measurement",
+            "uri": "http://edamontology.org/data_3108"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Matrix format",
+          "uri": "http://edamontology.org/format_3033",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Score",
+            "uri": "http://edamontology.org/data_1772"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/html/prada.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        },
+        {
+          "name": "LGPL",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Florian Hahne",
+          "email": "florian.hahne@novartis.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Cell biology",
+          "uri": "http://edamontology.org/topic_2229"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Imaging",
+          "uri": "http://edamontology.org/topic_3382"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Electron microscopy",
+          "uri": "http://edamontology.org/topic_0611"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Light microscopy",
+          "uri": "http://edamontology.org/topic_3385"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data visualisation",
+          "uri": "http://edamontology.org/topic_0092"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Image analysis",
+          "uri": "http://edamontology.org/operation_3443"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c79b54d3b8acd1a2f9b394"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/prada.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:36:16.425855+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://bioconductor.org/packages/prada",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:36:18.477059+00:00",
+      "content": "# Removed Packages\nA list of packages removed from Bioconductor along\nwith their last-available landing pages.\n## Packages deprecated in Bioconductor 3.23 (to be removed in 3.24)\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.23\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\n## Packages removed with Bioconductor 3.22 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\nWorkflow Packages:\n## Packages removed with Bioconductor 3.21 release\nSoftware Packages:\nNote:\n[zlibbioc](/packages/3.19/bioc/html/zlibbioc.html)\nis deprecated but will be given an extra 6 months\n(removed in 3.22) to allow multiple dependencies to adapt.\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.20 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.19 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.18 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.17 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.16 release\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.15 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.14 release\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.13 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.12 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.11 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.10 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.9 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.8 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.7 release\nSoftware Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.6 release\nSoftware Packages:\nExperimental Data Packages:\n## Packages removed with Bioconductor 3.5 release\nSoftware Packages:\nExperimental Data Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.4 release\nSoftware Packages:\nExperimental Data Packages:\n## Packages removed with Bioconductor 3.3 release\nNo packages were removed with this release.\n17 packages were marked as deprecated, to be removed in the next release.\n## Packages removed with Bioconductor 3.2 release\nNo packages were removed with this release.\n## Packages removed with Bioconductor 3.1 release\n## Packages removed with Bioconductor 3.0 release\n## Packages removed with Bioconductor 2.14 release\n## Packages removed with Bioconductor 2.13 release\n## Packages removed with Bioconductor 2.12 release\n## Packages removed with Bioconductor 2.11 release\n## Packages removed with Bioconductor 2.10 release\n## Packages removed with Bioconductor 2.9 release\n## Packages removed with Bioconductor 2.8 release\n## Packages removed with Bioconductor 2.7 release\n## Packages removed with Bioconductor 2.6 release\n## Packages removed with Bioconductor 2.5 release\n## Packages removed with Bioconductor 2.4 release\n## Packages removed with Bioconductor 2.3 release\n## Packages removed with Bioconductor 2.2 release\n## Packages removed with Bioconductor 2.1 release\n## Packages removed with Bioconductor 2.0 release\n## Packages removed with Bioconductor 1.9 release\n## Packages removed with Bioconductor 1.8 release\n## Packages removed with Bioconductor 1.7 release"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/prada",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-15T00:36:21.820484+00:00"
+    }
+  ]
+}

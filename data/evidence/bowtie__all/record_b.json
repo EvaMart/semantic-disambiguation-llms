@@ -1,0 +1,312 @@
+{
+  "case_id": "bowtie__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/bowtie_remove_rrna_wrapper/cmd/0.1.1a,toolshed/bowtie_remove_rrna_wrapper/cmd/0.1.1a,galaxy_metadata/bowtie_transcriptomic_wrapper/cmd/2.0,galaxy_metadata/bowtie_transcriptomic_wrapper/cmd/1.4.0,toolshed/bowtie_transcriptomic_wrapper/cmd/2.0,toolshed/bowtie_transcriptomic_wrapper/cmd/1.4.0,bioconda_recipes/bowtie/cmd/1.3.1,github/bowtie/None/v1.3.1",
+    "data": {
+      "name": "bowtie_remove_rrna_wrapper",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "v1.2.0",
+        "v1.2.2_p1",
+        "1.3.1",
+        "v1.2.2-beta",
+        "v1.2.1.1",
+        "v1.3.0",
+        "v1.2.3",
+        "0.1.1a",
+        "1.4.0",
+        "2.0",
+        "v1.3.1",
+        "v1.2.1"
+      ],
+      "label": [
+        "Bowtie Transcriptome Alignment",
+        "Remove rRNA using Bowtie",
+        "bowtie",
+        "map reads on transcriptome using bowtie"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/BenLangmead/bowtie"
+      ],
+      "download": [
+        "https://github.com/BenLangmead/bowtie/archive/v1.3.1.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/BenLangmead/bowtie",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/BenLangmead/bowtie/archive/v1.3.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "github",
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Align to Transcriptome using Bowtie.",
+        "An ultrafast memory-efficient short read aligner."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "python",
+        "zlib",
+        "perl",
+        "tbb"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nBowtie_ is a short read aligner designed to be ultrafast and memory-efficient. It is developed by Ben Langmead and Cole Trapnell. Please cite: Langmead B, Trapnell C, Pop M, Salzberg SL. Ultrafast and memory-efficient alignment of short DNA sequences to the human genome. Genome Biology 10:R25.\n\n.. _Bowtie: http://bowtie-bio.sourceforge.net/index.shtml\n\n------\n\n**Know what you are doing**\n\n.. class:: warningmark\n\nThere is no such thing (yet) as an automated gearshift in short read mapping. It is all like stick-shift driving in San Francisco. In other words = running this tool with default parameters will probably not give you meaningful results. A way to deal with this is to **understand** the parameters by carefully reading the `documentation`__ and experimenting. Fortunately, Galaxy makes experimenting easy.\n\n .. __: http://bowtie-bio.sourceforge.net/index.shtml\n\n------\n\n**Input formats**\n\nBowtie accepts files in Sanger FASTQ format. Use the FASTQ Groomer to prepare your files.\n\n------\n\n**A Note on Built-in Reference Genomes**\n\nThe default variant for all genomes is \"Full\", defined as all primary chromosomes (or scaffolds/contigs) including mitochondrial plus associated unmapped, plasmid, and other segments. When only one version of a genome is available in this tool, it represents the default \"Full\" variant. Some genomes will have more than one variant available. The \"Canonical Male\" or sometimes simply \"Canonical\" variant contains the primary chromosomes for a genome. For example a human \"Canonical\" variant contains chr1-chr22, chrX, chrY, and chrM. The \"Canonical Female\" variant contains the primary chromosomes excluding chrY.\n\n------\n\n**Outputs**\n\nThe output is in SAM format, and has the following columns::\n\n    Column  Description\n  --------  --------------------------------------------------------\n   1 QNAME  Query (pair) NAME\n   2 FLAG   bitwise FLAG\n   3 RNAME  Reference sequence NAME\n   4 POS    1-based leftmost POSition/coordinate of clipped sequence\n   5 MAPQ   MAPping Quality (Phred-scaled)\n   6 CIGAR  extended CIGAR string\n   7 MRNM   Mate Reference sequence NaMe ('=' if same as RNAME)\n   8 MPOS   1-based Mate POSition\n   9 ISIZE  Inferred insert SIZE\n  10 SEQ    query SEQuence on the same strand as the reference\n  11 QUAL   query QUALity (ASCII-33 gives the Phred base quality)\n  12 OPT    variable OPTional fields in the format TAG:VTYPE:VALUE\n\nThe flags are as follows::\n\n    Flag  Description\n  ------  -------------------------------------\n  0x0001  the read is paired in sequencing\n  0x0002  the read is mapped in a proper pair\n  0x0004  the query sequence itself is unmapped\n  0x0008  the mate is unmapped\n  0x0010  strand of the query (1 for reverse)\n  0x0020  strand of the mate\n  0x0040  the read is the first read in a pair\n  0x0080  the read is the second read in a pair\n  0x0100  the alignment is not primary\n\nIt looks like this (scroll sideways to see the entire example)::\n\n  QNAME\tFLAG\tRNAME\tPOS\tMAPQ\tCIAGR\tMRNM\tMPOS\tISIZE\tSEQ\tQUAL\tOPT\n  HWI-EAS91_1_30788AAXX:1:1:1761:343\t4\t*\t0\t0\t*\t*\t0\t0\tAAAAAAANNAAAAAAAAAAAAAAAAAAAAAAAAAAACNNANNGAGTNGNNNNNNNGCTTCCCACAGNNCTGG\thhhhhhh;;hhhhhhhhhhh^hOhhhhghhhfhhhgh;;h;;hhhh;h;;;;;;;hhhhhhghhhh;;Phhh\n  HWI-EAS91_1_30788AAXX:1:1:1578:331\t4\t*\t0\t0\t*\t*\t0\t0\tGTATAGANNAATAAGAAAAAAAAAAATGAAGACTTTCNNANNTCTGNANNNNNNNTCTTTTTTCAGNNGTAG\thhhhhhh;;hhhhhhhhhhhhhhhhhhhhhhhhhhhh;;h;;hhhh;h;;;;;;;hhhhhhhhhhh;;hhVh\n\n-------\n\n**Bowtie settings**\n\nAll of the options have a default value. You can change any of them. Most of the options in Bowtie have been implemented here.\n\n------\n\n**Bowtie parameter list**\n\nThis is an exhaustive list of Bowtie options:\n\nFor indexing (bowtie-build)::\n\n  -a                 No auto behavior. Disable the default behavior where bowtie automatically \n                     selects values for --bmax/--bmaxdivn/--dcv/--packed parameters according \n                     to the memory available. [off]\n  --packed           Packing. Use a packed representation for DNA strings. [auto] \n  --bmax INT         Suffix maximum. The maximum number of suffixes allowed in a block. [auto]\n  --bmaxdivn INT     Suffix maximum fraction. The maximum number of suffixes allowed in a block \n                     expressed as a fraction of the length of the reference. [4]\n  --dcv INT          Difference-cover sample. Use INT as the period for the difference-cover \n                     sample. [1024]\n  --nodc INT         No difference-cover sample. Disable the difference-cover sample. [off]\n  -r                 No reference indexes. Do not build the NAME.3.ebwt and NAME.4.ebwt portions \n                     of the index. Used only for paired-end alignment. [off]\n  -o                 Offrate. How many Burrows-Wheeler rows get marked by the indexer. The \n                     indexer will mark every 2^INT rows. The marked rows correspond to rows on \n                     the genome. [5]\n  -t INT             The ftab lookup table used to calculate an initial Burrows-Wheeler range \n                     with respect to the first INT characters of the query. Ftab size is 4^(INT+1) \n                     bytes. [10]\n  --ntoa             N conversion. Convert Ns to As before building the index. Otherwise, Ns are \n                     simply excluded from the index and Bowtie will not find alignments that \n                     overlap them. [off]\n  --big              Endianness. Endianness to use when serializing integers to the index file. [off]\n  --little           Endianness. [--little]\n  --seed INT         Random seed. Use INT as the seed for the pseudo-random number generator. [off]\n\nFor aligning (bowtie)::\n\n  -s INT             Skip. Do not align the first INT reads or pairs in the input. [off]\n  -u INT             Align limit. Only align the first INT reads/pairs from the input. [no limit]\n  -5 INT             High-quality trim. Trim INT bases from the high-quality (left) end of each \n                     read before alignment. [0]\n  -3 INT             Low-quality trim. Trim INT bases from the low-quality (right) end of each \n                     read before alignment. [0]\n  -n INT             Mismatch seed. Maximum number of mismatches permitted in the seed (defined \n                     with seed length option). Can be 0, 1, 2, or 3. [2]\n  -e INT             Mismatch quality. Maximum permitted total of quality values at mismatched \n                     read positions. Bowtie rounds quality values to the nearest 10 and saturates \n                     at 30. [70]\n  -l INT             Seed length. The number of bases on the high-quality end of the read to \n                     which the -n ceiling applies. Must be at least 5. [28]\n  --nomaqround       Suppress Maq rounding. Values are internally rounded to the nearest 10 and \n                     saturate at 30. This options turns off that rounding. [off] \n  -v INT             Maq- or SOAP-like alignment policy. This option turns off the default \n                     Maq-like alignment policy in favor of a SOAP-like one. End-to-end alignments \n                     with at most INT mismatches. [off]\n  -I INT             Minimum insert. The minimum insert size for valid paired-end alignments. \n                     Does checking on untrimmed reads if -5 or -3 is used. [0]\n  -X INT             Maximum insert. The maximum insert size for valid paired-end alignments. \n                     Does checking on untrimmed reads if -5 or -3 is used. [250]\n  --fr               Mate orientation. The upstream/downstream mate orientations for a valid \n                     paired-end alignment against the forward reference strand. [--fr]\n  --rf               Mate orientation. [off]\n  --ff               Mate orientation. [off]\n  --pairtries INT    Maximum alignment attempts for paired-end data. [100] \n  --nofw             No forward aligning. Choosing this option means that Bowtie will not attempt \n                     to align against the forward reference strand. [off]\n  --norc             No reverse-complement aligning. Setting this will mean that Bowtie will not \n                     attempt to align against the reverse-complement reference strand. [off]\n  --un FILENAME      Write all reads that could not be aligned to file [off]\n  --max FILENAME     Write all reads with a number of valid alignments exceeding the limit\n                     set with the -m option to file [off]\n  --maxbts INT       Maximum backtracks. The maximum number of backtracks permitted when aligning \n                     a read in -n 2 or -n 3 mode. [125 without --best] [800 with --best]\n  -y                 Try hard. Try as hard as possible to find valid alignments when they exist, \n                     including paired-end alignments. [off]\n  --chunkmbs INT     Thread memory. The number of megabytes of memory a given thread is given to \n                     store path descriptors in --best mode. [32]\n  -k INT             Valid alignments. The number of valid alignments per read or pair. [off] \n  -a                 All valid alignments. Choosing this means that all valid alignments per read \n                     or pair will be reported. [off]\n  -m INT             Suppress alignments. Suppress all alignments for a particular read or pair \n                     if more than INT reportable alignments exist for it. [no limit]\n  --best             Best mode. Make Bowtie guarantee that reported singleton alignments are \n                     \"best\" in terms of stratum (the number of mismatches) and quality values at \n                     mismatched position. [off]\n  --strata           Best strata. When running in best mode, report alignments that fall into the \n                     best stratum if there are ones falling into more than one. [off]\n  -o INT             Offrate override. Override the offrate of the index with INT. Some row \n                     markings are discarded when index read into memory. INT must be greater than \n                     the value used to build the index (default: 5). [off]\n  --seed INT         Random seed. Use INT as the seed for the pseudo-random number generator. [off]\n  --snpphred INT     Use INT as the SNP penalty for decoding colorspace alignments. True ratio of \n                     SNPs per base in the subject genome. [see --snpfrac]\n  --snpfrac DEC      Use DEC as the estimated ratio of SNPs per base when decoding colorspace \n                     alignments. [0.001]\n  --col-keepends     Keep the extreme-end nucleotides and qualities when decoding colorspace \n                     alignments. [off]\n\n    "
+        },
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bowtie/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bowtie/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic-2.0-only",
+          "url": null
+        },
+        {
+          "name": "Other",
+          "url": "http://choosealicense.com/licenses/other/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Rone Charles",
+          "email": "rone_charles@fastmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rone",
+          "email": "rcharle2@mercury.home",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Ben Langmead",
+          "email": "langmea@cs.jhu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "bioinformatics",
+          "uri": "https://github.com/topics/bioinformatics"
+        },
+        {
+          "vocabulary": "",
+          "term": "read-aligners",
+          "uri": "https://github.com/topics/read-aligners"
+        },
+        {
+          "vocabulary": "",
+          "term": "genomics",
+          "uri": "https://github.com/topics/genomics"
+        },
+        {
+          "vocabulary": "",
+          "term": "c-plus-plus",
+          "uri": "https://github.com/topics/c-plus-plus"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e2dc01ac7ee6cb5789128c",
+        "67c79da2d3b8acd1a2f9b3ee"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "bowtie_transcriptomic_wrapper",
+        "bowtie"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/BenLangmead/bowtie",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:39:07.793891+00:00",
+      "repo_metadata": {
+        "id": 7263003,
+        "node_id": "MDEwOlJlcG9zaXRvcnk3MjYzMDAz",
+        "name": "bowtie",
+        "full_name": "BenLangmead/bowtie",
+        "private": false,
+        "owner": {
+          "login": "BenLangmead",
+          "id": 3075483,
+          "node_id": "MDQ6VXNlcjMwNzU0ODM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3075483?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/BenLangmead",
+          "html_url": "https://github.com/BenLangmead",
+          "followers_url": "https://api.github.com/users/BenLangmead/followers",
+          "following_url": "https://api.github.com/users/BenLangmead/following{/other_user}",
+          "gists_url": "https://api.github.com/users/BenLangmead/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/BenLangmead/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/BenLangmead/subscriptions",
+          "organizations_url": "https://api.github.com/users/BenLangmead/orgs",
+          "repos_url": "https://api.github.com/users/BenLangmead/repos",
+          "events_url": "https://api.github.com/users/BenLangmead/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/BenLangmead/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/BenLangmead/bowtie",
+        "description": "An ultrafast memory-efficient short read aligner",
+        "fork": false,
+        "url": "https://api.github.com/repos/BenLangmead/bowtie",
+        "forks_url": "https://api.github.com/repos/BenLangmead/bowtie/forks",
+        "keys_url": "https://api.github.com/repos/BenLangmead/bowtie/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/BenLangmead/bowtie/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/BenLangmead/bowtie/teams",
+        "hooks_url": "https://api.github.com/repos/BenLangmead/bowtie/hooks",
+        "issue_events_url": "https://api.github.com/repos/BenLangmead/bowtie/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/BenLangmead/bowtie/events",
+        "assignees_url": "https://api.github.com/repos/BenLangmead/bowtie/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/BenLangmead/bowtie/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/BenLangmead/bowtie/tags",
+        "blobs_url": "https://api.github.com/repos/BenLangmead/bowtie/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/BenLangmead/bowtie/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/BenLangmead/bowtie/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/BenLangmead/bowtie/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/BenLangmead/bowtie/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/BenLangmead/bowtie/languages",
+        "stargazers_url": "https://api.github.com/repos/BenLangmead/bowtie/stargazers",
+        "contributors_url": "https://api.github.com/repos/BenLangmead/bowtie/contributors",
+        "subscribers_url": "https://api.github.com/repos/BenLangmead/bowtie/subscribers",
+        "subscription_url": "https://api.github.com/repos/BenLangmead/bowtie/subscription",
+        "commits_url": "https://api.github.com/repos/BenLangmead/bowtie/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/BenLangmead/bowtie/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/BenLangmead/bowtie/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/BenLangmead/bowtie/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/BenLangmead/bowtie/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/BenLangmead/bowtie/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/BenLangmead/bowtie/merges",
+        "archive_url": "https://api.github.com/repos/BenLangmead/bowtie/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/BenLangmead/bowtie/downloads",
+        "issues_url": "https://api.github.com/repos/BenLangmead/bowtie/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/BenLangmead/bowtie/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/BenLangmead/bowtie/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/BenLangmead/bowtie/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/BenLangmead/bowtie/labels{/name}",
+        "releases_url": "https://api.github.com/repos/BenLangmead/bowtie/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/BenLangmead/bowtie/deployments",
+        "created_at": "2012-12-20T19:24:40Z",
+        "updated_at": "2026-02-27T06:24:54Z",
+        "pushed_at": "2022-05-11T08:14:00Z",
+        "git_url": "git://github.com/BenLangmead/bowtie.git",
+        "ssh_url": "git@github.com:BenLangmead/bowtie.git",
+        "clone_url": "https://github.com/BenLangmead/bowtie.git",
+        "svn_url": "https://github.com/BenLangmead/bowtie",
+        "homepage": null,
+        "size": 24373,
+        "stargazers_count": 267,
+        "watchers_count": 267,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 81,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 39,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "c-plus-plus",
+          "genomics",
+          "read-aligners"
+        ],
+        "visibility": "public",
+        "forks": 81,
+        "open_issues": 39,
+        "watchers": 267,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 81,
+        "subscribers_count": 27
+      },
+      "readme_content": "Bowtie: http://bowtie-bio.sf.net\n\n - See AUTHORS for information about who wrote Bowtie and its various\n   components.\n - See LICENSE for license information.\n - See MANUAL for detailed information on how to use Bowtie.\n - See NEWS for information about changes in this and previous versions\n   of Bowtie.\n - See TUTORIAL for a quick example to get you started with Bowtie.\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bowtie/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:39:09.360641+00:00",
+      "content": "1.3.1-10\n,\n1.3.1-9\n,\n1.3.1-8\n,\n1.3.1-7\n,\n1.3.1-6\n,\n1.3.1-5\n,\n1.3.1-4\n,\n1.3.1-3\n,\n1.3.1-2\n,\n1.3.1-10\n,\n1.3.1-9\n,\n1.3.1-8\n,\n1.3.1-7\n,\n1.3.1-6\n,\n1.3.1-5\n,\n1.3.1-4\n,\n1.3.1-3\n,\n1.3.1-2\n,\n1.3.1-1\n,\n1.3.1-0\n,\n1.3.0-2\n,\n1.3.0-1\n,\n1.3.0-0\n,\n1.2.3-2\n,\n1.2.3-1\n,\n1.2.3-0\n,\n1.2.2-1\n,\n1.2.2-0\n,\n1.2.1.1-0\n,\n1.2.0-0\n,\n1.1.2-2\n,\n1.1.2-1\n,\n1.1.2-0\n,\n1.1.1-0\n,\n1.0.0-1\n,\n1.0.0-0"
+    }
+  ]
+}

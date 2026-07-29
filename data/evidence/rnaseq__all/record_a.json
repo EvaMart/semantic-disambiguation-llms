@@ -1,0 +1,122 @@
+{
+  "case_id": "rnaseq__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/rna-seq/undefined/None",
+    "created_at": "2025-04-02T12:30:51.106246",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:59:55.315172",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/rna-seq/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rna-seq",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RNA-seq"
+      ],
+      "links": [],
+      "webpage": [
+        "http://rna-seq-browser.herokuapp.com/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A transcriptional toolbox for exploring peripheral neuro-immune interactions.\n\nAbstract Correct communication between immune cells and peripheral neurons is crucial for the protection of our bodies. Its breakdown is observed in many common, often painful conditions, including arthritis, neuropathies and inflammatory bowel or bladder disease. Here, we have characterised the immune response in a mouse model of neuropathic pain using flow cytometry and cell-type specific RNA sequencing (RNA-seq). We found few striking sex differences, but a very persistent inflammatory response, with increased numbers of monocytes and macrophages up to 3½ months after the initial injury. This raises the question of whether the commonly used categorisation of pain into “inflammatory” and “neuropathic” is one that is mechanistically appropriate. Finally, we collated our data with other published RNA-seq datasets on neurons, macrophages and Schwann cells in naïve and nerve injury states."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathology",
+          "uri": "http://edamontology.org/topic_0634"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pharmacology",
+          "uri": "http://edamontology.org/topic_0202"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-seq time series data analysis",
+          "uri": "http://edamontology.org/operation_3565"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-seq read count analysis",
+          "uri": "http://edamontology.org/operation_3563"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq quantification",
+          "uri": "http://edamontology.org/operation_3800"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8330b10e2f3aa0b3bb6c3"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/rna-seq/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://rna-seq-browser.herokuapp.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:55:22.489045+00:00",
+      "content": "This webpage brings together cell-type specific RNA-seq data from cell types that are relevant in peripheral \nneuroimmune interactions. We produced and gathered other people's data on peripheral neurons, Schwann cells, \nmacrophages and T cells in naive and nerve injury states.\nThe heatmap above is a summary view across cell types - each square is a biological replicate. Please bear in mind \nthat it will be affected by intra-experimental batch effects. Individual datasets can be viewed in more detail on \nthe next tab. If you use this resource, please cite us, the labs which have produced these data and Biojupies, which \nhas allowed us to easily re-analyse their data."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "case_id": "cscape__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/cscape/cmd/None,biotools/cscape/web/None",
+    "data": {
+      "name": "cscape",
+      "type": [
+        "cmd",
+        "web"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "CScape"
+      ],
+      "links": [],
+      "webpage": [
+        "http://cscape.biocompute.org.uk/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Predicts the oncogenic status (disease-driver or neutral) of somatic point mutations in the coding and non-coding regions of the cancer genome. Enter a mutation or list of mutations (one per line) into the form below using the format chromosome,position,reference,mutant (see Help for more details). Mutations uploaded from a file should use the VCF format with a minimum of five columns (chromosome, position, id, reference, mutant)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://cscape.biocompute.org.uk/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "CC-BY-4.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Mark F. Rogers",
+          "email": null,
+          "maintainer": false,
+          "url": "https://www.nature.com/articles/s41598-017-11746-4/email/correspondent/c1/new",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Polymorphism detection",
+          "uri": "http://edamontology.org/operation_3202"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7abc4d3b8acd1a2f9be95"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://cscape.biocompute.org.uk/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:57:50.831163+00:00",
+      "content": "# Input Format:\nOur software accepts comma-separated mutation data in the following format:\n* Chromosome\n* Position\n* Reference Base\n* Mutant Base\nFor example:\n11,219046,A,C\n11,224139,A,T\n11,375885,G,T\n11,408898,A,T\n11,499190,G,C\n11,551832,C,A\n11,607532,C,T\n11,773638,A,T\n11,800755,C,A\n11,828599,C,G\n11,988551,G,C\n11,1025084,C,G\n11,1027680,C,A\n17,46827903,A,G\n17,79060569,A,G\n18,756761,C,A\n18,3879501,C,A\n19,407408,G,T\n19,407519,G,C\n19,407627,G,A\n19,757693,C,A\n19,757792,G,T\n19,812882,G,T\n2,45966,C,A\n20,9048655,A,G\n20,9923941,A,G\n20,18479366,A,G\n20,53170414,T,C\n3,48265219,A,G\n3,52848428,A,G\n3,66659209,A,G\n3,184195375,A,G\n7,193598,C,T\n9,916799,C,T\n9,3324019,A,T\n9,5050791,G,T\n9,5077554,C,T\n9,6013277,T,A\n9,6550908,C,A\n9,6554763,C,A\n**Note 1: 'Chr' is not required when defining the chromosome above (e.g. Chr1) and all our predictions are derived using the forward strand.**\n**Note 2: All predictions are based on version GRCh37 (ENSEMBL release 87) of the human genome.**\n### VCF files\nThe software also accepts Variant Call Format (VCF) files with up to 100,000 queries.\n                                This is a tab-delimited format that must have, at a minimum, these first five columns:\n* Chromosome\n* Position\n* Identifier\n* Reference Base\n* Mutant Base\nAs an example, try the file:\n[test.vcf](web_examples.vcf)\n[Back to Top ...](#top)\n# Prediction Interpretation:\nPredictions are given as\n_p_\n-values in the range [0, 1]: values above 0.5 are\npredicted to be deleterious, while those below 0.5 are predicted to be neutral or benign.\n_P_\n-values close to the extremes (0 or 1) are the highest-confidence predictions\nthat yield the highest accuracy.\nWe also apply\n_cautious classification_\nthresholds, defined as those thresholds\nthat yield the highest possible accuracy (see our paper for details).\nThese are reported using different thresholds for coding (0.89 or above)\nand noncoding (0.70 or above) SNVs.\nWe use distinct predictors for positions either in coding regions (positions\nwithin coding-sequence exons) and non-coding regions (positions in intergenic\nregions, introns or non-coding genes).\nIn our paper we consider regions of interest in the cancer genome.\nFor coding regions these are listed in the file\n[coding-regions.tab](coding-regions.tab.gz)\nas\nchromosome : start position : end position : probability\nas derived from the KS test.\nA supplementary file\n[coding-regions-annotated.tab](coding-regions-annotated.tab.gz)\nalso gives associated gene names and locus annotations.  The annotated file has the\nfollowing format:\nchromosome : start position : end position : gene name : locus : probability\nFinally, the  number of regions associated with each gene may be found in the file\n[coding-genelist.tab](coding-genelist.tab.gz)\nthat has the following format:\ncount : gene name\nNon-coding regions of interest are provided in the file\n[noncoding-regions.tab](noncoding-regions.tab.gz)\nas\nchromosome : start position : end position : probability\nas derived from the KS test. These regions can also be visualised by loading the\n_CScape_\ntrack for our Genome Tolerance Browser (located at\n[gtb.biocompute.org.uk](http://gtb.biocompute.org.uk)\n)\n# Downloads:\nTo run\n_CScape_\nqueries locally, download the following files\n                                and run the query script as outlined below.  Please note that you must\n                                have\n[tabix](https://sourceforge.net/projects/samtools/files/tabix)\ninstalled\n                                to run the script.\n[Python query script](cscape_query.py)\n(7.5KB)\n[cscape_coding.vcf.gz](cscape_coding.vcf.gz)\n(669MB)\n[cscape_coding.vcf.gz.tbi](cscape_coding.vcf.gz.tbi)\n(664KB)\n[cscape_noncoding.vcf.gz](cscape_noncoding.vcf.gz)\n(48GB)\n[cscape_noncoding.vcf.gz.tbi](cscape_noncoding.vcf.gz.tbi)\n(2.3MB)\nUsage: cscape_query.py query-file [options]\n\nPredict the oncogenic potential of single nucleotide variants (SNVs).  The query\nfile must be a list of queries that use the following format:\n\nchromosome,position,reference,mutant\n\nExample:\n\n1,69094,G,A\n11,168961,T,A\n18,119888,G,A\n\nOptions:\n  -h, --help  show this help message and exit\n  -c CDB      CScape coding database [default: cscape_coding.bed.gz]\n  -n NDB      CScape noncoding database [default: cscape_noncoding.bed.gz]\n  -o OUTPUT   Output file [default: stdout]\n  -v          Verbose mode [default: False]\nTraining and test data used to develop\n_CScape_\nare provided below.\n                                Each file within the .zip archives has five (tab-delimited) columns:\nChromosome\tPosition\tReference\tAllele\tLabel\n[training_data.zip](training_data.zip)\n(820KB)\n[cscape_coding_tests.zip](cscape_coding_tests.zip)\n(840KB)\n[cscape_noncoding_tests.zip](cscape_noncoding_tests.zip)\n(17MB)\n[Back to Top ...](#top)\n### An Investigation of the Frequency Count of Single Point Driver Mutations across Common Solid Tumours\nIn our paper:\n* Madeleine Darbyshire, Zachary du Toit, Mark F. Rogers, Tom R. Gaunt and Colin Campbell. Estimating the Frequency of Single Point Driver Mutations across Common Solid Tumours.\nScientific Reports (2019).\nwe investigate the frequency count of single nucleotide variants driving common solid tumours. We further discuss predicted driver counts stratified by stage of disease and driver counts in non-coding regions of the cancer genome, in addition to driver-genes.\n\nThe following file\n[driver-genes.xlsx](./driver-genes.xlsx)\ngives the full count of single nucleotide variant drivers (SNV-drivers) across 25 different types of cancer, as discussed in this paper."
+    }
+  ]
+}

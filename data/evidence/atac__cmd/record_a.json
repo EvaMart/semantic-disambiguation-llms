@@ -1,0 +1,155 @@
+{
+  "case_id": "atac__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/atac/cmd/2008",
+    "created_at": "2025-04-02T11:44:52.411728",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:44:23.924681",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/atac/cmd/2008",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "atac",
+      "type": "cmd",
+      "version": [
+        "2008"
+      ],
+      "label": [
+        "atac"
+      ],
+      "links": [],
+      "webpage": [
+        "https://sourceforge.net/projects/kmer"
+      ],
+      "download": [
+        "http://sourceforge.net/projects/kmer/files/ATAC-r2008.tar.bz2"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://sourceforge.net/projects/kmer/files/ATAC-r2008.tar.bz2"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "ATAC is a computational process for comparative mapping between two genome assemblies, or between two different genomes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "python"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/atac/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/atac/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0-or-later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/atac/cmd/2008"
+  },
+  "evidence": [
+    {
+      "url": "https://sourceforge.net/projects/kmer",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T19:15:13.483221+00:00",
+      "project_metadata": {
+        "description": "Suite of tools for DNA sequence analysis - searching (EST, mRNA, sequencer reads); aligning (ESTs, mRNA, whole genome); and analysis (repeats, kmers).",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fkmer%2F",
+              "/p/kmer/activity/feed",
+              "/p/kmer/activity/"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 2.0 (GPLv2)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow Informatics Research k-mer Tools\nInformatics Research k-mer Tools Web Site",
+            "hrefs": [
+              "http://kmer.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Ratings\n5.0\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n1\n0\n0\n0\n0\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\ndmb000006\nPosted 2010-07-14\nThe software is great, shame devs aren't more responsive to bug reports.\n\nSome releases including atac would be nice.\nRead more reviews >",
+            "hrefs": [
+              "#",
+              "/projects/kmer/reviews/#reviews"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nOperating Systems\nBSD\n,\nLinux\nIntended Audience\nAdvanced End Users, Science/Research\nUser Interface\nCommand-line\nProgramming Language\nC\n,\nC++\nRelated Categories\nC++ Bio-Informatics Software\n,\nC Bio-Informatics Software\nRegistered\n2006-12-29",
+            "hrefs": [
+              "/directory/linux/",
+              "/directory/bio-informatics/c/",
+              "/directory/bio-informatics/c++/",
+              "/directory/c/",
+              "/directory/c-plus-plus/",
+              "/directory/bsd/"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/atac/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:15:16.993149+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\natac\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\natac\n:\n<\ntag\n>\n(see\n[atac/tags](https://quay.io/repository/biocontainers/atac?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/atac/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/atac/README.html)"
+    }
+  ]
+}

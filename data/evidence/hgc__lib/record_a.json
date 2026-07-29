@@ -1,0 +1,256 @@
+{
+  "case_id": "hgc__lib",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/hgc/lib/None",
+    "created_at": "2025-04-02T12:00:28.996753",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:55:04.991045",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/hgc/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "hgc",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "HGC"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.github.com/XuegongLab/HGC"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast hierarchical clustering for large-scale single-cell data.\n\nThe core function of HGC takes a graph G as the input. Here G is the adjacency matrix of a graph of cells, where the element in G are the weights of edges in the graph, and zero means no link between the corresponding node pairs. G should be a dgCMatrix supported by the R package Matrix."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "zhangxg@tsinghua.edu.cn",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Cell biology",
+          "uri": "http://edamontology.org/topic_2229"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Clustering",
+          "uri": "http://edamontology.org/operation_3432"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Treemap visualisation",
+          "uri": "http://edamontology.org/operation_2942"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Dendrogram visualisation",
+          "uri": "http://edamontology.org/operation_2938"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82eb610e2f3aa0b3ba6f4"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/hgc/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://www.github.com/XuegongLab/HGC",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:20:30.966139+00:00",
+      "repo_metadata": {
+        "id": 316749262,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzMTY3NDkyNjI=",
+        "name": "HGC",
+        "full_name": "XuegongLab/HGC",
+        "private": false,
+        "owner": {
+          "login": "XuegongLab",
+          "id": 26867780,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjI2ODY3Nzgw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/26867780?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/XuegongLab",
+          "html_url": "https://github.com/XuegongLab",
+          "followers_url": "https://api.github.com/users/XuegongLab/followers",
+          "following_url": "https://api.github.com/users/XuegongLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/XuegongLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/XuegongLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/XuegongLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/XuegongLab/orgs",
+          "repos_url": "https://api.github.com/users/XuegongLab/repos",
+          "events_url": "https://api.github.com/users/XuegongLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/XuegongLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/XuegongLab/HGC",
+        "description": "fast hierarchical clustering for large-scale single-cell data",
+        "fork": false,
+        "url": "https://api.github.com/repos/XuegongLab/HGC",
+        "forks_url": "https://api.github.com/repos/XuegongLab/HGC/forks",
+        "keys_url": "https://api.github.com/repos/XuegongLab/HGC/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/XuegongLab/HGC/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/XuegongLab/HGC/teams",
+        "hooks_url": "https://api.github.com/repos/XuegongLab/HGC/hooks",
+        "issue_events_url": "https://api.github.com/repos/XuegongLab/HGC/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/XuegongLab/HGC/events",
+        "assignees_url": "https://api.github.com/repos/XuegongLab/HGC/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/XuegongLab/HGC/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/XuegongLab/HGC/tags",
+        "blobs_url": "https://api.github.com/repos/XuegongLab/HGC/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/XuegongLab/HGC/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/XuegongLab/HGC/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/XuegongLab/HGC/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/XuegongLab/HGC/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/XuegongLab/HGC/languages",
+        "stargazers_url": "https://api.github.com/repos/XuegongLab/HGC/stargazers",
+        "contributors_url": "https://api.github.com/repos/XuegongLab/HGC/contributors",
+        "subscribers_url": "https://api.github.com/repos/XuegongLab/HGC/subscribers",
+        "subscription_url": "https://api.github.com/repos/XuegongLab/HGC/subscription",
+        "commits_url": "https://api.github.com/repos/XuegongLab/HGC/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/XuegongLab/HGC/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/XuegongLab/HGC/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/XuegongLab/HGC/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/XuegongLab/HGC/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/XuegongLab/HGC/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/XuegongLab/HGC/merges",
+        "archive_url": "https://api.github.com/repos/XuegongLab/HGC/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/XuegongLab/HGC/downloads",
+        "issues_url": "https://api.github.com/repos/XuegongLab/HGC/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/XuegongLab/HGC/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/XuegongLab/HGC/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/XuegongLab/HGC/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/XuegongLab/HGC/labels{/name}",
+        "releases_url": "https://api.github.com/repos/XuegongLab/HGC/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/XuegongLab/HGC/deployments",
+        "created_at": "2020-11-28T14:16:50Z",
+        "updated_at": "2026-04-11T15:00:06Z",
+        "pushed_at": "2021-07-11T15:22:55Z",
+        "git_url": "git://github.com/XuegongLab/HGC.git",
+        "ssh_url": "git@github.com:XuegongLab/HGC.git",
+        "clone_url": "https://github.com/XuegongLab/HGC.git",
+        "svn_url": "https://github.com/XuegongLab/HGC",
+        "homepage": null,
+        "size": 42982,
+        "stargazers_count": 11,
+        "watchers_count": 11,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 5,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 5,
+        "open_issues": 1,
+        "watchers": 11,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "XuegongLab",
+          "id": 26867780,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjI2ODY3Nzgw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/26867780?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/XuegongLab",
+          "html_url": "https://github.com/XuegongLab",
+          "followers_url": "https://api.github.com/users/XuegongLab/followers",
+          "following_url": "https://api.github.com/users/XuegongLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/XuegongLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/XuegongLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/XuegongLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/XuegongLab/orgs",
+          "repos_url": "https://api.github.com/users/XuegongLab/repos",
+          "events_url": "https://api.github.com/users/XuegongLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/XuegongLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 5,
+        "subscribers_count": 2
+      },
+      "readme_content": "# HGC: fast hierarchical clustering for large-scale single-cell data\n## Introduction\n\n`HGC` (short for Hierarchical Graph-based Clustering) is an R package for \nconducting hierarchical clustering on large-scale single-cell RNA-seq \n(scRNA-seq) data. The key idea is to construct a dendrogram of cells on \ntheir shared nearest neighbor (SNN) graph. `HGC` provides functions for \nbuilding cell graphs and for conducting hierarchical clustering on the graph. \nExperiments on benchmark datasets showed that `HGC` can reveal the \nhierarchical structure underlying the data, achieve state-of-the-art \nclustering accuracy and has better scalability to large single-cell data. \nFor more information, please refer to the paper on \n[bioinformatics](https://doi.org/10.1093/bioinformatics/btab420) \nor the preprint of `HGC` on \n[bioRxiv](https://doi.org/10.1101/2021.02.07.430106).\n\n## Installation\n\n`HGC` has been published on \n[bioconductor](https://bioconductor.org/packages/HGC/).\n\n```\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\nBiocManager::install(\"HGC\")\n```\n\n`HGC` could also be installed from Github.\n\n```{r Github install, eval = FALSE}\nif(!require(devtools))\n    install.packages(\"devtools\")\ndevtools::install_github(\"XuegongLab/HGC\")\n```\n\nDifferent branches here provide variants of `HGC` for convenience. The\n`HGC` packages from `bioconductor` and Github master branch are built in \nR 4.1. For the users with lower R versions, we suggest to use the `HGC` in \n[HGC4oldRVersion](https://github.com/XuegongLab/HGC/tree/HGC4oldRVersion) \nbranch.\n\n```{r Github install, eval = FALSE}\nif(!require(devtools))\n    install.packages(\"devtools\")\ndevtools::install_github(\"XuegongLab/HGC\", ref = \"HGC4oldRVersion\")\n```\n\nFor the users just interested in the core hierarchical clustering functions, \nthey could reference the \n[HGC_core](https://github.com/XuegongLab/HGC/tree/HGC_core) branch.\n\n```{r Github install, eval = FALSE}\nif(!require(devtools))\n    install.packages(\"devtools\")\ndevtools::install_github(\"XuegongLab/HGC\", ref = \"HGC_core\")\n```\n\n## Quick Start\n\n### Input data\n`HGC` takes a matrix as input where row represents cells and column \nrepresents features. Preprocessing steps like normalization and dimension \nreduction are necessary so that the constructed graph can capture the \nmanifold underlying the single-cell data. We recommend users to follow \nthe standard preprocessing steps in \n[`Seurat`](https://satijalab.org/seurat/articles/get_started.html). \nAs a demo input, we stored the top 25 principal components of the \nPollen dataset ([Pollen et al.](https://www.nature.com/articles/nbt.2967)) \nin `HGC`. The dataset contains 301 cells with two known labels: labels at \nthe tissue level and the cell line level.\n\n```{r, message=FALSE, warning=FALSE}\nlibrary(HGC)\n\ndata(Pollen)\nPollen.PCs <- Pollen[[\"PCs\"]]\nPollen.Label.Tissue <- Pollen[[\"Tissue\"]]\nPollen.Label.CellLine <- Pollen[[\"CellLine\"]]\n\ndim(Pollen.PCs)\ntable(Pollen.Label.Tissue)\ntable(Pollen.Label.CellLine)\n```\n\n### Run HGC\n\nThere are two major steps for conducting the hierarchical clustering \nwith `HGC`: the graph construction step and the dendrogram construction \nstep. `HGC` provides functions for\nbuilding a group of graphs, including the k-nearest neighbor graph (KNN), \nthe shared nearest neighbor graph (SNN), the continuous k-nearest neighbor \ngraph (CKNN), etc. These graphs are saved as `dgCMatrix` supported by \nR package `Matrix`. Then `HGC` can directly build a hierarchical tree \non the graph. A self-built graph or graphs from other pipelines stored \nas `dgCMatrix` are also supported.\n\n```{r}\nPollen.SNN <- SNN.Construction(mat = Pollen.PCs, k = 25, threshold = 0.15)\nPollen.ClusteringTree <- HGC.dendrogram(G = Pollen.SNN)\n```\n\nThe user could also give `HGC.dendrogram` an adjacency matrix directly, please \nreference to check the accepted data structures in the function documentation.  \nFor instance, read a matrix from `igraph` object and use it to run `HGC`.\n\n```{r}\nrequire(igraph)\ng <- sample_gnp(10, 2/10)\nG.ClusteringTree <- HGC.dendrogram(G = g)\n```\n\nThe output of `HGC` is a standard tree following the data structure `hclust()` \nin R package `stats`. The tree can be cut into specific number of clusters \nwith the function `cutree`.  \n\n```{r}\ncluster.k5 <- cutree(Pollen.ClusteringTree, k = 5)\n```\n\n### Visualization\n\nWith various published methods in R, results of `HGC` can be visualized easily. \nHere we use the R package `dendextend` as an example to visualize the results \non the Pollen dataset. The tree has been cut into five clusters. And for a \nbetter visualization, the height of the tree has been log-transformed.\n\n```{r, fig.height = 4.5}\nPollen.ClusteringTree$height = log(Pollen.ClusteringTree$height + 1)\nPollen.ClusteringTree$height = log(Pollen.ClusteringTree$height + 1)\n\nHGC.PlotDendrogram(tree = Pollen.ClusteringTree,\n                    k = 5, plot.label = FALSE)\n```\nWe can also add a colour bar of the known label under the dendrogram as a \ncomparison of the achieved clustering results.\n\n```{r, fig.height = 4.5}\nPollen.labels <- data.frame(Tissue = Pollen.Label.Tissue,\n                            CellLine = Pollen.Label.CellLine)\nHGC.PlotDendrogram(tree = Pollen.ClusteringTree,\n                    k = 5, plot.label = TRUE, \n                    labels = Pollen.labels)\n```\n\n### Evaluation of the clustering results\n\nFor datasets with known labels, the clustering results of `HGC` can be \nevaluated by comparing the consistence between the known labels and the \nachieved clusters. Adjusted Rand Index (ARI) is a wildly used statistics \nfor this purpose. Here we calculate the ARIs of the clustering results at \ndifferent levels of the dendrogram with the two known labels. \n\n```{r}\nARI.mat <- HGC.PlotARIs(tree = Pollen.ClusteringTree,\n                        labels = Pollen.labels)\n```\n\n### Heatmap with the HGC tree\n\nWith the help of `pheatmap` package, we can combine the \n`HGC` clustering tree with the heatmap of gene expression \ndata or low-dimensional data.\n\n```{r}\n# Input the clustering tree to pheatmap function\nrequire(pheatmap)\npheatmap(mat = Pollen.PCs, cluster_rows = Pollen.ClusteringTree, \n        cluster_cols = FALSE, show_rownames = FALSE)\n```\n\n## Time complexity analysis of HGC\n\nOur work shows that the dendrogram construction in `HGC` has a linear time \ncomplexity. For advanced users, `HGC` provides functions to conduct time \ncomplexity analysis on their own data. The construction of the dendrogram \nis a recursive procedure of two steps: 1. find the nearest neighbour pair, \n2. merge the node pair and update the graph. For different data structures of \ngraph, there's a trade-off between the time consumptions of the two steps. \nGenerally speaking, storing more information about the graph makes it faster \nto find the nearest neighbour pair (step 1) but slower to update the graph \n(step 2). We have experimented several datasets and chosen the best data \nstructure for the overall efficiency. \n\nThe key parameters related to the time consumptions of the two steps are the \nlength of the nearest neighbor chains and the number of nodes needed to be \nupdated in each iteration, respectively (for more details, please refer to \nour [preprint](https://doi.org/10.1101/2021.02.07.430106)).`HGC` provides \nfunctions to record and visualize these parameters.\n\n```{r}\nPollen.ParameterRecord <- HGC.parameter(G = Pollen.SNN)\n\nHGC.PlotParameter(Pollen.ParameterRecord, parameter = \"CL\")\nHGC.PlotParameter(Pollen.ParameterRecord, parameter = \"ANN\")\n```\n"
+    }
+  ]
+}

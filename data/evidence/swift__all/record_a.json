@@ -1,0 +1,126 @@
+{
+  "case_id": "swift__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/swift/None/None",
+    "created_at": "2025-04-02T15:44:37.701505",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:39:21.945819",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/swift//",
+        "source_url": "https://sourceforge.net/projects/swift"
+      }
+    ],
+    "data": {
+      "name": "swift",
+      "type": null,
+      "version": [],
+      "label": [
+        "swift"
+      ],
+      "links": [],
+      "webpage": [
+        "http://swift.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/swift"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/swift",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "SWIFT is a program for fast local alignment searching, guaranteeing to find so called epsilon-matches. An epsilon-match is a local alignment over a given length with an error rate of at most epsilon."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/swift/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://swift.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:13:21.458085+00:00",
+      "content": "# About\nSWIFT is an algorithm for fast local alignment searching. Contrary to popular alignment heuristics such as BLAST, SWIFT guarantees that alignments matching its query parameters will be found. More specifically, it is guaranteed to find ε-matches, where an ε-match is a local alignment over a given length, with an error ratio of at most ε.\nThe SWIFT algorithm is based on the use of q-grams and a sliding window to quickly and efficiently identify parallelograms in the implied dynamic programming matrix with which ε-matches may overlap.\n# Downloads\n* [Source code](https://sourceforge.net/project/showfiles.php?group_id=142564)\n* Supplemental information:**Efficient q-Gram Filters for Finding All ε-Matches over a Given Length**K. R. Rasmussen, J. Stoye and E. W. Myers. In_Proc. of the 9th Conf. on Computational Molecular Biology (RECOMB'05)_, pp189-203, Cambridge, MA, 2005.[[PDF](http://dx.doi.org/10.1007/11415770_15)] [[Preprint PDF](http://www.cebitec.uni-bielefeld.de/~kim/qgram.filter.pdf)] [[Presentation Slides](http://www.cebitec.uni-bielefeld.de/~kim/rasmussen-recomb2005-presentation.pdf)]\n# Install\nTo build the SWIFT executable you need to have the following dependencies installed,\n* [CMake](http://www.cmake.org), the cross-platform, open-source make system.\n* [Boost](http://www.boost.org), the free peer-reviewed portable C++ source libraries.\nThen,\n* Unpack the archive,\n* Create and enter a new build directory for the out-of-source build,\n* Setup the build directory,\n* Configure the build,ccmake .Change CMAKE_BUILD_TYPE to 'Release'Enter advanced mode (press 't')Change CMAKE_CXX_FLAGS_RELEASE toPress 'c' to configure and then 'q' to quit.\n* Build the executable,\n* The SWIFT executable now resides in the 'swift' subdirectory. Invoke the 'help' command to get information on usage."
+    },
+    {
+      "url": "https://sourceforge.net/projects/swift",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:13:24.231131+00:00",
+      "project_metadata": {
+        "description": "SWIFT is a program for fast local alignment searching, guaranteeing to find so called epsilon-matches. An epsilon-match is a local alignment over a given length with an error rate of at most epsilon.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/swift/activity/",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fswift%2F",
+              "/p/swift/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow SWIFT\nSWIFT Web Site",
+            "hrefs": [
+              "http://swift.sourceforge.net"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nOperating Systems\nBSD\n,\nLinux\nIntended Audience\nScience/Research\nUser Interface\nCommand-line\nProgramming Language\nC++\nRelated Categories\nC++ Bio-Informatics Software\nRegistered\n2005-06-28",
+            "hrefs": [
+              "/directory/bsd/",
+              "/directory/c-plus-plus/",
+              "/directory/bio-informatics/c++/",
+              "/directory/linux/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "case_id": "iris__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/irissv/cmd/1.0.4+galaxy2,bioconda_recipes/irissv/cmd/1.0.5,toolshed/irissv/cmd/1.0.4+galaxy2,galaxy_metadata/irissv/cmd/1.0.5+galaxy0,github/Iris/None/v1.0.5",
+    "data": {
+      "name": "irissv",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.5",
+        "1.0.4",
+        "v1.0.1",
+        "1.0.3",
+        "1.0.2",
+        "1.0.4+galaxy2",
+        "v1.0",
+        "v1.0.5",
+        "1.0.5+galaxy0"
+      ],
+      "label": [
+        "irissv",
+        "Iris"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/mkirsche/Iris"
+      ],
+      "download": [
+        "https://github.com/mkirsche/Iris/archive/refs/tags/v1.0.5.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/mkirsche/Iris",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/mkirsche/Iris/archive/refs/tags/v1.0.5.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "github",
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A module for improving the insertion sequences of structural variant calls.",
+        "Software for refining insertion sequences in structural variant calls.",
+        "Refine insertion sequences."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "samtools >=1.9.1",
+        "minimap2",
+        "openjdk >=11.0.1",
+        "racon"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/irissv/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/irissv/README.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n.. class:: infomark\n\n**What it does**\n\n*irissv*, or Implement for Refining Insertion Sequences is a tool which corrects the sequences of structural variant calls (currently only insertions). It uses FalconSense to obtain consensus sequences of the reads surrounding each variant and aligns these sequences back to the reference at the insertion site, resulting in an insertion which takes into account the aggregate information of all supporting reads.\n    \n\n\n**Input**\n\n- FASTA file containing the reference genome\n\n- VCF file with variant calls & supporting reads determined by Sniffles\n\n- BAM file containing the reads\n\n**Output**\n\n- VCF file with refined insertion sequences\n\n**References**\n\nMore information is available in the `github <https://github.com/mkirsche/Iris>`_.\n    \n    "
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/mkirsche/Iris/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "MIT License",
+          "url": "http://choosealicense.com/licenses/mit/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Melanie Kirsche",
+          "email": "mjkirsche@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Björn Grüning",
+          "email": "bjoern@gruenings.eu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "mkirsche",
+          "email": "jnredotter@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "Iris"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/mkirsche/Iris",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:05:27.233598+00:00",
+      "repo_metadata": {
+        "id": 199732289,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxOTk3MzIyODk=",
+        "name": "Iris",
+        "full_name": "mkirsche/Iris",
+        "private": false,
+        "owner": {
+          "login": "mkirsche",
+          "id": 9538250,
+          "node_id": "MDQ6VXNlcjk1MzgyNTA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/9538250?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/mkirsche",
+          "html_url": "https://github.com/mkirsche",
+          "followers_url": "https://api.github.com/users/mkirsche/followers",
+          "following_url": "https://api.github.com/users/mkirsche/following{/other_user}",
+          "gists_url": "https://api.github.com/users/mkirsche/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/mkirsche/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/mkirsche/subscriptions",
+          "organizations_url": "https://api.github.com/users/mkirsche/orgs",
+          "repos_url": "https://api.github.com/users/mkirsche/repos",
+          "events_url": "https://api.github.com/users/mkirsche/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/mkirsche/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/mkirsche/Iris",
+        "description": "A module for improving the insertion sequences of structural variant calls",
+        "fork": false,
+        "url": "https://api.github.com/repos/mkirsche/Iris",
+        "forks_url": "https://api.github.com/repos/mkirsche/Iris/forks",
+        "keys_url": "https://api.github.com/repos/mkirsche/Iris/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/mkirsche/Iris/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/mkirsche/Iris/teams",
+        "hooks_url": "https://api.github.com/repos/mkirsche/Iris/hooks",
+        "issue_events_url": "https://api.github.com/repos/mkirsche/Iris/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/mkirsche/Iris/events",
+        "assignees_url": "https://api.github.com/repos/mkirsche/Iris/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/mkirsche/Iris/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/mkirsche/Iris/tags",
+        "blobs_url": "https://api.github.com/repos/mkirsche/Iris/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/mkirsche/Iris/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/mkirsche/Iris/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/mkirsche/Iris/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/mkirsche/Iris/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/mkirsche/Iris/languages",
+        "stargazers_url": "https://api.github.com/repos/mkirsche/Iris/stargazers",
+        "contributors_url": "https://api.github.com/repos/mkirsche/Iris/contributors",
+        "subscribers_url": "https://api.github.com/repos/mkirsche/Iris/subscribers",
+        "subscription_url": "https://api.github.com/repos/mkirsche/Iris/subscription",
+        "commits_url": "https://api.github.com/repos/mkirsche/Iris/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/mkirsche/Iris/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/mkirsche/Iris/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/mkirsche/Iris/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/mkirsche/Iris/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/mkirsche/Iris/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/mkirsche/Iris/merges",
+        "archive_url": "https://api.github.com/repos/mkirsche/Iris/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/mkirsche/Iris/downloads",
+        "issues_url": "https://api.github.com/repos/mkirsche/Iris/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/mkirsche/Iris/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/mkirsche/Iris/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/mkirsche/Iris/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/mkirsche/Iris/labels{/name}",
+        "releases_url": "https://api.github.com/repos/mkirsche/Iris/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/mkirsche/Iris/deployments",
+        "created_at": "2019-07-30T21:48:27Z",
+        "updated_at": "2025-12-14T15:55:49Z",
+        "pushed_at": "2021-07-14T20:33:05Z",
+        "git_url": "git://github.com/mkirsche/Iris.git",
+        "ssh_url": "git@github.com:mkirsche/Iris.git",
+        "clone_url": "https://github.com/mkirsche/Iris.git",
+        "svn_url": "https://github.com/mkirsche/Iris",
+        "homepage": "",
+        "size": 72054,
+        "stargazers_count": 33,
+        "watchers_count": 33,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 6,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 6,
+        "open_issues": 5,
+        "watchers": 33,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 6,
+        "subscribers_count": 1
+      },
+      "readme_content": "[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/irissv/README.html)\n[![European Galaxy server](https://img.shields.io/badge/usegalaxy-.eu-brightgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS40LjAiPgogICA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPgogICAgICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgICAgICAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyI+CiAgICAgICAgIDx0aWZmOlJlc29sdXRpb25Vbml0PjI8L3RpZmY6UmVzb2x1dGlvblVuaXQ+CiAgICAgICAgIDx0aWZmOkNvbXByZXNzaW9uPjE8L3RpZmY6Q29tcHJlc3Npb24+CiAgICAgICAgIDx0aWZmOk9yaWVudGF0aW9uPjE8L3RpZmY6T3JpZW50YXRpb24+CiAgICAgICAgIDx0aWZmOlBob3RvbWV0cmljSW50ZXJwcmV0YXRpb24+MjwvdGlmZjpQaG90b21ldHJpY0ludGVycHJldGF0aW9uPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KD0UqkwAAAn9JREFUOBGlVEuLE0EQruqZiftwDz4QYT1IYM8eFkHFw/4HYX+GB3/B4l/YP+CP8OBNTwpCwFMQXAQPKtnsg5nJZpKdni6/6kzHvAYDFtRUT71f3UwAEbkLch9ogQxcBwRKMfAnM1/CBwgrbxkgPAYqlBOy1jfovlaPsEiWPROZmqmZKKzOYCJb/AbdYLso9/9B6GppBRqCrjSYYaquZq20EUKAzVpjo1FzWRDVrNay6C/HDxT92wXrAVCH3ASqq5VqEtv1WZ13Mdwf8LFyyKECNbgHHAObWhScf4Wnj9CbQpPzWYU3UFoX3qkhlG8AY2BTQt5/EA7qaEPQsgGLWied0A8VKrHAsCC1eJ6EFoUd1v6GoPOaRAtDPViUr/wPzkIFV9AaAZGtYB568VyJfijV+ZBzlVZJ3W7XHB2RESGe4opXIGzRTdjcAupOK09RA6kzr1NTrTj7V1ugM4VgPGWEw+e39CxO6JUw5XhhKihmaDacU2GiR0Ohcc4cZ+Kq3AjlEnEeRSazLs6/9b/kh4eTC+hngE3QQD7Yyclxsrf3cpxsPXn+cFdenF9aqlBXMXaDiEyfyfawBz2RqC/O9WF1ysacOpytlUSoqNrtfbS642+4D4CS9V3xb4u8P/ACI4O810efRu6KsC0QnjHJGaq4IOGUjWTo/YDZDB3xSIxcGyNlWcTucb4T3in/3IaueNrZyX0lGOrWndstOr+w21UlVFokILjJLFhPukbVY8OmwNQ3nZgNJNmKDccusSb4UIe+gtkI+9/bSLJDjqn763f5CQ5TLApmICkqwR0QnUPKZFIUnoozWcQuRbC0Km02knj0tPYx63furGs3x/iPnz83zJDVNtdP3QAAAABJRU5ErkJggg==)](https://usegalaxy.eu/root?tool_id=irissv)\n\n\n# Iris: Implement for Refining Insertion Sequences\n\nVersion 1.0.5\n\nA module which corrects the sequences of structural variant calls (currently only insertions).  It uses FalconSense to obtain consensus sequences of the reads surrounding each variant and aligns these sequences back to the reference at the insertion site, resulting in an insertion which takes into account the aggregate information of all supporting reads.\n\n## Building\n\n```./build.sh```\n\nNote: The external tools samtools, ngmlr, minimap2, racon, and falcon_sense are provided pre-built in the external_scripts folder.  \nHowever, to rebuild them from scratch, fetch and build the included submodules according to their README files by running the script rebuild_default_external.sh (or rebuild_external.sh if using falcon_sense or ngmlr, which are not used by default).  Note: gcc >= 6.4.0 is required to rebuild dependencies in this way.\nNote that either minimap2 (default) or ngmlr will be used, but not both.\nAlso, racon (default) or falcon_sense will be used, but not both, and racon depends on minimap2.\nThere is an option when running IRIS to use custom paths for these programs if you already have them installed, but this is not recommended for falcon_sense \nbecause the developers have significantly changed the interface for running it and it is not possible to run Falconsense in isolation with recent builds of Canu.\n\n## Testing\n\n```./run_premade_sim.sh```\n\nThis runs an example on a simulated dataset with 29 insertions and a number of deletions with no included ground truth.\nThis is primarily used for assessing the speed of different settings and for testing during development,\nbut also works well as a quick test to ensure that your build is working.\n\n```./run_small_sim.sh```\n\nThis runs an example on a simulated dataset with an insertion \n(length 70, sequence (GGGGGGGGCCCCCCCC)x4 + GGGGGG) at position 6930 \nand a deletion (length 70) at position 13790, and outputs the refined variant calls.\nThis test runs the simulation itself in addition to the refinement and is good for ensuring that variant calls are precise and match the desired format.\nNote that this test depends on included binaries for BWA, SURVIVOR, and Sniffles,\nso it may be necessary to update test/smallsimtest/align.sh to point to your own local executables.\n\n```./run_big_sim.sh```\n\nThis creates and refines a simulated dataset with 50 indels of lengths in [50, 200].  It then\nruns IRIS on the variant calls output from Sniffles twice (once with ngmlr as the aligner and once with minimap2).\nIt compares the refined insertion sequences as well as the original calls to the ground truth and outputs some simple accuracy metrics for each.\nAs with run_test, it may be necessary to modify bigsimtest/big_sim.sh to point to your own installations of required software (ngmlr, SURVIVOR, and Sniffles).\n\n## Running \n\n```\njava -cp src Iris [args]\n  Example: java -cp src Iris genome_in=genome.fa vcf_in=sniffles.vcf \n      reads_in=reads.bam vcf_out=refined.vcf\n\nRequired args:\n  genome_in (String) - the FASTA file containing the reference genome\n  vcf_in    (String) - the VCF file with variant calls/supporting reads determined by Sniffles\n  reads_in  (String) - the BAM file containing the reads (must be indexed with samtools)\n  vcf_out   (String) - the name of the refined VCF file to be produced\n\nOptional args:\n  threads          (int) [4]    - the number of threads to use when running Iris\n  padding_before   (int) [1]    - the number of bases to output before the variant in REF/ALT fields\n  padding_after    (int) [0]    - the number of bases to output after the variant in REF/ALT fields\n  samtools_path    (String)     - the path to samtools if not using included binary\n  ngmlr_path       (String)     - the path to ngmlr if using ngmlr and not using included binary\n  minimap_path     (String)     - the path to minimap if using minimap and not using included binary\n  falconsense_path (String)     - the path to falconsense if using falconsense and not using included binary\n  racon_path       (String)     - the path to racon if not using included binary\n  log_out          (String)     - the name of the log file to be produced\n  out_dir          (String)     - the directory where intermediate files go\n  genome_buffer    (int)    [100k] - the genome region on each side of the SV to align assembled reads to\n  min_ins_length   (int)    [30]   - the min length allowed for a refined insertion sequence\n  max_ins_dist     (int)    [100]  - the max distance a refined insertion call can be from its old position\n  max_out_length   (int)    [100k] - the max length of variant which will be output\n  max_len_change   (float)  [0.25] - the max proportion by which a variant's length can change\n  --ngmlr                       - align with ngmlr instead of minimap\n  --falconsense                 - compute consensus with falconsense instead of racon\n  --keep_files                  - don't remove intermediate files - used for debugging\n  --also_deletions              - also try to refine deletion positions/lengths\n  --resume                      - use the results already computed from a previously terminated run\n  --pacbio                      - if using minimap as the aligner, run in pacbio mode\n  --rerunracon                  - if using racon for consensus, run it twice\n  --keep_long_variants          - output original VCF line for very long variants instead of ignoring them\n  ```\n\n## Other Notes\n\n* Very long variants (longer than 100 kbp) will be ignored, resulting in an output file which has fewer entries than the input VCF file.  To prevent this, use the --keep_long_variants flag above.  Since adding the sequences of these variants may cause a very large output file, the original VCF entry will be used, which may be inconsistent with the other output entries if the input did not conform to proper VCF format.\n* The input VCF must include an RNAMES INFO field for each variant which indicates a comma-separated list of reads supporting the presence of the variant.  When calling SVs with Sniffles, this is enabled through the -n parameter, which we recommend setting to -1.\n\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/irissv/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:05:28.636229+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nirissv\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nirissv\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nirissv\n:\n<\ntag\n>\n(see\n[irissv/tags](https://quay.io/repository/biocontainers/irissv?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/irissv/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/irissv/README.html)"
+    },
+    {
+      "url": "https://github.com/mkirsche/Iris/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:05:30.615953+00:00",
+      "repo_metadata": {
+        "id": 199732289,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxOTk3MzIyODk=",
+        "name": "Iris",
+        "full_name": "mkirsche/Iris",
+        "private": false,
+        "owner": {
+          "login": "mkirsche",
+          "id": 9538250,
+          "node_id": "MDQ6VXNlcjk1MzgyNTA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/9538250?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/mkirsche",
+          "html_url": "https://github.com/mkirsche",
+          "followers_url": "https://api.github.com/users/mkirsche/followers",
+          "following_url": "https://api.github.com/users/mkirsche/following{/other_user}",
+          "gists_url": "https://api.github.com/users/mkirsche/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/mkirsche/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/mkirsche/subscriptions",
+          "organizations_url": "https://api.github.com/users/mkirsche/orgs",
+          "repos_url": "https://api.github.com/users/mkirsche/repos",
+          "events_url": "https://api.github.com/users/mkirsche/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/mkirsche/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/mkirsche/Iris",
+        "description": "A module for improving the insertion sequences of structural variant calls",
+        "fork": false,
+        "url": "https://api.github.com/repos/mkirsche/Iris",
+        "forks_url": "https://api.github.com/repos/mkirsche/Iris/forks",
+        "keys_url": "https://api.github.com/repos/mkirsche/Iris/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/mkirsche/Iris/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/mkirsche/Iris/teams",
+        "hooks_url": "https://api.github.com/repos/mkirsche/Iris/hooks",
+        "issue_events_url": "https://api.github.com/repos/mkirsche/Iris/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/mkirsche/Iris/events",
+        "assignees_url": "https://api.github.com/repos/mkirsche/Iris/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/mkirsche/Iris/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/mkirsche/Iris/tags",
+        "blobs_url": "https://api.github.com/repos/mkirsche/Iris/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/mkirsche/Iris/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/mkirsche/Iris/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/mkirsche/Iris/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/mkirsche/Iris/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/mkirsche/Iris/languages",
+        "stargazers_url": "https://api.github.com/repos/mkirsche/Iris/stargazers",
+        "contributors_url": "https://api.github.com/repos/mkirsche/Iris/contributors",
+        "subscribers_url": "https://api.github.com/repos/mkirsche/Iris/subscribers",
+        "subscription_url": "https://api.github.com/repos/mkirsche/Iris/subscription",
+        "commits_url": "https://api.github.com/repos/mkirsche/Iris/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/mkirsche/Iris/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/mkirsche/Iris/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/mkirsche/Iris/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/mkirsche/Iris/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/mkirsche/Iris/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/mkirsche/Iris/merges",
+        "archive_url": "https://api.github.com/repos/mkirsche/Iris/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/mkirsche/Iris/downloads",
+        "issues_url": "https://api.github.com/repos/mkirsche/Iris/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/mkirsche/Iris/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/mkirsche/Iris/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/mkirsche/Iris/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/mkirsche/Iris/labels{/name}",
+        "releases_url": "https://api.github.com/repos/mkirsche/Iris/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/mkirsche/Iris/deployments",
+        "created_at": "2019-07-30T21:48:27Z",
+        "updated_at": "2025-12-14T15:55:49Z",
+        "pushed_at": "2021-07-14T20:33:05Z",
+        "git_url": "git://github.com/mkirsche/Iris.git",
+        "ssh_url": "git@github.com:mkirsche/Iris.git",
+        "clone_url": "https://github.com/mkirsche/Iris.git",
+        "svn_url": "https://github.com/mkirsche/Iris",
+        "homepage": "",
+        "size": 72054,
+        "stargazers_count": 33,
+        "watchers_count": 33,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 6,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 6,
+        "open_issues": 5,
+        "watchers": 33,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 6,
+        "subscribers_count": 1
+      },
+      "readme_content": "[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/irissv/README.html)\n[![European Galaxy server](https://img.shields.io/badge/usegalaxy-.eu-brightgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS40LjAiPgogICA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPgogICAgICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgICAgICAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyI+CiAgICAgICAgIDx0aWZmOlJlc29sdXRpb25Vbml0PjI8L3RpZmY6UmVzb2x1dGlvblVuaXQ+CiAgICAgICAgIDx0aWZmOkNvbXByZXNzaW9uPjE8L3RpZmY6Q29tcHJlc3Npb24+CiAgICAgICAgIDx0aWZmOk9yaWVudGF0aW9uPjE8L3RpZmY6T3JpZW50YXRpb24+CiAgICAgICAgIDx0aWZmOlBob3RvbWV0cmljSW50ZXJwcmV0YXRpb24+MjwvdGlmZjpQaG90b21ldHJpY0ludGVycHJldGF0aW9uPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KD0UqkwAAAn9JREFUOBGlVEuLE0EQruqZiftwDz4QYT1IYM8eFkHFw/4HYX+GB3/B4l/YP+CP8OBNTwpCwFMQXAQPKtnsg5nJZpKdni6/6kzHvAYDFtRUT71f3UwAEbkLch9ogQxcBwRKMfAnM1/CBwgrbxkgPAYqlBOy1jfovlaPsEiWPROZmqmZKKzOYCJb/AbdYLso9/9B6GppBRqCrjSYYaquZq20EUKAzVpjo1FzWRDVrNay6C/HDxT92wXrAVCH3ASqq5VqEtv1WZ13Mdwf8LFyyKECNbgHHAObWhScf4Wnj9CbQpPzWYU3UFoX3qkhlG8AY2BTQt5/EA7qaEPQsgGLWied0A8VKrHAsCC1eJ6EFoUd1v6GoPOaRAtDPViUr/wPzkIFV9AaAZGtYB568VyJfijV+ZBzlVZJ3W7XHB2RESGe4opXIGzRTdjcAupOK09RA6kzr1NTrTj7V1ugM4VgPGWEw+e39CxO6JUw5XhhKihmaDacU2GiR0Ohcc4cZ+Kq3AjlEnEeRSazLs6/9b/kh4eTC+hngE3QQD7Yyclxsrf3cpxsPXn+cFdenF9aqlBXMXaDiEyfyfawBz2RqC/O9WF1ysacOpytlUSoqNrtfbS642+4D4CS9V3xb4u8P/ACI4O810efRu6KsC0QnjHJGaq4IOGUjWTo/YDZDB3xSIxcGyNlWcTucb4T3in/3IaueNrZyX0lGOrWndstOr+w21UlVFokILjJLFhPukbVY8OmwNQ3nZgNJNmKDccusSb4UIe+gtkI+9/bSLJDjqn763f5CQ5TLApmICkqwR0QnUPKZFIUnoozWcQuRbC0Km02knj0tPYx63furGs3x/iPnz83zJDVNtdP3QAAAABJRU5ErkJggg==)](https://usegalaxy.eu/root?tool_id=irissv)\n\n\n# Iris: Implement for Refining Insertion Sequences\n\nVersion 1.0.5\n\nA module which corrects the sequences of structural variant calls (currently only insertions).  It uses FalconSense to obtain consensus sequences of the reads surrounding each variant and aligns these sequences back to the reference at the insertion site, resulting in an insertion which takes into account the aggregate information of all supporting reads.\n\n## Building\n\n```./build.sh```\n\nNote: The external tools samtools, ngmlr, minimap2, racon, and falcon_sense are provided pre-built in the external_scripts folder.  \nHowever, to rebuild them from scratch, fetch and build the included submodules according to their README files by running the script rebuild_default_external.sh (or rebuild_external.sh if using falcon_sense or ngmlr, which are not used by default).  Note: gcc >= 6.4.0 is required to rebuild dependencies in this way.\nNote that either minimap2 (default) or ngmlr will be used, but not both.\nAlso, racon (default) or falcon_sense will be used, but not both, and racon depends on minimap2.\nThere is an option when running IRIS to use custom paths for these programs if you already have them installed, but this is not recommended for falcon_sense \nbecause the developers have significantly changed the interface for running it and it is not possible to run Falconsense in isolation with recent builds of Canu.\n\n## Testing\n\n```./run_premade_sim.sh```\n\nThis runs an example on a simulated dataset with 29 insertions and a number of deletions with no included ground truth.\nThis is primarily used for assessing the speed of different settings and for testing during development,\nbut also works well as a quick test to ensure that your build is working.\n\n```./run_small_sim.sh```\n\nThis runs an example on a simulated dataset with an insertion \n(length 70, sequence (GGGGGGGGCCCCCCCC)x4 + GGGGGG) at position 6930 \nand a deletion (length 70) at position 13790, and outputs the refined variant calls.\nThis test runs the simulation itself in addition to the refinement and is good for ensuring that variant calls are precise and match the desired format.\nNote that this test depends on included binaries for BWA, SURVIVOR, and Sniffles,\nso it may be necessary to update test/smallsimtest/align.sh to point to your own local executables.\n\n```./run_big_sim.sh```\n\nThis creates and refines a simulated dataset with 50 indels of lengths in [50, 200].  It then\nruns IRIS on the variant calls output from Sniffles twice (once with ngmlr as the aligner and once with minimap2).\nIt compares the refined insertion sequences as well as the original calls to the ground truth and outputs some simple accuracy metrics for each.\nAs with run_test, it may be necessary to modify bigsimtest/big_sim.sh to point to your own installations of required software (ngmlr, SURVIVOR, and Sniffles).\n\n## Running \n\n```\njava -cp src Iris [args]\n  Example: java -cp src Iris genome_in=genome.fa vcf_in=sniffles.vcf \n      reads_in=reads.bam vcf_out=refined.vcf\n\nRequired args:\n  genome_in (String) - the FASTA file containing the reference genome\n  vcf_in    (String) - the VCF file with variant calls/supporting reads determined by Sniffles\n  reads_in  (String) - the BAM file containing the reads (must be indexed with samtools)\n  vcf_out   (String) - the name of the refined VCF file to be produced\n\nOptional args:\n  threads          (int) [4]    - the number of threads to use when running Iris\n  padding_before   (int) [1]    - the number of bases to output before the variant in REF/ALT fields\n  padding_after    (int) [0]    - the number of bases to output after the variant in REF/ALT fields\n  samtools_path    (String)     - the path to samtools if not using included binary\n  ngmlr_path       (String)     - the path to ngmlr if using ngmlr and not using included binary\n  minimap_path     (String)     - the path to minimap if using minimap and not using included binary\n  falconsense_path (String)     - the path to falconsense if using falconsense and not using included binary\n  racon_path       (String)     - the path to racon if not using included binary\n  log_out          (String)     - the name of the log file to be produced\n  out_dir          (String)     - the directory where intermediate files go\n  genome_buffer    (int)    [100k] - the genome region on each side of the SV to align assembled reads to\n  min_ins_length   (int)    [30]   - the min length allowed for a refined insertion sequence\n  max_ins_dist     (int)    [100]  - the max distance a refined insertion call can be from its old position\n  max_out_length   (int)    [100k] - the max length of variant which will be output\n  max_len_change   (float)  [0.25] - the max proportion by which a variant's length can change\n  --ngmlr                       - align with ngmlr instead of minimap\n  --falconsense                 - compute consensus with falconsense instead of racon\n  --keep_files                  - don't remove intermediate files - used for debugging\n  --also_deletions              - also try to refine deletion positions/lengths\n  --resume                      - use the results already computed from a previously terminated run\n  --pacbio                      - if using minimap as the aligner, run in pacbio mode\n  --rerunracon                  - if using racon for consensus, run it twice\n  --keep_long_variants          - output original VCF line for very long variants instead of ignoring them\n  ```\n\n## Other Notes\n\n* Very long variants (longer than 100 kbp) will be ignored, resulting in an output file which has fewer entries than the input VCF file.  To prevent this, use the --keep_long_variants flag above.  Since adding the sequences of these variants may cause a very large output file, the original VCF entry will be used, which may be inconsistent with the other output entries if the input did not conform to proper VCF format.\n* The input VCF must include an RNAMES INFO field for each variant which indicates a comma-separated list of reads supporting the presence of the variant.  When calling SVs with Sniffles, this is enabled through the -n parameter, which we recommend setting to -1.\n\n"
+    }
+  ]
+}

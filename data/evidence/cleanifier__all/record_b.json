@@ -1,0 +1,208 @@
+{
+  "case_id": "cleanifier__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/cleanifier/undefined/None",
+    "created_at": "2026-02-23T16:07:46.662724",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:18:12.033539",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/cleanifier/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "cleanifier",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Cleanifier"
+      ],
+      "links": [],
+      "webpage": [
+        "https://anaconda.org/bioconda/cleanifier"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://pypi.org/project/cleanifier/",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Cleanifier is a fast, lightweight tool for removing human contamination from microbial sequences using spaced seeds of a human pangenome index. It is available via Anaconda, PyPi, and Bioconda, offering both exact and probabilistic k-mer indexing options."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Sven Rahmann",
+          "email": "rahmann@cs.uni-saarland.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbial ecology",
+          "uri": "http://edamontology.org/topic_3697"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Human biology",
+          "uri": "http://edamontology.org/topic_2815"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Query and retrieval",
+          "uri": "http://edamontology.org/operation_0224"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "k-mer counting",
+          "uri": "http://edamontology.org/operation_3472"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d424393fdfaf890bc26"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/cleanifier/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://anaconda.org/bioconda/cleanifier",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:50:45.547078+00:00",
+      "content": "To install this package, run one of the following:\n$\nconda install bioconda::cleanifier"
+    },
+    {
+      "url": "https://pypi.org/project/cleanifier/",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-15T00:50:49.202980+00:00",
+      "project_metadata": {
+        "author_email": "Jens Zentgraf <zentgraf@cs.uni-saarland.de>, Johanna Elena Schmitz <jschmitz@cs.uni-saarland.de>, Sven Rahmann <rahmann@cs.uni-saarland.de>",
+        "classifiers": [
+          "Development Status :: 5 - Production/Stable",
+          "Environment :: Console",
+          "Intended Audience :: Science/Research",
+          "License :: OSI Approved :: MIT License",
+          "Natural Language :: English",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3",
+          "Topic :: Scientific/Engineering :: Bio-Informatics"
+        ],
+        "description": "![](cleanifier_overview.png)\n\n\n# Cleanifier: Fast lightweight accurate contamination removal\n\nThis tool, Cleanifier, uses a probabilistic Cuckoo filter or Cuckoo hash table to efficiently remove contamination of a species from samples.\n\n\nIn case of problems file an issue in the issue tracker.\n\nSee CHANGELOG.md for recent changes.\nThank you!\n\n----\n\n\n# Usage Guide\n\nCleanifier is a multi-command tool with several subcommands (like git), in particular\n- `cleanifier index` builds an index (a bucketed 3-way Cuckoo hash table or Cuckoo filter)\n- `cleanifier download` downloads the pre-built human index from Zenodo\n- `cleanifier filter` cleans a sample (FASTQ files) using an existing index\n\nIt is a good idea to run `cleanifier filter --help` to see all available options.\\\nUsing `--help` works on any subcommand.\n\n### Installation guide\n\n`cleanifier` is available via bioconda. If you have `conda` already installed, you can create a new environment including `cleanifier` by running\n```\nconda create --name cleanifier -c conda-forge -c bioconda cleanifier\n```\n\nOur software can also be obtained by cloning this public git repository:\n```\nhttps://gitlab.com/rahmannlab/cleanifier\n```\nTo run our software, a [conda](https://docs.conda.io/en/latest/) environment with the required libraries needs to be created.\\\nA list of needed libraries is provided in the ``environment.yml`` file in the cloned repository;\\\nit can be used to create a new environment:\n\n```\ncd cleanifier  # the directory of the cloned repository\nconda env create\n```\nwhich will create an environment named ``cleanifier`` with the required dependencies,\nusing the provided ``environment.yml`` file in the same directory.\n\nAfter all dependencies are downloaded, you activate the environment and install the package from the repository into this environment.\\\nMake sure that you are in the root directory of the cloned repository (where this `README.md` file or the `CHANGELOG.md` file is) and run\n```\nconda activate cleanifier  # activate environment\npip install -e .  # install cleanifier package using pip\n```\n\n### Prebuild index\nWe provide an index to filter human data.\nThe index contains all gapped $k$-mers ($k=29,w=33$) of the t2t-reference genome, and in addition, all variants, reported by the 1000 Genome Project, that have an allele frequency of at least `0.01`, all HLA variants from the IPD-IMGT/HLA database and all 47 assemblies from the Human Pangenome consortium.\nThe index can be downloaded [here](https://doi.org/10.5281/zenodo.15639519).\n\nAlternatively, the index may also be downloaded using the `cleanifier download` command.\nTo download the index using a probabilistic Cuckoo filter (< 7 GB), run\n```\ncleanifier download --checksum --dir index_dir\n```\nwhich stores the index in the `index_dir` folder (the folder must already exists) and compares the checksum after the download. If you want to store the index in the current directory, don´t provide the `--dir` argument.\n\nTo download the exact hash table (13GB), run\n```\ncleanifier download --version exact --checksum --dir index_dir\n```\n\nAn index to remove ribosomal RNA from metatranscriptomics data can be downloaded via the command\n```\ncleanifier download --version ribosomal --checksum --dir index_dir\n```\n\n### How to classify\n\nTo clean a FASTQ sample (single-end or paired-end files), make sure you are in an environment where Cleanifier and its dependencies are installed (see **Installation guide**).\\\nIn addition, the index must either be downloaded (here `myindex.filter` and `myindex.info`) or an own custom index was created (see **How to build a custom index**).\\\nThen run the `cleanifier filter` command with a previously built index, such as\n```\ncleanifier filter --index myindex --fastq single.fq.gz --prefix myresults\n```\nfor single-end reads, or\n```\ncleanifier filter --index myindex --fastq paired.1.fq.gz --pairs paired.2.fq.gz --prefix myresults\n```\nfor paired-end reads.\n\nThe most important parameter is `--threshold` which defines at which point a read should be filtered out (default `0.5`).\\\nThe filtering depends on the number of bases that are covered by a $k$-mer that is contained in the original set.\\\nThis means, that given a read length of 100 and a $k$-mer size of $k=25$ we should at least pick a threshold of `0.25`. This sorts out a read that already contains a single 25-mer. This also applies to a threshold `<0.25` as 25 bases are always covered by a 25-mer.\nFor a strict filtering, this can work, but there is a probability that sequencing errors change a $k$-mer in the read to a $k$-mer in the set. If we pick a threshold slightly bigger than the minimum (`0.25`), we need at least 2 or more $k$-mers to be included in the index.\\\nThe default threshold is `0.5`, which performs well on short and long reads.\n\nThe parameter `--prefix` or equivalently `--out` is required and defines the prefix for all output files; this can be a combination of path and file prefix, such as `/path/to/sorted/samplename`.\n\nThe compression type can be specified using the `--compression` parameter, otherwise it is automatically deduced from the input files.\\\nCurrently we support `gz` (default), `bzip`, `zst`, `xz` and `none` (uncompressed).\\\nTo write compressed output, the wall time decreases if you increase the compression threads (parameter `--compression-threads`, default 1).\n\n\nBy default, we sample the $k$-mers of a read that overlap the previous one by $k/2$.\nIn addition we provide a sensitive mode (using the parameter `--sensitive`) which checks all $k$-mers in the read.\n\nUse\n```\ncleanifier filter --help\n```\nto get a full list of optional parameters.\n\n\n### How to build a custom index\n\nTo build an index for Cleanifier, several parameters must be provided, which are described in the following.\n\nFirst, a file name and a path for the index must be chosen.\nThe index is stored in two files. We will use `myindex` to store the index in the current folder.\n\nSecond, all reference genomes that should be removed must be provided (in FASTA files).\nThese files can be provided as an uncompressed file or compressed using `gzip`, `bzip2`, `zst` or `xz`.\nThe corresponding option is `--files`.\nEach option can take several arguments as files. \n```\ncleanifier index --index myindex --files ref1.fa.gz [ref2.fa.gz ...]\n```\n\nWe must specify the size of the hash table:\n\n- `-n` or  `--nobjects`: number of k-mers that will be stored in the hash table. This depends on the used reference genomes and must be estimated beforehand! As a precise estimate of the number of different k-mers can be difficult, you can err on the safe side and provide a generously large estimate, examine the final (low) load factor and then rebuild the index with a smaller `-n` parameter to achieve the desired load. There are also some tools that quickly estimate the number of distinct k-mers in large files, such as [ntCard](https://github.com/bcgsc/ntCard) or [KmerEstimate](https://github.com/srbehera11/KmerEstimate). As a guide: The Human genome consists of roughly 2.5 billion 25-mers.\n**This option must be specified; there is no default!**\n\n\nWe may further specify additional properties of the hash table:\n\n- `-b` or `--bucketsize` indicates how many elements can be stored in one bucket (or page). This is 4 by default.\n\n- `--fill` between 0.0 and 1.0 describes the desired fill rate or load factor of the hash table.\nTogether with `-n`, the number of slots in the table is calculated as `ceil(n/fill)`. In our experiments we used 0.88. (The number of buckets is then the smallest odd integer that is at least `ceil(ceil(n/fill)/p)`.)\n\n- `--aligned` or `--unaligned`: indicates whether each bucket should consume a number of bits that is a power of 2. Using `--aligned` ensures that each bucket stays within the same cache line, but may waste space (padding bits), yielding faster speed but possibly (much!) larger space requirements. With `--unaligned`, no bits are used for padding and buckets may cross cache line boundaries. This is slightly slower, but may save a little or a lot of space (depending on the bucket size in bits). The default is `--unaligned`, because the speed decrease is small and the memory savings can be significant.\n\n- `--hashfunctions` defines the parameters for the hash functions used to store the key-value pairs. If the parameter is unspecified, different random functions are chosen each time. The hash functions can be specified using a colon separated list: `--hashfunctions linear945:linear9123641:linear349341847`. It is recommended to have them chosen randomly unless you need strictly reproducible behavior, in which case the example given here is recommended.\n\nThe final important parameter is about parallelization:\n\nMost of the parameters can also be provided in a config file (`.yaml`):\n- `--cfg` or `--config` defines the path the the config file.\n\n\n### Iterative gapped k-mer computation\n\nFrom version 1.2.0 onward, we compute the gapped k-mers iteratively, using the algorithm introduced in\n\n> Petrucci, E. and Noé, L. and Pizzi, C. and Comin, M.: Iterative Spaced Seed Hashing: Closing the Gap Between Spaced Seed Hashing and k-mer Hashing. Bioinformatics Research and Applications (2019). <https://doi.org/10.1007/978-3-030-20242-2_18>\n\n\n### Reproduce results from the paper\n\nTo reproduce all results, check the `workflows` folder for more information.\n\n### Please cite\n\n> Zentgraf, J., Schmitz, J.E., Rahmann, S.: Cleanifier: Contamination removal from microbial sequences using spaced seeds of a human pangenome index. Bioinformatics (2025). <https://doi.org/10.1093/bioinformatics/btaf632>\n\nIf you use our pre-built index, please cite\n\n> Schmitz, J. E., Zentgraf, J., & Rahmann, S. (2025). Human index for Cleanifier (0.1.0). Zenodo. <https://doi.org/10.5281/zenodo.15639519>\n",
+        "description_content_type": "text/markdown",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "dynamic": [
+          "License-File"
+        ],
+        "license": "MIT License\n        \n        Copyright (c) 2019-2025 Jens Zentgraf & Johanna Elena Schmitz & Sven Rahmann\n        \n        Permission is hereby granted, free of charge, to any person obtaining a copy\n        of this software and associated documentation files (the \"Software\"), to deal\n        in the Software without restriction, including without limitation the rights\n        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n        copies of the Software, and to permit persons to whom the Software is\n        furnished to do so, subject to the following conditions:\n        \n        The above copyright notice and this permission notice shall be included in all\n        copies or substantial portions of the Software.\n        \n        THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n        SOFTWARE.\n        ",
+        "license_files": [
+          "LICENSE"
+        ],
+        "name": "cleanifier",
+        "package_url": "https://pypi.org/project/cleanifier/",
+        "project_url": "https://pypi.org/project/cleanifier/",
+        "project_urls": {
+          "Bug Tracker": "https://gitlab.com/rahmannlab/cleanifier/issues",
+          "Homepage": "https://gitlab.com/rahmannlab/cleanifier"
+        },
+        "release_url": "https://pypi.org/project/cleanifier/1.3.2/",
+        "requires_dist": [
+          "numpy",
+          "numba",
+          "pytest",
+          "jsonargparse>=4.29.0",
+          "pip"
+        ],
+        "requires_python": ">=3.12",
+        "summary": "fast lightweight tool to remove all reads of a species",
+        "version": "1.3.2",
+        "yanked": false,
+        "releases": [
+          "0.1.1",
+          "0.1.2",
+          "0.1.3",
+          "0.2.0",
+          "0.2.1",
+          "1.0.0",
+          "1.0.1",
+          "1.1.0",
+          "1.1.2",
+          "1.1.3",
+          "1.1.4",
+          "1.2.0",
+          "1.3.0",
+          "1.3.1",
+          "1.3.2"
+        ]
+      }
+    }
+  ]
+}

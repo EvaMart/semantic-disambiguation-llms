@@ -1,0 +1,113 @@
+{
+  "case_id": "escher__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/escher/lib/1.7.3",
+    "created_at": "2025-04-02T11:53:10.192224",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:54:11.886643",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/escher/lib/1.7.3",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "escher",
+      "type": "lib",
+      "version": [
+        "1.7.3"
+      ],
+      "label": [
+        "escher"
+      ],
+      "links": [],
+      "webpage": [
+        "https://escher.github.io/"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/e/escher/Escher-1.7.3.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/e/escher/Escher-1.7.3.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Escher: A Web Application for Building, Sharing, and Embedding Data-Rich Visualizations of Metabolic Pathways."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "cobra >=0.5.0",
+        "ipywidgets >=7.4.0,<8",
+        "jinja2 >=2.7.3,<3",
+        "jsonschema >=3.0.1,<4",
+        "pandas >=0.18",
+        "python >=3.6"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/escher/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/escher/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/escher/lib/1.7.3"
+  },
+  "evidence": [
+    {
+      "url": "https://escher.github.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:37:51.547380+00:00",
+      "content": "ESCHER\nBuild, share, and embed visualizations of metabolic pathways\n### Filter by organism\nAll\nEscherichia coli\nHomo sapiens\nSaccharomyces cerevisiae\n### Map\nNone\nCore metabolism (e_coli_core)\nCentral metabolism (iJO1366)\nFatty acid beta-oxidation (iJO1366)\nFatty acid biosynthesis (saturated) (iJO1366)\nNucleotide and histidine biosynthesis (iJO1366)\nNucleotide metabolism (iJO1366)\nAmino acid metabolism (partial) (RECON1)\nCarbohydrate metabolism (RECON1)\nGlycolysis TCA PPP (RECON1)\nInositol retinol metabolism (RECON1)\nTryptophan metabolism (RECON1)\nCentral carbon metabolism (iMM904)\n### Model (Optional)\nNone\ne_coli_core\niJO1366\nRECON1\niMM904\n### Tool\nBuilder\nViewer\n## Escher for Python\nUse Escher in Python and Jupyter\nimport escher\nescher.Builder(reaction_data=fluxes)\n[Learn more and install](https://escher.readthedocs.io/en/latest/escher-python.html)\n## EscherConverter\nEscherConverter is a standalone program that reads files created with Escher and converts them to files in community standard formats.\n[Learn more and download](https://escher.readthedocs.org/en/stable/escherconverter.html)\n## FAQ\n* #### What is Escher?Escher is a web-based tool for building, viewing, and sharing visualizations of biological pathways. These pathway maps are a great way to contextualize data about metabolism. To get started, load a map by clicking the**Load Map**button above, or visit the[documentation](https://escher.readthedocs.io)to learn more.\n* #### How do I cite Escher?You can help support Escher by citing our publication when you use Escher or EscherConverter:Zachary A. King, Andreas Dräger, Ali Ebrahim, Nikolaus Sonnenschein, Nathan E. Lewis, and Bernhard O. Palsson (2015)_Escher: A web application for building, sharing, and embedding data-rich visualizations of biological pathways_, PLOS Computational Biology 11(8): e1004321. doi:[10.1371/journal.pcbi.1004321](http://dx.doi.org/10.1371/journal.pcbi.1004321)\n* #### How is Escher licensed?Escher and EscherConverter are distributed under the[MIT license](https://github.com/opencobra/escher/blob/master/LICENSE).\n* #### What browsers can I use?We recommend using Google Chrome for optimal performance, but Escher will also run in the latest versions of Firefox, MS Edge, and Safari (including mobile Chrome & Safari).\n* #### I have more questions. Who do I ask?Visit the[documentation](https://escher.readthedocs.io)to get started with Escher and explore the API, or ask questions in the[Gitter chat room](https://gitter.im/zakandrewking/escher). If you find bugs or would like to contribute to the project, feel free to submit an issue and or a pull request on[Github](https://github.com/opencobra/escher).\nFunding provided by the Novo Nordisk Foundation through the Center for Biosustainability at the Technical University of Denmark (NNF10CC1016517)."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/escher/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:38:09.025764+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nescher\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nescher\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nescher\n:\n<\ntag\n>\n(see\n[escher/tags](https://quay.io/repository/biocontainers/escher?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/escher/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/escher/README.html)"
+    }
+  ]
+}

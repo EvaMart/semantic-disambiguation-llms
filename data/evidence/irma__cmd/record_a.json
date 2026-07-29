@@ -1,0 +1,117 @@
+{
+  "case_id": "irma__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/irma/cmd/1.0.3",
+    "created_at": "2025-04-02T11:33:59.767345",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:37:30.290503",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/irma/cmd/1.0.3",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "irma",
+      "type": "cmd",
+      "version": [
+        "1.0.3"
+      ],
+      "label": [
+        "irma"
+      ],
+      "links": [],
+      "webpage": [
+        "https://wonder.cdc.gov/amd/flu/irma/"
+      ],
+      "download": [
+        "https://wonder.cdc.gov/amd/flu/irma/flu-amd-202209.zip"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://wonder.cdc.gov/amd/flu/irma/flu-amd-202209.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "IRMA: Iterative Refinement Meta-Assembler for the robust assembly, variant calling, and phasing of highly variable RNA viruses."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "r-base >=3.5.1",
+        "parallel >=20181022",
+        "pigz >=2.3.4",
+        "blat >=35",
+        "samtools >=1.2",
+        "fasttree >=2.1.3",
+        "muscle >=3.8.1551",
+        "minimap2 >=2.17",
+        "zip >=3.0"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/irma/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/irma/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU General Public License v3 or later (GPLv3)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/irma/cmd/1.0.3"
+  },
+  "evidence": [
+    {
+      "url": "https://wonder.cdc.gov/amd/flu/irma/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:28.426048+00:00",
+      "content": "IRMA\nwas designed for the robust assembly, variant calling, and phasing of highly variable RNA viruses.\n\t\t\t\tCurrently IRMA is deployed with modules for\n_influenza_\n,\n_ebolavirus_\nand\n_coronavirus_\n.\n\t\t\t\tIRMA is free to use and parallelizes computations for both cluster computing and single computer\n\t\t\t\tmulti-core setups.\nPlease refer to our FAQ below, raise an\n[issue](https://github.com/CDCgov/irma/issues)\non\n\t\t\t\tGithub, or\n[contact\n\t\t\t\t\tus](mailto:vfn4@cdc.gov?subject=IRMA&cc=xpk6@cdc.gov;qgx6@cdc.gov)\nfor further questions (\n_do not contact CDC WONDER_\n). The\n[IRMA\n\t\t\t\t\tmanuscript](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-016-3030-6)\nprovides more background on the methodology.\nPlease\n\t\t\t\t\tread IRMA's\n[full license and disclaimer](disclaimer.html)\n.\nNOTE: the\n[SAM](http://www.ncbi.nlm.nih.gov/pubmed/9927713)\nbinaries\n\t\t\t\tpackaged within\n[LABEL](../label)\nand the\n[BLAT](http://www.kentinformatics.com/products.html)\nbinaries packaged within IRMA\n\t\t\t\tmay be used for government and/or academic use only. Commercial use and redistribution of\nSAM\nor\nBLAT\nis excluded without permission from their authors.\n\t\t\t\tPlease read the\n[SAM license](SAM_COPYRIGHT.html)\nand\n[BLAT license](blat-license-noncommercial.html)\n.\nDistributions\n(\n[see release\n\t\t\t\t\t\tnotes](https://github.com/CDCgov/irma/blob/master/CHANGELOG.md)\n)\n:\nIRMA module info\nModule\nTarget Organisms & Types\nNotes\nFLU\nFLU A & B\nCoV\nMERS-CoV &\nSARS-CoV-2\nRSV\nRSV_BD, RSV_AD, RSV_B, & RSV_A\n_Available since v1.2.0;[Acknowledgements](rsv_acknowledgements.html)_\nEBOLA\nEBOV_BDBV, CIEBOV, MARV, REBOV, SEBOV, ZEBOV, & LLOV\nFLU_AD\nFLU A, B, C, & D\nFrequently asked questions\nUsed by IRMA\n* [BLAT](http://www.kentinformatics.com/products.html)for the match step\n* [LABEL](../label), which also packages certain resources used by IRMA:\n* [SSW](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082138)for\n\t\t\t\t\t\tthe final assembly step, view our[minor\n\t\t\t\t\t\t\tmodifications](https://github.com/sammysheep/Complete-Striped-Smith-Waterman-Library/releases/tag/v1.2.5M)to\n\t\t\t\t\t\tSSW\n* [MINIMAP2](https://academic.oup.com/bioinformatics/article/34/18/3094/4994778)for\n\t\t\t\t\t\tthe final assembly step (alternate option that may be useful for long read assemblies).\n* [samtools](http://samtools.sourceforge.net)for BAM-SAM conversion as well as BAM\n\t\t\t\t\t\tsorting and indexing\n* [GNU Parallel](http://www.gnu.org/software/parallel/)for single node parallelization\n* [PIGZ](http://zlib.net/pigz/)is used to accelerate compression of certain artifacts.\n[Return to the Influenza Division Bioinformatics Team homepage](../index.html)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/irma/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:32.971916+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nirma\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nirma\n:\n<\ntag\n>\n(see\n[irma/tags](https://quay.io/repository/biocontainers/irma?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/irma/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/irma/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "case_id": "translig__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/translig/cmd/1.3,biotools/binpacker/cmd/None",
+    "data": {
+      "name": "translig",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "None",
+        "1.3"
+      ],
+      "label": [
+        "BinPacker",
+        "translig"
+      ],
+      "links": [],
+      "webpage": [
+        "https://sourceforge.net/projects/transcriptomeassembly/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/transcriptomeassembly/files/TransLiG/TransLiG_1.3.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://sourceforge.net/projects/transcriptomeassembly/files/TransLiG/TransLiG_1.3.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Novel de novo assembler by modeling the transcriptome assembly problem as tracking a set of trajectories of items with their sizes representing coverage of their corresponding isoforms by solving a series of bin-packing problems.",
+        "A de novo transcriptome assembler that uses line graph iteration."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "boost-cpp",
+        "zlib"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/translig/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/translig/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://sourceforge.net/projects/transcriptomeassembly/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://sourceforge.net/projects/transcriptomeassembly/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptome assembly",
+          "uri": "http://edamontology.org/operation_3258"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67e2dbfdac7ee6cb57891288",
+        "67c7a7e7d3b8acd1a2f9b80d"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "binpacker"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T18:44:59.692490+00:00",
+      "project_metadata": {
+        "description": null,
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Ftranscriptomeassembly%2F",
+              "/p/transcriptomeassembly/activity/",
+              "/p/transcriptomeassembly/activity/feed"
+            ]
+          },
+          {
+            "text": "Follow Transcriptome Assembly\nTranscriptome Assembly Web Site",
+            "hrefs": [
+              "https://transcriptomeassembly.sourceforge.io"
+            ]
+          },
+          {
+            "text": "User Ratings\n5.0\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n1\n0\n0\n0\n0\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n5\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n5\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n5\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n5\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\njuntaosdu\nEdited 2016-02-10\n1. BinPacker is an efficient de novo trascriptome assembler for RNA-Seq data. It can assemble all transcripts from short reads (single or paired) without using a reference.  \nThe software expects as input RNA-Seq reads in fasta or fastq format, and ouput all assembled candidate transcripts in fasta format. Briefly, it works in two step: first, BinPacker partitions the sequence data into many individual splicing graphs, each capturing the full transcriptional complexity at a given gene or no more than a few genes. Then BinPacker uses variants of the traditional bins packing model to search for minimum edge-path-cover over the splicng graph that can be supported by our data and could explain all observed splicing events of each locus.\n  This software is free to use, modify, redistribute without any restrictions, except including the license provided with the distribution.\n.............................................................................................\n  2. TransComb is an efficient ab initio trascriptome assembler for RNA-Seq data. It can assemble all transcripts from short paired-end reads using a reference and analyze their abundances. The software expects as input alignment file by Tophat2 BAM format, and ouput all assembled candidate transcripts in gtf format.\n  This software is free to use, modify, redistribute without any restrictions, except including the license provided with the distribution.\n…\nRead More »\nRead more reviews >",
+            "hrefs": [
+              "#",
+              "/projects/transcriptomeassembly/reviews/#reviews"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nRegistered\n2014-11-25",
+            "hrefs": []
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/translig/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:45:02.220755+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\ntranslig\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ntranslig\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ntranslig\n:\n<\ntag\n>\n(see\n[translig/tags](https://quay.io/repository/biocontainers/translig?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/translig/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/translig/README.html)"
+    }
+  ]
+}

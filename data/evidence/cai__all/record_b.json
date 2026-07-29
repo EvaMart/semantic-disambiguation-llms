@@ -1,0 +1,257 @@
+{
+  "case_id": "cai__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/cai/cmd/r6",
+    "created_at": "2025-04-02T12:53:54.447810",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:46:12.985706",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/cai/cmd/r6",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "cai",
+      "type": "cmd",
+      "version": [
+        "r6"
+      ],
+      "label": [
+        "cai"
+      ],
+      "links": [],
+      "webpage": [
+        "http://emboss.open-bio.org/rel/rel6/apps/cai.html"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "http://emboss.open-bio.org/html/adm/ch01s01.html",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Calculate codon adaptation index."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "EMBOSS"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence record",
+            "uri": "http://edamontology.org/data_2887"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Codon usage table",
+            "uri": "http://edamontology.org/data_1597"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Codon usage bias",
+            "uri": "http://edamontology.org/data_2865"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "citation_instructions",
+          "url": "http://emboss.open-bio.org/html/use/pr02s04.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://emboss.open-bio.org/rel/rel6/apps/cai.html",
+          "content": null
+        },
+        {
+          "type": "terms_of_use",
+          "url": "http://emboss.open-bio.org/html/dev/ch01s01.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "EMBOSS Contributors",
+          "email": null,
+          "maintainer": false,
+          "url": "http://emboss.open-bio.org/html/use/pr01s01.html",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "EMBL-EBI",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "UK MRC",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "Wellcome Trust",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "UK BBSRC",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "EMBOSS",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "EMBOSS",
+          "email": "emboss@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "emboss@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "emboss-bug@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Codon usage analysis",
+          "uri": "http://edamontology.org/operation_0286"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2c2f2b57beba26405d544"
+        },
+        {
+          "$oid": "67e2c2f1b57beba26405d542"
+        },
+        {
+          "$oid": "67e2c2f2b57beba26405d543"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/cai/cmd/r6"
+  },
+  "evidence": [
+    {
+      "url": "http://emboss.open-bio.org/rel/rel6/apps/cai.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:35:26.547353+00:00",
+      "content": "</>\n**cai**\n## Wiki\nThe master copies of EMBOSS documentation are available\nat\n[http://emboss.open-bio.org/wiki/Appdocs](http://emboss.open-bio.org/wiki/Appdocs)\non the EMBOSS Wiki.\nPlease help by correcting and extending the Wiki pages.\n## Function\nCalculate codon adaptation index\n## Description\n**cai**\ncalculates the Codon Adaptation Index for a given nucleotide sequence, given a reference codon usage table.  The CAI index is a simple, effective measure of synonymous codon usage bias. It index assesses the extent to which selection has been effective in moulding the pattern of codon usage. In that respect it is useful for predicting the level of expression of a gene, for assessing the adaptation of viral genes to their hosts, and for making comparisons of codon usage in different organisms. The index may also give an approximate indication of the likely success of heterologous gene expression.\n## Algorithm\nThe CAI index uses a reference set of highly expressed genes from a species to assess the relative merits of each codon.  A score for a gene sequence is calculated from the frequency of use of all codons in that gene sequence.\n## Usage\nHere is a sample session with\n**cai**\n%\n**cai TEMBL:AB009602**\nCalculate codon adaptation index\nCodon usage file [Eyeast_cai.cut]:\n****\nOutput file [ab009602.cai]:\n****\n[Go to the input files for this example](#input.1)\n[Go to the output files for this example](#output.1)\n## Command line arguments\nCalculate codon adaptation index\nVersion: EMBOSS:6.4.0.0\n\n   Standard (Mandatory) qualifiers:\n  [-seqall]            seqall     Nucleotide sequence(s) filename and optional\n                                  format, or reference (input USA)\n   -cfile              codon      [Eyeast_cai.cut] Codon usage table name\n  [-outfile]           outfile    [*.cai] Output file name\n\n   Additional (Optional) qualifiers: (none)\n   Advanced (Unprompted) qualifiers: (none)\n   Associated qualifiers:\n\n   \"-seqall\" associated qualifiers\n   -sbegin1            integer    Start of each sequence to be used\n   -send1              integer    End of each sequence to be used\n   -sreverse1          boolean    Reverse (if DNA)\n   -sask1              boolean    Ask for begin/end/reverse\n   -snucleotide1       boolean    Sequence is nucleotide\n   -sprotein1          boolean    Sequence is protein\n   -slower1            boolean    Make lower case\n   -supper1            boolean    Make upper case\n   -sformat1           string     Input sequence format\n   -sdbname1           string     Database name\n   -sid1               string     Entryname\n   -ufo1               string     UFO features\n   -fformat1           string     Features format\n   -fopenfile1         string     Features file name\n\n   \"-cfile\" associated qualifiers\n   -format             string     Data format\n\n   \"-outfile\" associated qualifiers\n   -odirectory2        string     Output directory\n\n   General qualifiers:\n   -auto               boolean    Turn off prompts\n   -stdout             boolean    Write first file to standard output\n   -filter             boolean    Read first file from standard input, write\n                                  first file to standard output\n   -options            boolean    Prompt for standard and additional values\n   -debug              boolean    Write debug output to program.dbg\n   -verbose            boolean    Report some/full command line options\n   -help               boolean    Report command line options and exit. More\n                                  information on associated and general\n                                  qualifiers can be found with -help -verbose\n   -warning            boolean    Report warnings\n   -error              boolean    Report errors\n   -fatal              boolean    Report fatal errors\n   -die                boolean    Report dying program messages\n   -version            boolean    Report version number and exit\nQualifier\nType\nDescription\nAllowed values\nDefault\nStandard (Mandatory) qualifiers\n[-seqall]\n(Parameter 1)\nseqall\nNucleotide sequence(s) filename and optional format, or reference (input USA)\nReadable sequence(s)\n**Required**\n-cfile\ncodon\nCodon usage table name\nCodon usage file in EMBOSS data path\nEyeast_cai.cut\n[-outfile]\n(Parameter 2)\noutfile\nOutput file name\nOutput file\n_<*>_\n.cai\nAdditional (Optional) qualifiers\n(none)\nAdvanced (Unprompted) qualifiers\n(none)\nAssociated qualifiers\n\"-seqall\" associated seqall qualifiers\n-sbegin1\n-sbegin_seqall\ninteger\nStart of each sequence to be used\nAny integer value\n0\n-send1\n-send_seqall\ninteger\nEnd of each sequence to be used\nAny integer value\n0\n-sreverse1\n-sreverse_seqall\nboolean\nReverse (if DNA)\nBoolean value Yes/No\nN\n-sask1\n-sask_seqall\nboolean\nAsk for begin/end/reverse\nBoolean value Yes/No\nN\n-snucleotide1\n-snucleotide_seqall\nboolean\nSequence is nucleotide\nBoolean value Yes/No\nN\n-sprotein1\n-sprotein_seqall\nboolean\nSequence is protein\nBoolean value Yes/No\nN\n-slower1\n-slower_seqall\nboolean\nMake lower case\nBoolean value Yes/No\nN\n-supper1\n-supper_seqall\nboolean\nMake upper case\nBoolean value Yes/No\nN\n-sformat1\n-sformat_seqall\nstring\nInput sequence format\nAny string\n-sdbname1\n-sdbname_seqall\nstring\nDatabase name\nAny string\n-sid1\n-sid_seqall\nstring\nEntryname\nAny string\n-ufo1\n-ufo_seqall\nstring\nUFO features\nAny string\n-fformat1\n-fformat_seqall\nstring\nFeatures format\nAny string\n-fopenfile1\n-fopenfile_seqall\nstring\nFeatures file name\nAny string\n\"-cfile\" associated codon qualifiers\n-format\nstring\nData format\nAny string\n\"-outfile\" associated outfile qualifiers\n-odirectory2\n-odirectory_outfile\nstring\nOutput directory\nAny string\nGeneral qualifiers\n-auto\nboolean\nTurn off prompts\nBoolean value Yes/No\nN\n-stdout\nboolean\nWrite first file to standard output\nBoolean value Yes/No\nN\n-filter\nboolean\nRead first file from standard input, write first file to standard output\nBoolean value Yes/No\nN\n-options\nboolean\nPrompt for standard and additional values\nBoolean value Yes/No\nN\n-debug\nboolean\nWrite debug output to program.dbg\nBoolean value Yes/No\nN\n-verbose\nboolean\nReport some/full command line options\nBoolean value Yes/No\nY\n-help\nboolean\nReport command line options and exit. More information on associated and general qualifiers can be found with -help -verbose\nBoolean value Yes/No\nN\n-warning\nboolean\nReport warnings\nBoolean value Yes/No\nY\n-error\nboolean\nReport errors\nBoolean value Yes/No\nY\n-fatal\nboolean\nReport fatal errors\nBoolean value Yes/No\nY\n-die\nboolean\nReport dying program messages\nBoolean value Yes/No\nY\n-version\nboolean\nReport version number and exit\nBoolean value Yes/No\nN\n## Input file format\n**cai**\nreads a nucleic acid sequence of a gene.\n### Input files for usage example\n### Database entry: TEMBL:AB009602\nID   AB009602; SV 1; linear; mRNA; STD; FUN; 561 BP.\nXX\nAC   AB009602;\nXX\nDT   15-DEC-1997 (Rel. 53, Created)\nDT   14-APR-2005 (Rel. 83, Last updated, Version 2)\nXX\nDE   Schizosaccharomyces pombe mRNA for MET1 homolog, partial cds.\nXX\nKW   MET1 homolog.\nXX\nOS   Schizosaccharomyces pombe (fission yeast)\nOC   Eukaryota; Fungi; Dikarya; Ascomycota; Taphrinomycotina;\nOC   Schizosaccharomycetes; Schizosaccharomycetales; Schizosaccharomycetaceae;\nOC   Schizosaccharomyces.\nXX\nRN   [1]\nRP   1-561\nRA   Kawamukai M.;\nRT   ;\nRL   Submitted (07-DEC-1997) to the EMBL/GenBank/DDBJ databases.\nRL   Makoto Kawamukai, Shimane University, Life and Environmental Science; 1060\nRL   Nishikawatsu, Matsue, Shimane 690, Japan\nRL   (E-mail:kawamuka@life.shimane-u.ac.jp, Tel:0852-32-6587, Fax:0852-32-6499)\nXX\nRN   [2]\nRP   1-561\nRA   Kawamukai M.;\nRT   \"S.pmbe MET1 homolog\";\nRL   Unpublished.\nXX\nFH   Key             Location/Qualifiers\nFH\nFT   source          1..561\nFT                   /organism=\"Schizosaccharomyces pombe\"\nFT                   /mol_type=\"mRNA\"\nFT                   /clone_lib=\"pGAD GH\"\nFT                   /db_xref=\"taxon:4896\"\nFT   CDS             <1..275\nFT                   /codon_start=3\nFT                   /transl_table=1\nFT                   /product=\"MET1 homolog\"\nFT                   /db_xref=\"GENEDB:SPCC1739.06c\"\nFT                   /db_xref=\"GOA:O74468\"\nFT                   /db_xref=\"InterPro:IPR000878\"\nFT                   /db_xref=\"InterPro:IPR003043\"\nFT                   /db_xref=\"InterPro:IPR006366\"\nFT                   /db_xref=\"InterPro:IPR006367\"\nFT                   /db_xref=\"InterPro:IPR012066\"\nFT                   /db_xref=\"InterPro:IPR014776\"\nFT                   /db_xref=\"InterPro:IPR014777\"\nFT                   /db_xref=\"InterPro:IPR016040\"\nFT                   /db_xref=\"UniProtKB/Swiss-Prot:O74468\"\nFT                   /protein_id=\"BAA23999.1\"\nFT                   /translation=\"SMPKIPSFVPTQTTVFLMALHRLEILVQALIESGWPRVLPVCIAE\nFT                   RVSCPDQRFIFSTLEDVVEEYNKYESLPPGLLITGYSCNTLRNTA\"\nXX\nSQ   Sequence 561 BP; 135 A; 106 C; 98 G; 222 T; 0 other;\n     gttcgatgcc taaaatacct tcttttgtcc ctacacagac cacagttttc ctaatggctt        60\n     tacaccgact agaaattctt gtgcaagcac taattgaaag cggttggcct agagtgttac       120\n     cggtttgtat agctgagcgc gtctcttgcc ctgatcaaag gttcattttc tctactttgg       180\n     aagacgttgt ggaagaatac aacaagtacg agtctctccc ccctggtttg ctgattactg       240\n     gatacagttg taataccctt cgcaacaccg cgtaactatc tatatgaatt attttccctt       300\n     tattatatgt agtaggttcg tctttaatct tcctttagca agtcttttac tgttttcgac       360\n     ctcaatgttc atgttcttag gttgttttgg ataatatgcg gtcagtttaa tcttcgttgt       420\n     ttcttcttaa aatatttatt catggtttaa tttttggttt gtacttgttc aggggccagt       480\n     tcattattta ctctgtttgt atacagcagt tcttttattt ttagtatgat tttaatttaa       540\n     aacaattcta atggtcaaaa a                                                 561\n//\n## Output file format\n**cai**\nwrites the Codon Adaptation Index to the output file.\n### Output files for usage example\n### File: ab009602.cai\nSequence: AB009602 CAI: 0.188\n## Data files\n**cai**\nrequires a reference codon usage table prepared from a set of genes which are known to be highly expressed.  This is specified by the\n-cfile\noption and must exist in the EMBOSS data directory.  The default codon usage table\nEyeastcai.cut\nis the standard set of Saccharomyces cerevisiae highly expressed gene codon frequiencies. Another table (\nEschpo_cai.cut\n) was prepared from a set of Schizosaccharomyces pombe genes by Peter Rice for the S. pombe sequencing team at the Sanger Centre, and is available in the EMBOSS data directory.  You should prepare your own codon usage table for your organism of interest.\nEMBOSS data files are distributed with the application and stored\nin the standard EMBOSS data directory, which is defined\nby the EMBOSS environment variable EMBOSS_DATA.\nTo see the available EMBOSS data files, run:\n% embossdata -showall\nTo fetch one of the data files (for example 'Exxx.dat') into your\ncurrent directory for you to inspect or modify, run:\n% embossdata -fetch -file Exxx.dat\nUsers can provide their own data files in their own directories.\nProject specific files can be put in the current directory, or for\ntidier directory listings in a subdirectory called\n\".embossdata\". Files for all EMBOSS runs can be put in the user's home\ndirectory, or again in a subdirectory called \".embossdata\".\nThe directories are searched in the following order:\n* . (your current directory)\n* .embossdata (under your current directory)\n* ~/ (your home directory)\n* ~/.embossdata\n## Notes\nCodons are nucleotide triplet that encode an amino acid residue in a polypeptide chain. There are four possible nucleotides in DNA; adenine (\nA\n), guanine (\nG\n), cytosine (\nC\n) and thymine (\nT\n), therefore 64 possible triplets to encode the 20 amino acids plus the translation termination signal. The encoding is therefore redundant, with all but two amino acids coded for by more than one triplet. Organisms often have a particular preference for one of the possible codons for a given amino acid.\nCodon preferences reflect a balance between mutational bias and selection for efficiency of translation. In fast-growing microorganisms there are optimal codons that reflect the composition of the genomic tRNA pool and probably help achieve faster translation rates and high accuracy.  Such selection is expected to be strong in highly expressed genes, as is the case for Escherichia coli or Saccharomyces cerevisiae.  In contrast, codon usage optimization is normally absent in organisms with slower growing rates such as Homo sapiens (human), where codon preferences are determined by mutational biases characteristic to a particular genome.\nVarious factors are thought to influence codon usage bias in baceteria, including gene expression level already mentioned, %G+C composition (reflecting horizontal gene transfer or mutational bias), GC skew (reflecting strand-specific mutational bias), amino acid conservation, protein hydropathy, transcriptional selection, RNA stability, and optimal growth temperature.\nVarious methods have been used to analyze codon usage bias. CAI and methods such as the 'frequency of optimal codons' (Fop) are commonly used to predict gene expression levels.  Others such as the 'effective number of codons' (Nc) and Shannon entropy are used to measure codon usage evenness, whereas multivariate statistical methods, iincluding correspondence analysis and principal component analysis, may be used to analyze variations in codon usage between genes.\n## References\n* Sharp PM., Li W-H.  \"The codon adaptation index - a measure of\ndirectional synonymous codon usage bias, and its potential\napplications.\" Nucleic Acids Research 1987 vol 15, pp 1281-1295.\n* Synonymous codon usage in bacteria.\nCurr Issues Mol Biol. 2001 Oct;3(4):91-7.\n## Warnings\nNone.\n## Diagnostic Error Messages\nNone.\n## Exit status\nIt always exits with status 0.\n## Known bugs\nNone.\nProgram name\nDescription\n[chips](chips.html)\nCalculates Nc codon usage statistic\n[codcmp](codcmp.html)\nCodon usage table comparison\n[codcopy](codcopy.html)\nCopy and reformat a codon usage table\n[cusp](cusp.html)\nCreate a codon usage table from nucleotide sequence(s)\n[syco](syco.html)\nDraw synonymous codon usage statistic plot for a nucleotide sequence\n## Author(s)\nAlan Bleasby\nEuropean Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK\nPlease report all bugs to the EMBOSS bug team (emboss-bug © emboss.open-bio.org) not to the original author.\n## History\nWritten (March 2001) - Alan Bleasby.\n## Target users\nThis program is intended to be used by everyone and everything, from naive users to embedded scripts.\n## Comments\nNone"
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/adm/ch01s01.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:35:28.505501+00:00",
+      "content": "Change directory to the location in which you wish to download the source code. In this example you will download the source to\n/usr/local/src/EMBOSS\n. Then start your FTP client and point it to\nemboss.open-bio.org\n.\n%\n**ftp emboss.open-bio.org**\nConnected to emboss.open-bio.org (207.154.17.70).\n220 (vsFTPd 2.0.1)\nName (emboss.open-bio.org:username):\nThe FTP server uses anonymous FTP so type in the username\nanonymous\n.\nName (emboss.open-bio.org:username):\n_anonymous_\n331 Please specify the password.\nPassword:\nEnter your\n_email address_\nhere as the password for user\nanonymous\n. You could, in fact, type anything but it is a common courtesy to use your email address so the developers can get some idea of which sites have downloaded the software. Your email address will only be used for gathering such statistics. The FTP server will respond with something similar to the following:\n230 Login successful.\nRemote system type is UNIX.\nUsing binary mode to transfer files.\nftp>\nYou should now set your FTP client to use\n_passive mode_\n. How to do so depends on your FTP client. It is usually done by using the command\n**passive**\nor the command\n**pasv**\n; sometimes the FTP client has no such command and will usually already be in passive mode. To find out which, if any, command to type you can use the\n**help**\ncommand to show which commands your FTP client supports.\nftp>\n**help**\nCommands may be abbreviated.  Commands are:\n!               cr              mdir            proxy           send\n$               delete          mget            sendport        site\naccount         debug           mkdir           put             size\nappend          dir             mls             pwd             status\nascii           disconnect      mode            quit            struct\nbell            form            modtime         quote           system\nbinary          get             mput            recv            sunique\nbye             glob            newer           reget           tenex\ncase            hash            nmap            rstatus         trace\nccc             help            nlist           rhelp           type\ncd              idle            ntrans          rename          user\ncdup            image           open            reset           umask\nchmod           lcd             passive         restart         verbose\nclear           ls              private         rmdir           ?\nclose           macdef          prompt          runique\ncprotect        mdelete         protect         safe\nIn this case the command needed is\n**passive**\n.\nftp>\n**passive**\nPassive mode\nIf the server replies with\n_Passive mode off_\nthen you were already in passive mode. In that case type\n**passive**\nagain to make sure passive mode is on.\nNow move to the directory containing the EMBOSS source code files and list the contents of that directory.\nftp>\n**cd /pub/EMBOSS**\n250 Directory successfully changed.\nftp>\n**ls**\n227 Entering Passive Mode (209,59,5,172,27,195)\n150 Here comes the directory listing.\n-rw-rw-r--    1 501      503        343812 Jul 15 19:45 CBSTOOLS-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        420983 Jul 15 19:45 DOMAINATRIX-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        462156 Jul 15 19:45 DOMALIGN-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        470537 Jul 15 19:45 DOMSEARCH-0.1.0.tar.gz\n-rw-rw-r--    1 501      503      20204153 Jul 16 18:48 EMBOSS-6.0.1.tar.gz\nlrwxrwxrwx    1 501      503            19 Jul 16 19:05 EMBOSS-latest.tar.gz -> EMBOSS-6.0.1.tar.gz\n-rw-rw-r--    1 501      503        390229 Jul 15 19:45 EMNU-1.05.tar.gz\n-rw-rw-r--    1 501      503        431898 Jul 15 19:45 ESIM4-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        565686 Jul 15 19:45 HMMER-2.3.2.tar.gz\n-rw-rw-r--    1 501      503        339939 Jul 15 19:45 IPRSCAN-4.3.1.tar.gz\ndrwxrwsr-x    7 501      503          4096 Feb 01  2006 Jemboss\n-rw-rw-r--    1 501      503        450102 Jul 15 19:45 MEMENEW-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        365566 Jul 15 19:45 MIRA-2.8.2.tar.gz\n-rw-rw-r--    1 501      503        445562 Jul 15 19:45 MSE-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        343305 Jul 15 19:45 MYEMBOSS-6.0.0.tar.gz\n-rw-rw-r--    1 501      503        374766 Jul 15 19:45 MYEMBOSSDEMO-6.0.0.tar.gz\n-rw-rw-r--    1 501      503       1624802 Jul 15 19:45 PHYLIPNEW-3.67.tar.gz\n-rw-rw-r--    1 501      503        574940 Jul 15 19:45 SIGNATURE-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        532035 Jul 15 19:45 STRUCTURE-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        379929 Jul 15 19:45 TOPO-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        682200 Jul 15 19:45 VIENNA-1.7.2.tar.gz\ndrwxrwsr-x    3 522      503          4096 Aug 21  2006 contrib\ndrwxrwsr-x    2 501      503          4096 Nov 11  2005 doc\ndrwxrwsr-x    3 501      503          4096 Dec 15 10:41 fixes\ndrwxrwsr-x   10 501      503          4096 Jul 16 19:00 old\ndrwxrwsr-x    2 501      503          4096 Jul 06  2005 tutorials\ndrwxrwsr-x    3 501      503          4096 Jul 16 19:04 windows\n226 Directory send OK.\nftp>\nIt is essential that you transfer these files as binary. The\n**help**\ncommand above shows that the command to achieve this is\n**binary**\n, so type it:\nftp>\n**binary**\n200 Switching to Binary mode.\nftp>\nNow download the source\ngz\nfiles.\nftp>\n**get EMBOSS-latest.tar.gz**\nlocal: EMBOSS-latest.tar.gz remote: EMBOSS-latest.tar.gz\n227 Entering Passive Mode (209,59,5,172,132,86)\n150 Opening BINARY mode data connection for EMBOSS-latest.tar.gz (20204153 bytes).\n226 File send OK.\n20204153 bytes received in 67 seconds (2.4e+02 Kbytes/s)\nftp>\nThe file\nEMBOSS-latest.tar.gz\nis a link on the FTP server which points to the latest version of the EMBOSS source code. The directory listing from the\n**ls**\ncommand shows that, in this example, it points to\nEMBOSS-6.0.1.tar,gz\n. So, what you've really downloaded is the EMBOSS 6.0.1 source code. The remaining\ngz\nfiles shown in the directory listing are the EMBASSY packages; these are EMBOSS-associated packages which you can optionally install once EMBOSS itself has been installed. If you intend installing the EMBASSY packages then now is a good time to get them too.\nIf you wish, you can download all the\ngz\nfiles using a single command as long as you set the server to turn prompting off. To do this use the\n**prompt**\ncommand\nftp>\n**prompt**\nInteractive mode off\nftp>\nIf, instead, the server responded with\n_Interactive mode on_\n, then the server already had prompting turned off; in that case type\n**prompt**\nagain.\nYou can now download all the\ngz\nfiles using\n**mget *gz**\n. Note, however, that this will download both\nEMBOSS-latest.tar.gz\nand\nEMBOSS-6.0.1.tar.gz\nso there will be some unnecessary bandwidth used.\nftp>\n**mget *gz**\nlocal: DOMAINATRIX-0.1.0.tar.gz remote: DOMAINATRIX-0.1.0.tar.gz\n227 Entering Passive Mode (209,59,5,172,250,142)\n150 Opening BINARY mode data connection for DOMAINATRIX-0.1.0.tar.gz \n(349882 bytes).\n226 File send OK.\n349882 bytes received in 1.7 seconds (2e+02 Kbytes/s)\nlocal: DOMALIGN-0.1.0.tar.gz remote: DOMALIGN-0.1.0.tar.gz\n227 Entering Passive Mode (209,59,5,172,180,127)\n150 Opening BINARY mode data connection for DOMALIGN-0.1.0.tar.gz \n(347672 bytes).\n.\n.\n_output truncated for clarity_\n.\nftp>\nYou can now exit from your FTP session with the command\n**quit**\n."
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/use/pr02s04.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:35:30.328890+00:00",
+      "content": "Please cite EMBOSS where appropriate.\nRice P., Bleasby A and Ison J. The EMBOSS Users Guide. Cambridge University Press\nIson J., Rice P. and Bleasby A. The EMBOSS Developers Guide. Cambridge University Press\nBleasby A., Ison J. and Rice P. The EMBOSS Administrators Guide. Cambridge University Press\nRice P., Longden I. and Bleasby A. EMBOSS: The European Molecular Biology Open Software Suite. Trends in Genetics. 2000 16(6):276-277\nThe EMBOSS Website. http://emboss.open-bio.org/"
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/dev/ch01s01.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:35:32.062777+00:00",
+      "content": "EMBOSS is licensed for use by everyone under the GNU Software licences. The AJAX and NUCLEUS libraries are released under the GNU Lesser General Public Licence (LGPL). The applications are released under the GNU General Public Licence (GPL). If you plan to develop proprietary software using the libraries you should read the full licensing conditions:\nThe licences were chosen to provides maximum flexibility and encourage development. They give you freedom in software development, so long as you preserve those freedoms for others.\nThe GPL allows you to freely modify, copy, and distribute the application source code so long as the source code of the derived work is licensed under GPL and made available. This means you can freely extend and improve the EMBOSS applications.\nIt is important to distinguish a \"derived work\" from entirely new code. Typically, a derived work is either a direct modification of the original source code or is linked (statically or dynamically) to the original. For instance, software using a GPL licensed shared library would be a \"derived work\", which is why the LGPL is used for the EMBOSS libraries to avoid this restriction. Parsing of ACD files does\n_not_\nconstitute a \"derived work\" and would not in itself be subject to the licence. Many developers have done this, for example, when writing an interface to EMBOSS.\n### Important\nThe rules of the GPL licence only take effect when you distribute the code. This means you can use and modify the code for your own internal use without obtaining permission or having to notify anyone.\nThe LGPL requires that all changes to the libraries must be published openly (the source code must be made available). It is possible, however, to develop a completely new application that uses the libraries without the requirement of releasing the source. The libraries can be linked with proprietary software whereas had they been licensed under the GPL the libraries could only be used with free programs.\n### 1.1.3. Licensing under EMBASSY\nDevelopers who do not use the GPL or LGPL licence can still contribute. The EMBASSY collection can include packages that use AJAX or NUCLEUS but under their own licensing conditions. They will be bound by the LGPL of the AJAX and NUCLEUS libraries, but not necessarily by the full GPL."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "case_id": "pisces__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pisces/web/None",
+    "created_at": "2025-04-02T12:14:58.321122",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:41:16.244212",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pisces/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pisces",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PISCES"
+      ],
+      "links": [],
+      "webpage": [
+        "http://dunbrack.fccc.edu/pisces/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Allows the user to weed out sequences from a set in order to obtain a subset of relatively high PDB structure quality and/or mutual sequence identity."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://dunbrack.fccc.edu/pisces/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Qifang Xu",
+          "email": "Qifang.Xu@fccc.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Roland Dunbrack",
+          "email": "Roland.Dunbrack@fccc.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteins",
+          "uri": "http://edamontology.org/topic_0078"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene and protein families",
+          "uri": "http://edamontology.org/topic_0623"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein folds and structural domains",
+          "uri": "http://edamontology.org/topic_0736"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein sequence analysis",
+          "uri": "http://edamontology.org/operation_2479"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8299310e2f3aa0b3b8687"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pisces/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://dunbrack.fccc.edu/pisces/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:30:00.285366+00:00",
+      "content": "# PISCES: A Protein Sequence Culling Server\n## PISCES has two ways of producing subsets of sequences from larger sets:\n* Subsets of protein chains and sequences culled from the entire PDB according to structure\n        quality and maximum mutual sequence identity.\n* Subsets of protein chains and sequences culled from a list of PDB chains or PDB entries input\n        by the user, according to structure quality and maximum mutual sequence identity.\n## Important features of this service:\n* Sequence identities for PDB sequences are determined by creating a hidden Markov model\n        for every unique PDB sequence with HHblits (Söding et al.) and searching\n        the resulting collection of HMMs with each individual HMM using HHsearch. PISCES\n        can therefore provide meaningful results at low sequence identity (15–30%).\n* For each calculated list, the server provides an output list of accession IDs (e.g., 1ABCA) with sequence length,\n        structure determination method, resolution, and R-factor (if available), and a file\n        of the sequences in FASTA format. The links to these files will be emailed to the user upon\n        completion of the calculation and will be stored for at least one week.\n* PDB sequences are updated**weekly**from the PDB mmCIF files.\n* PISCES correctly handles multi-character chain IDs, which are now used in very large\n        structures by the PDB (and some small structures).\n* PISCES allows the user to select whether to include X-ray, NMR, or cryo-EM structures in\n        the output lists. X-ray structures are evaluated with resolution and R-factor criteria, and\n        EM structures are evaluated by resolution (most EM structures do not have R-factors). NMR\n        structures are not currently evaluated for quality.\n* PISCES has options for creating lists of chains without chain breaks (segments with\n        missing coordinates within the protein chain), or with no disordered regions whatsoever. The output files\n        are labeled with “noBrks” or “noDsdr” if these options are used.\n* If a user uploads a PDB entry or chain list for culling, the server returns a log file of which\n        entries or chains were eliminated and why (e.g., resolution, sequence identity, chain breaks).\n**Please cite the following in any work that uses lists provided by PISCES**\nG. Wang and R. L. Dunbrack, Jr. PISCES: a protein sequence culling server.\n_Bioinformatics_\n, 19:1589–1591, 2003.\n**Contact us:**\nQifang Xu:\n[Qifang.Xu@fccc.edu](mailto:Qifang.Xu@fccc.edu)\nRoland Dunbrack:\n[Roland.Dunbrack@fccc.edu](mailto:Roland.Dunbrack@fccc.edu)\nInstitute for Cancer Research\nFox Chase Cancer Center\n333 Cottman Avenue\nPhiladelphia PA 19111\nLast modified: August 23, 2025"
+    }
+  ]
+}

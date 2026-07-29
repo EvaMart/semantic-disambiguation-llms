@@ -1,0 +1,129 @@
+{
+  "case_id": "brass__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/brass/app/3.0",
+    "created_at": "2025-04-02T11:48:39.870260",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T16:41:46.882219",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/brass/app/3.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "brass",
+      "type": "app",
+      "version": [
+        "3.0"
+      ],
+      "label": [
+        "Brass"
+      ],
+      "links": [],
+      "webpage": [
+        "http://millar.bio.ed.ac.uk/PEBrown/BRASS/BrassPage.htm"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A MS Excel workbook for the analysis and display of rhythmic data series. Many in the circadian biology community use the FFT NLLS suite of programs, to estimate period and phase values from rhythmic experimental data. A user interface is developed to act as a front end to these programs. It imports data from most of the data acquisition packages commonly used in plant circadian research, and from a generic block of data. Then it runs FFT-NLLS on this data, and import the results into MS Excel."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://millar.bio.ed.ac.uk/PEBrown/BRASS/BrassPage.htm",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://millar.bio.ed.ac.uk/index.htm",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data acquisition",
+          "uri": "http://edamontology.org/topic_3077"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biology",
+          "uri": "http://edamontology.org/topic_3070"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biology",
+          "uri": "http://edamontology.org/topic_3070"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "69dfa3aa6ec017e1a4204e75"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/brass/app/3.0"
+  },
+  "evidence": [
+    {
+      "url": "http://millar.bio.ed.ac.uk/PEBrown/BRASS/BrassPage.htm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:52:44.471755+00:00",
+      "content": "Biological Rhythms Analysis Software \nSystem, or BRASS, was a Microsoft Excel workbook for the analysis and display of \nrhythmic data series. Now replaced by BioDare/\n[BioDare2](http://www.biodare2.ed.ac.uk)\n.\n### Description\nMany in the circadian biology community already use the FFT NLLS suite of programs, \nwritten by Dr. Martin Straume (formerly of the\n[Centre for \nBiomathematical Technology, University of Virginia](http://www.med.virginia.edu/medicine/inter-dis/biomath)\n; now of\n[COBRA LLC](http://martystraume.com)\n) in order to estimate period and phase values \nfrom \nrhythmic experimental data. We have developed a user interface to act as a \nfront end to these programs. BRASS will import data from most of the data \nacquisition packages commonly used in plant circadian research, such as Kujata, \nMetamorph, Night Owl and Topcount, and also from a generic block of data. Our program will then automatically run FFT-NLLS on this data, and import the results back into MS Excel. BRASS also contains \nfunctions to perform statistical analysis of results, and to enable the rapid \nproduction of charts and graphs.\nBrass 3.0 included a new rhythm analysis method developed \nby Paul Brown and David Rand, particularly to analyse phase and waveform \n\tproperties of entrained rhythms. mFourfit is independent of FFT-NLLS. mFourfit was written in Matlab and compiled from \nMatlab version 7.1 (release 14), using Matlab compiler version 4.3. Matlab \nversion 7.1 or later is required to run the mFourfit analysis method, or \nalternatively the correct version of the Matlab Component library is required. To load the library, \n\tyou need the 102 Megabyte (!) file,\n[MCRInstaller.exe](MCRInstaller.exe)\n(our version is dated 11/08/2005).\nBRASS will run under MS Windows 98, 2000 Pro, but all new development is for the \nWindows XP \n\tversion. Actually, it kept running at least up to Windows 7 and later Office \nversions, by choosing correct XL add-ins but we stopped trying and so should \nyou."
+    }
+  ]
+}

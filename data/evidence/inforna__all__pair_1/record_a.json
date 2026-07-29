@@ -1,0 +1,155 @@
+{
+  "case_id": "inforna__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/info-rna/web/None",
+    "created_at": "2025-04-02T12:01:35.779744",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:00:43.267087",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/info-rna/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "info-rna",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "INFO-RNA"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bioinf.uni-freiburg.de/Software/INFO-RNA/start.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "INFO-RNA is a server for the design of RNA sequences that fold into a given pseudo-knot free RNA secondary structure."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://rna.informatik.uni-freiburg.de/Help.jsp?toolName=INFORNA",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Contact Form",
+          "email": null,
+          "maintainer": false,
+          "url": "http://rna.informatik.uni-freiburg.de/EmailNotification.jsp?toolName=INFORNA",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure prediction",
+          "uri": "http://edamontology.org/topic_0082"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein folds and structural domains",
+          "uri": "http://edamontology.org/topic_0736"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0278"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA inverse folding",
+          "uri": "http://edamontology.org/operation_0483"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure visualisation",
+          "uri": "http://edamontology.org/operation_0570"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA secondary structure alignment",
+          "uri": "http://edamontology.org/operation_0502"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8285710e2f3aa0b3b7b50"
+        },
+        {
+          "$oid": "67c8288910e2f3aa0b3b7cfc"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/info-rna/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bioinf.uni-freiburg.de/Software/INFO-RNA/start.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:55:14.549805+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/Help.jsp?toolName=INFORNA",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:55:16.026283+00:00",
+      "content": "# **Introduction**\nThe problem of predicting the secondary structure of an RNA is called  the\n_RNA folding problem_\n. Existing \n\t\t    computational approaches are based on a thermodynamic model that gives a free energy value for each secondary structure.\n\t\t    The structure with the lowest free energy (called the minimum free energy (mfe) structure) is expected to be the most stable one. \n\t\t    Here, we consider the\n_inverse RNA folding problem_\n, which is the\ndesign \n\t\t\tof RNA sequences that fold into a desired structure\n. \n\t\t\tThis design is applicable to cis-acting mRNA elements such as the\n_iron responsive element (IRE)_\nand the\n_polyadenylation inhibition element (PIE)_\n. Both elements have conserved sequence positions in loops. Using the\n\t\t\tINFO-RNA web server, artificial cis-acting elements can be designed, which have a much higher folding probability compared to natural elements.\n\t\t\tFurthermore, the INFO-RNA web server is usable for the design of artificial microRNA (miRNA) precursors that are as stable as possible. \n\t\t\tOther potential application areas are the design of ribozymes and riboswitches, which may be used in research and medicine, and \n\t\t    the design of noncoding RNAs, which are involved in a large variety of processes, e.g. gene regulation, chromosome replication, and RNA modification.\nGiven a set of base pairs, we aim at finding an RNA sequence that is going to adopt these pairs. Additionally, restrictions on the sequence level \n\t\t    can be specified by\nconstraints\ngiven in\n[IUPAC ambiguity codes for nucleotides](https://en.wikipedia.org/wiki/Nucleic_acid_notation)\n. These constraints can be \n\t\t\trelaxed by allowing some\nviolations\n. Thereto, a maximal number of violations has\n\t\t\tto be specified and furthermore, positions where violations may occur have to be given.\nNote: SECISDesign is not maintained anymore.\nThe source code is available at\n[http://www.bioinf.uni-freiburg.de/Software/](http://www.bioinf.uni-freiburg.de/Software/)\n# When using INFORNA please cite :\n* Anke Busch and Rolf Backofen[INFO-RNA - A Server for Fast Inverse RNA Folding Satisfying Sequence Constraints](http://www.bioinf.uni-freiburg.de//Subpages/publications.html?en#Busch:Backofen:INFO_serve_for:NAR2007.abstract)Nucleic Acid Research, 35 (Web Server Issue) W310-3, 2007\n* Anke Busch and Rolf Backofen[INFO-RNA - a fast approach to inverse RNA folding](http://www.bioinf.uni-freiburg.de//Subpages/publications.html?en#Busch:Backofen:INFO_fast_appro:2006.abstract)Bioinformatics, 22 no. 15 pp. 1823-31, 2006\n* Martin Raden, Syed M Ali, Omer S Alkhnbashi, Anke Busch, Fabrizio Costa, Jason A Davis, Florian Eggenhofer, Rick Gelhausen, Jens Georg, Steffen Heyne, Michael Hiller, Kousik Kundu, Robert Kleinkauf, Steffen C Lott, Mostafa M Mohamed, Alexander Mattheis, Milad Miladi, Andreas S Richter, Sebastian Will, Joachim Wolff, Patrick R Wright, and Rolf Backofen[Freiburg RNA tools: a central online resource for RNA-focused research and teaching](http://www.bioinf.uni-freiburg.de/Subpages/publications.html#Raden-2018-websrv.abstract)Nucleic Acids Research, 46(W1), W25-W29, 2018.\nResults are computed with INFORNA version 2.2.0 linking Vienna RNA package 1.8.4\n# **Overview**\nThe following parameters are used to control the execution of INFORNA\nFurthermore, additional information is available\n# Constraints\n## RNA Secondary Structure\nThe RNA secondary structure, you wish to design a sequence for, has to be given in bracket notation.\nA base pair between bases\n_i_\nand\n_j_\nis represented by a '(' at the\n_i_\nth position and a ')' at\n\t\t\t\tposition\n_j_\n.\nUnpaired bases are represented by dots.\n_The folding temperature is fixed at 37C._\nExample:\nThe following structure is represented by the string\n(((.((.(((....))))).))).\nThe parameter constraints are: String length has to be in range (5,300). Maximally 1 line is allowed.\nDefaults to ()\n## Sequence Constraints and Allowed Violations\n### Input Format\nFor each position you want to set a constraint, you have to give the position number, the IUPAC symbol you want to \n\t\t\t\trestrict this sequence position to, and a '+' or '-' for allowing the constraint to be violated or not.\nExample:\n4 C -\n\t\t\t\t 7 Y -\n\t\t\t\t 9 C +\n\t\t\t\t10 G +\n\t\t\t\t15 C +\n\t\t\t\t16 G -\n\t\t\t\t20 C -\nFor further information see\n[Sequence Constraints](#constraints)\nand\n[Constraint Violations](#violations)\n.\n### Sequence Constraints\nIf you want positions of the desired sequence to be fixed to a special base or restricted to some bases,\nthese constraints can be given by\n[IUPAC ambiguity codes for nucleotides](https://en.wikipedia.org/wiki/Nucleic_acid_notation)\n, where\n**A**\n→\n**A**\n**C**\n→\n**C**\n**G**\n→\n**G**\n**T/U**\n→\n**U**\n**M**\n→\n**A or C**\n**R**\n→\n**A or G**\n**W**\n→\n**A or U**\n**S**\n→\n**C or G**\n**Y**\n→\n**C or U**\n**K**\n→\n**G or U**\n**V**\n→\n**A or C or G**\n**H**\n→\n**A or C or U**\n**D**\n→\n**A or G or U**\n**B**\n→\n**C or G or U**\n**N**\n→\n**A or C or G or U**\nExample:\nThe Structure\n(((.((.(((....))))).))).\nis constrained by\nC  Y CG    CG   C\nHints about the\n[input format](#input_format)\ncan be found\n[here](#input_format)\n.\n### Constraint Violations\nFurthermore, you can allow some violations of the constraints.\n\t\t\t\tAll constrained positions have to be marked with either a '+' or a '-', where\n**+**\n→\nmeans that the constraint at this position is allowed to be violated.\n**-**\n→\nmeans that the constraint at this position is strict and thus\n**not**\nallowed to be violated.\nExample:\nThe Structure\n(((.((.(((....))))).))).\nis constrained by\nC  Y CG    CG   C\nAllowed violations\n-  - ++    ++   -\nHints about the\n[input format](#input_format)\ncan be found\n[here](#input_format)\n.\n## Maximal number of violations\nIf you do not want to accept constraint violations at all positions where you have allowed\n\t\t\t\tthem, but you want to tolerate violations up to a given total number, you can fix\n\t\t\t\tthis number here.\nExample:\n(same as above)\nAssume you have given the following structure, sequence constraints, and allowed positions where\n\t\t\t\tthe constraints can be violated:\nstructure\n(((.((.(((....))))).))).\nsequence constraints\nGGGGCCGCCC    GGGGGGCCCA\nallowed violations of the constraints\n--+-+++---    ---++-+---\nIf you fix the\nmaximal number of constraint violations in the designed\n\t\t\t\tsequence\nto 3, the constraints are allowed to be not fulfilled on at most 3 positions\n\t\t\t\t(out of the 7 positions, where violations are allowed at all).\nThe parameter constraints are: Input value has to be parsable as Integer.\nDefaults to (999)\n# Parameters for the Stochastic Local Search\n## Objective function\nDuring the SLS, an objective function is needed to increase the folding probability \n\t\t\t\tof the mRNA sequence. One of the following functions or combinations of them can be chosen:\n**mfe:**\nMinimizing the distance of the minimum-free-energy-structure of the \n\t\t\t\t              designed sequence and the wanted structure.\n**prob:**\nMaximizing the probability of the designed sequence folding into the wanted \n\t\t\t\t              structure.\n_(Since this function is quite time consuming, it is just available \n\t\t\t\t\t\t\t  for structures with lengths smaller or equal to 200.)_\n## Probability for accepting bad mutations\nDuring the SLS, mutations to sequence neighbors* that have an minimum free energy (mfe)\n\t\t\t\tstructure with a smaller\n\t\t\t\tdistance to the target structure than the current one are always approved. Furthermore, the SLS is allowed \n\t\t\t\tto move to worse neighbors with a fixed\nprobability for \n\t\t\t\taccepting bad mutations\nto overcome local optima (sequences which are better than all their neighbors \n\t\t\t\tbut not necessarily the globally best solution). A tested neighbor is always retained if it has an mfe \n\t\t\t\tstructure that has a smaller distance to the target one than the current sequence. Otherwise, \n\t\t\t\tit is kept with the fixed probability.\nThe parameter constraints are: Input value has to be parsable as Double.  The value must be greater than or equal to 0 and must be smaller than or equal to 1.\nDefaults to (0.1)\n## Pre-sort candidates for mutation\nThe order, in which the neighbors* of a sequence are tested, can be chosen arbitrarily or depending on a \n\t\t\t\tkind of look-ahead of one selection step. Thereto, candidates are evaluated with an additional energy-based \n\t\t\t\tcriterion and\npre-sorted for mutation\n.\n\t\t\t\tAfter fixing this test order of the neighbors, they are evaluated concerning the actual optimization \n\t\t\t\tcriterion of minimizing the structure distance of the mfe structure of the sequence and the target structure.\n* A sequence neighbor of a sequence is another sequence that differentiates from it\n\t\t\t\teither in one base pair or in an unbound position.\n# Result Parameters\n## Number of Designed Sequences\nThe server can design several sequences for you (up to 50 sequences in single run). The\nNumber of Designed Sequences\nspecifies this number. Please note, if you want the server\n\t\t\t\tto design more than a single sequence, you have to choose the email option below since the computation can \n\t\t\t\tlast some minutes.\nPlease be aware that the designed sequences of a single run might be very similar, which is due to the rather fixed \n\t\t\t\tinitializing sequence.\nThe parameter constraints are: Input value has to be parsable as Integer.  The value must be greater than or equal to 1 and must be smaller than or equal to 50.\nDefaults to (1)\n# Input Examples\n## Hairpin loop\nDesign of a long hairpin loop with soft and hard sequence constraints\nThe\n[example's result](/INFORNA/Result.jsp?toolName=INFORNA&jobID=7154744)\ncan be directly accessed\n[here](/INFORNA/Result.jsp?toolName=INFORNA&jobID=7154744)"
+    }
+  ]
+}

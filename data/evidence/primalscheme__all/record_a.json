@@ -1,0 +1,126 @@
+{
+  "case_id": "primalscheme__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/primalscheme/undefined/None",
+    "created_at": "2026-02-23T16:09:32.653182",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:51:43.564173",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/primalscheme/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "primalscheme",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PrimalScheme"
+      ],
+      "links": [],
+      "webpage": [
+        "http://primalscheme.com/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PrimalScheme is an open-source toolkit and website for designing primer panels for multiplex PCR, enabling low-cost viral genome sequencing. It uses a greedy algorithm to find primers for tiling amplicon generation for multiple reference genomes, supporting a global community of researchers."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Joshua Quick",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Probes and primers",
+          "uri": "http://edamontology.org/topic_0632"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Nucleic acid sites",
+          "uri": "http://edamontology.org/topic_3511"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Primer removal",
+          "uri": "http://edamontology.org/operation_3237"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence trimming",
+          "uri": "http://edamontology.org/operation_3192"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PCR primer design",
+          "uri": "http://edamontology.org/operation_0308"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6dac4393fdfaf890c039"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/primalscheme/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://primalscheme.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:54:24.119343+00:00",
+      "content": "# Getting Started\n### Input files\n* You must provide afastafile (max 10 MB) for each target, up to a maximum of 10 files per scheme.\n* You can provide aligned or unaligned sequences:Aligned inputs will be used directly.Unaligned inputs will be aligned using MAFFT.\n* You should select genomes that are representative of the diversity of the target.\n### Running PrimalScheme\n* Create a job and specify your required parameters using the form above:Amplicon length: Smaller amplicons will be more sensitive but also require more primers.Number of pools: A minimum two pools are required for overlapping amplicon schemes.Minimum base frequency: Bases below this frequency in thefastawill be ignored in primer design.Target overlap: Larger overlap increases the redundancy but increases the number of amplicons.Backtrack: allow the algorithm to try alternative paths to prevent gaps (increases run time).High-GC: increases the min/max primer GC content for high GC genomes.\n* Read and accept the terms and conditions (first visit).\n* Upload yourfastafile(s).\n* Your job will be queued, and running status displayed live.\n* Results will be available for download, and a link will be emailed to you.\n### Primary output files\nFiles required for ordering primers and analysis.\n* primer.bed: A file containing the coordinates and sequence of the primers.\n* reference.fasta: The primary reference genome used for the scheme (first genome in file).\n# Advanced Usage\n## Input files\nIf there are too many genomes,\n[Treemmer](https://github.com/fmenardo/Treemmer)\ncan be used to phylogenetically downsample, increasing the representation of minor clades.\nFor files larger than\n10MB\nit is required to run\nprimalscheme\nlocally. Instructions can be found on the\n[primalscheme GitHub repo](https://github.com/ChrisgKent/primalscheme3)\n.\n## Additional output files\nSupporting files that may be be useful for analysis/debugging.\n* amplicon.bed: A file containing the coordinates of the amplicons.\n* primertrim.amplicon.bed: A file containing the coordinates of the amplicons after primer trimming.\n* plot.html: An interactive plot of the scheme.\n* primer.html: An interactive plot of the primers.\n* {reference}.png: Files containing the interactive scheme plot for each reference genome.\n* config.json: A file containing the detailed run parameters.\n* file.log: Log file for debugging.\n## Using the scheme\n### Ordering Primers\nPrimers can be ordered from a variety of suppliers. We developed\n[bed2idt](https://github.com/ChrisgKent/bed2idt)\nto convert the\nprimer.bed\nfile into an Excel plate ordering template for IDT. Oligos are reorganised into different plates for each pool to make pooling easier. On the IDT website select the product '25 nmole DNA Plate Oligo' in 96 well format. Upload the Excel template and import the plates. Select Plate Type 'PCR', Normalization type 'Normalized Yield' and Quantity(nmol) '10' and then apply settings to all plates.\n### Publishing Schemes\nIf the scheme is useful please consider uploading it to\n[labs.primalscheme](https://labs.primalscheme.com/)\nand make it visible to the community. Instructions on how to do this can be found on the\n[primal-page GitHub repository](https://github.com/ChrisgKent/primal-page)\n.\n### Protocols\nPrimers are designed for PCR conditions described in;\n[nCoV-2019 sequencing protocol v3 (LoCost)](https://dx.doi.org/10.17504/protocols.io.bp2l6n26rgqe/v3)"
+    }
+  ]
+}

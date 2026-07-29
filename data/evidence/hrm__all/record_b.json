@@ -1,0 +1,137 @@
+{
+  "case_id": "hrm__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/hrm/cmd/None",
+    "created_at": "2025-04-02T12:00:40.810722",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:56:13.876449",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/hrm/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "hrm",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "HRM"
+      ],
+      "links": [],
+      "webpage": [
+        "http://homepages.inf.ed.ac.uk/gsanguin/software.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "General statistical inference framework for stochastic transcription-translation networks."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.mybiosoftware.com/hrm-hybrid-regulatory-models.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Andrea Ocone",
+          "email": "A.Ocone@sms.ed.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Systems biology",
+          "uri": "http://edamontology.org/topic_2259"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein expression",
+          "uri": "http://edamontology.org/topic_0108"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular genetics",
+          "uri": "http://edamontology.org/topic_3321"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical inference",
+          "uri": "http://edamontology.org/operation_3658"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827f710e2f3aa0b3b77c9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/hrm/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://homepages.inf.ed.ac.uk/gsanguin/software.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:30:07.996303+00:00",
+      "content": "# Downloadable\nSoftware\nThis page contains some of the software used in the implementation\nsection of\nmy recent publications. More software is available from the\n[PUMA](http://www.bioinf.manchester.ac.uk/resources/puma/)\nwebpage.\n* [Noisy\nPPCA](http://www.cs.man.ac.uk/neill-bin/software/downloadForm.cgi?toolbox=nppca): a matlab package containing the code and demos used in\n\"Accounting for Probe-level Noise in the Processing of Microarray Data\nwith Principal Component Analysis\", G.S., Marta Milo, Magnus Rattray\nand Neil D. Lawrence (also available in R from[PUMA](http://www.bioconductor.org/packages/2.0/bioc/html/puma.html)).\n* [Unsupervised LDA](pcaClust.tar.gz), a matlab package containing an \nimplementation of the model described in my recent paper \"Dimensionality \nreduction of clustered data sets\" (to appear in IEEE TPAMI)\n* [MMG](MMGfiles.zip), a matlab package for a finding submodules of \nmetabolic networks, as described in this[Bioinformatics paper](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/btn066v1).\n* [swRegVariational](swRegVariational.zip)and[swRegExact](swRegExact.tar.gz)a matlab and C packages for inferring\nTF reaction to stress[bioinformatics paper](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/btp138).\n* [multiSwitch](multiSw2.zip)a MATLAB package for combinatorial regulation, described in[Opper and Sanguinetti, Bioinformatics 26(13), 2010](http://bioinformatics.oxfordjournals.org/content/26/13/1623.abstract). A brief documentation can be found[here](multiSwHelp.txt)\n* [TFInfer](TFInfer.html)an open-source package extending and optimising the method described in[Sanguinetti et al, Bioinformatics 22(22):2775-2781 (2006)](http://bioinformatics.oxfordjournals.org/cgi/content/full/22/22/2775?ijkey=Ee6ApFjZ8tb7npO&keytype=ref). An application note describing the software has appeared in[Asif et al, Bioinformatics 26(20), 2010](http://bioinformatics.oxfordjournals.org/content/26/20/2635.abstract).\n* [Multi-task GP classification](Demo_MTL.tar)(method under \nreview), a demo of the MATLAB code developed by[Grigorios Skolidis](mailto:G.Skolidis@sms.ed.ac.uk). You will need some extra files which can be \npublicly downloaded, see instructions in README.txt.\n* [Large scale inference of combinatorial regulation](largeComb.zip), MATLAB package developed by[Shahzad Asif](mailto:shahzad.asif@ed.ac.uk)implementing the work described in this Bioinformatics[paper](http://bioinformatics.oxfordjournals.org/cgi/reprint/btr113).\n* [Inference in hierarchical networks](FFL_code.zip), MATLAB package developed by[Andrea Ocone](mailto:A.Ocone@sms.ed.ac.uk)implementing the work described in this Bioinformatics[paper](http://bioinformatics.oxfordjournals.org/content/27/20/2873.long).\n* [Testing chip-seq histograms](ChIPSeqMMD.tar.gz)developed by[Gabriele Schweikert](mailto:gschweik@inf.ed.ac.uk)[journal link](http://www.biomedcentral.com/1471-2164/14/826/abstract).\n* [Hybrid Regulatory Models](hrm.zip)developed by[Andrea Ocone](mailto:A.Ocone@sms.ed.ac.uk)[journal link](http://bioinformatics.oxfordjournals.org/content/29/7/910).\n* [Multi-task GP regression for inference of pKA](MTLgpr.zip)developed by[Grigorios Skolidis](mailto:g.skolidis@ucl.ac.uk)for the paper Multi-task learning for pKa prediction, Skolidis, Hansen, Sanguinetti and Rupp, in press with Journal of Computer Aided Molecular Design.\n* [DSS](DSS.zip), network inference for oscillatory networks, developed by[Daniel Trejo-Banos](mailto:danieltba@hotmail.com)(paper under review).\n* [MDC](Source_Code_MDC.zip), modular differential connection modelling, developed by[Ronald Begg](mailto:r.begg@hotmail.com)(paper under review)"
+    },
+    {
+      "url": "http://www.mybiosoftware.com/hrm-hybrid-regulatory-models.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:30:12.558050+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

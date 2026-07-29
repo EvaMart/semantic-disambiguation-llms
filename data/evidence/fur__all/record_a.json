@@ -1,0 +1,245 @@
+{
+  "case_id": "fur__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/fur/undefined/None",
+    "created_at": "2026-02-23T16:10:33.814804",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:53:23.091537",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/fur/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "fur",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "fur"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/evolbioinf/fur"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The program fur takes as input a set of target genome sequences and a set of related genome sequences, the neighbors. It returns the sequence regions common to all targets that are absent form the neighbors. Such regions can be used as candidate genetic markers."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence record",
+            "uri": "http://edamontology.org/data_2887"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence",
+            "uri": "http://edamontology.org/data_2977"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Biomedical science",
+          "uri": "http://edamontology.org/topic_3344"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid comparison",
+          "uri": "http://edamontology.org/operation_2998"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/fur/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/evolbioinf/fur",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:54:29.990290+00:00",
+      "repo_metadata": {
+        "id": 274595084,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNzQ1OTUwODQ=",
+        "name": "fur",
+        "full_name": "EvolBioInf/fur",
+        "private": false,
+        "owner": {
+          "login": "EvolBioInf",
+          "id": 7930865,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjc5MzA4NjU=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7930865?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/EvolBioInf",
+          "html_url": "https://github.com/EvolBioInf",
+          "followers_url": "https://api.github.com/users/EvolBioInf/followers",
+          "following_url": "https://api.github.com/users/EvolBioInf/following{/other_user}",
+          "gists_url": "https://api.github.com/users/EvolBioInf/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/EvolBioInf/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/EvolBioInf/subscriptions",
+          "organizations_url": "https://api.github.com/users/EvolBioInf/orgs",
+          "repos_url": "https://api.github.com/users/EvolBioInf/repos",
+          "events_url": "https://api.github.com/users/EvolBioInf/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/EvolBioInf/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/EvolBioInf/fur",
+        "description": "Find Unique genomic Regions",
+        "fork": false,
+        "url": "https://api.github.com/repos/EvolBioInf/fur",
+        "forks_url": "https://api.github.com/repos/EvolBioInf/fur/forks",
+        "keys_url": "https://api.github.com/repos/EvolBioInf/fur/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/EvolBioInf/fur/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/EvolBioInf/fur/teams",
+        "hooks_url": "https://api.github.com/repos/EvolBioInf/fur/hooks",
+        "issue_events_url": "https://api.github.com/repos/EvolBioInf/fur/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/EvolBioInf/fur/events",
+        "assignees_url": "https://api.github.com/repos/EvolBioInf/fur/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/EvolBioInf/fur/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/EvolBioInf/fur/tags",
+        "blobs_url": "https://api.github.com/repos/EvolBioInf/fur/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/EvolBioInf/fur/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/EvolBioInf/fur/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/EvolBioInf/fur/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/EvolBioInf/fur/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/EvolBioInf/fur/languages",
+        "stargazers_url": "https://api.github.com/repos/EvolBioInf/fur/stargazers",
+        "contributors_url": "https://api.github.com/repos/EvolBioInf/fur/contributors",
+        "subscribers_url": "https://api.github.com/repos/EvolBioInf/fur/subscribers",
+        "subscription_url": "https://api.github.com/repos/EvolBioInf/fur/subscription",
+        "commits_url": "https://api.github.com/repos/EvolBioInf/fur/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/EvolBioInf/fur/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/EvolBioInf/fur/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/EvolBioInf/fur/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/EvolBioInf/fur/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/EvolBioInf/fur/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/EvolBioInf/fur/merges",
+        "archive_url": "https://api.github.com/repos/EvolBioInf/fur/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/EvolBioInf/fur/downloads",
+        "issues_url": "https://api.github.com/repos/EvolBioInf/fur/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/EvolBioInf/fur/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/EvolBioInf/fur/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/EvolBioInf/fur/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/EvolBioInf/fur/labels{/name}",
+        "releases_url": "https://api.github.com/repos/EvolBioInf/fur/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/EvolBioInf/fur/deployments",
+        "created_at": "2020-06-24T06:42:35Z",
+        "updated_at": "2026-05-09T12:48:18Z",
+        "pushed_at": "2026-03-18T14:41:17Z",
+        "git_url": "git://github.com/EvolBioInf/fur.git",
+        "ssh_url": "git@github.com:EvolBioInf/fur.git",
+        "clone_url": "https://github.com/EvolBioInf/fur.git",
+        "svn_url": "https://github.com/EvolBioInf/fur",
+        "homepage": null,
+        "size": 968,
+        "stargazers_count": 33,
+        "watchers_count": 33,
+        "language": "Go",
+        "has_issues": true,
+        "has_projects": false,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 5,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 8,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 5,
+        "open_issues": 8,
+        "watchers": 33,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "EvolBioInf",
+          "id": 7930865,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjc5MzA4NjU=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7930865?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/EvolBioInf",
+          "html_url": "https://github.com/EvolBioInf",
+          "followers_url": "https://api.github.com/users/EvolBioInf/followers",
+          "following_url": "https://api.github.com/users/EvolBioInf/following{/other_user}",
+          "gists_url": "https://api.github.com/users/EvolBioInf/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/EvolBioInf/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/EvolBioInf/subscriptions",
+          "organizations_url": "https://api.github.com/users/EvolBioInf/orgs",
+          "repos_url": "https://api.github.com/users/EvolBioInf/repos",
+          "events_url": "https://api.github.com/users/EvolBioInf/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/EvolBioInf/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 5,
+        "subscribers_count": 4
+      },
+      "readme_content": "# [`fur`](https://owncloud.gwdg.de/index.php/s/6PpPRqNzLpSbtGq): Find Unique Regions\n## Description\nThe program `fur` takes as input a set of target genome sequences and\na set of related genome sequences, the neighbors. It returns the\nsequence regions common to all targets that are absent form the\nneighbors. Such regions can be used as candidate genetic markers.\n## Authors\n[Bernhard Haubold](http://guanine.evolbio.mpg.de/), [Beatriz Vieira\nMourato](https://beatrizvm.github.io/), and [Ivan\nTsers](https://github.com/IvanTsers/).\n## Make the Programs\nIf you are on an Ubuntu system like Ubuntu on\n[wsl](https://learn.microsoft.com/en-us/windows/wsl/install) under\nMS-Windows or the [Ubuntu Docker\ncontainer](https://hub.docker.com/_/ubuntu), you can clone the\nrepository and change into it.\n\n`git clone https://github.com/evolbioinf/fur`  \n`cd fur`\n\nThen install the additional dependencies by running the script\n[`setup.sh`](scripts/setup.sh).\n\n`bash scripts/setup.sh`\n\nMake the programs.\n\n`make`\n\nThe directory `bin` now contains the binaries.\n## Docker Container\nAs an alternative to building `fur`, we also post it as a [docker\n  container](https://hub.docker.com/r/haubold/fox). The container\n  includes all programs needed to work through the tutorial at the end\n  of the [documentation](https://owncloud.gwdg.de/index.php/s/6PpPRqNzLpSbtGq) in `~/furDoc.pdf`.\n  \n`docker pull haubold/fox`  \n`docker run -it --detach-keys=\"ctrl-@\" fox`\n\n## License\n[GNU General Public License](https://www.gnu.org/licenses/gpl.html)\n\n## References\n\nHaubold, B., Klötzl, F., Hellberg, L., Thompson, D., & Cavalar, M. (2021). [Fur: Find unique genomic regions for diagnostic PCR](https://academic.oup.com/bioinformatics/article/37/15/2081/6124302). *Bioinformatics*, 37(15), 2081-2087.\n\nVieira Mourato, B., Tsers, I., Denker, S., Klötzl, F., & Haubold, B. (2024). [Marker discovery in the large](https://academic.oup.com/bioinformaticsadvances/article/4/1/vbae113/7721998). *Bioinformatics Advances*, 4(1), vbae113.\n"
+    }
+  ]
+}

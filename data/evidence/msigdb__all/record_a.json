@@ -1,0 +1,144 @@
+{
+  "case_id": "msigdb__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/msigdb/undefined/None",
+    "created_at": "2026-02-23T16:08:22.355595",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:49:01.045925",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/msigdb/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "msigdb",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GSVA"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.gsea-msigdb.org/gsea/msigdb"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "GSVA is a method for performing gene set enrichment analysis. It is used to determine whether a defined set of genes shows statistically significant, concordant differences in expression between two or more biological conditions."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Yuqin Pan",
+          "email": "panyuqin01@163.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Shukui Wang",
+          "email": "sk_wang@njmu.edu.cn",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Endocrinology and metabolism",
+          "uri": "http://edamontology.org/topic_3407"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": null,
+          "uri": "http://edamontology.org/topic_4028"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Differential gene expression profiling",
+          "uri": "http://edamontology.org/operation_3223"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Essential dynamics",
+          "uri": "http://edamontology.org/operation_3891"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene-set enrichment analysis",
+          "uri": "http://edamontology.org/operation_2436"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d664393fdfaf890bd84"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/msigdb/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.gsea-msigdb.org/gsea/msigdb",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:37:50.044015+00:00",
+      "content": "## Overview\nThe Molecular Signatures Database (MSigDB) is a resource of tens of thousands of annotated gene sets for use with GSEA software, \n      divided into\n[Human](/gsea/msigdb/human/collections.jsp)\nand\n[Mouse](/gsea/msigdb/mouse/collections.jsp)\ncollections.\n      From this web site, you can\n* **Examine**a gene set and its annotations.  See, for example, the[HALLMARK_APOPTOSIS human gene set page](/gsea/msigdb/human/geneset/HALLMARK_APOPTOSIS.html?ex=1).\n* **Browse**gene sets by name or collection.\n* **Search**for gene sets by keyword.\n* **Investigate**gene sets:**Compute overlaps**between your gene set and gene sets in MSigDB.**Categorize**members of a gene set by gene families.**View the expression profile**of a gene set in a provided public expression compendia.Investigate the gene set in the online**biological network repository NDEx**\n* [Download](/gsea/downloads.jsp#msigdb)gene sets.\n## License Terms\nGSEA and MSigDB are available for use under\n[these license terms](/gsea/license_terms_list.jsp)\n.\nPlease\n[register](/gsea/register.jsp?next=index.jsp)\nto download the GSEA software and the MSigDB gene sets, \n      and to use our web tools. After registering, you can log in at any time using your email address. Registration is free. \n      Its only purpose is to help us track usage for reports to our funding agencies.\n## Current Version\nHuman MSigDB v2026.1.Hs updated January 2026.\n[Release notes](https://docs.gsea-msigdb.org/#MSigDB/Release_Notes/MSigDB_2026.1.Hs/)\n.\nMouse MSigDB v2026.1.Mm updated January 2026.\n[Release notes](https://docs.gsea-msigdb.org/#MSigDB/Release_Notes/MSigDB_2026.1.Mm/)\n.\n## Citing the MSigDB\nTo cite your use of the Molecular Signatures Database (MSigDB), a joint project of UC San Diego and Broad Institute, \n      please reference\n[Subramanian, Tamayo, et al. \n      (2005, PNAS)](https://www.pnas.org/content/102/43/15545)\nand \n      one or more of the following as appropriate:\n[Liberzon, et al. (2011, Bioinformatics)](https://doi.org/10.1093/bioinformatics/btr260)\n,\n[Liberzon, et al. (2015, Cell Systems)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4707969/)\n, \n      and also the source for the gene set as listed on the gene set page.  If you use Mouse MSigDB, please also cite\n[Castanza, et al. (2023, Nature Methods)](https://doi.org/10.1038/s41592-023-02014-7)\n.\n## Funding\nGSEA and MSigDB are supported by a grant from the National Cancer Institute of the NIH."
+    }
+  ]
+}

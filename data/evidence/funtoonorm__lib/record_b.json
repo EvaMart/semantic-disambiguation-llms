@@ -1,0 +1,156 @@
+{
+  "case_id": "funtoonorm__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-funtoonorm/lib/1.26.0,bioconductor/funtoonorm/lib/1.31.0,bioconductor/funtoonorm/lib/1.35.0",
+    "data": {
+      "name": "bioconductor-funtoonorm",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.26.0",
+        "1.35.0",
+        "1.31.0"
+      ],
+      "label": [
+        "bioconductor-funtoonorm",
+        "funtooNorm"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/funtooNorm",
+        "https://bioconductor.org/packages/3.18/bioc/html/funtooNorm.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/funtooNorm_1.26.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/funtooNorm/funtooNorm_1.26.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/funtooNorm_1.26.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-funtoonorm/bioconductor-funtoonorm_1.26.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/funtooNorm",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/funtooNorm_1.26.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/funtooNorm/funtooNorm_1.26.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/funtooNorm_1.26.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-funtoonorm/bioconductor-funtoonorm_1.26.0_src_all.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Provides a function to normalize Illumina Infinium Human Methylation 450 BeadChip (Illumina 450K), correcting for tissue and/or cell type."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "IlluminaHumanMethylation450kmanifest",
+        "graphics",
+        "bioconductor-minfi >=1.48.0,<1.49.0",
+        "minfi",
+        "r-pls",
+        "matrixStats",
+        "pls",
+        "grDevices",
+        "bioconductor-illuminahumanmethylation450kanno.ilmn12.hg19 >=0.6.0,<0.7.0",
+        "GenomeInfoDb",
+        "methods",
+        "IlluminaHumanMethylation450kanno.ilmn12.hg19",
+        "r-matrixstats",
+        "bioconductor-illuminahumanmethylation450kmanifest >=0.4.0,<0.5.0",
+        "r-base",
+        "stats",
+        "R(>= 3.4)",
+        "bioconductor-genomeinfodb >=1.38.0,<1.39.0"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-funtoonorm/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-funtoonorm/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Kathleen Klein",
+          "email": "kathleen.klein@mail.mcgill.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "funtoonorm"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/funtooNorm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:21:41.907634+00:00",
+      "content": "# funtooNorm\nThis is the\n**released**\nversion of funtooNorm; for the devel version, see\n[funtooNorm](/packages/devel/bioc/html/funtooNorm.html)\n.\n## Normalization Procedure for Infinium HumanMethylation450 BeadChip Kit\n**Bioconductor version:**\nRelease (3.23)\nProvides a function to normalize Illumina Infinium Human Methylation 450 BeadChip (Illumina 450K), correcting for tissue and/or cell type.\n**Author:**\nCelia Greenwood <celia.greenwood at mcgill.ca>,Stepan Grinek <stepan.grinek at ladydavis.ca>, Maxime Turgeon <maxime.turgeon at mail.mcgill.ca>, Kathleen Klein <kathleen.klein at mail.mcgill.ca>\n**Maintainer:**\nKathleen Klein <kathleen.klein at mail.mcgill.ca>\n**Citation (from within R, entercitation(\"funtooNorm\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"funtooNorm\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\n### Details\nbiocViews\n[DNAMethylation](../../BiocViews.html#___DNAMethylation)\n,\n[Normalization](../../BiocViews.html#___Normalization)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.36.0\nIn Bioconductor since\nBioC 3.5 (R-3.4) (9 years)\nLicense\nGPL-3\nDepends\nR (>= 3.4)\nImports\n[pls](http://cran.rstudio.com/web/packages/pls/index.html)\n,\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[minfi](../../bioc/html/minfi.html)\n, methods,\n[IlluminaHumanMethylation450kmanifest](../../data/annotation/html/IlluminaHumanMethylation450kmanifest.html)\n,\n[IlluminaHumanMethylation450kanno.ilmn12.hg19](../../data/annotation/html/IlluminaHumanMethylation450kanno.ilmn12.hg19.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n, grDevices, graphics, stats\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/funtooNorm.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:21:44.530441+00:00",
+      "content": "# funtooNorm\nThis package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[funtooNorm](/packages/funtooNorm/)\n.\n## Normalization Procedure for Infinium HumanMethylation450 BeadChip Kit\n**Bioconductor version:**\n3.18\nProvides a function to normalize Illumina Infinium Human Methylation 450 BeadChip (Illumina 450K), correcting for tissue and/or cell type.\n**Author:**\nCelia Greenwood <celia.greenwood at mcgill.ca>,Stepan Grinek <stepan.grinek at ladydavis.ca>, Maxime Turgeon <maxime.turgeon at mail.mcgill.ca>, Kathleen Klein <kathleen.klein at mail.mcgill.ca>\n**Maintainer:**\nKathleen Klein <kathleen.klein at mail.mcgill.ca>\n**Citation (from within R, entercitation(\"funtooNorm\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"funtooNorm\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\n### Details\nbiocViews\n[DNAMethylation](../../BiocViews.html#___DNAMethylation)\n,\n[Normalization](../../BiocViews.html#___Normalization)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.26.0\nIn Bioconductor since\nBioC 3.5 (R-3.4) (7 years)\nLicense\nGPL-3\nDepends\nR (>= 3.4)\nImports\npls, matrixStats,\n[minfi](../../bioc/html/minfi.html)\n, methods,\n[IlluminaHumanMethylation450kmanifest](../../data/annotation/html/IlluminaHumanMethylation450kmanifest.html)\n,\n[IlluminaHumanMethylation450kanno.ilmn12.hg19](../../data/annotation/html/IlluminaHumanMethylation450kanno.ilmn12.hg19.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n, grDevices, graphics, stats\nSystem Requirements\nURL\n<>\nSee More\nSuggests\nprettydoc,\n[minfiData](../../data/experiment/html/minfiData.html)\n, knitr, rmarkdown\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/funtooNorm/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/funtooNorm",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:21:47.426937+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-funtoonorm/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:21:48.071246+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nfuntoonorm\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nfuntoonorm\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nfuntoonorm\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nfuntoonorm\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nfuntoonorm\n:\n<\ntag\n>\n(see\n[bioconductor-funtoonorm/tags](https://quay.io/repository/biocontainers/bioconductor-funtoonorm?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-funtoonorm/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-funtoonorm/README.html)"
+    }
+  ]
+}

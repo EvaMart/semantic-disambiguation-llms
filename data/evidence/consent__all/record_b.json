@@ -1,0 +1,535 @@
+{
+  "case_id": "consent__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/consent-correct/cmd/None,bioconda_recipes/consent/cmd/2.2.2,github/CONSENT/None/v2.2.2",
+    "data": {
+      "name": "consent-correct",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "v2.2.2",
+        "2.2.2",
+        "v2.2.1",
+        "v1.1",
+        "v1.1.1",
+        "v2.2",
+        "v2.1",
+        "v1.0",
+        "v1.2",
+        "None",
+        "v2.0",
+        "v1.1.2"
+      ],
+      "label": [
+        "consent",
+        "CONSENT"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/morispi/CONSENT",
+        "https://doi.org/10.1038/s41598-020-80757-5"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/morispi/CONSENT",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CONSENT (Scalable long read self-correction and assembly polishing with multiple sequence alignment) is a self-correction method for long reads. It works by, first, computing overlaps between the long reads, in order to define an alignment pile (i.e. a set of overlapping reads used for correction) for each read. Each read's alignment pile is then further divided into smaller windows, that are corrected idependently. First, a multiple alignment strategy is used in order to compute consensus. Then, this consensus is further polished with a local de Bruijn graph, in order to get rid of the remaining errors. Additionally to error correction, CONSENT can also perform assembly polishing.",
+        "Scalable long read self-correction and assembly polishing with multiple sequence alignment."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "coreutils",
+        "minimap2"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/consent/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/consent/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://github.com/morispi/CONSENT",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/morispi/CONSENT/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "AGPL-3.0",
+          "url": null
+        },
+        {
+          "name": "AGPL-3.0-or-later",
+          "url": null
+        },
+        {
+          "name": "GNU Affero General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/agpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Pierre Morisse",
+          "email": "pierre.morisse@inria.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Pierre-Morisse",
+          "email": "pierre.morisse2@univ-rouen.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure analysis",
+          "uri": "http://edamontology.org/topic_0081"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Informatics",
+          "uri": "http://edamontology.org/topic_0605"
+        },
+        {
+          "vocabulary": "",
+          "term": "ngs",
+          "uri": "https://github.com/topics/ngs"
+        },
+        {
+          "vocabulary": "",
+          "term": "correction",
+          "uri": "https://github.com/topics/correction"
+        },
+        {
+          "vocabulary": "",
+          "term": "long-reads",
+          "uri": "https://github.com/topics/long-reads"
+        },
+        {
+          "vocabulary": "",
+          "term": "long",
+          "uri": "https://github.com/topics/long"
+        },
+        {
+          "vocabulary": "",
+          "term": "reads",
+          "uri": "https://github.com/topics/reads"
+        },
+        {
+          "vocabulary": "",
+          "term": "self-correction",
+          "uri": "https://github.com/topics/self-correction"
+        },
+        {
+          "vocabulary": "",
+          "term": "self",
+          "uri": "https://github.com/topics/self"
+        },
+        {
+          "vocabulary": "",
+          "term": "msa",
+          "uri": "https://github.com/topics/msa"
+        },
+        {
+          "vocabulary": "",
+          "term": "multiple-sequence-alignment",
+          "uri": "https://github.com/topics/multiple-sequence-alignment"
+        },
+        {
+          "vocabulary": "",
+          "term": "consensus",
+          "uri": "https://github.com/topics/consensus"
+        },
+        {
+          "vocabulary": "",
+          "term": "contigs",
+          "uri": "https://github.com/topics/contigs"
+        },
+        {
+          "vocabulary": "",
+          "term": "assembly",
+          "uri": "https://github.com/topics/assembly"
+        },
+        {
+          "vocabulary": "",
+          "term": "polishing",
+          "uri": "https://github.com/topics/polishing"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "De-novo assembly",
+          "uri": "http://edamontology.org/operation_0524"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Local alignment",
+          "uri": "http://edamontology.org/operation_0495"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Multiple sequence alignment",
+          "uri": "http://edamontology.org/operation_0492"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67e2dc81ac7ee6cb57891300",
+        "67c82ea510e2f3aa0b3ba68f"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "consent",
+        "CONSENT"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/morispi/CONSENT",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:44:00.274782+00:00",
+      "repo_metadata": {
+        "id": 144214397,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNDQyMTQzOTc=",
+        "name": "CONSENT",
+        "full_name": "morispi/CONSENT",
+        "private": false,
+        "owner": {
+          "login": "morispi",
+          "id": 26629273,
+          "node_id": "MDQ6VXNlcjI2NjI5Mjcz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/26629273?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/morispi",
+          "html_url": "https://github.com/morispi",
+          "followers_url": "https://api.github.com/users/morispi/followers",
+          "following_url": "https://api.github.com/users/morispi/following{/other_user}",
+          "gists_url": "https://api.github.com/users/morispi/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/morispi/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/morispi/subscriptions",
+          "organizations_url": "https://api.github.com/users/morispi/orgs",
+          "repos_url": "https://api.github.com/users/morispi/repos",
+          "events_url": "https://api.github.com/users/morispi/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/morispi/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/morispi/CONSENT",
+        "description": "Scalable long read self-correction and assembly polishing with multiple sequence alignment",
+        "fork": false,
+        "url": "https://api.github.com/repos/morispi/CONSENT",
+        "forks_url": "https://api.github.com/repos/morispi/CONSENT/forks",
+        "keys_url": "https://api.github.com/repos/morispi/CONSENT/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/morispi/CONSENT/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/morispi/CONSENT/teams",
+        "hooks_url": "https://api.github.com/repos/morispi/CONSENT/hooks",
+        "issue_events_url": "https://api.github.com/repos/morispi/CONSENT/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/morispi/CONSENT/events",
+        "assignees_url": "https://api.github.com/repos/morispi/CONSENT/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/morispi/CONSENT/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/morispi/CONSENT/tags",
+        "blobs_url": "https://api.github.com/repos/morispi/CONSENT/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/morispi/CONSENT/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/morispi/CONSENT/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/morispi/CONSENT/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/morispi/CONSENT/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/morispi/CONSENT/languages",
+        "stargazers_url": "https://api.github.com/repos/morispi/CONSENT/stargazers",
+        "contributors_url": "https://api.github.com/repos/morispi/CONSENT/contributors",
+        "subscribers_url": "https://api.github.com/repos/morispi/CONSENT/subscribers",
+        "subscription_url": "https://api.github.com/repos/morispi/CONSENT/subscription",
+        "commits_url": "https://api.github.com/repos/morispi/CONSENT/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/morispi/CONSENT/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/morispi/CONSENT/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/morispi/CONSENT/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/morispi/CONSENT/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/morispi/CONSENT/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/morispi/CONSENT/merges",
+        "archive_url": "https://api.github.com/repos/morispi/CONSENT/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/morispi/CONSENT/downloads",
+        "issues_url": "https://api.github.com/repos/morispi/CONSENT/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/morispi/CONSENT/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/morispi/CONSENT/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/morispi/CONSENT/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/morispi/CONSENT/labels{/name}",
+        "releases_url": "https://api.github.com/repos/morispi/CONSENT/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/morispi/CONSENT/deployments",
+        "created_at": "2018-08-09T23:47:17Z",
+        "updated_at": "2026-03-22T21:07:05Z",
+        "pushed_at": "2024-02-06T19:23:34Z",
+        "git_url": "git://github.com/morispi/CONSENT.git",
+        "ssh_url": "git@github.com:morispi/CONSENT.git",
+        "clone_url": "https://github.com/morispi/CONSENT.git",
+        "svn_url": "https://github.com/morispi/CONSENT",
+        "homepage": "https://doi.org/10.1038/s41598-020-80757-5",
+        "size": 16717,
+        "stargazers_count": 55,
+        "watchers_count": 55,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 5,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 22,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "assembly",
+          "consensus",
+          "contigs",
+          "correction",
+          "long",
+          "long-reads",
+          "msa",
+          "multiple-sequence-alignment",
+          "ngs",
+          "polishing",
+          "reads",
+          "self",
+          "self-correction"
+        ],
+        "visibility": "public",
+        "forks": 5,
+        "open_issues": 22,
+        "watchers": 55,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 5,
+        "subscribers_count": 4
+      },
+      "readme_content": "# CONSENT\n\nCONSENT (Scalable long read self-correction and assembly polishing with multiple sequence alignment) is a self-correction method for long reads.\nIt works by, first, computing overlaps between the long reads, in order to define an alignment pile (i.e. a set of overlapping reads used for\ncorrection) for each read. Each read's alignment pile is then further divided into smaller windows, that are corrected idependently.\nFirst, a multiple alignment strategy is used in order to compute consensus. Then, this consensus is further polished with a local de Bruijn\ngraph, in order to get rid of the remaining errors.\nAdditionally to error correction, CONSENT can also perform assembly polishing.\n\nRequirements\n--------------\n\n  - A Linux based operating system.\n  - Python3.\n  - g++, minimum version 5.5.0.\n  - CMake, minimum version 2.8.2.\n  - Minimap2 available through you path.\n  \nInstallation\n--------------\n\nClone the CONSENT repository, along with its submodules with:\n\n  ```bash\n  git clone --recursive https://github.com/morispi/CONSENT\n  ```\n\nThen run the install.sh script:\n\n  ```bash\n  ./install.sh\n  ```\n\nIf you do not already have minimap2 available through your path, you can then run:\n\n```bash\nexport PATH=$PWD/minimap2:$PATH\n```\n\nCONSENT should then be able to run.\n\nGetting started\n--------------\n\nAn example dataset (10x of simulated PacBio reads, raw assembly, and reference genome) is provided in the `example` folder.\n\nPlease run the following commands to try out CONSENT on this example.\n\n### Self-correction\n\nTo perform self-correction on the example dataset, run the following command:\n\n`./CONSENT-correct --in example/reads.fasta --out example/correctedReads.fasta --type PB`\n\nThis should take about 2 min and use up to 750 MB of RAM, using 4 cores.\n\n### Polishing\n\nTo perform assembly polishing on the example dataset, run the following command:\n\n`./CONSENT-polish --contigs example/rawAssembly.fasta --reads example/reads.fasta --out example/polishedAssembly.fasta`\n\nThis should take about 15 sec and use at most 150 MB of RAM, using 4 cores.\n\n\n  \nRunning CONSENT\n--------------\n\n### Self-correction\n\nTo run CONSENT for long reads self-correction, run the following command:\n\n`./CONSENT-correct --in longReads.fast[a|q] --out result.fasta --type readsTechnology`\n\n  - longReads.fast[a|q]:\tfasta or fastq file of long reads to .\n  - result.fasta:\t\tfasta file where to output the corrected long reads.\n  - readsTechnology:\tIndicate whether the long reads are from PacBio (--type PB) or Oxford Nanopore (--type ONT)\n\n\n### Polishing\n\nTo run CONSENT for assembly polishing, run the followning command:\n\n`./CONSENT-polish --contigs contigs.fast[a|q] --reads longReads.fast[a|q] --out result.fasta`\n\n  - contigs.fast[a|q]:\t\tfasta or fastq file of contigs to polish.\n  - longReads.fast[a|q]:\tfasta or fastq file of long reads to use for polishing.\n  - result.fasta:\t\tfasta file where to output the polished contigs.\n\n### Options\n\n      --windowSize INT, -l INT:      Size of the windows to process. (default: 500)\n      --minSupport INT, -s INT:      Minimum support to consider a window for correction. (default: 4)\n      --maxSupport INT, -S INT:      Maximum number of overlaps to include in a pile. (default: 150)\n      --maxMSA INT, -M:              Maximum number of sequences to include into the MSA. (default: 150)\n      --merSize INT, -k INT:         k-mer size for chaining and polishing. (default: 9)\n      --solid INT, -f INT:           Minimum number of occurrences to consider a k-mer as solid during polishing. (default: 4)\n      --anchorSupport INT, -c INT:   Minimum number of sequences supporting (Ai) - (Ai+1) to keep the two anchors in the chaining. (default: 8)\n      --minAnchors INT, -a INT:      Minimum number of anchors in a window to allow consensus computation. (default: 2)\n      --windowOverlap INT, -o INT:   Overlap size between consecutive windows. (default: 50)\n      --nproc INT, -j INT:           Number of processes to run in parallel (default: number of cores).\n      --minimapIndex INT, -m INT:    Split minimap2 index every INT input bases (default: 500M).\n      --tmpdir STRING, -t STRING:    Path where to store the temporary overlaps file (default: working directory, as Alignments_dateTimeStamp.paf).\n      --help, -h:                    Print this help message.\n\nNotes\n--------------\n\nCONSENT has been developed and tested on x86-64 GNU/Linux.          \nSupport for any other platform has not been tested.\n\nAuthors\n--------------\n\nPierre Morisse, Camille Marchet, Antoine Limasset, Arnaud Lefebvre and Thierry Lecroq.\n\nReference\n--------------\n\nMorisse, P., Marchet, C., Limasset, A. et al. Scalable long read self-correction and assembly polishing with multiple sequence alignment. Sci Rep 11, 761 (2021). https://doi.org/10.1038/s41598-020-80757-5\n\nContact\n--------------\n\nYou can report problems and bugs to pierre[dot]morisse[at]inria[dot]fr\n"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-020-80757-5",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:44:03.422371+00:00",
+      "content": "### Impact of the segmentation strategy\nBefore comparing CONSENT to state-of-the-art self-correction tools, we first validate our segmentation strategy. To this aim, we simulated a 50x coverage of long reads from\n_E.coli_\n, with a 12% error rate, using SimLoRD\n[25](/articles/s41598-020-80757-5#ref-CR25)\n. The following parameters were used for the simulation:\n–probability-threshold 0.3\n–prob-ins 0.145\n–prob-del 0.06\n, and\n–prob-sub 0.02\n. We then ran the CONSENT pipeline, with, and without the segmentation strategy. Results of this experiment are given in Supplementary Table\n[1](/articles/s41598-020-80757-5#MOESM1)\n. We obtained these results using ELECTOR\n[26](/articles/s41598-020-80757-5#ref-CR26)\n, a tool specifically designed to precisely measure correction accuracy on simulated data. In particular, ELECTOR reports metrics such as recall (number of modified bases among erroneous bases in the original data), precision (number of properly corrected bases among bases modified by the error-correction tool), and error rate before and after correction. These results show that, compared to the regular MSA implementation, our segmentation strategy allows a 47x speedup, reducing the runtime from 5 h 31 min to 7 min. Moreover, our segmentation strategy also allows to reach lower memory consumption and higher quality. In particular, the post-correction error rate is decreased by 1.77x, and the precision increases by almost 0.15%. This gain in quality can be explained by the fact that our segmentation strategy allows to get rid of spurious sequences and thus to compute more accurate alignments and consensus.\n### Comparison to the state-of-the-art\nWe compare CONSENT against state-of-the-art error correction methods. We include the following tools in the benchmark: Canu, Daccord, FLAS, and MECAT. We voluntarily exclude LoRMA from the comparison, as it tends to aggressively split the reads, and thus produce reads that are usually shorter than 900 bp. We however report LoRMA’s result in Supplementary Tables\n[S3](/articles/s41598-020-80757-5#MOESM1)\nand\n[S4](/articles/s41598-020-80757-5#MOESM1)\n. We also exclude hybrid error correction tools from the benchmark, as we believe it makes more sense to only compare self-correction tools. We performed experiments both on simulated and real data. We ran all tools with default or recommended parameters, and with a number of threads corresponding to the maximum number of cores available on the systems experiments were performed on. For CONSENT, we set the minimum support to define a window to 3, the window size to 500, the overlap size between consecutive windows to 50, the\n_k_\n-mer size used for chaining and polishing to 9, the solidity threshold for\n_k_\n-mers to 4, and the solidity threshold for the anchors chain computation to 8. Additionally, only windows for which at least two anchors could be found during the segmentation algorithm were processed.\n#### Datasets\nFor our experiments, we used simulated PacBio long reads, as well as real PacBio and ONT long reads. PacBio simulated reads were generated with SimLoRD, using the previously mentioned parameters. We generated two datasets with a 12% error rate for\n_E. coli_\n,\n_S. cerevisiae_\nand\n_C. elegans_\n: one with a 30x coverage, and one with a 60x coverage, corresponding to typical sequencing depths in current long reads experiments. As for the real data, we used a 89x coverage dataset from\n_S. cerevisiae_\n, a 63x coverage dataset from\n_D. melanogaster_\n, and a 29x coverage from\n_H. sapiens_\nchr 1, containing ultra-long reads, reaching lengths up to 340 kbp. Human data were sequenced by\n[2](/articles/s41598-020-80757-5#ref-CR2)\n] and are publicly available with accession number PRJEB23027 (release 4).\n_D. melanogaster_\ndata are publicly available with accession number SRX3676783. Real\n_S. cerevisiae_\ndata are publicly available with accession number SRR9617898. Further details for all the datasets are given in Supplementary Table\n[S1](/articles/s41598-020-80757-5#MOESM1)\n. We used the reference genomes K-12 substr. MG1655 for\n_E. coli_\n, S288C for\n_S. cerevisiae_\n, Bristol N2 for\n_C. elegans_\n, BDGP Release 6 for\n_D. melanogaster_\n, and GRCh38 for\n_H. sapiens_\n. Further details on the reference sequences are given in Supplementary Table\n[S2](/articles/s41598-020-80757-5#MOESM1)\n.\n#### Comparison on simulated data\nTo precisely assess the accuracy of the different correction methods, we first tested them on the simulated PacBio datasets. ELECTOR was used to evaluate the correction accuracy of each method. Correction statistics of all the aforementioned tools on the different datasets, along with their runtime and memory consumption, are given in Table\n[1](/articles/s41598-020-80757-5#Tab1)\n. For methods having distinct, easily identifiable, steps for overlapping and correction (\n_i.e._\nDaccord, MECAT and CONSENT), we additionally report runtime and memory consumption of these two processes apart. We ran all the correction experiments on a computer equipped with 16 2.39 GHz cores and 32 GB of RAM. All tools were thus run with 16 threads.\n**Table 1 Metrics output by ELECTOR on the simulated PacBio datasets.**\nDaccord clearly performed the best in terms of number of bases and quality, outperforming all the other methods on the\n_E. coli_\nand the\n_S. cerevisiae_\ndatasets. However, the overlapping step, relying on actual alignment of the long reads against each other, consumed high amounts of memory, 3x to 11x more than CONSENT or MECAT mapping strategies. As a result, Daccord could not scale to the\n_C. elegans_\ndatasets, DALIGNER reporting an error upon start, even when run on a cluster node equipped with 128 GB of RAM. On the contrary, Canu displayed the highest error rates on all the datasets, except on the\n_C. elegans_\ndataset with a 30x coverage, but consumed relatively stable, low amounts of memory. In particular, on the two\n_C. elegans_\ndatasets, it displayed the lowest memory consumption among all the other methods.\nMECAT performed the best in terms of runtime, outperforming all the other tools on all the datasets. Its overlapping strategy was also highly efficient, and displayed the lowest memory consumption among all the other strategies, on all the datasets. However, compared to Minimap2 (the overlapping strategy adopted in CONSENT) MECAT’s overlapping strategy displayed higher runtimes, although it remained faster than Daccord’s DALIGNER. Minimap2’s memory consumption, however, was larger than that of MECAT’s overlapping strategy, on all the datasets. The memory consumption of Minimap2 can nonetheless easily be reduced, at the expense of a slightly larger runtime, by decreasing the size of the index used for computing the overlaps, which CONSENT sets to 1 Gbp by default.\nCompared to both FLAS and CONSENT, MECAT displayed lower number of bases on all the datasets. As for FLAS, this can be explained by the fact that it is a MECAT wrapper, allowing to retrieve additional overlaps, and thus correct a greater number long reads. As a result, since it relies on MECAT’s error correction strategy, FLAS displayed highly similar memory consumption. Runtime was however higher, due to the additional steps allowing to retrieve supplementary overlaps, and to the resulting higher number of reads to correct. Numbers of bases and error rates of FLAS and CONSENT were highly similar on all the datasets, varying by 0.12% at most, on the\n_S. cerevisiae_\ndataset with a 30x coverage. CONSENT was also faster than FLAS on the\n_E. coli_\nand\n_S. cerevisiae_\ndatasets. However, on the\n_C. elegans_\ndatasets, CONSENT displayed slightly higher runtimes.\nAs for the memory consumption of the error correction step, CONSENT was less efficient than MECAT on most datasets. This can be explained by the fact that CONSENT loads the correction jobs into a queue of default size 100,000. This queue thus loads the necessary data for 100,000 correction tasks into memory at once. We then iteratively allocate new tasks to threads as they become available. Reducing the size of this queue would allow CONSENT to consume less memory, at the expense of a slightly higher runtime, since the queue would have to be repopulated more often.\n#### Comparison on real data\nWe then evaluated the different correction methods on a real PacBio\n_S. cerevisiae_\ndataset, as well as on larger, real ONT datasets from\n_D. melanogaster_\nand\n_H. sapiens_\n(chr 1). For these datasets, we not only evaluate how well the corrected long reads realign to the reference genome, but also how well they assemble. For the alignment assessment, we report how many reads were corrected, their total number of bases, their N50, the proportion of corrected reads that could be aligned, the average identity of the alignments, as well as the genome coverage, that is, the percentage of bases of the reference genome to which at least a nucleotide aligned. For the assembly assessment, we report the overall number of contigs, the number of contigs that could be aligned, the NGA50 and NGA75, and, once again, the genome coverage. We obtained alignment statistics using ELECTOR’s second module, which performs alignment to the reference genome with Minimap2. We performed assemblies using Minimap2 and Miniasm\n[27](/articles/s41598-020-80757-5#ref-CR27)\n. Moreover, for the\n_H. sapiens_\n(chr 1) dataset, we performed additional assembly experiments using the more modern and sophisticated assembler Flye\n[28](/articles/s41598-020-80757-5#ref-CR28)\n. Assembly statistics were obtained with QUAST-LG\n[29](/articles/s41598-020-80757-5#ref-CR29)\n. Results are given in Table\n[2](/articles/s41598-020-80757-5#Tab2)\nfor the alignment assessment, and in Table\n[3](/articles/s41598-020-80757-5#Tab3)\nfor the assembly assessment. Runtimes and memory consumption of the different methods are also given in Table\n[2](/articles/s41598-020-80757-5#Tab2)\n. As for the simulated data, we report runtime and memory consumption of the overlapping and correction steps apart, when possible. We ran all the correction experiments on a cluster node equipped with 28 2.39 GHz cores and 128 GB of RAM. All tools were thus run with 28 threads.\n**Table 2 Statistics of the real long reads, before and after correction with the different methods.**\n**Table 3 Statistics of the assemblies generated from the raw and corrected real long reads.**\nOn these three datasets, Daccord failed to run, as DALIGNER could not perform alignment, for the same reason as for the simulated\n_C. elegans_\ndatasets. For all the datasets, CONSENT corrected the largest number of reads, output the largest number of bases, and reached the largest genome coverage. On the\n_S. cerevisiae_\ndataset, CONSENT reached slightly lower alignment identity than the other tools. However, on the two more complex ONT datasets, CONSENT displayed the highest alignment identity. Additionally, the N50 of CONSENT was the highest on the\n_S. cerevisiae_\ndataset, and was higher than that of all the others methods, except Canu, on the two ONT datasets.\nWhen it comes to runtime and memory consumption, MECAT outperformed all the other methods, as in the experiments on simulated data. However, it is worth noting that the runtime was comparable to other methods, and that CONSENT was the second fasted tool after MECAT on the two ONT datasets. Finally, MECAT reached the highest proportion of aligned reads, on all datasets, although CONSENT was close, since only 0.24–1.21% fewer reads could be aligned.\nMoreover, on the\n_H. sapiens_\n(chr 1) dataset, CONSENT and Canu were the only tools able to deal with ultra-long reads. Indeed, other methods reported errors when attempting to correct the original dataset. As a result, in order to allow these methods to perform correction, we had to manually remove the reads longer than 50 kbp. There were 1,824 such reads, accounting for a total number of 135,364,312 bp. However, even if it managed to scale to the correction of ultra-long reads, Canu was almost seven times slower than CONSENT, making CONSENT the only tool to efficiently scale to ultra-long reads.\nOn the\n_S. cerevisiae_\ndataset, the assembly yielded from FLAS corrected reads outperformed all the other assemblies in terms of number of contigs. Oppositely, the assembly yielded from CONSENT corrected reads displayed the largest number of contigs. It also displayed more errors per 100 kbp and a slightly higher number of misassemblies compared to other assemblies. Canu corrected reads yielded the assembly covering the largest proportion of the reference genome, whereas MECAT corrected reads yielded the assembly displaying the lowest number of misassemblies and errors per 100 kbp. However, all assemblies were comparable in terms of NGA50 and NGA75, and CONSENT even outperformed MECAT in terms of NGA75.\nOn the\n_D. melanogaster_\ndataset, the assembly yielded from CONSENT corrected reads outperformed all the other assemblies in terms of number of contigs, NGA50, NGA75, as well as error rate per 100 kbp. In particular, the NGA50 of the CONSENT assembly was 2.1-6.8 times larger than that of other assemblies. The assembly yielded from Canu corrected reads outperformed all the other assemblies in terms of genome coverage, but was composed of the highest number of contigs, after the assembly obtained from the raw reads. However, the genome coverage of the CONSENT assembly was slightly larger than that of FLAS and MECAT. Finally, in terms of misassemblies, the assembly generated from MECAT corrected reads outperformed the other assemblies, although they all remained comparable on this metric.\nOn the\n_H. sapiens_\n(chr 1) dataset, the assembly obtained from CONSENT corrected reads once again outperformed all the other assemblies in terms of number of contigs, NGA50, and NGA75. In particular, the NGA50 of the CONSENT assembly was almost 1.6-4.3 times larger than that of other assemblies. However, 12 contigs of the CONSENT assembly could not be aligned to the reference. As a result, compared to the assemblies obtained from FLAS and MECAT corrected reads, the assembly yielded from the CONSENT corrected reads covered 2.6% less of the reference sequence, and displayed a higher error rate per 100 kbp. These unaligned contigs and differences could likely be reduced by further adapting both CONSENT and Miniasm parameters. Moreover, the assembly yielded from CONSENT corrected reads displayed a slightly higher number of misassemblies, although it remained comparable to that of other assemblies. On this metric, the assembly generated from MECAT corrected reads once again slightly outperformed other assemblies.\nIn addition, as we previously mentioned, we also performed additional assembly experiments using the more modern and sophisticated assembler Flye on the\n_H. sapiens_\n(chr 1) dataset. Here, the assembly yielded from CONSENT corrected reads displayed the smallest number of contigs, and the lowest number of errors per 100 kbp. Its number of misassemblies was also smaller than that of all other assemblies, except the one generated from Canu corrected reads. Morever, the proportion of aligned contigs and the genome coverage were highly similar for all assemblies. Interestingly, only the assembly generated from CONSENT corrected reads allowed to reach larger NGA50 and NGA75 than the assembly generated from the raw reads. Compared to other correction tools, CONSENT is the only method allowing to enhance the quality of the Flye assembly in such a way. Indeed, all the other assemblies, despite displaying a smaller number of contigs than the assembly generated from raw reads, reached smaller NGA50 and NGA75. These results thus underline the fact that Flye can benefit from CONSENT correction to generate higher quality assemblies.\n### Assembly polishing\nAs an additional feature, CONSENT also allows to perform assembly polishing. The process is pretty straightforward. Indeed, instead of computing overlaps between the long reads, as presented in the previous sections, overlaps are simply computed between the assembled contigs and the long reads used for the assembly. The rest of the pipeline remains the same. We present assembly polishing results on the simulated\n_E. coli_\n,\n_S. cerevisiae_\n, and\n_C. elegans_\ndatasets with a 60x coverage, as well as on the real\n_S. cerevisiae_\n,\n_D. melanogaster_\nand\n_H. sapiens_\n(chr 1) datasets. We compare CONSENT to RACON\n[30](/articles/s41598-020-80757-5#ref-CR30)\n, a state-of-the-art assembly polishing method. Results are presented in Table\n[4](/articles/s41598-020-80757-5#Tab4)\n. We ran all the polishing experiments on a cluster node equipped with 28 2.39 GHz cores and 128 GB of RAM. All tools were thus run with 28 threads. Moreover, we only compare the runtimes of the actual polishing steps of the tools. Thus, the runtime of Minimap2, and the runtime of CONSENT pre-processing steps (sorting and reformatting the overlaps file) are not taken into account in the comparisons. Although these pre-processing steps can be slow for large datasets and large overlaps files, and are not required by RACON, we would like to underline that they allow to avoid the burden of loading the full overlaps file into memory, as required by RACON. The benefits of these pre-processing steps can be confirmed by comparing the memory consumption of CONSENT and RACON, as commented below. Moreover, to further emphasize the interest of these pre-processing steps, additional experiments on another human dataset (accession number NA12878, release 6), which are not presented here, have shown RACON could require more than 2 TB of RAM, while CONSENT displayed a peak of 39 GB.\n**Table 4 Statistics of the assemblies, before and after polishing with RACON and CONSENT.**\nThese results show that CONSENT outperformed RACON in terms of quality of the results, especially dealing better with errors, and thus greatly reducing the error rate per 100 kbp, on the\n_E. coli_\n,\n_S. cerevisiae_\n, and\n_C. elegans_\ndatasets. RACON outperformed CONSENT in terms of NGA50, NGA75, genome coverage, and number of misassemblies, but the two methods were highly comparable on these three datasets. Oppositely, RACON outperformed CONSENT in terms of errors per 100 kbp on the\n_S. cerevisiae_\nreal dataset, but CONSENT outperformed RACON in terms of number of misassemblies NGA50, NGA75, and genome coverage.\nFor the larger, eukaryotic\n_D. melanogaster_\ndataset, RACON outperformed CONSENT in terms of number of errors per 100 kbp, and genome coverage, but the NGA50, NGA75 of the two methods remained comparable. On the\n_H. sapiens_\n(chr 1) dataset, RACON once again outperformed CONSENT in terms of error rate and genome coverage, and also displayed larger NGA50 and NGA75. However, polishing the assembly with CONSENT allowed to align a greater proportion of contigs, compared to both the raw and the RACON polished assembly. On these two datasets, RACON slightly outperformed CONSENT in terms of number of misassemblies, although the two methods remained highly comparable. 2Additionally, on all the datasets, the polishing step of CONSENT was 3x to 38x faster than RACON, and also consumed up to four times less memory, thanks to its pre-processing steps.\n### Results on a full human dataset\nTo further validate the scalability of CONSENT, we present results on a full ONT human dataset. This dataset is composed of 113 Gbp, displays an error rate of 17%, and contains ultra-long reads reaching lengths up to 1.5 Mbp. Data were sequenced by\n[2](/articles/s41598-020-80757-5#ref-CR2)\n] and are publicly available with accession number PRJEB23027. Further details are given in Supplementary Table\n[S1](/articles/s41598-020-80757-5#MOESM1)\n.\nIn this experiment, we not only evaluate how CONSENT behaves on such a large dataset, but also study the impact of the correction / assembly order on the quality of the results. We thus correct the raw data with CONSENT, and then assemble the corrected long reads, but also assemble the raw long reads first, and then polish the assembly with CONSENT. Alignment statistics of the raw and corrected long reads are presented in Table\n[5](/articles/s41598-020-80757-5#Tab5)\n, while statistics of the different assemblies are presented in Table\n[6](/articles/s41598-020-80757-5#Tab6)\n. We only report CONSENT results, since other tools could not scale to this dataset. Indeed, Daccord crashed upon start due to memory limitations, while FLAS and MECAT reported errors during correction, owing to the presence of ultra-long reads, as reported in previous experiments. Canu, on the other hand, did not crash, but required an unreasonable amount of time to run. We ran all the experiments on a cluster node equipped with 28 2.39 GHz cores and 128 GB of RAM. Tools were thus run with 28 threads.\n**Table 5 Statistics of the fullH. sapiensdataset, before and after correction with CONSENT.**\nAlignment statistics of Table\n[5](/articles/s41598-020-80757-5#Tab5)\nshow that CONSENT managed to process the whole dataset in 10 days, and required less than 100 GB of RAM. More precisely, the more computationally expensive step, in terms of memory consumption, was actually the overlaps computation, and not the error correction itself. The corrected reads displayed a higher N50 than the raw reads, the longest read reaching 929 kbp. Moreover, almost 99% of the reads could be realigned to the reference genome. The average identity of the alignments reached more than 93.5%, which is slightly higher, but consistent with the results on chr 1, presented in Table\n[2](/articles/s41598-020-80757-5#Tab2)\n. Moreover, CONSENT managed to correct a large number of reads, and thus barely reduced the genome coverage of the original dataset.\n**Table 6 Statistics of the different assemblies for the fullH. sapiensdataset.**\nAssemblies statistics of Table\n[6](/articles/s41598-020-80757-5#Tab6)\nare particularly interesting. Indeed, they show that, in addition to being extremely more computationally expensive, correcting the reads before assembling them produces less satisfying results than assembling the raw reads first, and then polishing the assembly. Indeed, the correction + assembly pipeline required more than 17 days and 1 TB of RAM, while the assembly + polishing pipeline ran in 7.5 days, and consumed less than 400 GB of RAM. In addition, the polished assembly displayed better metrics than the assembly generated from corrected reads, reaching higher NGA50, NGA75, and genome coverage, and lower error rate per 100 kbp. These results underline the fact that, for large datasets and complex genomes, assembling the raw data first, and then polishing the assembly is much more efficient than correcting the reads and then performing assembly."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/consent/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:44:05.975725+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nconsent\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nconsent\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nconsent\n:\n<\ntag\n>\n(see\n[consent/tags](https://quay.io/repository/biocontainers/consent?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/consent/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/consent/README.html)"
+    },
+    {
+      "url": "https://github.com/morispi/CONSENT/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:44:08.092286+00:00",
+      "repo_metadata": {
+        "id": 144214397,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNDQyMTQzOTc=",
+        "name": "CONSENT",
+        "full_name": "morispi/CONSENT",
+        "private": false,
+        "owner": {
+          "login": "morispi",
+          "id": 26629273,
+          "node_id": "MDQ6VXNlcjI2NjI5Mjcz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/26629273?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/morispi",
+          "html_url": "https://github.com/morispi",
+          "followers_url": "https://api.github.com/users/morispi/followers",
+          "following_url": "https://api.github.com/users/morispi/following{/other_user}",
+          "gists_url": "https://api.github.com/users/morispi/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/morispi/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/morispi/subscriptions",
+          "organizations_url": "https://api.github.com/users/morispi/orgs",
+          "repos_url": "https://api.github.com/users/morispi/repos",
+          "events_url": "https://api.github.com/users/morispi/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/morispi/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/morispi/CONSENT",
+        "description": "Scalable long read self-correction and assembly polishing with multiple sequence alignment",
+        "fork": false,
+        "url": "https://api.github.com/repos/morispi/CONSENT",
+        "forks_url": "https://api.github.com/repos/morispi/CONSENT/forks",
+        "keys_url": "https://api.github.com/repos/morispi/CONSENT/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/morispi/CONSENT/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/morispi/CONSENT/teams",
+        "hooks_url": "https://api.github.com/repos/morispi/CONSENT/hooks",
+        "issue_events_url": "https://api.github.com/repos/morispi/CONSENT/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/morispi/CONSENT/events",
+        "assignees_url": "https://api.github.com/repos/morispi/CONSENT/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/morispi/CONSENT/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/morispi/CONSENT/tags",
+        "blobs_url": "https://api.github.com/repos/morispi/CONSENT/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/morispi/CONSENT/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/morispi/CONSENT/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/morispi/CONSENT/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/morispi/CONSENT/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/morispi/CONSENT/languages",
+        "stargazers_url": "https://api.github.com/repos/morispi/CONSENT/stargazers",
+        "contributors_url": "https://api.github.com/repos/morispi/CONSENT/contributors",
+        "subscribers_url": "https://api.github.com/repos/morispi/CONSENT/subscribers",
+        "subscription_url": "https://api.github.com/repos/morispi/CONSENT/subscription",
+        "commits_url": "https://api.github.com/repos/morispi/CONSENT/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/morispi/CONSENT/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/morispi/CONSENT/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/morispi/CONSENT/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/morispi/CONSENT/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/morispi/CONSENT/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/morispi/CONSENT/merges",
+        "archive_url": "https://api.github.com/repos/morispi/CONSENT/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/morispi/CONSENT/downloads",
+        "issues_url": "https://api.github.com/repos/morispi/CONSENT/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/morispi/CONSENT/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/morispi/CONSENT/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/morispi/CONSENT/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/morispi/CONSENT/labels{/name}",
+        "releases_url": "https://api.github.com/repos/morispi/CONSENT/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/morispi/CONSENT/deployments",
+        "created_at": "2018-08-09T23:47:17Z",
+        "updated_at": "2026-03-22T21:07:05Z",
+        "pushed_at": "2024-02-06T19:23:34Z",
+        "git_url": "git://github.com/morispi/CONSENT.git",
+        "ssh_url": "git@github.com:morispi/CONSENT.git",
+        "clone_url": "https://github.com/morispi/CONSENT.git",
+        "svn_url": "https://github.com/morispi/CONSENT",
+        "homepage": "https://doi.org/10.1038/s41598-020-80757-5",
+        "size": 16717,
+        "stargazers_count": 55,
+        "watchers_count": 55,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 5,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 22,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "assembly",
+          "consensus",
+          "contigs",
+          "correction",
+          "long",
+          "long-reads",
+          "msa",
+          "multiple-sequence-alignment",
+          "ngs",
+          "polishing",
+          "reads",
+          "self",
+          "self-correction"
+        ],
+        "visibility": "public",
+        "forks": 5,
+        "open_issues": 22,
+        "watchers": 55,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 5,
+        "subscribers_count": 4
+      },
+      "readme_content": "# CONSENT\n\nCONSENT (Scalable long read self-correction and assembly polishing with multiple sequence alignment) is a self-correction method for long reads.\nIt works by, first, computing overlaps between the long reads, in order to define an alignment pile (i.e. a set of overlapping reads used for\ncorrection) for each read. Each read's alignment pile is then further divided into smaller windows, that are corrected idependently.\nFirst, a multiple alignment strategy is used in order to compute consensus. Then, this consensus is further polished with a local de Bruijn\ngraph, in order to get rid of the remaining errors.\nAdditionally to error correction, CONSENT can also perform assembly polishing.\n\nRequirements\n--------------\n\n  - A Linux based operating system.\n  - Python3.\n  - g++, minimum version 5.5.0.\n  - CMake, minimum version 2.8.2.\n  - Minimap2 available through you path.\n  \nInstallation\n--------------\n\nClone the CONSENT repository, along with its submodules with:\n\n  ```bash\n  git clone --recursive https://github.com/morispi/CONSENT\n  ```\n\nThen run the install.sh script:\n\n  ```bash\n  ./install.sh\n  ```\n\nIf you do not already have minimap2 available through your path, you can then run:\n\n```bash\nexport PATH=$PWD/minimap2:$PATH\n```\n\nCONSENT should then be able to run.\n\nGetting started\n--------------\n\nAn example dataset (10x of simulated PacBio reads, raw assembly, and reference genome) is provided in the `example` folder.\n\nPlease run the following commands to try out CONSENT on this example.\n\n### Self-correction\n\nTo perform self-correction on the example dataset, run the following command:\n\n`./CONSENT-correct --in example/reads.fasta --out example/correctedReads.fasta --type PB`\n\nThis should take about 2 min and use up to 750 MB of RAM, using 4 cores.\n\n### Polishing\n\nTo perform assembly polishing on the example dataset, run the following command:\n\n`./CONSENT-polish --contigs example/rawAssembly.fasta --reads example/reads.fasta --out example/polishedAssembly.fasta`\n\nThis should take about 15 sec and use at most 150 MB of RAM, using 4 cores.\n\n\n  \nRunning CONSENT\n--------------\n\n### Self-correction\n\nTo run CONSENT for long reads self-correction, run the following command:\n\n`./CONSENT-correct --in longReads.fast[a|q] --out result.fasta --type readsTechnology`\n\n  - longReads.fast[a|q]:\tfasta or fastq file of long reads to .\n  - result.fasta:\t\tfasta file where to output the corrected long reads.\n  - readsTechnology:\tIndicate whether the long reads are from PacBio (--type PB) or Oxford Nanopore (--type ONT)\n\n\n### Polishing\n\nTo run CONSENT for assembly polishing, run the followning command:\n\n`./CONSENT-polish --contigs contigs.fast[a|q] --reads longReads.fast[a|q] --out result.fasta`\n\n  - contigs.fast[a|q]:\t\tfasta or fastq file of contigs to polish.\n  - longReads.fast[a|q]:\tfasta or fastq file of long reads to use for polishing.\n  - result.fasta:\t\tfasta file where to output the polished contigs.\n\n### Options\n\n      --windowSize INT, -l INT:      Size of the windows to process. (default: 500)\n      --minSupport INT, -s INT:      Minimum support to consider a window for correction. (default: 4)\n      --maxSupport INT, -S INT:      Maximum number of overlaps to include in a pile. (default: 150)\n      --maxMSA INT, -M:              Maximum number of sequences to include into the MSA. (default: 150)\n      --merSize INT, -k INT:         k-mer size for chaining and polishing. (default: 9)\n      --solid INT, -f INT:           Minimum number of occurrences to consider a k-mer as solid during polishing. (default: 4)\n      --anchorSupport INT, -c INT:   Minimum number of sequences supporting (Ai) - (Ai+1) to keep the two anchors in the chaining. (default: 8)\n      --minAnchors INT, -a INT:      Minimum number of anchors in a window to allow consensus computation. (default: 2)\n      --windowOverlap INT, -o INT:   Overlap size between consecutive windows. (default: 50)\n      --nproc INT, -j INT:           Number of processes to run in parallel (default: number of cores).\n      --minimapIndex INT, -m INT:    Split minimap2 index every INT input bases (default: 500M).\n      --tmpdir STRING, -t STRING:    Path where to store the temporary overlaps file (default: working directory, as Alignments_dateTimeStamp.paf).\n      --help, -h:                    Print this help message.\n\nNotes\n--------------\n\nCONSENT has been developed and tested on x86-64 GNU/Linux.          \nSupport for any other platform has not been tested.\n\nAuthors\n--------------\n\nPierre Morisse, Camille Marchet, Antoine Limasset, Arnaud Lefebvre and Thierry Lecroq.\n\nReference\n--------------\n\nMorisse, P., Marchet, C., Limasset, A. et al. Scalable long read self-correction and assembly polishing with multiple sequence alignment. Sci Rep 11, 761 (2021). https://doi.org/10.1038/s41598-020-80757-5\n\nContact\n--------------\n\nYou can report problems and bugs to pierre[dot]morisse[at]inria[dot]fr\n"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "case_id": "decontaminator__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/decontaminator/cmd/None",
+    "created_at": "2025-08-26T15:37:48.979000",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:50:18.874464",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/decontaminator/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "decontaminator",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "decontaminator"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/cbib/decontaminator"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Decontaminator is a deep learning helping tool that filters out phage or fungi contigs from plant virome RNAseq assemblies."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "DNA sequence",
+            "uri": "http://edamontology.org/data_3494"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA-aln",
+          "uri": "http://edamontology.org/format_1984",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "DNA sequence",
+            "uri": "http://edamontology.org/data_3494"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/decontaminator/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/cbib/decontaminator",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:23:12.689555+00:00",
+      "repo_metadata": {
+        "id": 512753498,
+        "node_id": "R_kgDOHo__Wg",
+        "name": "decontaminator",
+        "full_name": "cbib/decontaminator",
+        "private": false,
+        "owner": {
+          "login": "cbib",
+          "id": 4851523,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ4NTE1MjM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/4851523?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/cbib",
+          "html_url": "https://github.com/cbib",
+          "followers_url": "https://api.github.com/users/cbib/followers",
+          "following_url": "https://api.github.com/users/cbib/following{/other_user}",
+          "gists_url": "https://api.github.com/users/cbib/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/cbib/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/cbib/subscriptions",
+          "organizations_url": "https://api.github.com/users/cbib/orgs",
+          "repos_url": "https://api.github.com/users/cbib/repos",
+          "events_url": "https://api.github.com/users/cbib/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/cbib/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/cbib/decontaminator",
+        "description": "deep learning contamination filtering tool",
+        "fork": false,
+        "url": "https://api.github.com/repos/cbib/decontaminator",
+        "forks_url": "https://api.github.com/repos/cbib/decontaminator/forks",
+        "keys_url": "https://api.github.com/repos/cbib/decontaminator/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/cbib/decontaminator/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/cbib/decontaminator/teams",
+        "hooks_url": "https://api.github.com/repos/cbib/decontaminator/hooks",
+        "issue_events_url": "https://api.github.com/repos/cbib/decontaminator/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/cbib/decontaminator/events",
+        "assignees_url": "https://api.github.com/repos/cbib/decontaminator/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/cbib/decontaminator/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/cbib/decontaminator/tags",
+        "blobs_url": "https://api.github.com/repos/cbib/decontaminator/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/cbib/decontaminator/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/cbib/decontaminator/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/cbib/decontaminator/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/cbib/decontaminator/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/cbib/decontaminator/languages",
+        "stargazers_url": "https://api.github.com/repos/cbib/decontaminator/stargazers",
+        "contributors_url": "https://api.github.com/repos/cbib/decontaminator/contributors",
+        "subscribers_url": "https://api.github.com/repos/cbib/decontaminator/subscribers",
+        "subscription_url": "https://api.github.com/repos/cbib/decontaminator/subscription",
+        "commits_url": "https://api.github.com/repos/cbib/decontaminator/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/cbib/decontaminator/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/cbib/decontaminator/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/cbib/decontaminator/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/cbib/decontaminator/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/cbib/decontaminator/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/cbib/decontaminator/merges",
+        "archive_url": "https://api.github.com/repos/cbib/decontaminator/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/cbib/decontaminator/downloads",
+        "issues_url": "https://api.github.com/repos/cbib/decontaminator/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/cbib/decontaminator/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/cbib/decontaminator/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/cbib/decontaminator/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/cbib/decontaminator/labels{/name}",
+        "releases_url": "https://api.github.com/repos/cbib/decontaminator/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/cbib/decontaminator/deployments",
+        "created_at": "2022-07-11T12:47:22Z",
+        "updated_at": "2023-01-22T20:51:41Z",
+        "pushed_at": "2023-01-22T20:36:18Z",
+        "git_url": "git://github.com/cbib/decontaminator.git",
+        "ssh_url": "git@github.com:cbib/decontaminator.git",
+        "clone_url": "https://github.com/cbib/decontaminator.git",
+        "svn_url": "https://github.com/cbib/decontaminator",
+        "homepage": "",
+        "size": 51,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "deep-learning",
+          "genomics",
+          "rnaseq",
+          "viruses"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "cbib",
+          "id": 4851523,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ4NTE1MjM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/4851523?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/cbib",
+          "html_url": "https://github.com/cbib",
+          "followers_url": "https://api.github.com/users/cbib/followers",
+          "following_url": "https://api.github.com/users/cbib/following{/other_user}",
+          "gists_url": "https://api.github.com/users/cbib/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/cbib/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/cbib/subscriptions",
+          "organizations_url": "https://api.github.com/users/cbib/orgs",
+          "repos_url": "https://api.github.com/users/cbib/repos",
+          "events_url": "https://api.github.com/users/cbib/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/cbib/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 0,
+        "subscribers_count": 2
+      },
+      "readme_content": "# Decontaminator\n![Decontaminator logo](media/logo.png?raw=true \"Decontaminator logo\")\n\n**Decontaminator** is a deep learning helping tool that filters out phage or fungi contigs from plant virome RNAseq assemblies. \nTo be used standalone or with VirHunter.\n\n## Useful Info\nDecontamintor goes well along with [VirHunter](https://github.com/cbib/virhunter). If you want to know a bit more about the two of them check out this [presentation](https://github.com/cbib/virhunter/blob/main/media/virhunter_description.pdf).\n\n## System Requirements\nDecontaminator installation requires a Unix environment with [python 3.8](http://www.python.org/). \nIt was tested on Linux and macOS (M1 not tested).\n\nTo run Decontaminator you need to have git and conda already installed.\n         \n## Installation \n\nTo install Decontaminator, you need to download it from github and then to install the dependancies.\n\n```shell\ngit clone https://github.com/cbib/decontaminator.git\ncd decontaminator/\n```\n\nWe recommend using the environment provided in VirHunter to avoid duplication.\nOtherwise, the commands to install and activate the environment are below.\n\n```shell\nconda env create -f envs/environment.yml\nconda activate decontaminator\n```\n\n### Testing your installation of Decontaminator\n\nYou can test that Decontaminator was successfully installed on the toy dataset we provide.\n\nFirst, you have to download the toy dataset\n```shell\nbash scripts/download_test_installation.sh\n```\nThen run the bash script that calls the testing, training and prediction python scripts of Decontaminator.\nAttention, the training process may take some time.\n```shell\nbash scripts/test_installation.sh\n```\n\n## Using Decontaminator for prediction\n\nTo run Decontaminator you should use the already pre-trained models or train Decontaminator yourself (described in the next section).\nPre-trained model weights are already available for filtering of phages and fungi. To download them please launch the script:\n\n```shell\nbash scripts/download_weights.sh \n```\n\nThe weights will be located in the `weights` folder.\n\nBefore launching the prediction you will need to fill the `configs/predict_config.yaml` file. \nIf for example, you want to use the weights of the pretrained model for fungi, \nyou should change the field `weights` in the `configs/predict_config.yaml` to `weights/fungi`.\nOtherwise, if you want to use consecutively both available filters, you should fill in the `configs/predict2_config.yaml`.\n\nDecontaminator supports prediction for multiple test files at once. \nFor that you need to change a bit the field `test_ds` in the\n`configs/predict_config.yaml`. \n\n```yaml\npredict:\n    test_ds:\n      - /path/to/test_ds_1\n      - /path/to/test_ds_2\n      - /path/to/test_ds_3  \n```\n\nOnce the config file is ready, you can start the prediction:\n\n```shell\npython decontaminator/predict.py configs/predict_config.yaml\n# or\npython decontaminator/predict2.py configs/predict2_config.yaml\n```\n\nAfter prediction Decontaminator produces two `csv` files and one `fasta` file:\n\n1. The first fasta file ends with `_viral.fasta`. It contains contigs that were predicted as viral by Decontaminator.\nYou should use these contigs for the next analyses (with VirHunter). __If you launch `predict2.py` you should look for file \nthat ends with `viral_viral.fasta`.__\n2. The second file ends with `_predicted_fragments.csv`\nIt is an intermediate result containing predictions of the three CNN networks (probabilities of belonging to each of the virus/plant/bacteria class) and of the RF classifier for each fragment of every contig.\n\n3. The third file ends with `_predicted.csv`. \nThis file contains final predictions for contigs calculated from the previous file. \n   - `id` - fasta header of a contig.\n   - `length` - length of the contig.\n   - `# viral fragments`, `# plant fragments` and `# bacterial fragments` - the number of fragments of the contig that received corresponding class prediction by the RF classifier.\n   - `decision` - class given by the Decontaminator to the contig.\n   - `# viral / # total` - number of viral fragments divided by the total number of fragments of the contig.\n   - `# viral / # total * length` - number of viral fragments divided by the total number of fragments of the contig multiplied by contig length. It is used to display the most relevant contigs first.\n\n\n## Training your own model\n\nYou can train your own model, for example for a specific contamination. Before training, you need to collect sequence \ndata for training for three reference datasets: _viruses_ and _other_. \nExamples are provided by running `scripts/download_test_installation.sh` that will download `viruses.fasta` and\n`bacteria.fasta` files for testing the installation.\n\nTraining requires execution of the following steps:\n- prepare the training dataset for the neural network with `prepare_ds.py`.\n- train the neural network with `train.py`\n\nThe training will be done twice - for fragment sizes of 500 and 1000.\n\nThe successful training of Decontaminator produces weights for one neural networks for fragment sizes of 500 and 1000. They can be subsequently used for prediction.\n\nTo execute the steps of the training you must first create a copy of the `template_config.yaml`. \nThen fill in the necessary parts of the config file. No need to fill in all tasks! \nOnce config file is filled you can launch the scripts consecutively providing them with the config file like this:\n```shell\npython decontaminator/prepare_ds.py configs/config.yaml\n```\nAnd then\n```shell\npython decontaminator/train.py configs/config.yaml\n```\nImportant to note, the suggested number of epochs for the training of neural networks is 10.\n\n### Training Decontaminator on GPU\n\nIf you plan to train Decontaminator on GPU, please use `environment_gpu.yml` or `requirements_gpu.txt` for dependencies installation.\nThose recipes were tested only on the Linux cluster with multiple GPUs.\nIf you plan to train Decontaminator on cluster with multiple GPUs, you will need to uncomment line with\n`CUDA_VISIBLE_DEVICES` variable and replace `\"\"` with `\"N\"` in header of `train.py`, where N is the number of GPU you want to use:\n\n```python\nimport os\nos.environ[\"CUDA_VISIBLE_DEVICES\"] = \"N\"\n```\n"
+    }
+  ]
+}

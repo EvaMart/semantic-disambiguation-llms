@@ -1,0 +1,117 @@
+{
+  "case_id": "metfrag__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/metfrag/cmd/2.4.5",
+    "created_at": "2025-04-02T11:54:17.526268",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:57:55.311456",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/metfrag/cmd/2.4.5",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "metfrag",
+      "type": "cmd",
+      "version": [
+        "2.4.5"
+      ],
+      "label": [
+        "metfrag"
+      ],
+      "links": [],
+      "webpage": [
+        "http://c-ruttkies.github.io/MetFrag/"
+      ],
+      "download": [
+        "http://msbi.ipb-halle.de/~cruttkie/metfrag/MetFrag2.4.5-CL.jar"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://msbi.ipb-halle.de/~cruttkie/metfrag/MetFrag2.4.5-CL.jar"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "MetFrag is a freely available software for the annotation of high precision tandem mass spectra of metabolites which is a first and critical step for the identification of a molecular structure. Candidate molecules of different databases are fragmented in silico and matched against mass to charge values. A score calculated using the fragment peak matches gives hints to the quality of the candidate spectrum assignment."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "openjdk >=7",
+        "zip",
+        "unzip",
+        "parallel"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/metfrag/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/metfrag/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU Lesser General Public License version 2.1 or later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/metfrag/cmd/2.4.5"
+  },
+  "evidence": [
+    {
+      "url": "http://c-ruttkies.github.io/MetFrag/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:15:47.872502+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://msbi.ipb-halle.de/~cruttkie/metfrag/MetFrag2.4.5-CL.jar",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:16:19.238834+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metfrag/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:16:50.836662+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmetfrag\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmetfrag\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmetfrag\n:\n<\ntag\n>\n(see\n[metfrag/tags](https://quay.io/repository/biocontainers/metfrag?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/metfrag/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/metfrag/README.html)"
+    }
+  ]
+}

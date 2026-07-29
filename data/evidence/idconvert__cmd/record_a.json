@@ -1,0 +1,220 @@
+{
+  "case_id": "idconvert__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/idconvert/cmd/1",
+    "created_at": "2025-04-02T12:55:52.944475",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:01:23.966534",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/idconvert/cmd/1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "idconvert",
+      "type": "cmd",
+      "version": [
+        "1"
+      ],
+      "label": [
+        "idconvert"
+      ],
+      "links": [],
+      "webpage": [
+        "http://proteowizard.sourceforge.net/tools/idconvert.html"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "http://proteowizard.sourceforge.net/downloads.shtml",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A converter between pepXML and mzIdentML formats for peptide identifications from tandem mass spectrometry. Developed by the ProteoWizard team."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Proteomics",
+        "ProteoWizard"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "protXML",
+          "uri": "http://edamontology.org/format_3747",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "pepXML",
+          "uri": "http://edamontology.org/format_3655",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzIdentML",
+          "uri": "http://edamontology.org/format_3247",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "pepXML",
+          "uri": "http://edamontology.org/format_3655",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzIdentML",
+          "uri": "http://edamontology.org/format_3247",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://proteowizard.sourceforge.net/tools.shtml",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Apache-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "lumc.nl",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "SourceForge team",
+          "email": "support@proteowizard.org",
+          "maintainer": false,
+          "url": "http://proteowizard.sourceforge.net/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence coordinate conversion",
+          "uri": "http://edamontology.org/operation_3267"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Conversion",
+          "uri": "http://edamontology.org/operation_3434"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Parsing",
+          "uri": "http://edamontology.org/operation_1812"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Formatting",
+          "uri": "http://edamontology.org/operation_0335"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a459d3b8acd1a2f9b57f"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/idconvert/cmd/1"
+  },
+  "evidence": [
+    {
+      "url": "http://proteowizard.sourceforge.net/tools/idconvert.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:31:44.781872+00:00",
+      "content": "## idconvert\n_idconvert_\nis a command line tool for converting between various file formats.\nExamples:\n* idconvertprints usage information\n* idconvert sequest.pepXMLcreates sequest.mzid in current directory\n* idconvert interact.protXMLconverts interact.protXML to interact.mzid. Also reads any pepXML file referenced in the protXML file if available.  If the protXML file has been moved from its original location, the pepXML will still be found if it has also been moved to the same position relative to the protXML file. This relative position is determined by reading the protXMLprotein_summary:summary_xmlandprotein_summary_header:source_filesvalues.\n* idconvert mascot.mzid --pepXMLconverts mascot.mzid to mascot.pepXML\n* idconvert omssa.pepXML -o my_output_dirputs output file inmy_output_dir"
+    },
+    {
+      "url": "http://proteowizard.sourceforge.net/downloads.shtml",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:32:02.186802+00:00",
+      "content": ""
+    },
+    {
+      "url": "http://proteowizard.sourceforge.net/tools.shtml",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:32:05.293799+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "case_id": "freec__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/control-freec/undefined/None",
+    "created_at": "2025-04-02T11:54:02.813180",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:20:55.775158",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/control-freec/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "control-freec",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Control-FREEC"
+      ],
+      "links": [],
+      "webpage": [
+        "http://boevalab.inf.ethz.ch/FREEC/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Control-FREEC is a tool for detection of copy-number changes and allelic imbalances (including LOH) using deep-sequencing data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Complex CNV detection",
+          "uri": "http://edamontology.org/operation_3964"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8320910e2f3aa0b3bad24"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/control-freec/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://boevalab.inf.ethz.ch/FREEC/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:00:27.314266+00:00",
+      "content": "## Introduction\n**Control-FREEC**\nis a tool for detection of copy-number changes and allelic imbalances (including LOH) using deep-sequencing data\n\t\t\t\t   originally developed by the\n[Bioinformatics Laboratory of Institut Curie (Paris)](http://bioinfo-out.curie.fr)\n. Nowdays, Control-FREEC is supported by the team of\n[Valentina Boeva](http://boevalab.com/tools.html)\nat Institut Cochin, Inserm(Paris).\nControl-FREEC automatically computes, normalizes, segments copy number and beta allele frequency (BAF) profiles, then calls copy number alterations and LOH.\n\t\t\tThe control (matched normal) sample is optional for whole genome sequencing data but mandatory for whole exome or targeted sequencing data.\n\t\t\tFor whole genome sequencing data analysis, the program can also use\n**mappability**\ndata (files created by\n[GEM](http://sourceforge.net/apps/mediawiki/gemlibrary)\n).\nStarting from version v8.0, we provide a possibility to detect subclonal gains and losses and evaluate the likeliest average ploidy of the sample.\n\t\t\tAlso, the procedure for evaluation of tumor purity has been improved.\n**Input for CNA detection**\n: aligned single-end, paired-end or mate-pair data in\n[SAM](http://samtools.sourceforge.net/SAM1.pdf)\n, BAM, SAMtools pileup.\nControl-FREEC accepts .GZ files. Support of Eland, BED, SOAP, arachne, psl (BLAT) and Bowtie formats has been discontinued starting from version v8.0.\n**Input for CNA+LOH detection**\n: There are two options: (a) provide aligned reads in SAMtools pileup format. Files can be GZipped; (b) provide BAM files together with options \"makePileup\" and \"fastaFile\" (see\n[How to create a config file?](tutorial.html#CONFIG)\n)\n**Output**\n: Regions of gain, loss and LOH, normalized copy number and BAF profiles.\nStarting from Control-FREEC v5.0, the program can be used on\n[exome-sequencing](tutorial.html/#EXOME)\ndata. Starting from version v8.0, read counts are calculated by exon and not per window (set \"window=0\").\nStarting from Control-FREEC v6.0, the user can use\n**multiple threads**\nto run Control-FREEC. 30x coverage WGS data with a control (i.e., two pileup.gz files) will be fully processed (CNA and LOH info) in one hour using 6 threads.\n## Control-FREEC publications\n## Downloads\nStarting from Control-FREEC v5.7 Windows is no longer supported. However, you can still download Control-FREEC v5.6\n\t             for Windows 32-bit (\n[archive with a binary version (Win32)](http://bioinfo-out.curie.fr/projects/freec/src/FREEC_WIN32.tar.gz)\n)\n\t             or\n[contact me for support](mailto:Valentina%20Boeva%20<valentina.boeva@inserm.fr>?subject=Support%20for%20Windows)\n.\n**Download the latest release of Control-FREEC for Linux from its GitHub page:**\n**Download a test datasets:**\n* Data for HCC1143 and HCC1143-BL (from Chiang et al., 2009) to test CNA predictions:[test.zip](http://xfer.curie.fr/get/l4nQtrIsGmo/test.zip)(143M)\n* Dataset (cancer, unpublished) to test LOH predictions:[testChr19.zip](http://bioinfo-out.curie.fr/projects/freec/data/testChr19.zip)(1334 M)\n**Download mappability tracks if you want to include mappability information:**\n* [hg38, up to 2 mismatches, read length 100bp](http://xfer.curie.fr/get/vyIi4w8EONl/out100m2_hg38.zip)\n* [hg19, up to 2 mismatches, read length 35-76bp](http://xfer.curie.fr/get/fdwcA3QfU5a/GEM_mapp_hg19.tar.gz)\n* [hg19, up to 2 mismatches, read length 100bp](http://xfer.curie.fr/get/7hZIk1C63h0/hg19_len100bp.tar.gz)\n* [hg17, up to 2 mismatches](http://xfer.curie.fr/get/6Eh2uMBlHdl/GEM_mapp_hg17.tar.gz)\n* [hg18, up to 2 mismatches](http://xfer.curie.fr/get/TGT7dAsQOTc/GEM_mapp_hg18.tar.gz)\n* [mm9, up to 2 mismatches, mm9](http://xfer.curie.fr/get/axAL0Kuq0OR/GEM_mapp_mm9.tar.gz)\n* [mm10, up to 4 mismatches, read length 100bp](http://xfer.curie.fr/get/dSz7ECE9rCt/GEM_mapp_GRCm38_68_mm10.gem.gz)(created by Kim Wong)\nDo not forget to extract files from the\n**archive**\n!\tYou can also generate a mappability track for other genomes using\n[GEM](http://sourceforge.net/apps/mediawiki/gemlibrary)\n.\n**Download files with SNPs (only if you have high coverage data and you want to detect allelic status; then, you must transform read files into pileup format)**\nStarting from Control-FREEC v9.3, .txt.gz, .vcf and\n**.vcf.gz**\nfiles are also accepted!\tFor the .txt files with SNPs, please refer to\n[FREEC FAQ](http://bioinfo-out.curie.fr/projects/freec/FAQ.html)\nQ19 to understand how these files are generated.\n## Links to Documentation\n## People who contributed to the Control-FREEC idea and code:\n## Contacts\nI will be pleased to address any question or   concern about the Control-FREEC software:\n**IMPORTANT:**\nIn case of a Control-FREEC error, please share your config file and the output of the program into the command line (log file).\n## Acknowledgements\nThis work was supported by grants from the Institut National de la Sante et de la Recherche Medicale, the Institut Curie, the Ligue Nationale contre le Cancer (Equipe labellisee and CIT program)."
+    }
+  ]
+}

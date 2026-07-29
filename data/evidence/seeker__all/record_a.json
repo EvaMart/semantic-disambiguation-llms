@@ -1,0 +1,278 @@
+{
+  "case_id": "seeker__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/seeker/undefined/None",
+    "created_at": "2025-04-02T12:45:50.889196",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:18:55.648872",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/seeker/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "seeker",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Seeker"
+      ],
+      "links": [],
+      "webpage": [
+        "http://seeker.pythonanywhere.com/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/gussow/seeker",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Alignment-free identification of bacteriophage genomes by deep learning.\n\nSeeker is a python library for discriminating between bacterial and phage genomes. Seeker is based on an LSTM deep-learning models and does not rely on a reference genome, genomic alignment or any direct genome comparison.\n\nAlignment free identification of novel phages via a deep learning framework.\n\nMaximum file size is 10MB. For large-scale datasets, please use the accompanying Python package.\n\nThe MATLAB and Python model types differ in how they represent the DNA sequences. They are largely equivalent in their performance. The default recommendation is to use the Python model, as it uses fewer parameters."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ayal B. Gussow",
+          "email": "koonin@ncbi.nlm.nih.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Eugene V. Koonin",
+          "email": "ayal.gussow@nih.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein interaction experiment",
+          "uri": "http://edamontology.org/topic_3957"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene tree construction",
+          "uri": "http://edamontology.org/operation_0553"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome annotation",
+          "uri": "http://edamontology.org/operation_0362"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8325f10e2f3aa0b3bb05c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/seeker/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://seeker.pythonanywhere.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:11:51.028767+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/gussow/seeker",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:11:53.301038+00:00",
+      "repo_metadata": {
+        "id": 243103253,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNDMxMDMyNTM=",
+        "name": "seeker",
+        "full_name": "gussow/seeker",
+        "private": false,
+        "owner": {
+          "login": "gussow",
+          "id": 2730389,
+          "node_id": "MDQ6VXNlcjI3MzAzODk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2730389?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/gussow",
+          "html_url": "https://github.com/gussow",
+          "followers_url": "https://api.github.com/users/gussow/followers",
+          "following_url": "https://api.github.com/users/gussow/following{/other_user}",
+          "gists_url": "https://api.github.com/users/gussow/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/gussow/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/gussow/subscriptions",
+          "organizations_url": "https://api.github.com/users/gussow/orgs",
+          "repos_url": "https://api.github.com/users/gussow/repos",
+          "events_url": "https://api.github.com/users/gussow/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/gussow/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/gussow/seeker",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/gussow/seeker",
+        "forks_url": "https://api.github.com/repos/gussow/seeker/forks",
+        "keys_url": "https://api.github.com/repos/gussow/seeker/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/gussow/seeker/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/gussow/seeker/teams",
+        "hooks_url": "https://api.github.com/repos/gussow/seeker/hooks",
+        "issue_events_url": "https://api.github.com/repos/gussow/seeker/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/gussow/seeker/events",
+        "assignees_url": "https://api.github.com/repos/gussow/seeker/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/gussow/seeker/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/gussow/seeker/tags",
+        "blobs_url": "https://api.github.com/repos/gussow/seeker/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/gussow/seeker/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/gussow/seeker/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/gussow/seeker/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/gussow/seeker/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/gussow/seeker/languages",
+        "stargazers_url": "https://api.github.com/repos/gussow/seeker/stargazers",
+        "contributors_url": "https://api.github.com/repos/gussow/seeker/contributors",
+        "subscribers_url": "https://api.github.com/repos/gussow/seeker/subscribers",
+        "subscription_url": "https://api.github.com/repos/gussow/seeker/subscription",
+        "commits_url": "https://api.github.com/repos/gussow/seeker/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/gussow/seeker/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/gussow/seeker/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/gussow/seeker/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/gussow/seeker/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/gussow/seeker/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/gussow/seeker/merges",
+        "archive_url": "https://api.github.com/repos/gussow/seeker/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/gussow/seeker/downloads",
+        "issues_url": "https://api.github.com/repos/gussow/seeker/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/gussow/seeker/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/gussow/seeker/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/gussow/seeker/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/gussow/seeker/labels{/name}",
+        "releases_url": "https://api.github.com/repos/gussow/seeker/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/gussow/seeker/deployments",
+        "created_at": "2020-02-25T21:10:23Z",
+        "updated_at": "2025-06-27T15:31:09Z",
+        "pushed_at": "2021-07-14T17:04:19Z",
+        "git_url": "git://github.com/gussow/seeker.git",
+        "ssh_url": "git@github.com:gussow/seeker.git",
+        "clone_url": "https://github.com/gussow/seeker.git",
+        "svn_url": "https://github.com/gussow/seeker",
+        "homepage": null,
+        "size": 3378,
+        "stargazers_count": 33,
+        "watchers_count": 33,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 8,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 8,
+        "open_issues": 5,
+        "watchers": 33,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 8,
+        "subscribers_count": 5
+      },
+      "readme_content": "![Seeker](seeker.png)\nSeeker is a python library for discriminating between bacterial and phage genomes.\nSeeker is based on an LSTM deep-learning models and does not rely on a reference genome,\ngenomic alignment or any direct genome comparison. \n\n## Overview \nThis file describes a python package that implements Seeker, an alignment-free discrimination between Bacterial vs. phages DNA sequences, based on a deep learning framework [1]. \nThis package can call classifiers that were trained with (a) either Python Keras LSTM with embedding layer, or (b) Matlab trained LSTM with a sequence imput layer, which was converted to a Keras model. A web portal is also available (http://seeker.pythonanywhere.com/).\n\nIf you have any trouble installing or using Seeker, please let us know by opening an issue on GitHub or emailing us \n(either ayal.gussow@gmail.com or noamaus@gmail.com).\n\n<em>Note</em>: Seeker relies on tensorflow, which is not yet supported in python 3.8. Therefore, to use\nSeeker you need to use Python 3.6 or 3.7. Creating different Python environments is easy using conda \n(https://docs.conda.io/en/latest/).\n \n\n## Citation\n[1]Noam Auslander*, Ayal B. Gussow1*#, Sean Benler, Yuri I. Wolf, Eugene V. Koonin# [Seeker: Alignment-free identification of bacteriophage genomes by deep learning](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkaa856/5921300) Nucleic Acid Research, October 2020.\n(*) These authors contributed equally, (#) Corresponding authors\n\n\n## Installation\nSeeker requires python3, and has been tested with python3.6 and python3.7. \nSeeker can be installed using pip. From a terminal, run:\n\n`pip install seeker` \n\nThis will install Seeker and all of its dependencies.\n\n## Installation using Conda\nConda provides an easy method to install Seeker. First, install conda or miniconda\n(https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html).\n\nThen run the following commands to install seeker:\n```\nconda create --name seeker python=3.7 pip\nconda activate seeker\npip install seeker\n```\n\n<em>Note</em>: If you rely on conda, any time you want to use Seeker's libraries or commands you have to first run:\n```\nconda activate seeker\n```\n\n## Usage\nThe Seeker library consists of binaries that can be run from the command line and a python library that\ncan be incorporated into Python scripts.\n\n### Binaries\nSeeker includes a binary that predicts whether an entire sequence is bacterial or phage.\n\nTo predict whether sequences are bacterial or phage, run the following from the terminal:\n \n`predict-metagenome input.fa`\n\nThis will output a prediction for each sequence in `input.fa` along with Seeker's score. Scores are between 0 and 1.\nHigher scores correspond to phage predictions while lower scores correspond to bacterial predictions. Sequences with \nscores above 0.5 are predicted phages, while sequences with scores below 0.5 \nare predicted bacteria.  \n\n### Python Library\nThe primary class in the Python library is SeekerFasta. SeekerFasta can load a Fasta file and score its entries using \nSeeker. SeekerFasta has the following parameters:\n\n1. path_or_str. Either a path to a Fasta or a Fasta string. \n2. LSTM_type. Which LSTM implementation to use. Options are \"python\", \"matlab\", \"prophage\" (not recommended). Default is Matlab.\n3. seeker_model. If you've already loaded a model into a SeekerModel object and prefer to use that model, you can\nprovide it as a parameter here. Default is None, in which case the model will be loaded from file.  \n1. load_seqs. Whether to preload all Fasta sequences to memory. Default is True. \n5. is_fasta_str. Set to True if you provided a Fasta string instead of a path to a Fasta file. Default is False. \n\nOnce a Fasta is loaded, there are several functions that can be used to generate Seeker predictions.\nFor example, to predict whether the entries of a Fasta are phage or bacteria:\n```\nfrom seeker import SeekerFasta\nseeker_fasta = SeekerFasta(\"input.fa\")\npredictions = seeker_fasta.phage_or_bacteria()  # This returns a list of phage/bacteria predictions for the Fasta\nprint(\"\\n\".join(predictions))   # print predictions\n\n# To filter the Fasta file for predicted phage sequences, the following will\n# create a new fasta and save it to \"seeker_phage_contigs.fa\" with all sequences with \n# a Seeker score of 0.5 and above (threshold can be adjusted per user goals)\nseeker_fasta.meta2fasta(out_fasta_path=\"seeker_phage_contigs.fa\", threshold=0.5)\n```\n\nAlternatively, to predict prophages:\n```\nseeker_fasta = SeekerFasta(\"input.fa\", LSTM_type=\"prophage\")\nseeker_fasta.save2bed(\"output.bed\")  # Save prophage coordinates to BED file\nseeker_fasta.save2fasta(\"output.fa\")  # Save prophage sequences to Fasta file \n```\n<em>NOTE</em>: Seeker was not trained to predict prophages. The prophage model is the output of the first training step, that has been described in [1]. This model has not been tested thoroughly for prophage prediction, and its performance is affected by the prophage prediction parameters which depend on the organism and the user's goals. Due to this, the use of this model for prophage detection is not recommended, unless it is done as an initial filtering step. \n \n## LSTM Models\nThe LSTM models can be found in the `models` directory. \n1. model.h5. Metagenome LSTM model, trained in python using Keras.\n1. MatModel0.h5. Metagenome LSTM model, trained in matlab.\n1. MatModePRO.h5. Prophage LSTM model, trained in matlab.\n\n## Datasets \nTraining, validation and test datasets are available from:\nftp://ftp.ncbi.nih.gov/pub/wolf/_suppl/Seeker/\n\n## Contact\nIf you run into any issues or have any questions, feel free to open an issue on Github or email us \nat either ayal.gussow@gmail.com or noamaus@gmail.com.\n"
+    }
+  ]
+}

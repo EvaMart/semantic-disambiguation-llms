@@ -1,0 +1,115 @@
+{
+  "case_id": "angsd__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/angsd/cmd/0.940",
+    "created_at": "2025-04-02T11:50:53.550100",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:47:14.735717",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/angsd/cmd/0.940",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "angsd",
+      "type": "cmd",
+      "version": [
+        "0.940"
+      ],
+      "label": [
+        "angsd"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.popgen.dk/angsd/index.php/ANGSD"
+      ],
+      "download": [
+        "http://popgen.dk/software/download/angsd/angsd0.940.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://popgen.dk/software/download/angsd/angsd0.940.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "ANGSD: Analysis of next generation Sequencing Data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "htslib",
+        "zlib",
+        "bzip2",
+        "xz"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/angsd/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/angsd/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPLv3, MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2dc01ac7ee6cb5789128d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/angsd/cmd/0.940"
+  },
+  "evidence": [
+    {
+      "url": "http://www.popgen.dk/angsd/index.php/ANGSD",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:09:36.484384+00:00",
+      "content": "ANGSD is a software for analyzing next generation sequencing data. The software can handle a number of different input types from mapped reads to imputed genotype probabilities. Most methods take genotype uncertainty into account instead of basing the analysis on called genotypes. This is especially useful for low and medium depth data. The software is written in C++ and has been used on large sample sizes.\nThis program is not for manipulating BAM/CRAM files, but solely a tool to perform various kinds of analysis. We recommend the excellent program\n[SAMtools](http://samtools.sourceforge.net/)\nfor outputting and modifying bamfiles.\nANGSD is also on github:\n[https://github.com/ANGSD/angsd](https://github.com/ANGSD/angsd)\n# Synopsis\n./angsd [OPTIONS]\nexample of allele frequency estimated from genotype likelihoods with bam files as input using 10 threads\n./angsd -out outFileName -bam bam.filelist -GL 1 -doMaf 1 -doMajorMinor 1 -nThreads 10\n# Platform\nThe program is developed on tested on a Linux system with gcc compiler. It compiles on OSX with clang, but OSX is not really that tested."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/angsd/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:09:38.869313+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nangsd\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nangsd\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nangsd\n:\n<\ntag\n>\n(see\n[angsd/tags](https://quay.io/repository/biocontainers/angsd?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/angsd/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/angsd/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "case_id": "mapsembler2__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/mapsembler2/cmd/2.2.4",
+    "created_at": "2025-04-02T11:42:22.842245",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:42:18.833564",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/mapsembler2/cmd/2.2.4",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mapsembler2",
+      "type": "cmd",
+      "version": [
+        "2.2.4"
+      ],
+      "label": [
+        "mapsembler2"
+      ],
+      "links": [],
+      "webpage": [
+        "https://colibread.inria.fr/software/mapsembler2/"
+      ],
+      "download": [
+        "http://www.irisa.fr/symbiose/people/ppeterlongo/mapsembler2_2.2.4.zip"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://www.irisa.fr/symbiose/people/ppeterlongo/mapsembler2_2.2.4.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Targeted assembly software."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "zlib"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/mapsembler2/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/mapsembler2/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU Affero General Public License",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/mapsembler2/cmd/2.2.4"
+  },
+  "evidence": [
+    {
+      "url": "https://colibread.inria.fr/software/mapsembler2/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:59:25.197418+00:00",
+      "content": "[page edited on August, 24th, 2020]\n<https://colibread.inria.fr/files/2013/04/Screen-Shot-2014-08-12-at-15.15.44.png>\n## Mapsembler2 is not maintained anymore\nSadly, we have no more man power to maintain and to update Mapsembler2.  The last (2014) version is this one:\n[mapsembler2_2.2.4.](https://colibread.inria.fr/files/2020/08/mapsembler2_2.2.4.zip)\nMany bug fixes, new features, and optimizations are expected. Any help would be warmly welcome!\n## Mapsembler2 description and possible usages:\nMapsembler2 is a targeted assembly software. It takes as input any number of NGS raw read set(s) (fasta or fastq, gzipped or not) and a set of input sequences (starters). For each starter, Mapsembler2 outputs its sequence neighborhood as a linear sequence or as a graph, depending on the user choice. Mapsembler2 may be used for (not limited to): · Validate an assembled sequence (input as starter), e.g. from a de Bruijn graph assembly where read-coherence was not enforced. Checks if a known enzyme is present in a metagenomic NGS read set. · Enrich unmappable reads by extending them, possibly making them mappable · Checks what happens at the extremities of a contig · Check the presence / absence and quantify RNA seq splicing events. Check the presence/absence of SNPs or structural variants, …\n## What’s new in Mapsembler2?\nTwo main novelties are implemented in mapsembler2:\n* The[Minia](http://minia.genouest.org/)data structure is now used for indexing reads. For the price of using a few Gigabytes RAM, Mapsembler2 is much faster as it reads the read files only once.\n* The starters are only extended. Mapsembler does not search for all (possibly numerous) sub-starters.\n* An ad hoc visualization interface is proposed.\n## Video Tutos\nMapsembler2 install and use:\n[http://www.youtube.com/watch?v=136mr5TOPCw](http://www.youtube.com/watch?v=136mr5TOPCw)\nMapsembler2 Graph of Sequence Viewer:\n[http://www.youtube.com/watch?v=IEsE-iMNTJo](http://www.youtube.com/watch?v=IEsE-iMNTJo)\n## Download Mapsembler2:\n**Please read and accept the[GNU Affero General Public License](http://www.gnu.org/licenses/agpl-3.0.html)before use and diffusion.**\nAny feedback and comment is warmly encouraged.\n## Logs:\n## Download Mapsembler1 – from old web site:[Alcovna](http://alcovna.genouest.org/)\n**Please read and accept the License before use and diffusion.**\nAny feedback and comment is warmly encouraged.\nThe last mapsembler1 release may be downloaded here:\n[mapsembler_1.3.21](http://alcovna.genouest.org/wp-content/uploads/2011/03/mapsembler_1.3.21.zip)\n(beta version).\n## Download Graph of Sequence Viewer for Galaxy:\n**[GSV for Galaxy v1.0](https://colibread.inria.fr/files/2013/04/GSV_Galaxy.zip)**\n[GSV for Galaxy (beta version)](https://colibread.inria.fr/files/2013/04/GSV_for_Galaxy.zip)\n## Contact\nFor any questions, contact us:\n_pierre.peterlongo@inria.fr_\nor on\n[Biostars](https://www.biostars.org/p/new/post/?tag_val=mapsembler)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mapsembler2/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:59:27.483766+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmapsembler2\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nmapsembler2\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmapsembler2\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmapsembler2\n:\n<\ntag\n>\n(see\n[mapsembler2/tags](https://quay.io/repository/biocontainers/mapsembler2?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/mapsembler2/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/mapsembler2/README.html)"
+    }
+  ]
+}

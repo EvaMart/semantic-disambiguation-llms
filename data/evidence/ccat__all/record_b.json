@@ -1,0 +1,143 @@
+{
+  "case_id": "ccat__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/ccat/cmd/3.0,biotools/ccat/cmd/3.0",
+    "data": {
+      "name": "ccat",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "3.0"
+      ],
+      "label": [
+        "ccat",
+        "CCAT"
+      ],
+      "links": [],
+      "webpage": [
+        "http://cmb.gis.a-star.edu.sg/ChIPSeq/paperCCAT.htm"
+      ],
+      "download": [
+        "http://www.comp.nus.edu.sg/~bioinfo/CCAT3.0/CCAT3.0.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "http://www.comp.nus.edu.sg/~bioinfo/CCAT3.0/CCAT3.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CCAT is a software package for the analysis of ChIP-seq data with negative control.",
+        "Analysis of ChIP-seq data with negative control."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/ccat/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/ccat/README.html",
+          "content": null
+        },
+        {
+          "type": "training_material",
+          "url": "http://www.comp.nus.edu.sg/~bioinfo/CCAT3.0/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "unknown",
+          "url": null
+        },
+        {
+          "name": "Not licensed",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "sungk@gis.a-star.edu.sg",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA packaging",
+          "uri": "http://edamontology.org/topic_3176"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Peak detection",
+          "uri": "http://edamontology.org/operation_3215"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c79d35d3b8acd1a2f9b3d1"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://cmb.gis.a-star.edu.sg/ChIPSeq/paperCCAT.htm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:37:02.460963+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ccat/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:37:03.959179+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nccat\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nccat\n:\n<\ntag\n>\n(see\n[ccat/tags](https://quay.io/repository/biocontainers/ccat?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/ccat/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/ccat/README.html)"
+    },
+    {
+      "url": "http://www.comp.nus.edu.sg/~bioinfo/CCAT3.0/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:37:06.827735+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

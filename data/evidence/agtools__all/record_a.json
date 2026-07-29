@@ -1,0 +1,189 @@
+{
+  "case_id": "agtools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/agtools/undefined/None",
+    "created_at": "2026-02-23T16:10:23.867188",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:44:44.643238",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/agtools/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "agtools",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "agtools"
+      ],
+      "links": [],
+      "webpage": [
+        "https://anaconda.org/bioconda/agtools"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://pypi.org/project/agtools/",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Agtools is a Python framework for manipulating assembly graphs, particularly in the GFA format, designed for downstream metagenomic applications. It provides a command-line interface and a Python package for analyzing and manipulating assembly graphs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://agtools.readthedocs.io/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phasing",
+          "uri": "http://edamontology.org/operation_3454"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6ddf4393fdfaf890c22d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/agtools/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://anaconda.org/bioconda/agtools",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:52:46.806031+00:00",
+      "content": "agtools is a Python framework for manipulating assembly graphs for downstream metagenomic applications, with a focus on the Graphical Fragment Assembly (GFA) format."
+    },
+    {
+      "url": "https://pypi.org/project/agtools/",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-15T00:52:49.366293+00:00",
+      "project_metadata": {
+        "author_email": "Vijini Mallawaarachchi <viji.mallawaarachchi@gmail.com>",
+        "classifiers": [],
+        "description": "# **agtools**: A Software Framework to Manipulate Assembly Graphs\n\n[![](https://img.shields.io/static/v1?label=Preprint&message=10.1101/2025.09.14.676178&color=blueviolet)](https://doi.org/10.1101/2025.09.14.676178)\n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.16777546.svg)](https://doi.org/10.5281/zenodo.16777546)\n![GitHub License](https://img.shields.io/github/license/Vini2/agtools)\n[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)\n\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](https://anaconda.org/bioconda/agtools)\n[![Conda](https://img.shields.io/conda/dn/bioconda/agtools)](https://anaconda.org/bioconda/agtools)\n[![PyPI version](https://badge.fury.io/py/agtools.svg)](https://badge.fury.io/py/agtools)\n[![Downloads](https://static.pepy.tech/badge/agtools)](https://pepy.tech/project/agtools)\n[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1cO6gDsGqCIJUvnDcwpy-EuB3FoXG4M-R?usp=sharing)\n\n[![CI](https://github.com/Vini2/agtools/actions/workflows/testing_python_app.yml/badge.svg)](https://github.com/Vini2/agtools/actions/workflows/testing_python_app.yml)\n[![codecov](https://codecov.io/gh/Vini2/agtools/graph/badge.svg?token=nYzx0Pd0h6)](https://codecov.io/gh/Vini2/agtools)\n[![CodeQL Advanced](https://github.com/Vini2/agtools/actions/workflows/codeql.yml/badge.svg)](https://github.com/Vini2/agtools/actions/workflows/codeql.yml)\n![GitHub last commit (branch)](https://img.shields.io/github/last-commit/Vini2/agtools/main?color=8a35da)\n[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)\n\n`agtools` is a Python framework for manipulating assembly graphs for downstream metagenomic applications, with a focus on the [Graphical Fragment Assembly (GFA) format](https://github.com/GFA-spec/GFA-spec). It offers a command-line interface for tasks such as graph format conversion, segment filtering, and component extraction. Supported formats include [GFA](https://github.com/pmelsted/GFA-spec/blob/master/GFA-spec.md), [FASTG](https://web.archive.org/web/20211209213905/http://fastg.sourceforge.net/FASTG_Spec_v1.00.pdf), [ASQG](https://github.com/jts/sga/wiki/ASQG-Format) and [GraphViz DOT](http://www.graphviz.org/content/dot-language). Additionally, it provides a Python package interface that exposes assembler-specific functionality for advanced analysis and integration based on the GFA format.\n\nFor detailed instructions on installation and usage, please refer to the [**documentation hosted at Read the Docs**](https://agtools.readthedocs.io).\n\n## Installing `agtools`\n\n### Using pip\n\nYou can install `agtools` from [PyPI](https://pypi.org/project/agtools/) using `pip`.\n\n```bash\npip install agtools\n```\n\n### Using conda\n\nYou can install `agtools` from [Bioconda](https://anaconda.org/bioconda/agtools) using `conda` or [`mamba`](https://mamba.readthedocs.io/en/latest/index.html).\n\n```bash\nmamba install -c bioconda agtools\n```\n\n### For development\n\nPlease follow the steps below to install `agtools` using [`flit`](https://flit.pypa.io/en/stable/) for development.\n\n```bash\n# clone repository\ngit clone https://github.com/Vini2/agtools.git\n\n# move to gbintk directory\ncd agtools\n\n# create and activate conda env\nconda env create -f environment.yml\nconda activate agtools\n\n# install using flit\nflit install -s --python `which python`\n\n# test installation\nagtools --help\n```\n\n## Available subcommands in `agtools`\n\nRun `agtools --help` or `agtools -h` to list the help message for `agtools`.\n\n```bash\nUsage: agtools [OPTIONS] COMMAND [ARGS]...\n\n  agtools: A Software Framework to Manipulate Assembly Graphs\n\nOptions:\n  -v, --version  Show the version and exit.\n  -h, --help     Show this message and exit.\n\nCommands:\n  stats      Compute statistics about the graph\n  rename     Rename segments, paths and walks in a GFA file\n  concat     Concatenate two or more GFA files\n  filter     Filter segments from GFA file\n  clean      Clean a GFA file based on segments in a FASTA file\n  component  Extract a component containing a given segment\n  fastg2gfa  Convert FASTG file to GFA format\n  gfa2fastg  Convert GFA file to FASTG format\n  asqg2gfa   Convert ASQG file to GFA format\n  gfa2asqg   Convert GFA file to ASQG format\n  gfa2dot    Convert GFA file to DOT format (GraphViz)\n  gfa2fasta  Get segments in FASTA format\n  gfa2adj    Get adjacency matrix of the assembly graph\n```\n\n## Documentation\n\nPlease refer to the complete documentation available at [Read the docs](https://agtools.readthedocs.io/).\n\n## Issues and Questions\n\nIf you want to test (or break) `agtools` give it a try and report any issues and suggestions under [agtools Issues](https://github.com/Vini2/agtools/issues).\n\nIf you come across any questions, please have a look at the [agtools FAQ page](https://agtools.readthedocs.io/en/latest/faq/). If your question is not here, feel free to post it under [agtools Issues](https://github.com/Vini2/agtools/issues).\n\nIf you want to request a feature, please post it under [agtools Issues](https://github.com/Vini2/agtools/issues) as a feature request.\n\n## Citation\n\n`agtools` is currently under review. In the meantime, if you use `agtools` in your work, please cite the preprint  as follows.\n\n> Vijini Mallawaarachchi, George Bouras, Ryan R. Wick, Susanna R. Grigson, Bhavya Papudeshi, Robert A. Edwards; agtools: a software framework to manipulate assembly graphs; bioRxiv 2025.09.14.676178; doi: https://doi.org/10.1101/2025.09.14.676178\n\n",
+        "description_content_type": "text/markdown",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "keywords": "metagenomics, assembly, graphs, bioinformatics",
+        "license_files": [
+          "LICENSE"
+        ],
+        "name": "agtools",
+        "package_url": "https://pypi.org/project/agtools/",
+        "project_url": "https://pypi.org/project/agtools/",
+        "project_urls": {
+          "Home": "https://agtools.readthedocs.io"
+        },
+        "provides_extra": [
+          "dev",
+          "test"
+        ],
+        "release_url": "https://pypi.org/project/agtools/1.1.0/",
+        "requires_dist": [
+          "click",
+          "loguru",
+          "bidict",
+          "biopython",
+          "igraph",
+          "pycairo",
+          "pandas",
+          "black; extra == \"dev\"",
+          "click; extra == \"dev\"",
+          "flit; extra == \"dev\"",
+          "isort==5.13.2; extra == \"dev\"",
+          "agtools[test]; extra == \"dev\"",
+          "pytest; extra == \"test\"",
+          "pytest-cov; extra == \"test\"",
+          "pytest-xdist; extra == \"test\""
+        ],
+        "requires_python": ">=3.10",
+        "summary": "agtools: A Software Framework to Manipulate Assembly Graphs",
+        "version": "1.1.0",
+        "yanked": false,
+        "releases": [
+          "0.1.0",
+          "0.1.1",
+          "0.1.2",
+          "1.0.0",
+          "1.0.1",
+          "1.0.2",
+          "1.1.0"
+        ]
+      }
+    },
+    {
+      "url": "https://agtools.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:52:50.720501+00:00",
+      "content": "_agtools_\nis a Python framework for manipulating assembly graphs for downstream metagenomic applications, with a focus on the\n[Graphical Fragment Assembly (GFA) format](https://github.com/GFA-spec/GFA-spec)\n. It offers a command-line interface for tasks such as graph format conversion, segment filtering, and component extraction. Supported formats include\n[GFA](https://github.com/pmelsted/GFA-spec/blob/master/GFA-spec.md)\n,\n[FASTG](https://web.archive.org/web/20211209213905/http://fastg.sourceforge.net/FASTG_Spec_v1.00.pdf)\n,\n[ASQG](https://github.com/jts/sga/wiki/ASQG-Format)\nand\n[GraphViz DOT](http://www.graphviz.org/content/dot-language)\n. In addition, it provides a Python package interface that exposes assembler-specific functionality for advanced analysis and integration based on the GFA format.\n## Quick install\nInstall using\n[pip](https://pypi.org/project/agtools/)\n:\nInstall from the\n[Bioconda](https://anaconda.org/bioconda/agtools)\ndistribution using\n[conda](https://docs.conda.io/projects/conda/en/latest/index.html)\nor\n[mamba](https://mamba.readthedocs.io/en/latest/index.html)\n:\nmamba install\n-\nc\nbioconda agtools\nFurther details are available in the\n[Installation Guide](install/)\n.\n## Documentation\n**Tutorials**\n**References**\n**Support**\n## Citation\n_agtools_\nis currently under review. In the meantime, if you use\n_agtools_\nin your work, please cite the preprint as follows.\nVijini Mallawaarachchi, George Bouras, Ryan R. Wick, Susanna R. Grigson, Bhavya Papudeshi, Robert A. Edwards; agtools: a software framework to manipulate assembly graphs; bioRxiv 2025.09.14.676178; doi: https://doi.org/10.1101/2025.09.14.676178"
+    }
+  ]
+}

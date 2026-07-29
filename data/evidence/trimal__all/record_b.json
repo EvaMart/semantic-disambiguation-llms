@@ -1,0 +1,1048 @@
+{
+  "case_id": "trimal__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/trimal/cmd/0.1.0,bioconda_recipes/trimal/cmd/1.4.1,biotools/trimal/cmd/2.0-RC,toolshed/trimal/cmd/0.1.0,biotools/trimal/cmd/1.5.1,bioconda_recipes/trimal/cmd/1.5.1,galaxy_metadata/trimal/cmd/1.5.1+galaxy0,galaxy_metadata/trimal/cmd/1.4.1+galaxy0,github/trimal/None/v1.5.1",
+    "data": {
+      "name": "trimal",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.4.1",
+        "v1.5.1",
+        "1.5.1+galaxy0",
+        "0.1.0",
+        "v1.5.0",
+        "2.0-RC",
+        "v1.4.1",
+        "1.5.1",
+        "1.4.1+galaxy0"
+      ],
+      "label": [
+        "trimAl: a tool for automated alignment trimming",
+        "trimal",
+        "trimAl"
+      ],
+      "links": [],
+      "webpage": [
+        "https://trimal.readthedocs.io/",
+        "http://trimal.cgenomics.org/"
+      ],
+      "download": [
+        "https://github.com/inab/trimal/archive/refs/tags/v1.5.1.tar.gz",
+        "https://github.com/scapella/trimal/archive/v1.4.1.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/scapella/trimal",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/inab/trimal",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/inab/trimal/archive/refs/tags/v1.5.1.tar.gz",
+        "https://github.com/scapella/trimal/archive/v1.4.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed",
+        "github",
+        "biotools",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A tool for the automated removal of spurious sequences or poorly aligned regions from a multiple sequence alignment.",
+        "Tool for the automated removal of spurious sequences or poorly aligned regions from a multiple sequence alignment.",
+        "A tool for automated alignment trimming in large-scale phylogenetic analyses. Development version: 2.0."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence alignment",
+            "uri": "http://edamontology.org/data_0863"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PHYLIP sequential",
+          "uri": "http://edamontology.org/format_1998",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Alignment",
+            "uri": "http://edamontology.org/data_1916"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Alignment",
+            "uri": "http://edamontology.org/data_1916"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ClustalW format",
+          "uri": "http://edamontology.org/format_1982",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Alignment",
+            "uri": "http://edamontology.org/data_1916"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PHYLIP format",
+          "uri": "http://edamontology.org/format_1997",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Alignment",
+            "uri": "http://edamontology.org/data_1916"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/trimal/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/trimal/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://trimal.readthedocs.io/",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nModes\n    -nogaps                  Remove all positions with gaps in the alignment.\n    -noallgaps               Remove columns composed only by gaps.\n    -gappyout                Use automatic selection on \"gappyout\" mode. This method only uses information based on gaps' distribution. (see User Guide).\n    -strict                  Use automatic selection on \"strict\" mode. (see User Guide).\n    -strictplus              Use automatic selection on \"strictplus\" mode. (see User Guide).\n    -automated1              Use an heuristic method to decide which is the best automated method for a given MSA.\n    trimAl v1.4.rev15 build[2013-12-17]. 2009-2013. Salvador Capella-Gutierrez and Toni Gabaldón.\n\nCustom mode parameters\n    -gt -gapthreshold <n>    1 - (fraction of sequences with a gap allowed).\n    -st -simthreshold <n>    Minimum average similarity allowed.\n    -cons <n>                Minimum percentage of the positions in the original alignment to conserve.\n\nOutput formats\n    -nbrf                    Output file in NBRF/PIR format\n    -mega                    Output file in MEGA format\n    -nexus                   Output file in NEXUS format\n    -clustal                 Output file in CLUSTAL format\n    -fasta                   Output file in FASTA format\n    -fasta_m10               Output file in FASTA format. Sequences name length up to 10 characters.\n    -phylip                  Output file in PHYLIP/PHYLIP4 format\n    -phylip_m10              Output file in PHYLIP/PHYLIP4 format. Sequences name length up to 10 characters.\n    -phylip_paml             Output file in PHYLIP format compatible with PAML\n    -phylip_paml_m10         Output file in PHYLIP format compatible with PAML. Sequences name length up to 10 characters.\n    -phylip3.2               Output file in PHYLIP3.2 format\n    -phylip3.2_m10           Output file in PHYLIP3.2 format. Sequences name length up to 10 characters.\n    \ntrimAl webpage: http://trimal.cgenomics.org\n\nThis program is free software: you can redistribute it and/or modify \nit under the terms of the GNU General Public License as published by \nthe Free Software Foundation, the last available version.\n\nPlease cite:\n    trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses.\n    Salvador Capella-Gutierrez; Jose M. Silla-Martinez; Toni Gabaldon.\n    Bioinformatics 2009, 25:1972-1973.\n    "
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/scapella/trimal/blob/main/README.md",
+          "content": null
+        },
+        {
+          "type": "requirements",
+          "url": "https://github.com/scapella/trimal/blob/main/docs/requirements.txt",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU General Public License v3 or later (GPLv3)",
+          "url": null
+        },
+        {
+          "name": "GPL-3.0-or-later",
+          "url": null
+        },
+        {
+          "name": "GNU General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/gpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Salvador Capella-Gutierrez",
+          "email": "salcagu@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "tgabaldon@crg.es",
+          "maintainer": false,
+          "url": "http://gabaldonlab.crg.es/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nicolás Díaz Roussel",
+          "email": "46527244+nicodr97@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Salvador Capella",
+          "email": "salvador.capella@bsc.es",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "José María Fernández",
+          "email": "2072150+jmfernandez@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Christian Clauss",
+          "email": "cclauss@me.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Florian Plaza-Onate",
+          "email": "florian.plaza-onate@inrae.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Björn Grüning",
+          "email": "bjoern@gruenings.eu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Sequence sites",
+          "uri": "http://edamontology.org/topic_0160"
+        },
+        {
+          "vocabulary": "",
+          "term": "multiple-sequence-alignment",
+          "uri": "https://github.com/topics/multiple-sequence-alignment"
+        },
+        {
+          "vocabulary": "",
+          "term": "trimming",
+          "uri": "https://github.com/topics/trimming"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioinformatics-tool",
+          "uri": "https://github.com/topics/bioinformatics-tool"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Multiple sequence alignment",
+          "uri": "http://edamontology.org/operation_0492"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82af410e2f3aa0b3b91bf",
+        "67c79630d3b8acd1a2f9b33c"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://trimal.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:39:08.113797+00:00",
+      "content": "# trimAl\nThis is trimAl’s information page. You can also find information related to readAl, a MSA format conversor.\ntrimAl is a tool for the automated removal of spurious sequences or poorly aligned regions from a multiple sequence alignment.\ntrimAl can consider several parameters, alone or in multiple combinations, in order to select the most-reliable positions in the alignment.\nThese include the proportion of sequences with a gap, the level of residue similarity and, if several alignments for the same set of sequences are provided, the consistency level of columns among alignments.\nMoreover, trimAl allows to manually select a set of columns and sequences to be removed from the alignment.\ntrimAl implements a series of automated algorithms that trim the alignment searching for optimum thresholds based on inherent characteristics of the input alignment, to be used so that the signal-to-noise ratio after alignment trimming phase is increased.\nAmong trimAl’s additional features, trimAl allows getting the complementary alignment (columns that were trimmed), to compute statistics from the alignment, to select the output file format , to get a summary of trimAl’s trimming in HTML and SVG formats, and many other options."
+    },
+    {
+      "url": "http://trimal.cgenomics.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:39:10.282999+00:00",
+      "content": "## trimAl homepage has moved\n<https://vicfero.github.io/trimal/>\n<https://trimal.readthedocs.io/en/latest/>\n<https://github.com/inab/trimal>\n<https://github.com/inab/trimal/releases/latest>\n<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2712344/>"
+    },
+    {
+      "url": "https://github.com/scapella/trimal",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:39:12.817108+00:00",
+      "repo_metadata": {
+        "id": 312335,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzMTIzMzU=",
+        "name": "trimal",
+        "full_name": "inab/trimal",
+        "private": false,
+        "owner": {
+          "login": "inab",
+          "id": 3019853,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwMTk4NTM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3019853?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/inab",
+          "html_url": "https://github.com/inab",
+          "followers_url": "https://api.github.com/users/inab/followers",
+          "following_url": "https://api.github.com/users/inab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/inab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/inab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/inab/subscriptions",
+          "organizations_url": "https://api.github.com/users/inab/orgs",
+          "repos_url": "https://api.github.com/users/inab/repos",
+          "events_url": "https://api.github.com/users/inab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/inab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/inab/trimal",
+        "description": "A tool for automated alignment trimming in large-scale phylogenetic analyses. Development version: 2.0",
+        "fork": false,
+        "url": "https://api.github.com/repos/inab/trimal",
+        "forks_url": "https://api.github.com/repos/inab/trimal/forks",
+        "keys_url": "https://api.github.com/repos/inab/trimal/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/inab/trimal/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/inab/trimal/teams",
+        "hooks_url": "https://api.github.com/repos/inab/trimal/hooks",
+        "issue_events_url": "https://api.github.com/repos/inab/trimal/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/inab/trimal/events",
+        "assignees_url": "https://api.github.com/repos/inab/trimal/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/inab/trimal/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/inab/trimal/tags",
+        "blobs_url": "https://api.github.com/repos/inab/trimal/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/inab/trimal/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/inab/trimal/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/inab/trimal/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/inab/trimal/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/inab/trimal/languages",
+        "stargazers_url": "https://api.github.com/repos/inab/trimal/stargazers",
+        "contributors_url": "https://api.github.com/repos/inab/trimal/contributors",
+        "subscribers_url": "https://api.github.com/repos/inab/trimal/subscribers",
+        "subscription_url": "https://api.github.com/repos/inab/trimal/subscription",
+        "commits_url": "https://api.github.com/repos/inab/trimal/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/inab/trimal/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/inab/trimal/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/inab/trimal/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/inab/trimal/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/inab/trimal/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/inab/trimal/merges",
+        "archive_url": "https://api.github.com/repos/inab/trimal/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/inab/trimal/downloads",
+        "issues_url": "https://api.github.com/repos/inab/trimal/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/inab/trimal/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/inab/trimal/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/inab/trimal/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/inab/trimal/labels{/name}",
+        "releases_url": "https://api.github.com/repos/inab/trimal/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/inab/trimal/deployments",
+        "created_at": "2009-09-20T10:44:08Z",
+        "updated_at": "2026-05-12T17:29:15Z",
+        "pushed_at": "2026-05-14T09:08:51Z",
+        "git_url": "git://github.com/inab/trimal.git",
+        "ssh_url": "git@github.com:inab/trimal.git",
+        "clone_url": "https://github.com/inab/trimal.git",
+        "svn_url": "https://github.com/inab/trimal",
+        "homepage": "https://trimal.readthedocs.io/",
+        "size": 66205,
+        "stargazers_count": 260,
+        "watchers_count": 260,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 47,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 38,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics-tool",
+          "multiple-sequence-alignment",
+          "trimming"
+        ],
+        "visibility": "public",
+        "forks": 47,
+        "open_issues": 38,
+        "watchers": 260,
+        "default_branch": "trimAl",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "push": true,
+          "triage": true,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "allow_squash_merge": true,
+        "allow_merge_commit": true,
+        "allow_rebase_merge": true,
+        "allow_auto_merge": false,
+        "delete_branch_on_merge": false,
+        "allow_update_branch": false,
+        "use_squash_pr_title_as_default": false,
+        "squash_merge_commit_message": "COMMIT_MESSAGES",
+        "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+        "merge_commit_message": "PR_TITLE",
+        "merge_commit_title": "MERGE_MESSAGE",
+        "custom_properties": {},
+        "organization": {
+          "login": "inab",
+          "id": 3019853,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwMTk4NTM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3019853?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/inab",
+          "html_url": "https://github.com/inab",
+          "followers_url": "https://api.github.com/users/inab/followers",
+          "following_url": "https://api.github.com/users/inab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/inab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/inab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/inab/subscriptions",
+          "organizations_url": "https://api.github.com/users/inab/orgs",
+          "repos_url": "https://api.github.com/users/inab/repos",
+          "events_url": "https://api.github.com/users/inab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/inab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "security_and_analysis": {
+          "secret_scanning": {
+            "status": "disabled"
+          },
+          "secret_scanning_push_protection": {
+            "status": "disabled"
+          },
+          "dependabot_security_updates": {
+            "status": "disabled"
+          },
+          "secret_scanning_non_provider_patterns": {
+            "status": "disabled"
+          },
+          "secret_scanning_validity_checks": {
+            "status": "disabled"
+          }
+        },
+        "network_count": 47,
+        "subscribers_count": 10
+      },
+      "readme_content": "[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](https://bioconda.github.io/recipes/trimal/README.html)\n[![European Galaxy server](https://img.shields.io/badge/usegalaxy-.eu-brightgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS40LjAiPgogICA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPgogICAgICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgICAgICAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyI+CiAgICAgICAgIDx0aWZmOlJlc29sdXRpb25Vbml0PjI8L3RpZmY6UmVzb2x1dGlvblVuaXQ+CiAgICAgICAgIDx0aWZmOkNvbXByZXNzaW9uPjE8L3RpZmY6Q29tcHJlc3Npb24+CiAgICAgICAgIDx0aWZmOk9yaWVudGF0aW9uPjE8L3RpZmY6T3JpZW50YXRpb24+CiAgICAgICAgIDx0aWZmOlBob3RvbWV0cmljSW50ZXJwcmV0YXRpb24+MjwvdGlmZjpQaG90b21ldHJpY0ludGVycHJldGF0aW9uPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KD0UqkwAAAn9JREFUOBGlVEuLE0EQruqZiftwDz4QYT1IYM8eFkHFw/4HYX+GB3/B4l/YP+CP8OBNTwpCwFMQXAQPKtnsg5nJZpKdni6/6kzHvAYDFtRUT71f3UwAEbkLch9ogQxcBwRKMfAnM1/CBwgrbxkgPAYqlBOy1jfovlaPsEiWPROZmqmZKKzOYCJb/AbdYLso9/9B6GppBRqCrjSYYaquZq20EUKAzVpjo1FzWRDVrNay6C/HDxT92wXrAVCH3ASqq5VqEtv1WZ13Mdwf8LFyyKECNbgHHAObWhScf4Wnj9CbQpPzWYU3UFoX3qkhlG8AY2BTQt5/EA7qaEPQsgGLWied0A8VKrHAsCC1eJ6EFoUd1v6GoPOaRAtDPViUr/wPzkIFV9AaAZGtYB568VyJfijV+ZBzlVZJ3W7XHB2RESGe4opXIGzRTdjcAupOK09RA6kzr1NTrTj7V1ugM4VgPGWEw+e39CxO6JUw5XhhKihmaDacU2GiR0Ohcc4cZ+Kq3AjlEnEeRSazLs6/9b/kh4eTC+hngE3QQD7Yyclxsrf3cpxsPXn+cFdenF9aqlBXMXaDiEyfyfawBz2RqC/O9WF1ysacOpytlUSoqNrtfbS642+4D4CS9V3xb4u8P/ACI4O810efRu6KsC0QnjHJGaq4IOGUjWTo/YDZDB3xSIxcGyNlWcTucb4T3in/3IaueNrZyX0lGOrWndstOr+w21UlVFokILjJLFhPukbVY8OmwNQ3nZgNJNmKDccusSb4UIe+gtkI+9/bSLJDjqn763f5CQ5TLApmICkqwR0QnUPKZFIUnoozWcQuRbC0Km02knj0tPYx63furGs3x/iPnz83zJDVNtdP3QAAAABJRU5ErkJggg==)](https://usegalaxy.eu/root?tool_id=trimal)\n\nBasic Installation\n==================\n\nThe simplest way to compile this package is:\n\n  1. 'cd' to the directory containing the package's source code ('source').\n\n  2. Type 'make' to compile the package.\n\n  3. Optionally, run trimAl/readAl with the examples into the 'dataset' \n     directory to check the correct installation.\n\n   By default, 'make' compiles the source code of trimAl and readAl in the\ncurrent directory. After that, you can either add to PATH the current\ndirectory or move these files to '/usr/local/bin' or to '/usr/bin' using\nroot privileges.\n"
+    },
+    {
+      "url": "https://github.com/inab/trimal",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:39:14.226821+00:00",
+      "repo_metadata": {
+        "id": 312335,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzMTIzMzU=",
+        "name": "trimal",
+        "full_name": "inab/trimal",
+        "private": false,
+        "owner": {
+          "login": "inab",
+          "id": 3019853,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwMTk4NTM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3019853?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/inab",
+          "html_url": "https://github.com/inab",
+          "followers_url": "https://api.github.com/users/inab/followers",
+          "following_url": "https://api.github.com/users/inab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/inab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/inab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/inab/subscriptions",
+          "organizations_url": "https://api.github.com/users/inab/orgs",
+          "repos_url": "https://api.github.com/users/inab/repos",
+          "events_url": "https://api.github.com/users/inab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/inab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/inab/trimal",
+        "description": "A tool for automated alignment trimming in large-scale phylogenetic analyses. Development version: 2.0",
+        "fork": false,
+        "url": "https://api.github.com/repos/inab/trimal",
+        "forks_url": "https://api.github.com/repos/inab/trimal/forks",
+        "keys_url": "https://api.github.com/repos/inab/trimal/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/inab/trimal/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/inab/trimal/teams",
+        "hooks_url": "https://api.github.com/repos/inab/trimal/hooks",
+        "issue_events_url": "https://api.github.com/repos/inab/trimal/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/inab/trimal/events",
+        "assignees_url": "https://api.github.com/repos/inab/trimal/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/inab/trimal/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/inab/trimal/tags",
+        "blobs_url": "https://api.github.com/repos/inab/trimal/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/inab/trimal/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/inab/trimal/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/inab/trimal/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/inab/trimal/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/inab/trimal/languages",
+        "stargazers_url": "https://api.github.com/repos/inab/trimal/stargazers",
+        "contributors_url": "https://api.github.com/repos/inab/trimal/contributors",
+        "subscribers_url": "https://api.github.com/repos/inab/trimal/subscribers",
+        "subscription_url": "https://api.github.com/repos/inab/trimal/subscription",
+        "commits_url": "https://api.github.com/repos/inab/trimal/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/inab/trimal/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/inab/trimal/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/inab/trimal/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/inab/trimal/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/inab/trimal/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/inab/trimal/merges",
+        "archive_url": "https://api.github.com/repos/inab/trimal/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/inab/trimal/downloads",
+        "issues_url": "https://api.github.com/repos/inab/trimal/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/inab/trimal/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/inab/trimal/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/inab/trimal/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/inab/trimal/labels{/name}",
+        "releases_url": "https://api.github.com/repos/inab/trimal/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/inab/trimal/deployments",
+        "created_at": "2009-09-20T10:44:08Z",
+        "updated_at": "2026-05-12T17:29:15Z",
+        "pushed_at": "2026-05-14T09:08:51Z",
+        "git_url": "git://github.com/inab/trimal.git",
+        "ssh_url": "git@github.com:inab/trimal.git",
+        "clone_url": "https://github.com/inab/trimal.git",
+        "svn_url": "https://github.com/inab/trimal",
+        "homepage": "https://trimal.readthedocs.io/",
+        "size": 66205,
+        "stargazers_count": 260,
+        "watchers_count": 260,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 47,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 38,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics-tool",
+          "multiple-sequence-alignment",
+          "trimming"
+        ],
+        "visibility": "public",
+        "forks": 47,
+        "open_issues": 38,
+        "watchers": 260,
+        "default_branch": "trimAl",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "push": true,
+          "triage": true,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "allow_squash_merge": true,
+        "allow_merge_commit": true,
+        "allow_rebase_merge": true,
+        "allow_auto_merge": false,
+        "delete_branch_on_merge": false,
+        "allow_update_branch": false,
+        "use_squash_pr_title_as_default": false,
+        "squash_merge_commit_message": "COMMIT_MESSAGES",
+        "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+        "merge_commit_message": "PR_TITLE",
+        "merge_commit_title": "MERGE_MESSAGE",
+        "custom_properties": {},
+        "organization": {
+          "login": "inab",
+          "id": 3019853,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwMTk4NTM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3019853?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/inab",
+          "html_url": "https://github.com/inab",
+          "followers_url": "https://api.github.com/users/inab/followers",
+          "following_url": "https://api.github.com/users/inab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/inab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/inab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/inab/subscriptions",
+          "organizations_url": "https://api.github.com/users/inab/orgs",
+          "repos_url": "https://api.github.com/users/inab/repos",
+          "events_url": "https://api.github.com/users/inab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/inab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "security_and_analysis": {
+          "secret_scanning": {
+            "status": "disabled"
+          },
+          "secret_scanning_push_protection": {
+            "status": "disabled"
+          },
+          "dependabot_security_updates": {
+            "status": "disabled"
+          },
+          "secret_scanning_non_provider_patterns": {
+            "status": "disabled"
+          },
+          "secret_scanning_validity_checks": {
+            "status": "disabled"
+          }
+        },
+        "network_count": 47,
+        "subscribers_count": 10
+      },
+      "readme_content": "[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](https://bioconda.github.io/recipes/trimal/README.html)\n[![European Galaxy server](https://img.shields.io/badge/usegalaxy-.eu-brightgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS40LjAiPgogICA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPgogICAgICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgICAgICAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyI+CiAgICAgICAgIDx0aWZmOlJlc29sdXRpb25Vbml0PjI8L3RpZmY6UmVzb2x1dGlvblVuaXQ+CiAgICAgICAgIDx0aWZmOkNvbXByZXNzaW9uPjE8L3RpZmY6Q29tcHJlc3Npb24+CiAgICAgICAgIDx0aWZmOk9yaWVudGF0aW9uPjE8L3RpZmY6T3JpZW50YXRpb24+CiAgICAgICAgIDx0aWZmOlBob3RvbWV0cmljSW50ZXJwcmV0YXRpb24+MjwvdGlmZjpQaG90b21ldHJpY0ludGVycHJldGF0aW9uPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KD0UqkwAAAn9JREFUOBGlVEuLE0EQruqZiftwDz4QYT1IYM8eFkHFw/4HYX+GB3/B4l/YP+CP8OBNTwpCwFMQXAQPKtnsg5nJZpKdni6/6kzHvAYDFtRUT71f3UwAEbkLch9ogQxcBwRKMfAnM1/CBwgrbxkgPAYqlBOy1jfovlaPsEiWPROZmqmZKKzOYCJb/AbdYLso9/9B6GppBRqCrjSYYaquZq20EUKAzVpjo1FzWRDVrNay6C/HDxT92wXrAVCH3ASqq5VqEtv1WZ13Mdwf8LFyyKECNbgHHAObWhScf4Wnj9CbQpPzWYU3UFoX3qkhlG8AY2BTQt5/EA7qaEPQsgGLWied0A8VKrHAsCC1eJ6EFoUd1v6GoPOaRAtDPViUr/wPzkIFV9AaAZGtYB568VyJfijV+ZBzlVZJ3W7XHB2RESGe4opXIGzRTdjcAupOK09RA6kzr1NTrTj7V1ugM4VgPGWEw+e39CxO6JUw5XhhKihmaDacU2GiR0Ohcc4cZ+Kq3AjlEnEeRSazLs6/9b/kh4eTC+hngE3QQD7Yyclxsrf3cpxsPXn+cFdenF9aqlBXMXaDiEyfyfawBz2RqC/O9WF1ysacOpytlUSoqNrtfbS642+4D4CS9V3xb4u8P/ACI4O810efRu6KsC0QnjHJGaq4IOGUjWTo/YDZDB3xSIxcGyNlWcTucb4T3in/3IaueNrZyX0lGOrWndstOr+w21UlVFokILjJLFhPukbVY8OmwNQ3nZgNJNmKDccusSb4UIe+gtkI+9/bSLJDjqn763f5CQ5TLApmICkqwR0QnUPKZFIUnoozWcQuRbC0Km02knj0tPYx63furGs3x/iPnz83zJDVNtdP3QAAAABJRU5ErkJggg==)](https://usegalaxy.eu/root?tool_id=trimal)\n\nBasic Installation\n==================\n\nThe simplest way to compile this package is:\n\n  1. 'cd' to the directory containing the package's source code ('source').\n\n  2. Type 'make' to compile the package.\n\n  3. Optionally, run trimAl/readAl with the examples into the 'dataset' \n     directory to check the correct installation.\n\n   By default, 'make' compiles the source code of trimAl and readAl in the\ncurrent directory. After that, you can either add to PATH the current\ndirectory or move these files to '/usr/local/bin' or to '/usr/bin' using\nroot privileges.\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/trimal/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:39:15.857133+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\ntrimal\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ntrimal\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ntrimal\n:\n<\ntag\n>\n(see\n[trimal/tags](https://quay.io/repository/biocontainers/trimal?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/trimal/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/trimal/README.html)"
+    },
+    {
+      "url": "https://github.com/scapella/trimal/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:39:18.534051+00:00",
+      "repo_metadata": {
+        "id": 312335,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzMTIzMzU=",
+        "name": "trimal",
+        "full_name": "inab/trimal",
+        "private": false,
+        "owner": {
+          "login": "inab",
+          "id": 3019853,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwMTk4NTM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3019853?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/inab",
+          "html_url": "https://github.com/inab",
+          "followers_url": "https://api.github.com/users/inab/followers",
+          "following_url": "https://api.github.com/users/inab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/inab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/inab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/inab/subscriptions",
+          "organizations_url": "https://api.github.com/users/inab/orgs",
+          "repos_url": "https://api.github.com/users/inab/repos",
+          "events_url": "https://api.github.com/users/inab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/inab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/inab/trimal",
+        "description": "A tool for automated alignment trimming in large-scale phylogenetic analyses. Development version: 2.0",
+        "fork": false,
+        "url": "https://api.github.com/repos/inab/trimal",
+        "forks_url": "https://api.github.com/repos/inab/trimal/forks",
+        "keys_url": "https://api.github.com/repos/inab/trimal/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/inab/trimal/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/inab/trimal/teams",
+        "hooks_url": "https://api.github.com/repos/inab/trimal/hooks",
+        "issue_events_url": "https://api.github.com/repos/inab/trimal/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/inab/trimal/events",
+        "assignees_url": "https://api.github.com/repos/inab/trimal/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/inab/trimal/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/inab/trimal/tags",
+        "blobs_url": "https://api.github.com/repos/inab/trimal/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/inab/trimal/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/inab/trimal/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/inab/trimal/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/inab/trimal/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/inab/trimal/languages",
+        "stargazers_url": "https://api.github.com/repos/inab/trimal/stargazers",
+        "contributors_url": "https://api.github.com/repos/inab/trimal/contributors",
+        "subscribers_url": "https://api.github.com/repos/inab/trimal/subscribers",
+        "subscription_url": "https://api.github.com/repos/inab/trimal/subscription",
+        "commits_url": "https://api.github.com/repos/inab/trimal/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/inab/trimal/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/inab/trimal/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/inab/trimal/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/inab/trimal/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/inab/trimal/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/inab/trimal/merges",
+        "archive_url": "https://api.github.com/repos/inab/trimal/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/inab/trimal/downloads",
+        "issues_url": "https://api.github.com/repos/inab/trimal/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/inab/trimal/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/inab/trimal/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/inab/trimal/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/inab/trimal/labels{/name}",
+        "releases_url": "https://api.github.com/repos/inab/trimal/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/inab/trimal/deployments",
+        "created_at": "2009-09-20T10:44:08Z",
+        "updated_at": "2026-05-12T17:29:15Z",
+        "pushed_at": "2026-05-14T09:08:51Z",
+        "git_url": "git://github.com/inab/trimal.git",
+        "ssh_url": "git@github.com:inab/trimal.git",
+        "clone_url": "https://github.com/inab/trimal.git",
+        "svn_url": "https://github.com/inab/trimal",
+        "homepage": "https://trimal.readthedocs.io/",
+        "size": 66205,
+        "stargazers_count": 260,
+        "watchers_count": 260,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 47,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 38,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics-tool",
+          "multiple-sequence-alignment",
+          "trimming"
+        ],
+        "visibility": "public",
+        "forks": 47,
+        "open_issues": 38,
+        "watchers": 260,
+        "default_branch": "trimAl",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "push": true,
+          "triage": true,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "allow_squash_merge": true,
+        "allow_merge_commit": true,
+        "allow_rebase_merge": true,
+        "allow_auto_merge": false,
+        "delete_branch_on_merge": false,
+        "allow_update_branch": false,
+        "use_squash_pr_title_as_default": false,
+        "squash_merge_commit_message": "COMMIT_MESSAGES",
+        "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+        "merge_commit_message": "PR_TITLE",
+        "merge_commit_title": "MERGE_MESSAGE",
+        "custom_properties": {},
+        "organization": {
+          "login": "inab",
+          "id": 3019853,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwMTk4NTM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3019853?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/inab",
+          "html_url": "https://github.com/inab",
+          "followers_url": "https://api.github.com/users/inab/followers",
+          "following_url": "https://api.github.com/users/inab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/inab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/inab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/inab/subscriptions",
+          "organizations_url": "https://api.github.com/users/inab/orgs",
+          "repos_url": "https://api.github.com/users/inab/repos",
+          "events_url": "https://api.github.com/users/inab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/inab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "security_and_analysis": {
+          "secret_scanning": {
+            "status": "disabled"
+          },
+          "secret_scanning_push_protection": {
+            "status": "disabled"
+          },
+          "dependabot_security_updates": {
+            "status": "disabled"
+          },
+          "secret_scanning_non_provider_patterns": {
+            "status": "disabled"
+          },
+          "secret_scanning_validity_checks": {
+            "status": "disabled"
+          }
+        },
+        "network_count": 47,
+        "subscribers_count": 10
+      },
+      "readme_content": "[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](https://bioconda.github.io/recipes/trimal/README.html)\n[![European Galaxy server](https://img.shields.io/badge/usegalaxy-.eu-brightgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS40LjAiPgogICA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPgogICAgICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgICAgICAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyI+CiAgICAgICAgIDx0aWZmOlJlc29sdXRpb25Vbml0PjI8L3RpZmY6UmVzb2x1dGlvblVuaXQ+CiAgICAgICAgIDx0aWZmOkNvbXByZXNzaW9uPjE8L3RpZmY6Q29tcHJlc3Npb24+CiAgICAgICAgIDx0aWZmOk9yaWVudGF0aW9uPjE8L3RpZmY6T3JpZW50YXRpb24+CiAgICAgICAgIDx0aWZmOlBob3RvbWV0cmljSW50ZXJwcmV0YXRpb24+MjwvdGlmZjpQaG90b21ldHJpY0ludGVycHJldGF0aW9uPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KD0UqkwAAAn9JREFUOBGlVEuLE0EQruqZiftwDz4QYT1IYM8eFkHFw/4HYX+GB3/B4l/YP+CP8OBNTwpCwFMQXAQPKtnsg5nJZpKdni6/6kzHvAYDFtRUT71f3UwAEbkLch9ogQxcBwRKMfAnM1/CBwgrbxkgPAYqlBOy1jfovlaPsEiWPROZmqmZKKzOYCJb/AbdYLso9/9B6GppBRqCrjSYYaquZq20EUKAzVpjo1FzWRDVrNay6C/HDxT92wXrAVCH3ASqq5VqEtv1WZ13Mdwf8LFyyKECNbgHHAObWhScf4Wnj9CbQpPzWYU3UFoX3qkhlG8AY2BTQt5/EA7qaEPQsgGLWied0A8VKrHAsCC1eJ6EFoUd1v6GoPOaRAtDPViUr/wPzkIFV9AaAZGtYB568VyJfijV+ZBzlVZJ3W7XHB2RESGe4opXIGzRTdjcAupOK09RA6kzr1NTrTj7V1ugM4VgPGWEw+e39CxO6JUw5XhhKihmaDacU2GiR0Ohcc4cZ+Kq3AjlEnEeRSazLs6/9b/kh4eTC+hngE3QQD7Yyclxsrf3cpxsPXn+cFdenF9aqlBXMXaDiEyfyfawBz2RqC/O9WF1ysacOpytlUSoqNrtfbS642+4D4CS9V3xb4u8P/ACI4O810efRu6KsC0QnjHJGaq4IOGUjWTo/YDZDB3xSIxcGyNlWcTucb4T3in/3IaueNrZyX0lGOrWndstOr+w21UlVFokILjJLFhPukbVY8OmwNQ3nZgNJNmKDccusSb4UIe+gtkI+9/bSLJDjqn763f5CQ5TLApmICkqwR0QnUPKZFIUnoozWcQuRbC0Km02knj0tPYx63furGs3x/iPnz83zJDVNtdP3QAAAABJRU5ErkJggg==)](https://usegalaxy.eu/root?tool_id=trimal)\n\nBasic Installation\n==================\n\nThe simplest way to compile this package is:\n\n  1. 'cd' to the directory containing the package's source code ('source').\n\n  2. Type 'make' to compile the package.\n\n  3. Optionally, run trimAl/readAl with the examples into the 'dataset' \n     directory to check the correct installation.\n\n   By default, 'make' compiles the source code of trimAl and readAl in the\ncurrent directory. After that, you can either add to PATH the current\ndirectory or move these files to '/usr/local/bin' or to '/usr/bin' using\nroot privileges.\n"
+    },
+    {
+      "url": "https://github.com/scapella/trimal/blob/main/docs/requirements.txt",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:39:20.683233+00:00",
+      "repo_metadata": {
+        "id": 312335,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzMTIzMzU=",
+        "name": "trimal",
+        "full_name": "inab/trimal",
+        "private": false,
+        "owner": {
+          "login": "inab",
+          "id": 3019853,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwMTk4NTM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3019853?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/inab",
+          "html_url": "https://github.com/inab",
+          "followers_url": "https://api.github.com/users/inab/followers",
+          "following_url": "https://api.github.com/users/inab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/inab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/inab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/inab/subscriptions",
+          "organizations_url": "https://api.github.com/users/inab/orgs",
+          "repos_url": "https://api.github.com/users/inab/repos",
+          "events_url": "https://api.github.com/users/inab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/inab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/inab/trimal",
+        "description": "A tool for automated alignment trimming in large-scale phylogenetic analyses. Development version: 2.0",
+        "fork": false,
+        "url": "https://api.github.com/repos/inab/trimal",
+        "forks_url": "https://api.github.com/repos/inab/trimal/forks",
+        "keys_url": "https://api.github.com/repos/inab/trimal/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/inab/trimal/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/inab/trimal/teams",
+        "hooks_url": "https://api.github.com/repos/inab/trimal/hooks",
+        "issue_events_url": "https://api.github.com/repos/inab/trimal/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/inab/trimal/events",
+        "assignees_url": "https://api.github.com/repos/inab/trimal/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/inab/trimal/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/inab/trimal/tags",
+        "blobs_url": "https://api.github.com/repos/inab/trimal/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/inab/trimal/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/inab/trimal/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/inab/trimal/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/inab/trimal/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/inab/trimal/languages",
+        "stargazers_url": "https://api.github.com/repos/inab/trimal/stargazers",
+        "contributors_url": "https://api.github.com/repos/inab/trimal/contributors",
+        "subscribers_url": "https://api.github.com/repos/inab/trimal/subscribers",
+        "subscription_url": "https://api.github.com/repos/inab/trimal/subscription",
+        "commits_url": "https://api.github.com/repos/inab/trimal/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/inab/trimal/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/inab/trimal/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/inab/trimal/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/inab/trimal/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/inab/trimal/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/inab/trimal/merges",
+        "archive_url": "https://api.github.com/repos/inab/trimal/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/inab/trimal/downloads",
+        "issues_url": "https://api.github.com/repos/inab/trimal/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/inab/trimal/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/inab/trimal/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/inab/trimal/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/inab/trimal/labels{/name}",
+        "releases_url": "https://api.github.com/repos/inab/trimal/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/inab/trimal/deployments",
+        "created_at": "2009-09-20T10:44:08Z",
+        "updated_at": "2026-05-12T17:29:15Z",
+        "pushed_at": "2026-05-14T09:08:51Z",
+        "git_url": "git://github.com/inab/trimal.git",
+        "ssh_url": "git@github.com:inab/trimal.git",
+        "clone_url": "https://github.com/inab/trimal.git",
+        "svn_url": "https://github.com/inab/trimal",
+        "homepage": "https://trimal.readthedocs.io/",
+        "size": 66205,
+        "stargazers_count": 260,
+        "watchers_count": 260,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 47,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 38,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics-tool",
+          "multiple-sequence-alignment",
+          "trimming"
+        ],
+        "visibility": "public",
+        "forks": 47,
+        "open_issues": 38,
+        "watchers": 260,
+        "default_branch": "trimAl",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "push": true,
+          "triage": true,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "allow_squash_merge": true,
+        "allow_merge_commit": true,
+        "allow_rebase_merge": true,
+        "allow_auto_merge": false,
+        "delete_branch_on_merge": false,
+        "allow_update_branch": false,
+        "use_squash_pr_title_as_default": false,
+        "squash_merge_commit_message": "COMMIT_MESSAGES",
+        "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+        "merge_commit_message": "PR_TITLE",
+        "merge_commit_title": "MERGE_MESSAGE",
+        "custom_properties": {},
+        "organization": {
+          "login": "inab",
+          "id": 3019853,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwMTk4NTM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3019853?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/inab",
+          "html_url": "https://github.com/inab",
+          "followers_url": "https://api.github.com/users/inab/followers",
+          "following_url": "https://api.github.com/users/inab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/inab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/inab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/inab/subscriptions",
+          "organizations_url": "https://api.github.com/users/inab/orgs",
+          "repos_url": "https://api.github.com/users/inab/repos",
+          "events_url": "https://api.github.com/users/inab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/inab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "security_and_analysis": {
+          "secret_scanning": {
+            "status": "disabled"
+          },
+          "secret_scanning_push_protection": {
+            "status": "disabled"
+          },
+          "dependabot_security_updates": {
+            "status": "disabled"
+          },
+          "secret_scanning_non_provider_patterns": {
+            "status": "disabled"
+          },
+          "secret_scanning_validity_checks": {
+            "status": "disabled"
+          }
+        },
+        "network_count": 47,
+        "subscribers_count": 10
+      },
+      "readme_content": "[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](https://bioconda.github.io/recipes/trimal/README.html)\n[![European Galaxy server](https://img.shields.io/badge/usegalaxy-.eu-brightgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS40LjAiPgogICA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPgogICAgICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgICAgICAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyI+CiAgICAgICAgIDx0aWZmOlJlc29sdXRpb25Vbml0PjI8L3RpZmY6UmVzb2x1dGlvblVuaXQ+CiAgICAgICAgIDx0aWZmOkNvbXByZXNzaW9uPjE8L3RpZmY6Q29tcHJlc3Npb24+CiAgICAgICAgIDx0aWZmOk9yaWVudGF0aW9uPjE8L3RpZmY6T3JpZW50YXRpb24+CiAgICAgICAgIDx0aWZmOlBob3RvbWV0cmljSW50ZXJwcmV0YXRpb24+MjwvdGlmZjpQaG90b21ldHJpY0ludGVycHJldGF0aW9uPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KD0UqkwAAAn9JREFUOBGlVEuLE0EQruqZiftwDz4QYT1IYM8eFkHFw/4HYX+GB3/B4l/YP+CP8OBNTwpCwFMQXAQPKtnsg5nJZpKdni6/6kzHvAYDFtRUT71f3UwAEbkLch9ogQxcBwRKMfAnM1/CBwgrbxkgPAYqlBOy1jfovlaPsEiWPROZmqmZKKzOYCJb/AbdYLso9/9B6GppBRqCrjSYYaquZq20EUKAzVpjo1FzWRDVrNay6C/HDxT92wXrAVCH3ASqq5VqEtv1WZ13Mdwf8LFyyKECNbgHHAObWhScf4Wnj9CbQpPzWYU3UFoX3qkhlG8AY2BTQt5/EA7qaEPQsgGLWied0A8VKrHAsCC1eJ6EFoUd1v6GoPOaRAtDPViUr/wPzkIFV9AaAZGtYB568VyJfijV+ZBzlVZJ3W7XHB2RESGe4opXIGzRTdjcAupOK09RA6kzr1NTrTj7V1ugM4VgPGWEw+e39CxO6JUw5XhhKihmaDacU2GiR0Ohcc4cZ+Kq3AjlEnEeRSazLs6/9b/kh4eTC+hngE3QQD7Yyclxsrf3cpxsPXn+cFdenF9aqlBXMXaDiEyfyfawBz2RqC/O9WF1ysacOpytlUSoqNrtfbS642+4D4CS9V3xb4u8P/ACI4O810efRu6KsC0QnjHJGaq4IOGUjWTo/YDZDB3xSIxcGyNlWcTucb4T3in/3IaueNrZyX0lGOrWndstOr+w21UlVFokILjJLFhPukbVY8OmwNQ3nZgNJNmKDccusSb4UIe+gtkI+9/bSLJDjqn763f5CQ5TLApmICkqwR0QnUPKZFIUnoozWcQuRbC0Km02knj0tPYx63furGs3x/iPnz83zJDVNtdP3QAAAABJRU5ErkJggg==)](https://usegalaxy.eu/root?tool_id=trimal)\n\nBasic Installation\n==================\n\nThe simplest way to compile this package is:\n\n  1. 'cd' to the directory containing the package's source code ('source').\n\n  2. Type 'make' to compile the package.\n\n  3. Optionally, run trimAl/readAl with the examples into the 'dataset' \n     directory to check the correct installation.\n\n   By default, 'make' compiles the source code of trimAl and readAl in the\ncurrent directory. After that, you can either add to PATH the current\ndirectory or move these files to '/usr/local/bin' or to '/usr/bin' using\nroot privileges.\n"
+    }
+  ]
+}

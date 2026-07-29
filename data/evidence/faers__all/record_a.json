@@ -1,0 +1,154 @@
+{
+  "case_id": "faers__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/faers/db/None",
+    "created_at": "2025-04-02T11:57:32.370054",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:38:50.715544",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/faers/db/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "faers",
+      "type": "db",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "FAERS"
+      ],
+      "links": [],
+      "webpage": [
+        "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Comparing drug safety of hepatitis C therapies using post-market data.\n\nFAERS Quarterly Data Extract Files.\n\nU.S. Department of Health and Human Services.\n\nFDA Adverse Event Reporting System (FAERS) Quarterly Data Extract Files.\n\nA simple search of FAERS data cannot be performed with these files by persons who are not familiar with creation of relational databases. However, you can get a summary FAERS report for a product by sending a Freedom of Information Act (FOIA) request to FDA. You can also request individual case reports by submitting a FOIA request listing case report numbers."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Rare Disease"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Jing Huang",
+          "email": "jing14@upenn.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Cui Tao",
+          "email": "cui.tao@uth.tmc.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Yong Chen",
+          "email": "ychen123@upenn.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Safety sciences",
+          "uri": "http://edamontology.org/topic_3377"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Surgery",
+          "uri": "http://edamontology.org/topic_3421"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Allergy",
+          "uri": "http://edamontology.org/topic_3400"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Preclinical and clinical studies",
+          "uri": "http://edamontology.org/topic_3379"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Public health and epidemiology",
+          "uri": "http://edamontology.org/topic_3305"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Rare diseases",
+          "uri": "http://edamontology.org/topic_3325"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82efc10e2f3aa0b3ba87a"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/faers/db/None"
+  },
+  "evidence": [
+    {
+      "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:18:29.978646+00:00",
+      "content": "U.S. Department of Health and Human Services\n**Food and Drug Administration**\n# FDA Adverse Event Monitoring System (AEMS) Quarterly Data Extract Files\nThe files listed on this page contain raw data extracted from the AERS database for the indicated time ranges and are not cumulative.\nUsers of these files need to be familiar with creation of relational databases using applications such as ORACLE®, Microsoft Office Access, MySQL® and IBM DB2 or the use of ASCII files with SAS® analytic tools.\nA simple search of AEMS data cannot be performed with these files by persons who are not familiar with creation of relational databases. However, you can get a summary AEMS report for a product by\n[sending a Freedom of Information Act (FOIA) request](#FOIA)\nto FDA. You can also request individual case reports by\n[submitting a FOIA request](#FOIA)\nlisting case report numbers.\nThe quarterly data files, which are available in ASCII or SGML formats, include:\n* demographic and administrative information and the initial report image ID number (if available);\n* drug information from the case reports;\n* reaction information from the reports;\n* patient outcome information from the reports;\n* information on the source of the reports;\n* a \"README\" file containing a description of the files.\n**How to Make a Freedom of Information Act (FOIA) Request**\nYou can get a summary AEMS report for a product by submitting a Freedom of Information Act (FOIA) request. You can also request individual case reports by submitting a FOIA request. Your request must include the AEMS case numbers.\n#### Click on a year and then choose ASCII or XML for the desired quarter to download AEMS data files.\nJanuary - March 2026\n_posted on 28-Apr-2026_\nOctober - December 2025\n_posted on 27-Jan-2025_\nJuly - September 2025\n_posted on 30-Oct-2025_\nApril - June 2025\n_posted on 29-Jul-2025_\nJanuary - March 2025\n_posted on 28-Apr-2025_\nOctober - December 2024\n_posted on 28-Jan-2025_\nJuly - September 2024\n_posted on 30-Oct-2024_\nApril - June 2024\n_posted on 30-Jul-2024_\nJanuary - March 2024\n_posted on 22-Apr-2024_\nOctober - December 2023\n_posted on 23-Jan-2024_\nJuly - September 2023\n_posted on 2-Nov-2023_\nApril - June 2023\n_posted on 1-Aug-2023_\nJanuary - March 2023\n_posted on 27-Apr-2023_\nOctober - December 2022\n_posted on 30-Jan-2023_\nJuly - September 2022\n_posted on 4-Nov-2022_\nApril - June 2022\n_posted on 2-Aug-2022_\nJanuary - March 2022\n_posted on 2-May-2022_\nOctober - December 2021\n_posted on 9-Mar-2022_\nJuly - September 2021\n_posted on 4-Nov-2021_\nApril - June 2021\n_posted on 3-Aug-2021_\nJanuary - March 2021\n_posted on 10-May-2021_\nOctober - December 2020\n_posted on 29-Jan-2021_\nJuly - September 2020\n_posted on 17-Nov-2020_\nApril - June 2020\n_posted on 4-Aug-2020_\nJanuary - March 2020\n_posted on 30-Apr-2020_\nOctober - December 2019\n_posted on 5-Feb-2020_\nJuly - September 2019\n_posted on 7-Nov-2019_\nApril - June 2019\n_posted on 1-Aug-2019_\nJanuary - March 2019\n_posted on 8-May-2019_\nOctober - December 2018\nJuly - September 2018\nApril - June 2018\nJanuary - March 2018\nOctober - December 2017\nJuly - September 2017\nApril - June 2017\nJanuary - March 2017\nOctober - December 2016\nJuly - September 2016\nApril - June 2016\nJanuary - March 2016\nOctober - December 2015\nJuly - September 2015\nApril - June 2015\nJanuary - March 2015\nOctober - December 2014\nJuly - September 2014\nApril - June 2014\nJanuary - March 2014\nOctober - December 2013\nJuly - September 2013\nApril - June 2013\nJanuary - March 2013\nJuly - September 2012\nApril - June 2012\nJanuary - March 2012\nOctober - December 2011\nJuly - September 2011\nApril - June 2011\nJanuary - March 2011\nOctober - December 2010\nJuly - September 2010\nApril - June 2010\nJanuary - March 2010\nOctober - December 2009\nJuly - September 2009\nApril - June 2009\nJanuary - March 2009\nOctober - December 2008\nJuly - September 2008\nApril - June 2008\nJanuary - March 2008\nOctober - December 2007\nJuly - September 2007\nApril - June 2007\nJanuary - March 2007\nOctober - December 2006\nJuly - September 2006\nApril - June 2006\nJanuary - March 2006\nOctober - December 2005\nJuly - September 2005\nApril - June 2005\nJanuary - March 2005\nOctober - December 2004\nJuly - September 2004\nApril - June 2004\nJanuary - March 2004\n[Back to Top](#top)\nU.S. Department of Health and Human Services"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "case_id": "pxblat__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pxblat/undefined/None",
+    "created_at": "2026-02-23T16:09:35.877126",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:54:44.487212",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pxblat/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pxblat",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PxBLAT"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pxblat.readthedocs.io/en"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PxBLAT is a Python binding library for the BLAT sequence alignment tool, designed to improve efficiency and usability. It addresses the overhead associated with repeated server initialization and shutdown, providing a more streamlined workflow for large-scale sequence analysis."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://pxblat.readthedocs.io/en/latest/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Rendong Yang",
+          "email": "rendong.yang@northwestern.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Software engineering",
+          "uri": "http://edamontology.org/topic_3372"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Informatics",
+          "uri": "http://edamontology.org/topic_0605"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence alignment",
+          "uri": "http://edamontology.org/operation_0292"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6daf4393fdfaf890c059"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pxblat/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pxblat.readthedocs.io/en",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:13:18.134887+00:00",
+      "content": "# <https://raw.githubusercontent.com/cauliyang/pxblat/main/docs/_static/logo.png>**PxBLAT**<https://github.com/cauliyang/pxblat/stargazers>\n_An Efficient and Ergonomic Python Binding Library for BLAT_\n<https://www.python.org/>\n<https://en.cppreference.com/w/>\n<https://www.gnu.org/software/gnu-c-manual/>\n<https://pypi.org/project/pxblat/>\n<https://bioconda.github.io/recipes/pxblat/README.html>\n<https://pypi.org/project/pxblat/>\n<https://github.com/cauliyang/pxblat/actions/workflows/tests.yml>\n<https://app.codecov.io/gh/cauliyang/pxblat>\n<https://pxblat.readthedocs.io/en/latest/>\n<https://pypi.org/project/pxblat/>\n<https://bioconda.github.io/recipes/pxblat/README.html>\n<https://github.com/pre-commit/pre-commit>\n<https://github.com/charliermarsh/ruff>\n<https://github.com/cauliyang/pxblat/releases>\n<https://github.com/cauliyang/pxblat/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc>\n<https://github.com/cauliyang/pxblat/issues?q=is%3Aissue+sort%3Aupdated-desc+is%3Aclosed>\n<https://github.com/ylab-hi/pxblat>\n<https://github.com/ylab-hi/pxblat>\n<https://github.com/cauliyang/pxblat/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc>\n<https://pxblat.readthedocs.io/en/latest/#contributors>\n## Why PxBLAT?\nWhen conducting extensive queries, using the\nblat\nof\nBLAT\nsuite can prove to be quite inefficient, especially if these operations aren’t grouped. The tasks are allocated sporadically, often interspersed among other tasks.\nIn general, the choice narrows down to either utilizing\nblat\nor combining\ngfServer\nwith\ngfClient\n.\nIndeed,\nblat\nis a program that launches\ngfServer\n, conducts the sequence query via\ngfClient\n, and then proceeds to terminate the server.\nThis approach is far from ideal when performing numerous queries that aren’t grouped since\nblat\nrepeatedly initializes and shuts down\ngfServer\nfor each query, resulting in substantial overhead.\nThis overhead consists of the time required for the server to index the reference, contingent on the reference’s size.\nTo index the human genome (hg38), for example, would take approximately five minutes.\nA more efficient solution would involve initializing\ngfServer\nonce and invoking\ngfClient\nmultiple times for the queries.\nHowever,\ngfServer\nand\ngfClient\nare only accessible via the command line.\nThis necessitates managing system calls (for instance,\nsubprocess\nor\nos.system\n), intermediate temporary files, and format conversion, further diminishing performance.\nThat is why\nPxBLAT\nholds its position.\nIt resolves the issues mentioned above while introducing handy features like\nport\nretry\n,\nuse\ncurrent\nrunning\nserver\n, etc.\n## 📚**Table of Contents**\n## 🔮**Features**\n* **Zero System Calls**: Avoids system calls, leading to a smoother, quicker operation.\n* **Ergonomics**: With an ergonomic design,PxBLATaims for a seamless user experience.\n* **No External Dependencies**:PxBLAToperates independently without any external dependencies.\n* **Self-Monitoring**: No need to trawl through log files;PxBLATmonitors its status internally.\n* **Robust Validation**: Extensively tested to ensure reliable performance and superior stability as BLAT.\n* **Format-Agnostic:**PxBLATdoesn’t require you to worry about file formats.\n* **In-Memory Processing**:PxBLATdiscards the need for intermediate files by doing all its operations in memory, ensuring speed and efficiency.\n## 📎**Citation**\nPxBLAT is scientific software, with a published paper in the BioRxiv.\nCheck the\n[published](https://www.biorxiv.org/content/10.1101/2023.08.02.551686v2)\nto read the paper.\n@article\n{\nli2024pxblat\n,\nauthor\n=\n{Li, Yangyang and Yang, Rendong}\n,\ntitle\n=\n{{PxBLAT: an efficient python binding library for BLAT}}\n,\njournal\n=\n{BMC Bioinf.}\n,\nvolume\n=\n{25}\n,\nnumber\n=\n{1}\n,\npages\n=\n{1--8}\n,\nyear\n=\n{2024}\n,\nmonth\n=\n{12}\n,\nissn\n=\n{1471-2105}\n,\npublisher\n=\n{BioMed Central}\n,\ndoi\n=\n{10.1186/s12859-024-05844-0}\n}\n## 🚀**Getting Started**\nWelcome to PxBLAT! To kickstart your journey and get the most out of this tool, we have prepared a comprehensive\n[documentation](https://pxblat.readthedocs.io/en/latest/installation.html)\n.\nInside, you’ll find detailed guides, examples, and all the necessary information to help you navigate and utilize PxBLAT effectively.\n### Need Help or Found an Issue?\nIf you encounter any issues or if something is not clear in the documentation, do not hesitate to\n[open an issue](https://github.com/ylab-hi/pxblat/issues/new/choose)\n.\nWe are here to help and appreciate your feedback for improving PxBLAT.\n### Show Your Support\nIf PxBLAT has been beneficial to your projects or you appreciate the work put into it, consider leaving a ⭐️\n[Star](https://github.com/ylab-hi/pxblat/stargazers)\non our GitHub repository.\nYour support means the world to us and motivates us to continue enhancing PxBLAT.\nLet’s embark on this journey together and make the most out of PxBLAT! 🎉\nPlease see the\n[document](https://pxblat.readthedocs.io/en/latest/installation.html)\nfor details and more examples.\n## 🤝**Contributing**\nContributions are always welcome! Please follow these steps:\n* Fork the project repository. This creates a copy of the project on your account that you can modify without affecting the original project.\n* Clone the forked repository to your local machine using a Git client like Git or GitHub Desktop.\n* Create a new branch with a descriptive name (e.g.,new-feature-branchorbugfix-issue-123).\ngit\ncheckout\n-b\nnew-feature-branch\n* Take changes to the project’s codebase.\n* Install the latest package\n* Test your changes\n* Commit your changes to your local branch with a clear commit message that explains the changes you’ve made.\ngit\ncommit\n-m\n'Implemented new feature.'\n* Push your changes to your forked repository on GitHub using the following command\ngit\npush\norigin\nnew-feature-branch\nCreate a pull request to the original repository.\nOpen a new pull request to the original project repository. In the pull request, describe the changes you’ve made and why they’re necessary.\nThe project maintainers will review your changes and provide feedback or merge them into the main branch.\n## 🪪**License**\n**PxBLAT is modified from blat, the license is the same as blat. The source code and\nexecutables are freely available for academic, nonprofit, and personal use.\nCommercial licensing information is available on the Kent Informatics website\n([https://kentinformatics.com/](https://kentinformatics.com/)).**\n## **Contributors**\n## 🙏**Acknowledgments**"
+    },
+    {
+      "url": "https://pxblat.readthedocs.io/en/latest/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:13:20.803992+00:00",
+      "content": "# <https://raw.githubusercontent.com/cauliyang/pxblat/main/docs/_static/logo.png>**PxBLAT**<https://github.com/cauliyang/pxblat/stargazers>\n_An Efficient and Ergonomic Python Binding Library for BLAT_\n<https://www.python.org/>\n<https://en.cppreference.com/w/>\n<https://www.gnu.org/software/gnu-c-manual/>\n<https://pypi.org/project/pxblat/>\n<https://bioconda.github.io/recipes/pxblat/README.html>\n<https://pypi.org/project/pxblat/>\n<https://github.com/cauliyang/pxblat/actions/workflows/tests.yml>\n<https://app.codecov.io/gh/cauliyang/pxblat>\n<https://pxblat.readthedocs.io/en/latest/>\n<https://pypi.org/project/pxblat/>\n<https://bioconda.github.io/recipes/pxblat/README.html>\n<https://github.com/pre-commit/pre-commit>\n<https://github.com/charliermarsh/ruff>\n<https://github.com/cauliyang/pxblat/releases>\n<https://github.com/cauliyang/pxblat/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc>\n<https://github.com/cauliyang/pxblat/issues?q=is%3Aissue+sort%3Aupdated-desc+is%3Aclosed>\n<https://github.com/ylab-hi/pxblat>\n<https://github.com/ylab-hi/pxblat>\n<https://github.com/cauliyang/pxblat/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc>\n<https://pxblat.readthedocs.io/en/latest/#contributors>\n## Why PxBLAT?\nWhen conducting extensive queries, using the\nblat\nof\nBLAT\nsuite can prove to be quite inefficient, especially if these operations aren’t grouped. The tasks are allocated sporadically, often interspersed among other tasks.\nIn general, the choice narrows down to either utilizing\nblat\nor combining\ngfServer\nwith\ngfClient\n.\nIndeed,\nblat\nis a program that launches\ngfServer\n, conducts the sequence query via\ngfClient\n, and then proceeds to terminate the server.\nThis approach is far from ideal when performing numerous queries that aren’t grouped since\nblat\nrepeatedly initializes and shuts down\ngfServer\nfor each query, resulting in substantial overhead.\nThis overhead consists of the time required for the server to index the reference, contingent on the reference’s size.\nTo index the human genome (hg38), for example, would take approximately five minutes.\nA more efficient solution would involve initializing\ngfServer\nonce and invoking\ngfClient\nmultiple times for the queries.\nHowever,\ngfServer\nand\ngfClient\nare only accessible via the command line.\nThis necessitates managing system calls (for instance,\nsubprocess\nor\nos.system\n), intermediate temporary files, and format conversion, further diminishing performance.\nThat is why\nPxBLAT\nholds its position.\nIt resolves the issues mentioned above while introducing handy features like\nport\nretry\n,\nuse\ncurrent\nrunning\nserver\n, etc.\n## 📚**Table of Contents**\n## 🔮**Features**\n* **Zero System Calls**: Avoids system calls, leading to a smoother, quicker operation.\n* **Ergonomics**: With an ergonomic design,PxBLATaims for a seamless user experience.\n* **No External Dependencies**:PxBLAToperates independently without any external dependencies.\n* **Self-Monitoring**: No need to trawl through log files;PxBLATmonitors its status internally.\n* **Robust Validation**: Extensively tested to ensure reliable performance and superior stability as BLAT.\n* **Format-Agnostic:**PxBLATdoesn’t require you to worry about file formats.\n* **In-Memory Processing**:PxBLATdiscards the need for intermediate files by doing all its operations in memory, ensuring speed and efficiency.\n## 📎**Citation**\nPxBLAT is scientific software, with a published paper in the BioRxiv.\nCheck the\n[published](https://www.biorxiv.org/content/10.1101/2023.08.02.551686v2)\nto read the paper.\n@article\n{\nli2024pxblat\n,\nauthor\n=\n{Li, Yangyang and Yang, Rendong}\n,\ntitle\n=\n{{PxBLAT: an efficient python binding library for BLAT}}\n,\njournal\n=\n{BMC Bioinf.}\n,\nvolume\n=\n{25}\n,\nnumber\n=\n{1}\n,\npages\n=\n{1--8}\n,\nyear\n=\n{2024}\n,\nmonth\n=\n{12}\n,\nissn\n=\n{1471-2105}\n,\npublisher\n=\n{BioMed Central}\n,\ndoi\n=\n{10.1186/s12859-024-05844-0}\n}\n## 🚀**Getting Started**\nWelcome to PxBLAT! To kickstart your journey and get the most out of this tool, we have prepared a comprehensive\n[documentation](https://pxblat.readthedocs.io/en/latest/installation.html)\n.\nInside, you’ll find detailed guides, examples, and all the necessary information to help you navigate and utilize PxBLAT effectively.\n### Need Help or Found an Issue?\nIf you encounter any issues or if something is not clear in the documentation, do not hesitate to\n[open an issue](https://github.com/ylab-hi/pxblat/issues/new/choose)\n.\nWe are here to help and appreciate your feedback for improving PxBLAT.\n### Show Your Support\nIf PxBLAT has been beneficial to your projects or you appreciate the work put into it, consider leaving a ⭐️\n[Star](https://github.com/ylab-hi/pxblat/stargazers)\non our GitHub repository.\nYour support means the world to us and motivates us to continue enhancing PxBLAT.\nLet’s embark on this journey together and make the most out of PxBLAT! 🎉\nPlease see the\n[document](https://pxblat.readthedocs.io/en/latest/installation.html)\nfor details and more examples.\n## 🤝**Contributing**\nContributions are always welcome! Please follow these steps:\n* Fork the project repository. This creates a copy of the project on your account that you can modify without affecting the original project.\n* Clone the forked repository to your local machine using a Git client like Git or GitHub Desktop.\n* Create a new branch with a descriptive name (e.g.,new-feature-branchorbugfix-issue-123).\ngit\ncheckout\n-b\nnew-feature-branch\n* Take changes to the project’s codebase.\n* Install the latest package\n* Test your changes\n* Commit your changes to your local branch with a clear commit message that explains the changes you’ve made.\ngit\ncommit\n-m\n'Implemented new feature.'\n* Push your changes to your forked repository on GitHub using the following command\ngit\npush\norigin\nnew-feature-branch\nCreate a pull request to the original repository.\nOpen a new pull request to the original project repository. In the pull request, describe the changes you’ve made and why they’re necessary.\nThe project maintainers will review your changes and provide feedback or merge them into the main branch.\n## 🪪**License**\n**PxBLAT is modified from blat, the license is the same as blat. The source code and\nexecutables are freely available for academic, nonprofit, and personal use.\nCommercial licensing information is available on the Kent Informatics website\n([https://kentinformatics.com/](https://kentinformatics.com/)).**\n## **Contributors**\n## 🙏**Acknowledgments**"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "multispeciesorthologousmicrosats__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/multispecies_orthologous_microsats/cmd/1.0.0,toolshed/multispecies_orthologous_microsats/cmd/1.0.0",
+    "data": {
+      "name": "multispecies_orthologous_microsats",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.0"
+      ],
+      "label": [
+        "Extract orthologous microsatellites"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "For multiple (>2) species alignments."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": " \n\n.. class:: infomark\n\n**What it does**\n\nThis tool finds ortholgous microsatellite blocks between aligned species\n  \n-----\n\n.. class:: warningmark\n\n**Note**\n\nA non-tabular format is created in which each row contains all information pertaining to a microsatellite locus from multiple species in the alignment.\nThe rows read like this:\n\n>hg18\t15\thg18\tchr22\t16092941\t16093413\tpanTro2\tchr22\t16103944\t16104421\tponAbe2\tchr22\t13797750\t13798215\trheMac2\tchr10\t61890946\t61891409\tcalJac1\tContig6986\t140254\t140728\tmononucleotide\tA\t0\t13\t+\t29\taaaaa------aaaAAA\t>rheMac2\t15\thg18\tchr22\t16092941\t16093413\tpanTro2\tchr22\t16103944\t16104421\tponAbe2\tchr22\t13797750\t13798215\trheMac2\tchr10\t61890946\t61891409\tcalJac1\tContig6986\t140254\t140728\tmononucleotide\tA\t0\t13\t+\t29\taaaaaaaa---AAAAAA\n\nInformation from each species starts with an \">\" followed by the species name, for instance, \">rheMac2\". Below we describe all information listed for a microsatellite sequence in each species.\n\nAfter the species tag the alignemnt number is listed.\nWhat follows is details of the alignment block from all the species, including the chromosome number, start and end coordinates in each species. For instance:\n\nhg18\tchr22\t16092941\t16093413\tpanTro2\tchr22\t16103944\t16104421\tponAbe2\tchr22\t13797750\t13798215\trheMac2\tchr10\t61890946\t61891409\tcalJac1\tContig6986\t140254\t140728\n\nsuggests that the alignment block as five species: hg18, panTro2, ponAbe2, rheMac2 and calJac1.\n\nThen the type of microsatellite is written, for instance, \"mononucleotide\".\n\nThen the microsatellite motif.\n\nThen the number of gaps in the alignment, in the respective species (as noted above, rheMac2 in this case).\n\nThen the start coordinate, the strand, and the end coordinate WITHIN the alignment block.\n\nAt the end is listed the microsatellite sequence.\n\nIf the microsatellite contains interruptions (which are not important for this tool), then the interruptions' information will be written out after the microsatellite sequence.\n\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

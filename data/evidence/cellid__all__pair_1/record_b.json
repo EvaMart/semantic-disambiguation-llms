@@ -1,0 +1,193 @@
+{
+  "case_id": "cellid__all__pair_1",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-cellid/lib/1.10.1,bioconductor/cellid/lib/1.15.0,bioconductor/cellid/lib/1.19.1",
+    "data": {
+      "name": "bioconductor-cellid",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.19.1",
+        "1.10.1",
+        "1.15.0"
+      ],
+      "label": [
+        "CelliD",
+        "bioconductor-cellid"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+        "https://bioconductor.org/packages/CelliD"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/CelliD/CelliD_1.10.1.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-cellid/bioconductor-cellid_1.10.1_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/CelliD_1.10.1.tar.gz",
+        "https://bioarchive.galaxyproject.org/CelliD_1.10.1.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/CelliD",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/CelliD/CelliD_1.10.1.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-cellid/bioconductor-cellid_1.10.1_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/CelliD_1.10.1.tar.gz",
+        "https://bioarchive.galaxyproject.org/CelliD_1.10.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CelliD is a clustering-free multivariate statistical method for the robust extraction of per-cell gene signatures from single-cell RNA-seq. CelliD allows unbiased cell identity recognition across different donors, tissues-of-origin, model organisms and single-cell omics protocols. The package can also be used to explore functional pathways enrichment in single cell data.",
+        "CelliD is a clustering-free multivariate statistical method for the robust extraction of per-cell gene signatures from single-cell RNA-seq.  CelliD allows unbiased cell identity recognition across different donors, tissues-of-origin, model organisms and single-cell omics protocols.  The package can also be used to explore functional pathways enrichment in single cell data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "r-irlba",
+        "BiocParallel",
+        "stringr",
+        "r-data.table",
+        "irlba",
+        "RcppArmadillo",
+        "r-stringr",
+        "Seurat (>= 4.0.1)",
+        "Rcpp",
+        "Matrix",
+        "r-rtsne",
+        "r-tictoc",
+        "data.table",
+        "r-umap",
+        "utils",
+        "glue",
+        "fastmatch",
+        "bioconductor-singlecellexperiment >=1.24.0,<1.25.0",
+        "r-seurat >=4.0.1",
+        "fgsea",
+        "ggplot2",
+        "bioconductor-fgsea >=1.28.0,<1.29.0",
+        "r-reticulate",
+        "r-pbapply",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "reticulate",
+        "r-rcpparmadillo",
+        "bioconductor-scater >=1.30.0,<1.31.0",
+        "stats",
+        "Rtsne",
+        "R (>= 4.1)",
+        "r-matrix",
+        "matrixStats",
+        "SingleCellExperiment",
+        "bioconductor-biocparallel >=1.36.0,<1.37.0",
+        "r-fastmatch",
+        "r-matrixstats",
+        "pbapply",
+        "r-base",
+        "umap",
+        "r-glue",
+        "tictoc",
+        "scater",
+        "SummarizedExperiment",
+        "r-rcpp"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-cellid/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-cellid/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Akira Cortal",
+          "email": "akira.cortal@institutimagine.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Antonio Rausell",
+          "email": "antonio.rausell@institutimagine.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "cellid"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:06:26.916408+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[CelliD](/packages/CelliD/)\n.\n## Unbiased Extraction of Single Cell gene signatures using Multiple Correspondence Analysis\n**Bioconductor version:**\n3.18\nCelliD is a clustering-free multivariate statistical method for the robust extraction of per-cell gene signatures from single-cell RNA-seq. CelliD allows unbiased cell identity recognition across different donors, tissues-of-origin, model organisms and single-cell omics protocols. The package can also be used to explore functional pathways enrichment in single cell data.\n**Author:**\nAkira Cortal [aut, cre], Antonio Rausell [aut, ctb]\n**Maintainer:**\nAkira Cortal <akira.cortal at institutimagine.org>\n**Citation (from within R, entercitation(\"CelliD\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"CelliD\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"CelliD\")\n### Details\nbiocViews\n[ATACSeq](../../BiocViews.html#___ATACSeq)\n,\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[DimensionReduction](../../BiocViews.html#___DimensionReduction)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[GeneSetEnrichment](../../BiocViews.html#___GeneSetEnrichment)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.10.1\nIn Bioconductor since\nBioC 3.13 (R-4.1) (3 years)\nLicense\nGPL-3 + file\n[LICENSE](../licenses/CelliD/LICENSE)\nDepends\nR (>= 4.1), Seurat (>= 4.0.1),\n[SingleCellExperiment](../../bioc/html/SingleCellExperiment.html)\nImports\nRcpp, RcppArmadillo, stats, utils, Matrix, tictoc,\n[scater](../../bioc/html/scater.html)\n, stringr, irlba, data.table, glue, pbapply, umap, Rtsne, reticulate, fastmatch, matrixStats, ggplot2,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[fgsea](../../bioc/html/fgsea.html)\nSystem Requirements\nURL\n<>\nSee More\nSuggests\nknitr, rmarkdown,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n, testthat, tidyverse, ggpubr,\n[destiny](../../bioc/html/destiny.html)\n, ggrepel\nLinking To\nRcpp, RcppArmadillo\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/CelliD/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/CelliD",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:06:29.210243+00:00",
+      "content": "This package is for version 3.23 of Bioconductor.\nThis package has been removed from Bioconductor.\nFor the last stable, up-to-date release version, see\n[CelliD](/packages/3.21/bioc/html/CelliD.html)\n.\n## Unbiased Extraction of Single Cell gene signatures using Multiple Correspondence Analysis\n**Bioconductor version:**\nRelease (3.23)\nCelliD is a clustering-free multivariate statistical method for the robust extraction of per-cell gene signatures from single-cell RNA-seq. CelliD allows unbiased cell identity recognition across different donors, tissues-of-origin, model organisms and single-cell omics protocols. The package can also be used to explore functional pathways enrichment in single cell data.\n**Author:**\nAkira Cortal [aut, cre], Antonio Rausell [aut, ctb]\n**Maintainer:**\nAkira Cortal <akira.cortal at institutimagine.org>\n**Citation (from within R, entercitation(\"CelliD\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"CelliD\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"CelliD\")\n### Details\nbiocViews\n[ATACSeq](../../BiocViews.html#___ATACSeq)\n,\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[DimensionReduction](../../BiocViews.html#___DimensionReduction)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[GeneSetEnrichment](../../BiocViews.html#___GeneSetEnrichment)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.19.0\nIn Bioconductor since\nBioC 3.13 (R-4.1) (5 years)\nLicense\nGPL-3 + file\n[LICENSE](../licenses/CelliD/LICENSE)\nDepends\nR (>= 4.1),\n[Seurat](http://cran.rstudio.com/web/packages/Seurat/index.html)\n(>= 4.0.1),\n[SingleCellExperiment](../../bioc/html/SingleCellExperiment.html)\nImports\n[Rcpp](http://cran.rstudio.com/web/packages/Rcpp/index.html)\n,\n[RcppArmadillo](http://cran.rstudio.com/web/packages/RcppArmadillo/index.html)\n, stats, utils,\n[Matrix](http://cran.rstudio.com/web/packages/Matrix/index.html)\n,\n[tictoc](http://cran.rstudio.com/web/packages/tictoc/index.html)\n,\n[scater](../../bioc/html/scater.html)\n,\n[stringr](http://cran.rstudio.com/web/packages/stringr/index.html)\n,\n[irlba](http://cran.rstudio.com/web/packages/irlba/index.html)\n,\n[data.table](http://cran.rstudio.com/web/packages/data.table/index.html)\n,\n[glue](http://cran.rstudio.com/web/packages/glue/index.html)\n,\n[pbapply](http://cran.rstudio.com/web/packages/pbapply/index.html)\n,\n[umap](http://cran.rstudio.com/web/packages/umap/index.html)\n,\n[Rtsne](http://cran.rstudio.com/web/packages/Rtsne/index.html)\n,\n[reticulate](http://cran.rstudio.com/web/packages/reticulate/index.html)\n,\n[fastmatch](http://cran.rstudio.com/web/packages/fastmatch/index.html)\n,\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[fgsea](../../bioc/html/fgsea.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/CelliD",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T22:06:31.617110+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-cellid/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:06:32.159805+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\ncellid\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\ncellid\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\ncellid\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\ncellid\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\ncellid\n:\n<\ntag\n>\n(see\n[bioconductor-cellid/tags](https://quay.io/repository/biocontainers/bioconductor-cellid?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-cellid/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-cellid/README.html)"
+    }
+  ]
+}

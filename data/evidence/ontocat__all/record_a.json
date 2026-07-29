@@ -1,0 +1,143 @@
+{
+  "case_id": "ontocat__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/ontocat/None/None",
+    "created_at": "2025-04-02T15:44:24.281102",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:39:33.879216",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/ontocat//",
+        "source_url": "https://sourceforge.net/projects/ontocat"
+      }
+    ],
+    "data": {
+      "name": "ontocat",
+      "type": null,
+      "version": [],
+      "label": [
+        "ontocat"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.ontocat.org/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/ontocat"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/ontocat",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An open source common API tasks to query existing ontology resources in local files (OWL and OBO) as well as public repositories (Bioportal, OLS) using a standardised, uniform interface."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/ontocat/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.ontocat.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:39:24.849756+00:00",
+      "content": "# About OntoCAT[¶](#AboutOntoCAT)\n**OntoCAT**\nprovides high level abstraction for interacting with ontology resources including local ontology files in standard OWL and\nOBO formats (via\n**[​OWL API](http://owlapi.sourceforge.net)**\n) and public ontology repositories:\n**[​EBI Ontology Lookup Service (OLS)](http://www.ebi.ac.uk/ontology-lookup/)**\nand\n**[​NCBO BioPortal](http://bioportal.bioontology.org/)**\n. Each resource is wrapped behind easy to learn Java, Bioconductor/R and REST web service commands enabling reuse and integration of ontology software efforts despite variation in technologies.\n**OntoCAT**\nexists in many flavours including a stand-alone database and browser, REST service, Google App application and\n[ontoCAT R package](/wiki/r)\nto work with ontologies in R environment. See\n[download page](/wiki/OntocatDownload#AlternativeOntoCATversions)\nfor all the options.\nThe current repertoire of supported ontology resources can easily be extended for other resources. Such services would only need to implement the\nOntologyService\ninterface to immediately become aligned with pre-existing resources and allow for their seamless interchangeability.\nReleases are often and\n[​tested nightly](http://www.molgenis.org:8080/hudson/job/ontocat/)\n, so that you never have to worry about the updates in the underlying resources.\n**OntoCAT**\nis open source and available under the\n[​LGPLv3 license](http://www.gnu.org/licenses/lgpl.html)\n.\n# How to cite us[¶](#Howtociteus)\n**OntoCAT - simple ontology search and integration in Java, R and REST/JavaScript**\n_Tomasz Adamusiak, Tony Burdett, Natalja Kurbatova, K Joeri van der Velde, Niran Abeygunawardena, Despoina Antonakaki, Misha Kapushesky, Helen Parkinson and Morris A. Swertz_\nBMC Bioinformatics 2011, 12:218\n<http://www.biomedcentral.com/1471-2105/12/218/>\n<http://www.biomedcentral.com/1471-2105/12/218/>\n[​Article](http://www.biomedcentral.com/1471-2105/12/218/)\n|\nBibTeX\n**ontoCAT: an R package for ontology traversal and search**\n_Kurbatova N, Adamusiak T, Kurnosov P, Swertz MA, Kapushesky M._\nBioinformatics. 2011 Jun 22.\n[​Abstract](http://bioinformatics.oxfordjournals.org/content/early/2011/06/22/bioinformatics.btr375.abstract)\n# Posters & talks[¶](#Posterstalks)\n[Semantic Web] OntoCAT - an integrated programming toolkit for common ontology application tasks, The 12th Annual Bioinformatics Open Source Conference (BOSC 2011), co-located with ISMB/ECCB 2011, Vienna, Austria. Slides available from\n[​http://slidesha.re/mXlCVl](http://slidesha.re/mXlCVl)\nAdamusiak Tomasz, Burdett Tony, van der Velde K Joeri, Abeygunawardena Niran, Antonakaki Despoina, Parkinson Helen, and Swertz Morris. OntoCAT – a simpler way to access ontology resources. Available from Nature Precedings <\n[​http://dx.doi.org/10.1038/npre.2010.4666.1](http://dx.doi.org/10.1038/npre.2010.4666.1)\n> (2010)\nSupport is provided by the\n[​ontocat-users](https://lists.sourceforge.net/lists/listinfo/ontocat-users)\nmailing list. Past questions are available in the\n[​list archive](http://sourceforge.net/mailarchive/forum.php?forum_name=ontocat-users)\n.\n## Core contributors[¶](#Corecontributors)\nTomasz Adamusiak <tomasz@…>\nMorris Swertz <m.a.swertz@…>\nNatalja Kurbatova <natalja@…>\n# Acknowledgements[¶](#Acknowledgements)\nOntoCAT has been developed in the framework of the European Commission's Seventh Framework Programme\n[​GEN2PHEN project](http://www.gen2phen.org)\n(grant number 226073), which aims to unify human and model organism genetic variation databases towards increasingly holistic views into Genotype-To-Phenotype (G2P) data. The GEN2PHEN Consortium members have been selected from a talented pool of European research groups and companies that are interested in the G2P database challenge. Additionally, a few non-EU participants have been included to bring extra capabilities to the initiative.\nThis work was also supported by the FP7 Programmes: SLING (grant number 226073), and SYBARIS (grant number 242220), the European Molecular Biology Laboratory, the Netherlands Organisation for Scientific Research (NWO/Rubicon grant number 825.09.008), and the Netherlands Bioinformatics Centre (BioAssist/Biobanking platform and BioRange grant SP1.2.3).\nOntoCAT's development is a joint effort between the\n[​Functional Genomics Group](http://www.ebi.ac.uk/fg/)\nat the European Informatics Institute, UK and\n[​the Genomics Coordination Center](http://wiki.gcc.rug.nl/wiki/GccStart)\n, University Medical Center Groningen, the Netherlands.\nSpecial thanks go to NCBO BioPortal and EBI OLS support teams for all the comprehensive help they provide.\nOntoCAT logo courtesy of Eamonn Maguire."
+    },
+    {
+      "url": "https://sourceforge.net/projects/ontocat",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:39:27.500065+00:00",
+      "project_metadata": {
+        "description": "An open source common API tasks to query existing ontology resources in local files (OWL and OBO) as well as public repositories (Bioportal, OLS) using a standardised, uniform interface.",
+        "sections": [
+          {
+            "text": "Features\nBioportal component\nOLS component\nOWL/OBO component",
+            "hrefs": []
+          },
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fontocat%2F",
+              "/p/ontocat/activity/feed",
+              "/p/ontocat/activity/"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 3.0 (GPLv3), GNU Library or Lesser General Public License version 3.0 (LGPLv3)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow Ontology Common API Tasks (OntoCAT)\nOntology Common API Tasks (OntoCAT) Web Site",
+            "hrefs": [
+              "http://www.ontocat.org"
+            ]
+          },
+          {
+            "text": "User Ratings\n5.0\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n1\n0\n0\n0\n0\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\ntfileme\nPosted 2013-05-26\nvery good project, thanks!\n1\nuser\nfound this review helpful.\nRead more reviews >",
+            "hrefs": [
+              "#",
+              "/projects/ontocat/reviews/#reviews"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nAdvanced End Users, Information Technology\nProgramming Language\nJava\nRelated Categories\nJava Bio-Informatics Software\nRegistered\n2009-10-02",
+            "hrefs": [
+              "/directory/java/",
+              "/directory/bio-informatics/java/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

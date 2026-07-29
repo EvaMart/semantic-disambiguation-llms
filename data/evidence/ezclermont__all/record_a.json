@@ -1,0 +1,117 @@
+{
+  "case_id": "ezclermont__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/ezclermont/undefined/None",
+    "created_at": "2025-04-02T11:57:30.997632",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:38:41.312139",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ezclermont/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ezclermont",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "EzClermont"
+      ],
+      "links": [],
+      "webpage": [
+        "http://ezclermont.hutton.ac.uk/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Easy interface for determining the Clermont 2013 phylotype of an E.  coli isolate."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence assembly",
+            "uri": "http://edamontology.org/data_0925"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Text",
+            "uri": "http://edamontology.org/data_3671"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Nicholas Waters",
+          "email": "nickp60@gmail.com",
+          "maintainer": false,
+          "url": "https://orcid.org/0000-0002-9035-2143",
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic reconstruction",
+          "uri": "http://edamontology.org/operation_3478"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8334410e2f3aa0b3bb88f"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ezclermont/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://ezclermont.hutton.ac.uk/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:37:02.273142+00:00",
+      "content": "###### Troubleshooting\nTry refreshing this page if you run into any issues. You can see the source code on\n[GitHub](http://github.com/nickp60/clermontpcr)\n.\nDoes some result look strange? Please raise an issue on GitHub, attaching your genome of interest..\nWant to run a big batch of genomes?  Install our commandline tool via pip!"
+    }
+  ]
+}

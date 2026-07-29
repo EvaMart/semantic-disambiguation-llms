@@ -1,0 +1,112 @@
+{
+  "case_id": "sincei__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/sincei/undefined/None",
+    "created_at": "2026-02-23T16:11:02.546045",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:13:21.712585",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/sincei/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "sincei",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "sincei"
+      ],
+      "links": [],
+      "webpage": [
+        "https://sincei.readthedocs.io/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Sincei is a command-line toolkit for exploring single-cell epigenomic data directly from aligned reads. It provides a user-friendly interface and is installable via Bioconda."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenomics",
+          "uri": "http://edamontology.org/topic_3173"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": null,
+          "uri": "http://edamontology.org/topic_4028"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": null,
+          "uri": "http://edamontology.org/topic_4021"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Informatics",
+          "uri": "http://edamontology.org/topic_0605"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Validation",
+          "uri": "http://edamontology.org/operation_2428"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Aggregation",
+          "uri": "http://edamontology.org/operation_3436"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6e064393fdfaf890c39e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/sincei/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://sincei.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:54:53.707232+00:00",
+      "content": "<_images/sincei-logo-transparent.png>\n<https://sincei.readthedocs.io/en/latest/?badge=latest>\n<https://pypi.org/project/sincei/>\n<http://bioconda.github.io/recipes/sincei/README.html>\n# Installation\nsincei is a command line toolkit based on python3. The stable version of sincei can be installed using\n[conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html)\n, while the development versions can be installed from github via pip.\n## Installation via bioconda\nCreate a new conda environment and install sincei using:\nconda\ncreate\n-n\nsincei\n-c\nbioconda\n-c\nconda-forge\nsincei\nMac users with Arm architecture (M1-3 macbooks and beyond) should explicitly specify the osx-64 version to allow dependencies to install properly.\nconda\ncreate\n-n\nsincei\n--subdir\n'osx-64'\n-c\nbioconda\n-c\nconda-forge\nsincei\n_Note:_\nThe dependency\nmctorch-lib\nrequired for\nscClusterCells\nis currently unavailable via conda, therefore, to use\nscClusterCells\n, we recommend installing it separately via pip.\n# install mctorch-lib\n(\nsincei\n)\n:\npip\ninstall\nmctorch-lib\n(\nsincei\n)\n:\nscClusterCells\n--help\n## Installation via github\nCreate a new conda environment and install sincei in it using pip from GitHub:\nconda\ncreate\n-n\nsincei\npython\n=\n3\n.12\nconda\nactivate\nsincei\n(\nsincei\n)\n:\npip\ninstall\ngit+https://github.com/bhardwaj-lab/sincei.git@master#egg\n=\nsincei\n## Getting Help\n**Please Note that sincei is under active development.**\nWe expect significant changes/updates as we move towards our first major release (1.0)."
+    }
+  ]
+}

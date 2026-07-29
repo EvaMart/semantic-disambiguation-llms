@@ -1,0 +1,68 @@
+{
+  "case_id": "repeatexplorer2__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/repeatexplorer2/cmd/2.3.8.2,galaxy_metadata/repeatexplorer2/cmd/2.3.8.1,galaxy_metadata/repeatexplorer2/cmd/2.3.8,toolshed/repeatexplorer2/cmd/2.3.8.1,toolshed/repeatexplorer2/cmd/2.3.8.2,toolshed/repeatexplorer2/cmd/2.3.8",
+    "data": {
+      "name": "repeatexplorer2",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2.3.8.2",
+        "2.3.8",
+        "2.3.8.1"
+      ],
+      "label": [
+        "RepeatExplorer2 clustering: "
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Improved version or repeat discovery and characterization using graph-based sequence clustering."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n      **HELP**\n      \n      RepeatExplorer2 clustering is a computational pipeline for unsupervised\n      identification of repeats from unassembled sequence reads. The\n      pipeline uses low-pass whole genome sequence reads and performs graph-based\n      clustering. Resulting clusters, representing all types of repeats, are then\n      examined to identify and classify into repeats groups. \n\n      **Input data**\n      \n      The analysis requires either **single** or **paired-end reads** generated\n      by whole genome shotgun sequencing provided as a single fasta-formatted file.\n      Generally, paired-end reads provide significantly better results than single\n      reads. Reads should be of uniform length (optimal size range is 100-200 nt) and\n      the number of analyzed reads should represent less than 1x genome equivalent\n      (genome coverage of 0.01 - 0.50 x is recommended). Reads should be\n      quality-filtered (recommended filtering : quality score >=10 over 95% of bases\n      and no Ns allowed) and only **complete read pairs** should be submitted for\n      analysis. When paired reads are used, input data must be **interlaced** format\n      as fasta file:\n\n      example of interlaced input format::\n      \n        >0001_f\n        CGTAATATACATACTTGCTAGCTAGTTGGATGCATCCAACTTGCAAGCTAGTTTGATG\n        >0001_r\n        GATTTGACGGACACACTAACTAGCTAGTTGCATCTAAGCGGGCACACTAACTAACTAT\n        >0002_f\n        ACTCATTTGGACTTAACTTTGATAATAAAAACTTAAAAAGGTTTCTGCACATGAATCG\n        >0002_r\n        TATGTTGAAAAATTGAATTTCGGGACGAAACAGCGTCTATCGTCACGACATAGTGCTC\n        >0003_f\n        TGACATTTGTGAACGTTAATGTTCAACAAATCTTTCCAATGTCTTTTTATCTTATCAT\n        >0003_r\n        TATTGAAATACTGGACACAAATTGGAAATGAAACCTTGTGAGTTATTCAATTTATGTT\n        ...\n\n\n      **Comparative analysis**\n\n      For comparative analysis sequence names must contain code (prefix) for each group.\n      Prefix in sequences names  must be of fixed length.\n\n      Example of labeling two groups with where **group code length** is 2 and is used to distinguish groups - AA and BB ::\n\n        >AA0001_f\n        CGTAATATACATACTTGCTAGCTAGTTGGATGCATCCAACTTGCAAGCTAGTTTGATG\n        >AA0001_r\n        GATTTGACGGACACACTAACTAGCTAGTTGCATCTAAGCGGGCACACTAACTAACTAT\n        >AA0002_f\n        ACTCATTTGGACTTAACTTTGATAATAAAAACTTAAAAAGGTTTCTGCACATGAATCG\n        >AA0002_r\n        TATGTTGAAAAATTGAATTTCGGGACGAAACAGCGTCTATCGTCACGACATAGTGCTC\n        >BB0001_f\n        TGACATTTGTGAACGTTAATGTTCAACAAATCTTTCCAATGTCTTTTTATCTTATCAT\n        >BB0001_r\n        TATTGAAATACTGGACACAAATTGGAAATGAAACCTTGTGAGTTATTCAATTTATGTT\n        >BB0002_f\n        TGACATTTGTGAACGTTAATGTTCAACAAATCTTTCCAATGTCTTTTTATCTTATCAT\n        >BB0002_r\n        TATTGAAATACTGGACACAAATTGGAAATGAAACCTTGTGAGTTATTCAATTTATGTT\n        \n\n      To prepare quality filtered and interlaced input fasta file from fastq\n      files, use `Preprocessing of paired-reads`__  tool.\n\n      .. __: tool_runner?tool_id=paired_fastq_filtering\n\n\n      **Additional parameters**\n\n      **Sample size** defines how many reads should be used in calculation.\n      Default setting with 500,000 reads will enable detection of high copy\n      repeats within several hours of computation time. For higher\n      sensitivity the sample size can be set higher. Since sample size affects\n      the memory usage, this parameter may be automatically adjusted to lower\n      value during the run. Maximum sample size which can be processed depends on\n      the repetitiveness of analyzed genome.\n\n      \n      **Select taxon and protein domain database version (REXdb)**. Classification\n      of transposable elements is based on the similarity to our reference database\n      of transposable element protein domains (**REXdb**). Standalone database for Viridiplantae species\n      can be obtained on `repeatexplorer.org`__. Classification\n      system used in REXdb is described in article `Systematic survey of plant\n      LTR-retrotransposons elucidates phylogenetic relationships of their\n      polyprotein domains and provides a reference for element classification`__\n      Database for Metazoa species is still under development so use it with caution.\n\n      .. __: http://repeatexplorer.org\n      .. __: https://doi.org/10.1186/s13100-018-0144-1\n\n      **Select parameters for protein domain search** REXdb is compared with s\n      equence clusters either using blastx or diamond aligner. Diamond program\n      is about three time faster than blastx with word size 3.\n\n      **Similarity search options** By default sequence reads are compared using\n      mgblast program. Default threshold is explicitly set to 90% sequence\n      similarity spanning at least 55% of the read length (in the case of reads\n      differing in length it applies to the longer one). Additionally, sequence\n      overlap must be at least 55 nt. If you select option for shorter reads\n      than 100 nt,  minimum overlap 55 nt is not required.\n\n      By default,\n      mgblast search use DUST program to filter out\n      low-complexity sequences. If you want\n      to increase sensitivity of detection of satellites with shorter monomer\n      use option with '*no masking of low complexity repeats*'. Note that omitting\n      DUST filtering will significantly increase running times\n     \n\n      **Automatic filtering of abundant satellite repeats** perform clustering on\n      smaller dataset of sequence reads to detect abundant high confidence\n      satellite repeats. If such satellites are detected, sequence reads derived\n      from these satellites are depleted from input dataset. This step enable more\n      sensitive detection of less abundant repeats as more reads can be used\n      in clustering step.\n\n      **Use custom repeat database**. This option allows users to perform similarity\n      comparison of identified repeats to their custom databases. The repeat class must\n      be encoded in FASTA headers of database entries in order to allow correct \n      parsing of similarity hits. Required format for custom database sequence name is: ::\n\n        >reapeatname#class/subclass\n\n\n      **Output**\n\n      List of clusters identified as putative satellite repeats, their genomic\n      abundance and various cluster characteristics. \n\n      Output includes a **HTML summary** with table listing of all analyzed\n      clusters. More detailed information about clusters is provided in\n      additional files and directories. All results are also provided as\n      downloadable **zip archive**. Additionally a **log file** reporting\n      the progress of the computational pipeline is provided.\n      \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

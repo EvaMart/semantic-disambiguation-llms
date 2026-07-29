@@ -1,0 +1,111 @@
+{
+  "case_id": "logomaker__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/logomaker/lib/0.8",
+    "created_at": "2025-04-02T11:53:48.313837",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:55:38.691544",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/logomaker/lib/0.8",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "logomaker",
+      "type": "lib",
+      "version": [
+        "0.8"
+      ],
+      "label": [
+        "logomaker"
+      ],
+      "links": [],
+      "webpage": [
+        "http://logomaker.readthedocs.io/"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/l/logomaker/logomaker-0.8.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/l/logomaker/logomaker-0.8.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Package for making Sequence Logos."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "python"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/logomaker/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/logomaker/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/logomaker/lib/0.8"
+  },
+  "evidence": [
+    {
+      "url": "http://logomaker.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:14:32.455488+00:00",
+      "content": "## Welcome to Logomaker’s documentation!\nVersion: 0.8.7 (Built on Jan 06, 2026)\nLogomaker is a Python package for generating publication-quality sequence logos.\nLogomaker can generate both standard and highly customized logos illustrating the properties of DNA, RNA, or protein sequences.\nLogos are rendered as vector graphics embedded within native matplotlib Axes objects, making them easy to style and incorporate into multi-panel figures.\nThe\n[Installation](#installation)\n,\n[Quick Start](#quickstart)\n,\n[Examples](examples.html#examples)\n, and\n[Tutorial](#tutorial)\nsections below are provided to help users quickly get Logomaker working for their own research needs.\nFor more information about Logomaker, please see Tareen and Kinney (2019) .\n### Installation\nLogomaker has minimal dependencies and is compatible with Python 3.8 and later.\nThe code for Logomaker is available on\n[GitHub](https://github.com/jbkinney/logomaker)\nunder an MIT open source license.\nLogomaker can be installed from\n[PyPI](https://pypi.org/project/logomaker/)\nusing the\npip\npackage manager by executing the following at the commandline:\n### Quick Start\nFor a quick demonstration of Logomaker, execute the following within Python:\nimport\nlogomaker\nlogomaker\n.\ndemo\n(\n'fig1b'\n)\nThis command will generate a sequence logo representing the\nDNA binding specificity of CRP, a major transcription factor in\n_Escherichia coli_\n:\nThis command will also print out the code used to generate the logo.\nWe note that the logo shown here is from Figure 1B of Tareen and Kinney (2019) , and that the other logos in Figure 1 can be generated in a similar manner.\n### Tutorial\nA tutorial is available via a series of Jupyter notebooks, each of which focuses on a different aspect of Logomaker’s functionality. To run each notebook\ninteractively, click the Binder badge below. To instead view the notebooks statically on GitHub,\n[click here](https://github.com/jbkinney/logomaker/tree/master/logomaker/tutorials)\n.\n<https://mybinder.org/v2/gh/jbkinney/logomaker/master?filepath=logomaker%2Ftutorials>"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/logomaker/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:14:34.925446+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nlogomaker\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nlogomaker\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nlogomaker\n:\n<\ntag\n>\n(see\n[logomaker/tags](https://quay.io/repository/biocontainers/logomaker?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/logomaker/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/logomaker/README.html)"
+    }
+  ]
+}

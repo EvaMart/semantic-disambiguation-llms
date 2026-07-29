@@ -1,0 +1,152 @@
+{
+  "case_id": "ideal__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/ideal/db/None",
+    "created_at": "2025-04-02T12:01:22.480574",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:59:38.345560",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ideal/db/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ideal",
+      "type": "db",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "IDEAL"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.ideal.force.cs.is.nagoya-u.ac.jp/IDEAL/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Collection of experimentally verified intrinsically disordered proteins (IDPs) or intrinsically disordered regions (IDRs). Manually curated annotations on IDPs in locations, structures, and functional sites such as protein binding regions and posttranslational modification sites."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.ideal.force.cs.is.nagoya-u.ac.jp/IDEAL/help_main.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Satoshi Fukuchi",
+          "email": "sfukuchi@maebashi-it.ac.jp",
+          "maintainer": false,
+          "url": "http://www.ideal.force.cs.is.nagoya-u.ac.jp/IDEAL/contact.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein modifications",
+          "uri": "http://edamontology.org/topic_0601"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein disordered structure",
+          "uri": "http://edamontology.org/topic_3538"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein folds and structural domains",
+          "uri": "http://edamontology.org/topic_0736"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteins",
+          "uri": "http://edamontology.org/topic_0078"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein binding sites",
+          "uri": "http://edamontology.org/topic_3534"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PTM site prediction",
+          "uri": "http://edamontology.org/operation_0417"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure prediction (coils)",
+          "uri": "http://edamontology.org/operation_0470"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Text annotation",
+          "uri": "http://edamontology.org/operation_3778"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein feature detection",
+          "uri": "http://edamontology.org/operation_3092"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8284f10e2f3aa0b3b7aff"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ideal/db/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.ideal.force.cs.is.nagoya-u.ac.jp/IDEAL/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:34:35.148006+00:00",
+      "content": "IDEAL provides a collection of knowledge of experimentally verified intrinsically disordered proteins (IDPs) and intrinsically disordered regions (IDRs), along with manually curated annotations of IDPs on both structural and functional aspects.\nIDEAL is the abbreviation of “Intrinsically Disordered proteins with Extensive Annotations and Literature”.\n**Structural annotations:**\nExperimentally observed IDRs and structural regions are shown aligned to a protein sequence. Information on functional regions such as protein binding regions and posttranslational modification (PTM) sites and a 3D view of a protein complex are also provided.\n**Protean Segment (ProS):**\nOne of the unique phenomena seen in IDPs is a so-called “coupled folding and binding” process, where a short flexible segment acts as a molecular recognition element and folds into an ordered structure upon binding to its interaction partner. Provided that experimental evidence of unstructured and structured states is reported, such a region is defined as a protean segment (ProS) in IDEAL.\n**Liquid-Liquid Phase Separation (LLPS):**\nIDPs are recently shown as one of the major factors to induce Liquid-Liquid Phase Separation (LLPS), in which membraneless organelles are formed in the cells to condensate several specific macromolecules. Proteins involved in LLPS are directly linked to their corresponding datasets in publicly available LLPS databases, if they meet some criteria.\n**Functional annotations:**\nMany of IDPs are involved in signaling pathways and/or transcriptional regulations. The PPI of these IDPs is frequently modulated by PTMs. “Biological Process” provides a diagrammatic (network, or graph) representation of biological events, initiated by PTMs or other triggers, in sequential order.\n**Access to the data:**\nAll the entries are tabulated in the\n[list](./ideal.php)\n. A protein of interest can be retrieved by using the search tool in the menu bar (header). “BLAST search” is to help to find similar proteins in IDEAL entries. The datasets are\n[downloadable](./download/)\nin XML and RDF format. Functional diagrams are also described in SBGN. For help, see our\n[user manual](./help_maint.html)\n.\n<>"
+    },
+    {
+      "url": "http://www.ideal.force.cs.is.nagoya-u.ac.jp/IDEAL/help_main.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:34:42.036019+00:00",
+      "content": ""
+    }
+  ]
+}

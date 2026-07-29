@@ -1,0 +1,141 @@
+{
+  "case_id": "gtftools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gtftools/cmd/None",
+    "created_at": "2025-04-02T11:59:24.224539",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:49:08.301161",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gtftools/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gtftools",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GTFtools"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.genemine.org/gtftools.php"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A software package for analyzing various features of gene models."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Hong-Dong Li",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Cui-Xiang Lin",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Jiantao Zheng",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA splicing",
+          "uri": "http://edamontology.org/topic_3320"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Splicing analysis",
+          "uri": "http://edamontology.org/operation_2499"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA binding site prediction",
+          "uri": "http://edamontology.org/operation_3903"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8362e10e2f3aa0b3bc761"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gtftools/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.genemine.org/gtftools.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:15:36.817160+00:00",
+      "content": "-h\npython gtftools.py -h\nshow this help message and exit\n-c\npython gtftools.py -c 1-5,X,Y demo.gtf\nchromosome list to analyze. Chromosomes can be separated by comma(,) or dash(-). For example, '-c 1-5,X,Y' means chromosomes 1 to 5 plus X and Y. Default is: 1-22,X,Y\n-m\npython gtftools.py -m merged_exons.bed demo.gtf\noutput file name for outputing merged exons from all isoforms of a gene in bed format\n-e\npython gtftools.py -e exon.bed demo.gtf\noutput file name for exon coordination of splice isoforms in bed format\n-i\npython gtftools.py -i intron.bed demo.gtf\noutput file name for outputing intron coordination of splice isoforms in bed format\n-d\npython gtftools.py -d independent_introns.bed demo.gtf\noutput file name for outputing independent intron coordination of genes. Independent introns refer to those introns that do not overlap with any exon of isoforms. It is calcualted by merging all exons of a chromosome followed by substracting them from gene regions.\n-b\npython gtftools.py -b intergenic_region.tzt demo.gtf\noutput file name for coordinates of intergenic regions, which is calculated by subtracting gene regions from each chromosome.\n-l\npython gtftools.py -l gene_length.txt demo.gtf\noutput file name for gene length. Four types of gene lengths are calculated. The first three are the mean, median, and max length of the isoforms of a gene. The fourth is the length of the non-overlapping exons of all isoforms.\n-r\npython gtftools.py -r isoform_length.txt demo.gtf\noutput file name for isoform length file. Isoform length is calculated as the summed length of its exons\n-k\npython gtftools.py -k masked_intron.txt demo.gtf\noutput file name for the intron that overlaps with exons of other isoforms/genes\n-u\npython gtftools.py -u UTR.bed demo.gtf\noutput file name for UTR regions\n-s\npython gtftools.py -s isoform.txt demo.gtf\noutput file name for isoform coordinates and names.\n-q\npython gtftools.py -q splice_site.bed demo.gtf\noutput file name for 5' or 3' splice site in bed format. The region is based on MaxEntScan: the 5' donor site is 9 bases long with 3 bases in exon and 6 bases in intron, and the 3' acceptor site is 23 bases long with 20 bases in the intron and 3 bases in the exon.\n-g\npython gtftools.py -g gene.txt demo.gtf\noutput file name for gene coordinates and names. If cis-range of the gene needs to be calculated, users can include the -f option to sepcify cis-range.\n-p\npython gtftools.py -p snp_list.txt demo.gtf\nAn input file containing a list of SNPs with at least three columns, with the first being chromosome and the second being coordinate and the third being SNP names such as rs ID number. With this option, GTFtools will search for and output cis-SNPs for each gene annotated in the provided GTF file.\n-f\npython gtftools.py -g gene.txt -f 2000-1000 demo.gtf\n-f specifies the upstream and downstream distance used to calculate cis-range of a gene. -f is specified in the format of 'distup-distdown', where distup represent the upstream distance from TSS and distdown means the downstream distance from the end of the gene. Note that this parameter takes effect only when the '-g' option is used. For example, using 'python gtftools.py -g gene.bed -f 2000-1000 demo.gtf' means that 2000 bases upstream and 1000 bases downstream of the gene will be clculated as the cis-range and the cis-range will be output to the gene.bed file. By default, -f is set to 0-0, indicating that cis-range will not be calculated when using -g to calculate gene information.\n-t\npython gtftools.py -t TSS.txt demo.gtf\noutput file name for a region flanking transcription start site (TSS). It is calculated as (TSS-wup,TSS+wdown) where wup is a user-specified distance, say 1000bp, upstream of TSS, wdown is the distance downstream of TSS. wup and wdown is defined by the w parameter specified by '-w'.\n-w\npython gtftools.py -t TSS.txt -w 1000-300 demo.gtf\nw specifies the upstream and downstream distance from TSS as described in '-t'. w is specified in the format of 'wup-wdown', where wup and wdown represent the upstream and downstream distance of TSS. Default w = 1000-300 (that is, 1000 bases upstream of TSS and 300 bases downstream of TSS). This range is based on promoter regions used in the dbSNP database based on ref: Genome-wide promoter extraction and analysis in human, mouse, and rat, Genome Biology, 2005.\n-v\npython gtftools.py -v\nshow program's version number and exit"
+    }
+  ]
+}

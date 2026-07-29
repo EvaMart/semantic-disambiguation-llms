@@ -1,0 +1,146 @@
+{
+  "case_id": "greylag__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/greylag/None/None",
+    "created_at": "2025-04-02T15:43:30.287974",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:34:48.851514",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/greylag//",
+        "source_url": "https://sourceforge.net/projects/greylag"
+      }
+    ],
+    "data": {
+      "name": "greylag",
+      "type": null,
+      "version": [],
+      "label": [
+        "greylag"
+      ],
+      "links": [],
+      "webpage": [
+        "http://greylag.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/greylag"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/greylag",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tandem mass spectral peptide identification and validation software, similar to X!Tandem, OMSSA, MyriMatch. Suitable for single hosts through large clusters. Written in Python for simplicity, with performance-critical sections in C++."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/greylag/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://greylag.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:38:08.130646+00:00",
+      "content": "* **No arbitrary limits:**Greylag can search any number of modifications\nsimultaneously, and can simultaneously search multiple potential\nmodifications on the same residue (_e.g._, K+14, K+16, K+28).\n* **User-friendly notation:**The search configuration file has a simple,\neasy-to-read format.  Here is a typical configuration file for LCQ spectra:[greylag]\n\ndatabases = /data1/proteomics/db/Hs_2006-03-03_wSHUFFLED.fasta\n\nmass_regimes = AVG/MONO\n\npervasive_mods = +C2H3ON!@C carboxyamidomethylation\n\nparent_mz_tolerance = 1.25Pervasive or potential modifications may be specified symbolically, as\nabove, or numerically.  The symbolic form is both easier to read and\ntypically more accurate, as the mass deltas are calculated using the best\navailable atomic mass measurements from[US NIST](http://physics.nist.gov/PhysRefData/).Similarly, isotope prevalence can be specified symbolically,_e.g._,MONO(N15@90%).\n* **Advanced search:**Greylag can simultaneously search alternate potential\nmodification sets.  So, for example, one can search for oxidation of {M}\ntogether with either methylation of {K,S} or acetylation of {K,S,T}, without\nsearching for peptides having all three modifications:potential_mods = O@M oxidation '@',\n                 (C2H2O@KST acetylation '^';\n                  CH2@KS methylation '#')Greylag can search multiple mass regimes simultaneously.  (A_mass regime_is an assignment of atomic masses, which in turn determines residue masses.\nCommon regimes would be \"average\", \"monoisotopic\", and \"monoisotopic with\n90% N15\".)  Symbolic modifications masses are calculated according to the\nregime being searched, which is important if the modification includes an\nisotope, for example.Different mass regimes may be specified for parent and fragment mass\ncalculations.  For example,AVG/MONOmeans that average masses are used\nfor parent mass calculations and monoisotopic masses are used for fragment\nmass calculations.Greylag also automatically searches for PCA (pyrrolidone carboxyl acid, also\nknown as pyroglutamic acid) potential modifications, using the method of\nX!Tandem.\n* **Concise, high-level implementation:**Greylag is implemented using a\nhigh-level language for most code, with just performance-critical parts\nimplemented in a lower-level language.  The main search programs,greylag-rallyandgreylag-chasecomprise less than 1500 lines of[Python](http://www.python.org/)and 700 lines of C++ (as measured by David A. Wheeler's[sloccount](http://www.dwheeler.com/sloccount/)).\nThis is less than a quarter of the size of other search programs for which\nsource code is available, even though greylag has quite a number of\nadditional features.For a typical large nonspecific, non-PTM search of 236,000 spectra searched\nagainst a sequence database of 6,000,000 residues, 95% of CPU time is spent\nin C++ code.  For a long-running PTM search, this figure would be greater\nthan 99%.  Thus, the performance penalty for this mixed-language approach is\nnegligible.Greylag's relatively small size, together with the fact that only a small\npart is written in a low-level language, makes it easier to understand,\ndebug, experiment with, and (we hope) learn from.\n* **Integral parallel capability:**Greylag's parallel implementation works\nthe same on single multiprocessor machines and clusters.  There are no\nexternal dependencies (_e.g._,[MPI](http://www-unix.mcs.anl.gov/mpi/)), and the design should be flexible\nenough to fit into a broad range of cluster scheduling architectures.The speedup achieved depends on the size of the search--larger searches will\nsee linear speedup.  For smaller searches--tryptic searches or searches of\nsmall spectrum sets--the speedup will be smaller due to the greater fraction\nof overhead.The implementation is designed to be fault-tolerant.  The \"master\" program\n(greylag-rally) will make use of whatever running \"slave\"\n(greylag-chase) instances are available, and will continue even if they\nappear, disappear, crash, etc., during a processing run.\n* **Incremental search:**If a search for one set of modifications is\nperformed, and then later a search for a second set of modification is\ndone, the two can easily be combined, producing the same result as if the\nentire search had been done all at once.  (This feature is not yet\nimplemented.)\n* **Emphasis on correctness:**Greylag carefully checks the parameters\nspecified in the search configuration file and on the command line, and also\nthe format of the spectrum files.More generally, greylag is designed to never crash or silently give\nincorrect results with respect to its input.  Depending on its input, it may\nrun \"forever\" or exceed available memory, but if it completes the results\nwill be correct.  (This is the goal--bug reports are welcome.)Greylag's source code has been carefully checked for errors, and its test\nsuite includes dozens of unit tests.Greylag is implemented with numerical stability in mind, and all\ncalculations performed using double-precision floating point.  This helps to\navoid quantization problems and other errors.\n* **Compatibility:**Greylag currently supports search of spectrum files in[MS2](http://web.archive.org/web/20080212014726/http://fields.scripps.edu/sequest/SQTFormat.html)format and generates output in[SQT](http://web.archive.org/web/20080212014726/http://fields.scripps.edu/sequest/SQTFormat.html)format.  Translation to and from\nother formats could easily be added.\nMore information about greylag's design and implementation, as well as\nbackground information on tandem mass spectrum search, is available in the\n[theory of operation](theory-of-operation.html)\n(\n[pdf](theory-of-operation.pdf)\n) document."
+    },
+    {
+      "url": "https://sourceforge.net/projects/greylag",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:38:10.340281+00:00",
+      "project_metadata": {
+        "description": "Tandem mass spectral peptide identification and validation software, similar to X!Tandem, OMSSA, MyriMatch. Suitable for single hosts through large clusters. Written in Python for simplicity, with performance-critical sections in C++.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/greylag/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fgreylag%2F",
+              "/p/greylag/activity/"
+            ]
+          },
+          {
+            "text": "Categories\nChemistry\n,\nBio-Informatics\nLicense\nGNU General Public License version 2.0 (GPLv2)",
+            "hrefs": [
+              "/directory/bio-informatics/",
+              "/directory/chemistry/"
+            ]
+          },
+          {
+            "text": "Follow greylag\ngreylag Web Site",
+            "hrefs": [
+              "http://greylag.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Ratings\n5.0\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n1\n0\n0\n0\n0\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\nrobertcorreia\nPosted 2013-06-20\nVery good Software.\n1\nuser\nfound this review helpful.\nRead more reviews >",
+            "hrefs": [
+              "#",
+              "/projects/greylag/reviews/#reviews"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nOperating Systems\nBSD\n,\nLinux\nIntended Audience\nScience/Research\nUser Interface\nCommand-line\nProgramming Language\nC++\n,\nPython\nRelated Categories\nPython Chemistry Software\n,\nPython Bio-Informatics Software\n,\nC++ Chemistry Software\n,\nC++ Bio-Informatics Software\nRegistered\n2007-04-06",
+            "hrefs": [
+              "/directory/linux/",
+              "/directory/python/",
+              "/directory/chemistry/python/",
+              "/directory/bio-informatics/c++/",
+              "/directory/bio-informatics/python/",
+              "/directory/chemistry/c++/",
+              "/directory/c-plus-plus/",
+              "/directory/bsd/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

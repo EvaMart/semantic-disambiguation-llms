@@ -1,0 +1,271 @@
+{
+  "case_id": "commet__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/commet/cmd/24.7.14+galaxy0,galaxy_metadata/commet/cmd/1.0.0,bioconda_recipes/commet/cmd/24.7.14,toolshed/commet/cmd/24.7.14+galaxy0,toolshed/commet/cmd/1.0.0,galaxy_metadata/commet/cmd/24.7.14+galaxy1,github/commet/None/None",
+    "data": {
+      "name": "commet",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "24.7.14+galaxy1",
+        "24.7.14",
+        "1.0.0",
+        "24.7.14+galaxy0"
+      ],
+      "label": [
+        "Commet",
+        "ComMet",
+        "commet"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/pierrepeterlongo/commet"
+      ],
+      "download": [
+        "https://github.com/pierrepeterlongo/commet/archive/6802910e8dbd50b40d569783a3b0c062e2466da6.zip"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/pierrepeterlongo/commet",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/pierrepeterlongo/commet/archive/6802910e8dbd50b40d569783a3b0c062e2466da6.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "github",
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Detection of differentially methylated regions from bisulfite-seq mapping data.",
+        "COmpare Multiple METagenomes.",
+        "Comparing and combining multiple metagenomic datasets."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "python",
+        "setuptools",
+        "r-gplots",
+        "r-base"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/commet/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/commet/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://github.com/pierrepeterlongo/commet",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**ComMet**\n\nDetection of differentially methylated regions from bisulfite-seq mapping data\n\n------\n\n**Input format**\n\nLet us consider that we detect differentially methylated regions by comparing sample1 and sample2. \nInputs are a pair of two files, each of which contain bisulfite-seq mapping data obtained from sample1 or sample2. \nEach file should be in the format supported by the bsf-call tool::\n\n  Col.| Description\n  ----+--------------------------------------\n  1   | chromosome label (e.g. chr1)\n  2   | genomic position (0-based)\n  3   | strand (+,-)\n  4   | mC context (CG, CHG, CHH)\n  5   | mC rate (float)\n  6   | read coverage\n\nAlternatively, you can use one input file, which contains bisulfite-seq mapping data for both samples (commet format)::\n\n  Col.| Description\n  ----+--------------------------------------\n  1   | chromosome name \n  2   | 0-based genomic position\n  3   | number of reads supporting mC in sample1\n  4   | number of reads not supporting mC in sample1\n  5   | number of reads supporting mC in sample2\n  6   | number of reads not supporting mC in sample2\n  \n  reads supporting mC = C-C matches\n  reads not supporting mC = otherwise\n\nMake sure chromosome names and genomic positions are sorted by \"sort -k1,1 -k2,2n\".\n\nNote that input files do not contain strand information. \nNormally, you should integrate both strands by summing the read counts at two neighbor CpGs,\ni.e. the 5'-CpG-3' in the plus strand, and the neighboring 3'-GpC-5' in the minus strand. \nAlternatively, if you are interested in strand-specific DMRs, you can prepare two input files \nfor plus and minus strands, and apply them to ComMet separately. \n\n\n------\n\n**Output format**\n\nOutput1 contains information of differential methylation at individual cytosine sites::\n  \n  Col.| Description\n  ----+--------------------------------------\n  1   | chromosome name \n  2   | 0-based genomic position\n  3   | mC ratio in sample1\n  4   | mC ratio in sample2 \n  5   | prob. for hypermethylation (UP) in sample1 against sample2\n  6   | prob. for hypomethylation (DOWN) in sample1 against sample2\n  7   | prob. for no methylation change (NoCh) between sample1 and sample2\n\nOutput2 contains information of detected DMRs::\n  \n  Col.| Description\n  ----+--------------------------------------\n  1   | chromosome name \n  2   | 0-based genomic start position\n  3   | 0-based genomic stop position\n  4   | direction of differential methylation (UP/DOWN) comparing sample1 to sample2\n  5   | log-likelihood ratio score \n  6   | log-likelihood ratio score divided by DMR length\n\nMake sure output1 and output2 are used properly considering the purpose of your study. \nYou should use output1 if you are interested only in differential methylation at \nindividual cytosine sites (Note that it is the purpose of most existing packages for \nbisulfite sequencing data analysis developed by other groups).\nComMet is mainly designed for DMR detection, i.e. determining precise boundaries of \nregional differential methylation, even if DMRs include some cytosine sites whose \nobserved methylation changes are relatively weak due to limited sequencing depth. \nSuch an analysis is useful for identifying biologically important DMRs such as \ncis regulatory elements; output2 is suitable for this purpose. \n\n------\n\n**FAQ**\n\n\\Q. What is the meaning of the error \"distance between neighbor CpGs must not be less than 2\"?\n::\n  \n  A. \n  Your input file contains invalid genomic positions. \n  By definition of CpG, the base next to C must be G, and therefore two neighbor CpGs should be \n  separated by at least two bases. Your input file may violate this rule for several reasons.  \n  First, the input file may contain two neighbor CpGs from different strands, \n  i.e. the 5'-CpG-3' in the plus strand, and the neighboring 3'-GpC-5' in the minus strand. \n  See the \"Input format\" section above for this issue. \n  Second, the input file may contain cytosines in non-CpG context; just remove them. \n\n  \n\\Q. The read counts in the example input file are decimals rather than integers. Why?  \n::\n  \n  A. \n  Either decimals or integers can be used for read counts in input files. \n  The reason that the example input file contains decimals is that some alignment tools produce \n  probability-weighted read counts. Of course, you can use your favorite aligners for preparing \n  input files that may contain integers only.\n\n\n\\Q. Can ComMet compute statistical significance (p-values) rather than likelihood ratio scores?\n::\n\n  A.\n  No. But we are planning to address this issue in the next version of ComMet. \n\n------\n\n**Contact**\n\nYutaka Saito\n\nyutaka.saito AT aist.go.jp\n  "
+        }
+      ],
+      "license": [
+        {
+          "name": "AGPL-3.0-or-later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Pierre Peterlongo",
+          "email": "pierre.peterlongo@inria.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "NicoMaillet",
+          "email": "nicolas.maillet@pasteur.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "COLLET Guillaume",
+          "email": "guillaume.collet@irisa.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c7ab75d3b8acd1a2f9be1a",
+        "67e2bd7eb57beba26405ce0d",
+        "67c7a93bd3b8acd1a2f9ba4e"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/pierrepeterlongo/commet",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:59:21.710171+00:00",
+      "repo_metadata": {
+        "id": 21613328,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMTYxMzMyOA==",
+        "name": "commet",
+        "full_name": "pierrepeterlongo/commet",
+        "private": false,
+        "owner": {
+          "login": "pierrepeterlongo",
+          "id": 8103041,
+          "node_id": "MDQ6VXNlcjgxMDMwNDE=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/8103041?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/pierrepeterlongo",
+          "html_url": "https://github.com/pierrepeterlongo",
+          "followers_url": "https://api.github.com/users/pierrepeterlongo/followers",
+          "following_url": "https://api.github.com/users/pierrepeterlongo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/pierrepeterlongo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/pierrepeterlongo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/pierrepeterlongo/subscriptions",
+          "organizations_url": "https://api.github.com/users/pierrepeterlongo/orgs",
+          "repos_url": "https://api.github.com/users/pierrepeterlongo/repos",
+          "events_url": "https://api.github.com/users/pierrepeterlongo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/pierrepeterlongo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/pierrepeterlongo/commet",
+        "description": "Comparing and combining multiple metagenomic datasets",
+        "fork": false,
+        "url": "https://api.github.com/repos/pierrepeterlongo/commet",
+        "forks_url": "https://api.github.com/repos/pierrepeterlongo/commet/forks",
+        "keys_url": "https://api.github.com/repos/pierrepeterlongo/commet/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/pierrepeterlongo/commet/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/pierrepeterlongo/commet/teams",
+        "hooks_url": "https://api.github.com/repos/pierrepeterlongo/commet/hooks",
+        "issue_events_url": "https://api.github.com/repos/pierrepeterlongo/commet/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/pierrepeterlongo/commet/events",
+        "assignees_url": "https://api.github.com/repos/pierrepeterlongo/commet/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/pierrepeterlongo/commet/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/pierrepeterlongo/commet/tags",
+        "blobs_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/pierrepeterlongo/commet/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/pierrepeterlongo/commet/languages",
+        "stargazers_url": "https://api.github.com/repos/pierrepeterlongo/commet/stargazers",
+        "contributors_url": "https://api.github.com/repos/pierrepeterlongo/commet/contributors",
+        "subscribers_url": "https://api.github.com/repos/pierrepeterlongo/commet/subscribers",
+        "subscription_url": "https://api.github.com/repos/pierrepeterlongo/commet/subscription",
+        "commits_url": "https://api.github.com/repos/pierrepeterlongo/commet/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/pierrepeterlongo/commet/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/pierrepeterlongo/commet/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/pierrepeterlongo/commet/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/pierrepeterlongo/commet/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/pierrepeterlongo/commet/merges",
+        "archive_url": "https://api.github.com/repos/pierrepeterlongo/commet/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/pierrepeterlongo/commet/downloads",
+        "issues_url": "https://api.github.com/repos/pierrepeterlongo/commet/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/pierrepeterlongo/commet/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/pierrepeterlongo/commet/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/pierrepeterlongo/commet/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/pierrepeterlongo/commet/labels{/name}",
+        "releases_url": "https://api.github.com/repos/pierrepeterlongo/commet/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/pierrepeterlongo/commet/deployments",
+        "created_at": "2014-07-08T13:19:05Z",
+        "updated_at": "2024-12-30T02:12:21Z",
+        "pushed_at": "2022-10-12T06:49:09Z",
+        "git_url": "git://github.com/pierrepeterlongo/commet.git",
+        "ssh_url": "git@github.com:pierrepeterlongo/commet.git",
+        "clone_url": "https://github.com/pierrepeterlongo/commet.git",
+        "svn_url": "https://github.com/pierrepeterlongo/commet",
+        "homepage": null,
+        "size": 1888,
+        "stargazers_count": 16,
+        "watchers_count": 16,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 6,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 3,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 6,
+        "open_issues": 3,
+        "watchers": 16,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 6,
+        "subscribers_count": 3
+      },
+      "readme_content": "Contributors : \n  Pierre PETERLONGO, pierre.peterlongo@inria.fr [24/07/14]\n  Nicolas MAILLET, nicolas.maillet@inria.fr     [24/07/14]\n  Guillaume Collet, guillaume@gcollet.fr        [24/07/14]\n  \n————————————————————————————————————————————————————————————————————————————————\nAt a glance:\nCommet is used for de novo comparisons of raw read sets. It is the successor of \nthe compareads tool. \n————————————————————————————————————————————————————————————————————————————————\n\nThis software is a computer program whose purpose is to find all the similar\nreads between two set of NGS reads. It also provide a similarity score between\nthe two samples.\n\nCopyright (C) 2014  INRIA\n\nThis program is free software: you can redistribute it and/or modify it under\nthe terms of the GNU Affero General Public License as published by the Free\nSoftware Foundation, either version 3 of the License, or any later version.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A\nPARTICULAR PURPOSE.  See the GNU Affero General Public License for more details.\n\nYou should have received a copy of the GNU Affero General Public License along\nwith this program.  If not, see <http://www.gnu.org/licenses/>.\n\n————————————————————————————————————————————————————————————————————————————————\nREQUIREMENTS\n\n - C++ compiler (g++-4.9, clang-3.2…)\n - python 2.7\n - R\n\n————————————————————————————————————————————————————————————————————————————————\nINSTALLATION\n\nCommet's applications have been written in C++. \nTo compile those programs, a makefile is provided using g++:\n\nmake\n\nIf you want to install in /usr/local/bin, run with root permissions (use sudo):\n\nmake\nsudo make install\n\nThen, you can test Commet on the ABCDE_bench data by running the following\ncommand:\n\npython Commet.py ABCDE_bench/sets_config.txt -k 32\n\n————————————————————————————————————————————————————————————————————————————————\nUSER GUIDE\n\nFor complete descriptions of modules and usage, a user guide is provided in the \ndoc directory.\n\n————————————————————————————————————————————————————————————————————————————————\nSCRIPTS\n\nCommet.py:\n\t- input:\n\t\t- A file containing a list of read sets (see below)\n\t- output:\n\t\t- a bit vector for each intersection of pairs of read sets\n\t\t- 3 matrices in CVS format\n\t\t\t- plain: line i, column j contains the number of reads \n\t\t\t  from set i similar to at least one read of set j\n\t\t\t- percentage: line i, column j contains the percentage\n\t\t\t  of reads from set i similar to at least one read of\n\t\t\t  set j\n\t\t\t- normalized: line i, column j contains the percentage\n\t\t\t  of reads similar between sets i and j with respect to\n\t\t\t  the total number of reads in sets i and j.\n\t\t- 3 heatmaps (png format), computed from the three previously\n\t\t  mentioned matrices\n\t\t- A dendrogram (png format) of input reads obtained from the\n\t\t  normalized matrix, by hierarchical complete clusterization of\n\t\t  all input reads.\n\t- misc.:\n\t\t- This script needs python 2.7\n\t\t- This script can parallelize computations on SGE clusters using\n\t\t  the --sge option. In this case the analysis of the CVS\n\t\t  matrices generating the four png figures (three heatmaps and\n\t\t  one dendrogram) is performed once all jobs are finished using\n\t\t  the Commet_analysis.py script.\n\n\n————————————————————————————————————————————————————————————————————————————————\nLISTS OF READ SETS\n\nRead sets may be composed of several files in different format (fasta, fastq,\ngzip). To give these read sets to Commet, we use the following format:\n\n\t- Each line corresponds to a read set.\n\t- Each line begins with an identifier for the set directly followed by a\n\t  colon (:).\n\t- Then, each file of a set is separated by a semicolon (;).\n\t- A bit vector may be associated to a file by adding its name after a\n\t  comma (,).\n\t\nExample:\n\tName1:path_set1.1.fq.gz;path_set_1.2.fq.gz,bv1.2.bv;path_set1.3.fq;...\n\tName2:path_set2.1.fq.gz;path_set_2.2.fq.gz\n\tName3:path_set3.1.fq,bv3.1.bv;path_set_3.2.fq,bv3.2.bv;path_set3.3.fq.gz\n\t...\n————————————————————————————————————————————————————————————————————————————————\nAPPLICATIONS SUMMARY (compiled in the 'bin' directory)\n\nfilter_reads\nindex_and_search\nextract_reads\nbvop\n\n————————————————————————————————————————————————————————————————————————————————\nFILTER_READS\n\n  - input: \n    - A file containing reads (nucleotide sequences) in fasta or fastq format. \n      The input file may be compressed with gzip algorithm.\n    - Four parameters for selection : - minimum size           [default=0]\n                                      - maximum number of N    [default=any]\n                                      - minimum Shannon index  [default=0]\n                                      - maximum selected reads [default=all].\n\n  - output: \n    - A file containing a vector of bits. \n      Each bit of the vector corresponds to a read in the input file. \n      If the bit is 1 then the read is selected, if 0 the read was filtered out.\n\t  \n————————————————————————————————————————————————————————————————————————————————\nINDEX_AND_SEARCH \n\n  - input:\n    - A file read sets representing the reference (only the first set is used)\n    - A file read sets representing the queries (-s) (all sets are searched)\n\n  - output:\n    - for each read file in the queries, a bit vector stores reads that share \n      enough similarity with reads from the reference.\n\t  \n————————————————————————————————————————————————————————————————————————————————\nBVOP\n\n  - input:\n    - A file containing a vector of bits.\n    - A logical operation to perform (with another bit vector optionaly)\n\n  - output:\n    - A file containing the resulting bit vector.\n\t\n————————————————————————————————————————————————————————————————————————————————\nEXTRACT_READS\n\n  - input:\n      - A file containing reads (nucleotide sequences) in fasta or fastq format. \n        The input file may be compressed with gzip algorithm.\n      - A file containing a vector of bits of the same size.\n\n    - output:\n      - A file containing only reads that correspond to a 1 in the bit vector\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/commet/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:59:23.055586+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\ncommet\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ncommet\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ncommet\n:\n<\ntag\n>\n(see\n[commet/tags](https://quay.io/repository/biocontainers/commet?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/commet/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/commet/README.html)"
+    }
+  ]
+}

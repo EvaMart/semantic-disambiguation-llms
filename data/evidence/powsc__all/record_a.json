@@ -1,0 +1,242 @@
+{
+  "case_id": "powsc__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/powsc/undefined/None",
+    "created_at": "2025-04-02T12:15:49.598279",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:42:16.585281",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/powsc/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "powsc",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "POWSC"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/suke18/POWSC"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Simulation, power evaluation and sample size recommendation for single-cell RNA-seq.\n\nPOWSC: A computational tool for power evaluation and sample size estimation in scRNA-seq.\n\nPOWSC is a R package designed for scRNA-seq with a wild range of usage. It can play three roles: parameter estimator, data simulator, and power assessor. As the parameter estimator, POWSC accurately captures the characterized parameters (Fig.B) for any specific cell type from a given real expression data (Fig.A). As the data simulator, POWSC generates sythetic data (Fig.C) based on a rigorous simulation mechanism incluidng zero expression values. As the power assessor, POWSC performs comprehensive power analysis and reports the stratified targeted powers (Fig.D) for two forms of DE genes. A schemetic overview of the aglorithm is shown in (Fig.E). All the copyrights are explaned by Kenong Su kenong.su@emory.edu and Dr. Wu's lab http://www.haowulab.org."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Hao Wu",
+          "email": "hao.wu@emory.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Microarray experiment",
+          "uri": "http://edamontology.org/topic_3518"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Cytometry",
+          "uri": "http://edamontology.org/topic_3934"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phasing",
+          "uri": "http://edamontology.org/operation_3454"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8329810e2f3aa0b3bb294"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/powsc/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/suke18/POWSC",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:18:08.045207+00:00",
+      "repo_metadata": {
+        "id": 169758935,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNjk3NTg5MzU=",
+        "name": "POWSC",
+        "full_name": "suke18/POWSC",
+        "private": false,
+        "owner": {
+          "login": "suke18",
+          "id": 12088548,
+          "node_id": "MDQ6VXNlcjEyMDg4NTQ4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/12088548?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/suke18",
+          "html_url": "https://github.com/suke18",
+          "followers_url": "https://api.github.com/users/suke18/followers",
+          "following_url": "https://api.github.com/users/suke18/following{/other_user}",
+          "gists_url": "https://api.github.com/users/suke18/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/suke18/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/suke18/subscriptions",
+          "organizations_url": "https://api.github.com/users/suke18/orgs",
+          "repos_url": "https://api.github.com/users/suke18/repos",
+          "events_url": "https://api.github.com/users/suke18/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/suke18/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/suke18/POWSC",
+        "description": "power analysis for scRNA-seq",
+        "fork": false,
+        "url": "https://api.github.com/repos/suke18/POWSC",
+        "forks_url": "https://api.github.com/repos/suke18/POWSC/forks",
+        "keys_url": "https://api.github.com/repos/suke18/POWSC/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/suke18/POWSC/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/suke18/POWSC/teams",
+        "hooks_url": "https://api.github.com/repos/suke18/POWSC/hooks",
+        "issue_events_url": "https://api.github.com/repos/suke18/POWSC/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/suke18/POWSC/events",
+        "assignees_url": "https://api.github.com/repos/suke18/POWSC/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/suke18/POWSC/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/suke18/POWSC/tags",
+        "blobs_url": "https://api.github.com/repos/suke18/POWSC/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/suke18/POWSC/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/suke18/POWSC/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/suke18/POWSC/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/suke18/POWSC/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/suke18/POWSC/languages",
+        "stargazers_url": "https://api.github.com/repos/suke18/POWSC/stargazers",
+        "contributors_url": "https://api.github.com/repos/suke18/POWSC/contributors",
+        "subscribers_url": "https://api.github.com/repos/suke18/POWSC/subscribers",
+        "subscription_url": "https://api.github.com/repos/suke18/POWSC/subscription",
+        "commits_url": "https://api.github.com/repos/suke18/POWSC/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/suke18/POWSC/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/suke18/POWSC/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/suke18/POWSC/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/suke18/POWSC/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/suke18/POWSC/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/suke18/POWSC/merges",
+        "archive_url": "https://api.github.com/repos/suke18/POWSC/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/suke18/POWSC/downloads",
+        "issues_url": "https://api.github.com/repos/suke18/POWSC/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/suke18/POWSC/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/suke18/POWSC/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/suke18/POWSC/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/suke18/POWSC/labels{/name}",
+        "releases_url": "https://api.github.com/repos/suke18/POWSC/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/suke18/POWSC/deployments",
+        "created_at": "2019-02-08T15:50:22Z",
+        "updated_at": "2026-01-05T19:37:48Z",
+        "pushed_at": "2021-04-01T17:04:37Z",
+        "git_url": "git://github.com/suke18/POWSC.git",
+        "ssh_url": "git@github.com:suke18/POWSC.git",
+        "clone_url": "https://github.com/suke18/POWSC.git",
+        "svn_url": "https://github.com/suke18/POWSC",
+        "homepage": null,
+        "size": 6177,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 6,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "scrna-seq",
+          "statistical-analysis"
+        ],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 6,
+        "watchers": 9,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 2,
+        "subscribers_count": 2
+      },
+      "readme_content": "<center> <h4> POWSC: A computational tool for power evaluation and sample size estimation in scRNA-seq </h4> </center>\n\n-------------------\n**POWSC** is a R package designed for scRNA-seq with a wild range of usage. It can play three roles: **_parameter estimator_**, **_data simulator_**, and **_power assessor_**. As the parameter estimator, POWSC accurately captures the characterized parameters (`Fig.B`) for any specific cell type from a given real expression data (`Fig.A`). As the data simulator, POWSC generates sythetic data (`Fig.C`) based on a rigorous simulation mechanism incluidng zero expression values. As the power assessor, POWSC performs comprehensive power analysis and reports the stratified targeted powers (`Fig.D`) for two forms of DE genes. A schemetic overview of the aglorithm is shown in (`Fig.E`). All the copyrights are explaned by Kenong Su <kenong.su@emory.edu> and Dr. Wu's lab <http://www.haowulab.org>.\n![workflow](vignettes/workflow.png)\n\nThis tutorial introduces the basic functionalities of POWSC. Please use the <font color=\"blue\">**vignette(\"POWSC\")**</font> to review more detailed package vignette. It is worth noting that one might need pre-install dependent R packages such as MAST, SC2P, and SummarizedExperiment.\n\nThe corresponding paper can be found here:\n\n---\nreferences:\n- POWSC\n  title: Simulation, power evaluation and sample size recommendation for single-cell RNA-seq\n  author:\n  - Su\n    Kenong\n  URL: 'https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/btaa607/5866544'\n  DOI: https://doi.org/10.1093/bioinformatics/btaa607\n  publisher: Bioinformatics\n---\n\n### How to get help for POWSC\nAny POWSC questions should be posted to the GitHub Issue section of POWSC homepage at https://github.com/suke18/POWSC/issues.\n\n\n### 1. Software Installation\n```\nlibrary(devtools)\ninstall_github(\"suke18/POWSC\", build_vignettes = T, dependencies = T)\nR CMD INSTALL POWSC_0.1.0.tar.gz # Alternatively, use this command line in the terminal.\n```\n\n### 2. Code Snippets\n**(1). parameter estimation for one cell type case**\n```r\nlibrary(POWSC)\ndata(\"es_mef_sce\")\nsce = es_mef_sce[, colData(es_mef_sce)$cellTypes == \"fibro\"]\nest_Paras = Est2Phase(sce)\n```\n\n**(2). the first scenairo of two-group comparison**\n```r\nsim_size = c(100, 400, 1000) # A numeric vector\npow_rslt = runPOWSC(sim_size = sim_size, est_Paras = est_Paras,per_DE=0.05, DE_Method = \"MAST\", Cell_Type = \"PW\") # Note, using our previous developed tool SC2P is faster.\nplot_POWSC(pow_rslt, Form=\"II\", Cell_Type = \"PW\") # Alternatively, we can use Form=\"I\"\nsummary_POWSC(pow_rslt, Form=\"II\", Cell_Type = \"PW\")\n```\n**(3). the second scenairo of multi-group comparisons**.\nThe sample data can be found here: https://www.dropbox.com/s/55zdktqfqiwfs3l/GSE67835.RData?dl=0.\n```r\nsim_size = 1000\ncell_per = c(0.2, 0.3, 0.5)\nload(\"pathto/GSE67835.RData\") #data(\"GSE67835\")\ncol = colData(sce)\nexprs = assays(sce)$counts\n(tb = table(colData(sce)$Patients, colData(sce)$cellTypes))\n# use AB_S7 patient as example and take three cell types: astrocytes hybrid and neurons\nestParas_set = NULL\ncelltypes = c(\"oligodendrocytes\", \"hybrid\", \"neurons\")\nfor (cp in celltypes){\n    print(cp)\n    ix = intersect(grep(cp, col$cellTypes), grep(\"AB_S7\", col$Patients))\n    tmp_mat = exprs[, ix]\n    tmp_paras = Est2Phase(tmp_mat)\n    estParas_set[[cp]] = tmp_paras\n}\npow_rslt = runPOWSC(sim_size = sim_size, est_Paras = estParas_set,per_DE=0.05, DE_Method = \"MAST\",multi_Prob = cell_per, Cell_Type = \"Multi\")\nplot_POWSC(pow_rslt, Form=\"I\", Cell_Type = \"Multi\")\nsummary_POWSC(pow_rslt, Form=\"II\", Cell_Type = \"Multi\")\n```\n"
+    }
+  ]
+}

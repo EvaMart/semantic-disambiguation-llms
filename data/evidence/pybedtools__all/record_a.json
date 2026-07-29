@@ -1,0 +1,193 @@
+{
+  "case_id": "pybedtools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pybedtools/lib/None",
+    "created_at": "2025-04-02T12:26:50.559347",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:55:41.373504",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pybedtools/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pybedtools",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Pybedtools"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pypi.python.org/pypi/pybedtools"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Python extension to BEDTools that allows use of all BEDTools programs directly from Python, as well as feature-by-feature manipulation, automatic handling of temporary files, and more."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "GitHub Issues",
+          "email": null,
+          "maintainer": false,
+          "url": "https://github.com/daler/pybedtools/issues",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Read mapping",
+          "uri": "http://edamontology.org/operation_3198"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a0610e2f3aa0b3b8a2f"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pybedtools/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pypi.python.org/pypi/pybedtools",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-14T22:03:43.617129+00:00",
+      "project_metadata": {
+        "classifiers": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Science/Research",
+          "License :: OSI Approved :: MIT License",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.6",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Topic :: Scientific/Engineering :: Bio-Informatics",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "description": "\nOverview\n--------\n\n.. image:: https://badge.fury.io/py/pybedtools.svg?style=flat\n    :target: https://badge.fury.io/py/pybedtools\n\n.. image:: https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg\n    :target: https://bioconda.github.io\n\nThe `BEDTools suite of programs <http://bedtools.readthedocs.org/>`_ is widely\nused for genomic interval manipulation or \"genome algebra\".  `pybedtools` wraps\nand extends BEDTools and offers feature-level manipulations from within\nPython.\n\nSee full online documentation, including installation instructions, at\nhttps://daler.github.io/pybedtools/.\n\nThe GitHub repo is at https://github.com/daler/pybedtools.\n\nWhy `pybedtools`?\n-----------------\n\nHere is an example to get the names of genes that are <5 kb away from\nintergenic SNPs:\n\n.. code-block:: python\n\n    from pybedtools import BedTool\n\n    snps = BedTool('snps.bed.gz')  # [1]\n    genes = BedTool('hg19.gff')    # [1]\n\n    intergenic_snps = snps.subtract(genes)                       # [2]\n    nearby = genes.closest(intergenic_snps, d=True, stream=True) # [2, 3]\n\n    for gene in nearby:             # [4]\n        if int(gene[-1]) < 5000:    # [4]\n            print gene.name         # [4]\n\nUseful features shown here include:\n\n* `[1]` support for all BEDTools-supported formats (here gzipped BED and GFF)\n* `[2]` wrapping of all BEDTools programs and arguments (here, `subtract` and `closest` and passing\n  the `-d` flag to `closest`);\n* `[3]` streaming results (like Unix pipes, here specified by `stream=True`)\n* `[4]` iterating over results while accessing feature data by index or by attribute\n  access (here `[-1]` and `.name`).\n\nIn contrast, here is the same analysis using shell scripting.  Note that this\nrequires knowledge in Perl, bash, and awk.  The run time is identical to the\n`pybedtools` version above:\n\n.. code-block:: bash\n\n    snps=snps.bed.gz\n    genes=hg19.gff\n    intergenic_snps=/tmp/intergenic_snps\n\n    snp_fields=`zcat $snps | awk '(NR == 2){print NF; exit;}'`\n    gene_fields=9\n    distance_field=$(($gene_fields + $snp_fields + 1))\n\n    intersectBed -a $snps -b $genes -v > $intergenic_snps\n\n    closestBed -a $genes -b $intergenic_snps -d \\\n    | awk '($'$distance_field' < 5000){print $9;}' \\\n    | perl -ne 'm/[ID|Name|gene_id]=(.*?);/; print \"$1\\n\"'\n\n    rm $intergenic_snps\n\nSee the `Shell script comparison <http://daler.github.io/pybedtools/sh-comparison.html>`_ in the docs\nfor more details on this comparison, or keep reading the full documentation at\nhttp://daler.github.io/pybedtools.\n",
+        "docs_url": "https://pythonhosted.org/pybedtools/",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "dynamic": [
+          "Classifier",
+          "Description",
+          "Home-Page",
+          "License",
+          "Maintainer",
+          "Maintainer-Email"
+        ],
+        "home_page": "https://github.com/daler/pybedtools",
+        "license": "MIT",
+        "maintainer": "Ryan Dale",
+        "maintainer_email": "ryan.dale@nih.gov",
+        "name": "pybedtools",
+        "package_url": "https://pypi.org/project/pybedtools/",
+        "project_url": "https://pypi.org/project/pybedtools/",
+        "project_urls": {
+          "Homepage": "https://github.com/daler/pybedtools"
+        },
+        "release_url": "https://pypi.org/project/pybedtools/0.12.0/",
+        "requires_dist": [
+          "numpy",
+          "pysam",
+          "pandas"
+        ],
+        "summary": "Wrapper around BEDTools for bioinformatics work",
+        "version": "0.12.0",
+        "yanked": false,
+        "releases": [
+          "0.10.0",
+          "0.11.0",
+          "0.12.0",
+          "0.2.2dev",
+          "0.5",
+          "0.5.5",
+          "0.5dev",
+          "0.5rc1",
+          "0.6",
+          "0.6.1",
+          "0.6.2",
+          "0.6.3",
+          "0.6.4",
+          "0.6.5",
+          "0.6.6",
+          "0.6.7",
+          "0.6.8",
+          "0.6.9",
+          "0.6rc1",
+          "0.7.0",
+          "0.7.1",
+          "0.7.10",
+          "0.7.3",
+          "0.7.4",
+          "0.7.5",
+          "0.7.6",
+          "0.7.7",
+          "0.7.8",
+          "0.7.9",
+          "0.8.0",
+          "0.8.1",
+          "0.8.2",
+          "0.9.0",
+          "0.9.1"
+        ]
+      }
+    }
+  ]
+}

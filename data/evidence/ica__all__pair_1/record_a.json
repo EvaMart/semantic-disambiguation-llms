@@ -1,0 +1,130 @@
+{
+  "case_id": "ica__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/biodica/app/None",
+    "created_at": "2025-04-02T11:42:12.851887",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:00:35.965584",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/biodica/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "biodica",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "BIODICA"
+      ],
+      "links": [],
+      "webpage": [
+        "https://sysbio-curie.github.io/biodica-environment/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A computational environment for Independent Component Analysis of omics data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://sysbio-curie.github.io/biodica-environment/docs/home/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Nicolas Captier",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Andrei Zinovyev",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8356610e2f3aa0b3bc2e0"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/biodica/app/None"
+  },
+  "evidence": [
+    {
+      "url": "https://sysbio-curie.github.io/biodica-environment/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:17:32.596184+00:00",
+      "content": "[BIODICA](https://github.com/LabBandSB/BIODICA)\nis a computational environment designed for the application\n              of Independent Component Analysis (ICA) to large omics data sets and interpreting the results in a user-friendly manner. It provides a rich set\n              of tools to visualize the results, interpret them using prior knowledge and sample annotations, and perform meta-analyses with several data sets.\n              It comes with the python package\n[stabilized-ica](https://stabilized-ica.readthedocs.io/en/latest/)\nwhich provides several ICA algorithms,\n              a stabilization procedure to extract reliable and reproducible components, as well as python implementations of several analysis tools proposed by BIODICA.\n              BIODICA is also equipped with a user-friendly graphical user interface allowing non-experienced users to perform the ICA-based analysis on their own transcriptomic data sets."
+    },
+    {
+      "url": "https://sysbio-curie.github.io/biodica-environment/docs/home/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:17:34.728248+00:00",
+      "content": "### Running BIODICA Navigator\nTo launch BIODICA Navigator, go to your terminal and run the following command in your root folder for BIODICA:\njava -jar BIODICA_GUI.jar\nYou can also open BIODICA Navigator by clicking on the corresponding\n_BIODICA_GUI.jar_\nfile in your root folder of BIODICA.\n### BIODICA modules\nBIODICA pipeline is composed of 8 main computational modules. They are all accessible with BIODICA Navigator by clicking on the following icons:\n**Run stabilized ICA**\n- This module runs a stabilized version of Independent Component Analysis on a transcriptomic data set. The stability of the independent components is estimated through several runs of an ICA solver with random initializations. The results of the different runs are clustered and the centrotype components are considered to be the correct ones (i.e the stabilized ones).\n**GSEA analysis**\n- This module applies Gene Set Enrichment Analysis to each stabilized ICA component (Subramanian et al., 2005). As input it uses the natural ranking given by the projection of each component in the \"gene space\" (i.e for each independent component, each gene is associated with a weight which reflects its importance in the definition of the component; this set of weights naturally ranks the genes for the given component).\n**ToppGene analysis**\n- This module applies ToppGene functional enrichment analysis to each stabilized ICA component (Chen et al., 2009). As input it uses the \"top contributing genes\" of each component (i.e the genes associated with the highest weights in the gene space). The user can either fix the number of most weighted genes he wants to select as \"top contributing genes\", or set a threshold to select the most weighted genes.\n**OFTEN analysis**\n- This module finds optimally functionnaly enriched subnetworks associated with the gene rankings provided by each stabilized ICA component. It uses PPI networks from the\n**knowledge/undirected**\nfolder, and the methodology described in\n[Kairov et al. 2O13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3449386/)\n.\n**Navicell visualization**\n- This module maps the input transcriptomic data and/or the stabilized ICA components onto biological network maps, browsable with NaviCell tool. See\n[this link](https://navicell.vincent-noel.fr/)\nfor more details.\n**Metagene annotation**\n- This module provides additional tools to annotate and interpret the stabilized ICA components via their projection in the \"gene space\" (i.e metagenes). It can correlate metagenes to certain gene properties (numerical or categorical) as well as to reference metagenes.\n**Metasample annotation**\n- This module provides tools to annotate and interpret the stabilized ICA components via their projection in the \"sample space\" (i.e metasamples). It correlates the metasamples with additional sample annotations/features, using Spearman correlation for numerical features and Wilcoxon tests for categorical ones.\n**Meta-analysis with RBH graph**\n- This module allows comparing all components extracted from different data sets, constructing a Reciprocally Best Hit (RBH) graph which represents reciprocal correlation relations between components extracted from different data sets.\n### BIODICA user guide\nFor more detailed descritpions about BIODICA main functions, please refer to the\n[BIODICA user guide](https://raw.githubusercontent.com/LabBandSB/BIODICA/master/doc/ICA_pipeline_general_description_v0.9.pdf)\n. It is also accessible locally on your computer in the root folder of BIODICA\n**doc/ICA_pipeline_general_description_v0.9.pdf**\n.\nWe also advise to refer to the\n[user guide](https://stabilized-ica.readthedocs.io/en/latest/user_guide.html)\nof the stabilized-ica python package for those who want to understand better how the computational core of BIODICA for ICA works or for those who would like to use stabilized-ica as a standalone tool."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "case_id": "snakemake__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/snakemake/cmd/None",
+    "created_at": "2025-04-02T12:47:45.997862",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:22:39.198938",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/snakemake/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "snakemake",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Snakemake"
+      ],
+      "links": [],
+      "webpage": [
+        "https://snakemake.readthedocs.io/en/stable/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Workflow engine and language. It aims to reduce the complexity of creating workflows by providing a fast and comfortable execution environment, together with a clean and modern domain specific specification language (DSL) in python style."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://snakemake.readthedocs.io/en/stable/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://johanneskoester.bitbucket.org/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://groups.google.com/forum/#!forum/snakemake",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Software engineering",
+          "uri": "http://edamontology.org/topic_3372"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Service composition",
+          "uri": "http://edamontology.org/operation_3762"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a48ed3b8acd1a2f9b58b"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/snakemake/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:20:16.998639+00:00",
+      "content": "# Snakemake\n<https://gitpod.io/#https://github.com/snakemake/snakemake>\n<https://bioconda.github.io/recipes/snakemake/README.html>\n<https://www.python.org>\n<https://pypi.python.org/pypi/snakemake>\n<https://hub.docker.com/r/snakemake/snakemake>\n<https://github.com/snakemake/snakemake/actions?query=branch%3Amain+workflow%3ACI>\n<https://stackoverflow.com/questions/tagged/snakemake>\n<https://discord.gg/NUdMtmr>\n<https://bsky.app/profile/johanneskoester.bsky.social>\n<https://fosstodon.org/@johanneskoester>\n<https://github.com/snakemake/snakemake/stargazers>\nThe Snakemake workflow management system is a tool to create\n**reproducible and scalable**\ndata analyses.\nWorkflows are described via a human readable, Python based language.\nThey can be seamlessly scaled to server, cluster, grid and cloud environments, without the need to modify the workflow definition.\nSnakemake workflows can entail a description of required software, which will be automatically deployed to any execution environment.\nFinally, workflow runs can be automatically turned into interactive portable browser based reports, which can be shared with collaborators via email or the cloud and combine results with all used parameters, code, and software.\nSnakemake is\n**highly popular**\n, with >11 new citations per week (\n[old](https://badge.dimensions.ai/details/id/pub.1018944052)\nand\n[new](https://badge.dimensions.ai/details/id/pub.1137313608)\npaper).\nIt has been mentioned in two Nature technology features (\n[here](https://www.nature.com/articles/d41586-019-02619-z)\nand\n[here](https://www.nature.com/articles/d41586-025-01241-6)\n) and has more than\n[1 million downloads on anaconda.org](https://anaconda.org/bioconda/snakemake)\n.\nFor an introduction, please visit\n[https://snakemake.github.io](https://snakemake.github.io)\n.\n## Citation\nWhen using Snakemake, please cite our “rolling” paper\n[Mölder, F., Jablonski, K.P., Letcher, B., Hall, M.B., Tomkins-Tinch, C.H., Sochat, V., Forster, J., Lee, S., Twardziok, S.O., Kanitz, A., Wilm, A., Holtgrewe, M., Rahmann, S., Nahnsen, S., Köster, J., 2021. Sustainable data analysis with Snakemake. F1000Res 10, 33.](https://doi.org/10.12688/f1000research.29032.1)\nThis paper will also be regularly updated when Snakemake receives new features.\nSee\n[Citations](project_info/citations.html)\nfor more information.\n## Maintainers\nThe Snakemake maintainers are:\n## Resources\n[Snakedeploy](https://snakedeploy.readthedocs.io)\nSnakedeploy is a toolbox for maintenance and deployment/setup tasks around Snakemake and Snakemake workflows.\n[Snakemake Wrappers Repository](https://snakemake-wrappers.readthedocs.org)\nThe Snakemake Wrapper Repository is a collection of reusable wrappers that allow to quickly use popular tools from Snakemake rules and workflows.\n[Snakemake Workflow Catalog](https://snakemake.github.io/snakemake-workflow-catalog)\nAn automatically scraped catalog of publicly available Snakemake workflows for any kind of data analysis.\n[Snakemake Workflows Project](https://github.com/snakemake-workflows/docs)\nThis project provides a collection of high quality modularized and reusable workflows.\nThe provided code should also serve as a best-practices of how to build production ready workflows with Snakemake.\nEverybody is invited to contribute.\n[Snakemake Cluster Profiles Project](https://github.com/snakemake/snakemake-cluster-profiles)\nThis project provides Snakemake configuration profiles for various execution environments.\nPlease consider contributing your own if it is still missing.\n[Snakemake API documentation](https://snakemake-api.readthedocs.io)\nThe documentation of the Snakemake API for programmatic access and development on Snakemake.\n[Conda-Forge](https://conda-forge.org)\nConda-Forge is a community driven distribution of Conda packages that can be used from Snakemake for creating completely reproducible workflows by defining the used software versions and providing binaries.\n[Bioconda](https://bioconda.github.io/)\nBioconda, a partner project of conda-forge, is a community driven distribution of bioinformatics-related Conda packages that can be used from Snakemake for creating completely reproducible workflows by defining the used software versions and providing binaries."
+    },
+    {
+      "url": "https://snakemake.readthedocs.io/en/stable/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:20:19.633203+00:00",
+      "content": "# Snakemake\n<https://gitpod.io/#https://github.com/snakemake/snakemake>\n<https://bioconda.github.io/recipes/snakemake/README.html>\n<https://www.python.org>\n<https://pypi.python.org/pypi/snakemake>\n<https://hub.docker.com/r/snakemake/snakemake>\n<https://github.com/snakemake/snakemake/actions?query=branch%3Amain+workflow%3ACI>\n<https://stackoverflow.com/questions/tagged/snakemake>\n<https://discord.gg/NUdMtmr>\n<https://bsky.app/profile/johanneskoester.bsky.social>\n<https://fosstodon.org/@johanneskoester>\n<https://github.com/snakemake/snakemake/stargazers>\nThe Snakemake workflow management system is a tool to create\n**reproducible and scalable**\ndata analyses.\nWorkflows are described via a human readable, Python based language.\nThey can be seamlessly scaled to server, cluster, grid and cloud environments, without the need to modify the workflow definition.\nSnakemake workflows can entail a description of required software, which will be automatically deployed to any execution environment.\nFinally, workflow runs can be automatically turned into interactive portable browser based reports, which can be shared with collaborators via email or the cloud and combine results with all used parameters, code, and software.\nSnakemake is\n**highly popular**\n, with >11 new citations per week (\n[old](https://badge.dimensions.ai/details/id/pub.1018944052)\nand\n[new](https://badge.dimensions.ai/details/id/pub.1137313608)\npaper).\nIt has been mentioned in two Nature technology features (\n[here](https://www.nature.com/articles/d41586-019-02619-z)\nand\n[here](https://www.nature.com/articles/d41586-025-01241-6)\n) and has more than\n[1 million downloads on anaconda.org](https://anaconda.org/bioconda/snakemake)\n.\nFor an introduction, please visit\n[https://snakemake.github.io](https://snakemake.github.io)\n.\n## Citation\nWhen using Snakemake, please cite our “rolling” paper\n[Mölder, F., Jablonski, K.P., Letcher, B., Hall, M.B., Tomkins-Tinch, C.H., Sochat, V., Forster, J., Lee, S., Twardziok, S.O., Kanitz, A., Wilm, A., Holtgrewe, M., Rahmann, S., Nahnsen, S., Köster, J., 2021. Sustainable data analysis with Snakemake. F1000Res 10, 33.](https://doi.org/10.12688/f1000research.29032.1)\nThis paper will also be regularly updated when Snakemake receives new features.\nSee\n[Citations](project_info/citations.html)\nfor more information.\n## Maintainers\nThe Snakemake maintainers are:\n## Resources\n[Snakedeploy](https://snakedeploy.readthedocs.io)\nSnakedeploy is a toolbox for maintenance and deployment/setup tasks around Snakemake and Snakemake workflows.\n[Snakemake Wrappers Repository](https://snakemake-wrappers.readthedocs.org)\nThe Snakemake Wrapper Repository is a collection of reusable wrappers that allow to quickly use popular tools from Snakemake rules and workflows.\n[Snakemake Workflow Catalog](https://snakemake.github.io/snakemake-workflow-catalog)\nAn automatically scraped catalog of publicly available Snakemake workflows for any kind of data analysis.\n[Snakemake Workflows Project](https://github.com/snakemake-workflows/docs)\nThis project provides a collection of high quality modularized and reusable workflows.\nThe provided code should also serve as a best-practices of how to build production ready workflows with Snakemake.\nEverybody is invited to contribute.\n[Snakemake Cluster Profiles Project](https://github.com/snakemake/snakemake-cluster-profiles)\nThis project provides Snakemake configuration profiles for various execution environments.\nPlease consider contributing your own if it is still missing.\n[Snakemake API documentation](https://snakemake-api.readthedocs.io)\nThe documentation of the Snakemake API for programmatic access and development on Snakemake.\n[Conda-Forge](https://conda-forge.org)\nConda-Forge is a community driven distribution of Conda packages that can be used from Snakemake for creating completely reproducible workflows by defining the used software versions and providing binaries.\n[Bioconda](https://bioconda.github.io/)\nBioconda, a partner project of conda-forge, is a community driven distribution of bioinformatics-related Conda packages that can be used from Snakemake for creating completely reproducible workflows by defining the used software versions and providing binaries."
+    }
+  ]
+}

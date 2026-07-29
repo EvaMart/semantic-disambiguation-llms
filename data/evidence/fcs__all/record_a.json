@@ -1,0 +1,121 @@
+{
+  "case_id": "fcs__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/fcs/undefined/None",
+    "created_at": "2025-04-02T11:58:25.194182",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:43:43.508074",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/fcs/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "fcs",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Frequency Conservation Score  (FCS)"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioinfo.cnic.es/FCS"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A calculator of conservation and allele frequency for variant pathogenic prediction."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "José Luis Cabrera Alarcón",
+          "email": "jlcabreraa@cnic.es",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Whole genome sequencing",
+          "uri": "http://edamontology.org/topic_3673"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant prioritisation",
+          "uri": "http://edamontology.org/operation_3226"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Virulence prediction",
+          "uri": "http://edamontology.org/operation_3461"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c832cb10e2f3aa0b3bb480"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/fcs/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://bioinfo.cnic.es/FCS",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:28:00.070794+00:00",
+      "content": "# Instructions:\n#### Jose Luis Cabrera Alarcon\n###### 2019-03-16\nThis is a shiny app for FCS/FCSM scores calculation, to aid in variant prioritization in nuclear and mitochondrial single nucleotide variants.\n1. Click on “FCS” or “FCSM” to select the score to calculate.\n2. Click on “browser\" to upload variants data.\nUploaded data must be in tab separated values with \".tsv\" or \".txt\" extesion. This file must contain the following variables under these exact headers:\nLocus_variability\nPhastcons\nphyloP\nGranthamScore\nMODIFIER\nMODERATE\nHIGH\nLOW\nOPTIONAL: You can change the purpose cutoff value to clasify variants in benign or pathogenic:\nOPTIONAL: Hit “Download data” to save the results table to a csv file:\n# Authors:\nJosé Luis Cabrera Alarcón (jlcabreraa@cnic.es)\n#### Powered by R Shiny."
+    }
+  ]
+}

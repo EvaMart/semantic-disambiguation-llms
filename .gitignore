@@ -1,0 +1,53 @@
+# Run outputs (never committed — section 12 of DESIGN.md)
+runs/
+analysis/figures/
+analysis/tables/
+
+# Evidence raw content (large scraped files)
+data/evidence/raw_contents/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# HPC job logs (captured inside runs/<run_id>/logs/ instead)
+slurm-*.out
+*.sbatch.out
+*.sbatch.err
+
+# Model weights (managed outside git)
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

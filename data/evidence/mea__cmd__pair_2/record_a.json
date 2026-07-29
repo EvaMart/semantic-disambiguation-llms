@@ -1,0 +1,385 @@
+{
+  "case_id": "mea__cmd__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/mea/cmd/1.0",
+    "created_at": "2025-04-02T12:03:47.266603",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:03:41.357770",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/mea/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mea",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "MEA"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/julienrichardalbert/MEA"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Methylomic and Epigenomic Allele-specific analysis pipeline."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/julienrichardalbert/MEA/blob/master/README.md",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://github.com/julienrichardalbert/MEA/raw/master/doc/MEA_UserGuide_v1.0.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenomics",
+          "uri": "http://edamontology.org/topic_3173"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Methylated DNA immunoprecipitation",
+          "uri": "http://edamontology.org/topic_3674"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Haplotype mapping",
+          "uri": "http://edamontology.org/operation_0487"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq analysis",
+          "uri": "http://edamontology.org/operation_3680"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene methylation analysis",
+          "uri": "http://edamontology.org/operation_3207"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828a310e2f3aa0b3b7e00"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/mea/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/julienrichardalbert/MEA",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:21:26.887070+00:00",
+      "repo_metadata": {
+        "id": 116715584,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMTY3MTU1ODQ=",
+        "name": "MEA",
+        "full_name": "julienrichardalbert/MEA",
+        "private": false,
+        "owner": {
+          "login": "julienrichardalbert",
+          "id": 6555159,
+          "node_id": "MDQ6VXNlcjY1NTUxNTk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6555159?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/julienrichardalbert",
+          "html_url": "https://github.com/julienrichardalbert",
+          "followers_url": "https://api.github.com/users/julienrichardalbert/followers",
+          "following_url": "https://api.github.com/users/julienrichardalbert/following{/other_user}",
+          "gists_url": "https://api.github.com/users/julienrichardalbert/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/julienrichardalbert/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/julienrichardalbert/subscriptions",
+          "organizations_url": "https://api.github.com/users/julienrichardalbert/orgs",
+          "repos_url": "https://api.github.com/users/julienrichardalbert/repos",
+          "events_url": "https://api.github.com/users/julienrichardalbert/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/julienrichardalbert/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/julienrichardalbert/MEA",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/julienrichardalbert/MEA",
+        "forks_url": "https://api.github.com/repos/julienrichardalbert/MEA/forks",
+        "keys_url": "https://api.github.com/repos/julienrichardalbert/MEA/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/julienrichardalbert/MEA/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/julienrichardalbert/MEA/teams",
+        "hooks_url": "https://api.github.com/repos/julienrichardalbert/MEA/hooks",
+        "issue_events_url": "https://api.github.com/repos/julienrichardalbert/MEA/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/julienrichardalbert/MEA/events",
+        "assignees_url": "https://api.github.com/repos/julienrichardalbert/MEA/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/julienrichardalbert/MEA/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/julienrichardalbert/MEA/tags",
+        "blobs_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/julienrichardalbert/MEA/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/julienrichardalbert/MEA/languages",
+        "stargazers_url": "https://api.github.com/repos/julienrichardalbert/MEA/stargazers",
+        "contributors_url": "https://api.github.com/repos/julienrichardalbert/MEA/contributors",
+        "subscribers_url": "https://api.github.com/repos/julienrichardalbert/MEA/subscribers",
+        "subscription_url": "https://api.github.com/repos/julienrichardalbert/MEA/subscription",
+        "commits_url": "https://api.github.com/repos/julienrichardalbert/MEA/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/julienrichardalbert/MEA/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/julienrichardalbert/MEA/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/julienrichardalbert/MEA/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/julienrichardalbert/MEA/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/julienrichardalbert/MEA/merges",
+        "archive_url": "https://api.github.com/repos/julienrichardalbert/MEA/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/julienrichardalbert/MEA/downloads",
+        "issues_url": "https://api.github.com/repos/julienrichardalbert/MEA/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/julienrichardalbert/MEA/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/julienrichardalbert/MEA/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/julienrichardalbert/MEA/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/julienrichardalbert/MEA/labels{/name}",
+        "releases_url": "https://api.github.com/repos/julienrichardalbert/MEA/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/julienrichardalbert/MEA/deployments",
+        "created_at": "2018-01-08T18:57:52Z",
+        "updated_at": "2023-05-10T11:34:57Z",
+        "pushed_at": "2026-05-06T15:29:20Z",
+        "git_url": "git://github.com/julienrichardalbert/MEA.git",
+        "ssh_url": "git@github.com:julienrichardalbert/MEA.git",
+        "clone_url": "https://github.com/julienrichardalbert/MEA.git",
+        "svn_url": "https://github.com/julienrichardalbert/MEA",
+        "homepage": null,
+        "size": 381183,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 7,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 6,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 7,
+        "open_issues": 6,
+        "watchers": 9,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 7,
+        "subscribers_count": 3
+      },
+      "readme_content": "# MEA: a Methylomic and Epigenomic Allele-specific analysis pipeline\r\n\r\n![MEA Pipeline](doc/MEA-diagram.png)\r\n\r\n\r\nBuilding on our previous work on the ALEA software package, a computational toolbox for allele-specific epigenomics analysis incorporating allelic variation data, we detail here ALEA’s successor - MEA. This package dramatically increases the functionality and usability of ALEA, incorporating allelic variation with existing resources, allowing for the identification of significant associations of epigenetic modifications and specific allelic variants in human and mouse cells. Similar to ALEA, MEA provides a customizable pipeline for allele-specific analysis of next-generation sequencing data which takes raw sequencing data for ChIP-seq, RNA-seq and DNA Methylation analysis, producing a UCSC track hub. MEA takes advantage of the available genomic resources for human (The 1000 Genomes Project Consortium) and mouse (The Mouse Genome Project) to reconstruct diploid in silico genomes for human samples or hybrid mouse samples. Then, for each accompanying ChIP-seq, RNA-seq or DNA Methylation dataset, MEA generates two wig files from short reads aligned differentially to each haplotype. This pipeline has been validated using human and hybrid mouse ChIPseq, RNAseq and DNA Methylation data (See [Test Data](#test-data)). \r\n\r\n## Please refer to the MEA user guide (PDF) for installation and run instructions\r\n  \r\n* [Docker installation](https://github.com/julienrichardalbert/MEA/raw/master/docker)  \r\n* [distribution package](https://github.com/julienrichardalbert/MEA/raw/master/dist/mea.1.0.tar.gz)\r\n* [documentation (PDF)](https://github.com/julienrichardalbert/MEA/raw/master/doc/MEA_UserGuide_v1.0.pdf)\r\n* test data: ftp://ftp.bcgsc.ca/supplementary/ALEA/files/test-data/\r\n\r\n\r\n\r\n## Credits\r\nHamid Younesy, Torsten Möller, Alireza Heravi-Moussavi, Jeffrey B. Cheng, Joseph F. Costello, Matthew C. Lorincz, Mohammad M. Karimi and Steven J. M. Jones, \"ALEA: a toolbox for allele-specific epigenomics analysis.\" Bioinformatics 30.8 (2014): 1172-1174. [[link to paper](http://bioinformatics.oxfordjournals.org/content/30/8/1172.long)]\r\n\r\nJulien Richard Albert, Tasuku Koike, Hamid Younesy, Richard Thompson, Aaron B. Bogutz, Mohammad M. Karimi and Matthew C. Lorincz, \"Development and application of an integrated allele-specific pipeline for methylomic and epigenomic analysis (MEA).\" BMC Genomics201819:463 (https://doi.org/10.1186/s12864-018-4835-2)\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "url": "https://github.com/julienrichardalbert/MEA/blob/master/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:21:28.834272+00:00",
+      "repo_metadata": {
+        "id": 116715584,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMTY3MTU1ODQ=",
+        "name": "MEA",
+        "full_name": "julienrichardalbert/MEA",
+        "private": false,
+        "owner": {
+          "login": "julienrichardalbert",
+          "id": 6555159,
+          "node_id": "MDQ6VXNlcjY1NTUxNTk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6555159?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/julienrichardalbert",
+          "html_url": "https://github.com/julienrichardalbert",
+          "followers_url": "https://api.github.com/users/julienrichardalbert/followers",
+          "following_url": "https://api.github.com/users/julienrichardalbert/following{/other_user}",
+          "gists_url": "https://api.github.com/users/julienrichardalbert/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/julienrichardalbert/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/julienrichardalbert/subscriptions",
+          "organizations_url": "https://api.github.com/users/julienrichardalbert/orgs",
+          "repos_url": "https://api.github.com/users/julienrichardalbert/repos",
+          "events_url": "https://api.github.com/users/julienrichardalbert/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/julienrichardalbert/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/julienrichardalbert/MEA",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/julienrichardalbert/MEA",
+        "forks_url": "https://api.github.com/repos/julienrichardalbert/MEA/forks",
+        "keys_url": "https://api.github.com/repos/julienrichardalbert/MEA/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/julienrichardalbert/MEA/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/julienrichardalbert/MEA/teams",
+        "hooks_url": "https://api.github.com/repos/julienrichardalbert/MEA/hooks",
+        "issue_events_url": "https://api.github.com/repos/julienrichardalbert/MEA/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/julienrichardalbert/MEA/events",
+        "assignees_url": "https://api.github.com/repos/julienrichardalbert/MEA/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/julienrichardalbert/MEA/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/julienrichardalbert/MEA/tags",
+        "blobs_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/julienrichardalbert/MEA/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/julienrichardalbert/MEA/languages",
+        "stargazers_url": "https://api.github.com/repos/julienrichardalbert/MEA/stargazers",
+        "contributors_url": "https://api.github.com/repos/julienrichardalbert/MEA/contributors",
+        "subscribers_url": "https://api.github.com/repos/julienrichardalbert/MEA/subscribers",
+        "subscription_url": "https://api.github.com/repos/julienrichardalbert/MEA/subscription",
+        "commits_url": "https://api.github.com/repos/julienrichardalbert/MEA/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/julienrichardalbert/MEA/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/julienrichardalbert/MEA/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/julienrichardalbert/MEA/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/julienrichardalbert/MEA/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/julienrichardalbert/MEA/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/julienrichardalbert/MEA/merges",
+        "archive_url": "https://api.github.com/repos/julienrichardalbert/MEA/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/julienrichardalbert/MEA/downloads",
+        "issues_url": "https://api.github.com/repos/julienrichardalbert/MEA/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/julienrichardalbert/MEA/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/julienrichardalbert/MEA/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/julienrichardalbert/MEA/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/julienrichardalbert/MEA/labels{/name}",
+        "releases_url": "https://api.github.com/repos/julienrichardalbert/MEA/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/julienrichardalbert/MEA/deployments",
+        "created_at": "2018-01-08T18:57:52Z",
+        "updated_at": "2023-05-10T11:34:57Z",
+        "pushed_at": "2026-05-06T15:29:20Z",
+        "git_url": "git://github.com/julienrichardalbert/MEA.git",
+        "ssh_url": "git@github.com:julienrichardalbert/MEA.git",
+        "clone_url": "https://github.com/julienrichardalbert/MEA.git",
+        "svn_url": "https://github.com/julienrichardalbert/MEA",
+        "homepage": null,
+        "size": 381183,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 7,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 6,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 7,
+        "open_issues": 6,
+        "watchers": 9,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 7,
+        "subscribers_count": 3
+      },
+      "readme_content": "# MEA: a Methylomic and Epigenomic Allele-specific analysis pipeline\r\n\r\n![MEA Pipeline](doc/MEA-diagram.png)\r\n\r\n\r\nBuilding on our previous work on the ALEA software package, a computational toolbox for allele-specific epigenomics analysis incorporating allelic variation data, we detail here ALEA’s successor - MEA. This package dramatically increases the functionality and usability of ALEA, incorporating allelic variation with existing resources, allowing for the identification of significant associations of epigenetic modifications and specific allelic variants in human and mouse cells. Similar to ALEA, MEA provides a customizable pipeline for allele-specific analysis of next-generation sequencing data which takes raw sequencing data for ChIP-seq, RNA-seq and DNA Methylation analysis, producing a UCSC track hub. MEA takes advantage of the available genomic resources for human (The 1000 Genomes Project Consortium) and mouse (The Mouse Genome Project) to reconstruct diploid in silico genomes for human samples or hybrid mouse samples. Then, for each accompanying ChIP-seq, RNA-seq or DNA Methylation dataset, MEA generates two wig files from short reads aligned differentially to each haplotype. This pipeline has been validated using human and hybrid mouse ChIPseq, RNAseq and DNA Methylation data (See [Test Data](#test-data)). \r\n\r\n## Please refer to the MEA user guide (PDF) for installation and run instructions\r\n  \r\n* [Docker installation](https://github.com/julienrichardalbert/MEA/raw/master/docker)  \r\n* [distribution package](https://github.com/julienrichardalbert/MEA/raw/master/dist/mea.1.0.tar.gz)\r\n* [documentation (PDF)](https://github.com/julienrichardalbert/MEA/raw/master/doc/MEA_UserGuide_v1.0.pdf)\r\n* test data: ftp://ftp.bcgsc.ca/supplementary/ALEA/files/test-data/\r\n\r\n\r\n\r\n## Credits\r\nHamid Younesy, Torsten Möller, Alireza Heravi-Moussavi, Jeffrey B. Cheng, Joseph F. Costello, Matthew C. Lorincz, Mohammad M. Karimi and Steven J. M. Jones, \"ALEA: a toolbox for allele-specific epigenomics analysis.\" Bioinformatics 30.8 (2014): 1172-1174. [[link to paper](http://bioinformatics.oxfordjournals.org/content/30/8/1172.long)]\r\n\r\nJulien Richard Albert, Tasuku Koike, Hamid Younesy, Richard Thompson, Aaron B. Bogutz, Mohammad M. Karimi and Matthew C. Lorincz, \"Development and application of an integrated allele-specific pipeline for methylomic and epigenomic analysis (MEA).\" BMC Genomics201819:463 (https://doi.org/10.1186/s12864-018-4835-2)\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "url": "https://github.com/julienrichardalbert/MEA/raw/master/doc/MEA_UserGuide_v1.0.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:21:31.279193+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

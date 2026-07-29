@@ -1,0 +1,106 @@
+{
+  "case_id": "rnasnp__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/rnasnp/cmd/1.2",
+    "created_at": "2025-04-02T11:54:20.635700",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:57:49.136855",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/rnasnp/cmd/1.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rnasnp",
+      "type": "cmd",
+      "version": [
+        "1.2"
+      ],
+      "label": [
+        "rnasnp"
+      ],
+      "links": [],
+      "webpage": [
+        "http://rth.dk/resources/rnasnp/software"
+      ],
+      "download": [
+        "http://rth.dk/resources/rnasnp/software_src/RNAsnp-1.2.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://rth.dk/resources/rnasnp/software_src/RNAsnp-1.2.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Efficient detection of local RNA secondary structure changes induced by SNPs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/rnasnp/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/rnasnp/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "RTH",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/rnasnp/cmd/1.2"
+  },
+  "evidence": [
+    {
+      "url": "http://rth.dk/resources/rnasnp/software",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:17:37.976268+00:00",
+      "content": "## **RNAsnp**\nEfficient detection of local RNA secondary structure changes induced by SNPs\n#### Download\n#### Installation\nAfter downloading the RNAsnp package, you can follow the installation steps given below,\ntar -xzvf RNAsnp-1.2.tar.gz\ncd RNAsnp-1.2\n./configure\nmake\nmake install\nNote the step make install is optional. The RNAsnp can also be executed from\nProgs/RNAsnp\nRNAsnp requires an environment variable named RNASNPPATH to run. The location of\nthe RNAsnp-1.2 directory needs to be assigned to the RNASNPPATH variable. For\nexample in the bash terminal, this can be assigned as,\nexport RNASNPPATH='<PATH>/RNAsnp-1.2'\nYou can add this line to .bashrc file available in the home directory to avoid\nexecuting the above command every time to start with RNAsnp on new terminal.\n#### Usage\n**Summary**\nRNAsnp requires an RNA sequence and optionally a list of SNPs to be analyzed.\nThe effect of SNPs on local RNA secondary structure can be detected in three\npossible modes,\n* **Mode 1**: The first mode is designed to compute the effect of SNPs by\nusing global folding. This option should be used only for short input sequences, since\nthe base pair probabilities are calculated using RNAfold.\n* **Mode 2**: The second mode is designed to compute the effect of SNPs on \nlarge sequences. Here the local base pair probabilities are calculated using RNAplfold \n(with the parameters -W 200 and -L 120).\n* **Mode 3**: The third mode is the combination of the above two. \nIt is intended to determine the positions of putative structure-disruptive SNPs \nusing either transcript or genome sequence.\nThe programs RNAfold and RNAplfold are components of the Vienna RNA Package [1,2].\nStrictly, the Mode 1 and 2 requires both RNA sequence and SNP as input, whereas\nMode 3 requires only the RNA sequence. In Mode 3, the program starts with Mode 2\nto find the effect of all possible substitutions at each nucleotide position.\nThe SNPs with p-value less than 0.4 are further evaluated using Mode 1 and\nreport the SNPs which have p-value less than 0.1. \n\nBy default the program uses a window of 400nts, +/- 200nts around the SNP\nposition, to compute the base pairing probability in all the three Modes. This\ndefault window length 200 can be changed between 100 and 800 in multiples of 50\nfor Mode 1, and between 200 and 800 in multiples of 50 for Mode 2 and 3. This\nrestriction is necessary to keep size of parameter tables for the p-values\ncalculations manageable. Please see below for more details about the\nparameters and their usage.\n**Syntax**\nRNAsnp -f <seq_file> -s <snp_file> [options]\n**General options:**\nHelp:\n**-h, --help**\nPrint help and exit\n**--detailed-help**\nPrint help, including all details and hidden options, and exit\n**--full-help**\nPrint help, including hidden options, and exit\n**-V, --version**\nPrint version and exit\n\nInput Options:\n**-f, --seq=**\nSTRING\n\n\tFile containing the input sequence\n\n\tThe single input sequence can be provided either in fasta format or \n\tlinear sequence without any gaps\n**-s, --snp=**\nSTRING\n\n\tFile containing the list of SNP\n\t\n\tThe list of SNPs to be tested have to be provided in separate lines, see\n \tREADME file for more description about the input format\n**-m, --mode=**\nINT\n\n\tSelect the mode of operation (default=`1')\n                                  \n        1 - perform global folding by using RNAfold and compute the difference in \n\tbase pair probabilities for all sequence intervals\n                                    \n        2 - perform local folding by using RNAplfold and compute the difference in\n\tbase pair probabilities for all sequence intervals of fixed length\n                                  \n        3 - screen putative structure-disruptive SNPs in an RNA sequence\n\n\t Mode 1 is designed to predict the effect of SNPs on short RNA sequences\n\t (i.e., -w parameter is less than or equal to 500), where the base pair\n\t probabilities of the wild-type and mutant RNA sequences are calculated using\n\t the global folding method RNAfold. The structural difference between\n\t wild-type and mutant is computed using Euclidean distance and Pearson\n\t correlation measures for all sequence intervals (with minimum size of 50,\n\t -l). Finally, the interval with maximum base pair distance or minimum\n\t correlation coefficient and the corresponding p-value is reported.\n\n\t Mode 2 is designed to predict the effect of SNPs on large RNA sequence.\n\t Here, the base pair probabilities are calculated using the local folding\n\t method RNAplfold (with -W 200 and -L 120 options). As a first step, the\n\t structural difference is calculated using the Euclidean distance measure for\n\t all sequence intervals of fixed window length (default: 20, -X) and allowing\n\t the bases within the window can pair up to a distance of 120 (i.e. the\n\t maximal span of a base pair, -Y). In the second step, the sequence interval\n\t [\n_u_\n,\n_v_\n] with maximum base pair distance is selected to re-compute the\n\t difference for all internal local intervals that starting at\n_u_\n. Finally, the\n\t interval with maximum base pair distance and the corresponding p-value is\n\t reported.\n\n\t Mode 3, the combination of modes 1 and 2, is designed to screen all possible\n\t structure-disruptive SNPs in an input sequence using a brute-force approach.\n\t First, Mode 2 is applied to evaluate the SNP effect for all possible\n\t substitutions at every nucleotide position. Second, the SNPs with p-value\n\t less than 0.4 (--pvalue1) are subjected to Mode 1 to re-compute the structure\n\t effect using a global folding approach. The SNPs that have significant local\n\t structural effect (p-value less than 0.1, --pvalue2) are finally reported.\n**-w, --winsizeFold=**\nINT\n\t\n\tlength of flanking sequence on either side of SNP considered for folding (default=`200')\n\n\tBy default the program uses +/- 200nts around the SNP position to compute the\n  \tbase pair probabilities in all the three modes. This default value can be\n  \tchanged between 100 and 800 (inclusive) in multiples of 50 for Mode 1, and\n  \tbetween 200 and 800 (inclusive) in multiples of 50 for Mode 2 and 3. In order\n  \tto achieve this, however, please make sure that the input sequence is at\n  \tleast twice the size of chosen flanking. This restriction is necessary to\n  \tkeep the size of parameter tables for the p-value calculations manageable.\n\n   \tIn case the input sequence is less than twice the size of chosen flanking,\n  \tthe RNAsnp takes the nts up to the start and end position of the given\n  \tsequence from the SNP position and perform the analysis. However, in this\n  \tcase the reporting p-value is not accurate since the input sequence length\n  \tdoes not match the sequence length available in the pre-computed parameter\n  \ttables.\n**Additonal parameters:**\nThe following optional paramaters can be provided as input together with the above general \noptions. However, it is important to note that the precomputed background scores, which \nRNAsnp uses to estimate p-value, are based on the default value assigned to the following\nparameters. Thus, if the default value is changed for any of the following\nparameters  (except --pvalue1 and --pvalue2), then the reporting p-value is not accurate.\n**-c, --cutoff=**\nFLOAT\n\tcut-off for the base pair probabilities. \n\tThis parameter is applicable to both Mode 1 and 2 (default=`0.01')\n  \n\tBase pair probabilities that are above this cut-off are only considered to\n  \tcompute the Euclidean distance or correlation coefficient between wild-type\n  \tand mutant.\n\nParameters associated with mode -M 1:\n**-l, --minLen=**\nINT\n\tminimum length of the sequence interval (default=`50')\n\n\tThe structural difference between wild-type and mutant is computed for all\n\tsequence intervals with the selected minimum length\n\nParameters associated with mode -M 2:\n**-W, --winsize=**\nINT\n\tAverage the pair probabilities over windows of given size (default=`200')\n**-L, --span=**\nINT\n\tSet the maximum allowed separation of a base pair to span. \n\ti.e. no pairs (i,j) with j-i > L will be allowed. (default=`120')\n**-X, --regionX=**\nINT\n\tLength of the local structural element that we expect to have\n\tan effect (default=`20')\n**-Y, --regionY=**\nINT\n\tLength of the interval over which the local structural changes are evaluated, \n\ti.e., the maximal span of a base pair (default=`120')\n  \n  \tThe functions of each of these parameters are mentioned in the description of\n  \tmode 2 shown above\n\nParameters associated with mode -M 3:\n**--pvalue1=**\nFLOAT\n\tp-value threshold to filter SNPs that are predicted using Mode 2 (default=`0.4')\n**--pvalue2=**\nFLOAT\n\tp-value threshold to filter SNPs that are predicted using Mode 1 (default=`0.1')\n**-e, --winsizeExt=**\nINT\n\tsize of the flanking region on either side of SNP that includes the local window\n\treturned by Mode 2. This subsequence is then passed to Mode 1 for re-computation\n\t(default=`200')\n\nAddition option to compute edist:\n**-E, --edist=**\nINT\n\tcompute ensemble Euclidean distance between the distribution of structures between\n\ttwo sequences (default=`0')\n**-C, --boltzmannPreFactor=**\nDOUBLE\n\tMultiply the bolztmann factor with a prefactor alpha (default=`1')\n**Input formats**\n**Sequence file**\nmust contain one sequence (preferably in FASTA format). A sequence of length minimum 200 nts is required to run RNAsnp mode 1, and a minimum length of 400 nts is required to run RNAsnp mode 2 and 3.\n**SNP file**\nmust contain the list of SNPs that are given in separate lines. The SNPs are described as, wild-type nucletodie followed by nucleotide position\nfollowed by mutant nucleotide. In case of multiple SNPs, the SNPs are delimited\nby the special character \"-\".\nExample SNP formats:\nfor single SNP: A201G\nwhere, A is the wild-type nucleotide in the given sequence, 201 is the sequence\nposition of wild-type nucleotide and G is the mutant (or SNP).\nfor multiple SNPs: A201G-U257A-C260G\nThe multiple SNPs (which occurs together) are defined next to each other with the delimiter \"-\" between them.\n#### Examples\nThe sequence and SNP files used for the demonstration here are present in the directory 'examples/'\n**RNAsnp mode 1**\n1) Test for the effect of single SNP with RNAsnp default mode -m 1\n$ RNAsnp -f examples/seq1.txt -s examples/snp1.txt\nSNP     W   Slen   GC   interval d_max  p-value interval r_min  p-value\nU1013C  200 3344 0.5411 975-1025 0.2432 0.0724  998-1052 0.0615 0.0932\n2) Test for the effect of mutiple SNPs with RNAsnp default mode -m 1\n$ RNAsnp -f examples/seq2.txt -s examples/snp2.txt\nSNP             W   Slen   GC   interval  d_max  p-value interval  r_min  p-value\nC9294A-U9296G   200 9605 0.4814 9261-9310 0.1951 0.0749  9268-9317 0.2345 0.1213\n**RNAsnp mode 2**\n1) Test for the effect of single SNP with RNAsnp mode 2\n$ RNAsnp -f examples/seq1.txt -s examples/snp1.txt -m 2\nSNP     w   Slen   GC   max_k d_max  p-value interval   d       p-value\nU1013C  200 3344 0.5411 994   4.3961 0.2176  994-1019   0.1265  0.1232\n2) Test for the effect of single SNP with RNAsnp mode 2\n$ RNAsnp -f examples/seq2.txt -s examples/snp2.txt -m 2\nSNP             w   Slen   GC   max_k d_max  p-value interval   d       p-value\nC9294A-U9296G   200 9605 0.4814 9270  7.0487 0.0624  9270-9298  0.2463  0.0099\n**RNAsnp mode 3**\n1) Screen possible structure-disruptive SNPs in a sequence with\n   default p-value thresholds (pvalue1<0.4 and pvalue2<0.1)\n$ RNAsnp -f examples/seq1.txt -m 3\nSNP  w  Slen   GC   interval d_max  pvalue1 ewin interval d_max  pvalue2\nG1A 200 3344 0.5522  1-39    0.0185 0.2024  200   1-50    0.0961 0.0467\nG1C 200 3344 0.5522  1-46    0.0421 0.0755  200   1-50    0.1581 0.0183\n....\n....\n2) Screen putative structure-disruptive SNPs in a sequence with\n   different p-value thresholds (pvalue1<0.1 and pvalue2<0.1)\n$ RNAsnp -f examples/seq1.txt -m 3 --pvalue1 0.1 --pvalue2 0.1\nSNP  w  Slen   GC  interval d_max  pvalue1 ewin interval d_max  pvalue2\nG1C 200 3344 0.5522 1-46    0.0421 0.0755  200   1-50   0.1581  0.0183\nG7A 200 3344 0.5556 1-43    0.2236 0.0207  200   1-50   0.1570  0.0996\n....\n....\nPlease refer to the REAMDE file from the RNAsnp package to get more details about the ouput.\n#### Datasets\nThe three different SNP datasets used for the RNAsnp analysis can be downloaded from here.\nIt contains the details of the SNPs, mapped sequences and the RNAsnp output for each dataset.\n#### Changelog\nRNAsnp software release and changes,\n**RNAsnp-1.2**\n* Feb 24, 2016 - Updated the README file and help page with detailed description of each parameters and its usage. Also, \n                       included warnings if the default values for additional parameters are changed, because this could affect\n\t\t       the accuracy of reporting p-value.\n**RNAsnp-1.1**\n* Dec 03, 2012 - first release\n* Apr 30, 2013 - fixed installation issue that occurred 'make install' option overwritten the library file \"libRNA.a\"\n                       if a Vienna RNA package is previously installed.\n* Jul 16, 2014 - Updated copyright details\n#### References\n* Hofacker IL, Fontana W, Stadler PF, Bonhoeffer LS, Tacker M, Schuster P. (1994)\n     Fast Folding and Comparison of RNA Secondary Structures.\n     Monatshefte f. Chemie 125: 167-188\n* Lorenz R, Bernhart SH, Honer zu Siederdissen C, Tafer H, Flamm C, Stadler PF,\n     Hofacker IL (2011) ViennaRNA Package 2.0. Alg. Mol. Biol. 6:26.\nIf you find this software useful for your research, please cite the following work:\n* **Sabarinathan R, Tafer H, Seemann SE, Hofacker IL, Stadler PF, Gorodkin J.\n    RNAsnp: Efficient detection of local RNA secondary structure changes induced\n    by SNPs.Human Mutation34:546-556, 2013 [[PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23315997)]**\n#### Contact\nFor any comments or bug reports please contact the authors. Email:\n[sabari@rth.dk](mailto:sabari@rth.dk)\n,\n[htafer@bioinf.uni-leipzig.de](mailto:htafer@bioinf.uni-leipzig.de)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rnasnp/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:17:40.259985+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nrnasnp\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nrnasnp\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nrnasnp\n:\n<\ntag\n>\n(see\n[rnasnp/tags](https://quay.io/repository/biocontainers/rnasnp?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/rnasnp/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/rnasnp/README.html)"
+    }
+  ]
+}

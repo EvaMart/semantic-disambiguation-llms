@@ -1,0 +1,152 @@
+{
+  "case_id": "enigma__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/enigma/cmd/1.1",
+    "created_at": "2025-04-02T11:57:09.394912",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:21:54.485563",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/enigma/cmd/1.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "enigma",
+      "type": "cmd",
+      "version": [
+        "1.1"
+      ],
+      "label": [
+        "Enigma"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioinformatics.psb.ugent.be/ENIGMA/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A software tool to extract gene expression modules from perturbational microarray data, based on the use of combinatorial statistics and graph-based clustering."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "BIG N2N",
+        "VIB",
+        "Plant Systems Biology",
+        "UGent"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Gene expression profile",
+            "uri": "http://edamontology.org/data_0928"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Pathway or network report",
+            "uri": "http://edamontology.org/data_2984"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://bioinformatics.psb.ugent.be/ENIGMA/manual.htm",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "PSB",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Steven Maere",
+          "email": "stmae@psb.vib-ugent.be",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression profile clustering",
+          "uri": "http://edamontology.org/operation_0313"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827ae10e2f3aa0b3b74d8"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/enigma/cmd/1.1"
+  },
+  "evidence": [
+    {
+      "url": "http://bioinformatics.psb.ugent.be/ENIGMA/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:16:42.903976+00:00",
+      "content": "_ENIGMA_\nis a software tool to extract gene \n\t\t\texpression modules from perturbational microarray data, based on the \n\t\t\tuse of combinatorial statistics and graph-based clustering. The \n\t\t\tmodules are further characterized by incorporating other data types, \n\t\t\te.g. GO annotation, protein interactions and \n\t\t\ttranscription factor binding information, and by suggesting \n\t\t\tregulators that might have an effect on the expression of (some of) \n\t\t\tthe genes in the module.\nCurrent \n              software version : ENIGMA 1.1\nCurrent GO annotation version : Aug 29th 2007\nBelow is a sample output figure for a \n\t\t\tmating-related module learned from the Rosetta dataset (Hughes et al \n\t\t\t(2000) Cell 102:109-126)"
+    },
+    {
+      "url": "http://bioinformatics.psb.ugent.be/ENIGMA/manual.htm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:16:44.595420+00:00",
+      "content": "Setting\n_ENIGMA_\nproperties\nThe\nenigma.properties\nfile contains the following fields that \n\t\t\tdefine ENIGMA settings (example values are filled in):\nENIGMA parameters\nDirectory in which the data files \n\t\t\t\tare located\n* expressionData=hughratios\nLog-ratio expression data. File \n\t\t\t\tformat:\nUID\nDESCRIPTION\ncondition1\ncondition2\ncondition3\ngene a\n0.001\n0.033\n-0.01\ngene b\n-0.045\n-0.012\n0.03\ngene c\n-0.018\n0.02\n0.059\nP-values for over- or \n\t\t\t\tunder-expression of genes under experimental conditions. File \n\t\t\t\tformat:\nUID\nDESCRIPTION\ncondition1\ncondition2\ncondition3\ngene a\n0.001\n1.20E-04\n0.050\ngene b\n0.935\n0.352\n0.032\ngene c\n0.566\n1.23E-05\n0.220\n* geneDescriptionFile=SGD_features.tab\nFile Format. Only the fourth (ORF), \n\t\t\t\tfifth (NAME) and sixteenth (DESCRIPTION) column are used by the present version of \n\t\t\t\tENIGMA, all other columns can be left empty\nDBREF\nFEATURE _TYPE\nFEATURE _\nQUALIFIER\nORF\nNAME\nALIAS\n...\n...\nDESCRIPTION\nS000002143\nORF\nDubious\nYAL069W\nDubious open reading frame unlikely to encode a \n\t\t\t\t\t\tprotein, based on available experimental and comparative \n\t\t\t\t\t\tsequence data\nS000000054\nORF\nVerified\nYAL058W\nCNE1\nFUN48\nCalnexin\nS000000045\nORF\nVerified\nYAL047C\nSPC72\nLDB4\nComponent of the cytoplasmic Tub4p (gamma-tubulin) \n\t\t\t\t\t\tcomplex, binds spindle pole bodies and links them to \n\t\t\t\t\t\tmicrotubules\n* chipData=harb04_reg_graph_0_p005_ORF.txt\nFile with ChIP binding data or \n\t\t\t\tmotif data. If\nchipData=null, \n\t\t\t\tno TF binding site overrepresentation analysis will be \n\t\t\t\tperformed. File \n\t\t\t\tformat:\nTF\nTarget\nBinding_Sites\nYMR016C\nYMR016C\n14\nYMR016C\nYDR309C\n6\nYMR016C\nYKL062W\n10\n'Binding_Sites' represents the \n\t\t\t\tnumber of binding sites/motifs for the TF in the target's \n\t\t\t\tpromoter (this number is not really used, if you don't have info \n\t\t\t\ton the number of binding sites, just fill in ones).\n* interactionData=BIOGRID-ORGANISM-Saccharomyces_cerevisiae-2.0.35.tab.txt\na BioGRID-style text file \n\t\t\t\tcontaining protein and genetic interactions. See the\n[BioGRID website](http://www.thebiogrid.org/index.php)\nfor details and downloadable interaction \n\t\t\t\tfiles.\n* regulatorData=regulators.txt\nEither a custom list of potential regulators, \n\t\t\t\tor 'regulatorData=default', in which case the regulators are \n\t\t\t\tselected from the GO categories specified under regulatoryGoCats. \n\t\t\t\tCustom list file format:\nORF\nNAME\nDESCRIPTION\nYAL040C\nCLN3\nG1/S transition of mitotic cell \n\t\t\t\t\t\tcycle* G1/S-specific cyclin\nYAL041W\nCDC24\nestablishment of cell polarity (sensu \n\t\t\t\t\t\tSaccharomyces)* signal transducer*\nYBL005W\nPDR3\ntransport transcription factor\n* regulatoryGoCats=30528 4672 79\na space-separated list of GO \n\t\t\t\tcategory numbers from which potential regulators should be \n\t\t\t\tselected.\n* clusterPar1=0.30\n* clusterPar2=0.55\nThese lines define custom ENIGMA \n\t\t\t\tclustering parameters. If clusterpar1=NaN and clusterpar2=NaN, \n\t\t\t\tENIGMA will search for optimal parameter settings using a \n\t\t\t\tSimulated Annealing procedure. Otherwise, ENIGMA will look for \n\t\t\t\tmodules using the specified parameter settings (between 0 and 1, \n\t\t\t\tclusterpar1 controls the spacing of the modules, clusterpar2 \n\t\t\t\tcontrols the size and coherence of individual modules).\np-value threshold for significant \n\t\t\t\tup- or down-regulation.\nNOTE: if pvals=false (i.e. if you \n\t\t\t\tdon't wish to use p-values), this threshold can be set to a \n\t\t\t\tlog-ratio cutoff for 'significant' up- or down-regulation. E.g. \n\t\t\t\twhen 'pvals=false' is used in combination with 'pvalThreshold=1' \n\t\t\t\ton data in log2-ratio format, two-fold upregulation or \n\t\t\t\tdown-regulation of expression will be considered 'significant'.\n'true' if you want to use \n\t\t\t\tp-values to assess up- or downregulation of genes under specific \n\t\t\t\tconditions (recommended), 'false' if you want to use a log-ratio \n\t\t\t\tcutoff instead to determine up- or down-regulation. In this \n\t\t\t\tcase, you should specify the same file in both the 'expressiondata' \n\t\t\t\tand 'pvaldata' fields (see above)\nSignificance level for FDR \n\t\t\t\tcorrection of expression correlation p-values. Also used as FDR \n\t\t\t\tlevel for determining set of conditions under which a module's \n\t\t\t\tgenes show a significant response (expression up or down).\nFDR level used for selecting \n\t\t\t\tenriched TF binding sites from chipData\nThe number of Simulated Annealing \n\t\t\t\truns, if clusterPar1=NaN and clusterPar2=NaN\nBegin temperature of first \n\t\t\t\t(rough) stage of Simulated Annealing\nEnd temperature of first (rough) \n\t\t\t\tstage of Simulated Annealing\nSize of steps in parameter space \n\t\t\t\tin first (rough) stage of Simulated Annealing\nCooling rate during first (rough) \n\t\t\t\tstage of Simulated Annealing\nBegin temperature of second stage \n\t\t\t\tof Simulated Annealing\nEnd temperature of second stage \n\t\t\t\tof Simulated Annealing\nSize of steps in parameter space \n\t\t\t\tin second stage of Simulated Annealing\nCooling rate during second stage \n\t\t\t\tof Simulated Annealing\nTrue if you want to narrow down \n\t\t\t\tthe condition sets for the modules to the most relevant ones, \n\t\t\t\tfalse otherwise\nCosine correlation threshold for \n\t\t\t\tgrouping conditions into leaves. E.g. \n\t\t\t\tconditions in the same leaf should have a cosine correlation of \n\t\t\t\tat least 0.65. If you don't want to define leaves but just \n\t\t\t\tcluster hierarchically, use cosCorrThreshold= -1.\nDraw figures for all modules. drawModules=eps \n\t\t\t\tfor eps figures, drawModules=png for png figures, drawModules=null \n\t\t\t\tif you don't want figures to be drawn\nBiNGO parameters\nTrue if you want to perform GO \n\t\t\t\toverrepresentation analysis on the gene sets of the modules, otherwise false\nTrue if you want to perform GO \n\t\t\t\toverrepresentation analysis on the condition sets of the modules, otherwise false. \n\t\t\t\tThis option requires that your condition names start with the \n\t\t\t\tnames of perturbed genes, separated by the rest of the condition \n\t\t\t\tname by ',' or '('.\nFDR significance level for GO \n\t\t\t\toverrepresentation analysis, generally 0.05 or 0.01\n* annotationFile=S_cerevisiae_default\nGO annotation file, either one of \n\t\t\t\tthe default files or a custom file (see\n[BiNGO](http://www.psb.ugent.be/cbd/papers/BiNGO/)\nwebsite for info on making custom annotation files). Currently \n\t\t\t\tallowed default files are:\nS_cerevisiae_default\nA_thaliana_default\nS_pombe_default\nT_brucei_default\nC_elegans_default\nD_melanogaster_default\nB_rerio_default\nH_sapiens_default\nM_musculus_default\nR_norvegicus_default\nP_falsiparum_3D7_default\nO_sativa_japonica_default\nB_anthracis_Ames_default\nS_oneidensis_MR-1_default\nP_syringae_DC3000_default\nC_burnetii_RSA_default\nG_sulfurreducens_PCA_default\nM_capsulatus_Bath_default\nL_monocytogenes_4b_F2365_default\nC_jejuni_RM1221_default\nD_ethenogenes_195_default\nS_pomeroyi_DSS-3_default\nG_gallus_default\nB_taurus_default\n* ontologyFile=GO_Biological_Process\nGO ontology files, either one of \n\t\t\t\tthe default files or a custom file (see\n[BiNGO](http://www.psb.ugent.be/cbd/papers/BiNGO/)\nwebsite for info on making custom ontologies). Currently allowed \n\t\t\t\tdefault files are:\nGO_Biological_Process\nGO_Molecular_Function\nGO_Cellular_Component\nGO_Full\nGOSlim_Generic\nGOSlim_GOA\nGOSlim_Plants\nGOSlim_Yeast\nTrue if you use one of the \n\t\t\t\tdefault GO annotation files, false otherwise\nTrue if you use one of the \n\t\t\t\tdefault GO ontology files, false otherwise"
+    }
+  ]
+}

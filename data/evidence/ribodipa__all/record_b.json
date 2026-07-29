@@ -1,0 +1,205 @@
+{
+  "case_id": "ribodipa__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-ribodipa/lib/1.10.0,bioconductor/ribodipa/lib/1.15.1,bioconductor/ribodipa/lib/1.19.0",
+    "data": {
+      "name": "bioconductor-ribodipa",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.15.1",
+        "1.19.0",
+        "1.10.0"
+      ],
+      "label": [
+        "RiboDiPA",
+        "bioconductor-ribodipa"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/bioc/html/RiboDiPA.html",
+        "https://bioconductor.org/packages/RiboDiPA"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/RiboDiPA_1.10.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-ribodipa/bioconductor-ribodipa_1.10.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/RiboDiPA_1.10.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/RiboDiPA/RiboDiPA_1.10.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/RiboDiPA",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/RiboDiPA_1.10.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-ribodipa/bioconductor-ribodipa_1.10.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/RiboDiPA_1.10.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/RiboDiPA/RiboDiPA_1.10.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This package performs differential pattern analysis for Ribo-seq data. It identifies genes with significantly different patterns in the ribosome footprint between two conditions. RiboDiPA contains five major components including bam file processing, P-site mapping, data binning, differential pattern analysis and footprint visualization."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "bioconductor-genomicalignments >=1.38.0,<1.39.0",
+        "foreach",
+        "r-rcpp >=1.0.2",
+        "r-data.table",
+        "r-doparallel",
+        "methods",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "doParallel",
+        "BiocGenerics",
+        "GenomicAlignments",
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "data.table",
+        "parallel",
+        "txdbmaker",
+        "r-elitism",
+        "qvalue",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "bioconductor-deseq2 >=1.42.0,<1.43.0",
+        "r-foreach",
+        "graphics",
+        "BiocFileCache",
+        "ggplot2",
+        "r-reldist",
+        "Rsamtools",
+        "bioconductor-qvalue >=2.34.0,<2.35.0",
+        "stats",
+        "GenomicRanges",
+        "IRanges",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "bioconductor-genomicfeatures >=1.54.0,<1.55.0",
+        "R (>= 4.1)",
+        "matrixStats",
+        "GenomicFeatures",
+        "r-matrixstats",
+        "elitism",
+        "bioconductor-biocfilecache >=2.10.0,<2.11.0",
+        "Rcpp (>= 1.0.2)",
+        "r-base",
+        "bioconductor-rsamtools >=2.18.0,<2.19.0",
+        "S4Vectors",
+        "reldist",
+        "DESeq2"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-ribodipa/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-ribodipa/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "LGPL (>= 3)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Ji-Ping Wang",
+          "email": "jzwang@northwestern.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Keren Li",
+          "email": "keren.li@northwestern.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Matt Hope",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Xiaozhong Wang",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "ribodipa"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/RiboDiPA.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:17:59.016318+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[RiboDiPA](/packages/RiboDiPA/)\n.\n## Differential pattern analysis for Ribo-seq data\n**Bioconductor version:**\n3.18\nThis package performs differential pattern analysis for Ribo-seq data. It identifies genes with significantly different patterns in the ribosome footprint between two conditions. RiboDiPA contains five major components including bam file processing, P-site mapping, data binning, differential pattern analysis and footprint visualization.\n**Author:**\nKeren Li [aut], Matt Hope [aut], Xiaozhong Wang [aut], Ji-Ping Wang [aut, cre]\n**Maintainer:**\nJi-Ping Wang <jzwang at northwestern.edu>\n**Citation (from within R, entercitation(\"RiboDiPA\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RiboDiPA\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RiboDiPA\")\n### Details\nbiocViews\n[Alignment](../../BiocViews.html#___Alignment)\n,\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[DataImport](../../BiocViews.html#___DataImport)\n,\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[GeneRegulation](../../BiocViews.html#___GeneRegulation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Normalization](../../BiocViews.html#___Normalization)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[RiboSeq](../../BiocViews.html#___RiboSeq)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.10.0\nIn Bioconductor since\nBioC 3.13 (R-4.1) (3 years)\nLicense\nLGPL (>= 3)\nDepends\nR (>= 4.1),\n[Rsamtools](../../bioc/html/Rsamtools.html)\n,\n[GenomicFeatures](../../bioc/html/GenomicFeatures.html)\n,\n[GenomicAlignments](../../bioc/html/GenomicAlignments.html)\nImports\nRcpp (>= 1.0.2), graphics, stats, data.table, elitism, methods,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n, matrixStats, reldist, doParallel, foreach, parallel,\n[qvalue](../../bioc/html/qvalue.html)\n,\n[DESeq2](../../bioc/html/DESeq2.html)\n, ggplot2,\n[BiocFileCache](../../bioc/html/BiocFileCache.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\nSystem Requirements\nURL\n<>\nSee More\nSuggests\nknitr, rmarkdown\nLinking To\nRcpp\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/RiboDiPA/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/RiboDiPA",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:18:01.271149+00:00",
+      "content": "This is the\n**released**\nversion of RiboDiPA; for the devel version, see\n[RiboDiPA](/packages/devel/bioc/html/RiboDiPA.html)\n.\n## Differential pattern analysis for Ribo-seq data\n**Bioconductor version:**\nRelease (3.23)\nThis package performs differential pattern analysis for Ribo-seq data. It identifies genes with significantly different patterns in the ribosome footprint between two conditions. RiboDiPA contains five major components including bam file processing, P-site mapping, data binning, differential pattern analysis and footprint visualization.\n**Author:**\nKeren Li [aut], Matt Hope [aut], Xiaozhong Wang [aut], Ji-Ping Wang [aut, cre]\n**Maintainer:**\nJi-Ping Wang <jzwang at northwestern.edu>\n**Citation (from within R, entercitation(\"RiboDiPA\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RiboDiPA\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RiboDiPA\")\n### Details\nbiocViews\n[Alignment](../../BiocViews.html#___Alignment)\n,\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[DataImport](../../BiocViews.html#___DataImport)\n,\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[GeneRegulation](../../BiocViews.html#___GeneRegulation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Normalization](../../BiocViews.html#___Normalization)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[RiboSeq](../../BiocViews.html#___RiboSeq)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.20.0\nIn Bioconductor since\nBioC 3.13 (R-4.1) (5 years)\nLicense\nLGPL (>= 3)\nDepends\nR (>= 4.1),\n[Rsamtools](../../bioc/html/Rsamtools.html)\n,\n[GenomicFeatures](../../bioc/html/GenomicFeatures.html)\n,\n[GenomicAlignments](../../bioc/html/GenomicAlignments.html)\nImports\n[Rcpp](http://cran.rstudio.com/web/packages/Rcpp/index.html)\n(>= 1.0.2), graphics, stats,\n[data.table](http://cran.rstudio.com/web/packages/data.table/index.html)\n,\n[elitism](http://cran.rstudio.com/web/packages/elitism/index.html)\n, methods,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[reldist](http://cran.rstudio.com/web/packages/reldist/index.html)\n,\n[doParallel](http://cran.rstudio.com/web/packages/doParallel/index.html)\n,\n[foreach](http://cran.rstudio.com/web/packages/foreach/index.html)\n, parallel,\n[qvalue](../../bioc/html/qvalue.html)\n,\n[DESeq2](../../bioc/html/DESeq2.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[BiocFileCache](../../bioc/html/BiocFileCache.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[txdbmaker](../../bioc/html/txdbmaker.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/RiboDiPA",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T19:18:03.927734+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-ribodipa/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:18:04.514187+00:00",
+      "content": "* **on bioconductor-biocfilecache**>=3.0.0,<3.1.0\n* **on bioconductor-biocfilecache**>=3.0.0,<3.1.0a0\n* **on bioconductor-biocgenerics**>=0.56.0,<0.57.0\n* **on bioconductor-biocgenerics**>=0.56.0,<0.57.0a0\n* **on bioconductor-deseq2**>=1.50.0,<1.51.0\n* **on bioconductor-deseq2**>=1.50.2,<1.51.0a0\n* **on bioconductor-genomicalignments**>=1.46.0,<1.47.0\n* **on bioconductor-genomicalignments**>=1.46.0,<1.47.0a0\n* **on bioconductor-genomicfeatures**>=1.62.0,<1.63.0\n* **on bioconductor-genomicfeatures**>=1.62.0,<1.63.0a0\n* **on bioconductor-genomicranges**>=1.62.0,<1.63.0\n* **on bioconductor-genomicranges**>=1.62.1,<1.63.0a0\n* **on bioconductor-iranges**>=2.44.0,<2.45.0\n* **on bioconductor-iranges**>=2.44.0,<2.45.0a0\n* **on bioconductor-qvalue**>=2.42.0,<2.43.0\n* **on bioconductor-qvalue**>=2.42.0,<2.43.0a0\n* **on bioconductor-rsamtools**>=2.26.0,<2.27.0\n* **on bioconductor-rsamtools**>=2.26.0,<2.27.0a0\n* **on bioconductor-s4vectors**>=0.48.0,<0.49.0\n* **on bioconductor-s4vectors**>=0.48.0,<0.49.0a0\n* **on bioconductor-txdbmaker**>=1.6.0,<1.7.0\n* **on bioconductor-txdbmaker**>=1.6.2,<1.7.0a0\n* **on libblas**>=3.9.0,<4.0a0\n* **on libgcc**>=14\n* **on liblapack**>=3.9.0,<4.0a0\n* **on liblzma**>=5.8.2,<6.0a0\n* **on libstdcxx**>=14\n* **on libzlib**>=1.3.1,<2.0a0\n* **on r-base**>=4.5,<4.6.0a0\n* **on r-data.table**\n* **on r-doparallel**\n* **on r-elitism**\n* **on r-foreach**\n* **on r-ggplot2**\n* **on r-matrixstats**\n* **on r-rcpp**>=1.0.2\n* **on r-reldist**"
+    }
+  ]
+}

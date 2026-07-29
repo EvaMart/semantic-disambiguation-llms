@@ -1,0 +1,110 @@
+{
+  "case_id": "magicblast__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/magicblast/cmd/1.7.0",
+    "created_at": "2025-04-02T11:52:49.032582",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:50:52.364181",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/magicblast/cmd/1.7.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "magicblast",
+      "type": "cmd",
+      "version": [
+        "1.7.0"
+      ],
+      "label": [
+        "magicblast"
+      ],
+      "links": [],
+      "webpage": [
+        "https://ncbi.github.io/magicblast/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Magic-BLAST is a tool for mapping large next-generation RNA or DNA \nsequencing runs against a whole genome or transcriptome. Each alignment\noptimizes a composite score, taking into account simultaneously the two\nreads of a pair, and in case of RNA-seq, locating the candidate introns\nand adding up the score of all exons. This is very different from other\nversions of BLAST, where each exon is scored as a separate hit and\nread-pairing is ignored.\n\nMagic-BLAST incorporates within the NCBI BLAST code framework ideas \ndeveloped in the NCBI Magic pipeline, in particular hit extensions by local \nwalk and jump (http://www.ncbi.nlm.nih.gov/pubmed/26109056), and \nrecursive clipping of mismatches near the edges of the reads, which avoids\naccumulating artefactual mismatches near splice sites and is needed to\ndistinguish short indels from substitutions near the edges.\n\nMore details about the algorithm and comparison with other similar tools\nare presented here:\nhttps://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2996-x."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "zlib",
+        "bzip2",
+        "libxml2 >=2.9.1,<2.10.0a0"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/magicblast/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/magicblast/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Public Domain",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2dc01ac7ee6cb5789128d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/magicblast/cmd/1.7.0"
+  },
+  "evidence": [
+    {
+      "url": "https://ncbi.github.io/magicblast/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:08:43.670562+00:00",
+      "content": "Magic-BLAST is a tool for mapping large next-generation RNA or DNA sequencing\nruns against a whole genome or transcriptome. Each alignment optimizes\na composite score, taking into account simultaneously the two reads of\na pair, and in case of RNA-seq, locating the candidate introns and adding\nup the score of all exons. This is very different from other versions of\nBLAST, where each exon is scored as a separate hit and read-pairing is\nignored.\nMagic-BLAST incorporates within the NCBI BLAST code framework ideas\ndeveloped in the NCBI Magic pipeline, in particular hit extensions by\nlocal walk and jump\n[(http://www.ncbi.nlm.nih.gov/pubmed/26109056)](http://www.ncbi.nlm.nih.gov/pubmed/26109056)\n, and recursive clipping of\nmismatches near the edges of the reads, which avoids accumulating\nartefactual mismatches near splice sites and is needed to distinguish\nshort indels from substitutions near the edges.\nMore details about the algorithm and comparison with other similar tools are published here:\nBoratyn GM, Thierry-Mieg J, Thierry-Mieg D, Busby B, Madden TL. (2019)\n**Magic-BLAST, an accurate RNA-seq aligner for long and short reads.**\n_BMC Bioinformatics_\n20: 405. [\n[article](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2996-x)\n]\nWe call the whole next generation run (from Illumina, Roche-454, ABI, or\nanother sequencing platform excluding SOLiD), a query. The input reads may\nbe provided as SRA accession or a file in a SRA, FASTA, and FASTQ format.\nRead pairs can be presented as parallel files, or as successive reads in a\nsingle file.\nThe reference genome or transcriptome can be given as a BLAST database\nor a FASTA file. It is preferable to use BLAST database for large genomes,\nsuch as human, or transcript collections, such as all of RefSeq, Ensembl,\nor AceView. See here on\n[how to create a BLAST database](/magicblast/cook/blastdb.html)\n.\nThe full list of options is listed when you use\n-help\noption.\nThank you for trying this tool and providing us with feedback. Please,\nlet us know of any desired enhancement, problem or difficulty.\nE-mail blast-help@ncbi.nlm.nih.gov with questions or comments."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/magicblast/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:08:45.539539+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmagicblast\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmagicblast\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmagicblast\n:\n<\ntag\n>\n(see\n[magicblast/tags](https://quay.io/repository/biocontainers/magicblast?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/magicblast/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/magicblast/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "case_id": "statalign__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/statalign/app/None",
+    "created_at": "2025-04-02T12:49:21.308480",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:25:20.854123",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/statalign/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "statalign",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "StatAlign"
+      ],
+      "links": [],
+      "webpage": [
+        "http://statalign.github.io/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Extendable software package for Bayesian analysis of protein, DNA and RNA sequences. Multiple alignments, phylogenetic trees and evolutionary parameters are co-estimated in a Markov Chain Monte Carlo framework, allowing for reliable quantification of the uncertainty in these estimates."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/statalign/statalign",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://statalign.github.io/doc/user_manual.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Adam Novak",
+          "email": "novak@stats.ox.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Joe Herman",
+          "email": "herman@stats.ox.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetics",
+          "uri": "http://edamontology.org/topic_3293"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure prediction",
+          "uri": "http://edamontology.org/topic_0082"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic inference",
+          "uri": "http://edamontology.org/operation_0323"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pairwise structure alignment",
+          "uri": "http://edamontology.org/operation_0503"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82b5c10e2f3aa0b3b94dd"
+        },
+        {
+          "$oid": "67c82b5c10e2f3aa0b3b94dc"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/statalign/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://statalign.github.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:15:32.322860+00:00",
+      "content": "### What is StatAlign?\n_StatAlign_\nis an extendable software package for Bayesian analysis of protein, DNA and RNA sequences. Multiple alignments, phylogenetic trees and evolutionary parameters\tare co-estimated in a Markov Chain Monte Carlo framework, allowing for reliable quantification of the uncertainty in these estimates.\nThis approach accounts for the inherent interdependence between estimation of alignments and phylogenies, avoiding the inherent bias present in traditional methods that rely on a single alignment. This helps to avoid artifacts such as those resulting from the choice of guide tree when constructing alignments.\nThe models behind the analysis permit the comparison of evolutionarily distant sequences. The TKF92 insertion-deletion model allows for indel information to be used to help inform phylogeny estimation, and can be coupled with a wide variety of substitution models. A broad range of models for nucleotide and amino acid data is included in the package and the plugin management system ensures that new models can be easily added.\nStatAlign also includes model extension plugins capable of incorporating protein and RNA structural information, thereby increasing the reliability of the inference.\nAlthough the increased computational overheads of this approach limit its application to smaller datasets (we have tested up to 20-30 sequences), the probabilistic nature of the model allows for more reliable information to be obtained from smaller datasets, and enables the uncertainty in the results to be quantified more accurately. We are currently working on a parallelised version that will extend the capabilities of StatAlign to much larger datasets.\nStatAlign is available from the\n[Downloads](downloads.html)\npage.\nFor more information, please see our papers on the\n[References](references.html)\npage.\n### Recent news\n_12 Apr 2020_\nStatAlign v3.4 is released (\n[What's new in this version?](https://raw.github.com/statalign/statalign/master/CHANGELOG.txt)\n)\nMinor change: full PDB filename (excluding file extension) now used for naming of structures when no header information is provided in the PDB file.\n_3 Jan 2019_\nStatAlign v3.3 is released (\n[What's new in this version?](https://raw.github.com/statalign/statalign/master/CHANGELOG.txt)\n)\nMPI-based parallel version now available, using Metropolis-coupled MCMC to improve sampling efficiency.\n_27 Sept 2018_\nBook chapter in\n_Computational Methods in Protein Evolution (Springer)_\n, describing analyses of the globins using the parallel version of StatAlign, with example code included:\nHerman JL (2019) Enhancing statistical multiple sequence alignment and tree inference using structural information. In\n_Computational Methods in Protein Evolution_\n, Methods in Molecular Biology, T.X. Sikosek ed., Springer, New York, NY\n[PubMed](https://www.ncbi.nlm.nih.gov/pubmed/30298398)\n[Springer website](https://link.springer.com/protocol/10.1007%2F978-1-4939-8736-8_10)\n_10 Feb 2015_\nStatAlign v3.2 is released (\n[What's new in this version?](https://raw.github.com/statalign/statalign/master/CHANGELOG.txt)\n)\nJoint sequence-structure analysis is now possible for cases where only some sequences have known structure, expanding the range of datasets that can be analysed using the StructAlign plugin.\n_4 Jun 2014_\nPaper describing StructAlign published in\n_Molecular Biology and Evolution:_\nHerman JL, Challis CJ, Novák Á, Hein J and Schmidler, SC (2014) Simultaneous Bayesian estimation of alignment and phylogeny under a joint model of protein sequence and structure.\n_Molecular Biology and Evolution_\n,\n**31**\n(9):2251-2266.\n[PubMed](http://www.ncbi.nlm.nih.gov/pubmed/24899668)\n[MBE website](http://mbe.oxfordjournals.org/content/31/9/2251)\n_24 Nov 2013_\nStatAlign v3.1 is out! (\n[What's new in this version?](https://raw.github.com/statalign/statalign/master/CHANGELOG.txt)\n)\nProposal variance for substitution parameter is now tuned automatically. The StructAlign plugin can now read and write from PDB files, and the maximum likelihood structural superposition is written to a PDB file. Structural B-factors and pairwise RMSDs are used to annotate the current alignment sample in GUI mode.\n_26 Oct 2013_\nStatAlign v3.0 released! (\n[What's new in this version?](https://raw.github.com/statalign/statalign/master/CHANGELOG.txt)\n)\nNew features include:\n* Option to keep tree fixed when phylogeny is known\n* StructAlign plugin for alignment of protein structures\n* Introduced framework for handling extensions to the evolutionary model\n* Significant improvements to mixing on tree topologies\n* Several new types of MCMC moves to improve mixing and convergence\n* Automatic tuning for MCMC moves\n* Restructured code to allow for easy addition of new MCMC move objects\n* Code now allows for prior distributions to be easily specified\n* Selection of standard priors added (Gaussian, Gamma, etc.)\n_24 Feb 2013_\nStatAlign v2.1 has been released! (\n[What's new in this version?](https://raw.github.com/statalign/statalign/master/CHANGELOG.txt)\n)\nSince version 2.0 StatAlign has built-in RNA-specific features, which include RNA\n\t\tsecondary structure prediction from multiple alignments using either a thermodynamic\n\t\tapproach (RNAalifold) or a Stochastic Context-Free Grammar approach (PPfold).\n\t\tThis methodology allows more reliable structure predictions by incorporating\n\t\talignment uncertainty. See our paper on the\n[References](references.html)\npage and on\n[PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23335014)\n."
+    },
+    {
+      "url": "https://github.com/statalign/statalign",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:15:36.423922+00:00",
+      "repo_metadata": {
+        "id": 5540064,
+        "node_id": "MDEwOlJlcG9zaXRvcnk1NTQwMDY0",
+        "name": "statalign",
+        "full_name": "statalign/statalign",
+        "private": false,
+        "owner": {
+          "login": "statalign",
+          "id": 2211386,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjIyMTEzODY=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2211386?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/statalign",
+          "html_url": "https://github.com/statalign",
+          "followers_url": "https://api.github.com/users/statalign/followers",
+          "following_url": "https://api.github.com/users/statalign/following{/other_user}",
+          "gists_url": "https://api.github.com/users/statalign/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/statalign/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/statalign/subscriptions",
+          "organizations_url": "https://api.github.com/users/statalign/orgs",
+          "repos_url": "https://api.github.com/users/statalign/repos",
+          "events_url": "https://api.github.com/users/statalign/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/statalign/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/statalign/statalign",
+        "description": "StatAlign",
+        "fork": false,
+        "url": "https://api.github.com/repos/statalign/statalign",
+        "forks_url": "https://api.github.com/repos/statalign/statalign/forks",
+        "keys_url": "https://api.github.com/repos/statalign/statalign/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/statalign/statalign/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/statalign/statalign/teams",
+        "hooks_url": "https://api.github.com/repos/statalign/statalign/hooks",
+        "issue_events_url": "https://api.github.com/repos/statalign/statalign/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/statalign/statalign/events",
+        "assignees_url": "https://api.github.com/repos/statalign/statalign/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/statalign/statalign/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/statalign/statalign/tags",
+        "blobs_url": "https://api.github.com/repos/statalign/statalign/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/statalign/statalign/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/statalign/statalign/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/statalign/statalign/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/statalign/statalign/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/statalign/statalign/languages",
+        "stargazers_url": "https://api.github.com/repos/statalign/statalign/stargazers",
+        "contributors_url": "https://api.github.com/repos/statalign/statalign/contributors",
+        "subscribers_url": "https://api.github.com/repos/statalign/statalign/subscribers",
+        "subscription_url": "https://api.github.com/repos/statalign/statalign/subscription",
+        "commits_url": "https://api.github.com/repos/statalign/statalign/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/statalign/statalign/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/statalign/statalign/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/statalign/statalign/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/statalign/statalign/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/statalign/statalign/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/statalign/statalign/merges",
+        "archive_url": "https://api.github.com/repos/statalign/statalign/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/statalign/statalign/downloads",
+        "issues_url": "https://api.github.com/repos/statalign/statalign/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/statalign/statalign/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/statalign/statalign/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/statalign/statalign/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/statalign/statalign/labels{/name}",
+        "releases_url": "https://api.github.com/repos/statalign/statalign/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/statalign/statalign/deployments",
+        "created_at": "2012-08-24T12:37:23Z",
+        "updated_at": "2020-04-12T22:45:20Z",
+        "pushed_at": "2020-04-12T22:53:37Z",
+        "git_url": "git://github.com/statalign/statalign.git",
+        "ssh_url": "git@github.com:statalign/statalign.git",
+        "clone_url": "https://github.com/statalign/statalign.git",
+        "svn_url": "https://github.com/statalign/statalign",
+        "homepage": "http://statalign.github.com/",
+        "size": 49103,
+        "stargazers_count": 5,
+        "watchers_count": 5,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 5,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 18,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 5,
+        "open_issues": 18,
+        "watchers": 5,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "statalign",
+          "id": 2211386,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjIyMTEzODY=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2211386?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/statalign",
+          "html_url": "https://github.com/statalign",
+          "followers_url": "https://api.github.com/users/statalign/followers",
+          "following_url": "https://api.github.com/users/statalign/following{/other_user}",
+          "gists_url": "https://api.github.com/users/statalign/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/statalign/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/statalign/subscriptions",
+          "organizations_url": "https://api.github.com/users/statalign/orgs",
+          "repos_url": "https://api.github.com/users/statalign/repos",
+          "events_url": "https://api.github.com/users/statalign/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/statalign/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 5,
+        "subscribers_count": 7
+      },
+      "readme_content": "For more information, visit http://statalign.github.io\r\n \r\n# Introduction\r\n\r\nStatAlign is an extendable software package for Bayesian analysis of protein, DNA and RNA sequences. Multiple alignments, phylogenetic trees and evolutionary parameters are co-estimated in a Markov Chain Monte Carlo framework, yielding posterior distributions for quantities such as tree topologies, branch lengths, alignments, and indel rates.\r\n\r\nTraditional methods conduct phylogenetic analysis on a single, fixed alignment, which can lead to strong biases in the inferred trees. In contrast, the joint estimation approach accounts for the interdependence between the various parameters.\r\n\r\nThe models behind the analysis permit the comparison of evolutionarily distant sequences: the TKF92 insertion-deletion model can be coupled to a variety of different substitution models. A broad range of models for nucleotide and amino acid data is included in the package and the plug-in management system ensures that new models can be easily added.\r\n\r\nSince joint sampling of alignments and trees is more computationally intensive than analysis with a single alignment, StatAlign does require significantly more runtime than tree-only MCMC analyses, and is best suited to the analysis of small to medium datasets (10-30 sequences). We are currently working on software developments that will extend this range of applicability.\r\n\r\n\r\n# Usage\r\n\r\nStatAlign is written in Java and thus requires no installation, but you must have Java 6 or newer on your system. If you do not have such a Java framework, please download the most recent one from http://www.java.com/getjava\r\n\r\nOnce you have Java, extract the StatAlign zip archive, and double-click the StatAlign.jar file. This will launch the graphical interface where sequences to analyse can be easily loaded from the menus -- see the Help page for more information.\r\n\r\nAlternatively, StatAlign can also be run from the command line, which is recommended for longer analyses and batch jobs. To print the list of command line options, use the following command:\r\n```bash\r\n  java -jar StatAlign.jar -help\r\n```\r\n\r\nAn example command line setup:\r\n```bash\r\n  java -Xmx512m -jar StatAlign.jar -ot=Fasta -mcmc=10k,100k,1k seqs.fasta\r\n```\r\n\r\nThe -Xmx512m option is a standard JVM argument that sets the memory limit of the program at 512 MiBs. This is our recommended minimum, and increase it as necessary for large inputs. The -ot options selects the output alignment format, -mcmc sets MCMC parameters such as the number of burn-in steps and the number of samples, see the user documentation in the Help menu and on-line for tips on how to set these values. The input file must contain the sequences to align in Fasta format.\r\n\r\n\r\n# Installation from source\r\n\r\nTo compile (and package) StatAlign from source, you will need to install Gradle (see http://www.gradle.com/installation).\r\n\r\n1. Install StatAlign in the directory `./build/install/StatAlign`:\r\n```bash\r\n  gradle clean installDist\r\n```\r\nThe file `StatAlign.jar` created in the installation directory can be run via \r\n```bash\r\n  java -jar StatAlign.jar\r\n```\r\n\r\nThis JAR file can be run from any location, as it contains all the necessary libraries for running the single-threaded version of StatAlign.\r\n\r\nThe parallel version can be run using the wrapper script, `StatAlignParallel`, which must be located in the installation directory in order to work properly.\r\n\r\n2. [Optional] Create a zip archive containing the newly compiled distribution (consisting of the JAR file plus example data, scripts, and documentation files), located at `build/distributions/StatAlign-X.X.zip`:\r\n```bash\r\n  gradle distZip\r\n```\r\n\r\n# License\r\n\r\nStatAlign is distributed under the GNU General Public License Version 3.\r\nA copy of the license is found in LICENSE.txt.\r\n"
+    },
+    {
+      "url": "http://statalign.github.io/doc/user_manual.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:15:37.656192+00:00",
+      "content": "## StatAlign user's manual\n#### For StatAlign v3.2 – last updated 9 Feb 2015\n_The most up-to-date version of this document is available from[StatAlign's website](http://statalign.github.com/doc/user_manual.html)._\n## Contents\n[\n[Introduction](#introduction)\n]\n[\n[The menu bar](#menubar)\n]\n[\n[Analysis settings](#settings)\n]\n[\n[The graphical interface panels](#postprocesses)\n]\n[\n[The protein structure (StructAlign) plugin](#structalign_plugin)\n]\n[\n[The RNA plugin](#rna_plugin)\n]\n## Introduction\n[\n[Tutorial](#tutorial)\n]\n\t[\n[About this manual](#about_help)\n]\n\t[\n[About StatAlign](#about_statalign)\n]\n### About this manual\nThis is a comprehensive manual for the graphical interface to StatAlign. \n\t\tCommand-line-specific information can be obtained by running\njava -jar StatAlign.jar -help\nThe documentation on this page can be navigated by using the hyperlinks and \n\t\tthe\nForward\nand\nBackward\nbuttons of your browser. \n\t\tThis manual can also be accessed from within StatAlign, via the\nHelp\n→\nUser's manual\nmenu.\n\t\tWhen using the latter method, clicking the\nHome\nbutton reloads this page.\nThe topics are arranged in hierarchial order, the\narrow moves up one level.\nThe\narrow indicates a hyperlink\n\t\toutside of the program. You cannot open such a link if your computer\n\t\tis not connected to the internet. Since these hyperlinks point to third party\n\t\tpages, we cannot guarantee the content of the linked pages. If you discover a broken link,\n\t\tplease let us know.\n[\n[Introduction](#introduction)\n]\n<#introduction>\n### About StatAlign\nStatAlign provides a unified approach for inferring multiple\n\t\tsequence alignments, evolutionary trees and model parameters within a joint Bayesian framework.\nMost other methods for phylogenetic inference use a single fixed alignment as input. However, this\n\t\tcan result in significant bias in the resulting trees, since the results may be very sensitive to\n\t\tthe specific choice of alignment. In addition, these methods typically treat \n\t\tinsertions and deletions (gaps) as missing data, discarding a great deal of important information\n\t\tin the process, and potentially further biasing the results.\nTo address these problems, StatAlign jointly samples multiple alignments, evolutionary trees\n\t\tand model parameters under a stochastic model of substitution, insertion and deletion\n<http://www.biomedcentral.com/1471-2105/9/137>\n, making use of a Markov chain Monte Carlo scheme\n<http://en.wikipedia.org/wiki/Markov_chain_Monte_Carlo>\nto generate samples from the desired posterior distribution.\n\t\tThe program allows a range of different substitution models; the insertion-deletion model \n\t\tis a modification of the TKF92 model\n<http://www.ncbi.nlm.nih.gov/pubmed/1556741?dopt=Abstract>\n, which allows 'refragmentation' at internal nodes. For more details,\n\t\tsee Miklós\n_et al._\n(2008)\n<http://www.biomedcentral.com/1471-2105/9/137>\n.\nUsers can load sequences, and choose a substitution model with which to analyze\n\t\tthe sequences. Once the parameters of the Markov chain and desired output are specified\n\t\t(e.g. log-likelihood trace, alignment, tree samples etc.), the MCMC chain can be initialised,\n\t\tgenerating a set of samples for the parameters of interest, as well as \n\t\tconsensus alignments and trees.\n\t\t\n\t\tThe following sections contain descriptions of the graphical elements of the program (menu bar, \n\t\ttabulated panels, pop-up dialog windows), with examples illustrating how an analysis can be carried\n\t\tout.\n[\n[Introduction](#introduction)\n]\n<#introduction>\n[\n[Contents](#contents)\n]\n<#contents>\n## The menu bar\n[\n[File](#file)\n]\n\t[\n[Analysis](#analysis)\n]\n\t[\n[Model](#model)\n]\n\t[\n[Help](#help)\n]\n### File\nIn the File menu, we can load sequences (and other types of data if supported by plugins), \n\t\tset the output preferences and exit the program.\n#### Add sequence(s)...\nClicking this menu item will result the pop up of a file opening dialog window.\n\t\tWe can browse the directories in this window and open a file. The file to be opened \n\t\tshould contain sequences in Fasta file\n<http://en.wikipedia.org/wiki/Fasta_format>\nformat (and potentially other types of data, when appropriate plugins exist). \n\t\tSequences can be viewed and removed via the\n[Sequences](#sequences)\npanel.\n#### Output settings...\nClicking this menu item will pop up a dialog window where\n\t\tyou can set up your\n[output preferences](#io_parameters)\n#### Exit\nExits StatAlign.\n[\n[The menu bar](#menu)\n]\n<#menu>\n### Analysis\n#### Run\nAfter loading your sequences and choosing your\n[Model](#model)\nand\n[Output settings](#io_parameters)\n, you can click this menu item to set the MCMC parameters and start the MCMC analysis.\nInformation will be given about the progress of the MCMC sampling in the Status\n\t\tbar, such as the number of burn-in steps completed and the number of MCMC samples\n\t\ttaken. The\n[Postprocessing panels](#postprocesses)\nwill show both snapshots\n\t\tfrom the MCMC chain, as well as various summaries calculated from the MCMC samples.\n#### Pause\nWe can pause an active MCMC run by clicking this button.\n#### Resume\nA suspended run can be continued by clicking here.\n#### Stop\nThis item stops an MCMC run. Output files will still be created from the samples\n\t\tthat have been taken so far, but you won't be able to restart the process from the\n\t\tsame point. This should be used only if you indeed want to terminate the MCMC run early.\n[\n[The menu bar](#menu)\n]\n<#menu>\n### Model\nThis menu is for selecting the substitution model that is used for analyzing the sequences.\n_StatAlign_\nautomatically recognises the sequences, and if sequences cannot be\n\t\tanalysed by the chosen model (for example, protein sequences are forced to be\n\t\tanalysed by a nucleotide model), a pop-up error box notifies the user.\nImplemented models are:\n* Amino acid substitution modelsBlosum rate<http://www.ncbi.nlm.nih.gov/pubmed/8234244>Dayhoff<http://www.ncbi.nlm.nih.gov/pubmed/15483331>Chloroplast<http://www.ncbi.nlm.nih.gov/pubmed/10795826>Jones-Taylor-Thornton<http://www.ncbi.nlm.nih.gov/pubmed/1633570>Mammalian mitochondrial<http://www.ncbi.nlm.nih.gov/pubmed/9732458>Mitochondrial reversible<http://www.ncbi.nlm.nih.gov/pubmed/8642615>Retrovirus model<http://www.ncbi.nlm.nih.gov/pubmed/12165843>Müller-Vingron model<http://www.ncbi.nlm.nih.gov/pubmed/11382360>WAG, Whelan & Goldman model<http://www.ncbi.nlm.nih.gov/pubmed/11319253>\n* Nucleic acid substitution modelsFelsenstein81<http://www.ncbi.nlm.nih.gov/pubmed/7288891>Felsenstein84Felsenstein, J. 1984. Distance methods for inferring phylogenies: a justification. Evolution 38:16Ð24.Hasegawa-Kishino-Yano  (HKY85)<http://www.cs.manchester.ac.uk/ai/Software/phase/manual/node90.html>Jukes-Cantor<http://www.geocities.com/royrajan/Web_Project/methods.html#JukesCantor>Kimura 3 parameter<http://www.pnas.org/cgi/content/abstract/78/1/454>General reversible<http://www.cs.manchester.ac.uk/ai/Software/phase/manual/node92.html>Tamura 1992<http://www.cs.manchester.ac.uk/ai/Software/phase/manual/node93.html>Tamura-Nei<http://www.cs.manchester.ac.uk/ai/Software/phase/manual/node91.html>\n[\n[The menu bar](#menu)\n]\n<#menu>\n### Help\nThe Help menu provides access to help files and other useful information in a browser\n\t\tor Java's mini-browser.\n[\n[The menu bar](#menu)\n]\n<#menu>\n[\n[Contents](#contents)\n]\n<#contents>\n## Analysis settings\n[\n[Output preferences](#io_parameters)\n]\n\t[\n[MCMC parameters](#mcmc_params)\n]\n### Output preferences\n[\n[Logfile](#logfile)\n]\n\t\t[\n[Postprocess files](#postprocess_files)\n]\n\t\t[\n[Alignment formats](#alignment_formats)\n]\nWhen StatAlign completes a run, it outputs files containing the results of the MCMC sampling. By default, the alignment and total log-likelihood for each MCMC sample are written to a\n.log\nfile, which also contains a report of the acceptance rates for each MCMC move.\nAdditional MCMC output is generated by postprocessing plugins, which extract properties of interest from each MCMC sample. This output can either be added to the\n.log\nfile, or sent to individual files.\nThe table below shows the default set of output files generated:\nFile extension\nContents\n.tree\nSampled trees (Nexus format)\n.ctree\nConsensus tree taken from samples so far. Internal nodes are labelled with posterior probability for the split preceding the node.\n.coreModel.params\nParameters of the core evolutionary model (usually indel and substitution rates)\n.ll\nLog likelihood for each MCMC sample. The first column contains the contribution from the core evolutionary model, and the second column contains the total including contributions from model extension plugins.\n.mpd.ali\nContains the minimum-risk (also termed\n_maximum posterior decoding_\n) summary alignment.\n.mpd.scores\nPer-column marginal posterior probabilities for each alignment column in the MPD alignment.\n.ali\nSampled alignments (several possible formats). By default this file is not created, since the alignments are printed to the\n.log\nfile instead.\nThese output preferences can be modified via\nFile\n→\nOutput settings...\n.\n\t\tIt will open a pop-up window looking similar to the following:\nBelow we describe the possible settings in this window.\n#### Logfile\nOn the top left corner of the output preferences window, users can choose which\n\t\t\tpostprocesses write into the logfile. The format of the output\n\t\t\tis the following:\nSample [sample_number] [TAB] postprocess_name: [TAB] data\nFor example, selecting to output just the tree and log-likelihood to the log file, we will obtain a file containing the following:\nSample 0        Loglikelihood:  -3718.11540541795\n\t\tSample 0        Tree:   ((P1_1aeia:0.05535,((P1_1ann:0.10414,P1_1axn:0.04547):0.01,(P1_1ala:0.02321,P1_1avha:0.01238):0.07713):0.01):0.03021,P1_2ran:0.08613);\n\t\tSample 1        Loglikelihood:  -3620.5414903951587\n\t\tSample 1        Tree:   ((P1_1aeia:0.05535,((P1_1ann:0.10414,P1_1axn:0.04547):0.01,(P1_1ala:0.02321,P1_1avha:0.07235):0.07713):0.01):0.03021,P1_2ran:0.12924);\n\t\tSample 2        Loglikelihood:  -3618.189925496592\n\t\tSample 2        Tree:   ((P1_1aeia:0.05535,((P1_1ann:0.10414,P1_1axn:0.04547):0.01,(P1_1ala:0.02321,P1_1avha:0.11236):0.07713):0.01):0.04352,P1_2ran:0.11424);\n\t\tSample 3        Loglikelihood:  -3615.7331381880526\n\t\tSample 3        Tree:   ((P1_1aeia:0.05535,((P1_1ann:0.10414,P1_1axn:0.04547):0.01,(P1_1ala:0.02321,P1_1avha:0.11236):0.07713):0.01837):0.04352,P1_2ran:0.11424);\n\t\tSample 4        Loglikelihood:  -3587.894867267956\n\t\tSample 4        Tree:   ((P1_1aeia:0.05535,((P1_1ann:0.10414,P1_1axn:0.06347):0.01,(P1_1ala:0.02321,P1_1avha:0.11236):0.07713):0.01837):0.04352,P1_2ran:0.11424);\n\t\tSample 5        Loglikelihood:  -3585.9665576563943\n\t\tSample 5        Tree:   ((P1_1aeia:0.05535,((P1_1ann:0.10414,P1_1axn:0.06347):0.01,(P1_1ala:0.02321,P1_1avha:0.11236):0.08542):0.01837):0.04352,P1_2ran:0.11902);\n\t\tSample 6        Loglikelihood:  -3551.4723341911595\n\t\tSample 6        Tree:   ((P1_1aeia:0.05535,((P1_1ann:0.10414,P1_1axn:0.06347):0.05301,(P1_1ala:0.02321,P1_1avha:0.11236):0.08542):0.03414):0.04352,P1_2ran:0.11902);\n\t\t\t.\n\t\t\t.\n\t\t\t.\n[\n[Output preferences](#io_parameters)\n]\n<#io_parameters>\n#### Postprocess files\nAs discussed above, users also can choose which postprocesses generate their own output file. This file has its own format, and may be different from the format written to the log file. For example, the tree postprocess writes the sampled trees into a standard Nexus file\n<http://www.bioperl.org/wiki/Nexus_tree_format>\nas its own output file. Model extension plugins may also generate their own output files, and when the extension is selected and activated, the corresponding output options will be visible in the Output preferences dialogue box.\n[\n[Output preferences](#io_parameters)\n]\n<#io_parameters>\n#### Alignment formats\nSupported alignment formats are:\n[\n[Output preferences](#io_parameters)\n]\n<#io_parameters>\n[\n[Analysis settings](#settings)\n]\n<#settings>\n### Setting the MCMC parameters\nThe MCMC parameters dialog window can now be opened by clicking on the tool icon\n, which opens up the MCMC settings dialogue panel.\nIn this panel, the following parameters can be set before launching the MCMC run:\n[\n[Analysis settings](#settings)\n]\n<#settings>\n[\n[Contents](#contents)\n]\n<#contents>\n## The graphical interface panels\n[\n[Sequences](#sequences)\n]\n\t[\n[Alignment](#alignment)\n]\n\t[\n[LogLikelihood](#loglikelihood)\n]\n\t[\n[MPD](#mpd)\n]\n\t[\n[Tree](#tree)\n]\n\t[\n[Consensus tree](#consensus_tree)\n]\n\t[\n[Consensus network](#consensus_network)\n]\n### Sequences (and other data)\nSequences can be loaded from the menu, following\nFile\n→\nAdd sequence(s)...\n, or by selecting the\n\t\tlink in the welcome page.\nThe loaded sequences are shown on the Sequences tabulated panel,\n\t\tin standard Fasta format. For easier visualisation, the name of the\n\t\tsequences are highlighted with dark blue, and printed with different\n\t\ttype of fonts.\nTo remove a sequence from the list, click into the desired sequence and\n\t\tthen to the\nRemove\nbutton. Adding sequences can be done simply\n\t\tby following\nFile\n→\nAdd sequence(s)...\n.\nThe sequences are automatically recognised if they are nucleotide or\n\t\tprotein sequences, and a default substitution model is associated to them.\n\t\tIf the sequences are not recognised, an error message is shown, indicating\n\t\twhat are the unknown characters in the input sequences.\nWhen other types of data are added and associated with each sequence, for example\n[protein structures](#structalign_introduction)\n, these will also appear \n\t\talongside the sequence name.\n[\n[The Post-processing tabulated panels](#postprocesses)\n]\n<#postprocesses>\n### Alignment\nThe MCMC algorithm takes a random walk on the joint distribution of alignments, trees and\n\t\tevolutionary parameters. The current alignment can be seen on the\nAlignment\npanel. Above the alignment is shown the posterior probability of each alignment column,\n\t\tas estimated from the samples taken so far. This is shown in blue once the burn-in \n\t\tperiod is over.\n[\n[The Post-processing tabulated panels](#postprocesses)\n]\n<#postprocesses>\n### LogLikelihood\nThe log-likelihood trace is printed onto the screen, to assist with assessing \n\t\tconvergence of the chain. The burn-in phase is coloured in red, and the post burnin-in\n\t\tphase in blue:\nNote that convergence of the log-likelihood is not sufficient\n\t\tto judge convergence of the entire MCMC chain, but lack of convergence of the \n\t\tlog-likelihood certainly indicates that the chain has not converged. \n\t\tOnce the log-likelihood has converged, the distributions of other parameters can be\n\t\tchecked to determine whether convergence has been achieved.\n[\n[The Post-processing tabulated panels](#postprocesses)\n]\n<#postprocesses>\n### Maximum Posterior Decoding alignment\nThe program estimates summarises the alignment samples so far to produce a \n\t\ttype of consensus alignment, using\n_maximum posterior decoding_\n(MPD)\n<http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=2324098>\n. \n\t\tThe posterior probabilities for each column are printed on top of the alignment, indicating\n\t\tthe reliability of the corresponding MPD alignment column.\nThe MPD alignment is estimated using only alignment samples from the after-burn-in\n\t\tperiod, hence the alignment is not shown during the burn-in phase in this panel.\n[\n[The Post-processing tabulated panels](#postprocesses)\n]\n<#postprocesses>\n### Tree\nThis panel shows the current tree in the Markov chain.\n[\n[The Post-processing tabulated panels](#postprocesses)\n]\n<#postprocesses>\n### Consensus tree\nThis panel shows the majority consensus tree constructed from all the tree samples taken so far\n[\n[The Post-processing tabulated panels](#postprocesses)\n]\n<#postprocesses>\n### Consensus network\nThis is similar to the consensus tree, except that unresolved splits are shown as \n\t\tcycles in a graph, indicating all sampled relationships.\n[\n[The Post-processing tabulated panels](#postprocesses)\n]\n<#postprocesses>\n[\n[Contents](#contents)\n]\n<#contents>\n## The protein structure (StructAlign) plugin\n[\n[Introduction](#structalign_introduction)\n]\n[\n[Loading structural data](#structalign_data)\n]\n[\n[Visualising parameter convergence](#structalign_params)\n]\n[\n[Structural annotations on alignment](#structalign_ali)\n]\n[\n[Output generated](#structalign_output)\n]\n[\n[References](#structalign_refs)\n]\n### Introduction\nThe protein structure plugin, StructAlign, extends the evolutionary model of StatAlign, allowing for protein structures to be used \nto help with estimating alignments and phylogenies. Since protein structures typically diverge much more slowly than sequences, \nthis enables evolutionary relationships to be more accurately and reliably recovered even for distantly related proteins. \nStructAlign also estimates branch-specific rates of structural evolution, which can be used to help infer episodes of \nincreased or decreased selective pressure on structures. (See\n[References](#structalign_refs)\nfor more details.)\nHere we describe the StructAlign options available through the graphical interface.\nAdditional options may be available via the command line interface, and can be listed by running\njava -jar StatAlign.jar -help:structal\n### Loading structural data\nThe current version of the StructAlign plugin requires that each sequence have an associated \nstructure before the MCMC run can be started. \n(In future versions it will also be possible to run with structures associated with\nonly some of the sequences.)\nProtein structures can be loaded and associated with sequences in one of two ways:\n* reading in sequences and structures directly from a.pdbfile\n* separately or simultaneously loading sequences, and structures from a.coorfile\nThe first method is the simplest way to read in sequences and structures together, and simply requires \nchoosing\nFile\n→\nAdd sequence(s)...\n, and selecting a valid PDB\n<http://www.pdb.org>\nfile from the filesystem. This file should contain only a single chain. If multiple conformations are present for any atoms\nthen the first conformation will be used. The alpha carbon atom is used as the location for each residue.\nSeveral structures can be added simultaneously using this\nmethod, by selecting multiple PDB files at the same time, by clicking and using the\nCtrl\nkey \n(or the\nCommand\nkey on a Mac).\n<img/structalign_screenshot_1.png>\nThe second method requires that sequence files\n[already be loaded](#sequences)\n, or selected and read\nin at the same time as the structures. Although this method requires more preliminary steps than the \nPDB-based method, it allows for additional flexibility for users with advanced requirements.\nThe coordinates of the protein structures should be contained in a\n.coor\nfile\nwith the following format:\n>name1\n36.587\t49.012\t31.672\t 54.01\n35.023\t49.494\t28.184\t 53.01\n...     ...     ...      ...\n>name2\n58.559\t46.653\t71.532\t 62.34\n57.828\t45.597\t67.975\t 55.06\n...     ...     ...      ...\nThe first three columns represent the x, y and z coordinates of a single atom associated with each\nresidue in the structure. Typically this will be the alpha carbon. The name of the structure\nshould appear before the start of the coordinates, and the names (\nname1\nand\nname2\nin the \nabove example) should match the names of the sequences to which the structures will be associated. \nThe fourth column is optional, and contains the crystallographic B-factors associated with each\ntriplet of atomic coordinates. If present, the B-factor data is used to allow structural heterogeneity\nto be incorporated into the evolutionary model. (This information is included by default when \nstructures are read in from a PDB file.)\n<img/structalign_screenshot_1a.png>\nAs of StructAlign v1.1 (released with StatAlign v3.2), analysis is also possible in cases where structures are available only for subsets of the sequences in the dataset, provided that at least two structures are included.\nWhichever way structures are read in, summary information will be displayed alongside the associated sequence in the Sequence panel.\nWhen each sequence has an associated structure, the MCMC run can be started.\n<img/structalign_screenshot_2.png>\n[\n[The protein structure (StructAlign) plugin](#structalign_plugin)\n]\n<#structalign_plugin>\n### Visualising parameter convergence\nTo assist with monitoring convergence of the parameters associated with the structural model, there\nis a GUI panel that shows trace plots for each parameter. Values in the burn-in period are shown in red,\nand after the burn-in, in blue. When all of these trace plots have stabilised, this is\na good indicator that the MCMC chain has converged to the desired stationary distribution. Also shown in the\ntop-left of these plots is the current acceptance ratio for MCMC moves on each parameter. Ideally these\nshould end up between 0.2 and 0.4. If any of these values are significantly outside this range once the\nburn-in is complete, it may imply that a longer\n[burn-in period](#mcmc_params)\nshould be used.\n<img/structalign_screenshot_3.png>\n### Structural annotations on alignment\nAs an additional aid to analysing the output, two additional tracks are added above the current alignment. \nThese correspond to the average pairwise RMSD for each column (red), and the predicted heterogeneity\nderived from crystallographic B-factors when available (green). These are shown alongside the posterior probability\nof the alignment column (blue). When the RMSD postprocessing plugin is enabled, the pairwise RMSD and B-factor\nassociated with each column in the maximum likelihood alignment are output to a\n.rmsd.mle\nfile.\n<img/structalign_screenshot_4.png>\n[\n[The protein structure (StructAlign) plugin](#structalign_plugin)\n]\n<#structalign_plugin>\n### Output generated\nFor each run with the StructAlign plugin enabled, a set of additional output files is generated.\nThese files all contain as the base name a prefix corresponding to the name of the\nfirst data file read in, denoted by\nFILE\nbelow.\n* FILE.struct.params– structural model parameters for each MCMC sample\n* FILE.struct.tree– tree samples with edge lengths replaced by σ2k(see below for definition)\n* FILE.mle.super.pdb– maximum likelihood superposition in PDB format\n* FILE.rmsd(optional) – average pairwise RMSD and tree distances between each leaf\n* FILE.rmsd.mle(optional) – average pairwise RMSD and B-factors for each column in the maximum likelihood alignment\nThe\n.struct.params\nfile contains posterior samples for each of the unknown parameters that are estimated as part of the StructAlign model:\nParameter name\nMeaning\nτ\nOverall structural variance (similar to squared radius of gyration, units of Å\n2\n)\nε\nAmount of structural variability attributed to background (non-evolutionary) fluctuations\nσ\n2\ng\nGlobal structural diffusivity (Å\n2\n/ subst. per site)\nσ\n2\nk\nBranch-specific structural diffusivity (Å\n2\n/ subst. per site)\nν\nVariance of branch-specific diffusivity parameters (on a log scale)\nThe first line of the\n.struct.params\nfile contains the names of the parameters, and each column contains a set of posterior\nsamples for the specified parameter. Each row corresponds to one MCMC iteration, beginning after the burn-in period has ended.\nThe RMSD trace can be switched on via the\n[Output settings](#io_parameters)\nmenu. \nThe maximum likelihood superposition is outputted to a PDB file, where each structure is present as a separate chain,\nbeginning at 'A'. This can be read by most structural viewing programs, for example VMD\n<http://www.ks.uiuc.edu/Research/vmd/>\n.\n<img/superposition.png>\n[\n[The protein structure (StructAlign) plugin](#structalign_plugin)\n]\n<#structalign_plugin>\n[\n[Contents](#contents)\n]\n<#contents>\n### References\n* Herman JL, Challis CJ, Novák Á, Hein J and Schmidler, SC (2014) Simultaneous Bayesian estimation of alignment and phylogeny under a joint model of protein sequence and structure._Molecular Biology and Evolution_,**31**(9):2251-2266.[PubMed](http://www.ncbi.nlm.nih.gov/pubmed/24899668)[MBE website](http://mbe.oxfordjournals.org/content/31/9/2251)\n* Herman JL, Novák Á, Challis CJ, Schmidler SC and Hein J, StatAlign 3: statistical alignment and phylogenetics with protein structures. (_submitted, November 2013_)\n[\n[The protein structure (StructAlign) plugin](#structalign_plugin)\n]\n<#structalign_plugin>\n[\n[Contents](#contents)\n]\n<#contents>\n## The RNA plugin\n[\n[Tutorial](#rna_tutorial)\n]\n[\n[Introduction](#rna_introduction)\n]\n[\n[Activating the RNA mode](#activating_rna_mode)\n]\n[\n[RNA mode settings](#rna_mode_settings)\n]\n[\n[RNA mode visualisation](#rna_visualisation)\n]\n[\n[Information entropy](#entropy)\n]\n[\n[Similarity](#similarity)\n]\n[\n[RNA mode file output](#rna_output)\n]\n### Tutorial\nIf you are a first time StatAlign user and are interested in RNA secondary\n\t\tstructures, the best place to start is probably the\n[StatAlign RNA tutorial](tutorial.pdf)\n, which is a concise description\n\t\tof the necessary steps to take to perform a typical analysis on RNA sequences.\n### Introduction\nThe RNA plugin performs secondary structure predictions from multiple alignment samples generated by StatAlign. Both a SCFG approach (PPfold)\nand a thermodynamic (RNAalifold) are available.\nThe advantage of this method of secondary structure prediction is that it considers multipled sampled alignments instead of just a single fixed alignment, as is typically the\ncase with comparative secondary structure prediction.\nHere we describe the options available through the graphical interface.\nOptions available through the command line interface can be listed by running\njava -jar StatAlign.jar -help:rnaalifold\njava -jar StatAlign.jar -help:ppfold\nThe following flowchart summarises what StatAlign does when RNA mode is enabled:\n<img/flowchart1.png>\n[\n[The RNA plugin](#rna_plugin)\n]\n<#rna_plugin>\n### Activating the RNA mode\nBefore the RNA mode can be activated, a nucleotide alignment needs to be loaded. Once this is done the 'RNA mode' can activated by clicking on the 'RNA mode' icon below.\n[\n[The RNA plugin](#rna_plugin)\n]\n<#rna_plugin>\n### RNA mode settings\nActivating the RNA mode brings up a settings dialog. Two different prediction methods are available for predicting structures from multiple alignment samples. \nThe first is an SCFG (Stochastic Context-Free Grammar) approach as implemented in PPfold (\"Sampling and averaging (PPfold)\"). \nTwo predictions are produced using this approach: the standard sampling and averaging prediction, which produces a secondary structure from an averaged base-pairing probability matrix and a consensus evolutionary approach, which provides an information entropy value that takes into account contributions from alignment samples in addition to providing a secondary structure prediction.\nA thermodynamic method (\"Sampling and averaging (RNAalifold)\")\ncan also be used, this method requires that user specify the RNAalifold executable (this shouldn't be necessary on Windows). This method allows the user to specify various \nfolding parameters such as the folding temperature and the genome conformation. The StatAlign GUI, however,\nonly provides some of these options. By running StatAlign from the command-line, additional RNAalifold parameters can be specified (see the RNAalifold manpage for a list of parameters).\nThe GUI RNAalifold options are as follows:\n* **Temperature**- Rescale energy parameters to this temperature.\n* **Conformation**- Specify whether the sequence is a linear or circular, most often the sequence is linear.\n* **Covariance term**- Set the weight of the covariance term in the energy function.\n* **Non-compatibility penalty**- Set the penalty for non-compatible sequences in the covariance term of the energy function.\n[\n[The RNA plugin](#rna_plugin)\n]\n<#rna_plugin>\n### RNA mode run\nOnce the RNA mode is activated it will run alongside the normal StatAlign run.\n[\n[The RNA plugin](#rna_plugin)\n]\n<#rna_plugin>\n### RNA mode visualisation\nDuring and after the run there are various tabs available for secondary structure visualisation. The first is the \"Consensus Structure\" tab which utilises VARNA (Darty et al. (2009)) to display\nthe consensus secondary structure. Two modes are available: \"\n**Normal**\n\" mode which displays the nucleotides using a set of 4 colours to represent each base and a \"\n**Probability mode**\n\" which\nrepresents unpaired nucleotides in\nred\nand base-paired nucleotides in\nblue\n. Where the intensity of the\nred\nor\nblue\nrepresents the probability that a nucleotide is unpaired or the probability that a pair of\nnucleotides are base-paired, respectively.\nA second type of visualisation is available in the \"Base-pairing matrix\" tab which displays the average base-pairing probability matrix for alignment samples taken\nup to that point in the run. The blue intensity of a cell indicates the expected probability that the particular pair of nucleotides at that position are base-paired in the structure.\n**Note:**\nonly the sampling and averaging methods provide visualisations and by default only the PPfold method is shown - the RNAalifold visualisation\nis shown if the PPFold method is deactivated.\n[\n[The RNA plugin](#rna_plugin)\n]\n<#rna_plugin>\n### Information entropy\nInformation entropy is a measure of the spread of a probability distribution. The PPfold method is a SCFG method (Stochastic Context-Free Grammar method)\nused to predict secondary structures. This SCFG method places a probability distribution on secondary structures which means that the information entropy of this \nprobability distribution can be calculated  (Anderson et. al. (2012), in preparation, available upon request).\nA low entropy corresponds to a probability distribution where the probability mass is concentrated on\na few structures, whereas a high entropy indicates that the probability mass is spread over many structures - this is undesirable as it can be an\nindication that there are many alternative secondary structures which are almost as equiprobable as the most probable structure.\nThe information entropy calculation provided in StatAlign has been extended to reflect that fact that the PPfold sampling and averaging method samples over\nalignments, instead of using a single fixed alignment.\nIn the 'Entropy' tab, two line graphs are displayed depicting the 'Sample Entropy', which is the information entropy of the PPfold structure predictions \non individual alignment samples measured in bits, and 'Consensus Entropy' which is the extended information entropy that takes into account alignment space.\nThe 'Consensus Entropy' should approach a constant as the number of samples increases.\nThe final information entropy value can be found in the \".info\" file on the header line corresponding to the consensus evolutionary prediction.\n[\n[The RNA plugin](#rna_plugin)\n]\n<#rna_plugin>\n### Alignment similarity\nIn the 'Similarity' tab, a graph is shown depicting the similarity between the first alignment sample and each of the subsequent alignment samples. \nThis provides a visual representation of auto-correlation between alignment samples. The similarity should gradually decrease and reach a plateau as the time between the first sample\nand a given alignment becomes large, indicating that enough cycles have been taken between samples that they are no longer significantly auto-correlated.\n[\n[The RNA plugin](#rna_plugin)\n]\n<#rna_plugin>\n### RNA mode file output\nVarious secondary structure output files are available for each method in the StatAlign folder at the end of a run.\nThe naming convention used is:\n**<dataset title>.<method>.<format extension>**\n. The terms are defined as follows:\n* **<dataset title>**- the name of the input file.\n* **<method>**- denotes the prediction method, one of:**ppfold**- the PPfold sampling and averaging approach.**cons_evol**- performs a structure prediction using an averaged phylogenetic probability matrix in order to calculate the information entropy value that includes the contribution from alignment samples.**rnaalifold**- the RNAalifold sampling and averaging approach.**rnaalifold_and_ppfold**- an averaged combination of the RNAalifold and PPfold sampling and averaging approaches.\n* **<format extension>**- one of**bp**,**dbn**or**ct**\n* **bp**- the base-pairing probability matrix as a tab-delimitted matrix file.\n* **dbn**- the maximum posterior decoding consensus structure in Vienna dot bracket format.\n* **ct**- the maximum posterior decoding consensus structure in connect format.\ne.g.\n**'RNAData5.ppfold.ct'**\nis the maximum posterior decoding structure produced by the PPfold sampling and averaging approach for the dataset 'RNAData5' in connect format.\nFinally, a summary file is also available (\n**<dataset title>.info**\n) that lists the maximum posterior decoding consensus structure for each method that was run,\nalong with some metadata fields in the title of each. The fields are described as follows:\n* **method**- as described above.\n* **title**- the dataset title.\n* **reliability_score**- the expected proportion of base-paired positions that are predicted to be correct.\n* **length**- the length of the structure (the number of nucleotide positions).\n* **entropy**- the information entropy of the probability distribution on structures and sampled alignments in bits.\n* **max_entropy**- the maximum possible entropy in bits.\n* **max_entropy**- the percentage of maximum entropy (entropy*100/max_entropy).\nExample summary file:\n<#contents>\n[\n[The RNA plugin](#rna_plugin)\n]\n<#rna_plugin>\n[\n[Contents](#contents)\n]\n<#contents>"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "isoem__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/isoem/cmd/1.0.0,toolshed/isoem/cmd/1.0.0",
+    "data": {
+      "name": "isoem",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.0"
+      ],
+      "label": [
+        "IsoEM2"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Infers isoform and gene expression levels from high-throughput transcriptome sequencing (RNA-Seq) data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does**\n\n* The IsoEM can be used to infer isoform and gene expression levels from high-throughput transcriptome sequencing (RNA-Seq) data. \n\n**Input Format**\n\n* The tool accept the fastq, fastq.gz, bam formats. Extension must be specified at the end of the file names.\n* RNA-seq data must be Ion Torrent Proton or Illumina sequncing data.\n\n-----\n\n\n**BUILT-IN REFERENCE documentation**\n\n**mm10_C57BL/6:** \n\n* GTF file: /import1/CCDS/Mm38.1/CCDS_nucleotide.20140407.fna.GTF\n* TMAP_index:/import1/tmap-index/tmap3.4.1/mm10/CCDS_nucleotide.20140407.fna\n* HISAT2_index: /import1/hisat2-index/mm10_CCDS/mm10_CCDS_nucleotide.20140407\n* Cluster file: /import1/CCDS/Mm38.1/CCDS_nucleotide.20140407.fna_transcriptID_geneName.txt\n\n**mm10_BALB/c:**\n\n* GTF file: /import1/CCDS/Mm38.1/CCDS_nucleotide.20140407.fna.GTF\n* TMAP_index: /import1/tmap-index/tmap3.4.1/mm10/mm10_CCDS_nucleotide.20140407_BALBc.fna\n* HISAT2_index: /import1/hisat2-index/mm10_CCDS/mm10_CCDS_nucleotide.20140407_BALBc\n* Cluster file: /import1/CCDS/Mm38.1/CCDS_nucleotide.20140407.fna_transcriptID_geneName.txt\n\n**hg19**\n\n* GTF file: /import1/CCDS/HsGRCh37.1/HsGRCh37.1_CCDS_nucleotide.20131129.fa.GTF\n* TMAP_index: /import1/tmap-index/tmap3.4.1/hg19/hg19_CCDS_nucleotide.20131129.fa\n* HISAT2_index: /import1/hisat2-index/hg19/hg19_CCDS_nucleotide.20131129.fna\n* Cluster file: /import1/CCDS/HsGRCh37.1/HsGRCh37.1_CCDS.20131129_transcriptID_geneName.txt\n\n**hg38**\n\n* GTF file: /import1/CCDS/GRCh38.p2/GRCh38.p2_CCDS_nucleotide.20150512.fna.GTF\n* TMAP_index: /import1/tmap-index/tmap3.4.1/hg38/hg38_CCDS_nucleotide.20150512.fna\n* HISAT2_index: /import1/hisat2-index/hg38_CCDS_downloadedRef/h19_CCDS_nucleotide.20150512.fna\n* Cluster file: /import1/CCDS/GRCh38.p2/GRCh38.p2_CCDS.20150512_transcriptID_geneName.txt\n\t\n-----\n\n**Output Format**\n\n* Four output files containinag results for **Gene FPKM**, **Gene TPM**, **Isoform FPKM**, and **Isoform TPM**. The four files have identical format with the following fields.\n\n\n* 1 Gene/Isoform ID \n* 2 Gene/Isoform FPKM (Fragments Per Kilobase per Million reads) or TPM (Transcripts per Million reads) \n* 3 Min FPKM/TPM\n* 4 Max FPKM/TPM\n\n* And one compressed **Bootstrap.tar** file will be used in IsoDE2 to compute gene differential expression.\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

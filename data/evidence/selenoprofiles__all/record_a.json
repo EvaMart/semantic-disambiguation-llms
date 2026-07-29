@@ -1,0 +1,134 @@
+{
+  "case_id": "selenoprofiles__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/selenoprofiles/undefined/None",
+    "created_at": "2026-02-23T16:09:57.403828",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:19:08.959358",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/selenoprofiles/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "selenoprofiles",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Selenoprofiles"
+      ],
+      "links": [],
+      "webpage": [
+        "https://mariottigenomicslab.bio.ub.edu/selenoprofiles_data/selenoprofiles_predictions/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Selenoprofiles is a homology-based tool for selenoprotein prediction designed to address widespread annotation errors in public databases. It improves upon existing methods and can be integrated into annotation pipelines."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://selenoprofiles4.readthedocs.io/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Database management",
+          "uri": "http://edamontology.org/topic_3489"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "SECIS element prediction",
+          "uri": "http://edamontology.org/operation_0437"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Homology-based gene prediction",
+          "uri": "http://edamontology.org/operation_3663"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data retrieval",
+          "uri": "http://edamontology.org/operation_2422"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6dc54393fdfaf890c130"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/selenoprofiles/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://mariottigenomicslab.bio.ub.edu/selenoprofiles_data/selenoprofiles_predictions/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:14:08.509167+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://selenoprofiles4.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:14:10.408981+00:00",
+      "content": "# Welcome to selenoprofiles’s documentation!\nSelenoprofiles is a profile-based gene finding pipeline specialized in selenoprotein and selenocysteine machinery.\nThe program takes two inputs per run:\n* one or more_profile_alignments = the protein families to search for,\n* a genome (or any other nucleotide database) = the_target_you want to scan.\nBy combining the homology-based gene finding tools blast, exonerate, and genewise, selenoprofiles identifies all genes\nin the target that are homologous to the input profile(s).\nSelenoprofiles comes with built-in profiles for selenoproteins and other genes related to selenium metabolism, allowing\nout-of-the-box characterization of the\n_selenoproteome_\nof any organism, prokaryotic or eukaryotic.\nHowever, selenoprofiles may be used to search for any protein family (i.e. unrelated to selenoproteins):\nusers may easily build their own profile(s).\nTo install selenoprofiles, get started or learn advanced usage, check the documentation pages below."
+    }
+  ]
+}

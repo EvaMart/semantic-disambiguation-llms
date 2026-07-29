@@ -1,0 +1,190 @@
+{
+  "case_id": "snpsandgo__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/snps_and_go/web/1.0",
+    "created_at": "2025-04-02T12:41:38.289063",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:07:43.344546",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/snps_and_go/web/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "snps_and_go",
+      "type": "web",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "SNPs and GO"
+      ],
+      "links": [],
+      "webpage": [
+        "http://snps-and-go.biocomp.unibo.it/snps-and-go/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A server for the prediction of single point protein mutations likely to be involved in the insurgence of diseases in humans.s."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "RD-connect",
+        "Bologna Biocomputing group",
+        "Rare Disease",
+        "Bologna Biocomputing Group"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "UniProt accession",
+            "uri": "http://edamontology.org/data_3021"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein report",
+            "uri": "http://edamontology.org/data_0896"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://snps-and-go.biocomp.unibo.it/snps-and-go/help2.htm",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "ELIXIR-ITA-BOLOGNA",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rita Casadio",
+          "email": "rita.casadio@unibo.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Pier Luigi Martelli",
+          "email": "pierluigi.martelli@unibo.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Protein sites",
+          "uri": "http://edamontology.org/topic_3510"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data mining",
+          "uri": "http://edamontology.org/topic_3473"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Rare diseases",
+          "uri": "http://edamontology.org/topic_3325"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data retrieval",
+          "uri": "http://edamontology.org/operation_2422"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein function analysis",
+          "uri": "http://edamontology.org/operation_2414"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant classification",
+          "uri": "http://edamontology.org/operation_3225"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82aa410e2f3aa0b3b8f55"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/snps_and_go/web/1.0"
+  },
+  "evidence": [
+    {
+      "url": "http://snps-and-go.biocomp.unibo.it/snps-and-go/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:00:10.869885+00:00",
+      "content": "Welcome\nSNPs\n&GO\nis a server for the prediction of single point protein mutations likely to  be involved in the insurgence of diseases in humans."
+    },
+    {
+      "url": "http://snps-and-go.biocomp.unibo.it/snps-and-go/help2.htm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:00:12.889137+00:00",
+      "content": "Welcome\nSNPs\n&GO\nis a server for the prediction of single point protein mutations likely to  be involved in the insurgence of diseases in humans."
+    }
+  ]
+}

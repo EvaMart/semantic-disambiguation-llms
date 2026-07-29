@@ -1,0 +1,155 @@
+{
+  "case_id": "mmdb__db",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/mmdb/db/None",
+    "created_at": "2025-04-02T12:04:17.385570",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:15:43.837232",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/mmdb/db/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mmdb",
+      "type": "db",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MMDB"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Database of molecular modelling of 3-D structures; experimentally determined structures only."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Stephen H. Bryant",
+          "email": "bryant@ncbi.nlm.nih.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular modelling",
+          "uri": "http://edamontology.org/topic_2275"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structural biology",
+          "uri": "http://edamontology.org/topic_1317"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure analysis",
+          "uri": "http://edamontology.org/topic_0081"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecules",
+          "uri": "http://edamontology.org/topic_0154"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure prediction",
+          "uri": "http://edamontology.org/topic_0082"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein modelling",
+          "uri": "http://edamontology.org/operation_0477"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence similarity search",
+          "uri": "http://edamontology.org/operation_0346"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular model refinement",
+          "uri": "http://edamontology.org/operation_0322"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structural similarity search",
+          "uri": "http://edamontology.org/operation_0360"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8293610e2f3aa0b3b8339"
+        },
+        {
+          "$oid": "67c8293610e2f3aa0b3b833a"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/mmdb/db/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:37:03.543585+00:00",
+      "content": "[Molecular Modeling Database (MMDB)](https://www.ncbi.nlm.nih.gov/structure/)\nExperimentally resolved\n[structures](docs/mmdb_help.html#WhatIs)\nof proteins, RNA, and DNA, derived from the\n[Protein Data Bank (PDB)](http://www.rcsb.org/pdb/)\n, with value-added features such as explicit chemical graphs, computationally identified\n[3D domains](docs/mmdb_help.html#DataProcessing3dDomains)\n(compact substructures) that are used to identify\n[similar 3D structures](docs/mmdb_how_to_find_similar_structures.html)\n, as well as links to literature,\n[similar sequences](docs/mmdb_help.html#DataProcessingDeposition)\n, information about\n[chemicals](docs/mmdb_how_to_search_by_chemical.html)\nbound to the structures, and more.  These connections make it possible, for example, to  find 3D structures for homologs of a protein sequence of interest, then interactively view the sequence-structure relationships, active sites,\n[bound chemicals](docs/mmdb_how_to_search_by_chemical.html)\n, journal articles, and more.\n[iCn3D](../icn3d/docs/icn3d_about.html)\nA new WebGL-based viewer for\n[interactive viewing of three-dimensional macromolecular structures on the web](../icn3d/docs/icn3d_about.html)\n, without the need to install a separate application, and enables you to (1) interactively view 3D structures and corresponding sequence data; (2) interactively view superpositions of similar structures; (3) cutomize the display of a structure and generate a URL that allows you to share the link; (4) incorporate iCn3D into your own pages. An example of each is accessible from the \"\n[About iCn3D](../icn3d/docs/icn3d_about.html)\n\" page.\n[Cn3D](../CN3D/cn3d.shtml)\nA tool for visualization of three-dimensional structures, available for\n[Mac and PC](../CN3D/cn3dinstall.shtml)\n, with emphasis on interactive examination of\n[sequence-structure relationships](docs/mmdb_how_to_view_in_cn3d.html)\nand superposition of geometrically similar structures. Cn3D can be used to display MMDB structures, superpositions of VAST similar structures, and conserved core motifs identified in conserved domains.\n[Vector Alignment Search Tool (VAST)](/Structure/VAST/vast.shtml)\nA computer algorithm developed at NCBI and used to identify\n[similar protein 3-dimensional structures](docs/mmdb_how_to_find_similar_structures.html)\nby purely geometric criteria, and to identify distant homologs that cannot be recognized by sequence comparison.  \"Similar structures\" for every structure in MMDB are pre-computed using VAST and accessible via links on the MMDB Structure Summary pages. The\n[VAST Search](../VAST/vastsearch.html)\nweb service also allows you to compare the coordinates of a newly resolved structure in\n[PDB file format](http://www.wwpdb.org/documentation/file-format)\nagainst all structures in MMDB to find its neighbors.\n[Vector Alignment Search Tool Plus (VAST+)](/Structure/vastplus/vastplus.cgi)\nA tool designed to identify macromolecules that have similar 3-dimensional structures, with an emphasis on finding those with\n[similar biological assemblies](docs/mmdb_how_to_find_similar_structures_biounits.html)\n(\"\n[biological units](../vastplus/docs/vastplus_help.html#BiologicalUnit)\n\" or \"biounits\"). The similarities are calculated using purely geometric criteria, and therefore can identify distant homologs that cannot be recognized by sequence comparison. VAST+ is built upon the original\n[Vector Alignment Search Tool (VAST)](../VAST/vast.shtml)\n, and expands the capabilities of that program by making it possible to now find macromolecular structures that have similarly shaped biological units, not just those that share similarly shaped individual protein molecules or fragments.\n<#Top>"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:37:09.643480+00:00",
+      "content": "[Molecular Modeling Database (MMDB)](https://www.ncbi.nlm.nih.gov/structure/)\nExperimentally resolved\n[structures](docs/mmdb_help.html#WhatIs)\nof proteins, RNA, and DNA, derived from the\n[Protein Data Bank (PDB)](http://www.rcsb.org/pdb/)\n, with value-added features such as explicit chemical graphs, computationally identified\n[3D domains](docs/mmdb_help.html#DataProcessing3dDomains)\n(compact substructures) that are used to identify\n[similar 3D structures](docs/mmdb_how_to_find_similar_structures.html)\n, as well as links to literature,\n[similar sequences](docs/mmdb_help.html#DataProcessingDeposition)\n, information about\n[chemicals](docs/mmdb_how_to_search_by_chemical.html)\nbound to the structures, and more.  These connections make it possible, for example, to  find 3D structures for homologs of a protein sequence of interest, then interactively view the sequence-structure relationships, active sites,\n[bound chemicals](docs/mmdb_how_to_search_by_chemical.html)\n, journal articles, and more.\n[iCn3D](../icn3d/docs/icn3d_about.html)\nA new WebGL-based viewer for\n[interactive viewing of three-dimensional macromolecular structures on the web](../icn3d/docs/icn3d_about.html)\n, without the need to install a separate application, and enables you to (1) interactively view 3D structures and corresponding sequence data; (2) interactively view superpositions of similar structures; (3) cutomize the display of a structure and generate a URL that allows you to share the link; (4) incorporate iCn3D into your own pages. An example of each is accessible from the \"\n[About iCn3D](../icn3d/docs/icn3d_about.html)\n\" page.\n[Cn3D](../CN3D/cn3d.shtml)\nA tool for visualization of three-dimensional structures, available for\n[Mac and PC](../CN3D/cn3dinstall.shtml)\n, with emphasis on interactive examination of\n[sequence-structure relationships](docs/mmdb_how_to_view_in_cn3d.html)\nand superposition of geometrically similar structures. Cn3D can be used to display MMDB structures, superpositions of VAST similar structures, and conserved core motifs identified in conserved domains.\n[Vector Alignment Search Tool (VAST)](/Structure/VAST/vast.shtml)\nA computer algorithm developed at NCBI and used to identify\n[similar protein 3-dimensional structures](docs/mmdb_how_to_find_similar_structures.html)\nby purely geometric criteria, and to identify distant homologs that cannot be recognized by sequence comparison.  \"Similar structures\" for every structure in MMDB are pre-computed using VAST and accessible via links on the MMDB Structure Summary pages. The\n[VAST Search](../VAST/vastsearch.html)\nweb service also allows you to compare the coordinates of a newly resolved structure in\n[PDB file format](http://www.wwpdb.org/documentation/file-format)\nagainst all structures in MMDB to find its neighbors.\n[Vector Alignment Search Tool Plus (VAST+)](/Structure/vastplus/vastplus.cgi)\nA tool designed to identify macromolecules that have similar 3-dimensional structures, with an emphasis on finding those with\n[similar biological assemblies](docs/mmdb_how_to_find_similar_structures_biounits.html)\n(\"\n[biological units](../vastplus/docs/vastplus_help.html#BiologicalUnit)\n\" or \"biounits\"). The similarities are calculated using purely geometric criteria, and therefore can identify distant homologs that cannot be recognized by sequence comparison. VAST+ is built upon the original\n[Vector Alignment Search Tool (VAST)](../VAST/vast.shtml)\n, and expands the capabilities of that program by making it possible to now find macromolecular structures that have similarly shaped biological units, not just those that share similarly shaped individual protein molecules or fragments.\n<#Top>"
+    }
+  ]
+}

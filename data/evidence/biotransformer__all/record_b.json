@@ -1,0 +1,312 @@
+{
+  "case_id": "biotransformer__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/biotransformer/cmd/3.0.20230403+galaxy2,biotools/biotransformer/cmd/3.1.0,toolshed/biotransformer/cmd/3.0.20230403+galaxy2,galaxy_metadata/biotransformer/cmd/3.0.20230403+galaxy5,biotools/biotransformer/app/3.1.0,biotools/biotransformer/web/3.1.0",
+    "data": {
+      "name": "biotransformer",
+      "type": [
+        "cmd",
+        "web",
+        "app"
+      ],
+      "version": [
+        "3.0.20230403+galaxy5",
+        "3.0.20230403+galaxy2",
+        "3.1.0"
+      ],
+      "label": [
+        "BioTransformer"
+      ],
+      "links": [],
+      "webpage": [
+        "https://biotransformer.ca/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://bitbucket.org/wishartlab/biotransformer3.0jar/src/master/",
+          "kind": "bitbucket",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "BioTransformer is a freely available web server that supports accurate, rapid and comprehensive in silico metabolism prediction."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "SMILES",
+          "uri": "http://edamontology.org/format_1196",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Small molecule structure",
+            "uri": "http://edamontology.org/data_1463"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "SMILES",
+          "uri": "http://edamontology.org/format_1196",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Small molecule structure",
+            "uri": "http://edamontology.org/data_1463"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n        \n            BioTransformer is a software tool that predicts small molecule metabolism in mammals, their gut micr obiota,\n            as well as the soil/aquatic microbiota. BioTransformer also assists scientists in metabolite identification,\n            based on the metabolism prediction.\n\n            BioTransformer is offered to the public as a freely acessible software package under the GNU License GPL v3.\n\n            Users are free to copy and redistribute the material in any medium or format. Moreover, they could modify, and\n            build upon the material under the condition that they must give appropriate credit, provide links to the license,\n            and indicate if changes were made. Furthermore, the above copyright notice and this permission notice must be\n            included. Use and re-distribution of the these resources, in whole or in part, for commercial purposes requires\n            explicit permission of the authors. We ask that all users of the BioTransformer software tool, the BioTransformer\n            web server, or BioTransformerDB to cite the BioTransformer reference in any resulting publications, and to\n            acknowledge the authors.\n\n            Parameters explanation:\n\n            **Input.** Currently, only a CSV file with one SMILES per line is accepted.\n\n            **The type of prediction:** EC-based (ecbased), CYP450 (cyp450), Phase II (phaseII), Human gut\n            microbial (hgut), human super transformer* (superbio, or allHuman), Environmental microbial (envimicro).\n\n            **The number of steps for the prediction:** this option will be used for the EC-based, CYP450, Phase II, and Environmental\n            microbial biotransformers. The default value is 1.\n\n            **Mass tolerance for metabolite identification** (default is 0.01).\n\n            **Output of BioTransformer** with CSV as an input are 3 TSV files. One without any filtering, second with filtered\n            duplicates based on 6 columns (InChI, InChIKey, Synonyms, Molecular formula, Major Isotope Mass, AlogP) and third with\n            filtered duplicates based on 3 columns (Molecular formula, Major Isotope Mass, AlogP).\n\n            (* ) While the 'superbio' option runs a set number of transformation steps in a pre-defined order (e.g. deconjugation\n            first, then Oxidation/reduction, etc.), the 'allHuman' option predicts all possible metabolites from any applicable\n            reaction(Oxidation, reduction, (de-)conjugation) at each step.\n        \n    \n        \n    "
+        }
+      ],
+      "license": [
+        {
+          "name": "LGPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "David S Wishart",
+          "email": "david.wishart@ualberta.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Thomas O Metz",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecules",
+          "uri": "http://edamontology.org/topic_0154"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Endocrinology and metabolism",
+          "uri": "http://edamontology.org/topic_3407"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metabolomics",
+          "uri": "http://edamontology.org/topic_3172"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Carbohydrates",
+          "uri": "http://edamontology.org/topic_0152"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "NMR",
+          "uri": "http://edamontology.org/topic_0593"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metabolic pathway prediction",
+          "uri": "http://edamontology.org/operation_3929"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PTM site prediction",
+          "uri": "http://edamontology.org/operation_0417"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Natural product identification",
+          "uri": "http://edamontology.org/operation_3803"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67e571d17d85c6cb37dd31c3",
+        "67c8358910e2f3aa0b3bc389"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://biotransformer.ca/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:36:12.832754+00:00",
+      "content": "Quantitative metabolomics services for biomarker discovery and validation.\nSpecializing in ready to use metabolomics kits.\nYour source for quantitative metabolomics technologies and bioinformatics."
+    },
+    {
+      "url": "https://bitbucket.org/wishartlab/biotransformer3.0jar/src/master/",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T18:36:15.603581+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "wishartlab/biotransformer3.0jar",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar"
+          },
+          "html": {
+            "href": "https://bitbucket.org/wishartlab/biotransformer3.0jar"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7Ba4f73fc7-1db2-48e5-9cee-519c67db472b%7D?ts=default"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/wishartlab/biotransformer3.0jar.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:wishartlab/biotransformer3.0jar.git"
+            }
+          ],
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/wishartlab/biotransformer3.0jar/hooks"
+          }
+        },
+        "name": "BioTransformer3.0Jar",
+        "slug": "biotransformer3.0jar",
+        "description": "",
+        "scm": "git",
+        "website": null,
+        "owner": {
+          "display_name": "Wishartlab",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/%7B30aefd2c-1c20-4326-8a48-37bd6f5a9631%7D"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/account/wishartlab/avatar/"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7B30aefd2c-1c20-4326-8a48-37bd6f5a9631%7D/"
+            }
+          },
+          "type": "team",
+          "uuid": "{30aefd2c-1c20-4326-8a48-37bd6f5a9631}",
+          "username": "wishartlab"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{30aefd2c-1c20-4326-8a48-37bd6f5a9631}",
+          "name": "Wishartlab",
+          "slug": "wishartlab",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/wishartlab/avatar/?ts=1673901073"
+            },
+            "html": {
+              "href": "https://bitbucket.org/wishartlab/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/wishartlab"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "PROJ",
+          "uuid": "{d00ef0a1-9d80-4110-8d75-deee19769c7e}",
+          "name": "General",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/wishartlab/projects/PROJ"
+            },
+            "html": {
+              "href": "https://bitbucket.org/wishartlab/workspace/projects/PROJ"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/wishartlab/workspace/projects/PROJ/avatar/32?ts=1464787908"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2021-11-23T18:26:51.552948+00:00",
+        "updated_on": "2023-05-25T20:43:37.922916+00:00",
+        "size": 2139955905,
+        "language": "",
+        "uuid": "{a4f73fc7-1db2-48e5-9cee-519c67db472b}",
+        "mainbranch": {
+          "name": "master",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": false,
+        "has_wiki": true
+      },
+      "readme_content": "# Important Notice\n***************************************************************************************************\n\nBioTransformer's environmental microbial degradation module uses data from the EAWAG's Biodegradation and Biocatalysis Database, which is licensed by [EnviPath](https://envipath.com/license/) under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/). Therefore users of the environmental microbial degradation module must cite the EnviPath paper below (See Cite section).\nTo use the environmental microbial module for commercial purposes, users must request an appropriate commercial license from [EnviPath](https://envipath.org/).\n\n## You need to download all the folders/files and the BioTransformer3.0jar file, and put them in the same folder in order to run the runnable jar file successfully.\n\n\n\n# BioTransformer's README\n\n***************************************************************************************************\n\nThis is version 3.0.0 of BioTransformer. BioTransformer is a software tool that predicts small molecule metabolism in mammals, their gut microbiota, as well as the soil/aquatic microbiota. BioTransformer also assists scientists in metabolite identification, based on the metabolism prediction. Please make sure to download the folders database and supportfiles, and save them in the same folder as the .jar file.\n\nBioTransformer is offered to the public as a freely accessible software package under the GNU LGPL, version 3 license. Users are free to copy and redistribute the material in any medium or format. Moreover, they could modify, and build upon the material under the condition that they must give appropriate credit, provide links to the license, and indicate if changes were made. Furthermore, the above copyright notice and this permission notice must be included. Use and re-distribution of the these resources, in whole or in part, for commercial purposes requires explicit permission of the authors. We ask that all users of the BioTransformer software tool, the BioTransformer web server, or BioTransformerDB to cite the BioTransformer reference in any resulting publications, and to acknowledge the authors.\n\n\n### Cite:\n\n1. Djoumbou Feunang Y, Fiamoncini J, de la Fuente AG, Manach C, Greiner R, and Wishart DS; BioTransformer: A Comprehensive Computational Tool for Small Molecule Metabolism Prediction and Metabolite Identification; Journal of Cheminformatics; (2019) 11:2; DOI: 10.1186/s13321â018â0324â5.\n\n\n### Contact\n\nTo report issues, provide feedback, or ask questions, please send ane-mail the following address: stian2@ualberta.ca\n\n***************************************************************************************************\n### New Feature\nBioTransformer3.0 now allows multi-thread tasks.\nTo use this feature, please follow the format:\njava -jar -multiThread \"numOfThreads inputFileName timeLimit Cyp450Mode NumIterations useDatabase\"\nExample: java -jar -multiThread \"2 inputSmilesBatch_01.csv 36000 3 1 true\"\nPlease note that the String after the -multiThread need to be quoted using \"\" and each parameterr need to be seperated by space \" \". The multiThread feature uses allHuman Biotransformation only.\nPlease put the inputFile under the inputFolder and the predicted results will be stored in the temp_moloutput folder.\n***************************************************************************************************\nUsage:\njava -jar BioTransformer3.0.jar -k <BioTransformer Task> -b <BioTransformer Option> [-ismi, -imol, or -isdf <Input file>] \n       [-imol, or -isdf <Output>] [-s <Number of steps>] [-a <Annotate>] [-m <Masses>] [-r <Masses>] [-f <Formulas>] [-q <Sequence>]\n       [-cm <Cyp450 Mode>]\n\nThis is the version 3.0.0 of BioTransformer. BioTransformer is a software\ntool that predicts small molecule metabolism in mammals, their gut\nmicrobiota, as well as the soil/aquatic microbiota. BioTransformer also assists scientists in metabolite identification, based on the metabolism prediction.\n\n -a,--annotate                       Search PuChem for each product, and\n                                     annotate with CID and synonyms\n\n -b,--btType <BioTransformer Option>   The type of description: Type of\n                                     biotransformer - EC-based  (ecbased),\n                                     CYP450 (cyp450), Phase II (phaseII),\n                                     Human gut microbial (hgut),\n                                     human super transformer** (superbio,\n                                     or allHuman), Environmental microbial (envimicro)*.\n                                     \n-cm, cyp450mode\t\t\t\t\t\tCYP450 prediction Mode here: \n\t\t\t\t\t\t\t\t\t1) CypReact + BioTransformer rules; 2) CyProduct only;\n\t\t\t\t\t\t\t\t\t3) Combined: CypReact + BioTransformer rules + CyProducts.\n\t\t\t\t\t\t\t\t\tDefault mode is 1.  \n\t\t\t\t\t\t\t\t\t\n-h,--help                           Prints the usage.\n\n-ismi, --ismiles < Input >             Read the input as a single molecule in \n                                     SMILES format\n\n-imol, --molinput <Input file>       Read the input as a single molecule in\n                                     the specified MOL format\n\n-isdf, --sdfinput <Input file>       Read the input from the specified SDF \n                                     format \n                                                                         \n-k, --task <BioTransformer Task>     The task to be permed: pred for\n                                     prediction, or cid for compound\n                                     identification\n\n-m,--mList                           Given the starting compound(s), Find\n                                     all their metabolites with the\n                                     specified masses, and show a\n                                     metabolism pathway. A\n                                     whitespace-separated list of masses\n                                     is expected.\n                                     \n-ocsv, --csvoutput <Output file>     Save the results into the specified CSV \n                                     file \n\n-osdf, --sdfoutput <Output file>     Save the results into the specified SDF \n                                     file \n\n-f,--formulas <formulas>             Semicolon-separated list of formulas\n                                     of compounds to identify                                     \n-s,--nsteps <Number of steps>       The number of steps for the\n                                     prediction. This option can be set by\n                                     the user for the EC-based, CYP450,\n                                     Phase II, and Environmental microbial\n                                     biotransformers. The default value is 1.\n\n-q, --bsequence <Sequence>\t\t\t Ordered Sequence of biotransformation steps.\n\t\t\t\t\t\t\t\t\t  Semi-colon separated pairs of biotransformer\n\t\t\t\t\t\t\t\t\t  types and corresponding number of steps\n\t\t\t\t\t\t\t\t\t  to be simulated. \n\n-t,--mTolerance                     Mass tolerance for metabolite\n                                     identification (default is 0.01).  \n                            \n                         \n                                               \n(* ) While the 'superbio' option runs a set number of transformation steps in a\npre-defined order (e.g. deconjugation first, then Oxidation/reduction,\netc.), the 'allHuman' option predicts all possible metabolites from any\napplicable reaction(Oxidation, reduction, (de-)conjugation) at each step.\n\n\n(** ) For the environmental microbial biodegradation, all reactions (aerobic and anaerobic) are reported, and not only the aerobic biotransformations (as per default in the EAWAG BBD/PPS system).\n\n**Note:** If you need to run multiple very complex compounds, you may need to increase the JVM MaxHeapSize value\n\n**************\nExamples:\n**************\n\n1) To predict the biotransformation of a molecule from an SDF input using the human super transformer (option superbio) and annotate the metabolites with names and database IDs (from PubChem), run\n\n      java -jar biotransformer-3.0.0.jar -k pred -b superbio -isdf -i #{input file name} -osdf #{output file} -a.\n\n2) To predict the 2-step biotransformation of Thymol (a monoterpene) using the human super transformer (option allHuman) using the SMILES input, cypMode = 3 (combined mode), and saving to a CSV file, run\n\n      java -jar biotransformer-3.0.0.jar  -k pred -b allHuman -ismi \"CC(C)C1=CC=C(C)C=C1O\" -ocsv #{replace with output file name} -s 2 -cm 3\n\nCurrently, the outputfile is SDF per default.\n\n3) Identify all human metabolites (max depth = 2) of Epicatechin (\"O[C@@H]1CC2=C(O)C=C(O)C=C2O[C@@H]1C1=CC=C(O)C(O)=C1\") with masses 292.0946 Da and 304.0946 Da, with a mass tolerance of 0.01 Da. Provide an annotation (Common name, synonyms, and PubChem CID), when available.\n\n      java -jar biotransformer-3.0.0.jar  -k cid -b allHuman -ismi \"O[C@@H]1CC2=C(O)C=C(O)C=C2O[C@@H]1C1=CC=C(O)C(O)=C1\" -osdf #{replace with output file name} -s 2 -m \"292.0946;304.0946\" -t 0.01 -a\n    \n    - DO NOT forget the quotes around the SMILES string or the list of masses.\n\n4) Simulate an order sequence of metabolism of Atrazine (\"CCNC1=NC(=NC(=N1)Cl)NC(C)C\"), starting with two steps of Cyp450 oxidation, followed by one step of conjugation.\n\n\tjava -jar biotransformer-3.0.0.jar -ismi \"CCNC1=NC(=NC(=N1)Cl)NC(C)C\" -osdf ~/atrazine-sequence.sdf -k pred -q \"cyp450:2; phaseII:1\"\nTo report issues, provide feedback, or ask questions, please send an\ne-mail the following address: stian2@ualberta.ca\n\n\n\n"
+    }
+  ]
+}

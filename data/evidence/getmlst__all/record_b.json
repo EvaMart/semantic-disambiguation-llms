@@ -1,0 +1,68 @@
+{
+  "case_id": "getmlst__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/getmlst/cmd/0.1.4.1,toolshed/getmlst/cmd/0.1.4.1",
+    "data": {
+      "name": "getmlst",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.1.4.1"
+      ],
+      "label": [
+        "getmlst"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Download MLST datasets by species from pubmlst.org."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**GetMLST**\n\nGetMLST_ downloads MLST datasets from pubmlst.org.\n\nData is downloaded for a species determined by the users\n\n  - profiles (maps STs to allele numbers)\n  - numbered sequences for each locus in the scheme\n\nIn addition, the alleles are concatenated together for use with SRST2.\n\n.. _`GetMLST`: https://github.com/katholt/srst2\n\n-----\n\n**What it does**\n\nSearches a database for a given organism and returns the MLST Database(fasta) and MLST Definitions(tabular).\n\n**Usage**\n\nEnter the genus and species of the organism to search and press Execute\n\n**Tips**\n\n1. To produce a list of all species avaialble for a specific genus, enter the genus name and press \"Execute\".\n\n  - *Helicobacter* will not generate MLST Database or MLST Definition files and an error will occur however the following output will be generated:\n\n  - *The following 3 species match your query, please be more specific:*\n  - Helicobacter cinaedi\n  - Helicobacter pylori\n  - Helicobacter suis\n\n  -\n\n2. To return a list of all species available from a database leave the name blank and press \"Execute\".\n\n  - Leaving the text field blank will not generate MLST Database or MLST Definition files and an error will occur however the following output will be generated:\n\n  - *The following 114 species match your query, please be more specific:*\n  - Achromobacter spp.\n  - Acinetobacter baumannii#1\n  - Acinetobacter baumannii#2\n  - Aeromonas spp.\n  - Anaplasma phagocytophilum\n  - Arcobacter spp.\n  - Aspergillus fumigatus\n  - Bacillus cereus\n  - Bacillus licheniformis\n  - Bacillus subtilis\n  - Bifidobacterium\n  - Bordetella spp.\n  - Borrelia spp.\n  - Brachyspira hampsonii\n  - Brachyspira hyodysenteriae\n  - Brachyspira intermedia\n  - Brachyspira pilosicoli\n  - Brachyspira spp.\n  - Burkholderia cepacia complex\n  - Burkholderia pseudomallei\n  - Campylobacter concisus/curvus\n  - Campylobacter fetus\n  - Campylobacter helveticus\n  - Campylobacter hyointestinalis\n  - ...\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e6c21a4737f097793370b1"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

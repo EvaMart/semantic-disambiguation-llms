@@ -1,0 +1,119 @@
+{
+  "case_id": "metaxa__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/metaxa/cmd/2.2.3",
+    "created_at": "2025-04-02T11:42:06.922980",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:42:30.042577",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/metaxa/cmd/2.2.3",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "metaxa",
+      "type": "cmd",
+      "version": [
+        "2.2.3"
+      ],
+      "label": [
+        "metaxa"
+      ],
+      "links": [],
+      "webpage": [
+        "http://microbiology.se/software/metaxa2/"
+      ],
+      "download": [
+        "http://microbiology.se/sw/Metaxa2_2.2.3.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://microbiology.se/sw/Metaxa2_2.2.3.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Improved Identification and Taxonomic Classification of Small and Large Subunit rRNA in Metagenomic Data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "hmmer =3.1",
+        "blast-legacy =2.2",
+        "mafft =7",
+        "vsearch >=2.7.0"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/metaxa/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/metaxa/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2dc41ac7ee6cb578912c5"
+        },
+        {
+          "$oid": "67e2dc41ac7ee6cb578912c6"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/metaxa/cmd/2.2.3"
+  },
+  "evidence": [
+    {
+      "url": "http://microbiology.se/software/metaxa2/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:15:43.530707+00:00",
+      "content": "**Metaxa2: Improved Identification and Taxonomic Classification of Small and Large Subunit rRNA in Metagenomic Data**\nJohan Bengtsson-Palme, Martin Hartmann, K. Martin Eriksson, Chandan Pal,\nKaisa Thorell, D.G. Joakim Larsson, R. Henrik Nilsson\nMolecular Ecology Resources (2015).\n_[doi: 10.1111/1755-0998.12399](http://dx.doi.org/10.1111/1755-0998.12399)_\n[Download the Metaxa2 package](https://microbiology.se/sw/Metaxa2_2.2.3.tar.gz)\n(version 2.2.3)\n[Read the Metaxa2 manual](https://microbiology.se/publ/metaxa2_users_guide_2.2.pdf)\n[Read the FAQ](https://microbiology.se/software/metaxa2/metaxa2-faq/)\nLooking for the previous version of Metaxa? It is still available,\n[here](https://microbiology.se/software/metaxa/)\n.\nPlease e-mail me if you encounter bugs or have questions, but first check out the FAQ! If you do not find your answer there, then feel free to e-mail me. My e-mail address is firstname.lastname[a]microbiology.se (and my name is Johan Bengtsson-Palme).\nVersion history\n* 21st January 2013 – 2.0 beta – first public release.\n* 4th March 2013 – 2.0 beta 2 – support for blast+ and paired-end reads in FASTA format.\n* 9th April 2013 – 2.0 beta 3 – LSU support, rewritten classifier with improved taxonomic prediction.\n* 22nd July 2013 – 2.0 beta 4 – cleaner database with less bad sequences, HMMER 3.1 compatibility, 12Ssupport reintroduced.\n* 10th November 2013 – 2.0 beta 5 – taxonomic classifier much improved, minor bug fixes.\n* 26th November 2013 – 2.0 release candidate – software taken out of beta.\n* 28th January 2014 – 2.0 release candidate 3 – cosmetic fixes.\n* 5th November 2014 – 2.0.1 – stable release with slightly improved classifier.\n* 7th April 2015 – 2.0.2 – slight improvements to the classifier, minor bug fixes.\n* 2nd October 2015 – 2.1 – introduced Metaxa2 Diversity Tools, added the genome and reference modes, minor bug fixes.\n* 9th October 2015 – 2.1.1 – fixed a bug in metaxa2_uc.\n* 15th January 2016 – 2.1.2 – enhanced memory efficiency.\n* 7th April 2016 – 2.1.3 – features added to the metaxa2_uc and metaxa2_rf tools.\n* 14th December 2017 – 2.2 beta 8 – added support for custom databases and improved the classifier (public beta).\n* 1st January 2018 – 2.2 beta 9 – added support for custom databases and improved the classifier (public beta).\n* 28th January 2018 – 2.2 beta 10 – added support for VSEARCH (public beta).\n* 15th June 2018 – 2.2 – stable version including the Metaxa2 Database Builder\n* 15th June 2020 – 2.2.1 – updated compatibility with HMMER 3.3\n* 14th August 2020 – 2.2.2 – bug fixes related to the database repository\n* 13th February 2021 – 2.2.3 – fixed a genome mode file reading bug\nIf you for any reason would be interested in an older version of Metaxa or Metaxa2, please e-mail me at the address below.\nIf you use Metaxa2 in your research, please cite it as:\nBengtsson-Palme J, Hartmann M, Eriksson KM, Pal C, Thorell K, Larsson DGJ, Nilsson RH:\n**Metaxa2: Improved Identification and Taxonomic Classification of Small and Large Subunit rRNA in Metagenomic Data**\n. Molecular Ecology Resources (2015).\n_[doi: 10.1111/1755-0998.12399](http://dx.doi.org/10.1111/1755-0998.12399)_\nIf you use the Metaxa2 database builder, please cite it as:\nBengtsson-Palme J, Richardson RT, Meola M, Wurzbacher C, Tremblay ED, Thorell K, Kanger K, Eriksson KM, Bilodeau GJ, Johnson RM, Hartmann M, Nilsson RH:\n**Metaxa2 Database Builder: Enabling taxonomic identification from metagenomic and metabarcoding data using any genetic marker**\n. Bioinformatics (2018).\n_[doi: 10.1093/bioinformatics/bty482](http://dx.doi.org/10.1093/bioinformatics/bty482)_\nContact information\nJohan Bengtsson-Palme (firstname.lastname [at] microbiology.se)\nUniversity of Gothenburg\nDepartment of Infectious Diseases\nGuldhedsgatan 10\n413 46 Göteborg"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metaxa/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:15:46.096925+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmetaxa\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmetaxa\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmetaxa\n:\n<\ntag\n>\n(see\n[metaxa/tags](https://quay.io/repository/biocontainers/metaxa?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/metaxa/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/metaxa/README.html)"
+    }
+  ]
+}

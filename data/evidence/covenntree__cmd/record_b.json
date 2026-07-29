@@ -1,0 +1,68 @@
+{
+  "case_id": "covenntree__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/covenntree/cmd/1.6.0,toolshed/covenntree/cmd/1.6.0",
+    "data": {
+      "name": "covenntree",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.6.0"
+      ],
+      "label": [
+        "CoVennTree (Comparative weighted Venn Tree) - Rooted Tree"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Comparative rooted tree analysis for files in dsv format."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n.. class:: infomark\n\nCoVennTree compares up to three rooted trees at the same time.\n\nCoVennTree (Comparative weighted Venn Tree) is a software to analyze and compare up to three datasets. Unlike other\nmethods, CoVennTree correlates data on the leaf level and transfers this information to the root node. CoVennTree works with numbers to compute weighted\nVenn diagrams for each node in the graph (rooted tree). Therefore any kind of input data can be processed as long as the data structure will be taken into account.\n\n\n\n**Input**\n\n*Input example*\n\n\n.. image:: $PATH_TO_IMAGES/example1.png \n  :height: 430 \n  :width: 600\n\n\n*dsv-format: The following table represents the graph.*\n\n\n===========  ======  ======  ======\n#Datasets    set1    set2    set3\n===========  ======  ======  ======\n\"root;\"      0       0       0\n\"root;A;\"    10000   0       0\n\"root;A;C;\"  600000  300000  500000\n\"root;A;D;\"  0       100000  200000\n\"root;A;E;\"  800000  0       100000\n\"root;B;\"    10000   20000   50000\n===========  ======  ======  ======\n\n\n-------\n\n\n**Results**\n\nA specific color is assigned to each dataset in five optional color schemes (see parameter \"Select color mode for weighted Venn diagrams\").\nIn this example set1 corresponds to color blue, set2 to red and set3 to yellow.\nIn order to cover a wide numerical range a non linear transformation function is used.\n\n\n*Data format \\*.sif*\n\n[parent_node]   [connected_with]    [child_node]\n\n\n*Data format \\*.venn*\n\n[id]    [google_url]    [id_vds]    [Venn_abs_values]\n\n\n*Output example \"leaf information and not assigned information\"*\n\nBy selecting \"leaf information + not assigned information\" artificial nodes can be inserted.\nArtificial nodes will be inserted if inner nodes have values larger than zero.\n\n.. image:: $PATH_TO_IMAGES/venn-graph-off.png \n  :height: 358 \n  :width: 425\n  \n  \n-------\n\n\n*Output example \"only leaf information\"*\n\nBy selecting \"only leaf information\" only leaf nodes are considered for the computation of weighted Venn diagrams.\n\n.. image:: $PATH_TO_IMAGES/venn-graph-on.png \n  :height: 358\n  :width: 400\n\n\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "69bb5baf544fe2eedb0a39a0"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

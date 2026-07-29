@@ -1,0 +1,109 @@
+{
+  "case_id": "piranha__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/piranha/cmd/1.2.1",
+    "created_at": "2025-04-02T11:34:03.359830",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:37:52.473365",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/piranha/cmd/1.2.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "piranha",
+      "type": "cmd",
+      "version": [
+        "1.2.1"
+      ],
+      "label": [
+        "piranha"
+      ],
+      "links": [],
+      "webpage": [
+        "http://smithlabresearch.org/software/piranha/"
+      ],
+      "download": [
+        "http://smithlabresearch.org/downloads/piranha-1.2.1.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://smithlabresearch.org/downloads/piranha-1.2.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Piranha is a peak-caller for CLIP- and RIP-Seq data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bamtools",
+        "gsl"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/piranha/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/piranha/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU General Public License v3 (GPLv3)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/piranha/cmd/1.2.1"
+  },
+  "evidence": [
+    {
+      "url": "http://smithlabresearch.org/software/piranha/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:01.913992+00:00",
+      "content": "Piranha is a peak-caller for CLIP- and RIP-Seq data. It takes input in BED or BAM format and identifies regions of statistically significant read enrichment. Additional covariates may optionally be provided to further inform the peak-calling process.\n### **Download**\nThe latest release of Piranha is\n[version 1.2.1](https://smithlabresearch.org/downloads/piranha-1.2.1.tar.gz)\n. This version introduces support for correctly identifying the strand each peak is on. The link to the latest development branch can be found in this\n[Github repo.](https://github.com/smithlabcode/piranha)\n### **System requirements**\n64-bit machine and GCC version ≥ 4.1 (to support TR1).\nPiranha requires a functioning installation of the GNU Scientific Library (GSL). If you don’t already have this installed, you will need to download and install it from\n[here](http://www.gnu.org/software/gsl/)\n.\nThis distribution has been tested with GSL version 1.14\nYour installation of GSL must be built for a 64 bit architecture.\nPiranha uses BAMTools to provide support for BAM files. If you require BAM support, you must download and install\n[BAMTools](https://github.com/pezmaster31/bamtools/)\n. If you don’t need BAM support, Piranha can be built without it (this is the default actually).\nThe regression tests (which you don’t need to run) require Python.\n### **Install**\nTo install Piranha, download the compressed archive, unpack it similar to:\n> tar -xf piranha-X.Y.Z.tar.gz\nTo configure the installation, type the following, where ‘>’ is your prompt and the CWD is the root of the distribution:\n> ./configure\nTo build the binaries, type:\n> make all\nTo install the binaries, type the following, where ‘>’ is your prompt and the CWD is the root of the distribution:\n> make install\nThis will place the binaries in the bin directory under the package root. They can be used directly from there without any additional steps. You can add that directory to your PATH environment variable to avoid having to specify their full paths, or you can copy the binaries to another directory of your choice in your PATH.\nYou can verify that Piranha was built correctly by running the included unit and regression tests. At the command prompt (assuming your prompt is ‘>’) type the following:\n> make test\n### **Basic usage of Piranha**\nPiranha has two main modes of operation. In the first, a single regular distribution is fit to the input data and each region is assigned a p-value based on this distribution. The default distribution is the zero-truncated negative binomial. To run Piranha in this way, use the following, where > is your prompt:\n> ./Piranha input.bed\nThe second mode of operation fits a regression model relating counts to covariates. The default is a zero-truncated negative binomial regression. To run Piranha in this way, do the following, where > is your prompt:\n> ./Piranha input.bed covariate1.bed covariate2.bed\nNote that the first file is always assumed to be the counts, and the remaining files are assumed to be covariates. For further details on using Piranha, see the README file included with the distribution."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/piranha/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:07.119931+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\npiranha\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\npiranha\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\npiranha\n:\n<\ntag\n>\n(see\n[piranha/tags](https://quay.io/repository/biocontainers/piranha?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/piranha/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/piranha/README.html)"
+    }
+  ]
+}

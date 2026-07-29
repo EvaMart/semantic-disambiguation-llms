@@ -1,0 +1,118 @@
+{
+  "case_id": "superhirn__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/superhirn/cmd/0.03",
+    "created_at": "2025-04-02T12:49:30.298886",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:17:34.969523",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/superhirn/cmd/0.03",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "superhirn",
+      "type": "cmd",
+      "version": [
+        "0.03"
+      ],
+      "label": [
+        "SuperHirn"
+      ],
+      "links": [],
+      "webpage": [
+        "http://tools.proteomecenter.org/wiki/index.php?title=Software:SuperHirn"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The tool is a novel tool to quantitatively analyze multi dimensional LC-MS data in a label-free approach."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Proteomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://tools.proteomecenter.org/wiki/index.php?title=Software:SuperHirn#Description",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.imsb.ethz.ch/research/aebersold.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82b2310e2f3aa0b3b9345"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/superhirn/cmd/0.03"
+  },
+  "evidence": [
+    {
+      "url": "http://tools.proteomecenter.org/wiki/index.php?title=Software:SuperHirn",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:15:45.506711+00:00",
+      "content": "Parameter name\nDescription\nSuggested Value\nComment\nGeneral:\nMS1 retention time tolerance\nRT tolerance between MS1 features used for the alignment (min)\n1.0\n-\nMS1 m/z tolerance\nMass tolerance between MS1 features used for the alignment (ppm)\n10\n-\nMS2 PPM m/z tolerance\nMass tolerance for annotation of MS1 features with MS/MS identifications (ppm)\n20\n-\nMS2 mass matching modus\nif theoretical peptide mass (1) or precursor mass (0) used to mapp MS/MS ids to MS1 features\n0\n-\nPeptide Prophet Threshold\nPeptide Prophet Threshold, see peptide prophet paper\n0.9\n-\nMS2 SCAN tolerance\nScan tolerance for annotation of MS1 features with MS/MS identifications (# scans)\n100\n-\nMS2 retention time tolerance\nRT tolerance for annotation of MS1 features with MS/MS identifications (min), if set to -1.0, then value from MS1 retention time tolerance parameter used\n-1.0\n-\nINCLUSIONS LIST MS2 SCAN tolerance\nScan tolerance for annotation of MS1 features with inclusion list MS/MS identifications (# scans)\n100000\n-\nLC-MS Alignment:\nretention time window\nRT window to search for common MS1 feature across LC-MS runs before the alignment, i.e. maximal RT shift possible (min)\n5.0\n-\nmass / charge window\nMass window to search for common MS1 feature across LC-MS runs before the alignment, i.e. maximal mass shift possible (ppm)\n20\n-\nPeak Detection:\nMS1 external isotopic distribution file\nPath to XML file containing external Isotopic Peptide Distributions, use only if abnormal peptide distributions expected\n\"\"\n-\nMS1 data centroid data\nIf MS1 data is in centroid (1) or raw (0) format\n0\n-\nSave MS/MS sequenced MS1 monoisotopic peaks\nOption to keep detected Monoisotopic peaks which have been selected for MS/MS but do NOT fullfill the LC elution peak criteria (i.e. times detected, ∆RT between the detected peaks): on(1) or off(0)\n1\n-\nPrecursor detection scan levels\nMS scan from which level should be submitted for peak extraction, example for scan level 1 and 2: 1,2\n1\n-\nFT peak detect MS1 m/z tolerance\nMass tolerance to cluster detected monoisotopic peaks into RT elution clusters, i.e. MS1 featuers (ppm)\n10\n-\nMS1-to-MS2 precursor tolerance\nMass tolerance to associate MS/MS precursors to extracted mono isotopic peaks (ppm)\n15\n-\nFT peak detect MS1 min nb peak members\nMinimal number of detected mono isotopic peaks for a MS1 feature\n4\n-\nMS1 max inter scan distance\nMaximal allowed RT distance between detected mono isotopic peak (min)\n0.2\n-\nFT peak detect MS1 intensity min threshold\nMinimal intensity of a detected mono isotopic peak (counts)\n1000\n-\nAbsolute isotope mass precision\nMass precision used in the detection of isotopic distributions (Da)\n0.01\n-\nRelative isotope mass precision\nMass precision used in the detection of isotopic distributions (ppm)\n10\n-\nIntensityCV\nCoefficient of variance used to correlate a theoretical isotopic distributions to the observed one, i.e. the closer to one the better these two distributions need to coorelate\n0.9\n-\nDetectable isotope factor\nAt which % of the highest Isotope other isotopes to not need to be detected anymore\n0.1\n-\nMin. RAW MS Signal Intensity\nMinimal intensity of a raw signal (before centroiding)\n10\n-\nMinimal peak height\nMinimal intensity of a peak signal (after centroiding)\n0\n-\nMS1 Feature Merging:\nActivation of MS1 feature merging post processing\nTurn peak merging on(1) or off(0)\n1\n-\nPPM value for the m/z clustering of merging candidates\nMass tolerance to merge MS1 features (ppm)\n10\n-\nInitial Apex Tr tolerance\nRT window to search for MS1 feature candidates which should be merged (min)\n5.0\n-\nMS1 feature Tr merging tolerance\nFinal RT tolerance for MS1 feature to be merged (min), measured from their start/end elution points\n1.0\n-\nPercentage of intensity variation between LC border peaks\nMaximal log10 Intensity variation between start/end elution points of 2 features which should be merged\n50.0\n-\nKMeans Profile Clustering Parameters :\nnumber of clusters\nNumber of initial start clusters, really depends on how many number of profile trends (or biological groups) you expect from your data\n-\nmin. nb. of profile data points\nHow many profile points a MS1 features needs (same as how many times aligned) to be integrated into the clustering analysis\n-\nmin. nb. of cluster members\nHow many members a build cluster needs minimally to survive the next clustering iteration\n-"
+    },
+    {
+      "url": "http://tools.proteomecenter.org/wiki/index.php?title=Software:SuperHirn#Description",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:15:48.772916+00:00",
+      "content": "Parameter name\nDescription\nSuggested Value\nComment\nGeneral:\nMS1 retention time tolerance\nRT tolerance between MS1 features used for the alignment (min)\n1.0\n-\nMS1 m/z tolerance\nMass tolerance between MS1 features used for the alignment (ppm)\n10\n-\nMS2 PPM m/z tolerance\nMass tolerance for annotation of MS1 features with MS/MS identifications (ppm)\n20\n-\nMS2 mass matching modus\nif theoretical peptide mass (1) or precursor mass (0) used to mapp MS/MS ids to MS1 features\n0\n-\nPeptide Prophet Threshold\nPeptide Prophet Threshold, see peptide prophet paper\n0.9\n-\nMS2 SCAN tolerance\nScan tolerance for annotation of MS1 features with MS/MS identifications (# scans)\n100\n-\nMS2 retention time tolerance\nRT tolerance for annotation of MS1 features with MS/MS identifications (min), if set to -1.0, then value from MS1 retention time tolerance parameter used\n-1.0\n-\nINCLUSIONS LIST MS2 SCAN tolerance\nScan tolerance for annotation of MS1 features with inclusion list MS/MS identifications (# scans)\n100000\n-\nLC-MS Alignment:\nretention time window\nRT window to search for common MS1 feature across LC-MS runs before the alignment, i.e. maximal RT shift possible (min)\n5.0\n-\nmass / charge window\nMass window to search for common MS1 feature across LC-MS runs before the alignment, i.e. maximal mass shift possible (ppm)\n20\n-\nPeak Detection:\nMS1 external isotopic distribution file\nPath to XML file containing external Isotopic Peptide Distributions, use only if abnormal peptide distributions expected\n\"\"\n-\nMS1 data centroid data\nIf MS1 data is in centroid (1) or raw (0) format\n0\n-\nSave MS/MS sequenced MS1 monoisotopic peaks\nOption to keep detected Monoisotopic peaks which have been selected for MS/MS but do NOT fullfill the LC elution peak criteria (i.e. times detected, ∆RT between the detected peaks): on(1) or off(0)\n1\n-\nPrecursor detection scan levels\nMS scan from which level should be submitted for peak extraction, example for scan level 1 and 2: 1,2\n1\n-\nFT peak detect MS1 m/z tolerance\nMass tolerance to cluster detected monoisotopic peaks into RT elution clusters, i.e. MS1 featuers (ppm)\n10\n-\nMS1-to-MS2 precursor tolerance\nMass tolerance to associate MS/MS precursors to extracted mono isotopic peaks (ppm)\n15\n-\nFT peak detect MS1 min nb peak members\nMinimal number of detected mono isotopic peaks for a MS1 feature\n4\n-\nMS1 max inter scan distance\nMaximal allowed RT distance between detected mono isotopic peak (min)\n0.2\n-\nFT peak detect MS1 intensity min threshold\nMinimal intensity of a detected mono isotopic peak (counts)\n1000\n-\nAbsolute isotope mass precision\nMass precision used in the detection of isotopic distributions (Da)\n0.01\n-\nRelative isotope mass precision\nMass precision used in the detection of isotopic distributions (ppm)\n10\n-\nIntensityCV\nCoefficient of variance used to correlate a theoretical isotopic distributions to the observed one, i.e. the closer to one the better these two distributions need to coorelate\n0.9\n-\nDetectable isotope factor\nAt which % of the highest Isotope other isotopes to not need to be detected anymore\n0.1\n-\nMin. RAW MS Signal Intensity\nMinimal intensity of a raw signal (before centroiding)\n10\n-\nMinimal peak height\nMinimal intensity of a peak signal (after centroiding)\n0\n-\nMS1 Feature Merging:\nActivation of MS1 feature merging post processing\nTurn peak merging on(1) or off(0)\n1\n-\nPPM value for the m/z clustering of merging candidates\nMass tolerance to merge MS1 features (ppm)\n10\n-\nInitial Apex Tr tolerance\nRT window to search for MS1 feature candidates which should be merged (min)\n5.0\n-\nMS1 feature Tr merging tolerance\nFinal RT tolerance for MS1 feature to be merged (min), measured from their start/end elution points\n1.0\n-\nPercentage of intensity variation between LC border peaks\nMaximal log10 Intensity variation between start/end elution points of 2 features which should be merged\n50.0\n-\nKMeans Profile Clustering Parameters :\nnumber of clusters\nNumber of initial start clusters, really depends on how many number of profile trends (or biological groups) you expect from your data\n-\nmin. nb. of profile data points\nHow many profile points a MS1 features needs (same as how many times aligned) to be integrated into the clustering analysis\n-\nmin. nb. of cluster members\nHow many members a build cluster needs minimally to survive the next clustering iteration\n-"
+    }
+  ]
+}

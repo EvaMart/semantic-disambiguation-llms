@@ -1,0 +1,66 @@
+{
+  "case_id": "pyrocleaner__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/pyrocleaner/cmd/1.2,toolshed/pyrocleaner/cmd/1.2",
+    "data": {
+      "name": "pyrocleaner",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.2"
+      ],
+      "label": [
+        "pyrocleaner"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "454 sequence cleaning."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does**\n\npyrocleaner is a product of the genotoul bioinformatic platform.\n\nPyroCleaner is intended to clean reads coming from pyrosequencing in order to ease the assembly process. \nIt enables filtering sequences on multiple copy reads and other criteria such as length, complexity and \nnumber of undetermined bases which has been proven to correlate with pour quality. It also permits to \nclean sff files of paired-end sequences and generates on one side a sff with the validated paired-ends \nand on the other the shotgun reads.\n\n\n.. _pyrocleaner: https://mulcyber.toulouse.inra.fr/plugins/mediawiki/wiki/pyrocleaner/index.php/Main_Page\n\n-----\n\n**Input format**\n\nAny sff, fasta or fastq file, for example if a fastq file::\n\n    @HWI-EAS91_1_30788AAXX:7:21:1542:1758\n    GTCAATTGTACTGGTCAATACTAAAAGAATAGGATCGCTCCTAGCATCTGGAGTCTCTATCACCTGAGCCCA\n    +HWI-EAS91_1_30788AAXX:7:21:1542:1758\n    hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh`hfhhVZSWehR\n\n-----\n\n**Outputs**\n\nA cleaned file in the same format as the input.\nIf the user ask to clean pairends sequences, additionals fasta and qual files will be created within sequences \ntrimmed from the spacer.\n\n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

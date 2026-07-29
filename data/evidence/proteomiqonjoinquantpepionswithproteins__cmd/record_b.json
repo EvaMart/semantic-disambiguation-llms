@@ -1,0 +1,66 @@
+{
+  "case_id": "proteomiqonjoinquantpepionswithproteins__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/proteomiqon_joinquantpepionswithproteins/cmd/0.0.1,toolshed/proteomiqon_joinquantpepionswithproteins/cmd/0.0.1",
+    "data": {
+      "name": "proteomiqon_joinquantpepionswithproteins",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.0.1"
+      ],
+      "label": [
+        "Proteomiqon JoinQuantPepIonsWithProteins"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Combines the results from ProteinInference and PSMBasedQuantification."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \nWhat It Does\n------------\n**Disclaimer** this tool needs the results from ProteinInference and PSMBasedQuantification.\n\nResults from PSMBasedQuantification contain detailed information about the quantification of every peptide, but only basic informations about the protein they \noriginated from. This information is obtained during the ProteinInference. This tool takes the results from both tools and combines the qauntification information of\neach peptide with the more accurate information about the corresponding protein including its q-value.\n\nFurther Reading\n---------------\nAdditional information about the tool can be found in the `documentation <https://csbiology.github.io/ProteomIQon/tools/JoinQuantPepIonsWithProteins.html>`_.  \n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

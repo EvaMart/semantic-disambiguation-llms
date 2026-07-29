@@ -1,0 +1,148 @@
+{
+  "case_id": "animalqtldb__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/animal_qtldb/db/None",
+    "created_at": "2025-04-02T11:38:20.307176",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:56:40.245315",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/animal_qtldb/db/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "animal_qtldb",
+      "type": "db",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Animal QTLdb"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.animalgenome.org/QTLdb"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The Animal QTLdb and CorrDB  are unique resources for livestock animal genetics and genomics research which have been used extensively by the international livestock genome research community."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "CC-BY-4.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Zhi-Liang Hu",
+          "email": "zhu@iastate.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "James M Reecy",
+          "email": "jreecy@iastate.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Zoology",
+          "uri": "http://edamontology.org/topic_3500"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Data submission",
+          "uri": "http://edamontology.org/topic_0219"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic mapping",
+          "uri": "http://edamontology.org/operation_0282"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SNP detection",
+          "uri": "http://edamontology.org/operation_0484"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c834fd10e2f3aa0b3bc089"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/animal_qtldb/db/None"
+  },
+  "evidence": [
+    {
+      "url": "https://www.animalgenome.org/QTLdb",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:43:58.473999+00:00",
+      "content": "The Animal Quantitative Trait Loci (QTL) Database (Animal QTLdb) strives to \ncollect all publicly available trait mapping data,\n_i.e._\nQTL (phenotype, \nexpression, eQTL, etc.), candidate gene and association data (GWAS), and copy \nnumber variations (CNV) mapped to livestock animal genomes, in order to \nfacilitate locating and comparing discoveries within and between species.\nNew data and database tools are continually developed to align various trait \nmapping data to map-based genome features such as annotated genes.\nMany scientific journals require or recommend that any original QTL or \nassociation data be deposited into a public database before a paper may \nbe accepted for publication.  We provide user/curator accounts for direct \ndata submission, and in return we supply users with a data summary link to \nfacilitate the manuscript review process.\n[Cattle QTL](/QTLdb/cattle/)\nThere are\n**212,372**\ncurrently released QTL data (including \neQTL/SNP associations) curated from\n**1,231**\npublications.\nThese data are lifted to\n**4**\ngenome builds.\nThe curated data represent\n**572**\ndifferent base traits and\n**471**\ntrait variants. (see\n[cattle data summary](/cgi-bin/QTLdb/BT/summary)\nfor more \ndetails).\n[Chicken QTL](/QTLdb/chicken/)\nThere are\n**30,465**\ncurrently released QTL data (including \neQTL/SNP associations) curated from\n**423**\npublications.\nThese data are lifted to\n**3**\ngenome builds.\nThe curated data represent\n**244**\ndifferent traits and\n**283**\ntrait variants.\n(see\n[chicken data summary](/cgi-bin/QTLdb/GG/summary)\nfor more details).\n[Goat QTL](/QTLdb/goat/)\nThere are\n**3115**\ncurrently released QTL data (including \neQTL/SNP associations) curated from\n**52**\npublications.\nThese data are lifted to\n**2**\ngenome builds.\nThe curated data represent\n**92**\ndifferent base traits and\n**136**\ntrait variants.\n(see\n[goat data summary](/cgi-bin/QTLdb/CH/summary)\nfor more details).\n[Horse QTL](/QTLdb/horse/)\nThere are\n**2,545**\ncurrently released QTL data (including \neQTL/SNP associations) curated from\n**131**\npublications.\nThese data are lifted to\n**3**\ngenome builds.\nThe curated data represent\n**71**\ndifferent base traits and\n**21**\ntrait variants.\n(see\n[horse data summary](/cgi-bin/QTLdb/EC/summary)\nfor \nmore details).\n[Pig QTL](/QTLdb/pig/)\nThere are\n**58,517**\ncurrently released QTL data (including \neQTL/SNP associations) curated from\n**874**\npublications.\nThese data are lifted to\n**2**\ngenome builds.\nThe curated data represent\n**410**\ndifferent base traits and\n**1123**\ntrait variants.\n(see\n[pig data summary](/cgi-bin/QTLdb/SS/summary)\nfor \nmore details).\n[Rainbow Trout QTL](/QTLdb/rainbow_trout)\nThere are\n**2,201**\ncurrently released QTL data (including \neQTL/SNP associations) curated from\n**23**\npublications.\nThese data are lifted to\n**2**\ngenome builds.\nThe curated data represent\n**35**\ndifferent base traits and\n**6**\ntrait variants.\n(see\n[rainbow trout data \nsummary](/cgi-bin/QTLdb/OM/summary)\nfor more details).\n[Sheep QTL](/QTLdb/sheep/)\nThere are\n**9,226**\ncurrently released QTL data (including \neQTL/SNP associations) curated from\n**304**\npublications.\nThese data are lifted to\n**3**\ngenome builds.\nThe curated data represent\n**191**\ndifferent base traits and\n**303**\ntrait variants.\n(see\n[sheep data summary](/cgi-bin/QTLdb/OA/summary)\nfor \nmore details).\n**QTL on JBrowse**\n: \nReleased QTL/association data aligned on supported genome assemblies can be viewed on JBrowse2. Links to these data are under \"Maps views\" on each QTLdb species home page.\n[Supported genome maps:](/QTLdb/doc/genome_versions)\nCurrently, there are\n[19genome assemblies (aka. \"builds\", \"maps\")](/QTLdb/doc/genome_versions)\nsupported on the Animal QTLdb for\ndata curation and curated data lifts. Among them,  one per species the most \naccepted/updated assembly is designated as the\n_default reference_\nfor\ndata browse on JBrowse.\n[API](/QTLdb/API)\nand\n[dbxref](/QTLdb/doc/xref)\n: Scriptable \naccess to the Animal QTLdb using a REpresentational State Transfer (REST) protocol, and\ndbxref\nlinks into the database for extended information.\n[Data Alliances:](/QTLdb/doc/alliances)\nAll released QTL/association data are ported to our data alliances:\n[Ensembl](http://www.ensembl.org)\n,\n[Monarch Project](https://monarchinitiative.org/)\n,\n[NCBI Entrez GeneDB](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=gene)\n,\n[Reuters Data Citation Index](http://wokinfo.com/products_tools/multidisciplinary/dci/)\n, and\n[UCSC](http://genome.ucsc.edu/cgi-bin/hgGateway)\n.\nUsers can employ tools on their sites to extend your information mining.\n[Data Downloads:](/QTLdb/doc/download)\nBatch data download options are on each species main pages. In addition\nthere are customized search/download options on each chromosome page. The \ndefault data format is tab-delimited text, while alternative formats include\nGFF, BAM, and BED.\n[Legacy Data Archive:](/QTLdb/archive_legacy.data)\nPermanent deposition of traditional linkage-map-based QTL data curated \ninto the Animal QTLdb during 1999 and 2021. The utility of such data \nare diminishing since sequence-based genome maps and SNP-based analysis \ntook the stage moving forward.\n[Curator / Editor Tools:](/QTLdb/app)\nYou can register for a free curator \naccount to directly get your data into the database. Once your curator's \naccount is granted, you can find a step-by-step curation guide to help \nyou proceed, for manual data entry or for batch data upload.  You can keep \nyour data in private status until a time when you wish to make it public.\n[Batch Data Submission:](/QTLdb/doc/batchdata)\nA useful \nalternative to curate large amounts of data is to upload them in batches \nfor our team to help out with a streamlined process. Prepare your data in \nrequired formats described in the\n[Minimum Required \nInformation Guideline](/QTLdb/doc/minfo)\nin\n[three simple steps](/QTLdb/doc/batchdata)\nto proceed.\n[Video Tutorials:](/QTLdb/doc/videotut)\nVideo tutorials to show how to use newly developed \ndatabase tools to access and analyze information stored in the Animal QTLdb.\n[Frequently Asked Questions:](/QTLdb/faq)\nA general user's guide in forms of \nquestions and answers addressing common questions such as how to access \ndata, often related with various web tools, functions, access points and/or \nroutes to get to certain data, etc.\n**[REFERENCES:](/QTLdb/publications)**\nZhi-Liang Hu, Carissa A. Park, and James M. Reecy (2022).\n[Bringing\nthe Animal QTLdb and CorrDB into the future: meeting new challenges and providing\nupdated services](https://academic.oup.com/nar/article/50/D1/D956/6437998)\n.\n_Nucleic Acids Research, Volume 50, Issue D1, Pages D956–D961_\n.\nDOI:\n[10.1093/nar/gkab1116](https://doi.org/10.1093/nar/gkab1116)\nZhi-Liang Hu, Carissa A. Park, and James M. Reecy (2019).\n[Building\na livestock genetic and genomic information knowledgebase through integrative developments\nof Animal QTLdb and CorrDB](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gky1084/5165267?guestAccessKey=ea63e53b-24cf-4ee7-923f-2e919184b8a6)\n.\n_Nucleic Acids Research, Volume 47, Issue D1,\n8 January 2019, Pages D701–D710_\n. DOI:\n[10.1093/nar/gky1084](https://doi.org/10.1093/nar/gky1084)\nZhi-Liang Hu, Carissa A. Park, and James M. Reecy (2018).\n[Development\nof Animal QTLdb and CorrDB: Resynthesizing Big Data to Improve Meta-analysis of Genetic\nand Genomic Information](/QTLdb/publications/2018WCGALP.pdf)\n.\n_The 11th World Congress on Genetics Applied to\nLivestock Production (WCGALP). New Zealand, February 11-16, 2018._\nZhi-Liang Hu, Carissa A. Park and James M. Reecy (2016).\n[Developmental\nprogress and current status of the Animal QTLdb](http://nar.oxfordjournals.org/content/44/D1/D827)\n.\n_Nucleic Acids Research,\n44 (D1): D827-D833_\n. DOI:\n[10.1093/nar/gkv1233](https://dx.doi.org/10.1093/nar/gkv1233)\nZhi-Liang Hu, Carissa A. Park, Xiao-Lin Wu and James M. Reecy (2013).\n[Animal\nQTLdb: an improved database tool for livestock animal QTL/association data dissemination\nin the post-genome era](http://nar.oxfordjournals.org/content/41/D1/D871.full)\n.\n_Nucleic Acids Research, 41 (D1): D871-D879_\n;\nDOI:\n[10.1093/nar/gks1150](https://dx.doi.org/10.1093%2Fnar%2Fgks1150)\nZhi-Liang Hu, Carissa A. Park, Eric R. Fritz and James M. Reecy (2010).\n[QTLdb:\nA Comprehensive Database Tool Building Bridges between Genotypes and Phenotypes](/QTLdb/publications/2010WCGALP.pdf)\n.\n_Invited Lecture with full paper published electronically on The 9th World Congress\non Genetics Applied to Livestock Production (WCGALP). Leipzig, Germany August 1-6,\n2010_\n.\nZhi-Liang Hu and James M. Reecy (2007).\n[Animal\nQTLdb: beyond a repository - A Public Platform for QTL Comparisons and Integration\nwith Diverse Types of Structural Genomic Information](https://doi.org/10.1007/s00335-006-0105-8)\n.\n_Mammalian Genome,\nVolume 18(1), 1-4 (2007)_\n. DOI:\n[10.1007/s00335-006-0105-8](https://doi.org/10.1007/s00335-006-0105-8)\nZhi-Liang Hu, Eric Ryan Fritz and James M. Reecy (2007).\n[AnimalQTLdb:\na livestock QTL database tool set for positional QTL information mining and beyond](https://doi.org/10.1093/nar/gkl946)\n.\n_Nucleic Acids Research, 2007, 35 (Database issue):D604-D609_\n."
+    }
+  ]
+}

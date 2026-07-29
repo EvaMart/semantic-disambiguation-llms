@@ -1,0 +1,125 @@
+{
+  "case_id": "tagcleaner__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/tagcleaner/None/None",
+    "created_at": "2025-04-02T15:43:20.514227",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:36:50.732003",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/tagcleaner//",
+        "source_url": "https://sourceforge.net/projects/tagcleaner"
+      }
+    ],
+    "data": {
+      "name": "tagcleaner",
+      "type": null,
+      "version": [],
+      "label": [
+        "tagcleaner"
+      ],
+      "links": [],
+      "webpage": [
+        "http://tagcleaner.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/tagcleaner"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/tagcleaner",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "TagCleaner is an application that is able to automatically detect and efficiently remove tag sequences from metagenomic datasets. It is easily configurable and provides a user-friendly interface."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/tagcleaner/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://tagcleaner.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:21:09.247282+00:00",
+      "content": "TagCleaner. For cleaner sequences.\n# Detect and trim your tag sequencesfrom your sequence data.\n## The TagCleaner tool can be used to automatically detect and efficiently remove tag sequences (e.g. WTA tags) from genomic and metagenomic datasets. It is easily configurable and provides a user-friendly interface.\n### Input interface\nThe user can either input a data ID to access already processed data or input a new sequence file and the tag sequences, if available.\n### Interactive tag prediction\nThe estimated tag sequence is shown below the nucleotide frequency plot and frequency range and median plot. The user can change the tag sequence using the functionality of the graphical interface.\n### Output interface\nThe output interface provides input information, a graphical representation of the number of mismatches, and filter and download options.\n#### News and Updates\n_Here you will find release notes and news related to TagCleaner._\n### 10 / 2013\n**Release of version 0.16:**\nSupport tag prediction in mixed-case sequences.\n**Release of version 0.15:**\nFix warnings during tag prediction.\n### 08 / 2013\n**Release of version 0.14:**\nFixed issue with line width parameter not being set. Fix warnings with defined statements.\n### 06 / 2013\n**Release of version 0.13:**\nFixed issue that generated warnings when the trimmed sequence is zero-length. Modified filename check to prevent endless loop. Other minor fixes.\n### 10 / 2011\n**Release of version 0.12:**\nAdded matrix \"exact\" to allow trimming of ambiguous bases without considering the ambiguity code.\n### 09 / 2011\n**Barcode splitter:**\nAdded a Perl script to separate FASTA/FASTQ files by barcodes allowing errors. The file and readme is avilable under Downloads -> misc.\n### 04 / 2011\n**Release of version 0.11:**\nAdded support for ambiguous characters in the input sequences (thanks to Dave Messina from Stockholm for the suggestion). Character matching can be set based on three predefined matrices (new option -matrix). Non-IUPAC characters for nucleic acids are mismatched by default.\n### 03 / 2011\n**Release of version 0.10:**\nFixed issue in tag detection for unknown shifts. Added File::Path for legacy support.\n### 02 / 2011\n**Release of version 0.9:**\nFirst release of standalone version. Web version now uses standalone version in backend. Improved tag detection. New features for the splitting of concatenated fragments and tag repeats. Filter options are now limited as filtering should be performed using PRINSEQ tool after trimming. Web version now allows FASTQ input and output and the processing of larger input files.\n### 09 / 2010\nRelease web-0.7: Fixed issue in tag detection when no shifts can be found and for parsing FASTQ files with no information in '+' header line.\n### 06 / 2010\nRelease web-0.6: Added new function to tag sequence detection interface: \"Use as 3'-end\". Added Javascript function to check for tag sequence length to restrict tag sequences to max 64 bp.\n### 05 / 2010\nRelease web-0.5: Fixed \"substr outside of string\" during detection of tag sequence repeats.\nRelease web-0.4: Fixed cross browser issues. Added new functions to tag sequence detection (\"Reset to prediction\" and \"Clear all\")."
+    },
+    {
+      "url": "https://sourceforge.net/projects/tagcleaner",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:21:11.277191+00:00",
+      "project_metadata": {
+        "description": "TagCleaner is an application that is able to automatically detect and efficiently remove tag sequences from metagenomic datasets. It is easily configurable and provides a user-friendly interface.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/tagcleaner/activity/",
+              "/p/tagcleaner/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Ftagcleaner%2F"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 3.0 (GPLv3)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow TagCleaner\nTagCleaner Web Site",
+            "hrefs": [
+              "http://tagcleaner.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof TagCleaner!",
+            "hrefs": [
+              "/projects/tagcleaner/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nLanguages\nEnglish\nIntended Audience\nEnd Users/Desktop, Healthcare Industry, Science/Research\nUser Interface\nCommand-line, Console/Terminal, Web-based\nRegistered\n2010-04-23",
+            "hrefs": []
+          }
+        ]
+      }
+    }
+  ]
+}

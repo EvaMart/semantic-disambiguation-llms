@@ -1,0 +1,68 @@
+{
+  "case_id": "maxquant__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/maxquant/cmd/1.6.10.43+galaxy3,toolshed/maxquant/cmd/1.6.10.43+galaxy3",
+    "data": {
+      "name": "maxquant",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.6.10.43+galaxy3"
+      ],
+      "label": [
+        "MaxQuant"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nMaxQuant is a quantitative proteomics software package designed for analyzing large mass-spectrometric data sets. \n\nThis tool is a wrapper for MaxQuant v1.6.10.43. The current version of the wrapper only supports a reduced set of parameters, but another version of the tool that gets its parameters directly from a mqpar.xml file is available, too.\n\n**Input files**\n\n- Thermo raw, mzML, mzXMLfiles (in parameter group section)\n\n    - The datatype of all files has to be either 'thermo.raw', 'mzML' or 'mzXML'. Make sure to specify the correct datatype either during upload to Galaxy or afterwards (edit attributes --> datatypes)\n- Fasta file: specify parse rules according to your fasta file (header). Some examples for different fasta headers:  \n\n                ::\n\n                                            identifier parse rule     description parse rule\n\n                    Uniprot identifier          >.*\\|(.*)\\|           >.*\\|.*\\|[^ ]+ (.*) OS\n\n                    NCBI accession              >(gi\\|[0-9]*)\n\n                    IPI accession               >IPI:([^\\| .]*)\n\n                    Everything after '>'        >(.*)\n\n                    Up to first space           >([^ ]*)\n\n                    Up to first tab character   >([^\\t]*)\n\n\n- Optional files:\n\n    - Tabular file with experimental design template:\n\n        - Currently four columns are needed: Name, Fraction, Experiment and PTM. The headers must have this exact naming. Name and Experiment are abitrary strings, Fraction is an integer or emtpy, PTM is either 'True', 'False' or empty. Consider you uploaded files named File1.mzxml, ..., File5.mzxml. This is a (syntactically) correct experimental design template:\n\n                ::\n\n                    Name     Fraction    Experiment   PTM\n                    File1        1          E1       False\n                    File2        2          E1       False\n                    ghost       234        none\n                    File3        3          E1       False\n                    File4                   E2       True\n                    File5                   E1\n\n        - This is the counter-example with one error per line:\n\n                ::\n\n                    Name     Fraction    Experiment   PTM\n                    File1       1           E1        no  (wrong PTM value)\n                    File2.mzxml 1           E2            (filename with extension)\n                    File3       f3          E1            (fraction not an integer)\n                    File4       1                         (missing experiment)\n                                                          (File5 missing)\n\n**Parameter Options**\n\n- Quantitation methods (in section parameter groups)\n\n    - label free (LFQ): Protein intensity will be reported as 'LFQ intensity' columns in the proteinGroups table\n    - label based: quantifies MS1 labelled samples ('SILAC', 'Dimethyl', 'ICAT', 'ICPL', 'mTRAQ', '18 O')\n\n        - for two channels: choose options from light and heavy sections\n        - for three channels: choose options from light, medium and heavy sections\n    - reporter ion ms2: quantifies conventional isobaric labelling samples. Either use the pre-defined labellings with correction factors set to 0 or specify a custom labelling\n- PTXQC quality control: quality control software creates an automatic quality control pdf report \n\n\n**Output files**\n\nDifferent output file options are available, most of them are part of the MaxQuant txt directory.\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79530d3b8acd1a2f9b314",
+        "67e6c2484737f0977933710b",
+        "67c7952fd3b8acd1a2f9b313"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,132 @@
+{
+  "case_id": "conifer__all__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/conifer/None/None",
+    "created_at": "2025-04-02T15:43:15.318620",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:34:30.671285",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/conifer//",
+        "source_url": "https://sourceforge.net/projects/conifer"
+      }
+    ],
+    "data": {
+      "name": "conifer",
+      "type": null,
+      "version": [],
+      "label": [
+        "conifer"
+      ],
+      "links": [],
+      "webpage": [
+        "http://conifer.sf.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/conifer"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/conifer",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CoNIFER uses exome sequencing data to find copy number variants (CNVs) and genotype the copy-number of duplicated genes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/conifer/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://conifer.sf.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:26:37.912404+00:00",
+      "content": "### Copy Number Inference From Exome Reads\n**CoNIFER uses exome sequencing data to find copy number variants (CNVs) and genotype the copy-number of duplicated genes.**\nAs exome capture reactions are subject to strong and systematic capture biases between sample batches,\nwe implemented\n[singular value decomposition](http://en.wikipedia.org/wiki/Singular_value_decomposition)\n(SVD) to eliminate these biases in exome data.\nCoNIFER offers the ability to mix exome sequence from multiple experimental runs by eliminating batch biases. \nTogether with a short read aligner such as\n[mrsFAST](http://mrsfast.sourceforge.net)\nwhich can align reads to multiple locations, CoNIFER can robustly detect rare CNVs and estimate the copy number of duplicated genes up to ~8 copies with current exome capture kits.\n**To get started right away, read the[quick start guide](quickstart.html).**\n### News:\n07.11.2011\n**Critical CoNIFER v0.2.2 Update**\nAll CoNIFER users should update to this version of CoNIFER, as it fixes a bug in the RPKM algorithm where all bam files were considered to have a fixed number (10,000,000) of reads. This upgrade may change the output from outputs generated using version v0.2.1, but should be compatible with earlier versions. CoNIFER can be downloaded from\n[HERE](download.html)\n.\n07.11.2011\n**CoNIFER v0.2.1 Update**\nThis is primarily an incremental update and fixes a variety of issues, especially pertaining to contig and probe naming. In addition, a new option to visualze the scree plot has been added (use --plot_scree filename.png). It can be downloaded from\n[HERE](download.html)\n.\n05.17.2011\n**New CoNIFER Version Released (v0.2)**\nIt can be downloaded from\n[HERE](download.html)\n. This version has completely overhauled the workflow and pipeline for CoNIFER. All of the analysis is now done in a single step, and all the data is conveniently stored in a single HDF5 container file. Additionally, new plot routines have been added for better visualization of the results. This version of CoNIFER is the first beta release and is subject to the GPL license. See the updated\n[quickstart](quickstart.html)\nand\n[tutorial](tutorial.html)\npages for more information.\n05.15.2011\n**CoNIFER update to be released this week**\nBased on feedback from initial alpha and beta testers, a new version of CoNIFER will be released this week. The new version will be significantly faster, streamline processing, and improve data export and graphing options.\n05.14.2011\n**CoNIFER manuscript now available atGenome ResearchAdvanced Online Publication!**\n[Krumm et al. 2012. Copy number variation detection and genotyping from exome sequence data. Genome Research, doi:10.1101/gr.138115.112](http://genome.cshlp.org/content/early/2012/05/14/gr.138115.112.abstract)\n### How does CoNIFER work?\nBriefly, CoNIFER calculates the number of sequencing reads that align to exons and then calculates a normalized RPKM (Mortazavi et al.) value. Each RPKM value is normalized by median and standard deviation across the analyzed population.\nThe Z-RPKM values are inputted into the SVD transformation (\n[try interactive SVD demo]()\n), which removes systematic bias. The final SVD-ZRPKM signal is then smoothed and the duplication/deletion breakpoints are found using a threshold algorithm.\n<>\n### Can I use it?\n**Yes!**\nCoNIFER is currently implemented as a small collection of python scripts availabe for public use. Head over to\n[downloads](download.html)\nto get the latest version. CoNIFER requires Python version 2.6 or later, and requires at minimum the numpy library. Additionally, pysam is required to calculate RPKM values from bed files and matplotlib is required for graphing and plotting. For more details, see the\n[quick start guide](quickstart.html)\nor the\n[tutorial](tutorial.html)\n.\n### More Resources\n[CoNIFER Sourceforge page](https://sourceforge.net/p/conifer/home/Home/)\n[Submit Bugs and Feature Requests](https://sourceforge.net/p/conifer/tickets/)\n[MrsFAST Short Read Aligner](http://mrsfast.sf.net)"
+    },
+    {
+      "url": "https://sourceforge.net/projects/conifer",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T22:26:40.308297+00:00",
+      "project_metadata": {
+        "description": "CoNIFER uses exome sequencing data to find copy number variants (CNVs) and genotype the copy-number of duplicated genes.",
+        "sections": [
+          {
+            "text": "Features\nCan integrate exomes from multiple capture experiments\nSVD normalization eliminates systematic bias and noise",
+            "hrefs": []
+          },
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/conifer/activity/",
+              "/p/conifer/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fconifer%2F"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 3.0 (GPLv3)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow CoNIFER\nCoNIFER Web Site",
+            "hrefs": [
+              "http://conifer.sf.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof CoNIFER!",
+            "hrefs": [
+              "/projects/conifer/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nScience/Research\nUser Interface\nCommand-line\nProgramming Language\nPython\nRelated Categories\nPython Bio-Informatics Software\nRegistered\n2011-10-24",
+            "hrefs": [
+              "/directory/bio-informatics/python/",
+              "/directory/python/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

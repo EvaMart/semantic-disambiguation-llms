@@ -1,0 +1,146 @@
+{
+  "case_id": "nastiseq__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/nastiseq/cmd/1.0",
+    "created_at": "2025-04-02T12:06:21.178488",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:16:36.898602",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/nastiseq/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "nastiseq",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "NASTIseq"
+      ],
+      "links": [],
+      "webpage": [
+        "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "To identify cis-NATs using ssRNA-seq, a new computational method was developed based on model comparison that incorporates the inherent variable efficiency of generating perfectly strand-specific libraries."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence feature table format",
+          "uri": "http://edamontology.org/format_2548",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence tag profile",
+            "uri": "http://edamontology.org/data_2535"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence feature table format",
+          "uri": "http://edamontology.org/format_2548",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence features",
+            "uri": "http://edamontology.org/data_1255"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www-huber.embl.de/users/anders/DESeq/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "de.NBI-RBC",
+          "email": "rbc@denbi.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "Uwe.Ohler@mdc-berlin.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence feature detection",
+          "uri": "http://edamontology.org/operation_0253"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a22fd3b8acd1a2f9b519"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/nastiseq/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:35:10.158160+00:00",
+      "content": "Are you sure you want to delete:\n****\n<< NASTIseq >>  ?\n<<\n[YES](/page/del/104/)\n>>       <<\n[NO](#)\n>>\n# NASTIseq\n## **Integrated detection of natural antisense transcripts using strand-specific RNA sequencing data**\n### **About:**\nPairs of RNA molecules transcribed from partially or entirely complementary loci are called cis-natural antisense transcripts (cis-NATs), and they play key roles in the regulation of gene expression in many organisms. A promising experimental tool for profiling sense and antisense transcription is strand-specific RNA sequencing (ssRNA-seq). To identify cis-NATs using ssRNA-seq, we developed a new computational method based on model comparison that incorporates the inherent variable efficiency of generating perfectly strand-specific libraries. Applying the method to new ssRNA-seq data from whole root and cell-type specific Arabidopsis libraries confirmed most of the known cis-NAT pairs and identified hundreds of additional cis-NAT pairs.\n**Publication:**\nSong Li, Louisa Liberman, Neelanjan Mukherjee, Philip N. Benfey, Uwe Ohler. (2013).\n[Integrated detection of natural antisense transcripts using strand-specific RNA sequencing data.](http://www.ncbi.nlm.nih.gov/pubmed/23816784)\nGenome Research.\n**Requirements**\nR version '2.15.2' or higher. R is a free and popular statistical software that can be downloaded\n[here](http://www.r-project.org/)\n.\nDESeq version '1.10.1'. DESeq is a\n[bioconductor](http://www.bioconductor.org/)\npackage for count data analysis using negative bionomial distribution. To install DESeq, follow the instruction\n[here](http://www-huber.embl.de/users/anders/DESeq/)\n.\nROCR version '1.0.2'. ROCR is an R package for classifier visualization. Download ROCR\n[here](http://rocr.bioinf.mpi-sb.mpg.de/)\n### **Download**\nPackage Source for Linux Users:\n[NASTIseq_1.0.tar.gz](../../../files/duke/NASTIseq/NASTIseq_1.0.tar.gz)\nWindows Users:\n[NASTIseq_1.0.zip](../../../files/duke/NASTIseq/NASTIseq_1.0.zip)\n**Installation**\n* Download and install the required R, ROCR and DESeq package.\n* Download the source code for NASTIseq from the link above.\n* Linux:In the directory where you downloaded the source code, simply type \"R CMD INSTALL NASTIseq_1.0.tar.gz\".Or within an active R session, type:> install.packages('NASTIseq_1.0.tar.gz',repos=NULL,type='source')> library(NASTIseq)\n* Windows:From the pull-down menu, click on \"Packages->Install Packages from local zip file\", and then select the downloaded file NASTIseq_1.0.zip\n### **Repository**\nNASTISeq is part of the\n[Berlin RNA toolbox](https://github.com/BIMSBbioinfo/bimsbbioinfo.github.io/blob/master/rna.markdown)\n.\nThe source code can be found on github:\n[https://github.com/bgruening/galaxytools/tree/master/tools/rna_tools/nastiseq](https://github.com/bgruening/galaxytools/tree/master/tools/rna_tools/nastiseq)\nand as part of the bioconda libarby:\n[https://anaconda.org/bioconda/r-nastiseq](https://anaconda.org/bioconda/r-nastiseq)"
+    },
+    {
+      "url": "http://www-huber.embl.de/users/anders/DESeq/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:35:13.566796+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

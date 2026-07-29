@@ -1,0 +1,158 @@
+{
+  "case_id": "opensegspim__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/opensegspim/app/None",
+    "created_at": "2025-04-02T12:10:47.950508",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:36:45.263234",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/opensegspim/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "opensegspim",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "OpenSegSPIM"
+      ],
+      "links": [],
+      "webpage": [
+        "http://opensegspim.weebly.com/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "3D automatic quantitative analysis tool for Single Plane Illumination Microscopy data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "faq",
+          "url": "http://opensegspim.weebly.com/faq.html",
+          "content": null
+        },
+        {
+          "type": "training_material",
+          "url": "http://opensegspim.weebly.com/uploads/5/0/4/6/50468261/opensegspim_user_guide.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "BSD-3-Clause",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Laurent Gole",
+          "email": "lgole@imcb.a-star.edu.sg",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Weimiao Yu",
+          "email": "wmyu@imcb.a-star.edu.sg",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Sohail Ahmed",
+          "email": "sohail.ahmed@imb.a-star.edu.sg",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Imaging",
+          "uri": "http://edamontology.org/topic_3382"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Zoology",
+          "uri": "http://edamontology.org/topic_3500"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Deisotoping",
+          "uri": "http://edamontology.org/operation_3629"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829d710e2f3aa0b3b88b5"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/opensegspim/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://opensegspim.weebly.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:43:42.180912+00:00",
+      "content": "## About\n**OpenSegSPIM**\nis an open access and user friendly  3-D automatic quantitative analysis tool for nuclei and cell membranes. It is designed to be as accessible as possible.\n## OpenSegSPIM\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\nThe software is designed to extract quantitative relevant information   from SPIM image stacks, such as the number of nuclei/cells and provide   quantitative measurement (Volume, sphericity, distance, intensity) on   Light Sheet Microscopy (LSM) images. Typically, it is a useful   quantitative analysis tool for different biological samples such as   Neurospheres, Zebrafish embryos, Drosophila embryos, Skin sample, Mouse   embryos and other organotypic cell culture.\nThe OpenSegSPIM pipeline (see Figure 1)  consists of a succession of step each one being enabled once the previous step has been completed. To provide a simple interface OpenSegSPIM minimizes the number of parameters without loss of segmentation quality. Furthermore, parameter input is an interactive process. For example, image smoothing is done in a few steps and the user only needs to measure the diameter of the nuclei. To facilitate the difficult step of parameter tuning the intermediate results are visualized in real time and can be evaluated.\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\n﻿\nHave a look at the\n[Gallery](/gallery.html)\nto see examples of Processed Embryo and Cells aggregate.\n﻿\n﻿\n﻿\nOr go directly to the\n[Download](/download.html)\npage to download OpenSegSPIM."
+    },
+    {
+      "url": "http://opensegspim.weebly.com/faq.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:43:47.079359+00:00",
+      "content": "### How to install OpenSegSPIM?\ndownload the setup file .  double click and follow instructed steps. OpenSegSPIM requires to first install the Matlab runtime library (included in the setup file).  Error may appear if the computer already have a matlab runtime library that doesn't correspond to the Matlab version (R2011a) used to deploy the binary file. Make sure you have the Right version of the MCR.\n### Why is the image enhancement step too slow?\n1. May be due to a too large nuclei. typically with a 10x to 40x (Typical for LSFM) nuclei should be in the 10 to 30 pix range. If resolution is high and nuclei are larger, both the noise removal as well as the smoothing part may take longer time\n### How to edit seeds manually\nU can edit seeds manually after a full process of the data, the add seeds and remove seeds toolbar will be made enable after the Analysis. click on an existing seed to remove it or click on an empty space to add a new seed. after editing all the seeds reprocess the segmentation and analysis part to see the new result\n### How to batch process my files\nThe files to be batch processed should be data that are similar (typically a time lapses) first process one of the stack (i.e a reference stack) separately in order to get the setting files. Once user have processed one stack , the batch process will use the settings file to automatically choose all parameter.The batch process cannot take into account any manual seeds editing done on the reference stack.\n### How to reload previously segmented images\nThe Validation push button allow you to reload a previously processed stack. Click on Validation and select the \"segmentedfill.tif\" or \"Nucleisegmented2.tif\" File. \nIt will automatically load back the Results, allowing you to manually edit or reprocess the result."
+    },
+    {
+      "url": "http://opensegspim.weebly.com/uploads/5/0/4/6/50468261/opensegspim_user_guide.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:43:50.462692+00:00",
+      "content": ""
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "case_id": "ms__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/ms/cmd/None",
+    "created_at": "2025-04-02T12:56:52.639205",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:02:53.921469",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ms/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ms",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "ms"
+      ],
+      "links": [],
+      "webpage": [
+        "http://home.uchicago.edu/~rhudson1/source/mksamples.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Monte Carlo computer program is available to generate samples drawn from a population evolving according to a Wright-Fisher neutral model. The program assumes an infinite-sites model of mutation, and allows recombination, gene conversion, symmetric migration among subpopulations, and a variety of demographic histories. The samples produced can be used to investigate the sampling properties of any sample statistic under these neutral models."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://uchicago.app.box.com/s/l3e5uf13tikfjm7e1il1eujitlsjdx13",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Not licensed",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "rr-hudson@uchicago.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Population genetics",
+          "uri": "http://edamontology.org/topic_3056"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Systems biology",
+          "uri": "http://edamontology.org/topic_2259"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Modelling and simulation",
+          "uri": "http://edamontology.org/operation_2426"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828f810e2f3aa0b3b8108"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ms/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://home.uchicago.edu/~rhudson1/source/mksamples.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:41:03.412903+00:00",
+      "content": "# ms ( A program for generating samples under neutral models. )\nHere is a\n[LINK](https://uchicago.box.com/s/l3e5uf13tikfjm7e1il1eujitlsjdx13)\nto source  code and documentation for the program \"ms\" and \"msHOT\".  ms is described in:\nHudson, R. R. (2002) Generating samples under a Wright-Fisher neutral model. Bioinformatics 18:337-8,\nwhich is the proper citation for \"ms\".  Full documentation is in the file msdoc.pdf.   This pdf\nfile and all source code for ms are in the  archive, ms.tar at the above link.\nDownload this tar file and type \"tar xvf ms.tar\", then type \"cd msdir\", then type \"./clms\" and you should be\nready to go.  Type \"./ms\n\" for usage.\nNote this is a new version (released Oct 14, 2007).  This version fixes some problems that were occurring\nwith ms in Windows.    Also the ms.tar file contains several examples of calling ms from R to\ncarry out Bayesian analyses.\nGarrett Hellenthal and Matthew Stephens have produced a version of ms that allows hotspots of\nrecombination and gene conversion. The program, msHOT, is described in:\nHellenthal, G and M. Stephens. msHOT: modifying Hudson's ms simulator to incorporate crossover and\ngene conversion hotspots. Bioinformatics. 2007 Feb 15;23(4):520-1.\nInstructions and source code for msHOT can be found at the same link given above."
+    },
+    {
+      "url": "https://uchicago.app.box.com/s/l3e5uf13tikfjm7e1il1eujitlsjdx13",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:41:05.493167+00:00",
+      "content": "JavaScript is currently disabled in your browser. You must have JavaScript enabled to take full advantage of Box."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "case_id": "gmv__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/gmv/cmd/None",
+    "created_at": "2025-04-02T11:59:01.960654",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:47:06.200086",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gmv/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gmv",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GMV"
+      ],
+      "links": [],
+      "webpage": [
+        "https://code.google.com/p/gmv/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The pipeline runs PRODIGAL gene predictions on all genomes, runs pan-reciprocal BLAST, and identifies ortholog sets. For a set of orthologous genes, if the positions of the PRODIGAL selected starts coincide in a multiple sequence alignment, they are accepted. If they do not coincide, a consistent start position is sought where a majority of the highest-scoring PRODIGAL selected sites coincide. If such a position is found, it is accepted, and the predictions are changed for the outlying genes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://code.google.com/archive/p/gmv/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "mewall@lanl.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Nucleic acid sites",
+          "uri": "http://edamontology.org/topic_3511"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene prediction",
+          "uri": "http://edamontology.org/operation_2454"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Multiple sequence alignment",
+          "uri": "http://edamontology.org/operation_0492"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827eb10e2f3aa0b3b774a"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gmv/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://code.google.com/p/gmv/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:28:50.131695+00:00",
+      "content": "The Google Code Archive requires JavaScript to be enabled in your browser."
+    },
+    {
+      "url": "https://code.google.com/archive/p/gmv/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:28:52.322571+00:00",
+      "content": "The Google Code Archive requires JavaScript to be enabled in your browser."
+    }
+  ]
+}

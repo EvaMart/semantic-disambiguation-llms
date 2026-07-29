@@ -1,0 +1,301 @@
+{
+  "case_id": "genomedata__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/genomedata/cmd/1.7.2,bioconda_recipes/genomedata/cmd/1.7.4,github/genomedata/None/1.7.3,github/genomedata/None/1.7.4",
+    "data": {
+      "name": "genomedata",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.6.0",
+        "1.7.4",
+        "1.7.1",
+        "1.5.0",
+        "1.7.0",
+        "1.7.2",
+        "1.7.3"
+      ],
+      "label": [
+        "genomedata",
+        "Genomedata"
+      ],
+      "links": [],
+      "webpage": [
+        "https://genomedata.hoffmanlab.org/",
+        "http://genomedata.hoffmanlab.org/"
+      ],
+      "download": [
+        "https://pypi.org/packages/source/g/genomedata/genomedata-1.7.4.tar.gz",
+        "https://pypi.io/packages/source/g/genomedata/genomedata-1.7.2.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/hoffmangroup/genomedata",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/g/genomedata/genomedata-1.7.2.tar.gz",
+        "https://pypi.org/packages/source/g/genomedata/genomedata-1.7.4.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tools for accessing large amounts of genomic data.",
+        "The Genomedata format for storing large-scale functional genomics data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "ucsc-bigwigtobedgraph >=377",
+        "python",
+        "pytables >=3.4.3",
+        "hdf5",
+        "pybigwig",
+        "setuptools",
+        "bedtools",
+        "six",
+        "path",
+        "textinput",
+        "path.py"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/genomedata/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/genomedata/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://genomedata.hoffmanlab.org/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        },
+        {
+          "name": "GPL-2.0-or-later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Michael M. Hoffman",
+          "email": "",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79fc4d3b8acd1a2f9b45a"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://genomedata.hoffmanlab.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:45:55.394419+00:00",
+      "content": "# Genomedata\nHoffman MM, Buske OJ, Noble WS.\n    2010.\n[The Genomedata format for\n      storing large-scale functional genomics\n      data](http://bioinformatics.oxfordjournals.org/content/26/11/1458.full)\n.\n_Bioinformatics,_\n**26**\n(11):1458-1459;\n    doi:10.1093/bioinformatics/btq164\nGenomedata is a format for efficient storage of multiple tracks of\n    numeric data anchored to a genome. The format allows fast random\n    access to hundreds of gigabytes of data, while retaining a small disk\n    space footprint. We have also developed utilities to load data into\n    this format. A reference implementation in Python and C components is\n    available here under the GNU General Public License.\n## Installation\nTo install Genomedata, you must have\n[HDF5](https://www.hdfgroup.org/HDF5/)\nand Python 3.9 (or later) installed on your\n    system. Genomedata can then be installed using the following command on your\n    Linux/Unix based system*:\npip install genomedata\nFor more detailed instructions on how to install Genomedata, see the\n[documentation](#documentation-section)\nlinked below.\n* We have only tested this software on Linux and Mac systems.\n  We would love to extend our support to other systems in the future,\n  and we would gladly accept any contributions toward this end.\n  Specicially, we have successfully installed Genomedata on the\n  following platforms:\n* RHEL5/i686,x86_64\n* RHEL4/x86_64\n* Debian 4.0 (etch)/x86_64\n* Mac OS X/intel\n## Documentation\nGenomedata is briefly described in the\n_Bioinformatics_\napplication note cited and linked at the top of this page.\nThe application's documentation is available in three formats:\n## Source code\n## Assemblies\nReference assemblies can be downloaded from the\n[National Center for Biotechnology Information](http://www.ncbi.nlm.nih.gov/)\n[FTP site](ftp://ftp.ncbi.nlm.nih.gov/genomes/)\n.\n    On the FTP Site, there is the current\n[human reference genome assembly, hg38](ftp://ftp.ncbi.nlm.nih.gov/genomes/H_sapiens/Assembled_chromosomes/agp/)\n.\n#### In the latest release:\n1.7.4:\n* required python is now >=3.10 for PyTables compatibility\n* replace deprecated pkg_resources\n\n1.7.3:\n* replace deprecated .isdir and .isfile path API uses with is_dir and is_file\n  from version 16.12\n* add numpy 2.0 compatibilty\n\n1.7.2:\n* required Python is now >=3.9\n* fixed consistency in array shape output when track indexing on bigWig files\n\n1.7.1:\n* fix array dimensionality consistency for summary statistics on bigWig files\n* add debug representation for chromosomes for bigWig files\n\n1.7.0:\n* adapted existing python interface to open bigWig files\n\n1.6.0:\n* required Python is now >=3.7\n* genomedata-load-data: changed to a python script with a c-extension\n\n1.5.0:\n* genomedata-load-data: fix bad error message when loading process fails\n* genomedata-load-seq: add chromsome name mapping based on assembly reports\n\n1.4.4:\n* fixed pkg-config output encoding when finding HDF5 directories\n\n1.4.3:\n* fixed genomedata script entry points for Python 3\n\n1.4.2:\n* added compatibilty for Python 3\n* genomedata-load-seq: adjacent AGP entries are merged into a single supercontig\n* Use pkg-config during setup to determine paths to HDF5 directories\n* Removed forked-path dependency, added Path.py\n\n1.4.1:\n* genomedata-hard-mask: fix verbosity line not outputting to stderr\n* genomedata-load-data: fix hdf5 group leak\n\n1.4.0:\n* genomedata-close-data: chunk metadata now truncates telomeres and trims large\n  gaps between supercontigs\n* genomedata-load-data: new option for masking data with --maskfile\n* genomedata-hardmask: new command added to filter out track regions\n* hardmask_data: new python interface to filter out track regions\n* Genome: add ability to open archives for writing\n* genomedata-load-seq: AGP are now correctly loaded regardless of filename and\n  may be concatenated together\n* genomedata-load-seq: fix assertion failure on argument parsing when loading\n  fasta sequence (thanks to Kate Cook)\n* genomedata-load: fix agp files not being recognized from this entry point\n* docs: clarified that agp files cannot be combined\n* docs: warned users that globs must be quoted to be parsed by genomedata-load\n\n1.3.6:\n* `sizes` command added to `genomedata-info` (Jay Hesselberth)\n* Updated installation instructions for installing with PyTables 3.1.1\n* toward python3 compatibility (Jay Hesselberth)\n  - genomedata now requires python 2.7+\n  - moved from `optparse` to `argparse` throughout\n  - package-wide `__version__` lets modules report true version number\n  - __future__ imports added to all modules and python3 `print()`\n    functions\n\n1.3.5:\n* Removed platform specific builds from distribution\n\n1.3.4:\n\n* fixed bug related to updated PyTables\n* compile works with HDF5 setups even when they were built\n  --with-default-api-version=v16\n* doc fixes\n* fixed DeprecatingWarnings associated with PyTables 3.0\n* updated dependency to PyTables >= 3.0\n\n1.3.3:\n\n* genomedata-query: new command that prints data from a Genomedata archive for your\n  non-Python scripting needs (thanks to Max Libbrecht)\n* genomedata-histogram: new command that prints histograms from a Genomedata archive\n  (combination of a new module by Max Libbrecht and an old module by Michael Hoffman)\n* genomedata-info: add \"contigs\" subcommand (thanks to Max Libbrecht)\n* genomedata-info: friendlier error when unsupported command name used\n* genomedata-load-data: friendlier errors when invalid BED3+1/bedGraph data supplied\n* genomedata-load-seq: always makes chromosome and supercontig\n  coordinates with unsigned 32-bit integers instead of system int\n* genomedata-load-data: more detailed error message when initial file open fails\n* genomedata-load-data: bugfix\n* now compile with -Wextra\n* doc fixes\n\n1.3.2:\n\n* API: now allow array of tracks. For example: chromosome[245:270, array([7, 5])]\n\n1.3.1:\n\n* API: now allow lists of tracks when directly accessing chromosome data, for example:\n  chromosome[245:270, [\"data1\", \"data3\"]] or chromosome[245:270, [7, 5]]\n* genomedata-load-seq: add --assembly option which supports AGP files,\n  to allow avoid loading seq while still dealing with assembly gaps\n  properly\n* genomedata-load: now supports --assembly and --sizes options\n* genomedata-load-assembly: alias for genomedata-load-seq.\n  genomedata-load-seq will be deprecated in the future\n* genomedata-load-data: now support DOS-style line endings (\"\\r\n\")\n* genomedata-load: print genomedata-load-data error code on failure\n* genomedata-load-data: print more informative messages when ignoring data\n* genomedata-load: all diagnostics messages to stderr\n* genomedata-load: some diagnostics now include timestamp so we can\n  see where performance bottlenecks are\n* genomedata-load: more descriptive error messages\n* genomedata-load-seq: print more descriptive error message when\n  attempting to load sequence from a non-FASTA file\n* genomedata-load: fixed issue 10: now compiles on gcc 4.6.2\n* docs: add links to source code\n* docs: genomedata-load: sequence \"option\" is mandatory. In a future\n  version, we should change this to an argument to reflect this.\n* test: add tests for DOS-style line-endings\n\n1.3.0:\n\n* genomedata supercontigs are no longer guaranteed to have seq data\n* add --sizes option to genomedata-load-seq, to allow avoid loading seq\n* Genome.add_track_continuous() has a significant performance\n  improvement. This also means that genomedata-open-data will run much\n  faster, as well as genomedata-load-data on fresh tracks\n* fix bug where genomedata-load-seq didn't work\n* fix bug where directory genomedata archive didn't work with only one chromosome\n\n1.2.3:\n\n* allow use with PyTables >=2.2\n* new command: genomedata-info: \"genomedata-info tracknames ARCHIVE\"\n  prints the tracknames for ARCHIVE\n* Genome.format_version will now return 0 when files are missing a\n  genomedata_format_version attribute\n* Genome.__init__: future-proof to future versions of file format by throwing an error\n* tests: add regression tests, lots of changes\n* docs: add man pages\n\n1.2.2:\n\n* genomedata-load: will now support track filenames with \"=\" in the names\n* genomedata-load: now supports UNIX glob wildcards as arguments to -s\n* genomedata-load-data: allow other delimiters besides space for\n  variableStep and fixedStep, allow wiggle_0 track specification\n* genomedata-load-data, genomedata-load: remove unused --chunk-size option\n* genomedata-close-data: fix bug where chunk_starts, chunk_ends not\n  written for supercontigs with zero present data\n* installation: move from path.py to forked-path\n* docs: fixed small errors\n* various: removed exclamation marks from error messages. It's not *that* exciting.\n* some portability improvements\n* tests: improve unit test interface\n\n1.2.1:\n\n* Fixed an installation bug where HDF5 installations later in\n  LIBRARY_PATH might override those specified first, leading to\n  linking errors during build.\n## Example scripts\n[genomedata_random_access.py](performance/scripts/genomedata_random_access.py)\n: Given genomic positions on stdin, prints the corresponding data\n  values for a set of tracks in a Genomedata collection.\n[genomedata_offline_random_access.py](performance/scripts/genomedata_offline_random_access.py)\n: Similar to genomedata_random_access.py, except the full set of\n  input positions is first read, sorted, and then Genomedata is scanned\n  for these locations. Close to constant-time performance in the number\n  of input positions.\n## Support\nThere is a moderated\n[genomedata-announce mailing list](https://listserv.utoronto.ca/cgi-bin/wa?A0=genomedata-announce-l)\nthat you can subscribe to for information on new releases of Genomedata.\nThere is also a\n[genomedata-users mailing list](https://listserv.utoronto.ca/cgi-bin/wa?A0=genomedata-l)\nfor general discussion and questions about the use of the Genomedata system.\nIf you want to report a bug or request a feature, please do so using\n    the\n[Genomedata\n      issue tracker](https://github.com/hoffmangroup/genomedata/issues)\n.\nFor other support with Genomedata, or to provide feedback, please e-mail\n    Michael. We are interested in all comments regarding the\n    package and the ease of use of installation and documentation.\ngenomedata-users mailing list"
+    },
+    {
+      "url": "http://genomedata.hoffmanlab.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:45:58.714105+00:00",
+      "content": "# Genomedata\nHoffman MM, Buske OJ, Noble WS.\n    2010.\n[The Genomedata format for\n      storing large-scale functional genomics\n      data](http://bioinformatics.oxfordjournals.org/content/26/11/1458.full)\n.\n_Bioinformatics,_\n**26**\n(11):1458-1459;\n    doi:10.1093/bioinformatics/btq164\nGenomedata is a format for efficient storage of multiple tracks of\n    numeric data anchored to a genome. The format allows fast random\n    access to hundreds of gigabytes of data, while retaining a small disk\n    space footprint. We have also developed utilities to load data into\n    this format. A reference implementation in Python and C components is\n    available here under the GNU General Public License.\n## Installation\nTo install Genomedata, you must have\n[HDF5](https://www.hdfgroup.org/HDF5/)\nand Python 3.9 (or later) installed on your\n    system. Genomedata can then be installed using the following command on your\n    Linux/Unix based system*:\npip install genomedata\nFor more detailed instructions on how to install Genomedata, see the\n[documentation](#documentation-section)\nlinked below.\n* We have only tested this software on Linux and Mac systems.\n  We would love to extend our support to other systems in the future,\n  and we would gladly accept any contributions toward this end.\n  Specicially, we have successfully installed Genomedata on the\n  following platforms:\n* RHEL5/i686,x86_64\n* RHEL4/x86_64\n* Debian 4.0 (etch)/x86_64\n* Mac OS X/intel\n## Documentation\nGenomedata is briefly described in the\n_Bioinformatics_\napplication note cited and linked at the top of this page.\nThe application's documentation is available in three formats:\n## Source code\n## Assemblies\nReference assemblies can be downloaded from the\n[National Center for Biotechnology Information](http://www.ncbi.nlm.nih.gov/)\n[FTP site](ftp://ftp.ncbi.nlm.nih.gov/genomes/)\n.\n    On the FTP Site, there is the current\n[human reference genome assembly, hg38](ftp://ftp.ncbi.nlm.nih.gov/genomes/H_sapiens/Assembled_chromosomes/agp/)\n.\n#### In the latest release:\n1.7.4:\n* required python is now >=3.10 for PyTables compatibility\n* replace deprecated pkg_resources\n\n1.7.3:\n* replace deprecated .isdir and .isfile path API uses with is_dir and is_file\n  from version 16.12\n* add numpy 2.0 compatibilty\n\n1.7.2:\n* required Python is now >=3.9\n* fixed consistency in array shape output when track indexing on bigWig files\n\n1.7.1:\n* fix array dimensionality consistency for summary statistics on bigWig files\n* add debug representation for chromosomes for bigWig files\n\n1.7.0:\n* adapted existing python interface to open bigWig files\n\n1.6.0:\n* required Python is now >=3.7\n* genomedata-load-data: changed to a python script with a c-extension\n\n1.5.0:\n* genomedata-load-data: fix bad error message when loading process fails\n* genomedata-load-seq: add chromsome name mapping based on assembly reports\n\n1.4.4:\n* fixed pkg-config output encoding when finding HDF5 directories\n\n1.4.3:\n* fixed genomedata script entry points for Python 3\n\n1.4.2:\n* added compatibilty for Python 3\n* genomedata-load-seq: adjacent AGP entries are merged into a single supercontig\n* Use pkg-config during setup to determine paths to HDF5 directories\n* Removed forked-path dependency, added Path.py\n\n1.4.1:\n* genomedata-hard-mask: fix verbosity line not outputting to stderr\n* genomedata-load-data: fix hdf5 group leak\n\n1.4.0:\n* genomedata-close-data: chunk metadata now truncates telomeres and trims large\n  gaps between supercontigs\n* genomedata-load-data: new option for masking data with --maskfile\n* genomedata-hardmask: new command added to filter out track regions\n* hardmask_data: new python interface to filter out track regions\n* Genome: add ability to open archives for writing\n* genomedata-load-seq: AGP are now correctly loaded regardless of filename and\n  may be concatenated together\n* genomedata-load-seq: fix assertion failure on argument parsing when loading\n  fasta sequence (thanks to Kate Cook)\n* genomedata-load: fix agp files not being recognized from this entry point\n* docs: clarified that agp files cannot be combined\n* docs: warned users that globs must be quoted to be parsed by genomedata-load\n\n1.3.6:\n* `sizes` command added to `genomedata-info` (Jay Hesselberth)\n* Updated installation instructions for installing with PyTables 3.1.1\n* toward python3 compatibility (Jay Hesselberth)\n  - genomedata now requires python 2.7+\n  - moved from `optparse` to `argparse` throughout\n  - package-wide `__version__` lets modules report true version number\n  - __future__ imports added to all modules and python3 `print()`\n    functions\n\n1.3.5:\n* Removed platform specific builds from distribution\n\n1.3.4:\n\n* fixed bug related to updated PyTables\n* compile works with HDF5 setups even when they were built\n  --with-default-api-version=v16\n* doc fixes\n* fixed DeprecatingWarnings associated with PyTables 3.0\n* updated dependency to PyTables >= 3.0\n\n1.3.3:\n\n* genomedata-query: new command that prints data from a Genomedata archive for your\n  non-Python scripting needs (thanks to Max Libbrecht)\n* genomedata-histogram: new command that prints histograms from a Genomedata archive\n  (combination of a new module by Max Libbrecht and an old module by Michael Hoffman)\n* genomedata-info: add \"contigs\" subcommand (thanks to Max Libbrecht)\n* genomedata-info: friendlier error when unsupported command name used\n* genomedata-load-data: friendlier errors when invalid BED3+1/bedGraph data supplied\n* genomedata-load-seq: always makes chromosome and supercontig\n  coordinates with unsigned 32-bit integers instead of system int\n* genomedata-load-data: more detailed error message when initial file open fails\n* genomedata-load-data: bugfix\n* now compile with -Wextra\n* doc fixes\n\n1.3.2:\n\n* API: now allow array of tracks. For example: chromosome[245:270, array([7, 5])]\n\n1.3.1:\n\n* API: now allow lists of tracks when directly accessing chromosome data, for example:\n  chromosome[245:270, [\"data1\", \"data3\"]] or chromosome[245:270, [7, 5]]\n* genomedata-load-seq: add --assembly option which supports AGP files,\n  to allow avoid loading seq while still dealing with assembly gaps\n  properly\n* genomedata-load: now supports --assembly and --sizes options\n* genomedata-load-assembly: alias for genomedata-load-seq.\n  genomedata-load-seq will be deprecated in the future\n* genomedata-load-data: now support DOS-style line endings (\"\\r\n\")\n* genomedata-load: print genomedata-load-data error code on failure\n* genomedata-load-data: print more informative messages when ignoring data\n* genomedata-load: all diagnostics messages to stderr\n* genomedata-load: some diagnostics now include timestamp so we can\n  see where performance bottlenecks are\n* genomedata-load: more descriptive error messages\n* genomedata-load-seq: print more descriptive error message when\n  attempting to load sequence from a non-FASTA file\n* genomedata-load: fixed issue 10: now compiles on gcc 4.6.2\n* docs: add links to source code\n* docs: genomedata-load: sequence \"option\" is mandatory. In a future\n  version, we should change this to an argument to reflect this.\n* test: add tests for DOS-style line-endings\n\n1.3.0:\n\n* genomedata supercontigs are no longer guaranteed to have seq data\n* add --sizes option to genomedata-load-seq, to allow avoid loading seq\n* Genome.add_track_continuous() has a significant performance\n  improvement. This also means that genomedata-open-data will run much\n  faster, as well as genomedata-load-data on fresh tracks\n* fix bug where genomedata-load-seq didn't work\n* fix bug where directory genomedata archive didn't work with only one chromosome\n\n1.2.3:\n\n* allow use with PyTables >=2.2\n* new command: genomedata-info: \"genomedata-info tracknames ARCHIVE\"\n  prints the tracknames for ARCHIVE\n* Genome.format_version will now return 0 when files are missing a\n  genomedata_format_version attribute\n* Genome.__init__: future-proof to future versions of file format by throwing an error\n* tests: add regression tests, lots of changes\n* docs: add man pages\n\n1.2.2:\n\n* genomedata-load: will now support track filenames with \"=\" in the names\n* genomedata-load: now supports UNIX glob wildcards as arguments to -s\n* genomedata-load-data: allow other delimiters besides space for\n  variableStep and fixedStep, allow wiggle_0 track specification\n* genomedata-load-data, genomedata-load: remove unused --chunk-size option\n* genomedata-close-data: fix bug where chunk_starts, chunk_ends not\n  written for supercontigs with zero present data\n* installation: move from path.py to forked-path\n* docs: fixed small errors\n* various: removed exclamation marks from error messages. It's not *that* exciting.\n* some portability improvements\n* tests: improve unit test interface\n\n1.2.1:\n\n* Fixed an installation bug where HDF5 installations later in\n  LIBRARY_PATH might override those specified first, leading to\n  linking errors during build.\n## Example scripts\n[genomedata_random_access.py](performance/scripts/genomedata_random_access.py)\n: Given genomic positions on stdin, prints the corresponding data\n  values for a set of tracks in a Genomedata collection.\n[genomedata_offline_random_access.py](performance/scripts/genomedata_offline_random_access.py)\n: Similar to genomedata_random_access.py, except the full set of\n  input positions is first read, sorted, and then Genomedata is scanned\n  for these locations. Close to constant-time performance in the number\n  of input positions.\n## Support\nThere is a moderated\n[genomedata-announce mailing list](https://listserv.utoronto.ca/cgi-bin/wa?A0=genomedata-announce-l)\nthat you can subscribe to for information on new releases of Genomedata.\nThere is also a\n[genomedata-users mailing list](https://listserv.utoronto.ca/cgi-bin/wa?A0=genomedata-l)\nfor general discussion and questions about the use of the Genomedata system.\nIf you want to report a bug or request a feature, please do so using\n    the\n[Genomedata\n      issue tracker](https://github.com/hoffmangroup/genomedata/issues)\n.\nFor other support with Genomedata, or to provide feedback, please e-mail\n    Michael. We are interested in all comments regarding the\n    package and the ease of use of installation and documentation.\ngenomedata-users mailing list"
+    },
+    {
+      "url": "https://github.com/hoffmangroup/genomedata",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:46:01.899089+00:00",
+      "repo_metadata": {
+        "id": 256294955,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyNTYyOTQ5NTU=",
+        "name": "genomedata",
+        "full_name": "hoffmangroup/genomedata",
+        "private": false,
+        "owner": {
+          "login": "hoffmangroup",
+          "id": 13810039,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzODEwMDM5",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13810039?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/hoffmangroup",
+          "html_url": "https://github.com/hoffmangroup",
+          "followers_url": "https://api.github.com/users/hoffmangroup/followers",
+          "following_url": "https://api.github.com/users/hoffmangroup/following{/other_user}",
+          "gists_url": "https://api.github.com/users/hoffmangroup/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/hoffmangroup/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/hoffmangroup/subscriptions",
+          "organizations_url": "https://api.github.com/users/hoffmangroup/orgs",
+          "repos_url": "https://api.github.com/users/hoffmangroup/repos",
+          "events_url": "https://api.github.com/users/hoffmangroup/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/hoffmangroup/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/hoffmangroup/genomedata",
+        "description": "The Genomedata format for storing large-scale functional genomics data.",
+        "fork": false,
+        "url": "https://api.github.com/repos/hoffmangroup/genomedata",
+        "forks_url": "https://api.github.com/repos/hoffmangroup/genomedata/forks",
+        "keys_url": "https://api.github.com/repos/hoffmangroup/genomedata/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/hoffmangroup/genomedata/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/hoffmangroup/genomedata/teams",
+        "hooks_url": "https://api.github.com/repos/hoffmangroup/genomedata/hooks",
+        "issue_events_url": "https://api.github.com/repos/hoffmangroup/genomedata/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/hoffmangroup/genomedata/events",
+        "assignees_url": "https://api.github.com/repos/hoffmangroup/genomedata/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/hoffmangroup/genomedata/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/hoffmangroup/genomedata/tags",
+        "blobs_url": "https://api.github.com/repos/hoffmangroup/genomedata/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/hoffmangroup/genomedata/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/hoffmangroup/genomedata/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/hoffmangroup/genomedata/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/hoffmangroup/genomedata/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/hoffmangroup/genomedata/languages",
+        "stargazers_url": "https://api.github.com/repos/hoffmangroup/genomedata/stargazers",
+        "contributors_url": "https://api.github.com/repos/hoffmangroup/genomedata/contributors",
+        "subscribers_url": "https://api.github.com/repos/hoffmangroup/genomedata/subscribers",
+        "subscription_url": "https://api.github.com/repos/hoffmangroup/genomedata/subscription",
+        "commits_url": "https://api.github.com/repos/hoffmangroup/genomedata/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/hoffmangroup/genomedata/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/hoffmangroup/genomedata/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/hoffmangroup/genomedata/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/hoffmangroup/genomedata/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/hoffmangroup/genomedata/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/hoffmangroup/genomedata/merges",
+        "archive_url": "https://api.github.com/repos/hoffmangroup/genomedata/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/hoffmangroup/genomedata/downloads",
+        "issues_url": "https://api.github.com/repos/hoffmangroup/genomedata/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/hoffmangroup/genomedata/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/hoffmangroup/genomedata/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/hoffmangroup/genomedata/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/hoffmangroup/genomedata/labels{/name}",
+        "releases_url": "https://api.github.com/repos/hoffmangroup/genomedata/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/hoffmangroup/genomedata/deployments",
+        "created_at": "2020-04-16T18:18:16Z",
+        "updated_at": "2025-09-02T15:27:22Z",
+        "pushed_at": "2025-11-21T18:33:14Z",
+        "git_url": "git://github.com/hoffmangroup/genomedata.git",
+        "ssh_url": "git@github.com:hoffmangroup/genomedata.git",
+        "clone_url": "https://github.com/hoffmangroup/genomedata.git",
+        "svn_url": "https://github.com/hoffmangroup/genomedata",
+        "homepage": "https://genomedata.hoffmanlab.org/",
+        "size": 5553,
+        "stargazers_count": 2,
+        "watchers_count": 2,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 42,
+        "license": {
+          "key": "gpl-2.0",
+          "name": "GNU General Public License v2.0",
+          "spdx_id": "GPL-2.0",
+          "url": "https://api.github.com/licenses/gpl-2.0",
+          "node_id": "MDc6TGljZW5zZTg="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 42,
+        "watchers": 2,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "hoffmangroup",
+          "id": 13810039,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzODEwMDM5",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13810039?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/hoffmangroup",
+          "html_url": "https://github.com/hoffmangroup",
+          "followers_url": "https://api.github.com/users/hoffmangroup/followers",
+          "following_url": "https://api.github.com/users/hoffmangroup/following{/other_user}",
+          "gists_url": "https://api.github.com/users/hoffmangroup/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/hoffmangroup/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/hoffmangroup/subscriptions",
+          "organizations_url": "https://api.github.com/users/hoffmangroup/orgs",
+          "repos_url": "https://api.github.com/users/hoffmangroup/repos",
+          "events_url": "https://api.github.com/users/hoffmangroup/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/hoffmangroup/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 1,
+        "subscribers_count": 2
+      },
+      "readme_content": "============\r\n Genomedata\r\n============\r\nby Michael Hoffman <michael.hoffman at utoronto dot ca>\r\n\r\n.. image:: https://img.shields.io/pypi/v/genomedata.png\r\n    :target: https://pypi.python.org/pypi/genomedata/\r\n    :alt: Latest Version\r\n\r\nDescription\r\n===========\r\nGenomedata is both a format for efficient storage of multiple tracks of\r\nnumeric data anchored to a genome and a python interface to genomic datasets.\r\nThe file format allows fast random access to hundreds of gigabytes of data, \r\nwhile retaining a small disk space footprint. We have also developed utilities\r\nto load data into this format.\r\n\r\nSpecifically, the genomedata package provides access to genome-scale data,\r\neither using an HDF5_ container or a bigWig_ file.\r\n\r\n.. _HDF5: http://www.hdfgroup.org/\r\n.. _bigWig: http://www.genome.ucsc.edu/goldenPath/help/bigWig.html\r\n\r\nPlease see the following URL (and linked documentation) for information,\r\ninstallation, and support: https://hoffmanlab.org/proj/genomedata/\r\n\r\nDocumentation\r\n=============\r\n\r\nLive documentation based on this repository can be found on `Read the Docs`_.\r\n\r\n.. _Read the Docs: http://genomedata.readthedocs.io/en/latest/\r\n\r\nLicense\r\n========\r\nGenomedata is free software: you can redistribute it and/or modify it under the terms of version 2 of the GNU General Public License as published by the Free Software Foundation.\r\n\r\nGenomedata is distributed in the hope that it will be useful, but WITHOUT\r\nANY WARRANTY; without even the implied warranty of MERCHANTABILITY or\r\nFITNESS FOR A PARTICULAR PURPOSE."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/genomedata/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:46:03.374834+00:00",
+      "content": "1.7.4-1\n,\n1.7.4-0\n,\n1.7.3-2\n,\n1.7.3-1\n,\n1.7.3-0\n,\n1.7.2-2\n,\n1.7.2-1\n,\n1.7.2-0\n,\n1.7.1-0\n,\n1.7.4-1\n,\n1.7.4-0\n,\n1.7.3-2\n,\n1.7.3-1\n,\n1.7.3-0\n,\n1.7.2-2\n,\n1.7.2-1\n,\n1.7.2-0\n,\n1.7.1-0\n,\n1.7.0-0\n,\n1.6.0-1\n,\n1.6.0-0\n,\n1.5.0-3\n,\n1.5.0-2\n,\n1.5.0-1\n,\n1.5.0-0\n,\n1.4.4-6\n,\n1.4.4-5\n,\n1.4.4-4\n,\n1.4.4-3\n,\n1.4.4-1\n,\n1.4.4-0\n,\n1.4.1-3\n,\n1.4.1-2\n,\n1.4.1-0\n,\n1.4.0-1\n,\n1.4.0-0\n,\n1.3.6-0\n,\n1.3.5-0"
+    }
+  ]
+}

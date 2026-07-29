@@ -1,0 +1,66 @@
+{
+  "case_id": "proteomiqonpeptidedb__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/proteomiqon_peptidedb/cmd/0.0.7,toolshed/proteomiqon_peptidedb/cmd/0.0.7",
+    "data": {
+      "name": "proteomiqon_peptidedb",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.0.7"
+      ],
+      "label": [
+        "ProteomIQon PeptideDB"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Creates a peptide database in the SQLite format."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \nIntroduction\n------------\nMS-based shotgun proteomics estimates protein abundances using a proxy: peptides. \nAn established method to identify acquired MS/MS spectra is the comparison of each spectrum with peptides in a reference database. \n\nWhat It Does\n------------\nThe PeptideDB tool helps to create peptide databases by in silico digestion given proteome information in the FASTA format and a set of parameters \nthat allow the user to mimic conditions of their specific experiment. \nThe created database stores peptide protein relationships in a SQLite database which can then be supplied to other ProteomIQon tools.\n\nFurther Reading\n---------------\nAdditional information about the tool can be found in the `documentation <https://csbiology.github.io/ProteomIQon/tools/PeptideDB.html>`_.\n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

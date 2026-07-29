@@ -1,0 +1,259 @@
+{
+  "case_id": "imagene__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/imagene/cmd/None",
+    "created_at": "2025-04-02T12:01:51.706335",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:01:53.301130",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/imagene/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "imagene",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "ImaGene"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/mfumagalli/ImaGene"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A convolutional neural network to quantify natural selection from genomic data.\n\nImaGene implements a supervised machine learning algorithm to predict natural selection and estimate selection coefficients from population genomic data. Specifically, it uses a convolutional neural network (CNN) which takes as input haplotypes for a population and locus of interest. It outputs confusion matrices as well as point estimates of the selection coefficient along with its posterior distribution and various metrics of confidence."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Matteo Fumagalli",
+          "email": "m.fumagalli@imperial.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Population genetics",
+          "uri": "http://edamontology.org/topic_3056"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sorting",
+          "uri": "http://edamontology.org/operation_3802"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82cc710e2f3aa0b3b98c0"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/imagene/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/mfumagalli/ImaGene",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:33:04.078178+00:00",
+      "repo_metadata": {
+        "id": 163835368,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNjM4MzUzNjg=",
+        "name": "ImaGene",
+        "full_name": "mfumagalli/ImaGene",
+        "private": false,
+        "owner": {
+          "login": "mfumagalli",
+          "id": 2207497,
+          "node_id": "MDQ6VXNlcjIyMDc0OTc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2207497?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/mfumagalli",
+          "html_url": "https://github.com/mfumagalli",
+          "followers_url": "https://api.github.com/users/mfumagalli/followers",
+          "following_url": "https://api.github.com/users/mfumagalli/following{/other_user}",
+          "gists_url": "https://api.github.com/users/mfumagalli/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/mfumagalli/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/mfumagalli/subscriptions",
+          "organizations_url": "https://api.github.com/users/mfumagalli/orgs",
+          "repos_url": "https://api.github.com/users/mfumagalli/repos",
+          "events_url": "https://api.github.com/users/mfumagalli/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/mfumagalli/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/mfumagalli/ImaGene",
+        "description": "Estimation of population genetic parameters using deep learning",
+        "fork": false,
+        "url": "https://api.github.com/repos/mfumagalli/ImaGene",
+        "forks_url": "https://api.github.com/repos/mfumagalli/ImaGene/forks",
+        "keys_url": "https://api.github.com/repos/mfumagalli/ImaGene/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/mfumagalli/ImaGene/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/mfumagalli/ImaGene/teams",
+        "hooks_url": "https://api.github.com/repos/mfumagalli/ImaGene/hooks",
+        "issue_events_url": "https://api.github.com/repos/mfumagalli/ImaGene/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/mfumagalli/ImaGene/events",
+        "assignees_url": "https://api.github.com/repos/mfumagalli/ImaGene/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/mfumagalli/ImaGene/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/mfumagalli/ImaGene/tags",
+        "blobs_url": "https://api.github.com/repos/mfumagalli/ImaGene/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/mfumagalli/ImaGene/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/mfumagalli/ImaGene/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/mfumagalli/ImaGene/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/mfumagalli/ImaGene/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/mfumagalli/ImaGene/languages",
+        "stargazers_url": "https://api.github.com/repos/mfumagalli/ImaGene/stargazers",
+        "contributors_url": "https://api.github.com/repos/mfumagalli/ImaGene/contributors",
+        "subscribers_url": "https://api.github.com/repos/mfumagalli/ImaGene/subscribers",
+        "subscription_url": "https://api.github.com/repos/mfumagalli/ImaGene/subscription",
+        "commits_url": "https://api.github.com/repos/mfumagalli/ImaGene/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/mfumagalli/ImaGene/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/mfumagalli/ImaGene/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/mfumagalli/ImaGene/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/mfumagalli/ImaGene/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/mfumagalli/ImaGene/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/mfumagalli/ImaGene/merges",
+        "archive_url": "https://api.github.com/repos/mfumagalli/ImaGene/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/mfumagalli/ImaGene/downloads",
+        "issues_url": "https://api.github.com/repos/mfumagalli/ImaGene/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/mfumagalli/ImaGene/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/mfumagalli/ImaGene/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/mfumagalli/ImaGene/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/mfumagalli/ImaGene/labels{/name}",
+        "releases_url": "https://api.github.com/repos/mfumagalli/ImaGene/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/mfumagalli/ImaGene/deployments",
+        "created_at": "2019-01-02T11:59:31Z",
+        "updated_at": "2026-01-09T22:43:44Z",
+        "pushed_at": "2025-04-02T13:26:55Z",
+        "git_url": "git://github.com/mfumagalli/ImaGene.git",
+        "ssh_url": "git@github.com:mfumagalli/ImaGene.git",
+        "clone_url": "https://github.com/mfumagalli/ImaGene.git",
+        "svn_url": "https://github.com/mfumagalli/ImaGene",
+        "homepage": "",
+        "size": 155297,
+        "stargazers_count": 29,
+        "watchers_count": 29,
+        "language": "Jupyter Notebook",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 9,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "deep-learning",
+          "neural-network",
+          "population-genomics"
+        ],
+        "visibility": "public",
+        "forks": 9,
+        "open_issues": 0,
+        "watchers": 29,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 9,
+        "subscribers_count": 4
+      },
+      "readme_content": "# ImaGene\n\n**ImaGene** is a supervised machine learning algorithm to predict natural selection and estimate selection coefficients from population genomic data.\nIt can be used to estimate any parameter of interest from an evolutionary population genetics model.\n\n**ImaGene** implements a convolutional neural network (CNN) which takes as input haplotypes of a _locus_ of interest for a population.\nIt outputs confusion matrices as well as point estimates of the selection coefficient (or any parameter of interest) along with its posterior distribution and various metrics of confidence.\n\n### Citation\n\nThe original manuscript can be found [here](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2927-x) and it is open access.\nYou should cite it as:\n\nTorada, L., Lorenzon, L., Beddis, A. _et al_. ImaGene: a convolutional neural network to quantify natural selection from genomic data. _BMC Bioinformatics_ __20__, 337 (2019)\n\ndoi:10.1186/s12859-019-2927-x\n\nand you can download the citation file in [.ris](citeme.ris) or [.json](citeme.json) format.\n\nRelated studies from the group are on [balancing selection](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.13379), [adaptive introgression](https://elifesciences.org/articles/64669), and a [review](https://doi.org/10.1093/gbe/evad008) paper.\n\n### Download and installation\n\nWe provide examples on how to run **ImaGene** on your local machine, on Google Colab or Google Cloud in the `Tutorials` folder.\nBelow are instructions to download and install **ImaGene** on your local machine or server.\n\nDownload the repository using git.\n```\ngit clone https://github.com/mfumagalli/ImaGene\n```\n\n**ImaGene** runs under Python3 and it is interfaced with [tensorflow](https://www.tensorflow.org) and [keras](https://keras.io/).\nWe recommend using [mamba](https://mamba.readthedocs.io/en/latest/) to set the environment and take care of all dependencies.\nThere are detailed instructions on how to download conda for [linux](https://conda.io/docs/user-guide/install/linux.html) and [macOS](https://conda.io/docs/user-guide/install/macos.html).\nA suitable environment can be created with\n\n`mamba create -n ImaGene python=3 tensorflow=2 keras=2 numpy scipy scikit-image scikit-learn matplotlib pydot arviz jupyter jupyterlab -y`\n\nActivate the environment with \n\n`mamba activate ImaGene`\n\nand pip-install _protobuf_ with\n\n`pip3 install --force --no-deps protobuf`\n\nYou can deactivate the environment with\n\n`mamba deactivate`.\n\n\n**ImaGene** receives training data in _msms_.\nUnless you have already generated training data, you are required to download _msms_ separately following the instructions [here](https://www.mabs.at/publications/software-msms/downloads/).\nFollow the link, download the .zip folder and extract it.\nThe .jar file of interest will be in the `lib` folder.\nThere are no requirements for msms to be installed in a specific folder.\nHowever, _msms_ requires java to be installed.\nOn unix Debian systems just type `sudo apt-get update && apt-get upgrade; sudo apt-get install default-jdk`\nOtherwise follow the link [here](https://www.java.com/en/download/) if you need to install java on other systems.\nRemember that java must be in your /usr/bin folder.\nIn unix systems you can create a symbolic link with `ln -s ~/Downloads/java-XXX/jre/bin/java /usr/bin/java`, as an example.\n\n### Usage\n\nPlease look at the jupyter notebook `01_binary.ipynb` (or the corresponding `Colab` version) for a tutorial on how to use **ImaGene** for predicting natural selection with a simple binary classification.\nWe also provide examples on how **ImaGene** can be used for multiclass classification in `02_multiclass.ipynb` and `03_multiclass_for_continuous.ipynb` and for regression in `04_regression.ipynb` (or the corresponding `Colab` versions).\n\nFinally, we provide an utility `generate_dataset.sh` to quickly generate simulations with _msms_ to be used for training. \nThis script takes an input file with all parameters needed for the simulations.\nAn example of this file is `params.txt` and tutorials show how to run such simulations in practice.\nMore information can be found in the tutorials.\n\nThe folder `Reproduce` contains all scripts used for the analyses shown in the manuscript.\n\n### Contributors (in alphabetical order)\n\n- main: [Matteo Fumagalli](https://www.qmul.ac.uk/sbbs/staff/matteo-fumagalli.html)\n- others (in alphabetical order): Alice Beddis, Ulas Isildak, Sirimar (Nook) Laosinwattana, Lucrezia Lorenzon, Jacky Pui Chung Siu, Luis Torada\n\n\n"
+    }
+  ]
+}

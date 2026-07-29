@@ -1,0 +1,116 @@
+{
+  "case_id": "varlinker__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/varlinker/cmd/0.1.0",
+    "created_at": "2026-03-18T17:29:01.523816",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T00:10:40.955781",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/varlinker/cmd/0.1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "varlinker",
+      "type": "cmd",
+      "version": [
+        "0.1.0"
+      ],
+      "label": [
+        "varlinker"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/IBCHgenomic/varlinker"
+      ],
+      "download": [
+        "https://github.com/IBCHgenomic/varlinker/releases/download/v0.1.0/varlinker.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/IBCHgenomic/varlinker",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://github.com/IBCHgenomic/varlinker/releases/download/v0.1.0/varlinker.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Parallel threaded variant linker."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/varlinker/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/varlinker/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/varlinker/cmd/0.1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/IBCHgenomic/varlinker",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:56:07.274983+00:00",
+      "repo_metadata": null,
+      "readme_content": null
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/varlinker/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:56:08.277042+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nvarlinker\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nvarlinker\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nvarlinker\n:\n<\ntag\n>\n(see\n[varlinker/tags](https://quay.io/repository/biocontainers/varlinker?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/varlinker/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/varlinker/README.html)"
+    }
+  ]
+}

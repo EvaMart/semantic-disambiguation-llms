@@ -1,0 +1,68 @@
+{
+  "case_id": "smina__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/smina/cmd/1.0,toolshed/smina/cmd/1.0",
+    "data": {
+      "name": "smina",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "smina"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Scoring and Minimization with AutoDock Vina."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n        \n************\nDescription\n************\n\nA fork of AutoDock Vina that is customized to better support scoring function development and high-performance energy minimization. smina is maintained by David Koes at the University of Pittsburgh and is not directly affiliated with the AutoDock project.\n\n******\nHelp\n******\n    **Input:**\n      --receptor arg         rigid part of the receptor (PDBQT)\n      --flex arg             flexible side chains, if any (PDBQT)\n      --ligand arg           ligand(s)\n      --flexres arg          flexible side chains specified by comma separated list \n                             of chain:resid\n      --flexdist_ligand arg  ligand to use for flexdist\n      --flexdist arg         set all side chains within specified distance to \n                             flexdist_ligand to flexible\n    \n    **Search space:**\n      --center_x arg        X coordinate of the center\n      --center_y arg        Y coordinate of the center\n      --center_z arg        Z coordinate of the center\n      --size_x arg          size in the X dimension (Angstroms)\n      --size_y arg          size in the Y dimension (Angstroms)\n      --size_z arg          size in the Z dimension (Angstroms)\n      --autobox_ligand arg  ligand to use for autobox\n      --autobox_add arg     amount of buffer space to add to auto-generated box \n                            (default +4 on all six sides)\n      --no_lig              no ligand; for sampling/minimizing flexible residues\n    \n    **Output (optional):**\n      --out_flex                   write output file for flexible receptor residues\n      --log                        optionally, write log file\n      --atom_terms                 optionally write per-atom interaction term values\n      --atom_term_data             embedded per-atom interaction terms in output sd data\n    \n    **Scoring and minimization options:**\n      --scoring arg                specify alternative builtin scoring function\n      --custom_scoring arg         custom scoring function file\n      --custom_atoms arg           custom atom type parameters file\n      --score_only                 score provided ligand pose\n      --local_only                 local search only using autobox (you probably \n                                   want to use --minimize)\n      --minimize                   energy minimization\n      --randomize_only             generate random poses, attempting to avoid \n                                   clashes\n      --minimize_iters arg         number iterations of steepest descent; default \n                                   scales with rotors and usually isn't sufficient \n                                   for convergence\n      --accurate_line              use accurate line search\n      --minimize_early_term        stop minimization before convergence conditions \n                                   are fully met\n      --approximation arg          approximation (linear, spline, or exact) to use\n      --factor arg                 approximation factor: higher results in a \n                                   finer-grained approximation\n      --force_cap arg              max allowed force; lower values more gently \n                                   minimize clashing structures\n      --user_grid arg              Autodock map file for user grid data based \n                                   calculations\n      --user_grid_lambda arg       scales user_grid and functional scoring\n      --print_terms                print all available terms with default \n                                   parameterizations\n      --print_atom_types           print all available atom types\n    \n    **Misc (optional):**\n      --cpu arg                  the number of CPUs to use (the default is to try \n                                 to detect the number of CPUs or, failing that, use\n                                 1)\n      --seed arg                 explicit random seed\n      --exhaustiveness arg       exhaustiveness of the global search (roughly \n                                 proportional to time)\n      --num_modes arg            maximum number of binding modes to generate\n      --energy_range arg         maximum energy difference between the best binding\n                                 mode and the worst one displayed (kcal/mol)\n      --min_rmsd_filter arg      rmsd value used to filter final poses to remove \n                                 redundancy\n      --addH arg                 automatically add hydrogens in ligands (on by \n                                 default)\n\n        \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c795c2d3b8acd1a2f9b324"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

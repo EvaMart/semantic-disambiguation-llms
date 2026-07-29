@@ -1,0 +1,72 @@
+{
+  "case_id": "planttribeskaksanalysis__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/plant_tribes_kaks_analysis/cmd/1.0.4.0,toolshed/plant_tribes_kaks_analysis/cmd/1.0.4.0",
+    "data": {
+      "name": "plant_tribes_kaks_analysis",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.4.0"
+      ],
+      "label": [
+        "KaKsAnalysis"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Estimates paralogous and orthologous pairwise synonymous (Ks) and non-synonymous (Ka) substitution rates."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nThis tool is one of the PlantTribes collection of automated modular analysis pipelines for comparative and evolutionary analyses\nof genome-scale gene families and transcriptomes.  This tool estimates paralogous and orthologous pairwise synonymous (Ks) and\nnon-synonymous (Ka) substitution rates for a set of gene coding sequences either produced by the AssemblyPostProcessor tool or\nfrom an external source.  Optionally, the resulting set of estimated Ks values can be clustered into components using a mixture\nof multivariate normal distributions to identify significant duplication event(s) in a species or a pair of species.\n\n-----\n\n * **Required options**\n\n  - **Coding sequences for the first species** - coding sequence fasta file for the first species either produced by the AssemblyPostProcessor tool or from an external source selected from your history.\n  - **Protein sequences for the first species** - corresponding protein sequence fasta files for the first species either produced by the AssemblyPostProcessor tool or from an external source selected from your history.\n  - **Type of sequence comparison** - pairwise sequence comparison to determine homologous pairs.  This can be either paralogous for self-species comparison or orthologous for cross-species comparison.  Cross-species comparison requires input for the second species.\n\n * **Other options**\n\n  - **Coding sequences for the second species** - coding sequence fasta file for the second species either produced by the AssemblyPostProcessor tool or from an external source selected from your history.  This option is required only for orthologous comparison.\n  - **Protein sequences for the second species** - corresponding protein sequence fasta files for the second species either produced by the AssemblyPostProcessor tool or from an external source selected from your history.  This option is required only for orthologous comparison.\n\n  - **Determine for cross-species orthologs using** - select option for blast orthology.\n\n    - **reciprocal best BLAST** - use the default stringent reciprocal BLAST package for orthology assignment.\n    - **conditional reciprocal best BLAST** - use the CRB-BLAST package for orthology assignment which increases sensitivity to orthology comparisons and determines additional cross-species orthologs that are being left out by the defaul stringent reciprocal BLAST.\n\n  - **Alignment coverage configuration** - select 'Yes' to set the minimum allowable alignment coverage length between homologous pairs.  PlantTribes uses global codon alignment match score to determine the pairwise alignment coverage.  By default, the match score is set to 0.5 if 'No' is selected.\n\n    - **match score** - number of base matches in a pairwise sequence alignment divided by the length of shorter sequence.  Positions in the alignment corresponding to gaps are not considered.  The score is restricted to the range 0.3 - 1.0.\n\n  - **Species rates recalibration configuration** - select 'Yes' to recalibrate synonymous substitution rates of a species using a predetermined evolutionary rate.  Recalibration evolutionary rate can be determined from a species tree inferred from a collection of conserved single copy genes from taxa of interest as described in [7].  Rate recalibration applies only to paralogous comparisons.\n\n    - **recalibration rate** - a predetermined evolutionary recalibration rate.\n\n  - **PAML codeml configuration** - select 'Yes' to enable selection of a PAML codeml control file to carry out maximum likelihood analysis of protein-coding DNA sequences using codon substitution models.  Template file \"codeml.ctl.args\" can be found in the scaffold data installed into Galaxy via the PlantTribes Scaffolds Download Data Manager tool, and are also available at the PlantTribes GitHub `repository`_.  Default settings shown in the template are used if 'No' is selected.\n  - **Rates clustering configuration** - select 'Yes' to estimate clusters of synonymous substitution rates using a mixture of multivariate normal distributions which represent putative duplication event(s).\n\n    - **Number of components** - number of components to include in the normal mixture model.\n\n  - **Lower limit synonymous substitution rates configuration** - select 'Yes' to set the minimum allowable synonymous substitution rate to use in the normal mixtures cluster analysis to exclude young paralogs that arise from normal gene births and deaths in a genome.\n\n    - **Minimum rate** - minimum allowable synonymous substitution rate.\n\n  - **Upper limit synonymous substitution rates configuration** - select 'Yes' to set the maximum allowable synonymous substitution rate to use in the normal mixtures cluster analysis to exclude likely ancient paralogs in a genome.\n\n    - **Maximum rate** - maximum allowable synonymous substitution rate.\n\n.. _repository: https://github.com/dePamphilis/PlantTribes/blob/master/config/codeml.ctl.args\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79634d3b8acd1a2f9b347",
+        "67c79630d3b8acd1a2f9b33e",
+        "67c79634d3b8acd1a2f9b346",
+        "67c79634d3b8acd1a2f9b348",
+        "67c7962fd3b8acd1a2f9b33a"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

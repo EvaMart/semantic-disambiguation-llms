@@ -1,0 +1,117 @@
+{
+  "case_id": "footprint__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/footprint/cmd/1.0.1",
+    "created_at": "2025-04-02T11:55:04.482676",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:54:58.907898",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/footprint/cmd/1.0.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "footprint",
+      "type": "cmd",
+      "version": [
+        "1.0.1"
+      ],
+      "label": [
+        "footprint"
+      ],
+      "links": [],
+      "webpage": [
+        "https://ohlerlab.mdc-berlin.de/software/Reproducible_footprinting_139/"
+      ],
+      "download": [
+        "http://bimsbstatic.mdc-berlin.de/ohler/asli/footprint-pipeline-1.0.1.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://bimsbstatic.mdc-berlin.de/ohler/asli/footprint-pipeline-1.0.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This is a pipeline to find transcription factor footprints in ATAC-seq or DNase-seq data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-base",
+        "bioconductor-genomicranges",
+        "r-segmented",
+        "r-gtools",
+        "r-mixtools",
+        "r-gtools",
+        "samtools ==1.1",
+        "bedtools ==2.17.0",
+        "perl",
+        "gawk"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/footprint/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/footprint/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2.0-or-later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/footprint/cmd/1.0.1"
+  },
+  "evidence": [
+    {
+      "url": "https://ohlerlab.mdc-berlin.de/software/Reproducible_footprinting_139/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:32:50.467747+00:00",
+      "content": "Are you sure you want to delete:\n****\n<< Reproducible footprinting >>  ?\n<<\n[YES](/page/del/139/)\n>>       <<\n[NO](#)\n>>\n# Reproducible footprinting\n**Requirements**\nR version '2.15.' or higher\nR libraries ‘mixtools’, ‘gtools’ and ‘GenomicRanges’\nPerl\nSAMtools version 1.1\nBEDTools version 2.17.0\n**Download**\nLinux users can download the pipeline from\n[here](http://bimsbstatic.mdc-berlin.de/ohler/asli/footprint-pipeline-1.0.1.tar.gz)\n.\n**Installation**\nExtract the contents of the downloaded archive:\ntar -xvzf footprint-pipeline-1.0.1.tar.gz\nChange into the pipeline's directory and configure:\ncd footprint-pipeline-1.0.1\n./configure --prefix=/tmp/my-test\nNote: If the necessary executables are not in the path, or their versions are incompatible with the pipeline (see the requirements section above), the full paths of the correct executables can be specified for the configuration. See below an example containing all BEDTools executables used by the pipeline, alongside SAMtools:\n./configure COVERAGEBED=/path/to/coverageBed FASTAFROMBED=/path/to/fastaFromBed BAMTOBED=/path/to/bamToBed BEDTOBAM=/path/to/bedToBam BEDTOOLS=/path/to/bedtools SAMTOOLS=/path/to/samtools --prefix=/tmp/my-test\nMake, run the test and install:\nmake\nmake check\nmake install\nNote: This will install the pipeline to /tmp/my-test directory. This can be changed by supplying the desired directory to the --prefix argument in the configuration step.\n**Usage**\nThe main executable find_footprints.sh can be found in /bin, under the specified installation directory.\nRunning \"bash find_footprints.sh\" will list the expected inputs.\nTo run the pipeline, find_footprints.sh is executed in the following way:\nbash find_footprints.sh bam_file chrom_sizes motif_coords genome_fasta factor_name bias_file peak_file no_of_components background fixed_bg\nThe arguments are explained below:\nbam_file:\nThe bam file from the ATAC-seq or DNase-seq experiment.\nchrom_sizes:\nA tab delimited file with 2 columns, where the first column is\nthe chromosome name and the second column is the chromosome\nlength for the appropriate organism and genome build.\nmotif_coords:\nA 6-column file with the coordinates of motif matches (eg\nresulting from scanning the genome with a PWM) for the\ntranscription factor of interest. The 6 columns should contain\nchromosome, start coordinate, end coordinate, name, score and\nstrand information in this order. There should not be any additional\ncolumns.The coordinates should be closed (1-based).\ngenome_fasta:\nA multi-fasta format file that contains the whole genome\nsequence for the appropriate organism and genome build. This\nfile should be indexed (eg by using samtools faidx) and placed\nin the same directory.\nfactor_name:\nThe name of the transcription factor of interest supplied by\nthe user. This is used in the naming of the output files.\nbias_file:\nA file listing the cleavage/transposition bias of the\ndifferent protocols, for all 6-mers. Provided options: ATAC,\nDNase double hit or DNase single hit protocols.\npeak_file:\nA file with the coordinates of the ChIP-seq peaks for the\ntranscription factor of interest. The format is flexible as\nlong as the first 3 columns (chromosome, start coordinate, end\ncoordinate) are present.\nno_of_components:\nTotal number of footprint and background components that\nshould be learned from the data. Options are 2 (1 fp and 1 bg)\nand 3 (2 fp and 1 bg) components.\nbackground:\nThe mode of initialization for the background\ncomponent. Options are \"Flat\" or \"Seq\". Choosing \"Flat\"\ninitializes this component as a uniform distribution. Choosing\n\"Seq\" initializes it as the signal profile that would be\nexpected solely due to the protocol bias (given by the\nbias_file parameter).\nfixed_bg:\nWhether the background component should be kept fixed. Options\nare TRUE/T or FALSE/F. Setting \"TRUE\" keeps this component\nfixed, whereas setting \"FALSE\" lets it be reestimated during\ntraining. In general, if the background is estimated from bias\n(option \"Seq\"), it is recommended to keep it fixed.\nFor instance to run the pipeline on the test data with 2 components, estimating the background from the protocol bias and keeping it fixed, execute the following command:\nbash find_footprints.sh test_data/ATAC_HEK293_hg19_chr1.bam test_data/hg19.chr1.chrom.size test_data/CTCF_motifs_hg19_chr1.bed test_data/hg19_chr1.fa CTCF SeqBias_ATAC.txt test_data/CTCF_HEK293_chip_hg19_chr1.bed 2 Seq T\nImportant note:\nPlease make sure that the \"bam_file\" and the \"motif_coords\" inputs are the only files in their respective directories. This is recommended to avoid overwriting any existing files, as the pipeline generates temporary files in these directories.\nThe pipeline outputs 4 files (in the same directory as the input \"bam_file\"):\nFile with the \".RESULTS\" extension:\nGives the results of the footprinting analysis. The first 6\ncolumns harbor the motif information (identical to the motif_coords\ninput file). The 7th column has the footprint score (log-odds of\nfootprint versus background) for each motif instance. The following\ncolumns show the probabilities for the individual footprint and\nbackground components.\nFile with the \".PARAM\" extension:\nGives the trained parameters for the footprint and background\ncomponents. It includes as many lines as components (eg the first\nline has the parameters for the first component).\nPng file named \"plot1\":\nA plot with two panels, showing the initial components above\nand the final trained components below. The plotted values for the\nfinal components are given in the .PARAM output file explained above.\nPng file named \"plot2\":\nA plot only with the final trained components. In a model where 2\ncomponents are used, this plot is identical to the bottom panel in\nplot1. When 3 components are used, this plot shows the weighted average\nof the 2 footprint components as the final footprint profile."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/footprint/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:33:08.275919+00:00",
+      "content": "## Installation[¶](#installation)\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi[¶](#pixi)\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nfootprint\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda[¶](#conda)\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nfootprint\nwith\nenvname\nbeing the name of the desired environment.\n### Container[¶](#container)\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nfootprint\n:\n<\ntag\n>\n(see\n[footprint/tags](https://quay.io/repository/biocontainers/footprint?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment[¶](#integrated-deployment)\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page[¶](#link-to-this-page)\nRender an\n<http://bioconda.github.io/recipes/footprint/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/footprint/README.html)"
+    }
+  ]
+}

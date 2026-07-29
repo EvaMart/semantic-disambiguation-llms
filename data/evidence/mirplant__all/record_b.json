@@ -1,0 +1,132 @@
+{
+  "case_id": "mirplant__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/mirplant/app/v4",
+    "created_at": "2025-04-02T12:56:38.919376",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:04:51.541238",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/mirplant/app/v4",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mirplant",
+      "type": "app",
+      "version": [
+        "v4"
+      ],
+      "label": [
+        "miRPlant"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.australianprostatecentre.org/research/software/mirplant"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "It extends miRDeep to various plant species by adopting suitable strategies to identify hairpin excision regions and hairpin structure filtering for plants."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://www.australianprostatecentre.org/SoftwareAttachments/copy2_of_manual_miRPlant.pdf",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Support",
+          "email": "j.an@qut.edu.au",
+          "maintainer": false,
+          "url": "https://www.mdc-berlin.de/1151037/en/research/research_teams/systems_biology_of_gene_regulatory_elements",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8291c10e2f3aa0b3b8259"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/mirplant/app/v4"
+  },
+  "evidence": [
+    {
+      "url": "http://www.australianprostatecentre.org/research/software/mirplant",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:39:17.366343+00:00",
+      "content": "Small RNA sequencing has been commonly used to identify novel miRNAs and their expression levels in plants. There are several miRNA identification tools for animals such as miRDeep, miRDeep2 and miRDeep*. miRDeep-P was developed from miRDeep for plants using miRDeep’s probabilistic model of miRNA biogenesis. However, it is necessary to use a different strategy to find suitable hairpin regions in the plant genome since plant miRNAs have much longer precursor miRNA than those in animal. Thus, we have developed miRPlant which extends miRDeep* to various plant species by adopting suitable strategies to identify hairpin excision regions and hairpin structure filtering for plants. Similar to miRDeep*, miRPlant does not require any third party tools such as mapping or RNA secondary structure prediction tools. In addition, miRPlant uses a graphic user interface for data input and output, and identified miRNA is displayed with all RNAseq reads in a hairpin diagram. This tool can be easily used by biologists without much computer knowledge.\n### Downloads\nnew version in sourceforge\n[http://sourceforge.net/projects/mirplant](http://sourceforge.net/projects/mirplant)\n[manual](http://www.australianprostatecentre.org/SoftwareAttachments/copy2_of_manual_miRPlant.pdf)\n### License\nPermission to use this work is granted under the\n[GNU Lesser General Public License (LGPL)](http://www.opensource.org/licenses/lgpl-2.1.php)\n.\n### Enquiries\nFor enquiries about the software please contact\n[Jiyuan An](mailto:j.an@qut.edu.au?subject=miRDeep*%20enquiry)\n(j.an@qut.edu.au) or\n[Colleen Nelson](mailto:colleen.nelson@qut.edu.au?subject=miRDeep*%20enquiry)\n(colleen.nelson@qut.edu.au)\nTel: +61 7 3443 7280\n### Related tools\nmiRDeep*, miRDeep-P,\nmiRDeepFinder, miR-PREFeR, miRDeep2, miRTRAP, MIReNA, miRanalyzer\n.\nmiRNAkey, miRTools, SeqBuster, CPSS, miRGator, targetScan, picard, samtools, miRspring, miRdentify\n### Citing miRPlant\n**An J, Lai J, Sajjanhar A, Lehman ML, Nelson CC:**\nmiRPlant: an integrated tool for identification of plant miRNA from RNA sequencing data\n**.[BMC bioinformatics2014,](http://www.biomedcentral.com/1471-2105/15/275)**\n[15](http://www.biomedcentral.com/1471-2105/15/275)\n**[(1):275](http://www.biomedcentral.com/1471-2105/15/275).**"
+    },
+    {
+      "url": "http://www.australianprostatecentre.org/SoftwareAttachments/copy2_of_manual_miRPlant.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:39:22.322447+00:00",
+      "content": ""
+    }
+  ]
+}

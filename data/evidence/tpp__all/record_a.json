@@ -1,0 +1,113 @@
+{
+  "case_id": "tpp__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/tpp/cmd/5.0.0",
+    "created_at": "2025-04-02T11:50:33.177837",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:47:13.218044",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/tpp/cmd/5.0.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "tpp",
+      "type": "cmd",
+      "version": [
+        "5.0.0"
+      ],
+      "label": [
+        "tpp"
+      ],
+      "links": [],
+      "webpage": [
+        "http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP"
+      ],
+      "download": [
+        "https://downloads.sourceforge.net/project/sashimi/Trans-Proteomic%20Pipeline%20%28TPP%29/TPP%20v5.0%20%28Typhoon%29%20rev%200/TPP_5.0.0-src.tgz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://downloads.sourceforge.net/project/sashimi/Trans-Proteomic%20Pipeline%20%28TPP%29/TPP%20v5.0%20%28Typhoon%29%20rev%200/TPP_5.0.0-src.tgz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The Trans-Proteomic Pipeline (TPP) is a collection of integrated tools for MS/MS proteomics developed at the Seattle Proteome Center. The Bioconda package includes the command-line versions of the TPP toolset. These programs include tools for validation (PeptideProphet, iProphet, ProteinProphet, Mayu) and quantification (XPRESS, ASAPRatio, Libra) as well as a number of parsers and converters (Out2XML, Mascot2XML, Tandem2XML, etc)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "perl-findbin-libs",
+        "perl-xml-parser",
+        "hardklor",
+        "zlib",
+        "bzip2"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/tpp/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/tpp/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL v. 2.0 and LGPL",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/tpp/cmd/5.0.0"
+  },
+  "evidence": [
+    {
+      "url": "http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:30:28.663797+00:00",
+      "content": "### From SPCTools\nThe Trans-Proteomic Pipeline (TPP) is a collection of integrated tools for MS/MS proteomics, developed at the SPC.\n## Overview\n</wiki/index.php?title=Image:TPP.jpg>\n## Authors and Contributors\nSee\n[TPP:Authors and Contributors](/wiki/index.php?title=TPP:Authors_and_Contributors)\n## Getting the software\nThe latest TPP version is\n**7.3.0**\n, released April 2025.\nFor support both during and after installation, you are encouraged to consult the SPC Tools newsgroups:\n### Installing on a Windows System\nThe Windows version of TPP is provided as a pre-built binary self-installing executable which can be downloaded from the SourceForge site\n[here](https://sourceforge.net/projects/sashimi/files/Trans-Proteomic%20Pipeline%20%28TPP%29/TPP%20v7.3%20%28Trade%20Wind%29%20rev%200/TPP_Setup_7.3.0.exe/download)\n.  There are also detailed instructions on how to install the latest version of TPP in the\n[TPP 5.2.0 Windows installation guide](/wiki/index.php?title=TPP:5.2_Installation)\n(instructions also apply to 6.x and 7.x versions).\n### Source Code Installation (For Linux and other systems)\nThe latest source code package can be found\n[here](https://sourceforge.net/projects/sashimi/files/Trans-Proteomic%20Pipeline%20%28TPP%29/TPP%20v7.3%20%28Trade%20Wind%29%20rev%200/TPP_7.3.0-src.tgz/download)\n, on the Sashimi project site on SourceForge. This is gzipped tar archive that can be unpacked using tools such as tar, 7-zip, or WinZip.  Details on how to compile TPP can be found in the\n**README**\nand\n**INSTALL_LINUX**\nfiles found in the top level directory of the package. There is also a series of installation guides, which are more detailed and contain information specific to certain distributions:\n[Linux Installation Guides](/wiki/index.php?title=Linux_Installation_Guides)\n.\n### Advanced Topic: building the TPP from source on Windows\n**NOTE:**\nThese advanced topics are for developers.  Windows users can download and run the TPP Windows installer, which includes everything needed to run the TPP.\n### Mac OSX\n**Please Note:**\nTPP 7.1.0 is the latest officially supported version on Mac OSX. Please download the MacOS\n[package](https://sourceforge.net/projects/sashimi/files/Trans-Proteomic%20Pipeline%20%28TPP%29/TPP%20v7.1%20%28Albedo%29%20rev%200/TPP-7.1.0-Albedo-macosx.pkg.pkg/download)\n## Software contained in the TPP\n### Probability Assignment and Validation\n[PeptideProphet](/wiki/index.php?title=Software:PeptideProphet)\n: Statistical validation of PSMs using search engine results.\n[iProphet](/wiki/index.php?title=Software:iProphet&action=edit)\n: Distinct peptide sequence validation, using\n[PeptideProphet](/wiki/index.php?title=Software:PeptideProphet)\nresults; can also combine the results of multiple search engines.\n[ProteinProphet](/wiki/index.php?title=Software:ProteinProphet)\n: Protein identification and validation, using\n[PeptideProphet](/wiki/index.php?title=Software:PeptideProphet)\nOR\n[iProphet](/wiki/index.php?title=Software:iProphet&action=edit)\nresults.\n[Mayu](/wiki/index.php?title=Software:Mayu)\n: Decoy-estimated FDRs (false discovery rate) for\n[PeptideProphet](/wiki/index.php?title=Software:PeptideProphet)\nresults.\n### Protein Quantification\n[XPRESS](/wiki/index.php?title=Software:XPRESS)\n: Calculation of relative abundances of peptides and proteins from isotopically labeled MS/MS samples.\n[ASAPRatio](/wiki/index.php?title=Software:ASAPRatio)\n: Automated Statistical Analysis on Protein Ratio; an alternative to XPRESS.\n[Libra](/wiki/index.php?title=Software:Libra)\n: Quantification of isobarically-labeled samples (e.g. iTraq, TMT, etc) for any number of channels\n[StPeter](/wiki/index.php?title=Software:StPeter)\n: Label-free Quantification of Shotgun-MS using Normalized Spectral Indexes, Spectral Counts, or Normalized Spectral Abundance Factors.\n### Graphical User Interface (GUI)\n[Petunia](/wiki/index.php?title=Software:Petunia)\n: Petunia is the name of the TPP's web-based GUI, which presents the tools in an organized and logical manner for those who do not wish to use the command-line.\n### Spectral Library Building and Searching\n[SpectraST](/wiki/index.php?title=Software:SpectraST)\n: Searches spectral libraries (including publicly available ones from\n[NIST](http://peptide.nist.gov/)\nand\n[GPM](http://www.thegpm.org/hunter/index.html)\n) to identify peptide MS/MS spectra. Builds spectral libraries from sequence search results.\n### Protein ID Curation\nOut2Summary - converter of SEQUEST and TurboSEQUEST *.out files into a single HTML-SUMMARY file ready for use with INTERACT\n[Pep3D](/wiki/index.php?title=Software:Pep3D)\n: Viewer for LC-MS and LC-MS/MS results.\n### Input Processing: mzXML Tools\n[readmzXML](/wiki/index.php?title=Software:readmzXML)\n: mzML/mzXML parser based on RAMP\n[MzXML2Search](/wiki/index.php?title=Software:MzXML2Search)\n: Converts mzXML files to SEQUEST dta, MASCOT mgf, and Micromass pkl files\n[mzStar](/wiki/index.php?title=Software:mzStar)\n: SCIEX/ABI Analyst format to mzXML converter\n[ReAdW](/wiki/index.php?title=Software:ReAdW)\n: ThermoFinnigan Xcalibur format to mzXML converter\n[MZIdentML](/wiki/index.php?title=Software:MZIdentML)\n: Handling MZIdentml\n[DidIScanThat](/wiki/index.php?title=Software:DidIScanThat)\n: Interrogating MS/MS spectra of mzML files.\nRAMP: mzXML data parser\n### Input Processing: Search-Engine to pepXML converters\n### Database Search Tools\n## Working with supported search engines\nThe TPP currently supports Sequest, Mascot, ProbID, X!Tandem, Comet, SpectraST, MSGF+, Inspect, MyriMatch, and Phenyx.  Please see the\n[supported search engines](/wiki/index.php?title=TPP:Supported_Search_Engines)\npage for more information.\n## Example Data Analysis\n## TPP and Related Software Tools\n[This page](/wiki/index.php?title=TPP:Related_Tools)\ndescribes the (sometimes confusing!) relationship between the many software projects that integrate with the TPP, either as compatible search engines, or as projects that repackage and redistribute the TPP itself.\n## Additional help\n### FAQ\n[Frequently Asked Questions](/wiki/index.php?title=TPP:Frequently_Asked_Questions)\n### Newsgroups\n**subscriptions highly recommended for SPC Tools users**\n#### spctools-discuss\n[spctools-discuss discussion group](http://groups.google.com/group/spctools-discuss)\n: very active, daily discussions ranging from installation to data processing.  All users, new and experienced, encouraged to participate.\n#### spctools-announce\n[spctools-announce discussion group](http://groups.google.com/group/spctools-announce)\n: infrequent, important notifications of updates to our software\n### TPP Demo and Tutorial\nTry or end-to-end analysis of Orbitrap SILAC data in our\n[TPP Tutorial](/wiki/index.php?title=TPP_Tutorial)\n.\n## Developer Documentation\n### Links"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/tpp/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:30:31.781796+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ntpp\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ntpp\n:\n<\ntag\n>\n(see\n[tpp/tags](https://quay.io/repository/biocontainers/tpp?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/tpp/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/tpp/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "virannot__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/virannot/cmd/0.7.1,toolshed/virannot/cmd/0.7.1",
+    "data": {
+      "name": "virannot",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.7.1"
+      ],
+      "label": [
+        "virannot"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "De novo viral genome annotator."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**About VirAnnot**\n\nVirAnnot_ is a script written in Python 2.7 that annotates viral\ngenomes automatically (using a de novo algorithm) and predict the\nfunction of their proteins using BLAST and HMMER.\n\n----\n\n**About this Galaxy wrapper**\n\n*Installation*\n\n#. `Docker <https://www.docker.com>`_ should first be installed and\n   working on the server where this Galaxy instance is setup. The\n   **galaxy** user should be part of the **docker** group.\n\n#. Download or clone the VirAnnot_ Github repository (as a submodule)\n   in to the ``tools`` directory.\n\n#. Update ``config/tool_conf.xml`` like this::\n\n     <section id=\"annotation\" name=\"Annotation\">\n       <tool file=\"virannot/wrapper.xml\" />\n     </section>\n\n#. Update ``config/tool_data_table_conf.xml`` to add location of loc\n   files::\n\n     <!-- virannot databases -->\n     <table name=\"virannot_blastdb\" comment_char=\"#\">\n       <columns>value, dbkey, name, path</columns>\n       <file path=\"tool-data/virannot_blastdb.loc\" />\n     </table>\n     <table name=\"virannot_rfamdb\" comment_char=\"#\">\n       <columns>value, dbkey, name, path</columns>\n       <file path=\"tool-data/virannot_rfamdb.loc\" />\n     </table>\n     <table name=\"virannot_hmmdb\" comment_char=\"#\">\n       <columns>value, dbkey, name, path</columns>\n       <file path=\"tool-data/virannot_hmmdb.loc\" />\n     </table>\n\n#. Copy ``.loc`` files from ``virannot/tool-data`` to\n   ``galaxy/tool-data`` and update the database paths within those\n   files.\n\n#. Restart Galaxy.\n   \n----\n\n**Output files**\n\nVirAnnot creates the following output files:\n\n* csv - Table file with all protein information.\n* gbk - GenBank format file with annotations.\n* fasta - FASTA format file for GenBank submission\n* tbl - Table file for GenBank submission.\n* gff - GFF3 format file (if option is selected)\n\n----\n\n**License and citation**\n\nVirAnnot_ and this Galaxy wrapper - `GPLv3 <https://www.gnu.org/copyleft/gpl.html>`_.\n\n\nGalaxy\n\n- Goecks, J, Nekrutenko, A, Taylor, J and The Galaxy Team. \"Galaxy: a\n  comprehensive approach for supporting accessible, reproducible, and\n  transparent computational research in the life sciences.\" \n  Genome Biol. 2010 Aug 25;11(8):R86.\n\n- Blankenberg D, Von Kuster G, Coraor N, Ananda G, Lazarus R, Mangan M,\n  Nekrutenko A, Taylor J. \"Galaxy: a web-based genome analysis tool for\n  experimentalists\". Current Protocols in Molecular Biology. \n  2010 Jan; Chapter 19:Unit 19.10.1-21.\n\n- Giardine B, Riemer C, Hardison RC, Burhans R, Elnitski L, Shah P, Zhang Y,\n  Blankenberg D, Albert I, Taylor J, Miller W, Kent WJ, Nekrutenko A. \"Galaxy:\n  a platform for interactive large-scale genome analysis.\" \n  Genome Research. 2005 Oct; 15(10):1451-5.\n\nYou can use this tool only if you agree to the license terms of: `virannot`_.\n\n.. _VirAnnot: https://github.com/EGTortuero/virannot\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

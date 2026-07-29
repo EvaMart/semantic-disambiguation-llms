@@ -1,0 +1,142 @@
+{
+  "case_id": "jannovar__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/jannovar/cmd/None",
+    "created_at": "2025-04-02T12:02:19.599283",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:04:09.565594",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/jannovar/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "jannovar",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Jannovar"
+      ],
+      "links": [],
+      "webpage": [
+        "http://charite.github.io/software-jannovar.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Stand-alone Java application as well as a Java library designed to be used in larger software frameworks for exome analysis."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://jannovar.readthedocs.io/en/master/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "compbio@charite.de",
+          "maintainer": false,
+          "url": "http://charite.github.io/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathology",
+          "uri": "http://edamontology.org/topic_0634"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence annotation",
+          "uri": "http://edamontology.org/operation_0361"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome assembly",
+          "uri": "http://edamontology.org/operation_3229"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8288e10e2f3aa0b3b7d2c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/jannovar/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://charite.github.io/software-jannovar.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:10:38.744350+00:00",
+      "content": "__\nTranscript-based annotation and pedigree analysis are two basic steps in the computational analysis of whole-exome sequencing experiments in disease-gene discovery projects or diagnostics. Jannovar is a stand-alone Java application as well as a Java library designed to be used in larger software frameworks for exome analysis. Jannovar uses an interval tree to identify all transcripts affected by a given variant, and provides HGVS-compliant annotations for both for variants affecting coding sequences and splice junctions as well as UTR sequences and non-coding RNA transcripts. Jannovar can also perform family-based pedigree analysis with VCF files with data from members of a family segregating a Mendelian disorder. Using a desktop computer, Jannovar requires a few seconds to annotate a typical VCF file with exome data.\n__\nFor convenience, we provide a compiled version of the Jannovar executable. The latest version of jannovar is always available at the project github repository. See the instructions in the\n[online manual](http://jannovar.readthedocs.org/en/master/)\nfor information about how to use Jannovar.\n[https://github.com/charite/jannovar/releases](https://github.com/charite/jannovar/releases)\n__\nDevelopers can download the entire source code for the Jannovar project in the form of a maven repository from\n[https://github.com/charite/jannovar](https://github.com/charite/jannovar)\n.\n__\nJannovar is distributed under a\n[BSD2 license](http://opensource.org/licenses/bsd-license.php)\n.\n[Edit](https://github.com/charite/charite.github.io/edit/master/software-jannovar.md)"
+    },
+    {
+      "url": "http://jannovar.readthedocs.io/en/master/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:10:42.297068+00:00",
+      "content": "© Copyright 2015-2016, Peter N Robinson, Marten Jaeger, Manuel Holtgrewe, Max Schubach\nRevision\n20168c1d\n.\nBuilt with"
+    }
+  ]
+}

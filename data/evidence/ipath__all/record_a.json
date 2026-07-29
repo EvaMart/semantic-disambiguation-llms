@@ -1,0 +1,228 @@
+{
+  "case_id": "ipath__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/ipath/web/3.0",
+    "created_at": "2025-04-02T12:55:44.503310",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:01:06.904287",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ipath/web/3.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ipath",
+      "type": "web",
+      "version": [
+        "3.0"
+      ],
+      "label": [
+        "iPATH"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pathways.embl.de/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "IPath is a web-based tool for the visualization and analysis of cellular pathways. Based on functional annotations (such as KEGG), it provides pathway maps for primary cellular metabolism as well as for some additional secondary metabolite synthesis and regulatory pathways. Users can map their own data onto these pathway maps. Due to its navigation and customization functions, iPATH allows users to easily explore and analyze the functional and metabolic capabilities of their (meta-)genomic data sets."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "de.NBI"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Pathway ID (KEGG)",
+            "uri": "http://edamontology.org/data_2343"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "STRING ID",
+            "uri": "http://edamontology.org/data_2302"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "EC number",
+            "uri": "http://edamontology.org/data_1011"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein name (UniProt)",
+            "uri": "http://edamontology.org/data_2764"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "IPI protein ID",
+            "uri": "http://edamontology.org/data_2384"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Gene ID (NCBI)",
+            "uri": "http://edamontology.org/data_1027"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Matrix",
+            "uri": "http://edamontology.org/data_2082"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://pathways.embl.de/help.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "European Molecular Biology Laboratory (EMBL)",
+          "email": null,
+          "maintainer": false,
+          "url": "https://www.embl.de/",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "HD-HuB",
+          "email": null,
+          "maintainer": false,
+          "url": "https://www.hd-hub.de/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Georg Zeller",
+          "email": "zeller@embl.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network analysis",
+          "uri": "http://edamontology.org/operation_2497"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network visualisation",
+          "uri": "http://edamontology.org/operation_3083"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8285110e2f3aa0b3b7b17"
+        },
+        {
+          "$oid": "67c8288410e2f3aa0b3b7cd4"
+        },
+        {
+          "$oid": "67c8288410e2f3aa0b3b7cd3"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ipath/web/3.0"
+  },
+  "evidence": [
+    {
+      "url": "https://pathways.embl.de/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:45.793174+00:00",
+      "content": "iPath provides extensive map customization and data mapping capablities. Colors, width and opacity of any map element can be changed using various types of data (for example KEGG KOs, COGs or EC numbers).\n   Our\n[help pages](help.cgi)\nprovide the full list of supported data types and required formats. Check the\n[video tutorials](video_tutorial.cgi)\nto get started.\n   All maps in iPath can be easily converted to various bitmap and vector graphical formats for easy inclusion in your documents or further processing."
+    },
+    {
+      "url": "http://pathways.embl.de/help.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:50.566272+00:00",
+      "content": "## Time series\n<#>\nTime series control panel\nUse the time series functions to simply create an animation based on your map customizations. To create a time series animation:\n* Create your map customizations for various data points, and submit them one by one. Selection titles must be provided, which will make the selections available in the**Saved selections**panel.\n* Add the selections to the time series by clicking theicon in the**Saved selections**panel. Once the first selection is added, a**Time series**panel will appear.\n* Specify the animation duration (in seconds) between each time point in the**Time series**panel\n* Select whether the animation should loop or not\n* Click the play/pause button\nCurrently playing animation can be paused by clicking the play/pause button, or stopped completely by clicking the stop button.\nIf you want to create movies of your iPath time series animations, we recommend using external screen recorder software. Freely available examples include:"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "crosscontaminationbarcodefilter__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/crosscontamination_barcode_filter/cmd/0.3,toolshed/crosscontamination_barcode_filter/cmd/0.3",
+    "data": {
+      "name": "crosscontamination_barcode_filter",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.3"
+      ],
+      "label": [
+        "Cross-contamination Barcode Filter"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "For use in plate-based barcoded analyses."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nCross-contamination Filter Plot\n###################################\n\nFor a set of barcodes and an experimental setup that uses a subset of these barcodes for each batch, this tool compares each batch against the full range of barcodes in order to determine whether any cross-contamination between batches has occured.\n*Note -- Do not reuse batch numbering across plates!*\n\nIf a significant number of transcripts are shown in a batch for cell barcodes that were not designed for that batch, then this tool will show that. In the below plot, we can see that there is no significant cross-contamination taking place (pre-filter), and so we can filter out the false barcodes (post-filter).\n\n.. image:: $PATH_TO_IMAGES/crosscontam_pretopost.png\n   :scale: 50 %\n\n\nExample\n~~~~~~~~\n\nConsider the following experimental setup, with a list of 100 possible barcodes, used over 3 sequencing plates, with each plate containing 4 unique batches, and each plate using a specific subset of the 100 barcodes.\n\n::\n\n Barcodes\n\n  1 - 10 | AAA AAC AAT AAG ACA AGA ATA CAC GAG TAT\n 11 - 20 | CCC CCA CCT CCG CTC CGC TCT GCG TCT CGT\n    .\n    .\n 91 -100 | TTT TAT TCT TGT TTA TTC TTG TCC TGG TAA\n\n\n\n Plate 1  +-------+-------+-------+-------+\n          |  B1   |  B2   |  B3   |  B4   |\n          +-------+-------+-------+-------+\n             1-50   51-100  51-100   1-50\n\n Plate 2  +-------+-------+-------+-------+\n          |  B5   |  B6   |  B7   |  B8   |\n          +-------+-------+-------+-------+\n             1-40   41-80    1-40   41-80\n\n Plate 3  +-------+-------+-------+-------+\n          |  B9   |  B10  |  B11  |  B12  |\n          +-------+-------+-------+-------+\n             1-40   41-80    1-40   41-80\n\n\n****\n\nThe above plate and barcoding setup can be more textually represented by specifying barcode ranges and plate numbers, with each denoting which batch numbers they describe as outlined below:\n\n::\n\n *Barcodes → Batches*\n  1- 50: B1, B4\n 51-100: B2, B3\n  1- 40: B5, B7, B9 , B11\n 41- 80: B6, B8, B10, B12\n\n *Plates → Batches*\n   1: B1, B2 , B3 , B4\n   2: B5, B6 , B7 , B8\n   3: B9, B10, B11, B12\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e571f57d85c6cb37dd31f6"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

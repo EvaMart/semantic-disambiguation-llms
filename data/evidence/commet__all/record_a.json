@@ -1,0 +1,258 @@
+{
+  "case_id": "commet__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/commet/cmd/1",
+    "created_at": "2025-04-02T11:53:52.209157",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:00:57.036476",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/commet/cmd/1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "commet",
+      "type": "cmd",
+      "version": [
+        "1"
+      ],
+      "label": [
+        "Commet"
+      ],
+      "links": [],
+      "webpage": [
+        "https://colibread.inria.fr/software/commet/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This software provides a global similarity overview between all datasets of a large metagenomic project."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ-like format (text)",
+          "uri": "http://edamontology.org/format_2182",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Raw sequence",
+            "uri": "http://edamontology.org/data_0848"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Binary format",
+          "uri": "http://edamontology.org/format_2333",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Heat map",
+            "uri": "http://edamontology.org/data_1636"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/pierrepeterlongo/commet/blob/master/doc/commet_user_guide.pdf",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "GenOuest",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Pierre Peterlongo",
+          "email": "pierre.peterlongo@inria.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence comparison",
+          "uri": "http://edamontology.org/operation_2451"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bd7eb57beba26405ce0d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/commet/cmd/1"
+  },
+  "evidence": [
+    {
+      "url": "https://colibread.inria.fr/software/commet/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:59:16.385337+00:00",
+      "content": "This website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful."
+    },
+    {
+      "url": "https://github.com/pierrepeterlongo/commet/blob/master/doc/commet_user_guide.pdf",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:59:19.417798+00:00",
+      "repo_metadata": {
+        "id": 21613328,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMTYxMzMyOA==",
+        "name": "commet",
+        "full_name": "pierrepeterlongo/commet",
+        "private": false,
+        "owner": {
+          "login": "pierrepeterlongo",
+          "id": 8103041,
+          "node_id": "MDQ6VXNlcjgxMDMwNDE=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/8103041?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/pierrepeterlongo",
+          "html_url": "https://github.com/pierrepeterlongo",
+          "followers_url": "https://api.github.com/users/pierrepeterlongo/followers",
+          "following_url": "https://api.github.com/users/pierrepeterlongo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/pierrepeterlongo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/pierrepeterlongo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/pierrepeterlongo/subscriptions",
+          "organizations_url": "https://api.github.com/users/pierrepeterlongo/orgs",
+          "repos_url": "https://api.github.com/users/pierrepeterlongo/repos",
+          "events_url": "https://api.github.com/users/pierrepeterlongo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/pierrepeterlongo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/pierrepeterlongo/commet",
+        "description": "Comparing and combining multiple metagenomic datasets",
+        "fork": false,
+        "url": "https://api.github.com/repos/pierrepeterlongo/commet",
+        "forks_url": "https://api.github.com/repos/pierrepeterlongo/commet/forks",
+        "keys_url": "https://api.github.com/repos/pierrepeterlongo/commet/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/pierrepeterlongo/commet/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/pierrepeterlongo/commet/teams",
+        "hooks_url": "https://api.github.com/repos/pierrepeterlongo/commet/hooks",
+        "issue_events_url": "https://api.github.com/repos/pierrepeterlongo/commet/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/pierrepeterlongo/commet/events",
+        "assignees_url": "https://api.github.com/repos/pierrepeterlongo/commet/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/pierrepeterlongo/commet/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/pierrepeterlongo/commet/tags",
+        "blobs_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/pierrepeterlongo/commet/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/pierrepeterlongo/commet/languages",
+        "stargazers_url": "https://api.github.com/repos/pierrepeterlongo/commet/stargazers",
+        "contributors_url": "https://api.github.com/repos/pierrepeterlongo/commet/contributors",
+        "subscribers_url": "https://api.github.com/repos/pierrepeterlongo/commet/subscribers",
+        "subscription_url": "https://api.github.com/repos/pierrepeterlongo/commet/subscription",
+        "commits_url": "https://api.github.com/repos/pierrepeterlongo/commet/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/pierrepeterlongo/commet/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/pierrepeterlongo/commet/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/pierrepeterlongo/commet/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/pierrepeterlongo/commet/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/pierrepeterlongo/commet/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/pierrepeterlongo/commet/merges",
+        "archive_url": "https://api.github.com/repos/pierrepeterlongo/commet/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/pierrepeterlongo/commet/downloads",
+        "issues_url": "https://api.github.com/repos/pierrepeterlongo/commet/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/pierrepeterlongo/commet/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/pierrepeterlongo/commet/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/pierrepeterlongo/commet/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/pierrepeterlongo/commet/labels{/name}",
+        "releases_url": "https://api.github.com/repos/pierrepeterlongo/commet/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/pierrepeterlongo/commet/deployments",
+        "created_at": "2014-07-08T13:19:05Z",
+        "updated_at": "2024-12-30T02:12:21Z",
+        "pushed_at": "2022-10-12T06:49:09Z",
+        "git_url": "git://github.com/pierrepeterlongo/commet.git",
+        "ssh_url": "git@github.com:pierrepeterlongo/commet.git",
+        "clone_url": "https://github.com/pierrepeterlongo/commet.git",
+        "svn_url": "https://github.com/pierrepeterlongo/commet",
+        "homepage": null,
+        "size": 1888,
+        "stargazers_count": 16,
+        "watchers_count": 16,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 6,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 3,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 6,
+        "open_issues": 3,
+        "watchers": 16,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 6,
+        "subscribers_count": 3
+      },
+      "readme_content": "Contributors : \n  Pierre PETERLONGO, pierre.peterlongo@inria.fr [24/07/14]\n  Nicolas MAILLET, nicolas.maillet@inria.fr     [24/07/14]\n  Guillaume Collet, guillaume@gcollet.fr        [24/07/14]\n  \n————————————————————————————————————————————————————————————————————————————————\nAt a glance:\nCommet is used for de novo comparisons of raw read sets. It is the successor of \nthe compareads tool. \n————————————————————————————————————————————————————————————————————————————————\n\nThis software is a computer program whose purpose is to find all the similar\nreads between two set of NGS reads. It also provide a similarity score between\nthe two samples.\n\nCopyright (C) 2014  INRIA\n\nThis program is free software: you can redistribute it and/or modify it under\nthe terms of the GNU Affero General Public License as published by the Free\nSoftware Foundation, either version 3 of the License, or any later version.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A\nPARTICULAR PURPOSE.  See the GNU Affero General Public License for more details.\n\nYou should have received a copy of the GNU Affero General Public License along\nwith this program.  If not, see <http://www.gnu.org/licenses/>.\n\n————————————————————————————————————————————————————————————————————————————————\nREQUIREMENTS\n\n - C++ compiler (g++-4.9, clang-3.2…)\n - python 2.7\n - R\n\n————————————————————————————————————————————————————————————————————————————————\nINSTALLATION\n\nCommet's applications have been written in C++. \nTo compile those programs, a makefile is provided using g++:\n\nmake\n\nIf you want to install in /usr/local/bin, run with root permissions (use sudo):\n\nmake\nsudo make install\n\nThen, you can test Commet on the ABCDE_bench data by running the following\ncommand:\n\npython Commet.py ABCDE_bench/sets_config.txt -k 32\n\n————————————————————————————————————————————————————————————————————————————————\nUSER GUIDE\n\nFor complete descriptions of modules and usage, a user guide is provided in the \ndoc directory.\n\n————————————————————————————————————————————————————————————————————————————————\nSCRIPTS\n\nCommet.py:\n\t- input:\n\t\t- A file containing a list of read sets (see below)\n\t- output:\n\t\t- a bit vector for each intersection of pairs of read sets\n\t\t- 3 matrices in CVS format\n\t\t\t- plain: line i, column j contains the number of reads \n\t\t\t  from set i similar to at least one read of set j\n\t\t\t- percentage: line i, column j contains the percentage\n\t\t\t  of reads from set i similar to at least one read of\n\t\t\t  set j\n\t\t\t- normalized: line i, column j contains the percentage\n\t\t\t  of reads similar between sets i and j with respect to\n\t\t\t  the total number of reads in sets i and j.\n\t\t- 3 heatmaps (png format), computed from the three previously\n\t\t  mentioned matrices\n\t\t- A dendrogram (png format) of input reads obtained from the\n\t\t  normalized matrix, by hierarchical complete clusterization of\n\t\t  all input reads.\n\t- misc.:\n\t\t- This script needs python 2.7\n\t\t- This script can parallelize computations on SGE clusters using\n\t\t  the --sge option. In this case the analysis of the CVS\n\t\t  matrices generating the four png figures (three heatmaps and\n\t\t  one dendrogram) is performed once all jobs are finished using\n\t\t  the Commet_analysis.py script.\n\n\n————————————————————————————————————————————————————————————————————————————————\nLISTS OF READ SETS\n\nRead sets may be composed of several files in different format (fasta, fastq,\ngzip). To give these read sets to Commet, we use the following format:\n\n\t- Each line corresponds to a read set.\n\t- Each line begins with an identifier for the set directly followed by a\n\t  colon (:).\n\t- Then, each file of a set is separated by a semicolon (;).\n\t- A bit vector may be associated to a file by adding its name after a\n\t  comma (,).\n\t\nExample:\n\tName1:path_set1.1.fq.gz;path_set_1.2.fq.gz,bv1.2.bv;path_set1.3.fq;...\n\tName2:path_set2.1.fq.gz;path_set_2.2.fq.gz\n\tName3:path_set3.1.fq,bv3.1.bv;path_set_3.2.fq,bv3.2.bv;path_set3.3.fq.gz\n\t...\n————————————————————————————————————————————————————————————————————————————————\nAPPLICATIONS SUMMARY (compiled in the 'bin' directory)\n\nfilter_reads\nindex_and_search\nextract_reads\nbvop\n\n————————————————————————————————————————————————————————————————————————————————\nFILTER_READS\n\n  - input: \n    - A file containing reads (nucleotide sequences) in fasta or fastq format. \n      The input file may be compressed with gzip algorithm.\n    - Four parameters for selection : - minimum size           [default=0]\n                                      - maximum number of N    [default=any]\n                                      - minimum Shannon index  [default=0]\n                                      - maximum selected reads [default=all].\n\n  - output: \n    - A file containing a vector of bits. \n      Each bit of the vector corresponds to a read in the input file. \n      If the bit is 1 then the read is selected, if 0 the read was filtered out.\n\t  \n————————————————————————————————————————————————————————————————————————————————\nINDEX_AND_SEARCH \n\n  - input:\n    - A file read sets representing the reference (only the first set is used)\n    - A file read sets representing the queries (-s) (all sets are searched)\n\n  - output:\n    - for each read file in the queries, a bit vector stores reads that share \n      enough similarity with reads from the reference.\n\t  \n————————————————————————————————————————————————————————————————————————————————\nBVOP\n\n  - input:\n    - A file containing a vector of bits.\n    - A logical operation to perform (with another bit vector optionaly)\n\n  - output:\n    - A file containing the resulting bit vector.\n\t\n————————————————————————————————————————————————————————————————————————————————\nEXTRACT_READS\n\n  - input:\n      - A file containing reads (nucleotide sequences) in fasta or fastq format. \n        The input file may be compressed with gzip algorithm.\n      - A file containing a vector of bits of the same size.\n\n    - output:\n      - A file containing only reads that correspond to a 1 in the bit vector\n"
+    }
+  ]
+}

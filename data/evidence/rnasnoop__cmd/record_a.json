@@ -1,0 +1,121 @@
+{
+  "case_id": "rnasnoop__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/rnasnoop/cmd/None",
+    "created_at": "2025-04-02T12:31:36.323909",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:00:40.247476",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/rnasnoop/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rnasnoop",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RNAsnoop"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bioinf.uni-leipzig.de/~htafer/RNAsnoop/RNAsnoop.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A tool especially designed to search for putative interactions between a H/ACA snoRNA stem and a list of target sequence. It implements a dynamic programming algorithm that computes thermodynamically optimal H/ACA-RNA interactions in an efficient scanning variant."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.bioinf.uni-leipzig.de/~htafer/RNAsnoop/RNAsnoop.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "htafer@gmail.com",
+          "maintainer": false,
+          "url": "http://www.bioinf.uni-leipzig.de/~htafer/index.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA inverse folding",
+          "uri": "http://edamontology.org/operation_0483"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a5b10e2f3aa0b3b8cfe"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/rnasnoop/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/~htafer/RNAsnoop/RNAsnoop.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:50:00.755254+00:00",
+      "content": "## Summary\nRNAsnoop is a tool especially designed to search for putative\n  interactions between a H/ACA snoRNA stem and a list of target\n  sequence. You can get it from\n[here](./RNAsnoop.tgz)\n.\n  Perlscripts to filter the RNAsnoop output\n  are\n[here](./RNAsnoop.perlscript.tgz)\n.\n  Finally a pdf-formated short tutorial on RNAsnoop as well as the accompanying \n  example sequences are located\n[here](./RNAsnoop_tutorial.tgz)"
+    }
+  ]
+}

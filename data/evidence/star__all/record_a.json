@@ -1,0 +1,425 @@
+{
+  "case_id": "star__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/star/cmd/2.7.11",
+    "created_at": "2025-04-02T12:43:18.937889",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:10:14.234988",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/star/cmd/2.7.11",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "star",
+      "type": "cmd",
+      "version": [
+        "2.7.11"
+      ],
+      "label": [
+        "STAR"
+      ],
+      "links": [],
+      "webpage": [
+        "http://code.google.com/p/rna-star/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Ultrafast universal RNA-seq data aligner."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ",
+          "uri": "http://edamontology.org/format_1930",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "RNA sequence",
+            "uri": "http://edamontology.org/data_3495"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "BAM",
+          "uri": "http://edamontology.org/format_2572",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SAM",
+          "uri": "http://edamontology.org/format_2573",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Gene expression matrix",
+            "uri": "http://edamontology.org/data_3112"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf",
+          "content": null
+        },
+        {
+          "type": "release_notes",
+          "url": "https://github.com/alexdobin/STAR/releases",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "rna-styar team",
+          "email": "dobin@cshl.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence alignment",
+          "uri": "http://edamontology.org/operation_0292"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7ac33d3b8acd1a2f9bf55"
+        },
+        {
+          "$oid": "67c792cbd3b8acd1a2f9b2c7"
+        },
+        {
+          "$oid": "67c7a7dbd3b8acd1a2f9b7f9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/star/cmd/2.7.11"
+  },
+  "evidence": [
+    {
+      "url": "http://code.google.com/p/rna-star/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:22:40.903470+00:00",
+      "content": "The Google Code Archive requires JavaScript to be enabled in your browser."
+    },
+    {
+      "url": "https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:22:43.682969+00:00",
+      "repo_metadata": {
+        "id": 17778869,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNzc3ODg2OQ==",
+        "name": "STAR",
+        "full_name": "alexdobin/STAR",
+        "private": false,
+        "owner": {
+          "login": "alexdobin",
+          "id": 6960419,
+          "node_id": "MDQ6VXNlcjY5NjA0MTk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6960419?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/alexdobin",
+          "html_url": "https://github.com/alexdobin",
+          "followers_url": "https://api.github.com/users/alexdobin/followers",
+          "following_url": "https://api.github.com/users/alexdobin/following{/other_user}",
+          "gists_url": "https://api.github.com/users/alexdobin/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/alexdobin/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/alexdobin/subscriptions",
+          "organizations_url": "https://api.github.com/users/alexdobin/orgs",
+          "repos_url": "https://api.github.com/users/alexdobin/repos",
+          "events_url": "https://api.github.com/users/alexdobin/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/alexdobin/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/alexdobin/STAR",
+        "description": "RNA-seq aligner",
+        "fork": false,
+        "url": "https://api.github.com/repos/alexdobin/STAR",
+        "forks_url": "https://api.github.com/repos/alexdobin/STAR/forks",
+        "keys_url": "https://api.github.com/repos/alexdobin/STAR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/alexdobin/STAR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/alexdobin/STAR/teams",
+        "hooks_url": "https://api.github.com/repos/alexdobin/STAR/hooks",
+        "issue_events_url": "https://api.github.com/repos/alexdobin/STAR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/alexdobin/STAR/events",
+        "assignees_url": "https://api.github.com/repos/alexdobin/STAR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/alexdobin/STAR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/alexdobin/STAR/tags",
+        "blobs_url": "https://api.github.com/repos/alexdobin/STAR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/alexdobin/STAR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/alexdobin/STAR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/alexdobin/STAR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/alexdobin/STAR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/alexdobin/STAR/languages",
+        "stargazers_url": "https://api.github.com/repos/alexdobin/STAR/stargazers",
+        "contributors_url": "https://api.github.com/repos/alexdobin/STAR/contributors",
+        "subscribers_url": "https://api.github.com/repos/alexdobin/STAR/subscribers",
+        "subscription_url": "https://api.github.com/repos/alexdobin/STAR/subscription",
+        "commits_url": "https://api.github.com/repos/alexdobin/STAR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/alexdobin/STAR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/alexdobin/STAR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/alexdobin/STAR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/alexdobin/STAR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/alexdobin/STAR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/alexdobin/STAR/merges",
+        "archive_url": "https://api.github.com/repos/alexdobin/STAR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/alexdobin/STAR/downloads",
+        "issues_url": "https://api.github.com/repos/alexdobin/STAR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/alexdobin/STAR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/alexdobin/STAR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/alexdobin/STAR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/alexdobin/STAR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/alexdobin/STAR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/alexdobin/STAR/deployments",
+        "created_at": "2014-03-15T15:47:05Z",
+        "updated_at": "2026-05-12T17:30:09Z",
+        "pushed_at": "2025-03-18T01:34:34Z",
+        "git_url": "git://github.com/alexdobin/STAR.git",
+        "ssh_url": "git@github.com:alexdobin/STAR.git",
+        "clone_url": "https://github.com/alexdobin/STAR.git",
+        "svn_url": "https://github.com/alexdobin/STAR",
+        "homepage": "",
+        "size": 552537,
+        "stargazers_count": 2194,
+        "watchers_count": 2194,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": true,
+        "forks_count": 546,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 989,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 546,
+        "open_issues": 989,
+        "watchers": 2194,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 546,
+        "subscribers_count": 82
+      },
+      "readme_content": "STAR 2.7.11b\n==========\nSpliced Transcripts Alignment to a Reference\n© Alexander Dobin, 2009-2024\nhttps://www.ncbi.nlm.nih.gov/pubmed/23104886\n\nAUTHOR/SUPPORT\n==============\nAlex Dobin, dobin@cshl.edu </br>\nhttps://github.com/alexdobin/STAR/issues </br>\nhttps://groups.google.com/d/forum/rna-star\n\nHARDWARE/SOFTWARE REQUIREMENTS\n==============================\n  * x86-64 compatible processors\n  * 64 bit Linux or Mac OS X\n\nMANUAL\n======\nhttps://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf\n\n[RELEASEnotes](https://github.com/alexdobin/STAR/blob/master/RELEASEnotes.md) contains detailed information about the latest major release\n[CHANGES](https://github.com/alexdobin/STAR/blob/master/CHANGES.md) contains detailed information about all the changes in all releases\n\nDIRECTORY CONTENTS\n==================\n  * source: all source files required for compilation\n  * bin: pre-compiled executables for Linux and Mac OS X\n  * doc: documentation\n  * extras: miscellaneous files and scripts\n\nCOMPILING FROM SOURCE\n=====================\n\nDownload the latest [release from](https://github.com/alexdobin/STAR/releases) and uncompress it\n--------------------------------------------------------\n\n```bash\n# Get latest STAR source from releases\nwget https://github.com/alexdobin/STAR/archive/2.7.11b.tar.gz\ntar -xzf 2.7.11b.tar.gz\ncd STAR-2.7.11b\n\n# Alternatively, get STAR source using git\ngit clone https://github.com/alexdobin/STAR.git\n```\n\nCompile under Linux\n-------------------\n\n```bash\n# Compile\ncd STAR/source\nmake STAR\n```\nFor processors that do not support AVX extensions, specify the target SIMD architecture, e.g.\n```\nmake STAR CXXFLAGS_SIMD=sse\n```\n\n\nCompile under Mac OS X\n----------------------\n\n```bash\n# 1. Install brew (http://brew.sh/)\n# 2. Install gcc with brew:\n$ brew install gcc\n# 3. Build STAR:\n# run 'make' in the source directory\n# note that the path to c++ executable has to be adjusted to its current version\n$cd source\n$make STARforMacStatic CXX=/usr/local/Cellar/gcc/8.2.0/bin/g++-8\n# 4. Make it availible through the terminal\n$cp STAR /usr/local/bin\n```\n\nAll platforms - non-standard gcc\n--------------------------------\n\nIf g++ compiler (true g++, not Clang sym-link) is not on the path, you will need to tell `make` where to find it:\n```bash\ncd source\nmake STARforMacStatic CXX=/path/to/gcc\n```\n\nIf employing STAR only on a single machine or a homogeneously setup cluster, you may aim at helping the compiler to optimize in way that is tailored to your platform. The flags LDFLAGSextra and CXXFLAGSextra are appended to the default optimizations specified in source/Makefile.\n```\n# platform-specific optimization for gcc/g++\nmake CXXFLAGSextra=-march=native\n# together with link-time optimization\nmake LDFLAGSextra=-flto CXXFLAGSextra=\"-flto -march=native\"\n```\n\nFreeBSD ports\n=============\n\nSTAR can be installed on FreeBSD via the FreeBSD ports system.\nTo install via the binary package, simply run:\n```\npkg install star\n```\n\nLIMITATIONS\n===========\nThis release was tested with the default parameters for human and mouse genomes.\nMammal genomes require at least 16GB of RAM, ideally 32GB.\nPlease contact the author for a list of recommended parameters for much larger or much smaller genomes.\n\n\nFUNDING\n=======\nThe development of STAR is supported by the National Human Genome Research Institute of\nthe National Institutes of Health under Award Number R01HG009318.\nThe content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.\n"
+    },
+    {
+      "url": "https://github.com/alexdobin/STAR/releases",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:22:45.643779+00:00",
+      "repo_metadata": {
+        "id": 17778869,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNzc3ODg2OQ==",
+        "name": "STAR",
+        "full_name": "alexdobin/STAR",
+        "private": false,
+        "owner": {
+          "login": "alexdobin",
+          "id": 6960419,
+          "node_id": "MDQ6VXNlcjY5NjA0MTk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6960419?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/alexdobin",
+          "html_url": "https://github.com/alexdobin",
+          "followers_url": "https://api.github.com/users/alexdobin/followers",
+          "following_url": "https://api.github.com/users/alexdobin/following{/other_user}",
+          "gists_url": "https://api.github.com/users/alexdobin/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/alexdobin/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/alexdobin/subscriptions",
+          "organizations_url": "https://api.github.com/users/alexdobin/orgs",
+          "repos_url": "https://api.github.com/users/alexdobin/repos",
+          "events_url": "https://api.github.com/users/alexdobin/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/alexdobin/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/alexdobin/STAR",
+        "description": "RNA-seq aligner",
+        "fork": false,
+        "url": "https://api.github.com/repos/alexdobin/STAR",
+        "forks_url": "https://api.github.com/repos/alexdobin/STAR/forks",
+        "keys_url": "https://api.github.com/repos/alexdobin/STAR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/alexdobin/STAR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/alexdobin/STAR/teams",
+        "hooks_url": "https://api.github.com/repos/alexdobin/STAR/hooks",
+        "issue_events_url": "https://api.github.com/repos/alexdobin/STAR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/alexdobin/STAR/events",
+        "assignees_url": "https://api.github.com/repos/alexdobin/STAR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/alexdobin/STAR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/alexdobin/STAR/tags",
+        "blobs_url": "https://api.github.com/repos/alexdobin/STAR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/alexdobin/STAR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/alexdobin/STAR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/alexdobin/STAR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/alexdobin/STAR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/alexdobin/STAR/languages",
+        "stargazers_url": "https://api.github.com/repos/alexdobin/STAR/stargazers",
+        "contributors_url": "https://api.github.com/repos/alexdobin/STAR/contributors",
+        "subscribers_url": "https://api.github.com/repos/alexdobin/STAR/subscribers",
+        "subscription_url": "https://api.github.com/repos/alexdobin/STAR/subscription",
+        "commits_url": "https://api.github.com/repos/alexdobin/STAR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/alexdobin/STAR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/alexdobin/STAR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/alexdobin/STAR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/alexdobin/STAR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/alexdobin/STAR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/alexdobin/STAR/merges",
+        "archive_url": "https://api.github.com/repos/alexdobin/STAR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/alexdobin/STAR/downloads",
+        "issues_url": "https://api.github.com/repos/alexdobin/STAR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/alexdobin/STAR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/alexdobin/STAR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/alexdobin/STAR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/alexdobin/STAR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/alexdobin/STAR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/alexdobin/STAR/deployments",
+        "created_at": "2014-03-15T15:47:05Z",
+        "updated_at": "2026-05-12T17:30:09Z",
+        "pushed_at": "2025-03-18T01:34:34Z",
+        "git_url": "git://github.com/alexdobin/STAR.git",
+        "ssh_url": "git@github.com:alexdobin/STAR.git",
+        "clone_url": "https://github.com/alexdobin/STAR.git",
+        "svn_url": "https://github.com/alexdobin/STAR",
+        "homepage": "",
+        "size": 552537,
+        "stargazers_count": 2194,
+        "watchers_count": 2194,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": true,
+        "forks_count": 546,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 989,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 546,
+        "open_issues": 989,
+        "watchers": 2194,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 546,
+        "subscribers_count": 82
+      },
+      "readme_content": "STAR 2.7.11b\n==========\nSpliced Transcripts Alignment to a Reference\n© Alexander Dobin, 2009-2024\nhttps://www.ncbi.nlm.nih.gov/pubmed/23104886\n\nAUTHOR/SUPPORT\n==============\nAlex Dobin, dobin@cshl.edu </br>\nhttps://github.com/alexdobin/STAR/issues </br>\nhttps://groups.google.com/d/forum/rna-star\n\nHARDWARE/SOFTWARE REQUIREMENTS\n==============================\n  * x86-64 compatible processors\n  * 64 bit Linux or Mac OS X\n\nMANUAL\n======\nhttps://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf\n\n[RELEASEnotes](https://github.com/alexdobin/STAR/blob/master/RELEASEnotes.md) contains detailed information about the latest major release\n[CHANGES](https://github.com/alexdobin/STAR/blob/master/CHANGES.md) contains detailed information about all the changes in all releases\n\nDIRECTORY CONTENTS\n==================\n  * source: all source files required for compilation\n  * bin: pre-compiled executables for Linux and Mac OS X\n  * doc: documentation\n  * extras: miscellaneous files and scripts\n\nCOMPILING FROM SOURCE\n=====================\n\nDownload the latest [release from](https://github.com/alexdobin/STAR/releases) and uncompress it\n--------------------------------------------------------\n\n```bash\n# Get latest STAR source from releases\nwget https://github.com/alexdobin/STAR/archive/2.7.11b.tar.gz\ntar -xzf 2.7.11b.tar.gz\ncd STAR-2.7.11b\n\n# Alternatively, get STAR source using git\ngit clone https://github.com/alexdobin/STAR.git\n```\n\nCompile under Linux\n-------------------\n\n```bash\n# Compile\ncd STAR/source\nmake STAR\n```\nFor processors that do not support AVX extensions, specify the target SIMD architecture, e.g.\n```\nmake STAR CXXFLAGS_SIMD=sse\n```\n\n\nCompile under Mac OS X\n----------------------\n\n```bash\n# 1. Install brew (http://brew.sh/)\n# 2. Install gcc with brew:\n$ brew install gcc\n# 3. Build STAR:\n# run 'make' in the source directory\n# note that the path to c++ executable has to be adjusted to its current version\n$cd source\n$make STARforMacStatic CXX=/usr/local/Cellar/gcc/8.2.0/bin/g++-8\n# 4. Make it availible through the terminal\n$cp STAR /usr/local/bin\n```\n\nAll platforms - non-standard gcc\n--------------------------------\n\nIf g++ compiler (true g++, not Clang sym-link) is not on the path, you will need to tell `make` where to find it:\n```bash\ncd source\nmake STARforMacStatic CXX=/path/to/gcc\n```\n\nIf employing STAR only on a single machine or a homogeneously setup cluster, you may aim at helping the compiler to optimize in way that is tailored to your platform. The flags LDFLAGSextra and CXXFLAGSextra are appended to the default optimizations specified in source/Makefile.\n```\n# platform-specific optimization for gcc/g++\nmake CXXFLAGSextra=-march=native\n# together with link-time optimization\nmake LDFLAGSextra=-flto CXXFLAGSextra=\"-flto -march=native\"\n```\n\nFreeBSD ports\n=============\n\nSTAR can be installed on FreeBSD via the FreeBSD ports system.\nTo install via the binary package, simply run:\n```\npkg install star\n```\n\nLIMITATIONS\n===========\nThis release was tested with the default parameters for human and mouse genomes.\nMammal genomes require at least 16GB of RAM, ideally 32GB.\nPlease contact the author for a list of recommended parameters for much larger or much smaller genomes.\n\n\nFUNDING\n=======\nThe development of STAR is supported by the National Human Genome Research Institute of\nthe National Institutes of Health under Award Number R01HG009318.\nThe content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.\n"
+    }
+  ]
+}

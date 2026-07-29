@@ -1,0 +1,273 @@
+{
+  "case_id": "cobra__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/cobra/undefined/None",
+    "created_at": "2025-04-02T11:53:40.899553",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:18:59.726256",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/cobra/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "cobra",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "CoBRA"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bitbucket.org/cfce/cobra"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CoBRA is a comprehensive ChIP/ATAC‐seq analysis tool built using snakemake and Docker which allows for escalable, reproducible, portable and easy-to-use workflows.\n\nCoBRA combines the use of several dozen ChIP/ATAC‐seq tools, suites, and packages to create a complete pipeline that takes ChIP/ATAC‐seq analysis from unsupervised analyses, differential peak calling, and downstream pathway analysis. In addition, CoBRA has been outfitted with several recently published tools that allow for better normalziation and CNV correction. The results are compiled in a simple and highly visual report containing the key figures to explain the analysis, and then compiles all of the relevant files, tables, and pictures into an easy to navigate folder."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://cfce-cobra.readthedocs.io/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Henry W. Long",
+          "email": "Henry_Long@dfci.harvard.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-on-chip",
+          "uri": "http://edamontology.org/topic_3179"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein interactions",
+          "uri": "http://edamontology.org/topic_0128"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Chromosome conformation capture",
+          "uri": "http://edamontology.org/topic_3940"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Peak calling",
+          "uri": "http://edamontology.org/operation_3222"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein-nucleic acid interaction analysis",
+          "uri": "http://edamontology.org/operation_0389"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bd76b57beba26405cdfe"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/cobra/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://bitbucket.org/cfce/cobra",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T21:32:12.553890+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "cfce/cobra",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra"
+          },
+          "html": {
+            "href": "https://bitbucket.org/cfce/cobra"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7Be6b1507b-9158-4040-941c-7177cbe7ad4e%7D?ts=default"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/cfce/cobra.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:cfce/cobra.git"
+            }
+          ],
+          "issues": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/issues"
+          },
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/cfce/cobra/hooks"
+          }
+        },
+        "name": "CoBRA",
+        "slug": "cobra",
+        "description": "Containerized Bioinformatics workflow for Reproducible ChIP/ATAC-seq Analysis",
+        "scm": "git",
+        "website": null,
+        "owner": {
+          "display_name": "CFCE",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/%7Bdb4a5c37-9b0a-4d33-aa43-4d18063fa033%7D"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/account/cfce/avatar/"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bdb4a5c37-9b0a-4d33-aa43-4d18063fa033%7D/"
+            }
+          },
+          "type": "team",
+          "uuid": "{db4a5c37-9b0a-4d33-aa43-4d18063fa033}",
+          "username": "cfce"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{db4a5c37-9b0a-4d33-aa43-4d18063fa033}",
+          "name": "CFCE",
+          "slug": "cfce",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/cfce/avatar/?ts=1543654625"
+            },
+            "html": {
+              "href": "https://bitbucket.org/cfce/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/cfce"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "PW",
+          "uuid": "{293556db-6d49-446d-a9a4-05f5e16f5f47}",
+          "name": "Public Workflows",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/cfce/projects/PW"
+            },
+            "html": {
+              "href": "https://bitbucket.org/cfce/workspace/projects/PW"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/cfce/workspace/projects/PW/avatar/32?ts=1459445508"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2019-07-11T21:54:12.864014+00:00",
+        "updated_on": "2023-11-09T21:58:21.297995+00:00",
+        "size": 18677699,
+        "language": "",
+        "uuid": "{e6b1507b-9158-4040-941c-7177cbe7ad4e}",
+        "mainbranch": {
+          "name": "master",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": true,
+        "has_wiki": true
+      },
+      "readme_content": "\n# CoBRA - Containerized Bioinformatics workflow for Reproducible ChIP/ATAC-seq Analysis\n\n# Summary:\n\n__CoBRA__ is a comprehensive ChIP/ATACâseq analysis tool built using [snakemake](https://bitbucket.org/snakemake/snakemake/wiki/Home)  and [Docker](https://docs.docker.com/) which allows for escalable, reproducible, portable and easy-to-use workflows. \n\nCoBRA combines the use of several dozen ChIP/ATACâseq tools, suites, and packages to create a complete pipeline that takes ChIP/ATACâseq analysis from unsupervised analyses, differential peak calling, and downstream pathway analysis. In addition, CoBRA has been outfitted with several recently published tools that allow for better normalziation and CNV correction. The results are compiled in a simple and highly visual report containing the key figures to explain the analysis, and then compiles all of the relevant files, tables, and pictures into an easy to navigate folder.\n\n# Code\nhttps://bitbucket.org/cfce/cobra\n\n# Documentation\nhttps://cfce-cobra.readthedocs.io/en/latest/\n\n# Quick Start and Installation\nhttps://cfce-cobra.readthedocs.io/en/latest/install.html\n\n# Citation\n\nXintao Qiu#, Avery S. Feit#, Ariel Feiglin#, Yingtian Xie, Nikolas Kesten, Len Taing, Joseph Perkins, Shengqing Gu, Yihao Li, Paloma Cejas, Ningxuan Zhou, Rinath Jeselsohn, Myles Brown, X. Shirley Liu, Henry W. Long. CoBRA: Containerized Bioinformatics Workflow for Reproducible ChIP/ATAC-seq Analysis. 2021. Genomics, Proteomics & Bioinformatics.\n\nOpen Access. DOI: https://doi.org/10.1016/j.gpb.2020.11.007\n\n# License\nGNU General Public License v2.0\n\n\n"
+    },
+    {
+      "url": "https://cfce-cobra.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:32:14.571667+00:00",
+      "content": "# _CoBRA_: Containerized Bioinformatics workflow for Reproducible ChIP/ATAC-seq Analysis\nCoBRA is a comprehensive ChIP/ATAC‐seq analysis workflow built using snakemake and Docker which allows for a scalable, reproducible, portable and easy-to-use pipeline.\nCoBRA combines the use of several dozen ChIP/ATAC‐seq tools, suites, and packages to create a complete pipeline that takes ChIP/ATAC‐seq data and produces unsupervised analyses, differential peak calling, and downstream pathway analysis. In addition, CoBRA has been outfitted with several recently published tools that allow for better normalziation and CNV correction. The results are compiled in a simple and highly organized output format containing key figures and tables.\n## Citation\nIf you use this pipeline, please cite the following reference:\nXintao Qiu*, Avery S. Feit*, Ariel Feiglin*, Yingtian Xie, Nikolas Kesten, Len Taing, Joseph Perkins, Shengqing Gu, Yihao Li, Paloma Cejas, Ningxuan Zhou, Rinath Jeselsohn, Myles Brown, X. Shirley Liu, Henry W. Long. CoBRA: Containerized Bioinformatics Workflow for Reproducible ChIP/ATAC-seq Analysis. 2021. Genomics, Proteomics & Bioinformatics.\nOpen Access. DOI:\n[https://doi.org/10.1016/j.gpb.2020.11.007](https://doi.org/10.1016/j.gpb.2020.11.007)\nThe documentation is organized into the following two sections:\nInstallation and Quick Start\n_License_\nGNU General Public License v2.0"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "case_id": "chromhmm__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/chromhmm/cmd/None",
+    "created_at": "2025-04-02T11:53:20.569150",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:17:17.026532",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/chromhmm/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "chromhmm",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "ChromHMM"
+      ],
+      "links": [],
+      "webpage": [
+        "http://compbio.mit.edu/ChromHMM"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "ChromHMM is software for learning and characterizing chromatin states."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://compbio.mit.edu/ChromHMM/ChromHMM_manual.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Jason Ernst",
+          "email": "jason.ernst@ucla.edu",
+          "maintainer": false,
+          "url": "http://www.biolchem.ucla.edu/labs/ernst/index.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenomics",
+          "uri": "http://edamontology.org/topic_3173"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7aad7d3b8acd1a2f9bd20"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/chromhmm/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://compbio.mit.edu/ChromHMM",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:30:52.015345+00:00",
+      "content": "# ChromHMM: Chromatin state discovery and \ncharacterization\nChromHMM is software for learning and characterizing chromatin states. \nChromHMM can integrate multiple chromatin datasets such as ChIP-seq data \nof various histone modifications to discover de novo the major \nre-occuring combinatorial and spatial patterns of marks. ChromHMM is \nbased on a multivariate Hidden Markov Model that explicitly models the \npresence or absence of each chromatin mark. The resulting model can then \nbe used to systematically annotate a genome in one or more cell types. \nBy automatically computing state enrichments for large-scale functional \nand annotation datasets ChromHMM facilitates the biological \ncharacterization of each state. ChromHMM also produces files with \ngenome-wide maps of chromatin state annotations that can be directly \nvisualized in a genome browser.\n* [ChromHMM software \nv1.27](ChromHMM.zip)([version log](versionlog.txt))\n* [ChromHMM manual](ChromHMM_manual.pdf)\n* Note the latest version of ChromHMM will be at[https://ernstlab.github.io/ChromHMM](https://ernstlab.github.io/ChromHMM/).\nThis site is attempting to mirror its contents, but might not be at some point.Quick instructions on running ChromHMM:1. Install Java 1.7 or later if not already installed.2. Unzip the file ChromHMM.zip3. To try out ChromHMM learning a 10-state model on the sample data\nenter from a command line in the directory with the ChromHMM.jar file the command:java -mx1600M -jar ChromHMM.jar LearnModel SAMPLEDATA_HG18 OUTPUTSAMPLE 10 hg18After termination in ~5-10 minutes a file in OUTPUTSAMPLE/webpage_10.html will be created showing \noutput images and  linking to all the output files created. If a web browser is found on the \ncomputer the webpage will automatically be opened in it.In general binarized input for the_LearnModel_command can be generated \nby first running the_BinarizeBed_command on bed files with coordinates of aligned reads or the_BinarizeBam_command on\nbam files with the coordinates of aligned reads.\n* The ChromHMM software is described in:Ernst J, Kellis M.[ChromHMM: automating chromatin-state discovery and characterization](http://www.nature.com/nmeth/journal/v9/n3/full/nmeth.1906.html)._Nature Methods_,\n9:215-216, 2012.\n* A protocols paper on using ChromHMM is available here:Ernst J, Kellis M.[Chromatin-state discovery and genome annotation with ChromHMM](https://www.nature.com/articles/nprot.2017.124)._Nature Protocols_, 12:2478-2492, 2017.\n* Here are links to some existing ChromHMM annotations in hg19 available for[127 Reference Epigenomes (Roadmap Epigenomics)](http://compbio.mit.edu/roadmap),[9-ENCODE cell types (from Ernst et al, Nature 2011)](https://genome.ucsc.edu/cgi-bin/hgTrackUi?g=wgEncodeBroadHmm&db=hg19), and[6-ENCODE cell types (from ENCODE Integrative Analysis)](https://genome.ucsc.edu/cgi-bin/hgTrackUi?g=wgEncodeAwgSegmentation&db=hg19).\n* A liftover of the hg19 annotations to hg38 for the 127 Reference Epigenomes (Roadmap Epigenomics) is available[here](http://compbio.mit.edu/roadmap).\n* [ChromHMM annotations based on a full stack model of the Roadmap Epigenomics\ndata](https://github.com/ernstlab/full_stack_ChromHMM_annotations)providing a universal chromatin state annotation of the human genome is described in:Vu H, Ernst J.[Universal annotation of the human genome through integration of over a thousand epigenomic datasets.](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02572-z)_Genome Biology_, 23:9, 2022.and[an analogous annotations for mouse based on ENCODE data](https://github.com/ernstlab/mouse_fullStack_annotations)is also available and\ndescribed in:Vu H, Ernst J.[Universal chromatin state annotation of the mouse genome.](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-023-02994-x)_Genome Biology_, 24:153, 2023.\n* Contact Jason Ernst (jason.ernst at ucla dot edu) with any questions, \ncomments, or bug reports.\n* Subscribe to a[mailing \nlist for announcements of new versions](http://groups.google.com/group/ChromHMM-announce/)\n* ChromHMM is released under a[GPL 3 license](http://www.gnu.org/licenses/gpl-3.0.html).\n* ChromHMM source code is available on GitHub[here](https://github.com/jernst98/ChromHMM).\n* Funding for ChromHMM provided by NSF Postdoctoral Fellowship \n0905968 to \nJE and grants from the National Institutes of Health (NIH \n1-RC1-HG005334 \nand NIH 1 U54 HG004570)."
+    },
+    {
+      "url": "http://compbio.mit.edu/ChromHMM/ChromHMM_manual.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:30:55.042809+00:00",
+      "content": ""
+    }
+  ]
+}

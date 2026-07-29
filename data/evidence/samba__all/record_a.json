@@ -1,0 +1,133 @@
+{
+  "case_id": "samba__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/masurca/cmd/None",
+    "created_at": "2025-04-02T12:04:52.183753",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:18:58.767330",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/masurca/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "masurca",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MaSuRCA"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.genome.umd.edu/masurca.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Whole genome assembly software. It combines the efficiency of the de Bruijn graph and Overlap-Layout-Consensus (OLC) approaches. MaSuRCA can assemble data sets containing only short reads from Illumina sequencing or a mixture of short reads and long reads (Sanger, 454)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.genome.umd.edu/masurca_compile.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Aleksey Zimin",
+          "email": "alekseyz@ipst.umd.edu",
+          "maintainer": false,
+          "url": "http://www.genome.umd.edu/contact.html",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Guillaume Marçais",
+          "email": "gmarcais@umd.edu",
+          "maintainer": false,
+          "url": "http://www.genome.umd.edu/contact.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Whole genome sequencing",
+          "uri": "http://edamontology.org/topic_3673"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome assembly",
+          "uri": "http://edamontology.org/operation_0525"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a112d3b8acd1a2f9b4c2"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/masurca/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.genome.umd.edu/masurca.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:44:31.789519+00:00",
+      "content": "An email was successfully sent.\n## MaSuRCA assembler\nMaSuRCA is whole genome assembly software. It combines the\n    efficiency of the de Bruijn graph and\n    Overlap-Layout-Consensus (OLC) approaches. MaSuRCA can assemble\n    data sets containing only short reads from Illumina sequencing or\n    a mixture of short reads and long reads (Sanger, 454, Pacbio and Nanopore).\nIf you\n    use MaSuRCA in your work, please\n    cite\n[our\n    paper](http://bioinformatics.oxfordjournals.org/content/29/21/2669)\n:\nZimin, A. et al. The MaSuRCA genome Assembler. Bioinformatics (2013). doi:10.1093/bioinformatics/btt476\nUPDATE (July 2016): the MaSuRCA system now includes a new module to build mega-reads for hybrid Pacbio (or Nanopore) + Illumina de novo assembly, which is described in\n[a forthcoming paper](http://biorxiv.org/content/biorxiv/early/2016/07/26/066100.full.pdf)\n.\nOne can supply either Pacbio or Nanopore reads (not both) as PACBIO=file.fa or NANOPORE=file.fa in the configuration file.  All Pacbio or Nanopore reads must be in a single fasta file!\nTo obtain the latest SOURCE CODE of MaSuRCA and compilation instructions, see\n[this page](masurca_compile.html)\n.\nPlease check out the MaSuRCA blog at\n[http://masurca.blogspot.com](http://masurca.blogspot.com)\nand MaSuRCA github page at\n[https://github.com/alekseyzimin/masurca](https://github.com/alekseyzimin/masurca)\n.  From now on all development and release announcements will be posted there.\n[Download MaSuRCA](ftp://ftp.genome.umd.edu/pub/MaSuRCA/latest/)\n## Genomes assembled with MaSuRCA\n* Ancestral wheat D,_Aegilops tauschii_, 4.25Gb genome, joint with Jan Dvorak and Mingcheng Guo, UC-Davis, Pacbio+Illumina data,[paper preprint](http://biorxiv.org/content/biorxiv/early/2016/07/26/066100.full.pdf).\n* Loblolly pine,_Pinus taeda_, 22Gb genome, joint with David Neale and Chuck Langley, UC-Davis, and[Pinerefseq consortium. Illumina data.](http://pinegenome.org/pinerefseq/)\n* Indian cow,_Bos indicus_, joint with USDA-ARS,\n      454/Illumina mixed data.\n* Rhesus macaque,_Macaca mulatta_, joint with Robert\n      Norgren, University of Nebraska. Sanger/Illumina mixed\n      data.\n* Water Buffalo,_Bubalus bubalus_, joint with USDA-ARS\n      and CASPUR, Italy. 454/Illumina mixed data.\n* Domestic cat,_Felis felis_, joint with Wes Warren,\n      Washington University, St. Louis. Sanger/454/Illumina mixed\n      data.\n* American bison,_Bison bison_. 454/Illumina mixed data.\n* Philippine tarsier,_Tarsius syrichta_, joint with Wes\n      Warren, Washington University, St. Louis. Sanger/Illumina mixed\n      data.\n* Cardiocondyla ant, 454/Illumina mixed data.\n* Fire ant, joint with Sasha Mikheleev, OIST, Japan. 454/Illumina mixed data.\n* Stalk-eyed fly,_Teleopsis dalmanni_, joint with Gerry\n      Wilkinson, University of Maryland. 454/Illumina mixed data."
+    },
+    {
+      "url": "http://www.genome.umd.edu/masurca_compile.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:44:34.778594+00:00",
+      "content": "The latest version is here is\n[MaSuRCA](https://github.com/alekseyzimin/masurca/releases)\n.\n## Compiling\nThe MaSuRCA assembler is written in C++ and perl. It is developed\n    and tested on x86_64 Linux systems. It\n_might_\nwork on other\n    UNIX like systems but it is not well tested. The following is\n    required (all current major Linux distributions include these\n    software but may require installation with the builtin package\n    manager):\n* GNU C++ compiler g++ version 4.7 or higher.\n* GNU make.\n* Perl version 5.8 or higher.\n* Development file of library bz2 (usually packaged as libbz2-dev or libbz2-devel).\n* Perl Statistics::Descriptive library.\nTo install, download the latest soure and run the installation\n    script './install.sh'. To install in a different directory, say\n    '/opt/MaSuRCA', pass the DEST environment variable, like this:\nDEST=/opt/MaSuRCA ./install.sh\nA recent version of the compiler is available from the \"Developer\n  Toolset\" on\n[RedHat](https://access.redhat.com/documentation/en-US/Red_Hat_Developer_Toolset/)\nand\n[Scientific\n  Linux/CentOS](http://linux.web.cern.ch/linux/devtoolset)\n.  Pass the variable CC and CXX to the install\n  script pointing to your compiler:\nCC=/path/to/gcc47 CXX=/path/to/g++47 ./install.sh\n## Running the assembler\nThis is only a quick start up guide. Refer to\n  the\n[documentation](https://github.com/alekseyzimin/masurca)\nfor more details. The assembly is driven by a configuration file\n  that specifies the location of the read files and some parameters. A\n  shell script is generated from this configuration that will run the\n  actual assembler. The steps are as follows, assuming that the\n  variable $MASURCA contains the directory where the code was compiled.\nGenerate a sample configuration file named 'configuration.txt':\n$MASURCA/bin/masurca -g configuration.txt\nThen edit the configuration file 'configuration.txt' with your favorite text editor and start the assembly as follows:\n$MASURCA/bin/masurca configuration.txt\n./assemble.sh\n## Contact\nIf you experience problems with MaSuRCA, you\n  can\n[Contact us](contact.html)\n. We would like to help if\n  we can. Perhaps we can point you in the right direction.\n  For any questions or comments, contact\n[Aleksey Zimin](mailto:alekseyz@ipst.umd.edu)\nor\n[Guillaume Marçais](mailto:gmarcais@umd.edu)\n."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "case_id": "smash__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/smash/cmd/None",
+    "created_at": "2025-04-02T12:41:09.580463",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:12:19.421441",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/smash/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "smash",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SMaSH"
+      ],
+      "links": [],
+      "webpage": [
+        "http://smash.cs.berkeley.edu/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A benchmarking methodology for evaluating germline variant calling algorithms."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://smash.cs.berkeley.edu/guide.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://groups.google.com/forum/#!forum/smash-benchmarking",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein variants",
+          "uri": "http://edamontology.org/topic_3120"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data handling",
+          "uri": "http://edamontology.org/operation_2409"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a9910e2f3aa0b3b8f01"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/smash/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://smash.cs.berkeley.edu/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:44:22.199213+00:00",
+      "content": ""
+    },
+    {
+      "url": "http://smash.cs.berkeley.edu/guide.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:44:24.258446+00:00",
+      "content": "<normalize.html>\n<normalize.html>\n<normalize.html>\n## How to run the SMaSH evaluation scripts\nThe evaluation scripts can be run on consumer hardware; allow about 30 minutes and about 5 GB of RAM\n## Gathering metrics on EC2\nHere are some recommendations for benchmarking performance on EC2 for aligners or variant callers.\n* Sign up for an[AWS account](aws.amazon.com)(note: this will require a credit card) and install the[AWS CLI tools](http://aws.amazon.com/cli/).\n* SMaSH uses the[Amazon instance pricing](http://aws.amazon.com/ec2/pricing/)as a mechanism to fairly calculate the cost of running a program. For example, you might choose to run a cluster of four small instances at $0.25 per hour each, or one larger instance at $2.50 per hour. However, you can save money by using[spot instances](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html), just so long as you calculate your metrics by the full instance price. With spot instances, you place a bid for a given type of instance, and you will be charged the current market price so long as it does not rise above your bid. You can check the spot instance pricing history for your region and desired instance type in your Amazon console. Note that in some cases you may want to switch to another region to get better pricing, but make that decision upfront because switching between regions midstream can be cumbersome.\n* Provision an[EBS volume](http://aws.amazon.com/ebs/)to act as your hard drive. You'll pay per GB per month, but note that volumes can't change size dynamically, so make sure you have all the space you need.\n* Pick an AMI (Amazon Machine Image) to work with. Amazon maintains a list of[public Linux images](http://aws.amazon.com/amazon-linux-ami/).\n* Launch your instance and mount your volumes. Download any data you need from our[datasets](datasets)and install any dependencies needed for your algorithm. Use the \"time\" utility to get your program's running time, divide the \"real\" time by 60 and round up to the nearest hour, then multiply by the instance price (not the spot price) to get the cost. Don't include any time spent downloading files or setting up your instance. If you are benchmarking an aligner, you'll need to run a caller on the resulting bams; if you downloaded our BAMs to benchmark a variant caller, add the hours/cost noted on our[results](results.html)page to the total cost of your pipeline.\n* Once you have a predicted VCF file, you can run the SMaSH evaluation scripts on it as detailed above to get your accuracy metrics. These scripts shouldn't need a lot of computational power so you can download your VCF and evaluate it locally if you like.\n* Once your experiment is finished, unmount your volume and terminate your instance. If you no longer need the data on your volume, you can delete it."
+    }
+  ]
+}

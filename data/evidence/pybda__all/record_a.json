@@ -1,0 +1,138 @@
+{
+  "case_id": "pybda__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pybda/cmd/None",
+    "created_at": "2025-04-02T12:26:07.281322",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:54:46.950209",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pybda/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pybda",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PyBDA"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pybda.readthedocs.io/en/latest/#"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A command-line tool for analysis of big biological data sets for distributed HPC clusters."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Matrix",
+            "uri": "http://edamontology.org/data_2082"
+          }
+        }
+      ],
+      "output": [],
+      "documentation": [
+        {
+          "type": "faq",
+          "url": "https://pybda.readthedocs.io/en/latest/faq.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Omics",
+          "uri": "http://edamontology.org/topic_3391"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Clustering",
+          "uri": "http://edamontology.org/operation_3432"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Principal component visualisation",
+          "uri": "http://edamontology.org/operation_2939"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a2610e2f3aa0b3b8b39"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pybda/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pybda.readthedocs.io/en/latest/#",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:48:33.239239+00:00",
+      "content": "A commandline tool for analysis of big biological data sets for distributed HPC clusters.\n## About\nWelcome to PyBDA.\nPyBDA is a Python library and command line tool for big data analytics and machine learning.\nIn order to make PyBDA scale to big data sets, we use Apache\n[[Spark]](#spark)\n’s DataFrame API which, if developed against, automatically distributes\ndata to the nodes of a high-performance cluster and does the computation of expensive machine learning tasks in parallel.\nFor scheduling, PyBDA uses\n[[Snakemake]](#snakemake)\nto automatically execute pipelines of jobs. In particular, PyBDA will first build a DAG of methods/jobs\nyou want to execute in succession (e.g. dimensionality reduction into clustering) and then compute every method by traversing the DAG.\nIn the case of a successful computation of a job, PyBDA will write results and plots, and create some statistics. If one of the jobs fails PyBDA will report where and which method failed\n(owing to Snakemake’s scheduling) such that the same pipeline can effortlessly be continued from where it failed the last time.\nPyBDA supports multiple machine learning methods that scale to big data sets which we either implemented from scratch entirely or interface the methodology from\n[[MLLib]](#mllib)\n:\n* dimensionality reduction using PCA, factor analysis, kPCA, linear discriminant analysis and ICA,\n* clustering using k-means and Gaussian mixture models,\n* supervised learning using generalized linear regression models, random forests and gradient boosting.\nThe package is actively developed. If you want to you can also contribute, for instance by adding new features or methods:\n[fork us on GitHub](https://github.com/cbg-ethz/pybda)\n.\n## Example\nTo run PyBDA you only need to provide a config-file and, if possible, the IP of a spark-cluster (otherwise you can just call PyBDA locally using\nlocal\n).\nThe config file for several machine learning tasks might look like this:\nExample of a configuration file.\nspark\n:\nspark\n-\nsubmit\ninfile\n:\ndata\n/\nsingle_cell_imaging_data\n.\ntsv\npredict\n:\ndata\n/\nsingle_cell_imaging_data\n.\ntsv\noutfolder\n:\ndata\n/\nresults\nmeta\n:\ndata\n/\nmeta_columns\n.\ntsv\nfeatures\n:\ndata\n/\nfeature_columns\n.\ntsv\ndimension_reduction\n:\npca\nn_components\n:\n5\nclustering\n:\nkmeans\nn_centers\n:\n50\n,\n100\n,\n110\n,\n120\n,\n130\n,\n140\n,\n150\n,\n160\n,\n170\n,\n180\n,\n190\n,\n200\nregression\n:\nforest\nfamily\n:\nbinomial\nresponse\n:\nis_infected\nsparkparams\n:\n-\n\"--driver-memory=3G\"\n-\n\"--executor-memory=6G\"\ndebug\n:\ntrue\nThe above configuration would tell PyBDA to execute multiple things:\n* first use an PCA to embed the data into a 5-dimensional latent space,\n* do ak-means clustering with different numbers of clusters centers on that space,\n* fit a random forest to the response calledis_infectedand use abinomialfamily,\n* give the Spark driver 3Gb of memory and the executor 6Gb,\n* print debug information.\nYou call PyBDA like that:\npybda run data/pybda-usecase.config\nlocal\nwhere\nlocal\ntells PyBDA to just use your desktop as Spark cluster.\nThe result of any PyBDA call creates several files and figures. For instance, we\nshould check the performance of the forest:\nPerformance statistics of the random forest.\nfamily\nresponse\naccuracy\nf1\nprecision\nrecall\nbinomial\nis_infected\n0.8236\n0.8231143143597965\n0.8271935801788475\n0.8236\nFor the PCA, we for instance create a biplot. It’s always informative to look at these:\n<_images/pca-biplot.svg>\nPCA biplot of the single-cell imaging data.\nAnd for the consecutive clustering, two of the plots generated from the clustering are shown below:\n<_images/kmeans-profile.svg>\nNumber of clusters vs explained variance and BIC.\n<_images/kmeans-cluster_sizes-histogram.svg>\nDistribution of the number of cells per cluster (component)."
+    },
+    {
+      "url": "https://pybda.readthedocs.io/en/latest/faq.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:48:35.699999+00:00",
+      "content": "# FAQ\n## What’s the best way to start using Spark?\nApache Spark has a steep learning curve. If you want to use\none of the methods it’s recommended to first go through the documentation\n[here](https://spark.apache.org/docs/latest/)\n.\nThen test some applications with small data sizes such that\nyou can figure out memory requirements or how many compute nodes you will need\nto run an algorithm in a specified amount of time. If everything works out, try\nincreasing the data size until you either encounter errors or everything works\nfine.\n## How can I check Apache Spark is executing correctly?\nSometimes jobs might fail, because you launched Spark’s compute nodes with too\nlittle memory, or a node lost its connection to the main worker, etc. When\nstarting a cluster and running a method, it’s thus recommended to monitor what\nSpark is actually doing. You can do so by first starting a Spark cluster. We\ndo that here using\n[spark_hpc](https://github.com/rokroskar/sparkhpc)\n:\nsparkcluster start --memory-per-executor\n30000\n\\\n--memory-per-core\n5000\n\\\n--walltime\n4\n:00\n\\\n--cores-per-executor\n5\n1\nHaving the cluster started, we can get information to which URL the\n_Spark UI_\nis listening to:\nspark-cluster info\n\n> ----- Cluster\n0\n-----\n> Job id:\n1756002\n> Number of cores:\n1\n> Status: submitted\n> Spark UI: http://lo-a2-029.leonhard.ethz.ch:8080\n> Spark URL: spark://10.204.3.29:7077\nIn this case it’s\nhttp://lo-a2-029.leonhard.ethz.ch:8080\n. The Spark UI can\nthen be accessed from your desktop computer (by ssh port forwarding):\nWe then start a PyBDA application and can monitor what Spark is doing:\npybda dimension-reduction pca.yml spark://10.204.3.29:7077\nWe see that Spark started the application and runs it on 5 cores with 29Gb of memory:\n## How can I debug my config file?\nIf PyBDA exits for unkown reasons, it is often due to misspecified file paths,\nwrong parameterization, etc. To see how PyBDA starts applications you can add\ndebug:\ntrue\nto your config file. This will print the Spark commands to stdout.\nFor instance, we use the following config file:\nExample of a configuration file.\nspark\n:\nspark\n-\nsubmit\ninfile\n:\ndata\n/\nsingle_cell_imaging_data\n.\ntsv\npredict\n:\ndata\n/\nsingle_cell_imaging_data\n.\ntsv\noutfolder\n:\ndata\n/\nresults\nmeta\n:\ndata\n/\nmeta_columns\n.\ntsv\nfeatures\n:\ndata\n/\nfeature_columns\n.\ntsv\ndimension_reduction\n:\npca\nn_components\n:\n5\nclustering\n:\nkmeans\nn_centers\n:\n50\n,\n100\n,\n110\n,\n120\n,\n130\n,\n140\n,\n150\n,\n160\n,\n170\n,\n180\n,\n190\n,\n200\nregression\n:\nforest\nfamily\n:\nbinomial\nresponse\n:\nis_infected\nsparkparams\n:\n-\n\"--driver-memory=3G\"\n-\n\"--executor-memory=6G\"\ndebug\n:\ntrue\nWe then call PyBDA using the\nclustering\nsubcommand and pipe the output to a\nfile. Grepping\nspark-submit\ngives us the calls Spark does.\npybda clustering data/pybda-config.config\nlocal\n> job\ngrep -i spark-submit job\n\n> Submitting job spark-submit --master\nlocal\n--driver-memory\n=\n3G --executor-memory\n=\n5G\n>                             pybda/factor_analysis.py\n5\n>                             single_cell_imaging_data.tsv feature_columns.tsv\n>                             results/factor_analysis\n> Submitting job spark-submit --master\nlocal\n--driver-memory\n=\n3G --executor-memory\n=\n5G\n>                             pybda/kmeans.py\n50\n,100,110,120,130,140,150,160,170,180,190,200\n>                             results/factor_analysis.tsv feature_columns.tsv results/kmeans\nThe output shows that our application consists of two calls. One being the dimension reduction,\nthe other being the clustering.\n## How can I find out what went wrong with the algorithm?\nEvery method or algorithm creates a log file suffixed with\n*.log\n. Having a look\nat the log should make clear if errors and what kind of errors happened.\n## How can I find out if snakemake ran properly?\nSnakemake produces a hidden folder called\n.snakemake/log\nwithin the directory from\nwhich you call an application. The log files keep track what Snakemake is executing."
+    }
+  ]
+}

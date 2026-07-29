@@ -1,0 +1,126 @@
+{
+  "case_id": "methpipe__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/methpipe/cmd/None",
+    "created_at": "2025-04-02T12:05:36.045942",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:22:54.340780",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/methpipe/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "methpipe",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Methpipe"
+      ],
+      "links": [],
+      "webpage": [
+        "http://smithlabresearch.org/software/methpipe/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The MethPipe software package is a computational pipeline for analyzing bisulfite sequencing data (BS-seq, WGBS and RRBS). MethPipe provides tools for mapping bisulfite sequencing read and estimating methylation levels at individual cytosine sites. Additionally, MethPipe includes tools for identifying higher-level methylation features, such as hypo-methylated regions (HMR), partially methylated domains (PMD), hyper-methylated regions (HyperMR), and allele-specific methylated regions (AMR)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://smithlabresearch.org/downloads/methpipe-manual.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "MethPipe Support",
+          "email": "methpipe@googlegroups.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Bisulfite mapping",
+          "uri": "http://edamontology.org/operation_3186"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828b610e2f3aa0b3b7ea4"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/methpipe/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://smithlabresearch.org/software/methpipe/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:54:57.622409+00:00",
+      "content": "# MethPipe: a computational pipeline for analyzing bisulfite sequencing data\nThe MethPipe software package is a computational pipeline for analyzing bisulfite sequencing data (WGBS and RRBS).\n**Update July 2021**\n: MethPipe now accepts SAM input after the read-mapping phase. Our old mr format is no longer supported. For short-read bisulfite mapping, we have a new tool called\n[abismal](https://github.com/smithlabcode/abismal/)\n. Download abismal-0.3.0\n[here](https://github.com/smithlabcode/abismal/releases/download/v0.3.0/abismal-0.3.0.tar.gz)\n.\n## Quick start\n### Tools\nProgram\nDescription\nabismal\nmap bisulfite treated short reads. See the\n[Github repo](https://github.com/smithlabcode/abismal)\nfor more details.\nduplicate-remover\nremove duplicate reads\nmethcounts\ncalculate methylation level and read coverage at individual sites\nbsrate\nestimate bisulfite conversion rate\nhmr\nidentify hypo-methylated regions\nhypermr\nidentify hyper-methylation in plants and organisms showing mosaic methylation\npmd\nidentify large partially methylated domains\namrfinder\nidentify allele-specific methylated regions\nroimethstat\ncompute methylation level by genomic region of interest\nmlml\nconsistently estimate 5-mC and 5-hmC levels. See\n[MLML homepage](https://smithlabresearch.org/software/mlml/)\n.\nTable 1: List of tools in the MethPipe package\n## Workflow\n<https://smithlabresearch.org/images/methpipe-flowchart.png>\nFigure 1: Workflow of the MethPipe package for analyzing bisulfite sequencing datasets\n## Contact\nPlease send emails to the methpipe mailing list at\nmethpipe@googlegroups.com\nif you have any questions,\nsuggestions or comments.\nTo join the mailing list, send an email to\nmethpipe+subscribe@googlegroups.com\nView previous messages at\n[MethPipe and MethBase Users’ Mailing List.](http://groups.google.com/group/methpipe?hl=en)\n## References\nSong Q, Decato B, Hong E, Zhou M, Fang F, Qu J, Garvin T, Kessler M, Zhou J, Smith AD (2013) A reference methylome database and analysis pipeline to facilitate integrative and comparative epigenomics. PLOS ONE 8(12): e81148 [\n[PDF](https://smithlabresearch.org/papers/Song_PONE_2013.pdf)\n] [\n[Publisher Site](http://www.plosone.org/article/info:doi/10.1371/journal.pone.0081148)\n]"
+    },
+    {
+      "url": "http://smithlabresearch.org/downloads/methpipe-manual.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:55:02.542471+00:00",
+      "content": ""
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "case_id": "amber__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/amber/app/None",
+    "created_at": "2025-04-02T11:34:22.687359",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:52:10.670497",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/amber/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "amber",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "AMBER"
+      ],
+      "links": [],
+      "webpage": [
+        "http://ambermd.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The Assisted Model Building with Energy Refinement tool refers to two things: a set of molecular mechanical force fields for the simulation of biomolecules (which are in the public domain, and are used in a variety of simulation programs); and a package of molecular simulation programs which includes source code and demos."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://ambermd.org/doc12/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "amber-admin@biomaps.rutgers.edu",
+          "maintainer": false,
+          "url": "http://ambermd.org/#correspondence",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular modelling",
+          "uri": "http://edamontology.org/topic_2275"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Computational biology",
+          "uri": "http://edamontology.org/topic_3307"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Modelling and simulation",
+          "uri": "http://edamontology.org/operation_2426"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bc2557d529f68e72a215"
+        },
+        {
+          "$oid": "67c7a82cd3b8acd1a2f9b879"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/amber/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://ambermd.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:07:43.560336+00:00",
+      "content": "**Amber**\nis a suite of biomolecular simulation programs.  It began in\nthe late 1970's, and is\nmaintained by an active development community; see our\n[history page](History.php)\nand our\n[contributors page](contributors.php)\nfor more information.\nThe term \"Amber\" refers to two things.  First, it is a set of molecular mechanical\n[force fields](AmberModels.php)\nfor the simulation of\nbiomolecules;\nthese force fields are in the public domain, and are used in a variety of\nsimulation programs.  Second, it is a\n[package of\nmolecular simulation programs](AmberTools.php)\nwhich includes source code and demos.\nAmber is distributed in two parts:\n[AmberTools26](AmberTools.php)\nand\n[Amber26](AmberMD.php)\n.\nSee the\n[Download\nAmber](GetAmber.php)\nlink for information on how to download the code.\nAmber is developed in an active collaboration of\n[David Case](http://casegroup.rutgers.edu)\nat Rutgers University,\n[Tom Cheatham](http://www.chpc.utah.edu/~cheatham/)\nat the University of Utah,\n[Ray Luo](https://www.faculty.uci.edu/profile.cfm?faculty_id=4618)\nat UC Irvine,\n[Ken Merz](http://www.merzgroup.org)\nat the Cleveland Clinic,\n[Maria Nagan](https://sites.google.com/view/mnagan)\nat Stony Brook,\n[Dan Roe](https://www.lobos.nih.gov/hpcs-droe.shtml)\nat NIH,\n[Adrian Roitberg](http://www.qtp.ufl.edu/~roitberg/)\nat the University of Florida,\n[Carlos Simmerling](http://laufercenter.stonybrook.edu/simmerling/Home)\nat Stony Brook,\n[Junmei Wang](http://www.pharmacy.pitt.edu/directory/profile.php?profile=1639)\nat the University of Pittsburgh,\n[Darrin York](http://theory.rutgers.edu/)\nat Rutgers University,\nand\n[many others](contributors.php)\n.  Amber was originally developed under the leadership of Peter\nKollman.\nConflex has created an\n[Introduction to Amber in Japanese.](http://www.conflex.co.jp/prod_amber.html)\n**A good general overview of the Amber codes can be found in:**\nD.A. Case, T.E. Cheatham, III, T. Darden, H. Gohlke, R. Luo, K.M. Merz, Jr., A.\nOnufriev, C. Simmerling, B. Wang and R. Woods.  The Amber biomolecular\nsimulation programs.\n_J. Computat. Chem._\n**26,**\n1668-1688 (2005).\nD.A. Case, H.M. Aktulga, K. Belfon, D.S. Cerutti, G.A. Cisneros, V.W.D. Cruzeiro, N. Forouzesh, T.J. Giese, A.W. Götz, H. Gohlke, S. Izadi, K. Kasavajhala, M.C. Kaymak, E. King, T. Kurtzman, T.-S. Lee, P. Li, J. Liu, T. Luchko, R. Luo, M. Manathunga, M.R. Machado, H.M. Nguyen, K.A. O’Hearn, A.V. Onufriev, F. Pan, S. Pantano, R. Qi, A. Rahnamoun, A. Risheh, S. Schott-Verdugo, A. Shajan, J. Swails, J. Wang, H. Wei, X. Wu, Y. Wu, S. Zhang, S. Zhao, Q. Zhu, T.E. Cheatham III, D.R. Roe, A. Roitberg, C. Simmerling, D.M. York, M.C. Nagan*, and K.M. Merz Jr.* AmberTools.\n[J. Chem. Inf. Model.63,6183-6191 (2023).](https://pubs.acs.org/doi/10.1021/acs.jcim.3c01153)\nD. A. Case, D. S. Cerutti, V. W. D. Cruzeiro, T. A. Darden, R. E. Duke, M. Ghazimirsaeed, G. M. Giambaşu, T. J. Giese, A. W. Götz, J. A. Harris, K. Kasavajhala, T.-S. Lee, Z. Li, C. Lin, J. Liu, Y. Miao, R. Salomon-Ferrrer, J. Shen, R. Snyder, J. Swails, R. C. Walker, J. Wang, X. Wu, J. Zeng, T. E. Cheatham Iii, D. R. Roe, A. Roitberg, C. Simmerling, D. M. York, M. C. Nagan, and  K. M. Merz, Jr. Recent Developments in Amber Biomolecular Simulations.\n[J. Chem. Inf. Model.65,7835–7843 (2025).](https://pubs.acs.org/doi/10.1021/acs.jcim.5c01063)\nSee the\n[force field page](AmberModels.php)\nfor information about\nforce fields that the code supports.\nMembers of the AMBER community are expected to adhere to the\n[AMBER Code of Conduct](code_of_conduct.php)\n."
+    },
+    {
+      "url": "http://ambermd.org/doc12/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:07:46.397982+00:00",
+      "content": "This is not the place to find information about Amber manuals.\n\nPlease visit\n[https://ambermd.org/Manuals.php](https://ambermd.org/Manuals.php)"
+    }
+  ]
+}

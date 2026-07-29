@@ -1,0 +1,413 @@
+{
+  "case_id": "deepdr__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/shinydeepdr/web/None,github/DeepDR/None/None",
+    "data": {
+      "name": "shinydeepdr",
+      "type": [
+        "web"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "shinyDeepDR",
+        "DeepDR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://shiny.crc.pitt.edu/shinydeepdr/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/chenlabgccri/DeepDR",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Predicting drug response of tumors from integrated genomic profiles by deep neural networks.",
+        "A user-friendly R Shiny app for predicting anti-cancer drug response using deep learning."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "readme",
+          "url": "https://github.com/chenlabgccri/DeepDR/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        },
+        {
+          "name": "GNU General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/gpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Yidong Chen",
+          "email": "cheny8@uthscsa.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Yu-Chiao Chiu",
+          "email": "yuc250@pitt.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "chenlabgccri",
+          "email": "44981754+chenlabgccri@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pharmacogenomics",
+          "uri": "http://edamontology.org/topic_0208"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression profiling",
+          "uri": "http://edamontology.org/operation_0314"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecule design",
+          "uri": "http://edamontology.org/operation_4009"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression correlation analysis",
+          "uri": "http://edamontology.org/operation_3463"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "68adb8fab94758ef79db0831"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "DeepDR"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://shiny.crc.pitt.edu/shinydeepdr/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:37:34.363101+00:00",
+      "content": "# Overview\n**DeepDR**\nis a deep learning model that predicts drug sensitivity using mutation and/or gene expression profiles in a cancer sample (cell line or tumor) (\n[Chiuet al.BMC Medical Genomics2019](https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-018-0460-9)\n).\n**shinyDeepDR**\nis an R Shiny app that provides a user-friendly interface to DeepDR with no requirement of programming skills. shinyDeepDR runs two main analysis modules with user's uploaded genomic data,\n**Module 1: Find Dr**\n**ug (core module)**\nand\n**Module 2: Find Sample**\n. Here we provide an overview of our tool. For details regarding the input data format or each module, please visit corresponding help pages or click on the question mark at each input/output section.\n_**DeepDR: Deep Learning-Based Predictiion of drug response of tumors from integrated genomic profiles**_\n__\nGiven a pair of mutation and expression profiles, DeepDR predicts IC50 values of 265 FDA-approved or investigational anti-cancer compounds. It contains three deep neural networks:\n* A mutation encoder pre-trained using a large pan-cancer dataset (The Cancer Genome Atlas; TCGA) to abstract core representations of high-dimension mutation data\n* A pre-trained expression encoder\n* Drug response predictor network integrating the first two subnetworks.\nIn the publication of DeepDR, we have systematically evaluated the prediction performance using  hold-out cancer cell lines by multiple measures, including mean squared error in drug response and per-cancer cell line correlation coefficients between real and predicted data (Pearson and Spearman correlation coefficients, 0.70-0.96 and 0.62-0.95, respectively). DeepDR achieved marked improvement over conventional methods, including linear regression, support vector machine, and alternative deep learning models trained either with cell lines alone without transferring features learned from tumors, or using principal components to replace encoder outputs. Furthermore, we validated the predictions by real-world clinical data of corresponding patients, such as an approved estrogen receptor agonist (tamoxifen) for breast cancer, approved drugs targeting the EGFR mutations (afatinib and gefitinib) for non-small cell lung cancer, and an investigational compound, CX-5461, for treating hematopoietic malignancies. Please refer to the publication of DeepDR (\n[Chiuet al.BMC Medical Genomics2019](https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-018-0460-9)\n) for more details regarding model design, validation, and applications.\nWe also built mutation-alone and expression alone models for sampls with only one omics data available.\n_**shinyDeepDR: Implementation of DeepDR by a User-Friendly R Shiny Framework**_\n_**Module 1: Find Drug**that is predicted to be effective in inhibiting the query sample_\nModule 1 runs DeepDR to predict the query sample’s response to 265 anti-cancer compounds. The app provides an intuitive user interface to interactively visualize, search, and filter all prediction results, as well as detailed annotations of individual compounds.\n_**Module 2: Find Sample**that shares similar genomic features to the query sample_\nModule 2 searches for cell lines in the CCLE or tumors of TCGA that have similar genomic features to those of the query sample and examines their real or predicted drug responses. We incorporated real drug response data of pan-cancer cell lines from the Genomics of Drug Sensitivity in Cancer (GDSC; 265 compounds x 704 cell lines) and prediction by our DeepDR model, as well as predicted drug responses  of pan-cancer tumors from our publication of DeepDR (265 compounds x 9,059 tumors)."
+    },
+    {
+      "url": "https://github.com/chenlabgccri/DeepDR",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:37:37.918761+00:00",
+      "repo_metadata": {
+        "id": 343198676,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzNDMxOTg2NzY=",
+        "name": "DeepDR",
+        "full_name": "chenlabgccri/DeepDR",
+        "private": false,
+        "owner": {
+          "login": "chenlabgccri",
+          "id": 44981754,
+          "node_id": "MDQ6VXNlcjQ0OTgxNzU0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/44981754?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/chenlabgccri",
+          "html_url": "https://github.com/chenlabgccri",
+          "followers_url": "https://api.github.com/users/chenlabgccri/followers",
+          "following_url": "https://api.github.com/users/chenlabgccri/following{/other_user}",
+          "gists_url": "https://api.github.com/users/chenlabgccri/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/chenlabgccri/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/chenlabgccri/subscriptions",
+          "organizations_url": "https://api.github.com/users/chenlabgccri/orgs",
+          "repos_url": "https://api.github.com/users/chenlabgccri/repos",
+          "events_url": "https://api.github.com/users/chenlabgccri/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/chenlabgccri/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/chenlabgccri/DeepDR",
+        "description": "Predicting drug response of tumors from integrated genomic profiles by deep neural networks",
+        "fork": false,
+        "url": "https://api.github.com/repos/chenlabgccri/DeepDR",
+        "forks_url": "https://api.github.com/repos/chenlabgccri/DeepDR/forks",
+        "keys_url": "https://api.github.com/repos/chenlabgccri/DeepDR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/chenlabgccri/DeepDR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/chenlabgccri/DeepDR/teams",
+        "hooks_url": "https://api.github.com/repos/chenlabgccri/DeepDR/hooks",
+        "issue_events_url": "https://api.github.com/repos/chenlabgccri/DeepDR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/chenlabgccri/DeepDR/events",
+        "assignees_url": "https://api.github.com/repos/chenlabgccri/DeepDR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/chenlabgccri/DeepDR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/chenlabgccri/DeepDR/tags",
+        "blobs_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/chenlabgccri/DeepDR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/chenlabgccri/DeepDR/languages",
+        "stargazers_url": "https://api.github.com/repos/chenlabgccri/DeepDR/stargazers",
+        "contributors_url": "https://api.github.com/repos/chenlabgccri/DeepDR/contributors",
+        "subscribers_url": "https://api.github.com/repos/chenlabgccri/DeepDR/subscribers",
+        "subscription_url": "https://api.github.com/repos/chenlabgccri/DeepDR/subscription",
+        "commits_url": "https://api.github.com/repos/chenlabgccri/DeepDR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/chenlabgccri/DeepDR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/chenlabgccri/DeepDR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/chenlabgccri/DeepDR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/chenlabgccri/DeepDR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/chenlabgccri/DeepDR/merges",
+        "archive_url": "https://api.github.com/repos/chenlabgccri/DeepDR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/chenlabgccri/DeepDR/downloads",
+        "issues_url": "https://api.github.com/repos/chenlabgccri/DeepDR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/chenlabgccri/DeepDR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/chenlabgccri/DeepDR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/chenlabgccri/DeepDR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/chenlabgccri/DeepDR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/chenlabgccri/DeepDR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/chenlabgccri/DeepDR/deployments",
+        "created_at": "2021-02-28T19:44:51Z",
+        "updated_at": "2026-03-10T08:21:46Z",
+        "pushed_at": "2021-02-28T20:25:13Z",
+        "git_url": "git://github.com/chenlabgccri/DeepDR.git",
+        "ssh_url": "git@github.com:chenlabgccri/DeepDR.git",
+        "clone_url": "https://github.com/chenlabgccri/DeepDR.git",
+        "svn_url": "https://github.com/chenlabgccri/DeepDR",
+        "homepage": null,
+        "size": 745,
+        "stargazers_count": 7,
+        "watchers_count": 7,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 7,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "# DeepDR: Predicting drug response of tumors from integrated genomic profiles by deep neural networks\n\n## Introduction\n*DeepDR* is a Python implementation to predict drug response of unscreened cell lines and tumors by mutation and gene expression profiles. It has a transfer learning design to learn from tumor genomics using unlabeled tumor samples (i.e., without screening data) and to be further fine-tuned and optimized using labeled cell line screening data.\n\n## Model overview\n<img align=\"center\" src=\"./sketch/overview.png?raw=true\" alt=\"drawing\" width=\"600\">\n\n## Main codes\n**PretrainAE.py:**\nThis code pretrains an autoencoder using unlabeled gene mutation or gene expression data of tumors. Output (model parameters saved as a pickle file) is used by TrainModel.py to initialize the IC50 predictor.\n\n**TrainModel.py:**\nThis code trains an IC50 predictor using labeled cell-line screening data, predicts new samples (e.g., unscreened cell lines or tumors), and output the model and prediction results.\n\nInstructions are provided within individual codes.\n\n## Input genomic and IC50 data\nFor details regarding input/output data preparation and sources, please refer to the Methods section of our [paper](https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-018-0460-9#Sec2).\n\n## Environment\nThe functionality of our codes was developed and tested on Python 3.5 with Keras 1.2.2 and TensorFlow 1.4 backend on an x86_64-pc-linux-gnu platform.\n\n## Reference\nChiu YC, Chen HIH, Zhang T, Zhang S, Gorthi A, Wang LJ, Huang Y, Chen Y.\n**\"DeepDEP: deep learning of a cancer dependency map using cancer genomics.\"**\n*BMC Med Genomics*. 2019 Jan 31;12(Suppl 1):18. doi: 10.1186/s12920-018-0460-9.\n"
+    },
+    {
+      "url": "https://github.com/chenlabgccri/DeepDR/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:37:39.858935+00:00",
+      "repo_metadata": {
+        "id": 343198676,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzNDMxOTg2NzY=",
+        "name": "DeepDR",
+        "full_name": "chenlabgccri/DeepDR",
+        "private": false,
+        "owner": {
+          "login": "chenlabgccri",
+          "id": 44981754,
+          "node_id": "MDQ6VXNlcjQ0OTgxNzU0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/44981754?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/chenlabgccri",
+          "html_url": "https://github.com/chenlabgccri",
+          "followers_url": "https://api.github.com/users/chenlabgccri/followers",
+          "following_url": "https://api.github.com/users/chenlabgccri/following{/other_user}",
+          "gists_url": "https://api.github.com/users/chenlabgccri/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/chenlabgccri/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/chenlabgccri/subscriptions",
+          "organizations_url": "https://api.github.com/users/chenlabgccri/orgs",
+          "repos_url": "https://api.github.com/users/chenlabgccri/repos",
+          "events_url": "https://api.github.com/users/chenlabgccri/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/chenlabgccri/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/chenlabgccri/DeepDR",
+        "description": "Predicting drug response of tumors from integrated genomic profiles by deep neural networks",
+        "fork": false,
+        "url": "https://api.github.com/repos/chenlabgccri/DeepDR",
+        "forks_url": "https://api.github.com/repos/chenlabgccri/DeepDR/forks",
+        "keys_url": "https://api.github.com/repos/chenlabgccri/DeepDR/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/chenlabgccri/DeepDR/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/chenlabgccri/DeepDR/teams",
+        "hooks_url": "https://api.github.com/repos/chenlabgccri/DeepDR/hooks",
+        "issue_events_url": "https://api.github.com/repos/chenlabgccri/DeepDR/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/chenlabgccri/DeepDR/events",
+        "assignees_url": "https://api.github.com/repos/chenlabgccri/DeepDR/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/chenlabgccri/DeepDR/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/chenlabgccri/DeepDR/tags",
+        "blobs_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/chenlabgccri/DeepDR/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/chenlabgccri/DeepDR/languages",
+        "stargazers_url": "https://api.github.com/repos/chenlabgccri/DeepDR/stargazers",
+        "contributors_url": "https://api.github.com/repos/chenlabgccri/DeepDR/contributors",
+        "subscribers_url": "https://api.github.com/repos/chenlabgccri/DeepDR/subscribers",
+        "subscription_url": "https://api.github.com/repos/chenlabgccri/DeepDR/subscription",
+        "commits_url": "https://api.github.com/repos/chenlabgccri/DeepDR/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/chenlabgccri/DeepDR/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/chenlabgccri/DeepDR/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/chenlabgccri/DeepDR/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/chenlabgccri/DeepDR/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/chenlabgccri/DeepDR/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/chenlabgccri/DeepDR/merges",
+        "archive_url": "https://api.github.com/repos/chenlabgccri/DeepDR/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/chenlabgccri/DeepDR/downloads",
+        "issues_url": "https://api.github.com/repos/chenlabgccri/DeepDR/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/chenlabgccri/DeepDR/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/chenlabgccri/DeepDR/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/chenlabgccri/DeepDR/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/chenlabgccri/DeepDR/labels{/name}",
+        "releases_url": "https://api.github.com/repos/chenlabgccri/DeepDR/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/chenlabgccri/DeepDR/deployments",
+        "created_at": "2021-02-28T19:44:51Z",
+        "updated_at": "2026-03-10T08:21:46Z",
+        "pushed_at": "2021-02-28T20:25:13Z",
+        "git_url": "git://github.com/chenlabgccri/DeepDR.git",
+        "ssh_url": "git@github.com:chenlabgccri/DeepDR.git",
+        "clone_url": "https://github.com/chenlabgccri/DeepDR.git",
+        "svn_url": "https://github.com/chenlabgccri/DeepDR",
+        "homepage": null,
+        "size": 745,
+        "stargazers_count": 7,
+        "watchers_count": 7,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 7,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "# DeepDR: Predicting drug response of tumors from integrated genomic profiles by deep neural networks\n\n## Introduction\n*DeepDR* is a Python implementation to predict drug response of unscreened cell lines and tumors by mutation and gene expression profiles. It has a transfer learning design to learn from tumor genomics using unlabeled tumor samples (i.e., without screening data) and to be further fine-tuned and optimized using labeled cell line screening data.\n\n## Model overview\n<img align=\"center\" src=\"./sketch/overview.png?raw=true\" alt=\"drawing\" width=\"600\">\n\n## Main codes\n**PretrainAE.py:**\nThis code pretrains an autoencoder using unlabeled gene mutation or gene expression data of tumors. Output (model parameters saved as a pickle file) is used by TrainModel.py to initialize the IC50 predictor.\n\n**TrainModel.py:**\nThis code trains an IC50 predictor using labeled cell-line screening data, predicts new samples (e.g., unscreened cell lines or tumors), and output the model and prediction results.\n\nInstructions are provided within individual codes.\n\n## Input genomic and IC50 data\nFor details regarding input/output data preparation and sources, please refer to the Methods section of our [paper](https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-018-0460-9#Sec2).\n\n## Environment\nThe functionality of our codes was developed and tested on Python 3.5 with Keras 1.2.2 and TensorFlow 1.4 backend on an x86_64-pc-linux-gnu platform.\n\n## Reference\nChiu YC, Chen HIH, Zhang T, Zhang S, Gorthi A, Wang LJ, Huang Y, Chen Y.\n**\"DeepDEP: deep learning of a cancer dependency map using cancer genomics.\"**\n*BMC Med Genomics*. 2019 Jan 31;12(Suppl 1):18. doi: 10.1186/s12920-018-0460-9.\n"
+    }
+  ]
+}

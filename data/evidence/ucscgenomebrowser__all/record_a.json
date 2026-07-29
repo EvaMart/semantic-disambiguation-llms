@@ -1,0 +1,136 @@
+{
+  "case_id": "ucscgenomebrowser__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/ucsc-genome-browser/undefined/None",
+    "created_at": "2025-04-02T12:50:59.456088",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:36:09.160947",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ucsc-genome-browser/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ucsc-genome-browser",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "UCSC Genome Browser database"
+      ],
+      "links": [],
+      "webpage": [
+        "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The UCSC Genome Browser database.\n\nSequence and Annotation Downloads.\n\nThis page contains links to sequence and annotation data downloads for the genome assemblies featured in the UCSC Genome Browser. Table downloads are also available via the Genome Browser FTP server . For quick access to the most recent assembly of each genome, see the current genomes directory. This directory may be useful to individuals with automated scripts that must always reference the most recent assembly. To query and download data in JSON format, use our JSON API .\n\nTo view the current descriptions and formats of the tables in the annotation database, use the \"describe table schema\" button in the Table Browser.\n\nAll tables in the Genome Browser are freely usable for any purpose except as indicated in the README.txt files in the download directories."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Jairo Navarro Gonzalez",
+          "email": "jnavarr5@ucsc.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome visualisation",
+          "uri": "http://edamontology.org/operation_3208"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome annotation",
+          "uri": "http://edamontology.org/operation_0362"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome assembly",
+          "uri": "http://edamontology.org/operation_0525"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Query and retrieval",
+          "uri": "http://edamontology.org/operation_0224"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8322910e2f3aa0b3bae56"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ucsc-genome-browser/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:22:46.743891+00:00",
+      "content": "This page contains links to sequence and annotation downloads for the genome assemblies\nfeatured in the UCSC Genome Browser. Downloads are also available via our\n[JSON API](https://genome.ucsc.edu/goldenPath/help/api.html)\n,\n[MySQL server](https://genome.ucsc.edu/goldenPath/help/mysql.html)\n,\nor\n[FTP server](ftp://hgdownload.soe.ucsc.edu/goldenPath/)\n.\nData filtering is available in the\n[Table Browser](https://genome.ucsc.edu/cgi-bin/hgTables)\nor via the command-line\n[utilities](/downloads.html#utilities_downloads)\n.\n### Utility Tools and Software downloads\nThe source code for the Genome Browser, Blat, liftOver and other utilities is free for non-profit \n    academic research and personal use. For information on commercial licensing, see the\n[Genome Browser license](http://genome.ucsc.edu/license/)\nand\n[Blat license](http://www.kentinformatics.com)\nrequirements.\n    The source and executables for several of these products can be downloaded or purchased from our\n[online store](https://genome-store.ucsc.edu)\n.\n### Mirroring the Genome Browser\nYou can install a local mirrored copy of the Genome \n    Browser website on your web server, eliminating the need to compile the entire source tree \n    and providing customization and privacy options.\nIf you encounter difficulties with slow download speeds, try using\n[UDT Enabled Rsync](https://github.com/LabAdvComp/UDR)\n(UDR), which \n    improves the throughput of large data transfers over long distances. The 32-bit and 64-bit versions \n    can be downloaded\n[here](http://hgdownload.soe.ucsc.edu/admin/udr/)\n.\n### Utilities\nThe\n[utilities directory](http://hgdownload.soe.ucsc.edu/admin/exe/)\noffers downloads of \n    pre-compiled standalone binaries for:\n* LiftOver (which may also be accessed via the[web version](http://genome.ucsc.edu/cgi-bin/hgLiftOver)). The over.chain liftOver \n      conversion files are located in the individual assembly download sections.\n* [Blat](#blat_source)\n* **Other command-line utilities**(file format converters, data query tools, etc.)\nRun programs without arguments to see an instructional usage message.\n      All our command-line tools can be obtained as ready-to-use binaries from our download server\n      for the respective operating system.\n                   \n      To download all command line utilities into a directory \n      with the correct permission bits set, use the following command:\n$ rsync -aP hgdownload.soe.ucsc.edu::genome/admin/exe/linux.x86_64/ ./\n**Note about 'permission denied' error when downloading with https, curl, or wget**\n:\nIn order for your computer to run a freshly downloaded utility, you will need to change the file\n    permissions to allow your operating system to run the program. To make utilities usable, download \n    a tool and turn on its 'executable' bit:\n$ wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/liftOver\n$ chmod +x ./filePath/utility_name\n$ ./filePath/utility_name\nExample:\n$ chmod +x /home/user/liftover/liftOver\nSee also:\n[http://en.wikipedia.org/wiki/Chmod](http://en.wikipedia.org/wiki/Chmod)\nPlease review the userApps\n[README](https://raw.githubusercontent.com/ucscGenomeBrowser/kent/refs/heads/master/src/userApps/README)\nfor information on fetching specific directories from the kent source tree or downloading\n    userApps.src.tgz to build and install all kent utilities.\n    Note that commercial download and installation of the Blat and In-Silico PCR software requires\n    a licence, which may be obtained from\n[Kent Informatics](http://www.kentinformatics.com)\n.\n### Data access through the gbdb server\nThe /gbdb fileserver offers access to all files referenced by the Genome Browser tables, with servers\nin\n[North America](http://hgdownload.soe.ucsc.edu/gbdb/)\nand\n[Europe](http://hgdownload-euro.soe.ucsc.edu/gbdb/)\nfor faster downloads.\nMany files in the browser, such as bigBed files, are hosted in binary format. For example, in the hg38 database, the\n_crispr.bb_\nand\n_crisprDetails.tab_\nfiles for the\n[CRISPR track](http://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&g=crispr)\ncan be found using the following URLs:\nIndividual regions or whole genome annotations from binary files can be obtained using tools\nsuch as\nbigBedToBed\n, which can be downloaded as a \nprecompiled binary for your system (see the\n[Source and utilities \ndownloads section](#source_downloads)\n). The\nbigBedToBed\ntool can also be used to obtain a\nspecific subset of features within a given range, e.g.:\nbigBedToBed http://hgdownload.soe.ucsc.edu/gbdb/hg38/crispr/crispr.bb -chrom=chr21 -start=25000000 -end=30000000 stdout\n### Data Access to GenArk Hub genomes\nThe\n[GenArk Hubs](https://hgdownload.soe.ucsc.edu/hubs/)\nallow visualization \nof thousands of NCBI genomes previously not available on the Genome Browser.\nThe underlying data can be accessed by clicking the clade (e.g. primates) finding your \norganism or assembly, and clicking the download link in the third column. For direct link to a particular\nGCA or GCF assembly ID, you can model your links after this example, \nwhere IDs are separated by slashes each three characters.\nYou can find more examples of downloading GenArk data in our\n[FAQ section](../FAQ/FAQdownloads.html#downloadGenArk)\n.\n### Data Access through the Public MySql Server\nUCSC Genome Browser supports a public MySql server with annotation data available for\nfilter and query. For more information on this service, see our\n[MySQL server](https://genome.ucsc.edu/goldenPath/help/mysql.html)\npage.\n### Data Access using the JSON API\nThe JSON API can also be used to query and download gbdb data in JSON format. Below are two examples\nof how to query and download data using the JSON API, respectively.\nhttp://api.genome.ucsc.edu/getData/track?genome=hg38;track=ncbiRefSeqOther;chrom=chr21;start=25000000;end=30000000\nwget -O- 'http://api.genome.ucsc.edu/getData/track?genome=hg38;track=ncbiRefSeqOther;chrom=chr21;start=25000000;end=30000000' > out.json\nFor more information see the\n[JSON API help page](https://genome.ucsc.edu/goldenPath/help/api.html)\n.\n### Data shared by multiple assemblies"
+    }
+  ]
+}

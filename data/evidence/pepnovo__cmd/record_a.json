@@ -1,0 +1,187 @@
+{
+  "case_id": "pepnovo__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pepnovo/cmd/None",
+    "created_at": "2025-04-02T12:19:44.399774",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:46:30.473906",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pepnovo/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pepnovo",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PepNovo"
+      ],
+      "links": [],
+      "webpage": [
+        "http://proteomics.ucsd.edu/ProteoSAFe/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "\"De novo\" sequencing using probabilistic network modeling."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "MGF",
+          "uri": "http://edamontology.org/format_3651",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "pkl",
+          "uri": "http://edamontology.org/format_3653",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "dta",
+          "uri": "http://edamontology.org/format_3652",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzXML",
+          "uri": "http://edamontology.org/format_3654",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://proteomics.ucsd.edu/Software/MSGFPlus/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "de Novo sequencing",
+          "uri": "http://edamontology.org/operation_3644"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide identification",
+          "uri": "http://edamontology.org/operation_3631"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829be10e2f3aa0b3b87ef"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pepnovo/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://proteomics.ucsd.edu/ProteoSAFe/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:15:11.457371+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://proteomics.ucsd.edu/Software/MSGFPlus/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:15:58.569107+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

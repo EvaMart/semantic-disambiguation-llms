@@ -1,0 +1,527 @@
+{
+  "case_id": "rcas__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/rcas/cmd/1.5.4,biotools/rcas/cmd/1.4.2,toolshed/rcas/cmd/1.5.4,bioconda_recipes/bioconductor-rcas/lib/1.28.2,biotools/rcas/lib/1.4.2,bioconductor/rcas/lib/1.33.0,bioconductor/rcas/lib/1.37.0,biotools/rcas/workflow/1.4.2,galaxy/rcas/cmd/1.5.4",
+    "data": {
+      "name": "rcas",
+      "type": [
+        "lib",
+        "cmd",
+        "workflow"
+      ],
+      "version": [
+        "1.28.2",
+        "1.5.4",
+        "1.4.2",
+        "1.33.0",
+        "1.37.0"
+      ],
+      "label": [
+        "RCAS",
+        "bioconductor-rcas",
+        "rcas"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frcas%2Frcas%2F1.5.4",
+        "https://bioconductor.org/packages/3.18/bioc/html/RCAS.html",
+        "https://bioconductor.org/packages/RCAS"
+      ],
+      "download": [
+        "https://bioarchive.galaxyproject.org/RCAS_1.28.2.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rcas/bioconductor-rcas_1.28.2_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/RCAS/RCAS_1.28.2.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/RCAS_1.28.2.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/RCAS",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioarchive.galaxyproject.org/RCAS_1.28.2.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rcas/bioconductor-rcas_1.28.2_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/RCAS/RCAS_1.28.2.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/RCAS_1.28.2.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed",
+        "biotools",
+        "galaxy",
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Automated system that provides dynamic genome annotations for custom input files that contain transcriptomic regions, which can be peak regions detected by CLIP-Seq analysis (that detect protein-RNA interactions), RNA modifications (alias the epitranscriptome), CAGE-tag locations, or any other collection of target regions at the level of the transcriptome. It is designed as a reporting tool for the functional analysis of RNA-binding sites detected by high-throughput experiments.",
+        "- RNA Centric Annotation System.",
+        "RCAS is an R/Bioconductor package designed as a generic reporting tool for the functional analysis of transcriptome-wide regions of interest detected by high-throughput experiments. Such transcriptomic regions could be, for instance, signal peaks detected by CLIP-Seq analysis for protein-RNA interaction sites, RNA modification sites (alias the epitranscriptome), CAGE-tag locations, or any other collection of query regions at the level of the transcriptome. RCAS produces in-depth annotation summaries and coverage profiles based on the distribution of the query regions with respect to transcript features (exons, introns, 5'/3' UTR regions, exon-intron boundaries, promoter regions). Moreover, RCAS can carry out functional enrichment analyses and discriminative motif discovery."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "bioconductor-rtracklayer >=1.62.0,<1.63.0",
+        "r-data.table",
+        "bioconductor-bsgenome.hsapiens.ucsc.hg19 >=1.4.0,<1.5.0",
+        "r-plotly >=4.5.2",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "rtracklayer",
+        "seqLogo",
+        "BiocGenerics",
+        "BSgenome.Hsapiens.UCSC.hg19",
+        "r-ranger",
+        "bioconductor-genomeinfodb >=1.38.0,<1.39.0",
+        "r-gprofiler2",
+        "data.table",
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "plotrix",
+        "r-plotrix",
+        "proxy",
+        "r-proxy",
+        "knitr (>= 1.12.3)",
+        "txdbmaker",
+        "gprofiler2",
+        "utils",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "GenomeInfoDb (>= 1.12.0)",
+        "r-rsqlite",
+        "ggplot2",
+        "bioconductor-genomation >=1.34.0,<1.35.0",
+        "plotly (>= 4.5.2)",
+        "r-pbapply",
+        "bioconductor-bsgenome >=1.70.0,<1.71.0",
+        "r-pheatmap",
+        "BSgenome",
+        "bioconductor-biostrings >=2.70.0,<2.71.0",
+        "r-ggseqlogo",
+        "r-dt >=0.2",
+        "GenomicRanges",
+        "IRanges",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "ranger",
+        "R (>= 3.3.0)",
+        "Biostrings",
+        "bioconductor-genomicfeatures >=1.54.0,<1.55.0",
+        "rmarkdown (>= 0.9.5)",
+        "RSQLite",
+        "r-knitr >=1.12.3",
+        "pandoc >=1.12.3",
+        "cowplot",
+        "genomation (>= 1.5.5)",
+        "GenomicFeatures",
+        "pbapply",
+        "r-rmarkdown >=0.9.5",
+        "pheatmap",
+        "r-base",
+        "r-cowplot",
+        "S4Vectors",
+        "DT (>= 0.2)"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "Proteomics",
+        "BioConductor"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "bed6",
+          "uri": "http://edamontology.org/format_3585",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence coordinates",
+            "uri": "http://edamontology.org/data_2012"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "GTF",
+          "uri": "http://edamontology.org/format_2306",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Annotation track",
+            "uri": "http://edamontology.org/data_3002"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "GO-term enrichment data",
+            "uri": "http://edamontology.org/data_3754"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/BIMSBbioinfo/RCAS",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**Introduction**\n\nRCAS is an R/Bioconductor package designed as a generic reporting tool for the functional analysis of transcriptome-wide regions of interest detected by high-throughput experiments. Such transcriptomic regions could be, for instance, signal peaks detected by CLIP-Seq analysis for protein-RNA interaction sites, RNA modification sites (alias the epitranscriptome), CAGE-tag locations, or any other collection of query regions at the level of the transcriptome. RCAS produces in-depth annotation summaries and coverage profiles based on the distribution of the query regions with respect to transcript features (exons, introns, 5’/3’ UTR regions, exon-intron boundaries, promoter regions). Moreover, RCAS can carry out functional enrichment analyses of annotated gene sets, GO terms, and de novo motif discovery. RCAS is available in the Bioconductor repository, packaged in multiple environments including Conda, Galaxy, and Guix, and as a webservice at http://rcas.mdc-berlin.de/.\n\nCurrently supported genome builds are hg19 and hg38 (human), mm9 and mm10 (mouse), dm3 (fly), and ce10 (worm). Modules for annotation summaries and motif analysis are supported for each of these genome builds. GO term and gene-set enrichment analyses are supported for hg19, hg38, mm9, mm10, and dm3. ce10 is currently not supportedfor GO/GSEA modules.\n\n\n-----\n\n**Inputs**\n\n1. One (single sample analysis) or several (multi sample analysis) genomic target region files in BED format\n2. A genome reference annotation file in GTF format\n3. A human Molecular Signatures Database (MSigDB) (only in single sample analysis for gene set enrichment analysis)\n\n-----\n\n**Outputs**\n\nThe outputs consist of a dynamic HTML file (both for single and multi sample analysis) and optionally a number (depending on selected options) of tabular files (single sample analysis only).\nThe dynamic HTML file is composed of interactive tables and figures,\nwhich can be downloaded and viewed with a web browser.\n\nThe tabular files contain the RCAS analysis results, corresponding to the \nrespective figures in the HTML file:\n\n1. Annotation summary for query regions\n\n  * Query regions summary\n  * Query gene types\n  * Transcript boundary coverage (5')\n  * Transcript boundary coverage (3')\n  * Exon-intron boundary coverage (5')\n  * Exon-intron boundary coverage (3')\n  * Coverage profile list\n  * Targeted genes\n\n2. GO term analysis results\n\n  * GO term enrichment (cellular compartments)\n  * GO term enrichment (biological processes)\n  * GO term enrichment (molecular functions)\n\n3. Gene set enrichment analysis results\n\n4. Motif analysis results (no table output in 1.5.4.)\n\n    "
+        },
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-rcas/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-rcas/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Bora Uyar",
+          "email": "bora.uyar@mdc-berlin.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Dilmurat Yusuf",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Ricardo Wurmus",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Altuna Akalin",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Microarray experiment",
+          "uri": "http://edamontology.org/topic_3518"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data visualisation",
+          "uri": "http://edamontology.org/topic_0092"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression data visualisation",
+          "uri": "http://edamontology.org/operation_0571"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Enrichment analysis",
+          "uri": "http://edamontology.org/operation_3501"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Heat map generation",
+          "uri": "http://edamontology.org/operation_0531"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome annotation",
+          "uri": "http://edamontology.org/operation_0362"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome feature comparison",
+          "uri": "http://edamontology.org/operation_3194"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82a2810e2f3aa0b3b8b4a"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "bioconductor-rcas"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:39.124274+00:00",
+      "content": "**Bioconductor version:**\nRelease (3.23)\nRCAS is an R/Bioconductor package designed as a generic reporting tool for the functional analysis of transcriptome-wide regions of interest detected by high-throughput experiments. Such transcriptomic regions could be, for instance, signal peaks detected by CLIP-Seq analysis for protein-RNA interaction sites, RNA modification sites (alias the epitranscriptome), CAGE-tag locations, or any other collection of query regions at the level of the transcriptome. RCAS produces in-depth annotation summaries and coverage profiles based on the distribution of the query regions with respect to transcript features (exons, introns, 5'/3' UTR regions, exon-intron boundaries, promoter regions). Moreover, RCAS can carry out functional enrichment analyses and discriminative motif discovery.\n**Author:**\nBora Uyar [aut, cre], Dilmurat Yusuf [aut], Ricardo Wurmus [aut], Altuna Akalin [aut]\n**Maintainer:**\nBora Uyar <bora.uyar at mdc-berlin.de>\n**Citation (from within R, entercitation(\"RCAS\")):**\nTo view documentation for the version of this package installed in your system, start R and enter:"
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frcas%2Frcas%2F1.5.4",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:41.292406+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/RCAS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:44.171441+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[RCAS](/packages/RCAS/)\n.\n## RNA Centric Annotation System\n**Bioconductor version:**\n3.18\nRCAS is an R/Bioconductor package designed as a generic reporting tool for the functional analysis of transcriptome-wide regions of interest detected by high-throughput experiments. Such transcriptomic regions could be, for instance, signal peaks detected by CLIP-Seq analysis for protein-RNA interaction sites, RNA modification sites (alias the epitranscriptome), CAGE-tag locations, or any other collection of query regions at the level of the transcriptome. RCAS produces in-depth annotation summaries and coverage profiles based on the distribution of the query regions with respect to transcript features (exons, introns, 5'/3' UTR regions, exon-intron boundaries, promoter regions). Moreover, RCAS can carry out functional enrichment analyses and discriminative motif discovery.\n**Author:**\nBora Uyar [aut, cre], Dilmurat Yusuf [aut], Ricardo Wurmus [aut], Altuna Akalin [aut]\n**Maintainer:**\nBora Uyar <bora.uyar at mdc-berlin.de>\n**Citation (from within R, entercitation(\"RCAS\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RCAS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RCAS\")\n### Details\nbiocViews\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[GO](../../BiocViews.html#___GO)\n,\n[GeneSetEnrichment](../../BiocViews.html#___GeneSetEnrichment)\n,\n[GeneTarget](../../BiocViews.html#___GeneTarget)\n,\n[GenomeAnnotation](../../BiocViews.html#___GenomeAnnotation)\n,\n[MotifAnnotation](../../BiocViews.html#___MotifAnnotation)\n,\n[MotifDiscovery](../../BiocViews.html#___MotifDiscovery)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\nVersion\n1.28.3\nIn Bioconductor since\nBioC 3.4 (R-3.3) (7.5 years)\nLicense\nArtistic-2.0\nDepends\nR (>= 3.5.0), plotly (>= 4.5.2), DT (>= 0.2), data.table\nImports\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n,\n[BSgenome](../../bioc/html/BSgenome.html)\n,\n[BSgenome.Hsapiens.UCSC.hg19](../../data/annotation/html/BSgenome.Hsapiens.UCSC.hg19.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n(>= 1.12.0),\n[Biostrings](../../bioc/html/Biostrings.html)\n,\n[rtracklayer](../../bioc/html/rtracklayer.html)\n,\n[GenomicFeatures](../../bioc/html/GenomicFeatures.html)\n, rmarkdown (>= 0.9.5),\n[genomation](../../bioc/html/genomation.html)\n(>= 1.5.5), knitr (>= 1.12.3),\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, plotrix, pbapply, RSQLite, proxy, pheatmap, ggplot2, cowplot,\n[seqLogo](../../bioc/html/seqLogo.html)\n, utils, ranger, gprofiler2\nSystem Requirements\npandoc (>= 1.12.3)\nURL\n<>\nSee More\nSuggests\ntestthat, covr, BiocManager\nLinking To\nEnhances\nDepends On Me\nImports Me\n[GenomicPlot](../../bioc/html/GenomicPlot.html)\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/RCAS/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/RCAS",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:46.075286+00:00",
+      "content": "This is the\n**released**\nversion of RCAS; for the devel version, see\n[RCAS](/packages/devel/bioc/html/RCAS.html)\n.\n## RNA Centric Annotation System\n**Bioconductor version:**\nRelease (3.23)\nRCAS is an R/Bioconductor package designed as a generic reporting tool for the functional analysis of transcriptome-wide regions of interest detected by high-throughput experiments. Such transcriptomic regions could be, for instance, signal peaks detected by CLIP-Seq analysis for protein-RNA interaction sites, RNA modification sites (alias the epitranscriptome), CAGE-tag locations, or any other collection of query regions at the level of the transcriptome. RCAS produces in-depth annotation summaries and coverage profiles based on the distribution of the query regions with respect to transcript features (exons, introns, 5'/3' UTR regions, exon-intron boundaries, promoter regions). Moreover, RCAS can carry out functional enrichment analyses and discriminative motif discovery.\n**Author:**\nBora Uyar [aut, cre], Dilmurat Yusuf [aut], Ricardo Wurmus [aut], Altuna Akalin [aut]\n**Maintainer:**\nBora Uyar <bora.uyar at mdc-berlin.de>\n**Citation (from within R, entercitation(\"RCAS\")):**\nUyar B, Yusuf D, Wurmus R, Rajewsky N, Ohler U, Akalin A (2017).\n“RCAS: an RNA centric annotation system for transcriptome-wide regions of interest.”\n_Nucleic Acids Research_\n.\n[doi:10.1093/nar/gkx120](https://doi.org/10.1093/nar/gkx120)\n.\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RCAS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RCAS\")\n### Details\nbiocViews\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[GO](../../BiocViews.html#___GO)\n,\n[GeneSetEnrichment](../../BiocViews.html#___GeneSetEnrichment)\n,\n[GeneTarget](../../BiocViews.html#___GeneTarget)\n,\n[GenomeAnnotation](../../BiocViews.html#___GenomeAnnotation)\n,\n[MotifAnnotation](../../BiocViews.html#___MotifAnnotation)\n,\n[MotifDiscovery](../../BiocViews.html#___MotifDiscovery)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\nVersion\n1.38.0\nIn Bioconductor since\nBioC 3.4 (R-3.3) (9.5 years)\nLicense\nArtistic-2.0\nDepends\nR (>= 3.5.0),\n[plotly](http://cran.rstudio.com/web/packages/plotly/index.html)\n(>= 4.5.2),\n[DT](http://cran.rstudio.com/web/packages/DT/index.html)\n(>= 0.2),\n[data.table](http://cran.rstudio.com/web/packages/data.table/index.html)\nImports\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n,\n[BSgenome](../../bioc/html/BSgenome.html)\n,\n[BSgenome.Hsapiens.UCSC.hg19](../../data/annotation/html/BSgenome.Hsapiens.UCSC.hg19.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n(>= 1.12.0),\n[Biostrings](../../bioc/html/Biostrings.html)\n,\n[rtracklayer](../../bioc/html/rtracklayer.html)\n,\n[GenomicFeatures](../../bioc/html/GenomicFeatures.html)\n,\n[txdbmaker](../../bioc/html/txdbmaker.html)\n,\n[rmarkdown](http://cran.rstudio.com/web/packages/rmarkdown/index.html)\n(>= 0.9.5),\n[genomation](../../bioc/html/genomation.html)\n(>= 1.5.5),\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n(>= 1.12.3),\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[plotrix](http://cran.rstudio.com/web/packages/plotrix/index.html)\n,\n[pbapply](http://cran.rstudio.com/web/packages/pbapply/index.html)\n,\n[RSQLite](http://cran.rstudio.com/web/packages/RSQLite/index.html)\n,\n[proxy](http://cran.rstudio.com/web/packages/proxy/index.html)\n,\n[pheatmap](http://cran.rstudio.com/web/packages/pheatmap/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[cowplot](http://cran.rstudio.com/web/packages/cowplot/index.html)\n,\n[seqLogo](../../bioc/html/seqLogo.html)\n, utils,\n[ranger](http://cran.rstudio.com/web/packages/ranger/index.html)\n,\n[gprofiler2](http://cran.rstudio.com/web/packages/gprofiler2/index.html)\nSystem Requirements\npandoc (>= 1.12.3)\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/RCAS",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T18:15:48.809015+00:00"
+    },
+    {
+      "url": "https://github.com/BIMSBbioinfo/RCAS",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:15:49.263161+00:00",
+      "repo_metadata": {
+        "id": 43009681,
+        "node_id": "MDEwOlJlcG9zaXRvcnk0MzAwOTY4MQ==",
+        "name": "RCAS",
+        "full_name": "BIMSBbioinfo/RCAS",
+        "private": false,
+        "owner": {
+          "login": "BIMSBbioinfo",
+          "id": 6482905,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjY0ODI5MDU=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6482905?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/BIMSBbioinfo",
+          "html_url": "https://github.com/BIMSBbioinfo",
+          "followers_url": "https://api.github.com/users/BIMSBbioinfo/followers",
+          "following_url": "https://api.github.com/users/BIMSBbioinfo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/BIMSBbioinfo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/BIMSBbioinfo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/BIMSBbioinfo/subscriptions",
+          "organizations_url": "https://api.github.com/users/BIMSBbioinfo/orgs",
+          "repos_url": "https://api.github.com/users/BIMSBbioinfo/repos",
+          "events_url": "https://api.github.com/users/BIMSBbioinfo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/BIMSBbioinfo/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/BIMSBbioinfo/RCAS",
+        "description": "R package for the RNA Centric Annotation System (RCAS)",
+        "fork": false,
+        "url": "https://api.github.com/repos/BIMSBbioinfo/RCAS",
+        "forks_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/forks",
+        "keys_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/teams",
+        "hooks_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/hooks",
+        "issue_events_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/events",
+        "assignees_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/tags",
+        "blobs_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/languages",
+        "stargazers_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/stargazers",
+        "contributors_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/contributors",
+        "subscribers_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/subscribers",
+        "subscription_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/subscription",
+        "commits_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/merges",
+        "archive_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/downloads",
+        "issues_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/labels{/name}",
+        "releases_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/BIMSBbioinfo/RCAS/deployments",
+        "created_at": "2015-09-23T15:29:13Z",
+        "updated_at": "2025-03-12T09:04:25Z",
+        "pushed_at": "2024-02-04T20:31:36Z",
+        "git_url": "git://github.com/BIMSBbioinfo/RCAS.git",
+        "ssh_url": "git@github.com:BIMSBbioinfo/RCAS.git",
+        "clone_url": "https://github.com/BIMSBbioinfo/RCAS.git",
+        "svn_url": "https://github.com/BIMSBbioinfo/RCAS",
+        "homepage": "",
+        "size": 15325,
+        "stargazers_count": 6,
+        "watchers_count": 6,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 4,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 6,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioconductor",
+          "cage",
+          "coverage-distribution",
+          "go",
+          "interactive-plots",
+          "modification",
+          "motif-discovery",
+          "msigdb",
+          "par-clip",
+          "protein-rna-interactions",
+          "reporting",
+          "rna"
+        ],
+        "visibility": "public",
+        "forks": 4,
+        "open_issues": 6,
+        "watchers": 6,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "BIMSBbioinfo",
+          "id": 6482905,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjY0ODI5MDU=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6482905?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/BIMSBbioinfo",
+          "html_url": "https://github.com/BIMSBbioinfo",
+          "followers_url": "https://api.github.com/users/BIMSBbioinfo/followers",
+          "following_url": "https://api.github.com/users/BIMSBbioinfo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/BIMSBbioinfo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/BIMSBbioinfo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/BIMSBbioinfo/subscriptions",
+          "organizations_url": "https://api.github.com/users/BIMSBbioinfo/orgs",
+          "repos_url": "https://api.github.com/users/BIMSBbioinfo/repos",
+          "events_url": "https://api.github.com/users/BIMSBbioinfo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/BIMSBbioinfo/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 4,
+        "subscribers_count": 3
+      },
+      "readme_content": "# RCAS project\n\n[![Build Status](https://travis-ci.org/BIMSBbioinfo/RCAS.svg?branch=master)](https://travis-ci.org/BIMSBbioinfo/RCAS)\n![codecov.io](https://codecov.io/github/BIMSBbioinfo/RCAS/coverage.svg?branch=master)\n\n## Introduction\n\nRCAS is an R/Bioconductor package designed as a generic reporting tool for the\nfunctional analysis of transcriptome-wide regions of interest detected by\nhigh-throughput experiments. Such transcriptomic regions could be, for instance,\nsignal peaks detected by CLIP-Seq analysis for protein-RNA interaction sites,\nRNA modification sites (alias the epitranscriptome), CAGE-tag locations, or any\nother collection of query regions at the level of the transcriptome. RCAS\nproduces in-depth annotation summaries and coverage profiles based on the\ndistribution of the query regions with respect to transcript features (exons,\nintrons, 5’/3’ UTR regions, exon-intron boundaries, promoter regions). Moreover,\nRCAS can carry out functional enrichment analyses and discriminative motif\ndiscovery. RCAS supports all genome versions that are available in\n`BSgenome::available.genomes`\n\n## installation:\n\n### Installing from [Bioconductor](http://bioconductor.org/packages/3.4/bioc/html/RCAS.html)\n`if (!requireNamespace(\"BiocManager\", quietly=TRUE))`\n    `install.packages(\"BiocManager\")`\n\n`BiocManager::install('RCAS')`\n\n### Installing the development version from Github\n```\nlibrary('devtools')\ndevtools::install_github('BIMSBbioinfo/RCAS')\n```\n\n### Installing via Bioconda channel\n\n`conda install bioconductor-rcas -c bioconda`\n\n### Installing via Guix\n\n`guix package -i r r-rcas`\n\n## usage:\n\n### Package vignettes and reference manual\n\nFor detailed instructions on how to use RCAS, please see: \n  - [package vignette for single sample analysis](http://bioconductor.org/packages/release/bioc/vignettes/RCAS/inst/doc/RCAS.vignette.html) \n  - [package vignette for multi-sample analysis](http://bioconductor.org/packages/release/bioc/vignettes/RCAS/inst/doc/RCAS.metaAnalysis.vignette.html)\n  - [reference manual](http://bioconductor.org/packages/3.4/bioc/manuals/RCAS/man/RCAS.pdf) for more information about the detailed functions available in RCAS.\n\n## Use cases from published RNA-based omics datasets\n\n### Multi-sample analysis use case\n\n- See an [example report](https://bimsbstatic.mdc-berlin.de/akalin/buyar/RCAS/1.4.2/RCAS.html) comparing the peak regions discovered via CLIP-sequencing experiments of the [RNA-binding protein FUS](http://www.uniprot.org/uniprot/P35637) by [Nakaya et al, 2013](https://www.ncbi.nlm.nih.gov/pubmed/23389473), [Synaptic Functional Regulator FMR1](http://www.uniprot.org/uniprot/Q06787) by [Ascano et al. 2012](https://www.ncbi.nlm.nih.gov/pubmed/23235829), and [Eukaryotic initiation factor 4A-III](http://www.uniprot.org/uniprot/P38919) by [Sauliere et al, 2012](https://www.ncbi.nlm.nih.gov/pubmed/23085716).\n\n\n### Single Sample Analysis Use Cases\n\n- [RCAS report](https://bimsbstatic.mdc-berlin.de/akalin/buyar/RCAS/1.1.1/PARCLIP_PUM2_Hafner2010b_hg19.bed.RCAS.report.html) for [PUM2](http://www.uniprot.org/uniprot/Q8TB72) RNA-binding sites detected by **PAR-CLIP** technique ([Hafner et al, 2010](https://www.ncbi.nlm.nih.gov/pubmed/20371350))\n  - input:  [PARCLIP_PUM2_Hafner2010b_hg19](http://dorina.mdc-berlin.de/api/v1.0/download/regulator/hg19/PARCLIP_PUM2_Hafner2010b_hg19)\n\n\n- [RCAS report](https://bimsbstatic.mdc-berlin.de/akalin/buyar/RCAS/1.1.1/PARCLIP_QKI_Hafner2010c_hg19.bed.RCAS.report.html) for [QKI](http://www.uniprot.org/uniprot/Q96PU8) RNA-binding sites detected by **PAR-CLIP** technique ([Hafner et al, 2010](https://www.ncbi.nlm.nih.gov/pubmed/20371350))\n  - input: [PARCLIP_QKI_Hafner2010c_hg19](http://dorina.mdc-berlin.de/api/v1.0/download/regulator/hg19/PARCLIP_QKI_Hafner2010c_hg19 )\n\n\n- [RCAS report](https://bimsbstatic.mdc-berlin.de/akalin/buyar/RCAS/1.1.1/PARCLIP_IGF2BP123_Hafner2010d_hg19.bed.RCAS.report.html) for IGF2BP[1](http://www.uniprot.org/uniprot/Q9NZI8)[2](http://www.uniprot.org/uniprot/Q9Y6M1)[3](http://www.uniprot.org/uniprot/O00425) RNA-binding sites detected by **PAR-CLIP** technique ([Hafner et al, 2010](https://www.ncbi.nlm.nih.gov/pubmed/20371350))\n  - input:  [PARCLIP_IGF2BP123_Hafner2010d_hg19](http://dorina.mdc-berlin.de/api/v1.0/download/regulator/hg19/PARCLIP_IGF2BP123_Hafner2010d_hg19)\n\n\n- [RCAS report](https://bimsbstatic.mdc-berlin.de/akalin/buyar/RCAS/1.1.1/human_FANTOM4_tiRNAs-hg19.bed.RCAS.report.html) for tiny RNA (tiRNA) loci detected by **deepCAGE** analysis ([Taft et al. 2009](https://www.ncbi.nlm.nih.gov/pubmed/19377478))\n    - input: [human_FANTOM4_tiRNAs.bed](http://fantom.gsc.riken.jp/4/download/Supplemental_Materials/Taft_et_al_2009/human_FANTOM4_tiRNAs.bed)\n\n\n- [RCAS report](https://bimsbstatic.mdc-berlin.de/akalin/buyar/RCAS/1.1.1/m1Asites.dominissini.2016.resized.bed.RCAS.report.html) for m<sup>1</sup>A **methylation sites** ([Dominissini et al, 2016](https://www.ncbi.nlm.nih.gov/pubmed/26863196))\n    - input: [GSE70485_human_peaks.txt.gz](http://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE70485&format=file&file=GSE70485%5Fhuman%5Fpeaks%2Etxt%2Egz)\n\n## Citation\nIn order to cite RCAS, please use: \n\nBora Uyar, Dilmurat Yusuf, Ricardo Wurmus, Nikolaus Rajewsky, Uwe Ohler, Altuna Akalin; RCAS: an RNA centric annotation\n  system for transcriptome-wide regions of interest. Nucleic Acids Res 2017 gkx120. doi: 10.1093/nar/gkx120\n\nSee our publication [here](https://academic.oup.com/nar/article/3038237/RCAS-an-RNA-centric-annotation-system-for). \n\n## Acknowledgements\n\nRCAS is developed in the group of\n[Altuna Akalin](http://bioinformatics.mdc-berlin.de/team.html#altuna-akalin-phd)\n(head of the Scientific Bioinformatics Platform) by\n[Bora Uyar](http://bioinformatics.mdc-berlin.de/team.html#bora-uyar-phd)\n(Bioinformatics Scientist),\n[Dilmurat Yusuf](http://bioinformatics.mdc-berlin.de/team.html#dilmurat-yusuf-phd)\n(Bioinformatics Scientist) and\n[Ricardo Wurmus](http://bioinformatics.mdc-berlin.de/team.html#ricardo-wurmus)\n(System Administrator) at the Berlin Institute of Medical Systems Biology\n([BIMSB](https://www.mdc-berlin.de/13800178/en/bimsb))\nat the Max-Delbrueck-Center for Molecular Medicine\n([MDC](https://www.mdc-berlin.de)) in Berlin.\n\nRCAS is developed as a bioinformatics service as part of\nthe [RNA Bioinformatics Center](http://www.denbi.de/index.php/rbc),\nwhich is one of the eight centers of\nthe German Network for Bioinformatics Infrastructure\n([de.NBI](http://www.denbi.de/)).\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-rcas/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:15:50.733602+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nrcas\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nrcas\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nrcas\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nrcas\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nrcas\n:\n<\ntag\n>\n(see\n[bioconductor-rcas/tags](https://quay.io/repository/biocontainers/bioconductor-rcas?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-rcas/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-rcas/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "case_id": "memote__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/memote/cmd/0.17.0,bioconda_recipes/memote/lib/0.17.0",
+    "data": {
+      "name": "memote",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "0.17.0"
+      ],
+      "label": [
+        "memote"
+      ],
+      "links": [],
+      "webpage": [
+        "https://memote.readthedocs.io/"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/m/memote/memote-0.17.0.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/m/memote/memote-0.17.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The genome-scale metabolic model test suite."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "optlang >=1.8",
+        "gitpython",
+        "pylru",
+        "python >=3.9,<=3.11",
+        "click-log",
+        "pytest",
+        "git",
+        "future",
+        "numpy",
+        "cobra >=0.28",
+        "ruamel.yaml",
+        "jsonschema",
+        "pandas",
+        "click",
+        "requests",
+        "jinja2",
+        "numpydoc",
+        "cookiecutter",
+        "depinfo >=2.2",
+        "sympy",
+        "sqlalchemy",
+        "click-configfile",
+        "pygithub <2",
+        "six",
+        "pandera",
+        "importlib_resources"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/memote/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/memote/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Apache-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://memote.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:11:43.029254+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/memote/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:11:45.063963+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmemote\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmemote\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmemote\n:\n<\ntag\n>\n(see\n[memote/tags](https://quay.io/repository/biocontainers/memote?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/memote/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/memote/README.html)"
+    }
+  ]
+}

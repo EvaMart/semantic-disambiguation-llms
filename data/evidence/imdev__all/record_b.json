@@ -1,0 +1,280 @@
+{
+  "case_id": "imdev__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/imdev/app/None",
+    "created_at": "2025-04-02T12:55:54.471095",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:58:00.820720",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/imdev/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "imdev",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "imDEV"
+      ],
+      "links": [],
+      "webpage": [
+        "http://imdevsoftware.wordpress.com/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Data exploration and visualization in Excel."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "xls",
+          "uri": "http://edamontology.org/format_3468",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Matrix",
+            "uri": "http://edamontology.org/data_2082"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "xls",
+          "uri": "http://edamontology.org/format_3468",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Matrix",
+            "uri": "http://edamontology.org/data_2082"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "xls",
+          "uri": "http://edamontology.org/format_3468",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Matrix",
+            "uri": "http://edamontology.org/data_2082"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "JPG",
+          "uri": "http://edamontology.org/format_3579",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Plot",
+            "uri": "http://edamontology.org/data_2884"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PNG",
+          "uri": "http://edamontology.org/format_3603",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Plot",
+            "uri": "http://edamontology.org/data_2884"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "JPG",
+          "uri": "http://edamontology.org/format_3579",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Heat map",
+            "uri": "http://edamontology.org/data_1636"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PNG",
+          "uri": "http://edamontology.org/format_3603",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Heat map",
+            "uri": "http://edamontology.org/data_1636"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://imdevsoftware.wordpress.com/imdev/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "D Grapov",
+          "email": "dgrapov@ucdavis.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Omics",
+          "uri": "http://edamontology.org/topic_3391"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Parsing",
+          "uri": "http://edamontology.org/operation_1812"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical modelling",
+          "uri": "http://edamontology.org/operation_3664"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Correlation",
+          "uri": "http://edamontology.org/operation_3465"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Clustering",
+          "uri": "http://edamontology.org/operation_3432"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical inference",
+          "uri": "http://edamontology.org/operation_3658"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Classification",
+          "uri": "http://edamontology.org/operation_2990"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Weighted correlation network analysis",
+          "uri": "http://edamontology.org/operation_3766"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Scatter plot plotting",
+          "uri": "http://edamontology.org/operation_2940"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Heat map generation",
+          "uri": "http://edamontology.org/operation_0531"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Principal component visualisation",
+          "uri": "http://edamontology.org/operation_2939"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Dendrograph plotting",
+          "uri": "http://edamontology.org/operation_2936"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plotting",
+          "uri": "http://edamontology.org/operation_3441"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8285710e2f3aa0b3b7b47"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/imdev/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://imdevsoftware.wordpress.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:37:48.234776+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://imdevsoftware.wordpress.com/imdev/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:37:50.303361+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

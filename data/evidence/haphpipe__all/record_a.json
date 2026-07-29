@@ -1,0 +1,141 @@
+{
+  "case_id": "haphpipe__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/haphpipe/cmd/None",
+    "created_at": "2025-04-02T12:00:22.724062",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:54:28.102482",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/haphpipe/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "haphpipe",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "HAPHPIPE"
+      ],
+      "links": [],
+      "webpage": [
+        "https://gwcbi.github.io/haphpipe_docs/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Validation of Variant Assembly Using HAPHPIPE with Next-Generation Sequence Data from Viruses.\n\nNext-generation sequencing (NGS) offers a powerful opportunity to identify low-abundance, intra-host viral sequence variants, yet the focus of many bioinformatic tools on consensus sequence construction has precluded a thorough analysis of intra-host diversity. To take full advantage of the resolution of NGS data, we developed HAplotype PHylodynamics PIPEline (HAPHPIPE), an open-source tool for the de novo and reference-based assembly of viral NGS data, with both consensus sequence assembly and a focus on the quantification of intra-host variation through haplotype reconstruction. We validate and compare the consensus sequence assembly methods of HAPHPIPE to those of two alternative software packages, HyDRA and Geneious, using simulated HIV and empirical HIV, HCV, and SARS-CoV-2 datasets. Our validation methods included read mapping, genetic distance, and genetic diversity metrics."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Keylie M. Gibson",
+          "email": "kmgibson@gwu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Virology",
+          "uri": "http://edamontology.org/topic_0781"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Haplotype mapping",
+          "uri": "http://edamontology.org/operation_0487"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly validation",
+          "uri": "http://edamontology.org/operation_3180"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "De-novo assembly",
+          "uri": "http://edamontology.org/operation_0524"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "de Novo sequencing",
+          "uri": "http://edamontology.org/operation_3644"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82d9e10e2f3aa0b3b9ee4"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/haphpipe/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://gwcbi.github.io/haphpipe_docs/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:26:10.001426+00:00",
+      "content": "## About HAPHPIPE\n_**HA**plotype and**PH**ylodynamics pipeline for viral assembly, population genetics, and phylodynamics._\n<http://bioconda.github.io/recipes/haphpipe/README.html>\nIn this User Guide, we assume basic familiarity with conda environments, basic bash knowledge and knowledge of general next-generation sequencing (NGS) concepts. For more information regarding all of these, see\n[helpful links](https://gwcbi.github.io/haphpipe_docs/help/)\nand\n[FAQ](https://gwcbi.github.io/haphpipe_docs/faq/)\n. Remember that a directory is a simply a folder nesting system, similar to what you see on your computer. Where you see \"folder\" below you can also say \"directory.\"\nHAPHPIPE is intended only for Linux and Mac OS X platforms. If you are a Windows user, see this section on our\n[install page](https://gwcbi.github.io/haphpipe_docs/install/#windows-users)\n.\nThis User Guide was developed jointly by undergraduate and graduate students to be accessible for users at all stages. Margaret C. Steiner, Keylie M. Gibson, Matthew L. Bendall, Uzma Rentia, and Pengfei Li all contributed to developing this User Guide and testing HAPHPIPE.\nSee our protocol paper (link coming soon) for more information and this\n[paper](https://doi.org/10.3390/v12070758)\nfor our validation study.\n### Citing HAPHPIPE\nWhen using HAPHPIPE, please cite our article when it is available. For now, reference the GitHub website: https://github.com/gwcbi/haphpipe and the validation\n[paper](https://doi.org/10.3390/v12070758)\n.\n### The HAPHPIPE suite\nEach stage can be run on its own. Stages are grouped into 4 categories:\nhp_reads\n,\nhp_assemble\n,\nhp_haplotype\n, and\nhp_annotate\n.\nMore detailed description of command line options for each stage are available in the below sections. To view all available stages in HAPHPIPE, run:\nhaphpipe\n-h\nOutput will look like:\nProgram\n: haphpipe (haplotype and phylodynamics pipeline)\nVersion\n: 1.0.2\nCommands:\n \n    sample_reads             subsample reads using seqtk\n    trim_reads               trim reads using Trimmomatic\n    join_reads               join reads using FLASh\n    ec_reads                 error correct reads using SPAdes\n\n \n    assemble_denovo          assemble reads denovo\n    assemble_amplicons       assemble contigs to amplicon regions\n    assemble_scaffold        assemble contigs to genome\n    align_reads              align reads to reference\n    call_variants\ncall\nvariants\n    vcf_to_consensus\ncreate\nconsensus\nsequence\nfrom\nVCF\n    refine_assembly          iterative refinement: align - variants - consensus\n    finalize_assembly        finalize consensus\nsequence\npredict_haplo            assemble haplotypes\nwith\nPredictHaplo\n    ph_parser\nparse\noutput\nfrom\nPredictHaplo\n    cliquesnv                assemble haplotypes\nwith\nCliqueSNV\n\n \n    pairwise_align           align consensus\nto\nan annotated\nreference\nextract_pairwise\nextract\nsequence\nregions\nfrom\npairwise alignment\n    summary_stats            generates summary\nstatistics\nfor\nsamples\n\n \n    multiple_align           multiple\nsequence\nalignment\n    model_test               tests\nfor\nmodel\nof\nevolution\nusing\nModelTest\n    build_tree_NG            builds phylogenetic tree\nwith\nRAxML-NG\n\n \n    demo                     setup demo\ndirectory\nand\ntest\ndata\nHAPHPIPE consists of a suite of sub-commands under each stage that are invoked as follows:\nhaphpipe [stage] [sub-command] [options]\nFor example, to join paired end reads, one would invoke the following:\nhaphpipe join_reads --fq1 trimmed_1.fastq --fq2 trimmed_2.fastq"
+    }
+  ]
+}

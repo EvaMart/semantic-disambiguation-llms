@@ -1,0 +1,125 @@
+{
+  "case_id": "iris__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/iris/app/None",
+    "created_at": "2025-04-02T12:02:08.242818",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:03:11.446835",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/iris/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "iris",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Iris"
+      ],
+      "links": [],
+      "webpage": [
+        "http://critichu.github.io/Iris/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Image processing software that automatically quantifies several features of microbial colonies in high throughput."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://critichu.github.io/Iris/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "George Kritikos",
+          "email": null,
+          "maintainer": false,
+          "url": "https://github.com/critichu",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Imaging",
+          "uri": "http://edamontology.org/topic_3382"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbiology",
+          "uri": "http://edamontology.org/topic_3301"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Image analysis",
+          "uri": "http://edamontology.org/operation_3443"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8284b10e2f3aa0b3b7ae3"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/iris/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://critichu.github.io/Iris/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:05:24.885997+00:00",
+      "content": "### What does Iris do?\nIris is an image processing software that automatically quantifies several features of microbial colonies in high throughput. While most available software can quantify colony size, Iris adds several more phenotypes.\nAlso Iris can be easily expanded to new phenotypes, by writing a new readout module.\n### How can I download the software?\nThat’s easy, just follow this link to the latest binary distribution (.jar files), as well as the source code:\n[https://github.com/critichu/Iris/releases/latest](https://github.com/critichu/Iris/releases/latest)\n[Here](https://www.dropbox.com/sh/q9zhksibaey8epd/AADF5mHx2-fgjB4Qt3cpmNr8a?dl=1)\nyou can find some example files to play around with (includes example output)\n### What do I need to run Iris?\nIris runs on Java. You can get the latest version by following this link:\n[https://java.com/en/download](https://java.com/en/download)\n### Using Iris\nIris is written in Java, which makes it compatible with most operating systems (Windows, macOS, *nix).\nJava software is typically distributed in JAR files (.jar ending), which you can run by a double-click (see below command-line alternatives).\nNext, click “open folder”, and select a folder which holds the pictures to be processed. Iris will process any pictures with a “.jpg” file ending, displaying any messages on the application window. \nYou can abort the process at any time, by closing the program.\n#### Running Iris\n##### Iris GUI\nTo run Iris as a window (GUI) application, open a command line window, cd into the folder the Iris JAR file is in, and run the following command:\njava -Xmx2g -jar iris.jar\nNote: the Iris jar file can also be run on all systems by double clicking. Iris will attempt to set the heap space automatically. If you run into “out of memory” error messages, please make sure you have permanently set the maximum Java heap size to 2g (2 Gigabyte). Google on how to do that in your particular system/setup.\n##### Iris console (e.g. for scripting)\nTo run Iris as a console application (no GUI window), which can be rather useful for scripting, you need to provide Iris with a profile name and a folder that pictures are found in:\njava -Xmx1g -jar iris.jar \"profile name\" \"folder location”\n**NOTE: please keep the quotes when inputting the profile name**\nValid profile names are the following:\n* “Colony growth”,\n* “Colony growth inverted”,\n* “B.subtilis sporulation”,\n* “CPRG profile”,\n* “Biofilm formation”,\n* “Morphology profile”,\n* “Morphology&Color profile”,\n* “Xgal assay”\nHere is a visual overview of those profiles, and the\n[Iris workflow](http://critichu.github.io/Iris/underTheHood.html)\n:\nHere you can find a table listing all algorithms used in each Iris profile:\n#### Iris output\nIris outputs 2 kind of files and a log file.\n##### .iris files\nThese hold the results of the feature extraction process. \nThey are in fact plain text tab-delimited files, which can easily be opened with any text viewer or Excel.\n##### .grid files\nthese are currently saved mainly for debugging purposes, as they demonstrate the results of gridding algorithm. In grid files, colony boundaries are painted in cyan color, so grid files can also be used to check the results of the colony detection algorithms.\n##### .log files\nEach time Iris is run, it creates a timestamped log file. This is a text file that is currently used for debugging reasons; any error messages will also be written on this file.\n## Visualizing Iris output\nFor this you will need:\n* a folder containing iris files (can be only one file)\n* the name of a column in the iris file\nDownload\n[these files](https://www.dropbox.com/sh/6e6a2t98p3j10sg/AAB4UJCip0no7LfhBYP5U_y_a?dl=1)\nand extract the zip.\nOn a terminal, change your directory to the unzipped folder, and run the following:\n./plot.colony.phenotype.R --folder [folderName] --phenotype [columnName]\nThis will make pdf files saved next to your iris files.\nHere is an example of what you can do using this script:\n## Iris ColonyPicker\nIn case your colonies are not in a grid format (96, 384, 1536, or 6144), you can use the Iris’ sister software:\n**ColonyPicker**\n. Just double-click on it’s jar file, select an iris profile to quantify a colony, and your image file.\n**How to use it:**\n* Picking a colony using round (oval) selection will tell Iris to get the features within those manually defined bounds.\n* Using a rectangular selection surrounding one colony will get Iris to automatically detect the colony bounds and subsequently analyze this colony.\nThe kinetics companion tool is written in R and uses the\n[grofit R package](https://www.jstatsoft.org/article/view/v033i07)\nto calculate and plot growth curves of various readouts provided by Iris.\nThe script file\nkinetics.with.iris.R\nshowcases a number of provided functions, including:\n* **reading iris files**in a given folder, and parsing information in their filenames (see fileload.all.iris.files.R)\n* **plotting the spatial bias**of their values (see fileplot.in.plate.format.3.R)\n* **calculating a colony’s sigmoidal function fit**for a given readout, and plotting the values and Gompertz fit to be saved as pdf (see fileget.colony.growth.rates.2.R)\nyou can download all scripts and example input and output files\n[here](https://oc.embl.de/index.php/s/NHKrarvREW7o5uw/download)\n## Acknowledgements\nIris makes use of the following open source projects:\n## How does Iris work?\nI thought you’d never ask.  Lets take a\n[look under the hood](http://critichu.github.io/Iris/underTheHood.html)\n## How can I adjust Iris parameters?\nThis is documented in the next page:\n[look under the hood](http://critichu.github.io/Iris/underTheHood.html)\nSince Iris is still under active development, I would greatly appreciate any comments regarding it’s performance and/or issues you might encounter.\nYou can get help on Iris-related questions or issues on the\n[Iris Q&A forum](https://groups.google.com/forum/#!forum/iris-microbial-colony-phenotyping)"
+    }
+  ]
+}

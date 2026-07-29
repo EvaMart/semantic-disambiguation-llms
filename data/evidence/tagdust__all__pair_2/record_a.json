@@ -1,0 +1,127 @@
+{
+  "case_id": "tagdust__all__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/tagdust2/cmd/None",
+    "created_at": "2025-04-02T12:50:15.812745",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:31:40.261885",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/tagdust2/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "tagdust2",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "TagDust2"
+      ],
+      "links": [],
+      "webpage": [
+        "http://tagdust.sourceforge.net/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A generic method to extract reads from sequencing data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "TagDust"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://tagdust.sourceforge.net/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Timo Lassmann",
+          "email": "timolassmann@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Read mapping",
+          "uri": "http://edamontology.org/operation_3198"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82b6210e2f3aa0b3b950b"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/tagdust2/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://tagdust.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:21:33.589637+00:00",
+      "content": "Raw sequences produced by next generation sequencing (NGS) machines may contain adapter, linker, barcode and fingerprint sequences. TagDust2 is a program to extract and correctly label the sequences to be mapped in downstream pipelines.\nTagDust allows users to specify the expected architecture of a read and converts it into a hidden Markov model. The latter can assign sequences to a particular barcode (or index) even in the presence of sequencing errors. Sequences not matching the architecture (primer dimers, contaminants etc.) are automatically discarded:\nVersion 2.2 is about 2 major updates\n1) Integration with Illumina Casava output.\n2) A test suite was added to ensure all paper figures can be easily reproduced.\nHave a look at the expanded user manual.\nVersion 2.12 includes minor bug fixes.\nVersion 2.11 includes three major updates:\n1) Support for both single and paired end data.\n2) Automatic selection of read architectures. In a lab running several NGS protocols users can now create a template file listing all possible read architectures / barcode combinations used. TagDust will automatically select the correct architecture.\n3) Automatic threshold selection. In pervious versions the -q option was used to select the extraction threshold. The new version runs a small simulation and automatically selects a threshold giving best sensitivity + specificity. This greatly improves the results when the read architecture is simple (e.g. a three letter barcode followed by the read).\ntar -zxcf tagdust-X.XX.tar.gz\ncd tagdust\n./configure\nmake\nmake check\nmake install"
+    }
+  ]
+}

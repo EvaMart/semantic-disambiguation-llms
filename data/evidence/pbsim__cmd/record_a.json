@@ -1,0 +1,125 @@
+{
+  "case_id": "pbsim__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pbsim/cmd/1.0.3",
+    "created_at": "2025-04-02T12:12:28.185189",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:33:04.759291",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pbsim/cmd/1.0.3",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pbsim",
+      "type": "cmd",
+      "version": [
+        "1.0.3"
+      ],
+      "label": [
+        "PBSIM"
+      ],
+      "links": [],
+      "webpage": [
+        "https://code.google.com/p/pbsim/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PacBio sequencers produced two types of characteristic reads: CCS (short and low error rate) and CLR (long and high error rate), both of which could be useful for de novo assembly of genomes. This tool simulates those PacBio reads by using either a model-based or sampling-based simulation."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://academic.oup.com/bioinformatics/article/29/1/119/273243",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.cbrc.jp/~asai/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a2f8d3b8acd1a2f9b540"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pbsim/cmd/1.0.3"
+  },
+  "evidence": [
+    {
+      "url": "https://code.google.com/p/pbsim/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:01:53.890592+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://academic.oup.com/bioinformatics/article/29/1/119/273243",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:01:55.796182+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

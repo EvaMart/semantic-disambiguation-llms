@@ -1,0 +1,410 @@
+{
+  "case_id": "wasp__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/wasp-rna/workflow/None,github/wasp/None/v1.0",
+    "data": {
+      "name": "wasp-rna",
+      "type": [
+        "workflow"
+      ],
+      "version": [
+        "None",
+        "v1.0"
+      ],
+      "label": [
+        "WASP",
+        "wasp"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.computational.bio/software/wasp"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/andreashoek/wasp",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Web-Accessible Single Cell RNA-Seq Processing Platform.",
+        "WASP is a versatile, web-accessible single cell RNA-Seq processing platform designed for the management, analysis and interpretation of scRNA-seq high-throughput data. The software addresses all aspects from initial quality control, demultiplexing and reference alignment to downstream statistical evaluation. Furthermore, it provides an automated workflow suitable for both non-bioinformaticians as well as experts. The software is available via a web-based interface and supports deployment to local as well as cloud-based compute infrastructures."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://docs.google.com/document/d/1UR6Esw56TEfjdRmJ3T4yD4EQgzoRFDvRg9c9Ji4yMa8/edit",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/andreashoek/wasp/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Andreas Hoek",
+          "email": "andreas.hoek@computational.bio.uni-giessen.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "andreashoek",
+          "email": "andreas.hoek@bio.uni-giessen.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Cell biology",
+          "uri": "http://edamontology.org/topic_2229"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Demultiplexing",
+          "uri": "http://edamontology.org/operation_3933"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Differential gene expression profiling",
+          "uri": "http://edamontology.org/operation_3223"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Essential dynamics",
+          "uri": "http://edamontology.org/operation_3891"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Principal component visualisation",
+          "uri": "http://edamontology.org/operation_2939"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c833e010e2f3aa0b3bba95"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "wasp"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://www.computational.bio/software/wasp",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:29:51.776880+00:00",
+      "content": "<https://www.uni-giessen.de/de/fbz/fb08/Inst/bioinformatik/compbio/software/wasp/wasp_files/wasp_poster>\nHere we present WASP - a\nversatile, web-accessible single cell RNA-Seq processing platform\ndesigned for the management, analysis and interpretation of scRNA-seq high-throughput data. The software addresses all aspects from initial quality control, demultiplexing and reference alignment to downstream statistical evaluation. Furthermore, it provides an automated workflow suitable for both non-bioinformaticians as well as experts. The software is available via a web-based interface and supports deployment to local as well as cloud-based compute infrastructures. For an easy installation, WASP can be used via Docker, Conda and as Windows standalone version.\nFinally, the application has already successfully been applied to various data sets derived from, among others, mouse lung organoid cells.\nThe software is currently under peer review.\n**For further information & usage instructions check out our Github & user manual or[contact us](mailto:andreas.hoek-2@computational.bio.uni-giessen.de?subject=WASP):**\n**[Github](https://github.com/andreashoek/wasp)[User Manual](https://docs.google.com/document/d/1UR6Esw56TEfjdRmJ3T4yD4EQgzoRFDvRg9c9Ji4yMa8/edit)**\n**Exemplary screenshots:**\n<https://www.uni-giessen.de/de/fbz/fb08/Inst/bioinformatik/compbio/software/wasp/wasp_files/heatmap_example>\n<https://www.uni-giessen.de/de/fbz/fb08/Inst/bioinformatik/compbio/software/wasp/wasp_files/tsne_example>"
+    },
+    {
+      "url": "https://github.com/andreashoek/wasp",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:29:54.452747+00:00",
+      "repo_metadata": {
+        "id": 309345059,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzMDkzNDUwNTk=",
+        "name": "wasp",
+        "full_name": "andreashoek/wasp",
+        "private": false,
+        "owner": {
+          "login": "andreashoek",
+          "id": 20047538,
+          "node_id": "MDQ6VXNlcjIwMDQ3NTM4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20047538?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/andreashoek",
+          "html_url": "https://github.com/andreashoek",
+          "followers_url": "https://api.github.com/users/andreashoek/followers",
+          "following_url": "https://api.github.com/users/andreashoek/following{/other_user}",
+          "gists_url": "https://api.github.com/users/andreashoek/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/andreashoek/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/andreashoek/subscriptions",
+          "organizations_url": "https://api.github.com/users/andreashoek/orgs",
+          "repos_url": "https://api.github.com/users/andreashoek/repos",
+          "events_url": "https://api.github.com/users/andreashoek/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/andreashoek/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/andreashoek/wasp",
+        "description": "Web-Accessible Single Cell RNA-Seq Processing Platform",
+        "fork": false,
+        "url": "https://api.github.com/repos/andreashoek/wasp",
+        "forks_url": "https://api.github.com/repos/andreashoek/wasp/forks",
+        "keys_url": "https://api.github.com/repos/andreashoek/wasp/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/andreashoek/wasp/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/andreashoek/wasp/teams",
+        "hooks_url": "https://api.github.com/repos/andreashoek/wasp/hooks",
+        "issue_events_url": "https://api.github.com/repos/andreashoek/wasp/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/andreashoek/wasp/events",
+        "assignees_url": "https://api.github.com/repos/andreashoek/wasp/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/andreashoek/wasp/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/andreashoek/wasp/tags",
+        "blobs_url": "https://api.github.com/repos/andreashoek/wasp/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/andreashoek/wasp/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/andreashoek/wasp/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/andreashoek/wasp/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/andreashoek/wasp/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/andreashoek/wasp/languages",
+        "stargazers_url": "https://api.github.com/repos/andreashoek/wasp/stargazers",
+        "contributors_url": "https://api.github.com/repos/andreashoek/wasp/contributors",
+        "subscribers_url": "https://api.github.com/repos/andreashoek/wasp/subscribers",
+        "subscription_url": "https://api.github.com/repos/andreashoek/wasp/subscription",
+        "commits_url": "https://api.github.com/repos/andreashoek/wasp/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/andreashoek/wasp/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/andreashoek/wasp/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/andreashoek/wasp/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/andreashoek/wasp/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/andreashoek/wasp/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/andreashoek/wasp/merges",
+        "archive_url": "https://api.github.com/repos/andreashoek/wasp/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/andreashoek/wasp/downloads",
+        "issues_url": "https://api.github.com/repos/andreashoek/wasp/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/andreashoek/wasp/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/andreashoek/wasp/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/andreashoek/wasp/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/andreashoek/wasp/labels{/name}",
+        "releases_url": "https://api.github.com/repos/andreashoek/wasp/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/andreashoek/wasp/deployments",
+        "created_at": "2020-11-02T11:09:05Z",
+        "updated_at": "2024-06-06T14:48:54Z",
+        "pushed_at": "2022-02-11T10:32:12Z",
+        "git_url": "git://github.com/andreashoek/wasp.git",
+        "ssh_url": "git@github.com:andreashoek/wasp.git",
+        "clone_url": "https://github.com/andreashoek/wasp.git",
+        "svn_url": "https://github.com/andreashoek/wasp",
+        "homepage": null,
+        "size": 264,
+        "stargazers_count": 6,
+        "watchers_count": 6,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 6,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "# WASP\n\nWeb-Accessible Single Cell RNA-Seq Processing Platform\n\n![WASP Overview](wasp.png)\n\n## Contents\n- [Description](#description)\n- [Availability](#availability)\n  - [Pre-Processing Pipeline](#pre-processing-pipeline)\n    - [Conda](#conda)\n    - [Docker](#docker)\n  - [Pre-Processing Visualization](#pre-processing-visualization)\n    - [Docker](#docker-1)\n    - [Windows](#windows)\n  - [Post-Processing](#post-processing)\n    - [Docker](#docker-2)\n    - [Windows](#windows-1)\n- [Example Data Sets](#example-data-sets)\n\n\n## Description\nWASP is a software covering the full range of analysis steps of a typical single-cell RNA sequencing workflow for Drop-Seq-based scRNA-Seq data. \n\nWASP facilitates the initial processing (Pre-Processing) of raw reads generated with the ddSEQ or 10x protocol and generates demultiplexed gene expression matrices including quality metrics. The processing pipeline is realized as a Snakemake workflow, while an R Shiny application is provided for interactive result visualization. Furthermore, WASP supports the comprehensive analysis of gene expression matrices (Post-Processing), including detection of differentially expressed genes, clustering of cellular populations and interactive graphical visualization of the results. The R Shiny application can be used with gene expression matrices generated by the WASP pipeline, as well as with externally provided data from other sources. In order to perform on-premise analysis of sensitive data, WASP can easily be run using Docker, Conda or simply as a standalone version for Windows-based systems. For less experienced users WASP also provides an automated analysis mode, more experienced users can interactively change parameters during the analysis workflow. After the processing workflow, WASP provides download of publication-ready visualizations and a list of used parameters to enable reproducibility.\n\n\n## Availability\nThe Pre-Processing and Post-Processing of WASP are separated in different modules to simplify the usage and ensure an efficient and timely analysis. The software itself is public available via Github and the project web page: [http://wasp.computational.bio](http://wasp.computational.bio). For a detailed installation and usage instruction please take a look at our [manual](https://docs.google.com/document/d/1UR6Esw56TEfjdRmJ3T4yD4EQgzoRFDvRg9c9Ji4yMa8/edit?usp=sharing).\n\n### Pre-Processing Pipeline\nWASP’s Pre-Processing pipeline is based on the workflow framework [Snakemake](https://github.com/snakemake/snakemake) (version 5.20.1). To simplify WASP’s usage we provide two different installation/usage options. For the easiest usage we recommend using the Docker version as this requires no further installation. However, it is also possible to run WASP with all dependencies installed on the OS and available in the PATH. For this, we recommend using [Mamba](https://github.com/mamba-org/mamba) and [Conda](https://docs.conda.io/en/latest/) to generate an isolated environment for WASP. We further provide a YML file containing all dependencies that need to be installed.\n\n#### Conda\nFor an easy installation, simply use the wasp_conda.yml file for Conda. We highly recommend using Mamba as installation tool instead of Conda, as Conda sometimes seems to have issues with finding the newest version of required dependencies. To create a new Conda environment for WASP with Mamba, please install Conda and Mamba and use the following command:\n\n```\nmamba env create -n <ENV_NAME> -f sc_pipeline.yml\n```\n\nAfter the environment has been set up, the following directory structure is required in order for WASP to work correctly:\n```\nproject-dir\n├── Snakefile (WASP Git)\n├── wasp.sh (WASP Git)\n├── Reference (User provided)\n│   ├── reference.fa\n│   ├── reference.gtf\n├── Samples (User provided)\n│   ├── Sample_1_R1.fastq\n│   ├── Sample_1_R2.fastq\n│   ├── Sample_2_R1.fastq\n│   ├── Sample_2_R2.fastq\n├── Scripts (WASP Git)\n│   ├── demultiMetrics.py\n│   ├── demulti_umi.py\n│   ├── fcMetrics.py\n│   ├── gene_counting_json.py\n│   ├── mappingMetrics.py\n│   ├── mapping_json.py\n│   ├── read_transform10x.py\n│   ├── splitBarcodes.py\n│   ├── umiMetrics.py\n│   ├── whitelist_10X_3M-february-2018.txt\n│   ├── whitelist_10X_737K-august-2016.txt\n```\n\nAfter the directory structure is set up as well and all required files are stored in the respective directories, WASP can be started. For this, please activate the generated Conda environment:\n\n```\nconda activate <ENV_NAME>\n```\nAlternatively, you can list all of your Conda environments with:\n\n```\nconda env list\n```\n\nand use the path to activate your previously generated WASP environment:\n\n```\nconda activate <PATH_TO_ENV>\n```\n\nTo use WASP’s Pre-Processing please switch to the previously generated directory containing the Snakefile, Scripts-, Samples- and Reference directories and call the pipeline with the following command:\n\n```\nwasp -p <10x | ddseq> -c <NUMBER_OF_CPU_CORES_TO_BE_USED>\n```\n\nThe pipeline will now process the ddSeq- or 10x-based raw read FASTQ files and generate demultiplexed gene expression count files for each cell, a variety of intermediate results (e.g. mapping and featureCounting files) as well as quality metric JSON files and FastQC reports. \n\nQuality metrics files, FastQC files and demultiplexed gene expression count files can later be used with WASP’s Pre-Processing R Shiny app to visualize the quality of the Pre-Processing and to generate a gene expression matrix with a selected number of barcodes for further processing such as clustering, DE gene detection and cellular characterization. \\n In general the output of the Pre-Processing will basically generate two directories:\n\n1. Results: \nThis directory contains the mentioned quality metrics files, FastQC files and demultiplexed gene expression count files as a ZIP archive. When you’ve processed multiple samples in one run, the results will be stored in subdirectories of ‘Results’ named after the sample names. For further processing the ‘Results’ directory needs to be uploaded to the Pre-Processing Shiny application.\n\n2. Temporary: \nThis directory contains intermediate results of the workflow, including the generated genome index, STAR mapping output, featureCounts output, UMI tools output and demultiplexed files. Again when using multiple samples, the results are being stored in subdirectories. This folder can be deleted if you don’t plan on using these files for any further own purposes.\n\n\n#### Docker\nAs an alternative to the Conda installation, WASP can also simply be used as a Docker container. This container includes all necessary software dependencies as well as the Snakemake file and the Scripts. The Dockerfile can be obtained via Github, but we recommend to simply pull the container from Dockerhub:\n\n```\ndocker pull andreashoek/wasp_prepro_pipe:v1.1.0\n```\n\nAfter the container has successfully been pulled, the analysis can easily be started. Please note that similar to the Conda workflow, the user has to provide a directory (Reference) containing:\n\n- Genome reference FASTA file \n- Genome reference annotation GTF file\n\nAnd a second directory (Samples) containing:\n- Read 1 and Read 2 FASTQ files from the sequenced samples. Make sure the 2 reads for each sample contain the same name with the description “R1” or “R2” respectively.\n\nThe generated output of the Pre-Processing will basically generate two directories:\n\n1. Results:\nThis directory contains the mentioned quality metrics files, FastQC files and demultiplexed gene expression count files as a ZIP archive. When you’ve processed multiple samples in one run, the results will be stored in subdirectories of ‘Results’ named after the sample names. For further processing the ‘Results’ directory needs to be uploaded to the Pre-Processing Shiny application.\n\n2. Temporary: \nThis directory contains intermediate results of the workflow, including the generated genome index, STAR mapping output, featureCounts output, UMI tools output and demultiplexed files. Again when using multiple samples, the results are being stored in subdirectories. This folder can be deleted if you don’t plan on using these files for any further own purposes.\n\nAll of these mentioned directories need to be mounted into the Docker container when WASP is started. Additionally, users have to provide paths on their local system where the Results and Temporary folders should be stored.\n\n\nTo start the analysis & mount the required directories enter the following command:\n\n```\ndocker run -d -v <LOCAL_ PATH_TO_REFERENCE_FOLDER>:/WASP/Reference \\\n-v <LOCAL_PATH_TO_SAMPLE_FOLDER>:/WASP/Samples \\\n-v <LOCAL_PATH_TO_STORE_RESULTS>:/WASP/Results \\\n-v <LOCAL_PATH_TO_STORE_INTERMEDIATE_RESULTS>:/WASP/Temporary \\\nwasp_prepro_pipe “<10x or ddseq> < -c NUMBER OF CORES >”\n```\n\nPlease note:\nYou’ll need to provide the protocol used for scRNA-seq read generation. So please use either “10x” or “ddseq” at the end of the command (before optionally stating the number of cores)\n\nDepending on the sample size the intermediate results directory can easily grow to >100 GB, so you should provide a sufficiently large local volume during the Docker call (<LOCAL_PATH_TO_STORE_INTERMEDIA_RESULTS>).\n\nIf you do not provide a custom number of cores during the Docker run command, the container will run with 8 cores.\n\n### Pre-Processing Visualization\nThe results generated during the Pre-Processing with either Conda or Docker can be uploaded into WASP’s Pre-Processing R Shiny application for:\n\n- Quality visualization:\nUsing R Shiny users can assess the quality of the Pre-Processing steps (e.g. mapping, featureCounts) with interactive visualizations\n\n- Selection of barcodes:\nA major issue of Dropseq-based protocols is the separation of barcodes belonging to processed ‘real cells’ from barcodes belonging to ambient RNA captured in the device. For this, we’ve included an interactive so-called knee-plot allowing users to change the number of barcodes selected. Furthermore, a recommended cutoff is calculated.\n\n- Generation of a gene expression matrix:\nAfter the barcodes have been selected, the user can download a new gene expression matrix, containing the gene counts of all selected barcodes. This gene expression matrix can then be used for more detailed biological analysis steps clustering, DE gene detection and cellular characterization. This gene expression matrix is designed to be used in the WASP Post-Processing Shiny application.\n\nThe WASP Pre-Processing Shiny application can be used either as standalone version for Windows-based systems or as Docker container on any OS.\n\n#### Docker\nThe R shiny application can also be used as a Docker container. First pull the container:\n\n```\ndocker pull andreashoek/wasp_prepro_shiny:v1.0.0\n```\n\nThen start the container with providing a local port:\n\n```\ndocker run -d -p <LOCAL_PORT>:3838 andreashoek/wasp_prepro_shiny\n```\n\nPlease note: the local port is necessary to tell your web browser how to access the Shiny application start page. If you’re planning to access the Shiny app with a browser on the same system the Docker container runs you could use e.g. port 3838:\n\n```\ndocker run -d -p 3838:3838 andreashoek/wasp_prepro_shiny\n```\n\nThen access the start page by starting your browser and entering:\n\n```\n127.0.0.1:3838\n```\n\nIf you’re planning to access the Shiny application from outside the system your Docker container runs, e.g. when running it inside a virtual machine in a cloud environment, it might be best to provide a port such as 80 (HTTP) or 443 (HTTPS).\n```\ndocker run -d -p 80:3838 andreashoek/wasp_prepro_shiny\ndocker run -d -p 443:3838 andreashoek/wasp_prepro_shiny\n```\nThen access the start page by starting your browser and entering the external IP address of your Docker host & upload the Result folder from the WASP pipeline.\n\n\n#### Windows\nThe Windows standalone version of WASP’s Pre-Processing runs without any installation processes, users just need to have a recent web browser (e.g. Chrome or Firefox) installed.\n\nSimply download & extract the ZIP archive from:\n\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Windows/WASP_PreProcessing_Shiny.zip](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Windows/WASP_PreProcessing_Shiny.zip)\n\nNext you can start the application by executing the WASP_Pre.bat script in the extracted folder. This will start a command line window and open a new tab in your system’s default web browser showing the start page of the Shiny application where you can upload the Result folder from the WASP pipeline.\n\n\n### Post-Processing\nAdditional to the Pre-Processing of ddSeq-based WASP provides more detailed biological analysis steps such as:\n\n- Quality control & filtering of the input cells \n- Normalization\n- Selection of variable genes\n- Dimensionality reduction \n- Clustering of cells\n- Visualizations with sophisticated algorithms such as t-SNE & UMAP\n- Download of high quality images and lists of gene expression as well as used parameters\n\nAs these analyses all begin with a gene expression matrix, it is also possible to use this part of WASP with data derived from other protocols.\nThe Post-Processing offers an automatic mode designed for less experienced users and a manual mode for more experienced users, allowing to change parameters between steps. In both cases, all results are presented in the end as an interactive web page with download options. \n\nThe Post-Processing is fully implemented as an R Shiny application with a similar usage to the Pre-Processing Shiny module. WASP’s Post-Processing is available as Windows standalone version and as Docker container for any OS.\n\n#### Docker\nThe R shiny application can also be used as a Docker container. First pull the container:\n\n```\ndocker pull andreashoek/wasp_postpro_shiny:v1.0.0\n```\n\nThen start the container with providing a local port:\n\n```\ndocker run -d -p <LOCAL_PORT>:3838 andreashoek/wasp_postpro_shiny\n```\n\nPlease note: the local port is necessary to tell your web browser how to access the Shiny application start page. If you’re planning to access the Shiny app with a browser on the same system the Docker container runs you could use e.g. port 3838:\n\n```\ndocker run -d -p 3838:3838 andreashoek/wasp_postpro_shiny\n```\n\nThen access the start page by starting your browser and entering:\n\n```\n127.0.0.1:3838\n```\n\nIf you’re planning to access the Shiny application from outside the system your Docker container runs, e.g. when running it inside a virtual machine in a cloud environment, it might be best to provide a port such as 80 (HTTP) or 443 (HTTPS).\n\n```\ndocker run -d -p 80:3838 andreashoek/wasp_postpro_shiny\ndocker run -d -p 443:3838 andreashoek/wasp_postpro_shiny\n```\n\nThen access the start page by starting your browser and entering the external IP address of your Docker host & upload the Result folder from the WASP pipeline.\n\n\n#### Windows\nThe Windows standalone version of WASP’s Post-Processing runs without any installation processes, users just need to have a recent web browser (e.g. Chrome or Firefox) installed.\n\nSimply download & extract the ZIP archive from:\n\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Windows/WASP_PostProcessing_Shiny.zip](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Windows/WASP_PostProcessing_Shiny.zip)\n\nNext you can start the application by executing the WASP_Post.bat script in the extracted folder. This will start a command line window and open a new tab in your system’s default web browser showing the start page of the Shiny application where you can upload the Result folder from the WASP pipeline.\n\n## Example Data Sets\nFor each of WASP's three modules, you can download example data sets to test the software:\n\n**Pre-Processing Pipeline**\n\nddSeq:\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Snakemake_ddSeq_Example.tar.gz](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Snakemake_ddSeq_Example.tar.gz)\n\n10x:\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Snakemake_10x_Example.tar.gz](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Snakemake_10x_Example.tar.gz)\n\n**Pre-Processing Visualization**\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Shiny_Example.zip](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Shiny_Example.zip)\n\n**Post-Processing**\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PostProcessing_Shiny_Example.zip](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PostProcessing_Shiny_Example.zip)\n"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1UR6Esw56TEfjdRmJ3T4yD4EQgzoRFDvRg9c9Ji4yMa8/edit",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:29:56.597054+00:00",
+      "content": "Tu navegador no tiene JavaScript activado, por lo cual no se puede abrir este archivo. Actívalo y vuelve a cargarlo."
+    },
+    {
+      "url": "https://github.com/andreashoek/wasp/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:29:59.768325+00:00",
+      "repo_metadata": {
+        "id": 309345059,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzMDkzNDUwNTk=",
+        "name": "wasp",
+        "full_name": "andreashoek/wasp",
+        "private": false,
+        "owner": {
+          "login": "andreashoek",
+          "id": 20047538,
+          "node_id": "MDQ6VXNlcjIwMDQ3NTM4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20047538?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/andreashoek",
+          "html_url": "https://github.com/andreashoek",
+          "followers_url": "https://api.github.com/users/andreashoek/followers",
+          "following_url": "https://api.github.com/users/andreashoek/following{/other_user}",
+          "gists_url": "https://api.github.com/users/andreashoek/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/andreashoek/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/andreashoek/subscriptions",
+          "organizations_url": "https://api.github.com/users/andreashoek/orgs",
+          "repos_url": "https://api.github.com/users/andreashoek/repos",
+          "events_url": "https://api.github.com/users/andreashoek/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/andreashoek/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/andreashoek/wasp",
+        "description": "Web-Accessible Single Cell RNA-Seq Processing Platform",
+        "fork": false,
+        "url": "https://api.github.com/repos/andreashoek/wasp",
+        "forks_url": "https://api.github.com/repos/andreashoek/wasp/forks",
+        "keys_url": "https://api.github.com/repos/andreashoek/wasp/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/andreashoek/wasp/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/andreashoek/wasp/teams",
+        "hooks_url": "https://api.github.com/repos/andreashoek/wasp/hooks",
+        "issue_events_url": "https://api.github.com/repos/andreashoek/wasp/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/andreashoek/wasp/events",
+        "assignees_url": "https://api.github.com/repos/andreashoek/wasp/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/andreashoek/wasp/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/andreashoek/wasp/tags",
+        "blobs_url": "https://api.github.com/repos/andreashoek/wasp/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/andreashoek/wasp/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/andreashoek/wasp/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/andreashoek/wasp/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/andreashoek/wasp/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/andreashoek/wasp/languages",
+        "stargazers_url": "https://api.github.com/repos/andreashoek/wasp/stargazers",
+        "contributors_url": "https://api.github.com/repos/andreashoek/wasp/contributors",
+        "subscribers_url": "https://api.github.com/repos/andreashoek/wasp/subscribers",
+        "subscription_url": "https://api.github.com/repos/andreashoek/wasp/subscription",
+        "commits_url": "https://api.github.com/repos/andreashoek/wasp/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/andreashoek/wasp/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/andreashoek/wasp/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/andreashoek/wasp/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/andreashoek/wasp/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/andreashoek/wasp/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/andreashoek/wasp/merges",
+        "archive_url": "https://api.github.com/repos/andreashoek/wasp/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/andreashoek/wasp/downloads",
+        "issues_url": "https://api.github.com/repos/andreashoek/wasp/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/andreashoek/wasp/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/andreashoek/wasp/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/andreashoek/wasp/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/andreashoek/wasp/labels{/name}",
+        "releases_url": "https://api.github.com/repos/andreashoek/wasp/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/andreashoek/wasp/deployments",
+        "created_at": "2020-11-02T11:09:05Z",
+        "updated_at": "2024-06-06T14:48:54Z",
+        "pushed_at": "2022-02-11T10:32:12Z",
+        "git_url": "git://github.com/andreashoek/wasp.git",
+        "ssh_url": "git@github.com:andreashoek/wasp.git",
+        "clone_url": "https://github.com/andreashoek/wasp.git",
+        "svn_url": "https://github.com/andreashoek/wasp",
+        "homepage": null,
+        "size": 264,
+        "stargazers_count": 6,
+        "watchers_count": 6,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 6,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "# WASP\n\nWeb-Accessible Single Cell RNA-Seq Processing Platform\n\n![WASP Overview](wasp.png)\n\n## Contents\n- [Description](#description)\n- [Availability](#availability)\n  - [Pre-Processing Pipeline](#pre-processing-pipeline)\n    - [Conda](#conda)\n    - [Docker](#docker)\n  - [Pre-Processing Visualization](#pre-processing-visualization)\n    - [Docker](#docker-1)\n    - [Windows](#windows)\n  - [Post-Processing](#post-processing)\n    - [Docker](#docker-2)\n    - [Windows](#windows-1)\n- [Example Data Sets](#example-data-sets)\n\n\n## Description\nWASP is a software covering the full range of analysis steps of a typical single-cell RNA sequencing workflow for Drop-Seq-based scRNA-Seq data. \n\nWASP facilitates the initial processing (Pre-Processing) of raw reads generated with the ddSEQ or 10x protocol and generates demultiplexed gene expression matrices including quality metrics. The processing pipeline is realized as a Snakemake workflow, while an R Shiny application is provided for interactive result visualization. Furthermore, WASP supports the comprehensive analysis of gene expression matrices (Post-Processing), including detection of differentially expressed genes, clustering of cellular populations and interactive graphical visualization of the results. The R Shiny application can be used with gene expression matrices generated by the WASP pipeline, as well as with externally provided data from other sources. In order to perform on-premise analysis of sensitive data, WASP can easily be run using Docker, Conda or simply as a standalone version for Windows-based systems. For less experienced users WASP also provides an automated analysis mode, more experienced users can interactively change parameters during the analysis workflow. After the processing workflow, WASP provides download of publication-ready visualizations and a list of used parameters to enable reproducibility.\n\n\n## Availability\nThe Pre-Processing and Post-Processing of WASP are separated in different modules to simplify the usage and ensure an efficient and timely analysis. The software itself is public available via Github and the project web page: [http://wasp.computational.bio](http://wasp.computational.bio). For a detailed installation and usage instruction please take a look at our [manual](https://docs.google.com/document/d/1UR6Esw56TEfjdRmJ3T4yD4EQgzoRFDvRg9c9Ji4yMa8/edit?usp=sharing).\n\n### Pre-Processing Pipeline\nWASP’s Pre-Processing pipeline is based on the workflow framework [Snakemake](https://github.com/snakemake/snakemake) (version 5.20.1). To simplify WASP’s usage we provide two different installation/usage options. For the easiest usage we recommend using the Docker version as this requires no further installation. However, it is also possible to run WASP with all dependencies installed on the OS and available in the PATH. For this, we recommend using [Mamba](https://github.com/mamba-org/mamba) and [Conda](https://docs.conda.io/en/latest/) to generate an isolated environment for WASP. We further provide a YML file containing all dependencies that need to be installed.\n\n#### Conda\nFor an easy installation, simply use the wasp_conda.yml file for Conda. We highly recommend using Mamba as installation tool instead of Conda, as Conda sometimes seems to have issues with finding the newest version of required dependencies. To create a new Conda environment for WASP with Mamba, please install Conda and Mamba and use the following command:\n\n```\nmamba env create -n <ENV_NAME> -f sc_pipeline.yml\n```\n\nAfter the environment has been set up, the following directory structure is required in order for WASP to work correctly:\n```\nproject-dir\n├── Snakefile (WASP Git)\n├── wasp.sh (WASP Git)\n├── Reference (User provided)\n│   ├── reference.fa\n│   ├── reference.gtf\n├── Samples (User provided)\n│   ├── Sample_1_R1.fastq\n│   ├── Sample_1_R2.fastq\n│   ├── Sample_2_R1.fastq\n│   ├── Sample_2_R2.fastq\n├── Scripts (WASP Git)\n│   ├── demultiMetrics.py\n│   ├── demulti_umi.py\n│   ├── fcMetrics.py\n│   ├── gene_counting_json.py\n│   ├── mappingMetrics.py\n│   ├── mapping_json.py\n│   ├── read_transform10x.py\n│   ├── splitBarcodes.py\n│   ├── umiMetrics.py\n│   ├── whitelist_10X_3M-february-2018.txt\n│   ├── whitelist_10X_737K-august-2016.txt\n```\n\nAfter the directory structure is set up as well and all required files are stored in the respective directories, WASP can be started. For this, please activate the generated Conda environment:\n\n```\nconda activate <ENV_NAME>\n```\nAlternatively, you can list all of your Conda environments with:\n\n```\nconda env list\n```\n\nand use the path to activate your previously generated WASP environment:\n\n```\nconda activate <PATH_TO_ENV>\n```\n\nTo use WASP’s Pre-Processing please switch to the previously generated directory containing the Snakefile, Scripts-, Samples- and Reference directories and call the pipeline with the following command:\n\n```\nwasp -p <10x | ddseq> -c <NUMBER_OF_CPU_CORES_TO_BE_USED>\n```\n\nThe pipeline will now process the ddSeq- or 10x-based raw read FASTQ files and generate demultiplexed gene expression count files for each cell, a variety of intermediate results (e.g. mapping and featureCounting files) as well as quality metric JSON files and FastQC reports. \n\nQuality metrics files, FastQC files and demultiplexed gene expression count files can later be used with WASP’s Pre-Processing R Shiny app to visualize the quality of the Pre-Processing and to generate a gene expression matrix with a selected number of barcodes for further processing such as clustering, DE gene detection and cellular characterization. \\n In general the output of the Pre-Processing will basically generate two directories:\n\n1. Results: \nThis directory contains the mentioned quality metrics files, FastQC files and demultiplexed gene expression count files as a ZIP archive. When you’ve processed multiple samples in one run, the results will be stored in subdirectories of ‘Results’ named after the sample names. For further processing the ‘Results’ directory needs to be uploaded to the Pre-Processing Shiny application.\n\n2. Temporary: \nThis directory contains intermediate results of the workflow, including the generated genome index, STAR mapping output, featureCounts output, UMI tools output and demultiplexed files. Again when using multiple samples, the results are being stored in subdirectories. This folder can be deleted if you don’t plan on using these files for any further own purposes.\n\n\n#### Docker\nAs an alternative to the Conda installation, WASP can also simply be used as a Docker container. This container includes all necessary software dependencies as well as the Snakemake file and the Scripts. The Dockerfile can be obtained via Github, but we recommend to simply pull the container from Dockerhub:\n\n```\ndocker pull andreashoek/wasp_prepro_pipe:v1.1.0\n```\n\nAfter the container has successfully been pulled, the analysis can easily be started. Please note that similar to the Conda workflow, the user has to provide a directory (Reference) containing:\n\n- Genome reference FASTA file \n- Genome reference annotation GTF file\n\nAnd a second directory (Samples) containing:\n- Read 1 and Read 2 FASTQ files from the sequenced samples. Make sure the 2 reads for each sample contain the same name with the description “R1” or “R2” respectively.\n\nThe generated output of the Pre-Processing will basically generate two directories:\n\n1. Results:\nThis directory contains the mentioned quality metrics files, FastQC files and demultiplexed gene expression count files as a ZIP archive. When you’ve processed multiple samples in one run, the results will be stored in subdirectories of ‘Results’ named after the sample names. For further processing the ‘Results’ directory needs to be uploaded to the Pre-Processing Shiny application.\n\n2. Temporary: \nThis directory contains intermediate results of the workflow, including the generated genome index, STAR mapping output, featureCounts output, UMI tools output and demultiplexed files. Again when using multiple samples, the results are being stored in subdirectories. This folder can be deleted if you don’t plan on using these files for any further own purposes.\n\nAll of these mentioned directories need to be mounted into the Docker container when WASP is started. Additionally, users have to provide paths on their local system where the Results and Temporary folders should be stored.\n\n\nTo start the analysis & mount the required directories enter the following command:\n\n```\ndocker run -d -v <LOCAL_ PATH_TO_REFERENCE_FOLDER>:/WASP/Reference \\\n-v <LOCAL_PATH_TO_SAMPLE_FOLDER>:/WASP/Samples \\\n-v <LOCAL_PATH_TO_STORE_RESULTS>:/WASP/Results \\\n-v <LOCAL_PATH_TO_STORE_INTERMEDIATE_RESULTS>:/WASP/Temporary \\\nwasp_prepro_pipe “<10x or ddseq> < -c NUMBER OF CORES >”\n```\n\nPlease note:\nYou’ll need to provide the protocol used for scRNA-seq read generation. So please use either “10x” or “ddseq” at the end of the command (before optionally stating the number of cores)\n\nDepending on the sample size the intermediate results directory can easily grow to >100 GB, so you should provide a sufficiently large local volume during the Docker call (<LOCAL_PATH_TO_STORE_INTERMEDIA_RESULTS>).\n\nIf you do not provide a custom number of cores during the Docker run command, the container will run with 8 cores.\n\n### Pre-Processing Visualization\nThe results generated during the Pre-Processing with either Conda or Docker can be uploaded into WASP’s Pre-Processing R Shiny application for:\n\n- Quality visualization:\nUsing R Shiny users can assess the quality of the Pre-Processing steps (e.g. mapping, featureCounts) with interactive visualizations\n\n- Selection of barcodes:\nA major issue of Dropseq-based protocols is the separation of barcodes belonging to processed ‘real cells’ from barcodes belonging to ambient RNA captured in the device. For this, we’ve included an interactive so-called knee-plot allowing users to change the number of barcodes selected. Furthermore, a recommended cutoff is calculated.\n\n- Generation of a gene expression matrix:\nAfter the barcodes have been selected, the user can download a new gene expression matrix, containing the gene counts of all selected barcodes. This gene expression matrix can then be used for more detailed biological analysis steps clustering, DE gene detection and cellular characterization. This gene expression matrix is designed to be used in the WASP Post-Processing Shiny application.\n\nThe WASP Pre-Processing Shiny application can be used either as standalone version for Windows-based systems or as Docker container on any OS.\n\n#### Docker\nThe R shiny application can also be used as a Docker container. First pull the container:\n\n```\ndocker pull andreashoek/wasp_prepro_shiny:v1.0.0\n```\n\nThen start the container with providing a local port:\n\n```\ndocker run -d -p <LOCAL_PORT>:3838 andreashoek/wasp_prepro_shiny\n```\n\nPlease note: the local port is necessary to tell your web browser how to access the Shiny application start page. If you’re planning to access the Shiny app with a browser on the same system the Docker container runs you could use e.g. port 3838:\n\n```\ndocker run -d -p 3838:3838 andreashoek/wasp_prepro_shiny\n```\n\nThen access the start page by starting your browser and entering:\n\n```\n127.0.0.1:3838\n```\n\nIf you’re planning to access the Shiny application from outside the system your Docker container runs, e.g. when running it inside a virtual machine in a cloud environment, it might be best to provide a port such as 80 (HTTP) or 443 (HTTPS).\n```\ndocker run -d -p 80:3838 andreashoek/wasp_prepro_shiny\ndocker run -d -p 443:3838 andreashoek/wasp_prepro_shiny\n```\nThen access the start page by starting your browser and entering the external IP address of your Docker host & upload the Result folder from the WASP pipeline.\n\n\n#### Windows\nThe Windows standalone version of WASP’s Pre-Processing runs without any installation processes, users just need to have a recent web browser (e.g. Chrome or Firefox) installed.\n\nSimply download & extract the ZIP archive from:\n\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Windows/WASP_PreProcessing_Shiny.zip](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Windows/WASP_PreProcessing_Shiny.zip)\n\nNext you can start the application by executing the WASP_Pre.bat script in the extracted folder. This will start a command line window and open a new tab in your system’s default web browser showing the start page of the Shiny application where you can upload the Result folder from the WASP pipeline.\n\n\n### Post-Processing\nAdditional to the Pre-Processing of ddSeq-based WASP provides more detailed biological analysis steps such as:\n\n- Quality control & filtering of the input cells \n- Normalization\n- Selection of variable genes\n- Dimensionality reduction \n- Clustering of cells\n- Visualizations with sophisticated algorithms such as t-SNE & UMAP\n- Download of high quality images and lists of gene expression as well as used parameters\n\nAs these analyses all begin with a gene expression matrix, it is also possible to use this part of WASP with data derived from other protocols.\nThe Post-Processing offers an automatic mode designed for less experienced users and a manual mode for more experienced users, allowing to change parameters between steps. In both cases, all results are presented in the end as an interactive web page with download options. \n\nThe Post-Processing is fully implemented as an R Shiny application with a similar usage to the Pre-Processing Shiny module. WASP’s Post-Processing is available as Windows standalone version and as Docker container for any OS.\n\n#### Docker\nThe R shiny application can also be used as a Docker container. First pull the container:\n\n```\ndocker pull andreashoek/wasp_postpro_shiny:v1.0.0\n```\n\nThen start the container with providing a local port:\n\n```\ndocker run -d -p <LOCAL_PORT>:3838 andreashoek/wasp_postpro_shiny\n```\n\nPlease note: the local port is necessary to tell your web browser how to access the Shiny application start page. If you’re planning to access the Shiny app with a browser on the same system the Docker container runs you could use e.g. port 3838:\n\n```\ndocker run -d -p 3838:3838 andreashoek/wasp_postpro_shiny\n```\n\nThen access the start page by starting your browser and entering:\n\n```\n127.0.0.1:3838\n```\n\nIf you’re planning to access the Shiny application from outside the system your Docker container runs, e.g. when running it inside a virtual machine in a cloud environment, it might be best to provide a port such as 80 (HTTP) or 443 (HTTPS).\n\n```\ndocker run -d -p 80:3838 andreashoek/wasp_postpro_shiny\ndocker run -d -p 443:3838 andreashoek/wasp_postpro_shiny\n```\n\nThen access the start page by starting your browser and entering the external IP address of your Docker host & upload the Result folder from the WASP pipeline.\n\n\n#### Windows\nThe Windows standalone version of WASP’s Post-Processing runs without any installation processes, users just need to have a recent web browser (e.g. Chrome or Firefox) installed.\n\nSimply download & extract the ZIP archive from:\n\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Windows/WASP_PostProcessing_Shiny.zip](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Windows/WASP_PostProcessing_Shiny.zip)\n\nNext you can start the application by executing the WASP_Post.bat script in the extracted folder. This will start a command line window and open a new tab in your system’s default web browser showing the start page of the Shiny application where you can upload the Result folder from the WASP pipeline.\n\n## Example Data Sets\nFor each of WASP's three modules, you can download example data sets to test the software:\n\n**Pre-Processing Pipeline**\n\nddSeq:\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Snakemake_ddSeq_Example.tar.gz](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Snakemake_ddSeq_Example.tar.gz)\n\n10x:\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Snakemake_10x_Example.tar.gz](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Snakemake_10x_Example.tar.gz)\n\n**Pre-Processing Visualization**\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Shiny_Example.zip](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PreProcessing_Shiny_Example.zip)\n\n**Post-Processing**\n[https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PostProcessing_Shiny_Example.zip](https://s3.computational.bio.uni-giessen.de/swift/v1/WASP_deNBI/Example_Data/WASP_PostProcessing_Shiny_Example.zip)\n"
+    }
+  ]
+}

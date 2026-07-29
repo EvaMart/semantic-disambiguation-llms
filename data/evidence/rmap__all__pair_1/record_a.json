@@ -1,0 +1,106 @@
+{
+  "case_id": "rmap__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/rmap/cmd/2.1",
+    "created_at": "2025-04-02T11:54:35.113849",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:54:30.980324",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/rmap/cmd/2.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rmap",
+      "type": "cmd",
+      "version": [
+        "2.1"
+      ],
+      "label": [
+        "rmap"
+      ],
+      "links": [],
+      "webpage": [
+        "http://smithlabresearch.org/software/rmap/"
+      ],
+      "download": [
+        "http://smithlabresearch.org/downloads/rmap-2.1.tar.bz2"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://smithlabresearch.org/downloads/rmap-2.1.tar.bz2"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Rmap is a short reads mapper for next-generation sequencing data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/rmap/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/rmap/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU General Public License v3 (GPLv3)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/rmap/cmd/2.1"
+  },
+  "evidence": [
+    {
+      "url": "http://smithlabresearch.org/software/rmap/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:41:49.176174+00:00",
+      "content": "# **The RMAP short read mapping algorithm**\nRMAP is aimed to map accurately reads from next-generation sequencing technology. RMAP can map reads with or without error probability information (quality scores) and supports paired-end reads or bisulfite-treated reads mapping. There are no limitations on read widths or number of mismatches.\nClick to download\n[RMAP-2.1](https://smithlabresearch.org/downloads/rmap-2.1.tar.bz2)\nor view\n[RMAP source code on Github](https://github.com/smithlabcode/rmap)\n.\n### **System requirements**\n64-bit machine and GCC version ≥ 4.1 (to support TR1)\n### **Install**\nTo install rmap, download the compressed archive and unpack it:\n$ tar -jxvf rmap-2.1.tar.bz2\nChange directories into the unpacked source directory, and type\n$ make install\n### **Quick usage guide**\nHere are some examples showing how to run RMAP. Complete parameter lists can be found by typing the program name with\n**-help**\nin the shell. More details are described in the\n**[RMAP manual.](https://smithlabresearch.org/manuals/rmap_manual.pdf)**\nTo map next-generation sequencing reads to a reference genome. Use -o to specify the output filename (BED format); use -c to specify the target file or the file directory that contains chromosome sequence files (FASTA format). The last parameter is a FASTA/FASTQ file that contains read sequences. Additionally, you can add -v to show the mapping progresses. Please note, each read can only occupy one line; meaning RMAP will stop and show an error message if read sequences are span across several lines.\n$ rmap -o mapped_locations.bed -c chromosomes_dir reads.fa\nOr\n$ rmap -o mapped_locations.bed -c chromosomes_dir reads.fq\nTo indicate the number of allowed mismatches (\n-m\n, default: 10) in the mapping and to specify seed structures, seed number (\n-S\n, default: 3) and seed weight (\n-h\n, default: 11).\n$ rmap -S 4 -h 8 -m 20 -o mapped_locations.bed -c chromosomes_dir reads.fa\nTo output ambiguously mapped reads. The amb_mapped.txt file only contains read names. By default, reads that are mapped at two or more locations will be considered as ambiguously mapped reads. One can add -M x in the command, and reads that are mapped more than x times will be reported in the amb_mapped.txt file; reads that are mapped less than x times will be reported in the file with every mapped locations.\n$ rmap -a amb_mapped.txt -M 10 -o mapped_locations.bed -c chromosomes_dir reads.fa\nTo utilize full quality score information (PRB file from Illumina/Solexa pipeline: four quality scores for one nucleotide), use -p prb_filename.\n$ rmap -p reads.prb -o mapped_locations.bed -c chromosomes_dir reads.fa\nWith quality score information (input file must be FASTQ or PRB file), one can also use wildcard matching method (-W) with or without a user-defined cutoff or weight-matrix matching method (-Q).\n$ rmap -W -o mapped_locations.bed -c chromosomes_dir reads.fq\n$ rmap -P 10 -o mapped_locations.bed -c chromosomes_dir reads.fq\n$ rmap -Q -p reads.prb -o mapped_locations.bed -c chromosomes_dir reads.fa\nTo map paired-end reads and to specify the minimal and maximal separation between ends. The default values for -min-sep and -max-sep are 0 and 200, respectively. Please note, there should be only one input file and it should contain both ends. Two ends are concatenated into one read sequence, i.e., reads of ends width 36nt should be 72nt in the pe_reads.fa file.\n$ rmappe -min-sep 200 -max-sep 600 -o mapped_pe_locations.bed -c chromosomes_dir pe_reads.fa\nTo map bisulfite-treated reads (there is no need to convert Cs to Ts in reads or the reference genome). Please note rmapbs can only map single-end bisulfite-treated reads.\n$ rmapbs -o mapped_bs_locations.bed -c chromosomes_dir bs_reads.fa\n### **Citations**\nSmith AD, Chung WY, Hodges E, Kendall J, Hannon G, Hicks J, Xuan Z and Zhang MQ (2009) Updates to the RMAP short-read mapping software. Bioinformatics 25(21):2841-2842. [\n[PDF](https://smithlabresearch.org/papers/Smith_Bioinformatics_2009.pdf)\n]\nA.D. Smith, Z. Xuan, and M. Q. Zhang. Using quality scores and longer reads improves accuracy of solexa read mapping. BMC Bioinformatics, 9:128, 2008. [\n[PDF](https://smithlabresearch.org/papers/Smith_Xuan_Zhang_BMCBioinformatics_2008.pdf)\n]"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rmap/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:41:54.027431+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nrmap\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nrmap\n:\n<\ntag\n>\n(see\n[rmap/tags](https://quay.io/repository/biocontainers/rmap?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/rmap/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/rmap/README.html)"
+    }
+  ]
+}

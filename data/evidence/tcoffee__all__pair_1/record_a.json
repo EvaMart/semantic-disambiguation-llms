@@ -1,0 +1,121 @@
+{
+  "case_id": "tcoffee__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/t_coffee/cmd/13.45.0.4846264",
+    "created_at": "2025-08-26T15:39:16.332151",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:31:48.517388",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/t_coffee/cmd/13.45.0.4846264",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "t_coffee",
+      "type": "cmd",
+      "version": [
+        "13.45.0.4846264"
+      ],
+      "label": [
+        "t_coffee"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.tcoffee.org/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://tcoffee.org/Projects/tcoffee/index.html#DOWNLOAD",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "macOS",
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "T-Coffee is a multiple sequence alignment package. You can use T-Coffee to align sequences or to combine the output of your favorite alignment methods (Clustal, Mafft, Probcons, Muscle...) into one unique alignment (M-Coffee).\n\nT-Coffee can align Protein, DNA and RNA sequences. It is also able to combine sequence information with protein structural information (3D-Coffee/Expresso), profile information (PSI-Coffee) or RNA secondary structures (R-Coffee)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "Freeware",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbiology",
+          "uri": "http://edamontology.org/topic_3301"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Multiple sequence alignment",
+          "uri": "http://edamontology.org/operation_0492"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/operation_2403"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/t_coffee/cmd/13.45.0.4846264"
+  },
+  "evidence": [
+    {
+      "url": "http://www.tcoffee.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:23:17.974584+00:00",
+      "content": "A collection of tools for Computing, Evaluating and Manipulating Multiple Alignments of DNA, RNA, Protein Sequences and Structures\nQuick links to the most popular T-Coffee modes:\n### Other T-Coffee links"
+    },
+    {
+      "url": "https://tcoffee.org/Projects/tcoffee/index.html#DOWNLOAD",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:23:19.873579+00:00",
+      "content": "**T-CoffeeMultiple Sequence Alignment Tools**\n## What is T-Coffee?\nT-Coffee is a multiple sequence alignment package. You can use T-Coffee to align sequences or to combine the output of your favorite alignment methods (Clustal, Mafft, Probcons, Muscle...) into one unique alignment (\n[M-Coffee](../mcoffee/index.html)\n).\nT-Coffee can align Protein, DNA and RNA sequences. It is also able to combine sequence information with protein structural information (\n[3D-Coffee/Expresso](../expresso/index.html)\n), profile information (PSI-Coffee) or RNA secondary structures (\n[R-Coffee](../rcoffee/index.html)\n).\nThis\n[presentation](./presentations/tcoffee.ppt)\ngives an overview of the T-Coffee algorithm and of the original implementation and validatation of the package. \n\t\t\t\t  The full list of associated papers is available on the following links:\n[algorithms](http://www.ncbi.nlm.nih.gov/pubmed/18689823,18420654,16845081,16556910,15201059,10964570,9682054)\nand\n[servers](http://www.ncbi.nlm.nih.gov/pubmed/18483080,17526519,16845081,15215345,12824354)\n. The original T-Coffee paper is:\n_T-Coffee: A novel method for multiple sequence alignments._\nNotredame,Higgins,Heringa,\n**JMB**\n,302(205-217)\n**2000**\n[\n[pdf](./papers/tcoffee.pdf)\n][\n[medline](http://www.ncbi.nlm.nih.gov/pubmed/10964570)\n]\nT-Coffee is a freeware opensource package distributed under the\n[GNU public license](http://www.gnu.org/copyleft/gpl.html)\nInstallation instructions are available from\n[Github](https://github.com/cbcrg/tcoffee/blob/master/docs/tcoffee_installation.rst#t-coffee-installation)\n<https://github.com/cbcrg/tcoffee/blob/master/docs/tcoffee_installation.rst#t-coffee-installation>\nmode\n**[Regressive](https://www.biorxiv.org/content/10.1101/490235v1)**\nt_coffee\n_-seq=foo.seq -reg_\nSeq.\nAll\nAccuracy\nHigh - Suitable for very large datasets\nmode\n**Fast**\nt_coffee\n_foo.seq_\nSeq.\nAll\nAccuracy\nMedium\nmode\n**Accurate**\nt_coffee\n_foo.seq_\n-mode accurate\nSeq.\nProteins\nAccuracy\nHigh but slow\nmode\n**[R-Coffee](../../rcoffee/index.html)**\nt_coffee\n_foo.seq_\n-mode rcoffee\nSeq.\nRNA\nAccuracy\nHigh\nmode\n**Very Fast**\nt_coffee\n_foo.seq_\n-mode quickaln\nSeq.\nAll\nAccuracy\nMedium Low\nmode\n**Low Mem.**\nt_coffee\n_foo.seq_\n-mode memory\nSeq.\nRNA\nAccuracy\nMedium\nmode\n**[Expresso](../../expresso/index.html)**\nt_coffee\n_foo.seq_\n-mode expresso\nSeq.\nAll\nAccuracy\nHigh\nmode\n**[M-Coffee](../../mcoffee/index.html)**\nt_coffee\n_foo.seq_\n-mode mcoffee\nSeq.\nAll\nAccuracy\nMedium High\n* **Q: What is the most accurate mode?**A: for proteins, tryt_coffee yourseq -mode accurate. For RNA, try:t_coffee -mode rcoffee.\n* **Q: What is the meaning of the color coded html output?**A: Red bits are very reliable, while green and blue bits are unreliable. This color scheme is named the[TCS index](../tcs/index.html)and it uses the consistency among pairwise alignments for this estimationto estimate reliability. An extensive validation of the TCS is available from the original[MBE paper](http://www.ncbi.nlm.nih.gov/pubmed/24694831)and more details are given on the[TCS homepage](../tcs/index.html). Online evaluations can be carried out on the[TCS server](http://tcoffee.crg.cat/tcs).\n* **Q: Which mode should I use on www.tcoffee.org server to get the best alignment ?**A: If you have proteins, Expresso is likely to be the most accurate flavor, as it uses potential known 3D-Structures similar to your sequences. \n\t\t\t  Otherwise, our benchmarks indicate that M-Coffee is the next best alternative. \n\t\t\t  M-Coffee runs most known Multiple Sequence Alignment methods and combines them into one final \n\t\t\t  alignment. The most accurate mode (-mode=accurate) is now available at this[T-Coffee web server mirror](http://tcoffee.crg.cat)\n* **Q: Which Paper Shall I cite ?**A: It is very important you cite us if you use our ressources. We depend on it for funding! If you use the local version of T-Coffee, cite the original 2000 paper (cf above). Otherwise, cite the paper corresponding to the server you have been using (click on the \"cite\" button associated with every server on www.tcoffee.org).\n* **Q: What to do if I run out of memory ? (I)**A: Here is the less memory hungry mode of t_coffee (and slightly less accurate):t_coffee  your_seq.pep -mode memory\n* **Q: What to do if I still run out of memory ? (II)**A: Divide your sequences in subgroups, align them individually and uset_coffee -profile aln1 aln2 aln3\n* **Q: What is the meaning of the name \"T-Coffee\" ?**A: T-Coffee stands for**T**ree based**C**onsistency**O**bjective**F**unction**F**or Alignm**E**nt**E**valuation.\nT-Coffee relies on your feeback. Please send me an\n\t\t    Email if you wish to make a request, a comment, or report a bug!\n*******************************************\nDr. Cedric Notredame, PhD.\nGroup Leader\nComparative Bioinformatics Group\nBioinformatics and Genomics Programme\nCenter for Genomic Regulation (CRG)\nDr Aiguader, 88\n08003 Barcelona\nSpain\nEmail:\n[cedric.notredame@gmail.com](MAILTO:cedric.notredame@gmail.com)\nHOME :\n[http://www.tcoffee.org/index.html](http://www.tcoffee.org/)\nGROUP:\n[CRG](http://pasteur.crg.es/portal/page/portal/Internet/02_Research/01_Programmes/01_Bioinformatics_Genomics/03_Comparative_Bioinformatics)\nPhone:  +34 933 160 271\n*******************************************"
+    }
+  ]
+}

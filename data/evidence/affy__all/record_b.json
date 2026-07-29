@@ -1,0 +1,605 @@
+{
+  "case_id": "affy__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-affy/lib/1.80.0,biotools/affy/cmd/1.52.0,biotools/affy/lib/1.52.0,bioconductor/affy/lib/1.85.1,bioconductor/affy/lib/1.89.0,github/affy/None/None",
+    "data": {
+      "name": "bioconductor-affy",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.85.1",
+        "1.52.0",
+        "1.89.0",
+        "1.80.0"
+      ],
+      "label": [
+        "bioconductor-affy",
+        "affy"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioconductor.org/packages/release/bioc/html/affy.html",
+        "https://bioconductor.org/packages/affy",
+        "https://bioconductor.org/packages/3.18/bioc/html/affy.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/affy/affy_1.80.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/affy_1.80.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/affy_1.80.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-affy/bioconductor-affy_1.80.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/affy",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/rafalab/affy",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/affy/affy_1.80.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/affy_1.80.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/affy_1.80.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-affy/bioconductor-affy_1.80.0_src_all.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The package contains functions for exploratory oligonucleotide array analysis. The dependence on tkWidgets only concerns few convenience functions.",
+        "Affy Bioconductor package.",
+        "The package contains functions for exploratory oligonucleotide array analysis. The dependence on tkWidgets only concerns few convenience functions. 'affy' is fully functional without it."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bioconductor-biobase >=2.62.0,<2.63.0",
+        "graphics",
+        "bioconductor-zlibbioc >=1.48.0,<1.49.0",
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "r-biocmanager",
+        "R (>= 2.8.0)",
+        "grDevices",
+        "bioconductor-preprocesscore >=1.64.0,<1.65.0",
+        "Biobase (>= 2.5.5)",
+        "methods",
+        "BiocGenerics (>= 0.1.12)",
+        "preprocessCore",
+        "r-base",
+        "affyio (>= 1.13.3)",
+        "stats",
+        "bioconductor-affyio >=1.72.0,<1.73.0",
+        "utils",
+        "BiocManager"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "BioConductor"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression report format",
+          "uri": "http://edamontology.org/format_2058",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Gene expression profile",
+            "uri": "http://edamontology.org/data_0928"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Image format",
+          "uri": "http://edamontology.org/format_3547",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-affy/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-affy/README.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/html/affy.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/rafalab/affy/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "LGPL (>= 2.0)",
+          "url": null
+        },
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Rafael A. Irizarry",
+          "email": "rafa@jhu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Sean May",
+          "email": "sean.may@nottingham.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Robert D. Shear",
+          "email": "rshear@ds.dfci.harvard.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Robert D Shear",
+          "email": "rshear@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "J Wokaty",
+          "email": "jwokaty@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Martin Morgan",
+          "email": "Martin.Morgan@RoswellPark.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hervé Pagès",
+          "email": "hpages@fredhutch.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "vobencha",
+          "email": "vobencha@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "LiNk-NY",
+          "email": "mramos09@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Herve Pages",
+          "email": "hpages@fhcrc.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Dan Tenenbaum",
+          "email": "dtenenba@fhcrc.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "James MacDonald",
+          "email": "jmacdon@med.umich.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rafael Irizarry",
+          "email": "ririzarr@jhsph.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Harris Jaffee",
+          "email": "hjaffee@jhmi.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Kasper D. Hansen",
+          "email": "khansen@stat.Berkeley.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Ben Bolstad",
+          "email": "bolstad@stat.berkeley.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data mining",
+          "uri": "http://edamontology.org/topic_3473"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data visualisation",
+          "uri": "http://edamontology.org/topic_0092"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7a769d3b8acd1a2f9b71f"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "affy"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/affy.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:59:23.887150+00:00",
+      "content": "**Bioconductor version:**\nRelease (3.23)\nThe package contains functions for exploratory oligonucleotide array analysis. The dependence on tkWidgets only concerns few convenience functions. 'affy' is fully functional without it.\n**Author:**\nRafael A. Irizarry <rafa at ds.dfci.harvard.edu>, Laurent Gautier <lgautier at gmail.com>, Benjamin Milo Bolstad <bmb at bmbolstad.com>, and Crispin Miller <cmiller at picr.man.ac.uk> with contributions from Magnus Astrand <Magnus.Astrand at astrazeneca.com>, Leslie M. Cope <cope at mts.jhu.edu>, Robert Gentleman, Jeff Gentry, Conrad Halling <challing at agilixcorp.com>, Wolfgang Huber, James MacDonald <jmacdon at u.washington.edu>, Benjamin I. P. Rubinstein, Christopher Workman <workman at cbs.dtu.dk>, John Zhang\n**Maintainer:**\nRobert D. Shear <rshear at ds.dfci.harvard.edu>\n**Citation (from within R, entercitation(\"affy\")):**\nTo view documentation for the version of this package installed in your system, start R and enter:"
+    },
+    {
+      "url": "https://bioconductor.org/packages/affy",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:59:26.011288+00:00",
+      "content": "**Bioconductor version:**\nRelease (3.23)\nThe package contains functions for exploratory oligonucleotide array analysis. The dependence on tkWidgets only concerns few convenience functions. 'affy' is fully functional without it.\n**Author:**\nRafael A. Irizarry <rafa at ds.dfci.harvard.edu>, Laurent Gautier <lgautier at gmail.com>, Benjamin Milo Bolstad <bmb at bmbolstad.com>, and Crispin Miller <cmiller at picr.man.ac.uk> with contributions from Magnus Astrand <Magnus.Astrand at astrazeneca.com>, Leslie M. Cope <cope at mts.jhu.edu>, Robert Gentleman, Jeff Gentry, Conrad Halling <challing at agilixcorp.com>, Wolfgang Huber, James MacDonald <jmacdon at u.washington.edu>, Benjamin I. P. Rubinstein, Christopher Workman <workman at cbs.dtu.dk>, John Zhang\n**Maintainer:**\nRobert D. Shear <rshear at ds.dfci.harvard.edu>\n**Citation (from within R, entercitation(\"affy\")):**\nTo view documentation for the version of this package installed in your system, start R and enter:"
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/affy.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:59:28.095948+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[affy](/packages/affy/)\n.\n**Bioconductor version:**\n3.18\nThe package contains functions for exploratory oligonucleotide array analysis. The dependence on tkWidgets only concerns few convenience functions. 'affy' is fully functional without it.\n**Author:**\nRafael A. Irizarry <rafa at ds.dfci.harvard.edu>, Laurent Gautier <lgautier at gmail.com>, Benjamin Milo Bolstad <bmb at bmbolstad.com>, and Crispin Miller <cmiller at picr.man.ac.uk> with contributions from Magnus Astrand <Magnus.Astrand at astrazeneca.com>, Leslie M. Cope <cope at mts.jhu.edu>, Robert Gentleman, Jeff Gentry, Conrad Halling <challing at agilixcorp.com>, Wolfgang Huber, James MacDonald <jmacdon at u.washington.edu>, Benjamin I. P. Rubinstein, Christopher Workman <workman at cbs.dtu.dk>, John Zhang\n**Maintainer:**\nRobert D. Shear <rshear at ds.dfci.harvard.edu>\n**Citation (from within R, entercitation(\"affy\")):**\nTo view documentation for the version of this package installed in your system, start R and enter:"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/affy",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T22:59:30.316432+00:00"
+    },
+    {
+      "url": "https://github.com/rafalab/affy",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:59:31.392807+00:00",
+      "repo_metadata": {
+        "id": 665140823,
+        "node_id": "R_kgDOJ6U-Vw",
+        "name": "affy",
+        "full_name": "rafalab/affy",
+        "private": false,
+        "owner": {
+          "login": "rafalab",
+          "id": 5330134,
+          "node_id": "MDQ6VXNlcjUzMzAxMzQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/5330134?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/rafalab",
+          "html_url": "https://github.com/rafalab",
+          "followers_url": "https://api.github.com/users/rafalab/followers",
+          "following_url": "https://api.github.com/users/rafalab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/rafalab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/rafalab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/rafalab/subscriptions",
+          "organizations_url": "https://api.github.com/users/rafalab/orgs",
+          "repos_url": "https://api.github.com/users/rafalab/repos",
+          "events_url": "https://api.github.com/users/rafalab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/rafalab/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/rafalab/affy",
+        "description": "affy Bioconductor package",
+        "fork": false,
+        "url": "https://api.github.com/repos/rafalab/affy",
+        "forks_url": "https://api.github.com/repos/rafalab/affy/forks",
+        "keys_url": "https://api.github.com/repos/rafalab/affy/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/rafalab/affy/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/rafalab/affy/teams",
+        "hooks_url": "https://api.github.com/repos/rafalab/affy/hooks",
+        "issue_events_url": "https://api.github.com/repos/rafalab/affy/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/rafalab/affy/events",
+        "assignees_url": "https://api.github.com/repos/rafalab/affy/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/rafalab/affy/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/rafalab/affy/tags",
+        "blobs_url": "https://api.github.com/repos/rafalab/affy/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/rafalab/affy/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/rafalab/affy/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/rafalab/affy/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/rafalab/affy/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/rafalab/affy/languages",
+        "stargazers_url": "https://api.github.com/repos/rafalab/affy/stargazers",
+        "contributors_url": "https://api.github.com/repos/rafalab/affy/contributors",
+        "subscribers_url": "https://api.github.com/repos/rafalab/affy/subscribers",
+        "subscription_url": "https://api.github.com/repos/rafalab/affy/subscription",
+        "commits_url": "https://api.github.com/repos/rafalab/affy/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/rafalab/affy/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/rafalab/affy/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/rafalab/affy/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/rafalab/affy/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/rafalab/affy/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/rafalab/affy/merges",
+        "archive_url": "https://api.github.com/repos/rafalab/affy/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/rafalab/affy/downloads",
+        "issues_url": "https://api.github.com/repos/rafalab/affy/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/rafalab/affy/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/rafalab/affy/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/rafalab/affy/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/rafalab/affy/labels{/name}",
+        "releases_url": "https://api.github.com/repos/rafalab/affy/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/rafalab/affy/deployments",
+        "created_at": "2023-07-11T14:20:16Z",
+        "updated_at": "2023-07-11T20:21:33Z",
+        "pushed_at": "2023-07-15T19:55:25Z",
+        "git_url": "git://github.com/rafalab/affy.git",
+        "ssh_url": "git@github.com:rafalab/affy.git",
+        "clone_url": "https://github.com/rafalab/affy.git",
+        "svn_url": "https://github.com/rafalab/affy",
+        "homepage": null,
+        "size": 6048,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 2
+      },
+      "readme_content": "[<img src=\"https://www.bioconductor.org/images/logo/jpg/bioconductor_logo_rgb.jpg\" width=\"200\" align=\"right\"/>](https://bioconductor.org/)\n\n**affy** is an R/Bioconductor package conaining methods for Affymetrix oligonucleotide arrays.\n\nSee https://bioconductor.org/packages/affy for more information including how to install the release version of the package (please refrain from installing directly from GitHub).\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-affy/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:59:32.848672+00:00",
+      "content": "1.88.0-0\n,\n1.84.0-1\n,\n1.84.0-0\n,\n1.80.0-1\n,\n1.80.0-0\n,\n1.78.0-1\n,\n1.78.0-0\n,\n1.76.0-2\n,\n1.76.0-1\n,\n1.88.0-0\n,\n1.84.0-1\n,\n1.84.0-0\n,\n1.80.0-1\n,\n1.80.0-0\n,\n1.78.0-1\n,\n1.78.0-0\n,\n1.76.0-2\n,\n1.76.0-1\n,\n1.76.0-0\n,\n1.72.0-2\n,\n1.72.0-1\n,\n1.72.0-0\n,\n1.70.0-0\n,\n1.68.0-1\n,\n1.68.0-0\n,\n1.66.0-0\n,\n1.64.0-0\n,\n1.62.0-1\n,\n1.60.0-0\n,\n1.58.0-0\n,\n1.56.0-0\n,\n1.54.0-0\n,\n1.50.0-0\n,\n1.48.0-0"
+    },
+    {
+      "url": "https://github.com/rafalab/affy/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:59:34.921540+00:00",
+      "repo_metadata": {
+        "id": 665140823,
+        "node_id": "R_kgDOJ6U-Vw",
+        "name": "affy",
+        "full_name": "rafalab/affy",
+        "private": false,
+        "owner": {
+          "login": "rafalab",
+          "id": 5330134,
+          "node_id": "MDQ6VXNlcjUzMzAxMzQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/5330134?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/rafalab",
+          "html_url": "https://github.com/rafalab",
+          "followers_url": "https://api.github.com/users/rafalab/followers",
+          "following_url": "https://api.github.com/users/rafalab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/rafalab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/rafalab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/rafalab/subscriptions",
+          "organizations_url": "https://api.github.com/users/rafalab/orgs",
+          "repos_url": "https://api.github.com/users/rafalab/repos",
+          "events_url": "https://api.github.com/users/rafalab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/rafalab/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/rafalab/affy",
+        "description": "affy Bioconductor package",
+        "fork": false,
+        "url": "https://api.github.com/repos/rafalab/affy",
+        "forks_url": "https://api.github.com/repos/rafalab/affy/forks",
+        "keys_url": "https://api.github.com/repos/rafalab/affy/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/rafalab/affy/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/rafalab/affy/teams",
+        "hooks_url": "https://api.github.com/repos/rafalab/affy/hooks",
+        "issue_events_url": "https://api.github.com/repos/rafalab/affy/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/rafalab/affy/events",
+        "assignees_url": "https://api.github.com/repos/rafalab/affy/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/rafalab/affy/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/rafalab/affy/tags",
+        "blobs_url": "https://api.github.com/repos/rafalab/affy/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/rafalab/affy/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/rafalab/affy/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/rafalab/affy/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/rafalab/affy/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/rafalab/affy/languages",
+        "stargazers_url": "https://api.github.com/repos/rafalab/affy/stargazers",
+        "contributors_url": "https://api.github.com/repos/rafalab/affy/contributors",
+        "subscribers_url": "https://api.github.com/repos/rafalab/affy/subscribers",
+        "subscription_url": "https://api.github.com/repos/rafalab/affy/subscription",
+        "commits_url": "https://api.github.com/repos/rafalab/affy/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/rafalab/affy/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/rafalab/affy/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/rafalab/affy/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/rafalab/affy/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/rafalab/affy/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/rafalab/affy/merges",
+        "archive_url": "https://api.github.com/repos/rafalab/affy/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/rafalab/affy/downloads",
+        "issues_url": "https://api.github.com/repos/rafalab/affy/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/rafalab/affy/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/rafalab/affy/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/rafalab/affy/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/rafalab/affy/labels{/name}",
+        "releases_url": "https://api.github.com/repos/rafalab/affy/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/rafalab/affy/deployments",
+        "created_at": "2023-07-11T14:20:16Z",
+        "updated_at": "2023-07-11T20:21:33Z",
+        "pushed_at": "2023-07-15T19:55:25Z",
+        "git_url": "git://github.com/rafalab/affy.git",
+        "ssh_url": "git@github.com:rafalab/affy.git",
+        "clone_url": "https://github.com/rafalab/affy.git",
+        "svn_url": "https://github.com/rafalab/affy",
+        "homepage": null,
+        "size": 6048,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 2
+      },
+      "readme_content": "[<img src=\"https://www.bioconductor.org/images/logo/jpg/bioconductor_logo_rgb.jpg\" width=\"200\" align=\"right\"/>](https://bioconductor.org/)\n\n**affy** is an R/Bioconductor package conaining methods for Affymetrix oligonucleotide arrays.\n\nSee https://bioconductor.org/packages/affy for more information including how to install the release version of the package (please refrain from installing directly from GitHub).\n"
+    }
+  ]
+}

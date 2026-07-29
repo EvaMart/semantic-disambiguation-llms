@@ -1,0 +1,133 @@
+{
+  "case_id": "snooper__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/snooper/None/None",
+    "created_at": "2025-04-02T15:44:36.725814",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:38:30.210677",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/snooper//",
+        "source_url": "https://sourceforge.net/projects/snooper"
+      }
+    ],
+    "data": {
+      "name": "snooper",
+      "type": null,
+      "version": [],
+      "label": [
+        "snooper"
+      ],
+      "links": [],
+      "webpage": [
+        "http://snooper.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/snooper"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/snooper",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A machine learning-based method for somatic variant identification from low-pass next-generation sequencing."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/snooper/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://snooper.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:14:00.384678+00:00",
+      "content": "### SNooPer\nA machine learning-based method for somatic variant identification from low-pass next-generation sequencing\n###### ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////\n##### **ABSTRACT**\nThe advent of next-generation sequencing has allowed unbiased, in-depth interrogation of cancer genomes. Many somatic variant callers have been developed yet accurate ascertainment of somatic variants remains a considerable challenge as evidenced by the consistently weak overlap between algorithms. Statistical model-based algorithms that are currently available perform well under best-case scenarios, e.g. high sequencing depth, homogenous tumor samples, high somatic variant allele frequency (VAF), but only show limited performance with sub-optimal data such as low-pass whole-genome sequencing data. We propose SNooPer, a highly versatile machine learning approach that uses Random Forest classification models to accurately call somatic variants in low-depth sequencing data. SNooPer uses a subset of variant positions from the sequencing output for which the class is known, either true variation or sequencing error, to train the data-specific model. This implicitly requires that a subset of positions be validated on an independent NGS platform or using orthogonal technology. During the training phase, multiple features including measures of quality, coverage and strand bias are extracted from the mpileups files. Features are ranked by information gain and only informative features are used to build the classification model. In the original work, using a real dataset of 40 childhood acute lymphoblastic leukemia patients, we show how the SNooPer algorithm is not affected by limited sequence coverage or low VAFs, and can be used to reduce overall sequencing costs while maintaining high specificity and sensitivity to somatic variant calling, particularly in low-depth sequencing data. While the goal of any cancer sequencing project is to identify a relevant, and limited, set of somatic variants for further sequence/functional validation, the inherently complex nature of cancer genomes combined with technical issues directly related to sequencing and alignment can affect either the specificity and/or sensitivity of most callers. The flexibility of SNooPer’s random forest protects against technical bias and systematic errors, and is appealing in that it does not rely on user-defined parameters. The SNooPer source code is freely available for acadamic users.\nVIEW PAPER\n###### ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////"
+    },
+    {
+      "url": "https://sourceforge.net/projects/snooper",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:14:03.311980+00:00",
+      "project_metadata": {
+        "description": "A machine learning-based method for somatic variant identification from low-pass next-generation sequencing.",
+        "sections": [
+          {
+            "text": "Features\nSomatic variant identification\nLow-pass next-generation sequencing\nMachine learning approach\nRandom Forest classification\nFree for academic use",
+            "hrefs": []
+          },
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/snooper/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fsnooper%2F",
+              "/p/snooper/activity/"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 3.0 (GPLv3)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow SNooPer\nSNooPer Web Site",
+            "hrefs": [
+              "https://x.com/intent/follow?screen_name=JFSpinella",
+              "http://snooper.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof SNooPer!",
+            "hrefs": [
+              "/projects/snooper/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nProgramming Language\nPerl\nRelated Categories\nPerl Bio-Informatics Software\nRegistered\n2016-02-10",
+            "hrefs": [
+              "/directory/perl/",
+              "/directory/bio-informatics/perl/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

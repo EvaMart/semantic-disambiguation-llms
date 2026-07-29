@@ -1,0 +1,98 @@
+{
+  "case_id": "eoulsan__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/eoulsan/undefined/None",
+    "created_at": "2025-04-02T11:57:14.749532",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:37:04.792156",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/eoulsan/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "eoulsan",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Eoulsan"
+      ],
+      "links": [],
+      "webpage": [
+        "http://outils.genomique.biologie.ens.fr/eoulsan/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A versatile framework based on the Hadoop implementation of the MapReduce algorithm, dedicated to high throughput sequencing data analysis on distributed computers. With Eoulsan, users can easily set up a cloud computing cluster and automate the analysis of several samples at once using various software solutions available. Working either on standalone workstations or cloud computing clusters, Eoulsan provides an integrated and flexible solution for RNA-Seq data analysis of differential expression."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Computer science",
+          "uri": "http://edamontology.org/topic_3316"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Differential gene expression profiling",
+          "uri": "http://edamontology.org/operation_3223"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/eoulsan/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://outils.genomique.biologie.ens.fr/eoulsan/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:04:27.783295+00:00",
+      "content": "##\n##### Get Eoulsan 2.7.1\n[Download](eoulsan-2.7.1.tar.gz)\nEoulsan Application\n## Welcome to Eoulsan\nWe developed Eoulsan, a\n**modular**\nand\n**scalable workflow engine**\ndedicated to\n**High Throughput Sequencing analyses**\n.\n\t\t\t\tThis tool is opinionated as it is focused on production and\ndesigned for bioinformaticians\n.\n* **Principles**The experimental design of an analysis performed by Eoulsan is stored in a text file, while its workflow steps and parameters are described in a XML file.These two files ensure**flexibility**and**traceability**of the analyses.\n\t\t\t\t\tThis approach allows to swiftly resume large analyses upon trouble-shooting, and guarantees**reproducibility**.We developed Eoulsan for**[RNA-Seq](https://github.com/GenomicParisCentre/eoulsan/wiki/Bulk-RNA-Seq-tutorial)**,**[Nanopore RNA-Seq](https://github.com/GenomicParisCentre/eoulsan/wiki/Bulk-RNA-Seq-Nanopore-tutorial)**,**ChIP-Seq**and**[scRNA-seq](https://github.com/GenomicParisCentre/eoulsan/wiki/10x-Genomics-scRNA-seq-tutorial)**workflows.\n* **Handled infrastructures**Eoulsan can work on a large set of infrastructures (personal workstation, server and clusters).\n\t\t\t\t\tEoulsan supports most of the job scheduling software ([HT-Condor](https://research.cs.wisc.edu/htcondor/),[TGCC](http://www-hpc.cea.fr/en/complexe/tgcc.htm),[TORQUE](http://www.adaptivecomputing.com/products/open-source/torque/),[SLURM](https://slurm.schedmd.com/)) to distribute user’s computations.\n\t\t\t\t\tNote:[Hadoop](https://hadoop.apache.org/)support is now deprecated.Moreover the installation of Eoulsan is very easy as users just have to untar its[latest archive](eoulsan-2.7.1.tar.gz).\n\t\t\t\t\tThe only requirements of Eoulsan are a GNU/Linux distribution and Java.\n* **Extensibility**To ease the development of new features and modules, Eoulsan reuses the syntax of the[XML Galaxy tool description](https://docs.galaxyproject.org/en/latest/dev/schema.html)files.\n\t\t\t\t\tSimple Galaxy tools can work under Eoulsan without any modification.To go further in reproducility of the analyses, Eoulsan promotes**[Docker](https://www.docker.com/)**and**[Singularity](https://sylabs.io/docs/)**to deploy image software required its modules.\n## What's new in Eoulsan 2.7.1?\nThe Eoulsan 2.7.1 main new enhancements since its last version are:\n* Eoulsan now requires Java 17\n* Hadoop support is now deprecated\n* Big refactoring, move many parts of Eoulsan (e.g. the object model) outside Eoulsan in a dedicated library name Kenetre\n* Minimap 2.30 and STAR 2.7.11b binaries are now bundled in Eoulsan\n* Output BED generated by the Splice2BEDModule are now correctly sorted for BigBed convertions\n* New step name \"splitreads\" to split reads into smaller reads\n* MultiQC 1.33 is used by default for the Docker image\n* MultiQC step now handle Picard RnaSeqMetrics and cutadapt results\n* Ensure in MultiQC that the samples in the FastQC section in MultiQC have the same name as in the other sections\n* Now use by default[easy-contrasts-DESeq2](https://github.com/GenomiqueENS/easy-contrasts-DESeq2)2.1 in addition to easy-contrasts-DESeq2 1.6\n* Add a new configuration variable \"main.working.dir\" that allow to define the working directory of a workflow.\n* Now create temporary directory if does not exists\nFor the full change log, please report to the\n[dedicated page](changes-report.html#aVERSION)\n.\n## RNA-Seq analysis\nEoulsan contains out the box a fully customizable RNA-Seq pipeline that generates many reports about the performed analysis. The following images are\n\t\tsamples of the graphics generated by the normalization and differential analysis steps:\nThis version currently use DESeq 1 and DESeq 2 for normalization and differential analysis but support for complex designs is only available with DESeq 2.\n## Object model\nEoulsan contains also a java object model that can be used outside the Eoulsan workflow engine to handle and manipulate NGS data.\n            See the\n[Eoulsan developer wiki](https://github.com/GenomicParisCentre/eoulsan/wiki)\nfor more informations about this part\n            of the project.\n## Funding\nThis work was supported by the Infrastructures en Biologie Santé et Agronomie (IBiSA), France Genomique.\n[Subscribe to Eoulsan RSS feed](./eoulsan.rss)"
+    }
+  ]
+}

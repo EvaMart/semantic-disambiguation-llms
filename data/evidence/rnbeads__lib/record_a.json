@@ -1,0 +1,211 @@
+{
+  "case_id": "rnbeads__lib",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/rnbeads/lib/2.0.0",
+    "created_at": "2025-04-02T12:35:58.115292",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:03:03.978713",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/rnbeads/lib/2.0.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rnbeads",
+      "type": "lib",
+      "version": [
+        "2.0.0"
+      ],
+      "label": [
+        "RnBeads"
+      ],
+      "links": [],
+      "webpage": [
+        "http://rnbeads.mpi-inf.mpg.de/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An R package for comprehensive analysis of DNA methylation data obtained with any experimental protocol that provides single-CpG resolution."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "de.NBI",
+        "HD-Hub",
+        "BioConductor"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "IDAT",
+          "uri": "http://edamontology.org/format_3578",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence coordinates",
+            "uri": "http://edamontology.org/data_2012"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BED",
+          "uri": "http://edamontology.org/format_3003",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence coordinates",
+            "uri": "http://edamontology.org/data_2012"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://rnbeads.mpi-inf.mpg.de/data/RnBeads.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Yassen Assenov",
+          "email": null,
+          "maintainer": false,
+          "url": "https://www.dkfz.de/en/tox/staff/Assenov.html",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Fabian Müller",
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.mpi-inf.mpg.de/~fmueller/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Pavlo Lutsik",
+          "email": null,
+          "maintainer": false,
+          "url": "https://www.dkfz.de/en/tox/staff/Lutsik.html",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Michael Scherer",
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.mpi-inf.mpg.de/~mscherer/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Christoph Bock",
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.christoph-bock.org/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "rnbeads@mpi-inf.mpg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://rnbeads.org/index.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenomics",
+          "uri": "http://edamontology.org/topic_3173"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Methylation analysis",
+          "uri": "http://edamontology.org/operation_3204"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Heat map generation",
+          "uri": "http://edamontology.org/operation_0531"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a4910e2f3aa0b3b8c6b"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/rnbeads/lib/2.0.0"
+  },
+  "evidence": [
+    {
+      "url": "http://rnbeads.mpi-inf.mpg.de/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:58:59.696912+00:00",
+      "content": "# Comprehensive Analysis of DNA Methylation Data with RnBeads\nRnBeads is an R package for comprehensive analysis of DNA methylation data obtained with any experimental protocol that provides single-CpG resolution. Supported assays include Infinium and EPIC microarrays and bisulfite sequencing protocols, and also MeDIP-seq and MBD-seq once the data have been preprocessed with DNA methylation level inference software. RnBeads implements an analysis workflow that is significantly more comprehensive than those of existing tools. It documents its results in a highly annotated and readable hypertext report, and it scales to the large sample sizes that are becoming the norm for DNA methylation analysis in human cohorts.\nVarious DNA methylation assays and input formats are supported. The pipeline implements state-of-the-art normalization techniques. Experimental quality control can be conducted and sample outliers and mix-ups can be identified. The package provides flexible methods for CpG and sample filtering. According to sample annotations, batch effects and phenotype covariates can be identified. DNA methylation distributions are analyzed and intergroup as well as intragroup variability in methylation profiles is quantified. Furthermore, differential methylation between groups of samples can be characterized. The analysis is based on individual CpGs as well as on predefined or custom genomic regions. Finally, methylation data can be exported in various formats including genome browser views. Comprehensive, highly interpretable reports containing method descriptions, publication grade plots and data tables are generated. Their HTML format facilitates easy tracking and comparison of analyses as well as exchanging results with collaboration partners. Due to its modularized concept, both first-time users and experts can conveniently perform analyses according to their individual demands. A single, comprehensive analysis run can be invoked by specifying only few parameters and executing a master command. Alternatively, a user may execute the steps of the pipeline individually."
+    },
+    {
+      "url": "http://rnbeads.mpi-inf.mpg.de/data/RnBeads.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:59:02.446439+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "case_id": "ribor__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-ribor/lib/1.14.0,bioconductor/ribor/lib/1.19.0,bioconductor/ribor/lib/1.23.0",
+    "data": {
+      "name": "bioconductor-ribor",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.14.0",
+        "1.23.0",
+        "1.19.0"
+      ],
+      "label": [
+        "ribor",
+        "bioconductor-ribor"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/ribor",
+        "https://bioconductor.org/packages/3.18/bioc/html/ribor.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/ribor_1.14.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/ribor_1.14.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-ribor/bioconductor-ribor_1.14.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/ribor/ribor_1.14.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/ribor",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/ribor_1.14.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/ribor_1.14.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-ribor/bioconductor-ribor_1.14.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/ribor/ribor_1.14.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The ribor package provides an R Interface for .ribo files. It provides functionality to read the .ribo file, which is of HDF5 format, and performs common analyses on its contents."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "methods",
+        "r-dplyr",
+        "hash",
+        "tools",
+        "r-rlang",
+        "bioconductor-rhdf5 >=2.46.0,<2.47.0",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "r-hash",
+        "rlang",
+        "rhdf5",
+        "ggplot2",
+        "stats",
+        "r-tidyr",
+        "tidyr",
+        "dplyr",
+        "R (>= 3.6.0)",
+        "r-yaml",
+        "r-base",
+        "yaml",
+        "S4Vectors"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-ribor/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-ribor/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Michael Geng",
+          "email": "michaelgeng@utexas.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Hakan Ozadam",
+          "email": "hakan.ozadam@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Can Cenik",
+          "email": "ccenik@austin.utexas.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "ribor"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/ribor",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:25:10.936619+00:00",
+      "content": "# ribor\nThis is the\n**released**\nversion of ribor; for the devel version, see\n[ribor](/packages/devel/bioc/html/ribor.html)\n.\n## An R Interface for Ribo Files\n**Bioconductor version:**\nRelease (3.23)\nThe ribor package provides an R Interface for .ribo files. It provides functionality to read the .ribo file, which is of HDF5 format, and performs common analyses on its contents.\n**Author:**\nMichael Geng [cre, aut], Hakan Ozadam [aut], Can Cenik [aut]\n**Maintainer:**\nMichael Geng <michaelgeng at utexas.edu>\n**Citation (from within R, entercitation(\"ribor\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"ribor\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"ribor\")\n### Details\nbiocViews\n[Infrastructure](../../BiocViews.html#___Infrastructure)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.24.0\nIn Bioconductor since\nBioC 3.11 (R-4.0) (6 years)\nLicense\nGPL-3\nDepends\nR (>= 3.6.0)\nImports\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[hash](http://cran.rstudio.com/web/packages/hash/index.html)\n, methods,\n[rhdf5](../../bioc/html/rhdf5.html)\n,\n[rlang](http://cran.rstudio.com/web/packages/rlang/index.html)\n, stats,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n, tools,\n[yaml](http://cran.rstudio.com/web/packages/yaml/index.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/ribor.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:25:13.138026+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[ribor](/packages/ribor/)\n.\n## An R Interface for Ribo Files\n**Bioconductor version:**\n3.18\nThe ribor package provides an R Interface for .ribo files. It provides functionality to read the .ribo file, which is of HDF5 format, and performs common analyses on its contents.\n**Author:**\nMichael Geng [cre, aut], Hakan Ozadam [aut], Can Cenik [aut]\n**Maintainer:**\nMichael Geng <michaelgeng at utexas.edu>\n**Citation (from within R, entercitation(\"ribor\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"ribor\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"ribor\")\n### Details\nbiocViews\n[Infrastructure](../../BiocViews.html#___Infrastructure)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.14.0\nIn Bioconductor since\nBioC 3.11 (R-4.0) (4 years)\nLicense\nGPL-3\nDepends\nR (>= 3.6.0)\nImports\ndplyr, ggplot2, hash, methods,\n[rhdf5](../../bioc/html/rhdf5.html)\n, rlang, stats,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, tidyr, tools, yaml\nSystem Requirements\nURL\n<>\nSee More\nSuggests\ntestthat, knitr, rmarkdown\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/ribor/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/ribor",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T22:25:15.677658+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-ribor/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:25:16.329809+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

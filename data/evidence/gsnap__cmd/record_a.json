@@ -1,0 +1,202 @@
+{
+  "case_id": "gsnap__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gsnap/cmd/None",
+    "created_at": "2025-04-02T11:59:22.565971",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:48:57.568658",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gsnap/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gsnap",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GSNAP"
+      ],
+      "links": [],
+      "webpage": [
+        "http://research-pub.gene.com/gmap/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "GSNAP can align both single-end and paired-end reads as short as 14 nt and of arbitrarily long length. It can detect short- and long-distance splicing, including interchromosomal splicing, in individual reads using probabilistic models or a database of known splice sites. Our program also permits SNP-tolerant alignment to a reference space of all possible combinations of major and minor alleles, and can align reads from bisulfite treated DNA for the study of methylation state."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "galaxyPasteur",
+        "gmap"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ",
+          "uri": "http://edamontology.org/format_1930",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence alignment",
+            "uri": "http://edamontology.org/data_0863"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ",
+          "uri": "http://edamontology.org/format_1930",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://research-pub.gene.com/gmap/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Thomas Wu",
+          "email": "twu@gene.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Read mapping",
+          "uri": "http://edamontology.org/operation_3198"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bisulfite mapping",
+          "uri": "http://edamontology.org/operation_3186"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome alignment",
+          "uri": "http://edamontology.org/operation_3182"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bc0c57d529f68e72a1ef"
+        },
+        {
+          "$oid": "67c79da2d3b8acd1a2f9b3ef"
+        },
+        {
+          "$oid": "67c8280510e2f3aa0b3b785c"
+        },
+        {
+          "$oid": "67c7a7dbd3b8acd1a2f9b7f8"
+        },
+        {
+          "$oid": "67c7ac33d3b8acd1a2f9bf55"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gsnap/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://research-pub.gene.com/gmap/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:44:53.689497+00:00",
+      "content": "## GMAP: A Genomic Mapping and Alignment Program for mRNA and EST\nSequences, andGSNAP: Genomic Short-read Nucleotide Alignment Program\nLinks are provided below in parentheses for users who wish to\n    download the files with a command-line tool, like\n[wget](http://www.gnu.org/software/wget/wget.html)\n.\n## Source code for both GMAP and GSNAP\n* [Version 2025-07-31 (v2)](src/gmap-gsnap-2025-07-31.v2.tar.gz)(http://research-pub.gene.com/gmap/src/gmap-gsnap-2025-07-31.v2.tar.gz).Changes since 2025-07-31:Fixed a fatal bug for potential alignments to the beginning of a genomeChanges since 2025-04-19:Fixed a potential infinite loop in GSNAPFixed the printing of the mate chrpos for nonmappers in GSNAP SAM outputChanges since 2025-04-18:Fixed a bug in GSNAP SAM output where the mate chromosome and position of a non-mapping read would sometimes not be printedChanges since 2024-11-20 (v2):Restored and improved upon GSNAP accuracy from 2024-06-24, while incorporating all existing bug fixes and restoring some of the speed of earlier versionsAdded programs gtf_exons and gff3_exonsChanges since 2024-10-20:Fixed a fatal bug in GSNAP relating to alignments before the beginning of a genomeFixed a fatal bug in GSNAP relating to low-quality sequences with an effective query length of zeroMade changes to the finding of splices between paired-end readsChanges since 2024-10-10:Eliminated a long-standing memory leakFixed a fatal bug in GSNAP relating to long segments being explored with localdbFixed issues with coordinates in alignments to circular chromosomesChanges since 2024-09-18:Fixes to fatal bugs in GSNAP when dealing with alignments at the beginning of the genomeReusing memory in GSNAP, which helps speed up performanceFurther improvements in splicing in GSNAP on the insides of paired-end readsImprovements to read localization for transcriptome-guided alignmentChanges since 2024-08-20:Fixes to fatal bugs in GSNAP when dealing with small chromosomesImprovements in splicing in GSNAP, especially on the insides of paired-end readsImprovements to the detection of indels in GSNAP.  Using the values of --max-insertions and --max-deletionsRestored the option --pairdev in GSNAP, and using that with --pairexpect in paired-end alignmentAdded the option --align-fraction to GMAP and GSNAP, which aligns only a fraction of the given reads, selected randomlyChanges since 2024-08-14:Improvements and fixes made in --two-pass mode for GSNAPFor transcriptomes, gmap_build now puts link files under the transcriptome db, rather than the genome dbThe flag -C can now be used in gmap_build to specify a location for the transcriptome dbChanges since 2024-06-24:For GSNAP, implemented --splices-dump to produce a splice junctions file that matches that of STARFor GSNAP, also implemented --splices-read, --splices-noeval, and --splices-include-knownImprovements in splicing in --two-pass mode in GSNAPImprovements in transcriptome-guided genomic alignment in GSNAPFor SAM output of GSNAP, changed name of XM field to be MC for mate cigarImproved choice between insertion and deletions at a given position to consider the indel lengthFor overlapping paired-end alignments, checking that the overlapping nucleotide sequences matchFixed gff3_genes to work on NCBI gff3 files as well as EnsemblChanges since 2024-05-20:Improvements to splice identification in GSNAPSplice identification looking specifically for AT-AC as well as GT-AG and GC-AG intronsChanges since 2024-05-07:Extensive revisions in GSNAP to improve the accuracy of alignmentChanges since 2024-03-15:Fixed a fatal bug from trimming single-exon alignments near chromosomal boundsRemoving duplicate transcripts in transcriptome-guided genomic alignmentChanges since 2024-02-02:Improvements in finding long indelsImprovements in alignments of overlapping paired-end readsImprovements in transcriptome-guided genomic alignmentRestored sub: field in standard GSNAP outputChanges since 2023-12-01:Fixed fatal bug on highly repetitive readsRewrite to improve accuracy of read alignmentImprovements to splice calling and to resolution of inner splicingChanges since 2023-10-10:Major rewrite of GSNAP to improve speedChanges since 2023-10-10:Fixed a bug in GSNAP allowing alignments to extend past the beginning or end of a chromosomeFixed a bug in SAM output of GSNAP resulting in non-ASCII characters to be generatedFixed a bug in SAM output of GMAP resulting in cigar length to be different from the querylengthChanges since 2023-10-01:Fixed a bug in SAM output of GSNAP involving hard-clippingChanges since 2023-07-20:Restored non-SIMD versions of programsFixed bugs in GMAP coming from alignments beyond the end of a chromosomeImplemented SIMD code for approximate intersectionsIn SAM output, MD strings now report N's in the query sequence as mismatchesMultiple improvements in speed and accuracy for transcriptome-guided genomic alignment (TGGA)For SAM output from TGGA, distinguishing between short and long cryptic splice sitesChanges since 2023-06-01:Fixed bug in GSNAP from aligning across different chromosomesIn GSNAP, evaluating whether poly-A regions should be considered in alignmentIn GSNAP, improved the ability to find fusion alignmentsIn GSNAP, improved outputs in transcriptome-guided genomic alignmentChanges since 2023-04-28:Improved transcriptome-guided genomic alignment\n\t    significantly.  Providing velocity assignments in GSNAP SAM\n\t    output.  Extending splices based on transcriptsHandling repetitive regions in queries by ignoring them\n\t    during alignmentAllowing splicing within circular chromosomesChanges since 2023-04-20:Improved algorithms in GSNAP for finding fusion alignmentsExtensively tested the stability of the GSNAP programFixed issues with excessive memory usage in GSNAP,\n\t    especially on repetitive readsChanges since 2023-04-12:Fixed issues introduced in 2023-04-12 where GSNAP missed\n\t    finding some concordant alignments for paired-end readsFixed reporting of fusion endpoints and MD strings in\n\t    GSNAP SAM output, and fusion alignments in GSNAP standard outputFixed reporting of intronic alignments in\n\t    transcriptome-guided genomic alignmentChanges since 2023-03-24:Alignments to gene fusions are now reported by GSNAPRestored --min-coverage option to GSNAP and applying it with a default of 0.5Fixed issue where GSNAP would report insufficient memory on genomes of less than 65536 bpChanges since 2023-02-17:Compilation now works on AVX-512 machinesImprovements to speed of GSNAPChanges since 2021-12-17:Complete rewrite of GSNAP, making it much faster and more accurateCompiles and runs on both Intel and Apple ARM (M1/M2) computersGSNAP now has a --two-pass mode, that allows it to learn splice sites, indels, sequence quality, and insert lengthsMinor improvements to GMAP, prompted by user suggestionsUses a new genome/transcriptome index format, so it requires re-running gmap_buildSome features are not yet supported or are not tested thoroughlyMore details to come\n* [Previously released versions](archive.html)\n## Release notices and bug reports\nThe old listserver mailing list is no longer being supported by EBI.\n      The new mailing list for issues relating to both GMAP and GSNAP is now at\n[Google Groups](https://googlegroups.com)\n.  To sign up, go to\n[your list](https://groups.google.com/my-groups)\n,\n      select \"All groups and messages\", and search for \"gsnap-users\".\n      Click on that group, and then \"Join group\".\n      You can join there to receive release notices, ask questions, or see previous\n      messages.  If you have a bug to report or a feature to request,\n      I believe you can also send email to gsnap-users@googlegroups.com.  (You may have to\n      subscribe to the list first, though, or the message will be held\n      for me to approve)\n## Genome databases\nYou can build your own genome database with the gmap_build\n      program included with this software.  Please see instructions in\n      the README file.  For the human genome, you may want to retrieve\n## Documentation\n[README file](src/README)\nfrom the source\n      code distribution.  Contains basic usage information.\nSoftware demonstration given at ISMB 2005.  Contains various\n      examples of GMAP usage.\n[[Slides]](paper/demo-slides.pdf)\nReferences:\nThomas D. Wu and Colin K. Watanabe\n**GMAP: a genomic mapping and alignment program for mRNA and EST sequences**\nBioinformatics 2005 21:1859-1875\n[[Abstract]](http://bioinformatics.oupjournals.org/cgi/content/abstract/21/9/1859)\n[[Full Text]](http://bioinformatics.oupjournals.org/cgi/content/full/21/9/1859)\nThomas D. Wu and Serban Nacu\n**Fast and SNP-tolerant detection of complex variants and splicing in short reads**\nBioinformatics 2010 26:873-881\n[[Abstract]](http://bioinformatics.oupjournals.org/cgi/content/abstract/26/7/873)\n[[Full Text]](http://bioinformatics.oupjournals.org/cgi/content/full/26/7/873)\nSupplementary information for Bioinformatics 2005 publication on GMAP:\n[Thomas Wu](mailto:twu@gene.com)\nLast modified: Tue Aug 16 07:49:00 PDT 2011"
+    }
+  ]
+}

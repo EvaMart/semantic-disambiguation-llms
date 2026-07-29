@@ -1,0 +1,266 @@
+{
+  "case_id": "intarna__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/intarna/web/1.2.5",
+    "created_at": "2025-04-02T12:02:01.233586",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:57:07.829618",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/intarna/web/1.2.5",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "intarna",
+      "type": "web",
+      "version": [
+        "1.2.5"
+      ],
+      "label": [
+        "IntaRNA - RNA-RNA interaction"
+      ],
+      "links": [],
+      "webpage": [
+        "http://rna.informatik.uni-freiburg.de/IntaRNA/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "SRNA target prediction."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "RNA sequence",
+            "uri": "http://edamontology.org/data_3495"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Image format",
+          "uri": "http://edamontology.org/format_3547",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "EPS",
+          "uri": "http://edamontology.org/format_3466",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Image format",
+          "uri": "http://edamontology.org/format_3547",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "EPS",
+          "uri": "http://edamontology.org/format_3466",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://rna.informatik.uni-freiburg.de/Help.jsp",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": "http://rna.informatik.uni-freiburg.de/IntaRNA/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Patrick Wright",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "University Freiburg",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "rnateam",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rolf Backofen",
+          "email": "rna@rna.informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Patrick Wright",
+          "email": "wrightp@informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0278"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7aa61d3b8acd1a2f9bc58"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/intarna/web/1.2.5"
+  },
+  "evidence": [
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/IntaRNA/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:13:59.991677+00:00",
+      "content": "IntaRNA is a program for the fast and accurate prediction of \n\t\t\tinteractions between two RNA molecules. It has been designed to \n\t\t\tpredict mRNA target sites for given non-coding RNAs (ncRNAs) like \n\t\t\teukaryotic microRNAs (miRNAs) or bacterial small RNAs (sRNAs), but \n\t\t\tit can also be used to predict other types of RNA-RNA interactions.\n\t\t\tPrecomputed results for\n_Enterobacteria:_\n[ChiX](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=ChiX)\n,\n[CyaR](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=CyaR)\n,\n[FnrS](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=FnrS)\n,\n[GcvB](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=GcvB)\n,\n[MicC](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=MicC)\n,\n[RyhB](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=RyhB)\n,\n[Spot42](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=Spot42)\n,\n\t\t\tand for\n_Non-enteric bacteria:_\n[LhrA2](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=LhrA2)\n,\n[PrrF1](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=PrrF1)\n,\n[Yfr1](/IntaRNA/Result.jsp?toolName=IntaRNA&jobID=Yfr1)\n.\nNote, in contrast to this server, the stand-alone IntaRNA software\n\t\t\tdoes\n_not limit the problem size, provides enhanced functionality, and\n\t\t\toffers a batch processing-friendly command line interface_\n. For this reasons,\n\t\t\tyou might consider to\n[install IntaRNA locally](https://github.com/BackofenLab/IntaRNA/#install)\nFor articles describing the tool and webserver refer to the reference section below. Please\n[cite us](/Publications.jsp)\nwhen using our tools.\nFor more information check the\n[help page](/Help.jsp?toolName=IntaRNA)\n.\nResults are computed with IntaRNA version 3.4.1 linking Vienna RNA package 2.7.0"
+    },
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/Help.jsp",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:14:03.184203+00:00",
+      "content": "For help with a particular tool, please select a link below.\nFor general information and answers to frequently asked questions, please go to\n\t\t\t\tthe\n[FAQ](/Faq.jsp)\npage.\nIf you want to contact us please visit the\n[email](/EmailNotification.jsp)\nor\n[contact](About.jsp)\npage.\nPlease select one of the following links to get tool-specific help information:"
+    }
+  ]
+}

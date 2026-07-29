@@ -1,0 +1,320 @@
+{
+  "case_id": "adjustpkl__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/adjustpkl/app/None",
+    "created_at": "2025-04-02T12:52:25.737915",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:44:38.932284",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/adjustpkl/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "adjustpkl",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "adjustPKL"
+      ],
+      "links": [],
+      "webpage": [
+        "http://blog.binfalse.de/software/adjustpkl/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A tool for adjusting mass spectrometry peaks in PKL file. User can decide whether to shift all spectra or just a single one of the file."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "pkl",
+          "uri": "http://edamontology.org/format_3653",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "pkl",
+          "uri": "http://edamontology.org/format_3653",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide mass fingerprint",
+            "uri": "http://edamontology.org/data_0944"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "pkl",
+          "uri": "http://edamontology.org/format_3653",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "pkl",
+          "uri": "http://edamontology.org/format_3653",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide mass fingerprint",
+            "uri": "http://edamontology.org/data_0944"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/binfalse/adjustpkl",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Martin Scharm",
+          "email": "spamalot@binfalse.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data visualisation",
+          "uri": "http://edamontology.org/topic_0092"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data quality management",
+          "uri": "http://edamontology.org/topic_3572"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Peak detection",
+          "uri": "http://edamontology.org/operation_3215"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Editing",
+          "uri": "http://edamontology.org/operation_3096"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mass spectrum visualisation",
+          "uri": "http://edamontology.org/operation_3694"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mass spectra calibration",
+          "uri": "http://edamontology.org/operation_3627"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Chromatogram visualisation",
+          "uri": "http://edamontology.org/operation_3203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Chromatographic alignment",
+          "uri": "http://edamontology.org/operation_3628"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/adjustpkl/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://blog.binfalse.de/software/adjustpkl/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:33:57.191107+00:00",
+      "content": "Recalibrating PKL-Files derived from\nMS\n-experiments.\nAs I just heard it often happens that the output of mass spectrometry experiments is shifted by a constant\nppm\nvalue. That may happen if the room temperature changes (caused by a perverse air conditioner or one of your trainees again leaved the door open), what invalidates the calibration of a\n[TOF](http://en.wikipedia.org/wiki/Time-of-flight)\ninstrument. All further analysis will fail or bring wrong scores although you know the\n_m/z_\nvalues of all peaks should be shifted to the right by 55.2 ppm to get the correct values…\nRepeating the experiments is often very expensive and of course time consuming, but here is the solution!\nWith this tool you can shift all m/z values of such an\n[PKL](http://www.matrixscience.com/help/data_file_help.html#QTOF)\n-file. You can decide whether to shift all spectra or just a single one of the file! After shifting the data just save it as new PKL-file, so the original values are not lost.\nThere is also a small spectrum viewer to visually validate the resulting spectra. In figure 1 you can see a screen shot taken from an example PKL-file.\nFigure 2 displays a result of a\n[Mascot](http://www.matrixscience.com/search_form_select.html)\nsearch before and after shifting of a spectrum. As you can see all scores increase more or less while the expects decrease, denoting a more secure hit.\nIt’s written in JAVA to have it\nOS\nindependent, all you need is a\nJRE\n, get it from\n[Java](http://www.java.com/)\n(also free).\nFor bugs or feature requests just send me a\n[ping](/contact/)\nand I’ll see what I can do..\n## Download\nBinaries and sourcecode are available from\n[adjustPKL @ GitHub](https://github.com/binfalse/adjustpkl)\n.\ngit clone https://github.com/binfalse/adjustpkl"
+    },
+    {
+      "url": "https://github.com/binfalse/adjustpkl",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:33:59.904649+00:00",
+      "repo_metadata": {
+        "id": 92039029,
+        "node_id": "MDEwOlJlcG9zaXRvcnk5MjAzOTAyOQ==",
+        "name": "adjustpkl",
+        "full_name": "binfalse/adjustpkl",
+        "private": false,
+        "owner": {
+          "login": "binfalse",
+          "id": 1564898,
+          "node_id": "MDQ6VXNlcjE1NjQ4OTg=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1564898?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/binfalse",
+          "html_url": "https://github.com/binfalse",
+          "followers_url": "https://api.github.com/users/binfalse/followers",
+          "following_url": "https://api.github.com/users/binfalse/following{/other_user}",
+          "gists_url": "https://api.github.com/users/binfalse/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/binfalse/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/binfalse/subscriptions",
+          "organizations_url": "https://api.github.com/users/binfalse/orgs",
+          "repos_url": "https://api.github.com/users/binfalse/repos",
+          "events_url": "https://api.github.com/users/binfalse/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/binfalse/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/binfalse/adjustpkl",
+        "description": "Adjusting PKL-Files derived from MS-experiments.",
+        "fork": false,
+        "url": "https://api.github.com/repos/binfalse/adjustpkl",
+        "forks_url": "https://api.github.com/repos/binfalse/adjustpkl/forks",
+        "keys_url": "https://api.github.com/repos/binfalse/adjustpkl/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/binfalse/adjustpkl/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/binfalse/adjustpkl/teams",
+        "hooks_url": "https://api.github.com/repos/binfalse/adjustpkl/hooks",
+        "issue_events_url": "https://api.github.com/repos/binfalse/adjustpkl/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/binfalse/adjustpkl/events",
+        "assignees_url": "https://api.github.com/repos/binfalse/adjustpkl/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/binfalse/adjustpkl/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/binfalse/adjustpkl/tags",
+        "blobs_url": "https://api.github.com/repos/binfalse/adjustpkl/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/binfalse/adjustpkl/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/binfalse/adjustpkl/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/binfalse/adjustpkl/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/binfalse/adjustpkl/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/binfalse/adjustpkl/languages",
+        "stargazers_url": "https://api.github.com/repos/binfalse/adjustpkl/stargazers",
+        "contributors_url": "https://api.github.com/repos/binfalse/adjustpkl/contributors",
+        "subscribers_url": "https://api.github.com/repos/binfalse/adjustpkl/subscribers",
+        "subscription_url": "https://api.github.com/repos/binfalse/adjustpkl/subscription",
+        "commits_url": "https://api.github.com/repos/binfalse/adjustpkl/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/binfalse/adjustpkl/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/binfalse/adjustpkl/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/binfalse/adjustpkl/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/binfalse/adjustpkl/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/binfalse/adjustpkl/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/binfalse/adjustpkl/merges",
+        "archive_url": "https://api.github.com/repos/binfalse/adjustpkl/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/binfalse/adjustpkl/downloads",
+        "issues_url": "https://api.github.com/repos/binfalse/adjustpkl/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/binfalse/adjustpkl/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/binfalse/adjustpkl/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/binfalse/adjustpkl/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/binfalse/adjustpkl/labels{/name}",
+        "releases_url": "https://api.github.com/repos/binfalse/adjustpkl/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/binfalse/adjustpkl/deployments",
+        "created_at": "2017-05-22T10:01:34Z",
+        "updated_at": "2017-05-22T10:02:51Z",
+        "pushed_at": "2017-05-22T10:23:42Z",
+        "git_url": "git://github.com/binfalse/adjustpkl.git",
+        "ssh_url": "git@github.com:binfalse/adjustpkl.git",
+        "clone_url": "https://github.com/binfalse/adjustpkl.git",
+        "svn_url": "https://github.com/binfalse/adjustpkl",
+        "homepage": "https://binfalse.de/software/adjustpkl/",
+        "size": 27,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "# adjustPKL\n\nRecalibrating PKL-Files derived from MS-experiments.\n\nWith this tool you can shift all m/z values of such an [PKL](http://www.matrixscience.com/help/data_file_help.html#QTOF)-file. You can decide whether to shift all spectra or just a single one of the file! After shifting the data just save it as new PKL-file, so the original values are not lost.\n\nIt contains a small spectrum viewer to visually validate the resulting spectra. In figure 1 you can see a screen shot taken from an example PKL-file.\n\n![Screenshot of the viewer](https://binfalse.de/wp-content/uploads/2011/01/adjustPKL.png)\n\n\n\nThe following picture shows the result of a [Mascot](http://www.matrixscience.com/search_form_select.html) search before and after shifting of a spectrum. As you can see all scores increase more or less while the expects decrease, denoting a more secure hit:\n\n![result of a Mascot search before and after shifting of a spectrum](https://binfalse.de/wp-content/uploads/2011/01/adjustpkl-showcase.png)\n\n\nadjustPKL is written in JAVA to have it OS independent.\n\n## More information\n\nIs available through [the project's website](https://binfalse.de/software/adjustpkl/).\n\n## License\n\n    Copyright 2010-2017  Martin Scharm\n    \n    This program is free software: you can redistribute it and/or modify\n    it under the terms of the GNU General Public License as published by\n    the Free Software Foundation, either version 3 of the License, or\n    (at your option) any later version.\n\n    This program is distributed in the hope that it will be useful,\n    but WITHOUT ANY WARRANTY; without even the implied warranty of\n    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n    GNU General Public License for more details.\n\n    You should have received a copy of the GNU General Public License\n    along with this program.  If not, see <http://www.gnu.org/licenses/>.\n\n\n\n\n"
+    }
+  ]
+}

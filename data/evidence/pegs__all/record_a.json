@@ -1,0 +1,224 @@
+{
+  "case_id": "pegs__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pegs/cmd/None",
+    "created_at": "2025-04-02T12:13:34.483659",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:39:53.716908",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pegs/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pegs",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PEGS"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pegs.readthedocs.io/en/latest/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PEGS (Peak-set Enrichment of Gene-Sets) is a Python bioinformatics utility for calculating enrichments of gene cluster enrichments from peak data at different genomic distances."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "BED",
+          "uri": "http://edamontology.org/format_3003",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Count matrix",
+            "uri": "http://edamontology.org/data_3917"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence cluster",
+            "uri": "http://edamontology.org/data_1235"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BED",
+          "uri": "http://edamontology.org/format_3003",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Structure report",
+            "uri": "http://edamontology.org/data_2085"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Heat map",
+            "uri": "http://edamontology.org/data_1636"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Statistical estimate score",
+            "uri": "http://edamontology.org/data_0951"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [
+        {
+          "name": "Not licensed",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Mudassar Iqbal",
+          "email": "mudassar.iqbal@manchester.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "A. Louise Hunter",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Shen-hsi Yang",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Andrew D. Sharrocks",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Peter Briggs",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenomics",
+          "uri": "http://edamontology.org/topic_3173"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene regulation",
+          "uri": "http://edamontology.org/topic_0204"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression profiling",
+          "uri": "http://edamontology.org/operation_0314"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene-set enrichment analysis",
+          "uri": "http://edamontology.org/operation_2436"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peak calling",
+          "uri": "http://edamontology.org/operation_3222"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "68cac792aa6665b75ff52f94"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pegs/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pegs.readthedocs.io/en/latest/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:03:35.814297+00:00",
+      "content": "# PEGS: Peak-set Enrichment of Gene-Sets\nPEGS\n(\n**P**\neak-set\n**E**\nnrichment of\n**G**\nene-\n**S**\nets) is\na Python bioinformatics utility for calculating enrichments of gene\ncluster enrichments from peak data at different genomic distances."
+    }
+  ]
+}

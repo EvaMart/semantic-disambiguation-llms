@@ -1,0 +1,95 @@
+{
+  "case_id": "fatotwobit__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/fatotwobit/cmd/None",
+    "created_at": "2025-04-02T12:54:56.938984",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:52:54.065804",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/fatotwobit/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "fatotwobit",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "fatotwobit"
+      ],
+      "links": [],
+      "webpage": [
+        "https://genome.ucsc.edu/goldenPath/help/twoBit.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Convert DNA from fasta to 2bit format."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ucsc-utilities"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data handling",
+          "uri": "http://edamontology.org/operation_2409"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/fatotwobit/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://genome.ucsc.edu/goldenPath/help/twoBit.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:27:18.942543+00:00",
+      "content": "# TwoBit Sequence Archives\nA twoBit file is a highly efficient way to store genomic sequence. The format is defined\n[here](http://genome.ucsc.edu/FAQ/FAQformat.html#format7)\n. Note that lower-case \nnucleotides are considered masked in twoBit, which can cause such sequence to be ignored when \nusing the\n-mask\noption with\ngfServer\n; therefore, you may wish to\nconvert lower-case sequence to upper-case when preparing the FASTA format.\nTo complete the steps below you must first download the\nfaToTwoBit\n,\ntwoBitInfo\n, and\ntwoBitToFa\nutilities. For more information on downloading \nour command-line utilities, see these\n[instructions](http://hgdownload.gi.ucsc.edu/downloads.html#source_downloads)\n.\nTo create a twoBit file, follow these steps:\n* Prepare the sequence for your twoBit file in a FASTA-formatted file (i.e. genome.fa).\n* Run thefaToTwoBitprogram on your FASTA file:faToTwoBit genome.fa genome.2bit\n* UsetwoBitInfoto verify the sequences in this assembly and create a chrom.sizes \n  file, which is useful to construct the big* files in later processing steps:twoBitInfo genome.2bit stdout | sort -k2rn > genome.chrom.sizes\nThe twoBit commands can function with the .2bit file as a URL:\ntwoBitInfo -udcDir=. http://your-website.edu/~user/genome.2bit | sort -k2nr > genome.chrom.sizes\nSequence can be extracted from the .2bit file with the\ntwoBitToFa\ncommand, for example:\ntwoBitToFa -seq=chr1 -udcDir=. http://your-website.edu/~user/genome.2bit stdout > genome.chr1.fa\nSee these series of blog posts about\n[Accessing the Genome Browser Programmatically](https://genome-blog.gi.ucsc.edu/blog/?s=programmatic)\nto see examples of extracting\nsequences remotely, such as the following:\n$ twoBitToFa http://hgdownload.gi.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit:chr1:100100-100200 stdout\n>chr1:100100-100200\ngcctagtacagactctccctgcagatgaaattatatgggatgctaaatta\ntaatgagaacaatgtttggtgagccaaaactacaacaagggaagctaatt\nAlso, see the\n[API getData functions](api.html#getData_examples)\nto see examples of using the URL, such as the following:\n[https://api.genome.ucsc.edu/getData/sequence?genome=hg38;chrom=chr1;start=100100;end=100200](https://api.genome.ucsc.edu/getData/sequence?genome=hg38;chrom=chr1;start=100100;end=100200)\ndownloadTime:      \"2022:05:19T18:45:56Z\"\n  downloadTimeStamp: 1652985956\n  genome:            \"hg38\"\n  chrom:             \"chr1\"\n  start:             100100\n  end:               100200\n  dna:               \"gcctagtacagactctccctgcagatgaaattatatgggatgctaaattataatgagaacaatgtttggtgagccaaaactacaacaagggaagctaatt\""
+    }
+  ]
+}

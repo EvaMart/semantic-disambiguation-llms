@@ -1,0 +1,137 @@
+{
+  "case_id": "rdml__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/rdml/lib/None",
+    "created_at": "2025-04-02T12:29:27.157393",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:58:31.606981",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/rdml/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rdml",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RDML"
+      ],
+      "links": [],
+      "webpage": [
+        "https://cran.r-project.org/web/packages/RDML/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Imports real-time thermo cycler (qPCR) data from Real-time PCR Data Markup Language (RDML) and transforms to the appropriate formats of the 'qpcR' and 'chipPCR' packages. Contains a dendrogram visualization for the structure of RDML object and GUI for RDML editing."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://cran.r-project.org/web/packages/RDML/RDML.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Konstantin A. Blagodatskikh",
+          "email": "k.blag@yandex.ru",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data visualisation",
+          "uri": "http://edamontology.org/topic_0092"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PCR experiment",
+          "uri": "http://edamontology.org/topic_3519"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biological databases",
+          "uri": "http://edamontology.org/topic_3071"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Formatting",
+          "uri": "http://edamontology.org/operation_0335"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a3210e2f3aa0b3b8bad"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/rdml/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:55:19.083641+00:00",
+      "content": "## RDML: Importing Real-Time Thermo Cycler (qPCR) Data from RDML Format\nFiles\nImports real-time thermo cycler (qPCR) data from Real-time PCR\n    Data Markup Language (RDML) and transforms to the appropriate formats of\n    the 'qpcR' and 'chipPCR' packages, as described in Rodiger et al. (2017) <\n[doi:10.1093/bioinformatics/btx528](https://doi.org/10.1093%2Fbioinformatics%2Fbtx528)\n>.\n    Contains a dendrogram visualization for the structure of RDML object and GUI for RDML editing.\nVersion:\n1.1\nDepends:\nR (≥ 3.2.0)\nImports:\n[checkmate](../checkmate/index.html)\n(≥ 1.6.2),\n[data.table](../data.table/index.html)\n,\n[pipeR](../pipeR/index.html)\n,\n[readxl](../readxl/index.html)\n,\n[rlist](../rlist/index.html)\n(≥\n0.4),\n[R6](../R6/index.html)\n(≥ 2.0.1),\n[stringr](../stringr/index.html)\n,\n[tools](../../../doc/manuals/r-patched/packages/tools/refman/tools.html)\n(≥ 3.2),\n[xml2](../xml2/index.html)\n(≥ 1.0),\n[lubridate](../lubridate/index.html)\n(≥ 1.6.0)\nSuggests:\n[chipPCR](../chipPCR/index.html)\n,\n[magrittr](../magrittr/index.html)\n,\n[reshape2](../reshape2/index.html)\n,\n[qpcR](../qpcR/index.html)\n,\n[dplyr](../dplyr/index.html)\n,\n[ggplot2](../ggplot2/index.html)\n,\n[knitr](../knitr/index.html)\n,\n[kfigr](../kfigr/index.html)\n,\n[MBmca](../MBmca/index.html)\n,\n[shiny](../shiny/index.html)\n,\n[shinyjs](../shinyjs/index.html)\n,\n[shinythemes](../shinythemes/index.html)\n,\n[V8](../V8/index.html)\n,\n[testthat](../testthat/index.html)\nPublished:\n2025-07-23\nDOI:\n[10.32614/CRAN.package.RDML](https://doi.org/10.32614/CRAN.package.RDML)\nAuthor:\nKonstantin Blagodatskikh [cre, aut],\n  Stefan Roediger [aut],\n  Michal Burdukiewicz\n<https://orcid.org/0000-0001-8926-582X>\n[aut],\n  Andrej-Nikolai Spiess [aut]\nMaintainer:\nKonstantin Blagodatskikh  <k.blag at yandex.ru>\nLicense:\n[MIT](../../licenses/MIT)\n+ file\n[LICENSE](LICENSE)\nURL:\n[https://github.com/PCRuniversum/RDML](https://github.com/PCRuniversum/RDML)\nNeedsCompilation:\nno\nMaterials:\n[README](readme/README.html)\n,\n[ChangeLog](ChangeLog)\nCRAN checks:\n[RDML results](../../checks/check_results_RDML.html)\n#### Documentation:\n#### Downloads:\n#### Reverse dependencies:\n#### Linking:\nPlease use the canonical form\n[https://CRAN.R-project.org/package=RDML](https://CRAN.R-project.org/package=RDML)\nto link to this page."
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/RDML/RDML.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:55:20.697932+00:00",
+      "content": ""
+    }
+  ]
+}

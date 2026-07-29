@@ -1,0 +1,153 @@
+{
+  "case_id": "leapr__lib",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconductor/leapr/lib/0.99.9",
+    "created_at": "2026-03-19T02:47:46.258699",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T02:47:46.258699",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": "local",
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconductor/leapR/lib/0.99.9",
+        "source_url": "https://git.bioconductor.org/packages/leapR"
+      }
+    ],
+    "data": {
+      "name": "leapr",
+      "type": "lib",
+      "version": [
+        "0.99.9"
+      ],
+      "label": [
+        "leapR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/leapR"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/leapR",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "LeapR is a package that identifies pathways that are enriched across diverse 'omics experiments. It leverages any tabular expression data (proteomics, transcriptomics) using the `SummarizedExperiment` object. It works with any pathway in the .gct file format."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "R (>= 4.5.0)",
+        "BiocStyle",
+        "dplyr",
+        "ggplot2",
+        "gplots",
+        "gplots",
+        "methods",
+        "readr",
+        "stats",
+        "stringr",
+        "SummarizedExperiment",
+        "tibble",
+        "tidyr"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Sara Gosline",
+          "email": "sara.gosline@pnnl.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Jason McDermott",
+          "email": "jason.mcdermott@pnnl.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Jeremy Jacobson",
+          "email": "jeremy.jacobson@pnnl.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Vincent Danna",
+          "email": "vincent.danna@pnnl.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "National Institutes of Health",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/leapR",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:38:36.400137+00:00",
+      "content": "This is the\n**released**\nversion of leapR; for the devel version, see\n[leapR](/packages/devel/bioc/html/leapR.html)\n.\n## Layered enrichment analysis of pathways R\n**Bioconductor version:**\nRelease (3.23)\nleapR is a package that identifies pathways that are enriched across diverse 'omics experiments. It leverages any tabular expression data (proteomics, transcriptomics) using the `SummarizedExperiment` object. It works with any pathway in the .gct file format.\n**Author:**\nSara Gosline [aut, cre]\n[ORCID: 0000-0002-6534-4774](https://orcid.org/0000-0002-6534-4774)\n, Jason McDermott [aut], Jeremy Jacobson [aut], Vincent Danna [ctb], National Institutes of Health [fnd]\n**Maintainer:**\nSara Gosline <sara.gosline at pnnl.gov>\n**Citation (from within R, entercitation(\"leapR\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"leapR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"leapR\")\n### Details\nbiocViews\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[GeneSetEnrichment](../../BiocViews.html#___GeneSetEnrichment)\n,\n[Pathways](../../BiocViews.html#___Pathways)\n,\n[Proteomics](../../BiocViews.html#___Proteomics)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\nVersion\n1.0.0\nIn Bioconductor since\nBioC 3.23 (R-4.6) (< 6 months)\nLicense\nMIT + file\n[LICENSE](../licenses/leapR/LICENSE)\nDepends\nR (>= 4.5.0)\nImports\nstats,\n[gplots](http://cran.rstudio.com/web/packages/gplots/index.html)\n,\n[readr](http://cran.rstudio.com/web/packages/readr/index.html)\n,\n[tibble](http://cran.rstudio.com/web/packages/tibble/index.html)\n,\n[gplots](http://cran.rstudio.com/web/packages/gplots/index.html)\n, methods,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[stringr](http://cran.rstudio.com/web/packages/stringr/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[BiocStyle](../../bioc/html/BiocStyle.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/leapR",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-15T00:38:39.027858+00:00"
+    }
+  ]
+}

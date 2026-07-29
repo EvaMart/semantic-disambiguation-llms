@@ -1,0 +1,134 @@
+{
+  "case_id": "crisprcas__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/crispr-cas/undefined/None",
+    "created_at": "2026-02-23T16:07:38.703034",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:12:38.681117",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/crispr-cas/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "crispr-cas",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "CRISPRCasFinder"
+      ],
+      "links": [],
+      "webpage": [
+        "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CRISPRCasFinder is a program that detects CRISPRs and Cas genes in user-submitted sequence data, providing information on CRISPR orientation and Cas gene types. It is used to identify phage defence loci in bacterial genomes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Douwe van Sinderen",
+          "email": "d.vansinderen@ucc.ie",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Jennifer Mahony",
+          "email": "j.mahony@ucc.ie",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Sequence sites",
+          "uri": "http://edamontology.org/topic_0160"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PTM site prediction",
+          "uri": "http://edamontology.org/operation_0417"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome indexing",
+          "uri": "http://edamontology.org/operation_3211"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Fold recognition",
+          "uri": "http://edamontology.org/operation_0303"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d3a4393fdfaf890bbdb"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/crispr-cas/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:54:53.616912+00:00",
+      "content": "## Maximal repeats\nA maximal repeat is a repeat with no possible extension to the right or the left without incurring a mismatch.\nMaximal repeats have interesting computational properties since they can be computed in linear time using\n\t\t\t\t\t\ta suffix-tree-based algorithm and their number is linear (at most equal to the sequence length).\n\t\t\t\t\t\tA CRISPR structure is a succession of maximal repeats (the direct repeats) separated by the spacers.\n\t\t\t\t\t\tCRISPRFinder uses this property to find possible localizations of CRISPRs.\n\t\t\t\t\t\tFinding the maximal repeats is done with\n[VMatch](http://www.vmatch.de/)\nwhich is the upgrade of\n[REPuter](https://bibiserv.cebitec.uni-bielefeld.de/reputer/)\n(Kurtz 1999\n[1]\n)\n\t\t\t\t\t\tbased on an efficient implementation of enhanced suffix arrays (Abouelhoda 2004\n[2]\n).\n## Program structure\nThe main idea of the CRISPRFinder program is to find possible CRISPR localizations and\n\t\t\t\t\t\tthen to check if these regions contain a cluster that meets CRISPR structure standards.\n* Possible localizationsFinding possible CRISPR localizations is achieved by detecting maximal repeats (see paragraph below).\n\t\t\t\t\t\t\t\tThis step is performed by the[VMatch](http://www.vmatch.de/)package.\n\t\t\t\t\t\t\t\tDefault parameters used are the following : a repeat length of 23 to 55 bp, a gap size between repeats of 25 to 60 bp,\n\t\t\t\t\t\t\t\t20% nucleotide mismatch between repeats.\n* CRISPR featuresFilters are added to help validate a CRISPR:spacer size compared to the repeat size.By default, the spacer size should be from 0,6* to 2,5* the repeat size.the spacers should not be identical.This filter is set to eliminate tandem repeats.\n\t\t\t\t\t\t\t\t\t\tThe spacers comparison is made by aligning them (using default parameters of the Muscle program).\n\t\t\t\t\t\t\t\t\t\tSpacers similarity percentage is calculated with the function percentage_identity()\n\t\t\t\t\t\t\t\t\t\tof the (Bio)perl interface (AlignIO methods, Muscle interface).By default, this parameter is set to 60%.\n## Rating CRISPRs\n* Small CRISPR-like structures, i.e having only two or three repeats are\n\t\t\t\t\t\t\t\toften by-products of CRISPRFinder identification that are not true CRISPRs.\n\t\t\t\t\t\t\t\tTherefore they are now classified using an Evidence level, rated 1 to 4,\n\t\t\t\t\t\t\t\twhere 1 includes small CRISPRs (with 3 or less spacers) and 2\n\t\t\t\t\t\t\t\tto 4 are classified on the basis of repeat and spacer similarity.\n* As compared to the first version of CRISPRFinder,\n\t\t\t\t\t\t\t\ttests have been introduced to check the internal conservation of the candidate repeats,\n\t\t\t\t\t\t\t\tand the divergence of the candidate spacers.\n\t\t\t\t\t\t\t\tThis allows a more accurate identification of true CRISPR arrays.\n\t\t\t\t\t\t\t\tThose that obtained a high-score are retained.\nThe following figure illustrates various conformations of repeats within CRISPR arrays:\n## Orientation of the CRISPR\nTo identify the potential orientation of CRISPRs, two tests have been implemented.\n\t\t\t\t\t\tThe CRISPRDirection program predicts orientation by comparison to a curated dataset (updated in May 2017) of consensus repeats.\n\t\t\t\t\t\tThe orientation is shown in the summary table as a + (if the region is the left flanking) or - sign (if the region is the right flanking)\n\t\t\t\t\t\tND (Not determined) is shown when no prediction can be made. In addition, the AT% is calculated in 100bp flanking the array on both sides.\n\t\t\t\t\t\tThe region with the higher AT% is considered as a leader and the result is shown in the detailed results.\n## Searching forcasgenes\nThe first step consists in the identification of open reading frames (ORF) with\n[Prodigal](https://github.com/hyattpd/Prodigal)\n[4]\n.\n\t\t\t\t\t\tThen these ORFs are analysed by the\n[MacSyFinder](https://github.com/gem-pasteur/macsyfinder)\nprogram by HMM search of a library of known Cas proteins\n[5]\n.\n\t\t\t\t\t\tThe Cas type and subtype are found by analysis of clusters of Cas.\nThe search for CAS will return no result if the cluster of genes is not complete and therefore not functional. In such cases some cas genes may be present and will be detected by using the General clustering model.\n## References\n1- Stefan Kurtz, Chris Schleiermacher. REPuter: Fast Computation of Maximal Repeats in Complete Genomes,\n\t\t\t\t\t\tBioinformatics 15(5): 426-427, 1999.\n2- M.I. Abouelhoda, S. Kurtz, and E. Ohlebusch. Replacing Suffix Trees with Enhanced Suffix Arrays,\n\t\t\t\t\t\tJournal of Discrete Algorithms, 2:53-86, 2004.\n3- Biswas, A., Fineran, P.C. and Brown, C.M. Accurate computational prediction of the transcribed strand of CRISPR non-coding RNAs,\n\t\t\t\t\t\tBioinformatics 30(13): 1805-1813, 2014.\n4- Hyatt,D.  Prodigal: prokaryotic gene recognition and translation initiation site identification,\n\t\t\t\t\t\tBMC Bioinformatics, 11: 119, 2010\n5- Abby, S. S.,Neron, B., Menager, H., Touchon, M., Rocha, E. P. : MacSyFinder: a program to mine genomes\n\t\t\t\t\t\tfor molecular systems with an application to CRISPR-Cas systems,\n\t\t\t\t\t\tPloSOne, 9: e110726, 2014."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "case_id": "lipidsigr__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/lipidsigr/undefined/None",
+    "created_at": "2026-02-23T16:08:46.824523",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:09:38.415004",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/lipidsigr/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "lipidsigr",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "LipidSigR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://lipidsig.bioinfomics.org/lipidsigr/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "LipidSigR is an R package based on the LipidSig web tool for integrated lipidomics data analysis and visualization, offering greater flexibility for customized workflows. It provides a companion R package to build customized lipidomics data analysis workflows."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Wei-Chung Cheng",
+          "email": "cwc0702@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Lipids",
+          "uri": "http://edamontology.org/topic_0153"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Endocrinology and metabolism",
+          "uri": "http://edamontology.org/topic_3407"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene-set enrichment analysis",
+          "uri": "http://edamontology.org/operation_2436"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Essential dynamics",
+          "uri": "http://edamontology.org/operation_3891"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d7e4393fdfaf890be75"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/lipidsigr/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://lipidsig.bioinfomics.org/lipidsigr/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:42:21.433819+00:00",
+      "content": "This package integrates a comprehensive analysis for streamlined data mining of lipidomic datasets. We provide five main analysis workflows for analyzing two-group and multi-group data:\n**“Profiling,”**\n**“Differential Expression,”**\n**“Enrichment,”**\n**“Network,”**\n**“Machine learning,”**\nand\n**“Correlation.”**\nEach section offers unique aspects to analyzing lipidome profiling data based on various characteristics, including lipid class, chain length, unsaturation, hydroxyl groups, and fatty acid composition. Please note that only two-group data can conduct the “Network” and “Machine learning” workflow.\n## Installation<#installation>\nWe assume that you have already installed the R program (see the R project at\n[http://www.r-project.org](http://www.r-project.org)\nand are familiar with it. You need to have R 4.3.0 or a later version installed for running LipidSigR.\n* NOTE: For Windows systems, LipidSigR is supported only on Windows 10 or later.\nOur package is available at the github\n[https://github.com/BioinfOMICS/LipidSigR](https://github.com/BioinfOMICS/LipidSigR)\n. Following are the instructions for installing our package.\n# Step 1: Install devtools\n[install.packages](https://rdrr.io/r/utils/install.packages.html)\n(\n\"devtools\"\n)\n# Step 2: Install BiocManager\nif\n(\n!\n[require](https://rdrr.io/r/base/library.html)\n(\n[\"BiocManager\"](https://bioconductor.github.io/BiocManager/)\n, quietly\n=\nTRUE\n)\n)\n[install.packages](https://rdrr.io/r/utils/install.packages.html)\n(\n\"BiocManager\"\n)\n# Step 3: Install LipidSigR\n## Update repositories\n[options](https://rdrr.io/r/base/options.html)\n(\nrepos\n=\n[c](https://rdrr.io/r/base/c.html)\n(\nCRAN\n=\n\"https://cloud.r-project.org/\"\n,\nBiocManager\n::\n[repositories](https://bioconductor.github.io/BiocManager/reference/repositories.html)\n(\n)\n)\n)\n## Install dependencies and package\ndevtools\n::\n[install_github](https://remotes.r-lib.org/reference/install_github.html)\n(\n\"BioinfOMICS/LipidSigR\"\n,\nbuild_vignettes\n=\nTRUE\n, dependencies\n=\nTRUE\n)\nLipidSigR relies on several dependencies. If an error indicates a missing package, you can install the required packages using the commands below.\n# LipidSigR package depends on several packages, which can be installed using the below commands:\nBiocManager\n::\n[install](https://bioconductor.github.io/BiocManager/reference/install.html)\n(\n[c](https://rdrr.io/r/base/c.html)\n(\n'fgsea'\n,\n'gatom'\n,\n'mixOmics'\n,\n'S4Vectors'\n,\n'BiocGenerics'\n,\n'SummarizedExperiment'\n,\n'rgoslin'\n)\n)\n[install.packages](https://rdrr.io/r/utils/install.packages.html)\n(\n[c](https://rdrr.io/r/base/c.html)\n(\n'devtools'\n,\n'magrittr'\n,\n'plotly'\n,\n'tidyverse'\n,\n'factoextra'\n,\n'ggthemes'\n,\n'ggforce'\n,\n'Hmisc'\n,\n'hwordcloud'\n,\n'heatmaply'\n,\n'iheatmapr'\n,\n'Rtsne'\n,\n'uwot'\n,\n'wordcloud'\n,\n'rsample'\n,\n'ranger'\n,\n'caret'\n,\n'yardstick'\n,\n'fastshap'\n,\n'SHAPforxgboost'\n,\n'visNetwork'\n,\n'tidygraph'\n,\n'ggraph'\n)\n)\ndevtools\n::\n[install_github](https://remotes.r-lib.org/reference/install_github.html)\n(\n\"ctlab/mwcsr\"\n)\n## Introduction<#introduction>\nAfter installation, you’re ready to start using LipidSigR. Based on functionality, LipidSigR functions can be categorized as tool functions and 5 analysis workflows. Below is a brief introduction to each section. Please note that only two-group data can conduct the “Network” and “Machine learning” workflow.\n* **Tool function**: Tool functions are utility functions designed to enhance the convenience of conducting analyses. They include constructing input SummarizedExperiment objects, viewing output results, listing selectable lipid characteristics, performing data processing, and more. Please read[vignette(\"tool_function\")](articles/tool_function.html).\n* **Profiling**: The profiling workflow provides an overview of comprehensive analyses for you to efficiently examine data quality, the clustering of samples, the correlation between lipid characteristics, and the composition of lipid characteristics. Please read[vignette(\"profiling\")](articles/profiling.html).\n* **Differential expression**: The differential expression workflow integrates many useful lipid-focused analyses for identifying significant lipid species or lipid characteristics. Please read[vignette(\"de\")](articles/de.html).\n* **Enrichment**: The enrichment workflow provides two main approaches: ‘Over Representation Analysis (ORA)’ and ‘Lipid Set Enrichment Analysis (LSEA)’ to illustrates significant lipid species enriched in the categories of lipid class and determine whether an a priori-defined set of lipids shows statistically significant, concordant differences between different biological states (e.g., phenotypes). Please read[vignette(\"enrichment\")](articles/enrichment.html).\n* **Network**: The network workflow provides functions for generates input table for constructing pathway activity network, lipid reaction network and GATOM network._(NOTE: Only provides for two-group data.)_Please read[vignette(\"network\")](articles/network.html).\n* **Machine learning**: The machine learning workflow provides functions for building binary classification models and several following analyses to evaluate algorithm performance and identify critical lipid-related variables._(NOTE: Only provides for two-group data.)_Please read[vignette(\"ml\")](articles/ml.html).\n* **Correlation**: The correlation workflow provides functions such as correlation coefficients and linear regression to analyze continuous clinical features correlating with lipid species or characteristics. Please read[vignette(\"corr\")](articles/corr.html).\nYou can analyze data using the tool functions and the five workflow functions. If you need help getting started, try our case examples for two-group and multi-group data! Refer to\n[vignette(\"case_twoGroup\")](articles/case_twoGroup.html)\nfor two-group data analysis and\n[vignette(\"case_multiGroup\")](articles/case_multiGroup.html)\nfor multi-group data analysis. These case examples provide a complete tutorial, from package installation and input data preparation to data analysis and result visualization.\n## Citation<#citation>\nYou can cite the\nLipidSigR\npublication as follows:\nChia-Hsin Liu, Pei-Chun Shen, Wen-Jen Lin, Hsiu-Cheng Liu, Meng-Hsin Tsai, Tzu-Ya Huang, I-Chieh Chen, Yo-Liang Lai, Yu-De Wang, Mien-Chie Hung, Wei-Chung Cheng, LipidSig 2.0: integrating lipid characteristic insights into advanced lipidomics data analysis, Nucleic Acids Research, Volume 52, Issue W1, 5 July 2024, Pages W390–W397, doi:\n[10.1093/nar/gkae335](https://doi.org/10.1093/nar/gkae335)\n; PMID: 38709887.\nChia-Hsin Liu, Pei-Chun Shen, Wen-Jen Lin, Hsiu-Cheng Liu, Meng-Hsin Tsai, Yo-Liang Lai, Yu-De Wang, Mien-Chie Hung, Wei-Chung Cheng, LipidSigR: a R-based solution for integrated lipidomics data analysis and visualization, Bioinformatics Advances, Volume 5, Issue 1, 2025, vbaf047, doi:\n[10.1093/bioadv/vbaf047](https://doi.org/10.1093/bioadv/vbaf047)\n; PMID: 40110562."
+    }
+  ]
+}

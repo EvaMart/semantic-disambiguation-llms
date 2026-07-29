@@ -1,0 +1,66 @@
+{
+  "case_id": "proteomiqonpeptidespectrummatching__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/proteomiqon_peptidespectrummatching/cmd/0.0.7,toolshed/proteomiqon_peptidespectrummatching/cmd/0.0.7",
+    "data": {
+      "name": "proteomiqon_peptidespectrummatching",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.0.7"
+      ],
+      "label": [
+        "ProteomIQon PeptideSpectrumMatching"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Iterates across all MS/MS scans in an MS run, determines precursor charge states and possible peptide spectrum matches."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \nWhat It Does\n------------\n**Disclaimer** this tool needs a peptide database to query against, if you did not create one yet you can do so by using the `PeptideDB <https://csbiology.github.io/ProteomIQon/tools/PeptideDB.html>`_ tool.\n\nGiven raw a MS run in the mzite format, this tool iterates accross all recorded MS/MS scans and determines the charge state of precursor ions which were selected for fragmentation. \nWith this it is possible to query the peptide data base for every precursor ion mass +/- a tolerance (which defines the so called 'search space') and retrieve peptides that are \ntheoretical candidates for a match. For each of the peptide candidates we create an theoretical spectrum in silico and compare it to the measured MS/MS scan.\n\n.. image:: $PATH_TO_IMAGES/PSM.png\n            :width: 768pt\n            :height: 563pt\n\nTo measure similarity we use our own implementations of three established search enginge scores: SEQUEST, Andromeda and XTandem. \nThe search space is extended by so called decoys. Decoys are reversed counterparts of peptides within the search space and allow \nus to assign a false discovery rate to each scored peptide using the `PSMStatistics <https://csbiology.github.io/ProteomIQon/tools/PSMStatistics.html>`_ tool.\n\nFurther Reading\n---------------\nAdditional information about the tool can be found in the `documentation <https://csbiology.github.io/ProteomIQon/tools/PeptideSpectrumMatching.html>`_.  \n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

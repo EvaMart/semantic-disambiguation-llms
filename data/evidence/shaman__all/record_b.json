@@ -1,0 +1,446 @@
+{
+  "case_id": "shaman__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/r-shaman/cmd/2.0,github/shaman/None/None",
+    "data": {
+      "name": "r-shaman",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2.0"
+      ],
+      "label": [
+        "r-shaman",
+        "shaman"
+      ],
+      "links": [],
+      "webpage": [
+        "https://tanaylab.github.io/shaman/"
+      ],
+      "download": [
+        "https://github.com/tanaylab/shaman/archive/d6944e8.zip"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/tanaylab/shaman",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/tanaylab/shaman/archive/d6944e8.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The shaman package - sampling HiC contact matrices for a-parametric normalization."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-domc",
+        "r-plyr",
+        "bioconductor-genomeinfodb",
+        "r-rann",
+        "r-base",
+        "r-misha",
+        "r-reshape2",
+        "bioconductor-gviz"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/r-shaman/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/r-shaman/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/tanaylab/shaman/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "aviezerl",
+          "email": "aviezer.lifshitz@weizmann.ac.il",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Aviezer Lifshitz",
+          "email": "aviezer.l@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Netta Mendelson",
+          "email": "netta.mendelsoncohen@weizmann.ac.il",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "misha",
+          "uri": "https://github.com/topics/misha"
+        },
+        {
+          "vocabulary": "",
+          "term": "hi-c",
+          "uri": "https://github.com/topics/hi-c"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "shaman"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://tanaylab.github.io/shaman/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:40:42.318933+00:00",
+      "content": "Shaman package impelements functions for resampling Hi-C matrices in order to generate expected contact distributions given constraints on marginal coverage and contact-distance probability distributions. The package also provides support for visualizing normalized matrices and statistical analysis of contact distributions around selected landmarks. It is an R package embedding algorithms implemened in C++, which is built over support from the Tanay’s lab\n_Misha_\ngenomic database system that is provided with the package.\nThe normalization workflow consists of the following steps:\n* [Import](https://tanaylab.github.io/shaman/articles/import.html)observed HiC data to misha db. In order to utilize full functionality of the shaman package, you need to construct a Misha database for your genome of interest, and import your Hi-C data to Misha binary Quad-tree format.\n* Shuffle observed data to generate expected data. Reshuffling of an entire dataset will require 7 hours per 1 billion reads on a machine with one core per chromosome. Note that shaman can also run distributed using Sun Grid Engine.\n* Compute the normalized score of each observed data point. This computation can be conducted inline for a specific genomic region, or pre-processed on the entire dataset using distributed computation. Score computation on 1 billion reads on a distributed system may take 4-10 hours, depending on the number of cores available.\n* Visualize normalized contact maps. Precomputed normalized scores allow for flexible analysis of contact distributions.\n* Quantify contact enrichment acoording to genomic features.\nIn the example misha database provided in this package we have created a low-footprint matrix to examplify the shaman workflow. We included 4.6 million contacts from ELA K562 dataset covering the hoxd locus (chr2:175e06-178e06) and convergent CTCF regions. Processing the complete matrix from this study requires downloading the full contact list and regenerating the reshuffled matrix.\n### Requirements<#requirements>\n* _Perl_\n* _remotes_R package (optional, for automatic installation of_bioconductor_dependencies)\n* _System:_multi-core unix / linux based system or SGE (sun grid engine) cluster for distributed computing are required for large HiC datasets.\n### Installation<#installation>\nThe quickest way to install\n_shaman_\nis to use the following command:\nIf remotes fails to install all the bioconductor requirments please install\n_Gviz_\nand\n_GenomeInfoDb_\nmanually from bioconductor:\n__\n[source](https://rdrr.io/r/base/source.html)\n(\n\"https://bioconductor.org/biocLite.R\"\n)\nbiocLite\n(\n\"Gviz\"\n)\nbiocLite\n(\n\"GenomeInfoDb\"\n)\n#### When all else fails:<#when-all-else-fails>\nIn order to install from source, please take the following steps:\n__\n[install.packages](https://rdrr.io/r/utils/install.packages.html)\n(\n\"http://www.wisdom.weizmann.ac.il/~nettam/shaman/misha_3.5.6.tar.gz\"\n, , repos\n=\nNULL\n)\n# Download and install misha package)\n[source](https://rdrr.io/r/base/source.html)\n(\n\"https://bioconductor.org/biocLite.R\"\n)\n#installing Gviz\nbiocLite\n(\n\"Gviz\"\n)\nbiocLite\n(\n\"GenomeInfoDb\"\n)\n[install.packages](https://rdrr.io/r/utils/install.packages.html)\n(\n\"http://www.wisdom.weizmann.ac.il/~nettam/shaman/shaman_2.0.tar.gz\"\n, , repos\n=\nNULL\n)\n# Download and install shaman package)"
+    },
+    {
+      "url": "https://github.com/tanaylab/shaman",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:40:45.192973+00:00",
+      "repo_metadata": {
+        "id": 204550684,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMDQ1NTA2ODQ=",
+        "name": "shaman",
+        "full_name": "tanaylab/shaman",
+        "private": false,
+        "owner": {
+          "login": "tanaylab",
+          "id": 52876437,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjUyODc2NDM3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/52876437?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tanaylab",
+          "html_url": "https://github.com/tanaylab",
+          "followers_url": "https://api.github.com/users/tanaylab/followers",
+          "following_url": "https://api.github.com/users/tanaylab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tanaylab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tanaylab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tanaylab/subscriptions",
+          "organizations_url": "https://api.github.com/users/tanaylab/orgs",
+          "repos_url": "https://api.github.com/users/tanaylab/repos",
+          "events_url": "https://api.github.com/users/tanaylab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tanaylab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/tanaylab/shaman",
+        "description": "The shaman package - sampling HiC contact matrices for a-parametric normalization",
+        "fork": false,
+        "url": "https://api.github.com/repos/tanaylab/shaman",
+        "forks_url": "https://api.github.com/repos/tanaylab/shaman/forks",
+        "keys_url": "https://api.github.com/repos/tanaylab/shaman/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/tanaylab/shaman/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/tanaylab/shaman/teams",
+        "hooks_url": "https://api.github.com/repos/tanaylab/shaman/hooks",
+        "issue_events_url": "https://api.github.com/repos/tanaylab/shaman/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/tanaylab/shaman/events",
+        "assignees_url": "https://api.github.com/repos/tanaylab/shaman/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/tanaylab/shaman/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/tanaylab/shaman/tags",
+        "blobs_url": "https://api.github.com/repos/tanaylab/shaman/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/tanaylab/shaman/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/tanaylab/shaman/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/tanaylab/shaman/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/tanaylab/shaman/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/tanaylab/shaman/languages",
+        "stargazers_url": "https://api.github.com/repos/tanaylab/shaman/stargazers",
+        "contributors_url": "https://api.github.com/repos/tanaylab/shaman/contributors",
+        "subscribers_url": "https://api.github.com/repos/tanaylab/shaman/subscribers",
+        "subscription_url": "https://api.github.com/repos/tanaylab/shaman/subscription",
+        "commits_url": "https://api.github.com/repos/tanaylab/shaman/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/tanaylab/shaman/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/tanaylab/shaman/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/tanaylab/shaman/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/tanaylab/shaman/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/tanaylab/shaman/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/tanaylab/shaman/merges",
+        "archive_url": "https://api.github.com/repos/tanaylab/shaman/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/tanaylab/shaman/downloads",
+        "issues_url": "https://api.github.com/repos/tanaylab/shaman/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/tanaylab/shaman/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/tanaylab/shaman/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/tanaylab/shaman/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/tanaylab/shaman/labels{/name}",
+        "releases_url": "https://api.github.com/repos/tanaylab/shaman/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/tanaylab/shaman/deployments",
+        "created_at": "2019-08-26T19:54:37Z",
+        "updated_at": "2025-04-03T09:36:03Z",
+        "pushed_at": "2022-03-23T11:45:58Z",
+        "git_url": "git://github.com/tanaylab/shaman.git",
+        "ssh_url": "git@github.com:tanaylab/shaman.git",
+        "clone_url": "https://github.com/tanaylab/shaman.git",
+        "svn_url": "https://github.com/tanaylab/shaman",
+        "homepage": "https://tanaylab.github.io/shaman/",
+        "size": 2333,
+        "stargazers_count": 6,
+        "watchers_count": 6,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "hi-c",
+          "misha"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 5,
+        "watchers": 6,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "tanaylab",
+          "id": 52876437,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjUyODc2NDM3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/52876437?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tanaylab",
+          "html_url": "https://github.com/tanaylab",
+          "followers_url": "https://api.github.com/users/tanaylab/followers",
+          "following_url": "https://api.github.com/users/tanaylab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tanaylab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tanaylab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tanaylab/subscriptions",
+          "organizations_url": "https://api.github.com/users/tanaylab/orgs",
+          "repos_url": "https://api.github.com/users/tanaylab/repos",
+          "events_url": "https://api.github.com/users/tanaylab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tanaylab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 1,
+        "subscribers_count": 3
+      },
+      "readme_content": "\n# The shaman package - sampling HiC contact matrices for a-parametric normalization\n\nShaman package impelements functions for resampling Hi-C matrices in order to generate expected contact distributions given constraints on marginal coverage and contact-distance probability distributions. The package also provides support for visualizing normalized matrices and statistical analysis of contact distributions around selected landmarks. It is an R package embedding algorithms implemened in C++, which is built over support from the Tanay's lab *Misha* genomic database system that is provided with the package.\n\nThe normalization workflow consists of the following steps:\n\n1.  [Import](https://tanaylab.github.io/shaman/articles/import.html) observed HiC data to misha db. In order to utilize full functionality of the shaman package, you need to construct a Misha database for your genome of interest, and import your Hi-C data to Misha binary Quad-tree format.\n2.  Shuffle observed data to generate expected data. Reshuffling of an entire dataset will require 7 hours per 1 billion reads on a machine with one core per chromosome. Note that shaman can also run distributed using Sun Grid Engine.\n3.  Compute the normalized score of each observed data point. This computation can be conducted inline for a specific genomic region, or pre-processed on the entire dataset using distributed computation. Score computation on 1 billion reads on a distributed system may take 4-10 hours, depending on the number of cores available.\n4.  Visualize normalized contact maps. Precomputed normalized scores allow for flexible analysis of contact distributions.\n5.  Quantify contact enrichment acoording to genomic features.\n\nIn the example misha database provided in this package we have created a low-footprint matrix to examplify the shaman workflow. We included 4.6 million contacts from ELA K562 dataset covering the hoxd locus (chr2:175e06-178e06) and convergent CTCF regions. Processing the complete matrix from this study requires downloading the full contact list and regenerating the reshuffled matrix.\n\n### Code\n\nSource code can be found at: <https://github.com/tanaylab/shaman>\n\n### Requirements\n\n-   *Perl*\n-   *remotes* R package (optional, for automatic installation of *bioconductor* dependencies)\n-   *System:* multi-core unix / linux based system or SGE (sun grid engine) cluster for distributed computing are required for large HiC datasets.\n\n### Installation\n\nThe quickest way to install *shaman* is to use the following command:\n\n``` r\nremotes::install_github('tanaylab/shaman')\n```\n\nIf remotes fails to install all the bioconductor requirments please install *Gviz* and *GenomeInfoDb* manually from bioconductor:\n\n``` r\nsource(\"https://bioconductor.org/biocLite.R\")\nbiocLite(\"Gviz\")\nbiocLite(\"GenomeInfoDb\")\n```\n\n#### When all else fails:\n\nIn order to install from source, please take the following steps:\n\n``` r\ninstall.packages(\"http://www.wisdom.weizmann.ac.il/~nettam/shaman/misha_3.5.6.tar.gz\", , repos=NULL) # Download and install misha package) \nsource(\"https://bioconductor.org/biocLite.R\") #installing Gviz\nbiocLite(\"Gviz\")\nbiocLite(\"GenomeInfoDb\")\ninstall.packages(\"http://www.wisdom.weizmann.ac.il/~nettam/shaman/shaman_2.0.tar.gz\", , repos=NULL) # Download and install shaman package)\n```\n\n### Using the package\n\nPlease refer to <https://tanaylab.github.io/shaman/articles/shaman-package.html> for usage and workflow.\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/r-shaman/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:40:46.582314+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nr\n-\nshaman\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nr\n-\nshaman\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nr\n-\nshaman\n:\n<\ntag\n>\n(see\n[r-shaman/tags](https://quay.io/repository/biocontainers/r-shaman?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/r-shaman/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/r-shaman/README.html)"
+    },
+    {
+      "url": "https://github.com/tanaylab/shaman/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:40:48.955106+00:00",
+      "repo_metadata": {
+        "id": 204550684,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMDQ1NTA2ODQ=",
+        "name": "shaman",
+        "full_name": "tanaylab/shaman",
+        "private": false,
+        "owner": {
+          "login": "tanaylab",
+          "id": 52876437,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjUyODc2NDM3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/52876437?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tanaylab",
+          "html_url": "https://github.com/tanaylab",
+          "followers_url": "https://api.github.com/users/tanaylab/followers",
+          "following_url": "https://api.github.com/users/tanaylab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tanaylab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tanaylab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tanaylab/subscriptions",
+          "organizations_url": "https://api.github.com/users/tanaylab/orgs",
+          "repos_url": "https://api.github.com/users/tanaylab/repos",
+          "events_url": "https://api.github.com/users/tanaylab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tanaylab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/tanaylab/shaman",
+        "description": "The shaman package - sampling HiC contact matrices for a-parametric normalization",
+        "fork": false,
+        "url": "https://api.github.com/repos/tanaylab/shaman",
+        "forks_url": "https://api.github.com/repos/tanaylab/shaman/forks",
+        "keys_url": "https://api.github.com/repos/tanaylab/shaman/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/tanaylab/shaman/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/tanaylab/shaman/teams",
+        "hooks_url": "https://api.github.com/repos/tanaylab/shaman/hooks",
+        "issue_events_url": "https://api.github.com/repos/tanaylab/shaman/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/tanaylab/shaman/events",
+        "assignees_url": "https://api.github.com/repos/tanaylab/shaman/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/tanaylab/shaman/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/tanaylab/shaman/tags",
+        "blobs_url": "https://api.github.com/repos/tanaylab/shaman/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/tanaylab/shaman/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/tanaylab/shaman/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/tanaylab/shaman/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/tanaylab/shaman/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/tanaylab/shaman/languages",
+        "stargazers_url": "https://api.github.com/repos/tanaylab/shaman/stargazers",
+        "contributors_url": "https://api.github.com/repos/tanaylab/shaman/contributors",
+        "subscribers_url": "https://api.github.com/repos/tanaylab/shaman/subscribers",
+        "subscription_url": "https://api.github.com/repos/tanaylab/shaman/subscription",
+        "commits_url": "https://api.github.com/repos/tanaylab/shaman/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/tanaylab/shaman/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/tanaylab/shaman/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/tanaylab/shaman/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/tanaylab/shaman/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/tanaylab/shaman/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/tanaylab/shaman/merges",
+        "archive_url": "https://api.github.com/repos/tanaylab/shaman/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/tanaylab/shaman/downloads",
+        "issues_url": "https://api.github.com/repos/tanaylab/shaman/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/tanaylab/shaman/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/tanaylab/shaman/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/tanaylab/shaman/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/tanaylab/shaman/labels{/name}",
+        "releases_url": "https://api.github.com/repos/tanaylab/shaman/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/tanaylab/shaman/deployments",
+        "created_at": "2019-08-26T19:54:37Z",
+        "updated_at": "2025-04-03T09:36:03Z",
+        "pushed_at": "2022-03-23T11:45:58Z",
+        "git_url": "git://github.com/tanaylab/shaman.git",
+        "ssh_url": "git@github.com:tanaylab/shaman.git",
+        "clone_url": "https://github.com/tanaylab/shaman.git",
+        "svn_url": "https://github.com/tanaylab/shaman",
+        "homepage": "https://tanaylab.github.io/shaman/",
+        "size": 2333,
+        "stargazers_count": 6,
+        "watchers_count": 6,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "hi-c",
+          "misha"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 5,
+        "watchers": 6,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "tanaylab",
+          "id": 52876437,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjUyODc2NDM3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/52876437?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tanaylab",
+          "html_url": "https://github.com/tanaylab",
+          "followers_url": "https://api.github.com/users/tanaylab/followers",
+          "following_url": "https://api.github.com/users/tanaylab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tanaylab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tanaylab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tanaylab/subscriptions",
+          "organizations_url": "https://api.github.com/users/tanaylab/orgs",
+          "repos_url": "https://api.github.com/users/tanaylab/repos",
+          "events_url": "https://api.github.com/users/tanaylab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tanaylab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 1,
+        "subscribers_count": 3
+      },
+      "readme_content": "\n# The shaman package - sampling HiC contact matrices for a-parametric normalization\n\nShaman package impelements functions for resampling Hi-C matrices in order to generate expected contact distributions given constraints on marginal coverage and contact-distance probability distributions. The package also provides support for visualizing normalized matrices and statistical analysis of contact distributions around selected landmarks. It is an R package embedding algorithms implemened in C++, which is built over support from the Tanay's lab *Misha* genomic database system that is provided with the package.\n\nThe normalization workflow consists of the following steps:\n\n1.  [Import](https://tanaylab.github.io/shaman/articles/import.html) observed HiC data to misha db. In order to utilize full functionality of the shaman package, you need to construct a Misha database for your genome of interest, and import your Hi-C data to Misha binary Quad-tree format.\n2.  Shuffle observed data to generate expected data. Reshuffling of an entire dataset will require 7 hours per 1 billion reads on a machine with one core per chromosome. Note that shaman can also run distributed using Sun Grid Engine.\n3.  Compute the normalized score of each observed data point. This computation can be conducted inline for a specific genomic region, or pre-processed on the entire dataset using distributed computation. Score computation on 1 billion reads on a distributed system may take 4-10 hours, depending on the number of cores available.\n4.  Visualize normalized contact maps. Precomputed normalized scores allow for flexible analysis of contact distributions.\n5.  Quantify contact enrichment acoording to genomic features.\n\nIn the example misha database provided in this package we have created a low-footprint matrix to examplify the shaman workflow. We included 4.6 million contacts from ELA K562 dataset covering the hoxd locus (chr2:175e06-178e06) and convergent CTCF regions. Processing the complete matrix from this study requires downloading the full contact list and regenerating the reshuffled matrix.\n\n### Code\n\nSource code can be found at: <https://github.com/tanaylab/shaman>\n\n### Requirements\n\n-   *Perl*\n-   *remotes* R package (optional, for automatic installation of *bioconductor* dependencies)\n-   *System:* multi-core unix / linux based system or SGE (sun grid engine) cluster for distributed computing are required for large HiC datasets.\n\n### Installation\n\nThe quickest way to install *shaman* is to use the following command:\n\n``` r\nremotes::install_github('tanaylab/shaman')\n```\n\nIf remotes fails to install all the bioconductor requirments please install *Gviz* and *GenomeInfoDb* manually from bioconductor:\n\n``` r\nsource(\"https://bioconductor.org/biocLite.R\")\nbiocLite(\"Gviz\")\nbiocLite(\"GenomeInfoDb\")\n```\n\n#### When all else fails:\n\nIn order to install from source, please take the following steps:\n\n``` r\ninstall.packages(\"http://www.wisdom.weizmann.ac.il/~nettam/shaman/misha_3.5.6.tar.gz\", , repos=NULL) # Download and install misha package) \nsource(\"https://bioconductor.org/biocLite.R\") #installing Gviz\nbiocLite(\"Gviz\")\nbiocLite(\"GenomeInfoDb\")\ninstall.packages(\"http://www.wisdom.weizmann.ac.il/~nettam/shaman/shaman_2.0.tar.gz\", , repos=NULL) # Download and install shaman package)\n```\n\n### Using the package\n\nPlease refer to <https://tanaylab.github.io/shaman/articles/shaman-package.html> for usage and workflow.\n"
+    }
+  ]
+}

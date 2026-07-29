@@ -1,0 +1,117 @@
+{
+  "case_id": "coral__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/coral/script/None",
+    "created_at": "2025-04-02T11:52:12.487815",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:11:25.807265",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/coral/script/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "coral",
+      "type": "script",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "CORAL (Contig Ordering Algorithm)"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bcgsc.ca/platform/bioinfo/software/coral/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An algorithm for ordering fingerprinted clones within contigs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.bcgsc.ca/platform/bioinfo/software/coral/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Kevin Teague",
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.bcgsc.ca/author/kteague",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/operation_2403"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Physical mapping",
+          "uri": "http://edamontology.org/operation_2944"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/coral/script/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bcgsc.ca/platform/bioinfo/software/coral/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:33:27.413722+00:00",
+      "content": "## About CORAL\nAn algorithm has been developed to order fingerprinted clones within contigs. Current version of the CORAL algorithm is written in Java and embedded in iCE (Internet Contig Explorer v. 3.5 by Chris Fjell). Stand-along version of CORAL also available.\n## Main features:\n* Variable tolerance\n* Band confirmation\n* Band accounting, shared bands\n* Vanonical clones identification, based on “fat band” technology\n* Two stages burying procedure\n* Contig extension algorithm based on “best friend” determination\n* Contig evaluation functions, based on quantity of unconfirmed bands in the middle clone, pairwise comparison and Sulston score\n* Ability to work with an FPC-file through iCE import-export functions\n## Testing results on different maps\n### Leishmania\nHand-edited map:  983 canonical clones.\nCanonical clones\nCommon canonicals\nOrdering mistakes\nFPC-map\n1915\n866\n46\nCORALed map\n994\n839\n12\n### JEC21\nHand-edited map:  590 canonical clones.\nCanonical clones\nCommon canonicals\nOrdering mistakes\nFPC-map\n1353\n530\n23\nCORALed map\n818\n503\n12\n### Poplar\nHand-edited map:  2752 canonical clones.\nCanonical clones\nCommon canonicals\nOrdering mistakes\nFPC-map\n4060\n2609\n88\nCORALed map\n2555\n2554\n29\n### Rhodococcus\nHand-edited map: 1428 canonical clones.\nCanonical clones\nCommon canonicals\nOrdering mistakes\nFPC-map\n3467\n1321\n110\nCORALed map\n1913\n1026\n26"
+    }
+  ]
+}

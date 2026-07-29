@@ -1,0 +1,134 @@
+{
+  "case_id": "kebabs__lib",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/kebabs/lib/1.8.0",
+    "created_at": "2025-04-02T12:02:33.963102",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:54:35.953596",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/kebabs/lib/1.8.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "kebabs",
+      "type": "lib",
+      "version": [
+        "1.8.0"
+      ],
+      "label": [
+        "KeBABS"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bioinf.jku.at/software/kebabs/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This package provides functionality for kernel based analysis of biological sequences via Support Vector Machine (SVM) based methods. Biological sequences include DNA, RNA, and amino acid (AA) sequences. Sequence kernels define similarity measures between sequences."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "BioConductor"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/html/kebabs.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ulrich Bodenhofer",
+          "email": "bodenhofer@bioinf.jku.at",
+          "maintainer": false,
+          "url": "http://www.bioinf.jku.at/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence comparison",
+          "uri": "http://edamontology.org/operation_2451"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8286310e2f3aa0b3b7bcf"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/kebabs/lib/1.8.0"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bioinf.jku.at/software/kebabs/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:37.195228+00:00",
+      "content": "## KeBABS - An R Package for Kernel-Based Analysis of Biological Sequences\n### _This is a legacy page. The package is now hosted on[GitHub](https://github.com/UBod/kebabs)._\nThe\nkebabs\npackage provides functionality for kernel based analysis of biological\nsequences via Support Vector Machine (SVM) based methods. Biological sequences\ninclude DNA, RNA, and amino acid (AA) sequences. Sequence kernels define \nsimilarity measures between sequences. The package implements some of the most \nimportant kernels for sequence analysis in a very flexible and efficient way and extends \nthe standard position-independent functionality of these kernels in a novel way  to take \nthe position of patterns in the sequences into account for the similarity measure.\n### Installation\nThe R package\nkebabs\nis available from\n[Bioconductor](http://www.bioconductor.org)\n.\nTherefore, the the simplest way to install the package is to enter\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\n\nBiocManager::install(\"kebabs\")\ninto your R session. If, for what reason ever, you prefer to install the package manually, follow the instructions in the\n[user manual](http://bioconductor.org/packages/release/bioc/vignettes/kebabs/inst/doc/kebabs.pdf)\n.\n### User support\nIf you encounter any issues or if you have any question that might be of interest also for other users, before writing a private message to the package developers/maintainers, please create an issue in the\n[source code repository](https://github.com/UBod/kebabs)\nand also consider posting on\n[Bioconductor Support](https://support.bioconductor.org/)\nor\n[StackOverflow](https://stackoverflow.com/)\n.\n### Citing this package\nIf you use this package for research that is published later, you are kindly asked to cite it as follows:\nJ. Palme, S. Hochreiter, and U. Bodenhofer (2015).\nKeBABS: an R package for kernel-based analysis of biological sequences.\n_Bioinformatics_\n**31**\n(15):2574-2576. DOI:\n[10.1093/bioinformatics/btv176](https://doi.org/10.1093/bioinformatics/btv176)\n.\nR source code for example on epitope-to-MHC binding:\n[A0201-Example.zip](A0201-Example.zip)\n(3.7 KB; see file\nREADME.txt\nfor more information)"
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/kebabs.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:38.880573+00:00",
+      "content": "This is the\n**released**\nversion of kebabs; for the devel version, see\n[kebabs](/packages/devel/bioc/html/kebabs.html)\n.\n## Kernel-Based Analysis of Biological Sequences\n**Bioconductor version:**\nRelease (3.23)\nThe package provides functionality for kernel-based analysis of DNA, RNA, and amino acid sequences via SVM-based methods. As core functionality, kebabs implements following sequence kernels: spectrum kernel, mismatch kernel, gappy pair kernel, and motif kernel. Apart from an efficient implementation of standard position-independent functionality, the kernels are extended in a novel way to take the position of patterns into account for the similarity measure. Because of the flexibility of the kernel formulation, other kernels like the weighted degree kernel or the shifted weighted degree kernel with constant weighting of positions are included as special cases. An annotation-specific variant of the kernels uses annotation information placed along the sequence together with the patterns in the sequence. The package allows for the generation of a kernel matrix or an explicit feature representation in dense or sparse format for all available kernels which can be used with methods implemented in other R packages. With focus on SVM-based methods, kebabs provides a framework which simplifies the usage of existing SVM implementations in kernlab, e1071, and LiblineaR. Binary and multi-class classification as well as regression tasks can be used in a unified way without having to deal with the different functions, parameters, and formats of the selected SVM. As support for choosing hyperparameters, the package provides cross validation - including grouped cross validation, grid search and model selection functions. For easier biological interpretation of the results, the package computes feature weights for all SVMs and prediction profiles which show the contribution of individual sequence positions to the prediction result and indicate the relevance of sequence sections for the learning result and the underlying biological functions.\n**Author:**\nJohannes Palme [aut], Ulrich Bodenhofer [aut, cre, ths]\n**Maintainer:**\nUlrich Bodenhofer <ulrich at bodenhofer.com>\n**Citation (from within R, entercitation(\"kebabs\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"kebabs\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"kebabs\")\nKeBABS - An R Package for Kernel Based Analysis of Biological Sequences\n[PDF](../vignettes/kebabs/inst/doc/kebabs.pdf)\n[R Script](../vignettes/kebabs/inst/doc/kebabs.R)\nReference Manual\n[PDF](../manuals/kebabs/man/kebabs.pdf)\nNEWS\n[Text](../news/kebabs/NEWS)\n### Details\nbiocViews\n[Classification](../../BiocViews.html#___Classification)\n,\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[Regression](../../BiocViews.html#___Regression)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[SupportVectorMachine](../../BiocViews.html#___SupportVectorMachine)\nVersion\n1.46.0\nIn Bioconductor since\nBioC 3.0 (R-3.1) (11.5 years)\nLicense\nGPL (>= 2.1)\nDepends\nR (>= 3.3.0),\n[Biostrings](../../bioc/html/Biostrings.html)\n(>= 2.35.5),\n[kernlab](http://cran.rstudio.com/web/packages/kernlab/index.html)\nImports\nmethods, stats,\n[Rcpp](http://cran.rstudio.com/web/packages/Rcpp/index.html)\n(>= 0.11.2),\n[Matrix](http://cran.rstudio.com/web/packages/Matrix/index.html)\n(>= 1.5-0),\n[XVector](../../bioc/html/XVector.html)\n(>= 0.7.3),\n[S4Vectors](../../bioc/html/S4Vectors.html)\n(>= 0.27.3),\n[e1071](http://cran.rstudio.com/web/packages/e1071/index.html)\n,\n[LiblineaR](http://cran.rstudio.com/web/packages/LiblineaR/index.html)\n, graphics, grDevices, utils,\n[apcluster](http://cran.rstudio.com/web/packages/apcluster/index.html)\nSystem Requirements\nURL\n[https://github.com/UBod/kebabs](https://github.com/UBod/kebabs)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    }
+  ]
+}

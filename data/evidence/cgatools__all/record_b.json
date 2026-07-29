@@ -1,0 +1,128 @@
+{
+  "case_id": "cgatools__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/cga_tools/suite/1.8.0",
+    "created_at": "2025-04-02T11:51:04.028071",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T16:45:35.903031",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/cga_tools/suite/1.8.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "cga_tools",
+      "type": "suite",
+      "version": [
+        "1.8.0"
+      ],
+      "label": [
+        "CGA Tools"
+      ],
+      "links": [],
+      "webpage": [
+        "http://cgatools.sourceforge.net/docs/1.8.0/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tools for viewing, manipulating and converting data from Complete Genomics."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://cgatools.sourceforge.net/docs/1.8.0/README.txt",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Apache-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biological databases",
+          "uri": "http://edamontology.org/topic_3071"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/operation_2403"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Service invocation",
+          "uri": "http://edamontology.org/operation_3763"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Formatting",
+          "uri": "http://edamontology.org/operation_0335"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/cga_tools/suite/1.8.0"
+  },
+  "evidence": [
+    {
+      "url": "http://cgatools.sourceforge.net/docs/1.8.0/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:29:11.487246+00:00",
+      "content": "# cgatools 1.8.0\nThe Complete Genomics Analysis Tools (cgatools) is an open source\n   project to provide tools for downstream analysis of Complete\n   Genomics data. The focus is to provide\n[command line\n   utilities](cgatools-command-line-reference.html)\n. A\n[C++ API](api/html/index.html)\nis\n   available as well. For detailed install instructions, as well as\n   motivation, design decisions, general usage of the tools, and\n   interpretation of the results, please see the\n[user guide](cgatools-user-guide.pdf)\n.\nThe general areas of functionality include:\n* Genome comparison\n* Format conversion and File Manipulation\n* Annotation\n* Reference tools\n### License\nCopyright 2013 Complete Genomics, Inc.\n   Licensed under the\n[Apache License, Version 2.0](LICENSE.txt)\n."
+    },
+    {
+      "url": "http://cgatools.sourceforge.net/docs/1.8.0/README.txt",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:29:14.107537+00:00",
+      "content": "Complete Genomics Analysis Tools 1.8.0 Readme\n\nFor full documentation on CGA Tools, see http://cgatools.sourceforge.net/.\n\nCGA Tools is an open source project to provide tools for downstream\nanalysis of Complete Genomics data.  The CGA Tools source code, as\nwell as precompiled binaries for Linux and Mac OS X are available from\nSourceForge.  The source code can be compiled and run on Linux, Unix,\nor Mac OS X systems. \n\nInstallation\n\nFor detailed install instructions, please see cgatools-user-guide.pdf,\nincluded in the CGA Tools release.\n\nTested Environments\n\ncgatools was tested on these platforms:\n\n* GCC 4.1.1 on CentOS with cmake 2.8, boost 1.46.1, python 2.4.3. \n* GCC 4.2.1 on Mac OS X 10.6.0 with cmake 2.8.2, boost 1.46.1, python\n  2.6.1.\n\nChangelog\n\nFor a list of changes, see cgatools-release-notes.pdf, included in the\ncgatools release.\n\nLicense\n\nCopyright 2013 Complete Genomics, Inc.\n\nLicensed under the Apache License, Version 2.0 (the \"License\"); you\nmay not use this file except in compliance with the License.  You may\nobtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\nimplied.  See the License for the specific language governing\npermissions and limitations under the License."
+    }
+  ]
+}

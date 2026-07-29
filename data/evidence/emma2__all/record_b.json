@@ -1,0 +1,205 @@
+{
+  "case_id": "emma2__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/emma2/workbench/2.8.2",
+    "created_at": "2025-04-02T11:56:44.904601",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:13:49.898337",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/emma2/workbench/2.8.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "emma2",
+      "type": "workbench",
+      "version": [
+        "2.8.2"
+      ],
+      "label": [
+        "EMMA2"
+      ],
+      "links": [],
+      "webpage": [
+        "http://emma.cebitec.uni-bielefeld.de/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "MAGE-compliant software platform for the evaluation of microarry experiment data sets resulting from genome-wide transcriptomics studies. It allows to access the raw transcriptome data sets and provides automated and extensible analysis and visualization pipelines, including but not limited to the normalization of single and multiple microarrays and statistical tests for inferring differentially expressed genes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "de.NBI",
+        "de.NBI-BiGi"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression report format",
+          "uri": "http://edamontology.org/format_2058",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Microarray hybridisation data",
+            "uri": "http://edamontology.org/data_3117"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "MAGE-ML",
+          "uri": "http://edamontology.org/format_3161",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "citation_instructions",
+          "url": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMA_2_Publications",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMAWiki/WebDocumentation",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "LGPL-2.1",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "Bielefeld University",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "CeBiTec",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "bigi",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "emma-service@cebitec.uni-bielefeld.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.cebitec.uni-bielefeld.de/brf/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression profile clustering",
+          "uri": "http://edamontology.org/operation_0313"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression data visualisation",
+          "uri": "http://edamontology.org/operation_0571"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7aa2ed3b8acd1a2f9bc04"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/emma2/workbench/2.8.2"
+  },
+  "evidence": [
+    {
+      "url": "http://emma.cebitec.uni-bielefeld.de/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:18:22.253925+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMA_2_Publications",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:18:23.926221+00:00",
+      "content": "# Articles\nM. Dondrup, A. Goesmann, D. Bartels, J. Kalinowski, L. Krause, B. Linke, O. Rupp, A. Sczyrba, A. Pühler, F. Meyer (2003)\n_EMMA: a platform for consistent storage and efficient analysis of microarray data._\nJ Biotechnol 106(2-3): 135-46\n-\n[Abstract](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&list_uids=14651856&dopt=Abstract)\n-\n# Posters\n_**ISMB 2004**_\n[Michael Dondrup](http://www.cebitec.uni-bielefeld.de/~mdondrup)\n,\n[Alexander Goesmann](http://www.cebitec.uni-bielefeld.de/~agoesman)\n_EMMA 2 - A MAGE-compliant system for storage and analysis of_\nmicroarray data\n__\n-\n[AbstractISMB2004](/brf-software/index.php?title=AbstractISMB2004)\n-"
+    },
+    {
+      "url": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMAWiki/WebDocumentation",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:18:25.891102+00:00",
+      "content": "# Web Interface Documentation\nIn the following sections you can find detailed information and guidelines for using the EMMA 2.0 web interface.\n## Table of Contents"
+    }
+  ]
+}

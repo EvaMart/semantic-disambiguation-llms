@@ -1,0 +1,178 @@
+{
+  "case_id": "breseq__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/breseq/web/0.26",
+    "created_at": "2025-04-02T12:53:51.454218",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:45:52.392697",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/breseq/web/0.26",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "breseq",
+      "type": "web",
+      "version": [
+        "0.26"
+      ],
+      "label": [
+        "breseq"
+      ],
+      "links": [],
+      "webpage": [
+        "http://barricklab.org/twiki/bin/view/Lab/ToolsBacterialGenomeResequencing"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Runs Breseq software on a set of fastq files."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "galaxyPasteur",
+        "breseq"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ",
+          "uri": "http://edamontology.org/format_1930",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SAM",
+          "uri": "http://edamontology.org/format_2573",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://galaxy.pasteur.fr/root?tool_id=toolshed.pasteur.fr%2Frepos%2Fmvalade%2Fbreseq%2Fbreseq%2F0.26",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Galaxy Support Team",
+          "email": "galaxy@pasteur.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA mutation",
+          "uri": "http://edamontology.org/topic_2533"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Polymorphism detection",
+          "uri": "http://edamontology.org/operation_3202"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a776d3b8acd1a2f9b738"
+        },
+        {
+          "$oid": "67c7a6f3d3b8acd1a2f9b658"
+        },
+        {
+          "$oid": "67e2bc0c57d529f68e72a1ef"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/breseq/web/0.26"
+  },
+  "evidence": [
+    {
+      "url": "http://barricklab.org/twiki/bin/view/Lab/ToolsBacterialGenomeResequencing",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:56:08.180320+00:00",
+      "content": "# **breseq**\n**breseq**\nis a computational pipeline for finding mutations relative to a reference sequence in short-read DNA re-sequencing data for haploid microbial-sized genomes.\n**breseq**\nis a command line tool implemented in C++ and R. It will compile and function on a variety of Unix platforms, including MacOSX and Cygwin. It reports single-nucleotide mutations, point insertions and deletions, large deletions, and new junctions supported by mosaic reads (such as those produced by new mobile element insertions) in an annotated HTML format.\n## Comprehensive Analysis of Mutations in Evolved Microbes Using_breseq_\n**ASM Microbe 2021 On-Demand Workshop (June 20-24)**\nIntroduction: Identifying Mutations and Studying Microbial Genome Evolution with breseq\n<https://utexas.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=78b03d53-a98f-4f4c-8343-ad6a01540017>\n[Watch Video](https://utexas.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=78b03d53-a98f-4f4c-8343-ad6a01540017)\n[Download Slides](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/ASM_Microbe_2021_slides_Barrick.pdf)\nAntibiotic Resistance Reversal:\n_breseq_\nAnalysis of Experimental Evolution, Compared with FACS Competition Assays of Relative Fitness\n**Joan Slonczewski**\n_Kenyon College_\nIdentifying Adaptive Paths in Host-Plasmid Coevolution Using\n_breseq_\n**Olivia Kosterlitz**\n_University of Washington_\n[Code and directions for making genome plots](https://github.com/livkosterlitz/Breseq_genome_plots)\nDecoding Evolution-In-Action in Classroom Experiments That Simulate Infection Biology Using\n_breseq_\n**Vaughn Cooper**\n_University of Pittsburgh_\n[EvolvingSTEM program website](https://evolvingstem.org/)\nALEdb: A Living High-Quality Database of Mutations from Adaptive Evolution Experiments Powered by\n_breseq_\n**Adam Feist**\n_University of California, San Diego_\n[Visit the Adaptive Laboratory Evolution Database (ALEdb)](https://aledb.org/)\n### Zoom Workshop: Advanced Topics (July 22, 2021)\n[Watch Recording](https://utexas.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e9ebfc4c-2682-4394-bf69-ad6f00df9c9b)\n[Download Slides](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/2021_Advanced_Workshop.pdf)\n[Download Examples](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/Advanced_Workshop_Files.zip)\n### Zoom Workshop: Introductory Topics (July 20, 2021)\n[Watch Recording](https://utexas.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4c774614-17d4-4b81-b89c-ad6c00fbd4eb)\n[Download Slides](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/2021_Introductory_Workshop.pdf)\nExample 1a: Analyzing an evolved\n_E. coli_\nclone with a high quality reference sequence for its ancestor (LTEE Ara+1 50,000 generations, Clone A)\nbreseq -l 80 -r REL606.gbk SRR2584524.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/REL11392_Ara+1_50K_clone_A/)\nExample 1b: What the results look like if you run this same clonal sample in polymorphism mode (LTEE Ara+1 50,000 generations, Clone A)\nbreseq -p -l 80 -r REL606.gbk SRR2584524.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/REL11392_Ara+1_50K_clone_A_polymorphism/)\nExample 2: Results for another evolved clone that was sequenced with longer reads (LTEE Ara+1 50,000 generations, Clone B)\nbreseq -r REL606.gbk SRR2584534_1.fastq.gz SRR2584534_2.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/REL11393_Ara+1_50K_clone_B/)\nExample 3: Analyzing the mixed population that both of these clones were isolated from (LTEE Ara+1 50,000 generations, Population)\nbreseq -j 8 -p -r REL606.gbk SRR6173952_1.fastq.gz SRR6173952_2.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/REL11383_Ara+1_50K_population/)\nExample 4: Results from mapping to reference genome of a closely related strain–many predictions (links removed to save disk space).\nbreseq -r NC_000913.3.MG1655.gbk SRR2584534_1.fastq.gz SRR2584534_2.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/REL11393_Ara+1_50K_clone_B_K12/)\nExample 5: Analyzing an\n_E. coli_\ncell that contains a plasmid\nbreseq -r E._coli_W3110_NC_007779.1.gbk -r GFP_Plasmid_SKO4.gbk AR_E1_GTTTCG_L005_R2_001.fastq.gz AR_E1_GTTTCG_L005_R1_001_1.fastq.gz AR_E1_GTTTCG_L005_R1_001.fastq.gz AR_E1_GTTTCG_L005_R2_001_1.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/Ecoli_with_plasmid/)\nExample 6a: Locating the insertion site of an integration cassette in the\n_A. baylyi_\ngenome using a junction reference (best option)\nbreseq --junction-only-reference pBTK622_tdk-kanR_cassette_for_Golden_Transformation.gbk -r Acinetobacter-baylyi-ADP1-WT.gff3 G2_CCGTCC_L007_R1_001.fastq.gz G2_CCGTCC_L007_R2_001.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/Abaylyi_with_cassette/)\nExample 6b: Same sample not using junction reference\nbreseq -r pBTK622_tdk-kanR_cassette_for_Golden_Transformation.gbk -r Acinetobacter-baylyi-ADP1-WT.gff3 G2_CCGTCC_L007_R1_001.fastq.gz G2_CCGTCC_L007_R2_001.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/Abaylyi_with_cassette_normal/)\nExample 6c: Same sample using targeted mode\nbreseq -t -r pBTK622_tdk-kanR_cassette_for_Golden_Transformation.gbk -r Acinetobacter-baylyi-ADP1-WT.gff3 G2_CCGTCC_L007_R1_001.fastq.gz G2_CCGTCC_L007_R2_001.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/Abaylyi_with_cassette_targeted/)\nExample 7a: Mapping to a de novo assembled reference\nbreseq -r assembly.fasta SRR2584534_1.fastq.gz SRR2584534_2.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/REL11393_Ara+1_50K_clone_B_assembly/)\nExample 7b: Mapping to a de novo assembled reference using contig mode (best option)\nbreseq -c assembly.fasta SRR2584534_1.fastq.gz SRR2584534_2.fastq.gz\n[View Results](https://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/IntroWorkshop/REL11393_Ara+1_50K_clone_B_assembly_contig/)\n## Feedback and Bug Reporting\nPlease report bugs on\n[GitHub](https://github.com/barricklab/breseq/issues)\n.\n## Tutorial input and results files for_breseq_book chapter\n**Deatherage, D.E.**\n,\n**Barrick, J.E.**\n. (2014) Identification of mutations in laboratory-evolved microbes from next-generation sequencing data using\n_breseq_\n.\n_Methods Mol. Biol._\n**1151**\n:165-188.\n[«PubMed»](http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=24838886)\n## Other Resources\n**Previous Versions:**\n**Additional test data and an example ofbreseqoutput:**"
+    },
+    {
+      "url": "https://galaxy.pasteur.fr/root?tool_id=toolshed.pasteur.fr%2Frepos%2Fmvalade%2Fbreseq%2Fbreseq%2F0.26",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:56:11.655115+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "case_id": "canopy__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/canopy/cmd/None",
+    "created_at": "2025-04-02T12:53:55.117740",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:47:31.565362",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/canopy/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "canopy",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "canopy"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bitbucket.org/HeyHo/mgs-canopy-algorithm/wiki/Home"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Our variation of canopy clustering focuses on efficient clustering of points in multi-dimensional pearson correlation space. The basic notion of the heuristic is choosing a point(seed point) at random, and upon establishing it's distance to all the other points, single out those that are within a specified canopy distance. A median profile of those points is then calculated creating a canopy centroid. The canopy creation process is then repeated perpetually(canopy walk) from the previously created centroid until the distance between previous centroid is small enough. All points from the last canopy are then marked, and will not become seed points again. The above will be repeated for all possible seed points."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "Not licensed",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Clustering",
+          "uri": "http://edamontology.org/operation_3432"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/canopy/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm/wiki/Home",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-15T00:35:34.619912+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "HeyHo/mgs-canopy-algorithm",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm"
+          },
+          "html": {
+            "href": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7Bc0c46771-d839-4d11-a3e6-7fd11eb685e6%7D?ts=c_plus_plus"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:HeyHo/mgs-canopy-algorithm.git"
+            }
+          ],
+          "issues": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/issues"
+          },
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/HeyHo/mgs-canopy-algorithm/hooks"
+          }
+        },
+        "name": "MGS Canopy Algorithm",
+        "slug": "mgs-canopy-algorithm",
+        "description": "C/C++ implementation of canopy clustering algorithm for identifying metagenomic-species",
+        "scm": "git",
+        "website": "",
+        "owner": {
+          "display_name": "Piotr Dworzyński",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bea35c2e2-6d5b-4475-95d3-0b221e728419%7D"
+            },
+            "avatar": {
+              "href": "https://secure.gravatar.com/avatar/945a8a83ef71410db62cd8291d5b26cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FPD-0.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bea35c2e2-6d5b-4475-95d3-0b221e728419%7D/"
+            }
+          },
+          "type": "user",
+          "uuid": "{ea35c2e2-6d5b-4475-95d3-0b221e728419}",
+          "account_id": "557058:44f56edc-1fc6-4f58-bffc-b2717e05a0c3",
+          "nickname": "HeyHo"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{ea35c2e2-6d5b-4475-95d3-0b221e728419}",
+          "name": "Piotr Dworzynski",
+          "slug": "HeyHo",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/HeyHo/avatar/?ts=1543461226"
+            },
+            "html": {
+              "href": "https://bitbucket.org/HeyHo/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/HeyHo"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "PROJ",
+          "uuid": "{7c492323-97c3-4cd1-9e18-acc7a26d38c5}",
+          "name": "Untitled project",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/HeyHo/projects/PROJ"
+            },
+            "html": {
+              "href": "https://bitbucket.org/HeyHo/workspace/projects/PROJ"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/HeyHo/workspace/projects/PROJ/avatar/32?ts=1543461226"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2012-10-29T11:34:00.711059+00:00",
+        "updated_on": "2020-12-08T13:23:46.779531+00:00",
+        "size": 1608792,
+        "language": "c++",
+        "uuid": "{c0c46771-d839-4d11-a3e6-7fd11eb685e6}",
+        "mainbranch": {
+          "name": "master",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": true,
+        "has_wiki": true
+      }
+    }
+  ]
+}

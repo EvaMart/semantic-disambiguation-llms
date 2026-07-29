@@ -1,0 +1,132 @@
+{
+  "case_id": "manorm__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/manorm/cmd/None",
+    "created_at": "2025-04-02T12:03:38.690307",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:12:14.838712",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/manorm/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "manorm",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MAnorm"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Simple and effective method for quantitative comparison of ChIP-Seq data sets describing transcription factor binding sites and epigenetic modifications."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm#Downloads",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "zhangyij@gmail.com",
+          "maintainer": false,
+          "url": "http://bioinfo.sibs.ac.cn/zhanglab/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "GWAS study",
+          "uri": "http://edamontology.org/topic_3517"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein-nucleic acid interaction analysis",
+          "uri": "http://edamontology.org/operation_0389"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8289910e2f3aa0b3b7d91"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/manorm/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:44:02.602180+00:00",
+      "content": "ChIP-Seq is widely used to characterize genome-wide binding patterns of transcription factors and other chromatin-associated proteins. Although comparison of ChIP-Seq data sets is critical for understanding cell type-dependent and cell state-specific binding, and thus the study of cell-specific gene regulation, few quantitative approaches have been developed. Here, we present a simple and effective method, MAnorm, for quantitative comparison of ChIP-Seq data sets describing transcription factor binding sites and epigenetic modifications. The quantitative binding differences inferred by MAnorm showed strong correlation with both the changes in expression of target genes and the binding of cell type-specific regulators.\n[Shao Z, Zhang Y, Yuan GC, Orkin SH, Waxman DJ.(2012)MAnorm: a robust model for quantitative comparison of ChIP-Seq data sets.Genome Biol.Mar 16;13(3):R16.](http://genomebiology.com/2012/13/3/R16/abstract)\n**1. Assumptions**\n**First**\n, we assume the true intensities of most common peaks are the same between two ChIP-Seq samples. This assumption is valid when the binding regions represented by the common peaks show a much higher level of co-localization between samples than that expected at random, and thus binding at the common peaks should be determined by similar mechanisms and exhibit similar global binding intensity between samples.\n**Second**\n, the observed differences in sequence read density in common peaks are presumed to reflect the scaling relationship of ChIP-Seq signals between two samples, which can thus be applied to all peaks.\n**2. Workflow**\n<http://genomebiology.com/2012/13/3/R16/figure/F1>\n**1. Quantitative comparison of binding difference with target gene expression change.**\n<http://genomebiology.com/2012/13/3/R16/figure/F3>\n**2. Searching for potential cell line-specific co-factors that contribute to differential binding.**\n<http://genomebiology.com/2012/13/3/R16/figure/F4>\nWe thank Aarathi Sugathan (Boston University) for sharing ideas and scripts during MAnorm BASH/R package development; we also thank Andy Rampersaud (Boston University), Drs. Jian Xu and Han Xu (Dana-Farber Cancer Institute) for many useful discussions and suggestions during the course of this study."
+    },
+    {
+      "url": "http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm#Downloads",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:44:06.027419+00:00",
+      "content": "ChIP-Seq is widely used to characterize genome-wide binding patterns of transcription factors and other chromatin-associated proteins. Although comparison of ChIP-Seq data sets is critical for understanding cell type-dependent and cell state-specific binding, and thus the study of cell-specific gene regulation, few quantitative approaches have been developed. Here, we present a simple and effective method, MAnorm, for quantitative comparison of ChIP-Seq data sets describing transcription factor binding sites and epigenetic modifications. The quantitative binding differences inferred by MAnorm showed strong correlation with both the changes in expression of target genes and the binding of cell type-specific regulators.\n[Shao Z, Zhang Y, Yuan GC, Orkin SH, Waxman DJ.(2012)MAnorm: a robust model for quantitative comparison of ChIP-Seq data sets.Genome Biol.Mar 16;13(3):R16.](http://genomebiology.com/2012/13/3/R16/abstract)\n**1. Assumptions**\n**First**\n, we assume the true intensities of most common peaks are the same between two ChIP-Seq samples. This assumption is valid when the binding regions represented by the common peaks show a much higher level of co-localization between samples than that expected at random, and thus binding at the common peaks should be determined by similar mechanisms and exhibit similar global binding intensity between samples.\n**Second**\n, the observed differences in sequence read density in common peaks are presumed to reflect the scaling relationship of ChIP-Seq signals between two samples, which can thus be applied to all peaks.\n**2. Workflow**\n<http://genomebiology.com/2012/13/3/R16/figure/F1>\n**1. Quantitative comparison of binding difference with target gene expression change.**\n<http://genomebiology.com/2012/13/3/R16/figure/F3>\n**2. Searching for potential cell line-specific co-factors that contribute to differential binding.**\n<http://genomebiology.com/2012/13/3/R16/figure/F4>\nWe thank Aarathi Sugathan (Boston University) for sharing ideas and scripts during MAnorm BASH/R package development; we also thank Andy Rampersaud (Boston University), Drs. Jian Xu and Han Xu (Dana-Farber Cancer Institute) for many useful discussions and suggestions during the course of this study."
+    }
+  ]
+}

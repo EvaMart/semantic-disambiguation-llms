@@ -1,0 +1,68 @@
+{
+  "case_id": "pbccs__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/pbccs/cmd/0.1.0,toolshed/pbccs/cmd/0.1.0",
+    "data": {
+      "name": "pbccs",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.1.0"
+      ],
+      "label": [
+        "CCS"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Generate accurate consensus sequences from subreads."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**Generate Highly Accurate Single-Molecule Consensus Reads (CCS) Overview**\n\nCCS combines multiple subreads of the same SMRTbell molecule using a statistical model to produce one highly accurate consensus sequence, also called a HiFi read, along with base quality values. This tool powers the Circular Consensus Sequencing workflow in SMRT Link.\n\n\nCCS works with PacBio subreads bam (subreads.bam) files. For more information about this file format, see here_\n\n.. _here: https://ccs.how/how-does-ccs-work.html\n    \n\nFor detailed information on psp-gen, click here_, or view the license_.\n\n.. _here: https://github.com/nlhepler/pbccs\n.. _license: https://github.com/nlhepler/pbccs/blob/master/LICENSE\n\n**Command Documentation**\n\nCCS will generate consensus sequence.\n\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e6c27e4737f0977933715b"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,139 @@
+{
+  "case_id": "haploview__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/haploview/None/None",
+    "created_at": "2025-04-02T15:43:11.882553",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:34:28.729678",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/haploview//",
+        "source_url": "https://sourceforge.net/projects/haploview"
+      }
+    ],
+    "data": {
+      "name": "haploview",
+      "type": null,
+      "version": [],
+      "label": [
+        "haploview"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.broad.mit.edu/mpg/haploview/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/haploview"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/haploview",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "HaploView is a Java based tool for use by biologists in the study of genetic haplotype data.\nIt provides a quick, easy interface to many common tasks involved in such analyses. Please go to the homepage below for the latest version!."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/haploview/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.broad.mit.edu/mpg/haploview/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:13:44.164392+00:00",
+      "content": "### Overview\nHaploview is designed to simplify and expedite the process of haplotype analysis by providing a common interface to several tasks relating to such analyses. Haploview currently supports the following functionalities:\n* LD & haplotype block analysis\n* haplotype population frequency estimation\n* single SNP and haplotype association tests\n* permutation testing for association significance\n* implementation of Paul de Bakker's_[Tagger](/mpg/tagger/)_tag SNP selection algorithm.\n* automatic download of phased genotype data from HapMap\n* visualization and plotting of_[PLINK](http://pngu.mgh.harvard.edu/%7Epurcell/plink/)_whole genome association results including advanced filtering options\nHaploview is fully compatible with data dumps from the\n[HapMap project](http://www.hapmap.org/)\nand the\n[Perlegen Genotype Browser](http://genome.perlegen.com/)\n. It can analyze thousands of SNPs (tens of thousands in command line mode) in thousands of individuals.\nThe best way to become familiar with Haploview is to get the software and go through the\n**[tutorial](http://www.broadinstitute.org/haploview/tutorial)**\n. Additional information is available on the\n**[documentation](http://www.broadinstitute.org/haploview/user-manual)**\npage.\n**Broad Institute Users:**\nYou may run the newest version of the program without administrator privileges on your computer by saving the\n**[Haploview.jar](/ftp/pub/mpg/haploview/Haploview.jar)**\nfile to your local user folder and double clicking on it.\n### Questions and Help Requests\nHaploview is currently on a development and support freeze and so there is no help provided. The team is currently looking at a variety of options in order to provide support for the software.\n### Credits\nHaploview was developed in and is maintained by Mark Daly's lab at the\n**[Broad Institute](/)**\nby Jeffrey Barrett, David Bender, Julian Maller, and Jesse Whitworth.\n* The design of the LD and haplotype interfaces is the work of**Ben Fry**at the**[MIT MediaLab](http://acg.media.mit.edu/people/fry)**.\n* Thanks to**Andrew Kirby and Hin-Tak Leung**for code contributions.\n* Thanks to**Itsik Pe'er and Paul de Bakker**for their extensive contributions to methods development and testing.\n* Hardy-Weinberg calculation code courtesy of**Goncalo Abecasis**and**Jan Wigginton**at the**[University of Michigan Center for Statistical Genetics](http://www.sph.umich.edu/csg/index.html)**\n* The r2and alternative D' color schemes are the work of**Will Fitzhugh**.\n* The interface to the HapMap GBrowse track is courtesy of**Simon Twigger**.\n* **[PLINK](http://pngu.mgh.harvard.edu/%7Epurcell/plink/)**is the work of**Shaun Purcell**at the Center for Human Genetic Research of Massachusetts General Hospital.\n* **[GeneCruiser](http://genecruiser.broad.mit.edu/)**is the work of**The GeneCruiser Team**at the Broad Institute of MIT and Harvard.\n### Source Code\nHaploview is an open source project hosted by\n**[SourceForge](http://sf.net/)**\n. The source can be downloaded at the SourceForge\n**[project site](http://sf.net/projects/haploview/)**\n.\n### Citation\nHaploview can be cited with the following\n**[paper](http://bioinformatics.oupjournals.org/cgi/content/full/bth457?ijkey=54SiAdNbKzbNg&keytype=ref)**\n:\n_Barrett JC, Fry B, Maller J, Daly MJ. Haploview: analysis and visualization of LD and haplotype maps. Bioinformatics. 2005 Jan 15 [PubMed ID: 15297300]_\nInformation about the exact test for HW can be found in the following paper:\n_Wigginton JE, Cutler DJ, Abecasis GR. A note on exact tests of Hardy-Weinberg equilibrium. Am J Hum Genet. 2005 May;76(5):887-93._\nInformation about parenTDT can be found in the following paper:\n_Purcell S, Sham P, Daly MJ. Parental phenotypes in family-based association analysis._\n_Am J Hum Genet. 2005 Feb;76(2):249-59._\nFor a general listing of papers that mention Haploview can be found\n**[HERE](http://scholar.google.com/scholar?q=haploview&hl=en&btnG=Search)**\n.\n_This will link directly to Google Scholar._"
+    },
+    {
+      "url": "https://sourceforge.net/projects/haploview",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T22:13:47.853950+00:00",
+      "project_metadata": {
+        "description": "HaploView is a Java based tool for use by biologists in the study of genetic haplotype data.\nIt provides a quick, easy interface to many common tasks involved in such analyses. Please go to the homepage below for the latest version!",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fhaploview%2F",
+              "/p/haploview/activity/",
+              "/p/haploview/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nMIT License",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow HaploView\nHaploView Web Site",
+            "hrefs": [
+              "http://www.broad.mit.edu/mpg/haploview/"
+            ]
+          },
+          {
+            "text": "User Ratings\n5.0\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n1\n0\n0\n0\n0\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\ndanieljohnson2\nPosted 2013-06-07\nEasy for use.\n1\nuser\nfound this review helpful.\nRead more reviews >",
+            "hrefs": [
+              "#",
+              "/projects/haploview/reviews/#reviews"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nLanguages\nEnglish\nIntended Audience\nScience/Research\nProgramming Language\nJava\nRelated Categories\nJava Bio-Informatics Software\nRegistered\n2002-09-11",
+            "hrefs": [
+              "/directory/java/",
+              "/directory/bio-informatics/java/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

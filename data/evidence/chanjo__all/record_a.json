@@ -1,0 +1,279 @@
+{
+  "case_id": "chanjo__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/chanjo/lib/None",
+    "created_at": "2025-04-02T11:53:10.862373",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:16:28.465900",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/chanjo/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "chanjo",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Chanjo"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/Clinical-Genomics/chanjo"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Chanjo is coverage analysis for clinical sequencing. It's implemented in Python with a command line interface that adheres to UNIX pipeline philosophy. Chanjo leverages Sambamba to annotate coverage and completeness for a general BED-file. The output can then easily to loaded into a SQL database that enables investigation of coverage across regions and samples. The database also works as an API to downstream tools like the Chanjo Coverage Report generator."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Måns Magnusson",
+          "email": "mans.magnusson@scilifelab.se",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Whole genome sequencing",
+          "uri": "http://edamontology.org/topic_3673"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Aggregation",
+          "uri": "http://edamontology.org/operation_3436"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Query and retrieval",
+          "uri": "http://edamontology.org/operation_0224"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bd60b57beba26405cdd4"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/chanjo/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/Clinical-Genomics/chanjo",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:57:33.772402+00:00",
+      "repo_metadata": {
+        "id": 11200045,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMTIwMDA0NQ==",
+        "name": "chanjo",
+        "full_name": "Clinical-Genomics/chanjo",
+        "private": false,
+        "owner": {
+          "login": "Clinical-Genomics",
+          "id": 6412433,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjY0MTI0MzM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6412433?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Clinical-Genomics",
+          "html_url": "https://github.com/Clinical-Genomics",
+          "followers_url": "https://api.github.com/users/Clinical-Genomics/followers",
+          "following_url": "https://api.github.com/users/Clinical-Genomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Clinical-Genomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Clinical-Genomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Clinical-Genomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/Clinical-Genomics/orgs",
+          "repos_url": "https://api.github.com/users/Clinical-Genomics/repos",
+          "events_url": "https://api.github.com/users/Clinical-Genomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Clinical-Genomics/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Clinical-Genomics/chanjo",
+        "description": "Chanjo provides a better way to analyze coverage data in clinical sequencing.",
+        "fork": false,
+        "url": "https://api.github.com/repos/Clinical-Genomics/chanjo",
+        "forks_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/forks",
+        "keys_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/teams",
+        "hooks_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/hooks",
+        "issue_events_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/events",
+        "assignees_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/tags",
+        "blobs_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/languages",
+        "stargazers_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/stargazers",
+        "contributors_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/contributors",
+        "subscribers_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/subscribers",
+        "subscription_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/subscription",
+        "commits_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/merges",
+        "archive_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/downloads",
+        "issues_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Clinical-Genomics/chanjo/deployments",
+        "created_at": "2013-07-05T13:22:17Z",
+        "updated_at": "2026-05-08T08:05:21Z",
+        "pushed_at": "2026-05-08T13:25:42Z",
+        "git_url": "git://github.com/Clinical-Genomics/chanjo.git",
+        "ssh_url": "git@github.com:Clinical-Genomics/chanjo.git",
+        "clone_url": "https://github.com/Clinical-Genomics/chanjo.git",
+        "svn_url": "https://github.com/Clinical-Genomics/chanjo",
+        "homepage": "https://clinical-genomics.github.io/chanjo/",
+        "size": 15454,
+        "stargazers_count": 50,
+        "watchers_count": 50,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": false,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 12,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 34,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioconda",
+          "coverage",
+          "genomics",
+          "python",
+          "sambamba",
+          "sql"
+        ],
+        "visibility": "public",
+        "forks": 12,
+        "open_issues": 34,
+        "watchers": 50,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "Clinical-Genomics",
+          "id": 6412433,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjY0MTI0MzM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6412433?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Clinical-Genomics",
+          "html_url": "https://github.com/Clinical-Genomics",
+          "followers_url": "https://api.github.com/users/Clinical-Genomics/followers",
+          "following_url": "https://api.github.com/users/Clinical-Genomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Clinical-Genomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Clinical-Genomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Clinical-Genomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/Clinical-Genomics/orgs",
+          "repos_url": "https://api.github.com/users/Clinical-Genomics/repos",
+          "events_url": "https://api.github.com/users/Clinical-Genomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Clinical-Genomics/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 12,
+        "subscribers_count": 8
+      },
+      "readme_content": "<p align=\"center\">\n  <a href=\"https://github.com/Clinical-Genomics/chanjo\">\n    <img height=\"235\" width=\"244\" src=\"docs/assets/logo.png\"/>\n  </a>\n</p>\n\n# Chanjo \n![Docker build - GitHub](https://github.com/Clinical-Genomics/chanjo/actions/workflows/docker_build_n_publish.yml/badge.svg)\n[![PyPI version](https://badge.fury.io/py/chanjo.svg)](https://badge.fury.io/py/chanjo)\n[![Coverage Status](https://coveralls.io/repos/github/Clinical-Genomics/chanjo/badge.svg?branch=master)](https://coveralls.io/github/Clinical-Genomics/chanjo?branch=master)\n\n\nChanjo is coverage analysis for clinical sequencing. It's implemented in Python\nwith a command line interface that adheres to [UNIX pipeline philosophy][unix].\n\nIf you find chanjo useful in your project, please cite the [article][publication].\n\n## Installation\nChanjo is distributed through `pip`. Install the latest stable release by\nrunning:\n\n```bash\npip install chanjo\n```\n\n... or locally for development:\n\n```bash\ngit clone https://github.com/Clinical-Genomics/chanjo.git\ncd chanjo\nconda install --channel bioconda sambamba\npip install -r requirements-dev.txt --editable .\n```\n\n## Usage\nChanjo exposes a decomposable command line interface with a nifty config file\nimplementation.\n\n```bash\nchanjo init --setup\nchanjo load /path/to/sambamba.output.bed\nchanjo calculate mean\n{\"metrics\": {\"completeness_10\": 90.92, \"mean_coverage\": 193.85}, \"sample_id\": \"sample1\"}\n```\n\n## Docker\n\nWhen running the dockerized version of [Chanjo](https://hub.docker.com/r/clinicalgenomics/chanjo) the setup process is slightly different. Chanjo depends on a configuration file `config.yaml` and either a sqlite database `chanjo.coverage.sqlite3` or a `MySQL database`, which are created at initialization. For convenience, we provide a docker-compose file containing a mariadb (MySQL-based) service and the chanjo-command line that can be used to set up a demo instance of Chanjo.\nSince the database set up (chanjo init command) and sample data insertion are executed by two distinct instances of the same service (chanjo-cli), Docker [volumes](https://docs.docker.com/storage/volumes/) must be used to make sure that the database instance has data continuity during the two steps.\nThe following examples demonstrate how to set up Chanjo using the docker-compose file using the default definition of exons (init demo files are present in folder `chanjo/init/demo-files`). The config file and the creted database will be stored on the host in a folder named `data`, which is mirrored by folder `/home/worker/data` in the chanjo container . Other exon definitions can be used by mounting them to the container.\n\n### Example with MySQL-based database (MariaDB)\n\n```bash\n# Build a docker image\ndocker-compose build\n```\n```bash\n# Set up chanjo and populate demo database with exons definitions\ndocker-compose run --rm -v \"${PWD}/data:/home/worker/data\" -v \"${PWD}/data/database:/home/worker/data/database\" chanjo-cli bash -c \"chanjo -d mysql+pymysql://chanjoUser:chanjoPassword@mariadb/chanjo4_test init --auto /home/worker/data && chanjo --config /home/worker/data/chanjo.yaml link /home/worker/data/hgnc.grch37p13.exons.bed\"\n```\nThis initial step will create a `data` folder containing 2 files:\n- hgnc.grch37p13.exons.bed --> Exons definitions\n- chanjo.yaml --> Contains the database URI, so in the next step you can use this config file instead of `-d mysql+pymysql://chanjoUser:chanjoPassword@mariadb/chanjo4_test`\n\n```bash\n# Load sample\ndocker-compose run --rm -v \"${PWD}/data:/home/worker/data\" -v \"${PWD}/data/database:/home/worker/data/database\" chanjo-cli bash -c \"chanjo --config /home/worker/data/chanjo.yaml load /home/worker/app/chanjo/init/demo-files/sample1.coverage.bed\"\n```\n\n### Example with SQLite database\n\n```bash\n# setup chanjo and save populate demo database with exon definitions\ndocker-compose run --rm -v \"${PWD}/data:/home/worker/data\" -v \"${PWD}/data/database:/home/worker/data/database\" chanjo-cli bash -c \"chanjo init --auto /home/worker/data && chanjo --config /home/worker/data/chanjo.yaml link /home/worker/data/hgnc.grch37p13.exons.bed\"\n# load sample\ndocker-compose run --rm -v \"${PWD}/data/chanjo.coverage.sqlite3:/home/worker/app/chanjo.coverage.sqlite3\" -v \"${PWD}/data:/home/worker/data\" chanjo-cli bash -c \"chanjo --config /home/worker/data/chanjo.yaml load /home/worker/app/chanjo/init/demo-files/sample1.coverage.bed\"\n\n## Documentation\nRead the Docs is hosting the [official documentation][docs].\n\nIf you are looking to learn more about handling sequence coverage data in\nclinical sequencing, feel free to download and skim through my own\n[Master's thesis][thesis] and article references.\n\n## Features\n\n### What Chanjo does\nChanjo leverages [Sambamba][sambamba] to annotate coverage and completeness\nfor a general BED-file. The output can then easily to loaded into a SQL\ndatabase that enables investigation of coverage across regions and samples.\nThe database also works as an API to downstream tools like the Chanjo\nCoverage Report generator.\n\n### What Chanjo doesn't\nChanjo is not the right choice if you care about coverage for every base across\nthe entire genome. Detailed histograms is something [BEDTools][bedtools]\nalready handles with confidence.\n\n## Contributors\n-   Robin Andeer ([robinandeer](https://github.com/robinandeer))\n-   Luca Beltrame ([lbeltrame](https://github.com/lbeltrame))\n-   John Kern ([kern3020](https://github.com/kern3020))\n-   Måns Magnusson ([moonso](https://github.com/moonso))\n-   Patrik Grenfeldt ([patrikgrenfeldt](https://github.com/patrikgrenfeldt))\n\n## License\nMIT. See the [LICENSE](LICENSE) file for more details.\n\n## Contributing\nAnyone can help make this project better - read [CONTRIBUTION](CONTRIBUTION.md)\nto get started!\n\n[bedtools]: http://bedtools.readthedocs.org/en/latest/\n[docs]: https://clinical-genomics.github.io/chanjo/\n[publication]: https://f1000research.com/articles/9-615/v1\n[sambamba]: http://lomereiter.github.io/sambamba/\n[thesis]: https://s3.amazonaws.com/tudo/chanjo/RobinAndeerMastersThesisFinal_2013.pdf\n[unix]: http://en.wikipedia.org/wiki/Unix_philosophy\n\n"
+    }
+  ]
+}

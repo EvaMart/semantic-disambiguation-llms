@@ -1,0 +1,248 @@
+{
+  "case_id": "enrichdo__lib",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/enrichdo/lib/1.1.1",
+    "created_at": "2025-08-26T15:31:48.218487",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:25:50.314576",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/enrichdo/lib/1.1.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "enrichdo",
+      "type": "lib",
+      "version": [
+        "1.1.1"
+      ],
+      "label": [
+        "EnrichDO"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/liangcheng-hrbmu/EnrichDO"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Global Weighted Model for Disease Ontology Enrichment Analysis. EnrichDO was based on the latest annotations of the human genome with DO terms, and double weighted the annotated genes. On one hand, to reinforce the saliency of direct gene-DO annotations, different initial weights were assigned to directly annotated genes and indirectly annotated genes, respectively. On the other hand, to detect locally most significant node between the parent and its children, less significant nodes were dynamically down-weighted."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "enrichdo"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Document format",
+          "uri": "http://edamontology.org/format_3507",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Gene ID (NCBI)",
+            "uri": "http://edamontology.org/data_1027"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Document format",
+          "uri": "http://edamontology.org/format_3507",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Ontology data",
+            "uri": "http://edamontology.org/data_2353"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://www.bioconductor.org/packages/devel/bioc/html/EnrichDO.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Enrichment analysis",
+          "uri": "http://edamontology.org/operation_3501"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/enrichdo/lib/1.1.1"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/liangcheng-hrbmu/EnrichDO",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:42:45.529660+00:00",
+      "repo_metadata": {
+        "id": 811708810,
+        "node_id": "R_kgDOMGGxig",
+        "name": "EnrichDO",
+        "full_name": "liangcheng-hrbmu/EnrichDO",
+        "private": false,
+        "owner": {
+          "login": "liangcheng-hrbmu",
+          "id": 15272581,
+          "node_id": "MDQ6VXNlcjE1MjcyNTgx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/15272581?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/liangcheng-hrbmu",
+          "html_url": "https://github.com/liangcheng-hrbmu",
+          "followers_url": "https://api.github.com/users/liangcheng-hrbmu/followers",
+          "following_url": "https://api.github.com/users/liangcheng-hrbmu/following{/other_user}",
+          "gists_url": "https://api.github.com/users/liangcheng-hrbmu/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/liangcheng-hrbmu/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/liangcheng-hrbmu/subscriptions",
+          "organizations_url": "https://api.github.com/users/liangcheng-hrbmu/orgs",
+          "repos_url": "https://api.github.com/users/liangcheng-hrbmu/repos",
+          "events_url": "https://api.github.com/users/liangcheng-hrbmu/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/liangcheng-hrbmu/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/liangcheng-hrbmu/EnrichDO",
+        "description": "a Bioinformatics Tool for Annotating and Enrichment Analysis with Disease Ontology",
+        "fork": false,
+        "url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO",
+        "forks_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/forks",
+        "keys_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/teams",
+        "hooks_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/hooks",
+        "issue_events_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/events",
+        "assignees_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/tags",
+        "blobs_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/languages",
+        "stargazers_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/stargazers",
+        "contributors_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/contributors",
+        "subscribers_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/subscribers",
+        "subscription_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/subscription",
+        "commits_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/merges",
+        "archive_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/downloads",
+        "issues_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/labels{/name}",
+        "releases_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/liangcheng-hrbmu/EnrichDO/deployments",
+        "created_at": "2024-06-07T06:30:24Z",
+        "updated_at": "2026-04-03T07:14:13Z",
+        "pushed_at": "2026-04-03T07:14:08Z",
+        "git_url": "git://github.com/liangcheng-hrbmu/EnrichDO.git",
+        "ssh_url": "git@github.com:liangcheng-hrbmu/EnrichDO.git",
+        "clone_url": "https://github.com/liangcheng-hrbmu/EnrichDO.git",
+        "svn_url": "https://github.com/liangcheng-hrbmu/EnrichDO",
+        "homepage": null,
+        "size": 9103,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 1,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "# EnrichDO\n\n***EnrichDO*** is a double weighted iterative model by integrating the DO graph topology on a global scale. It was based on the latest annotations of the human genome with DO terms, and double weighted the annotated protein-coding genes. On one hand, to reinforce the saliency of direct gene-DO annotations, different initial weights were assigned to directly annotated genes and indirectly annotated genes, respectively. On the other hand, to detect locally most significant node between the parent and its children, less significant nodes were dynamically down-weighted.\n\n***EnrichDO*** exhibits higher accuracy that often yield more specific significant DO terms, which alleviate the over enriched problem. The input data are the protein-coding genes of the human genome, using the ENTREZID format of NCBI.\n\n## Licenses\n\n- **Code/Software**: Licensed under the [MIT License](LICENSE)\n- **Data files**: Released under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) (CC0) waiver\n\n## Installation\n\nTo install this package, start R (version \"4.4\"), BiocManager (version \"3.20\") and enter:\n\n``` r\nif (!require(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\n\n##Release version\nBiocManager::install(\"EnrichDO\")\n\n\n## Devel version\nBiocManager::install(version='devel')\nBiocManager::install(\"EnrichDO\")\n```\n\n**Note:** for other R and BiocManager versions, need to manually download the source code in the Bioconductor website for installation.\n\n## Example\n\nAfter installation, check vignettes with:\n\n``` r\nbrowseVigenttes(\"EnrichDO\")\n```\n\n**Run cases** are stored in inst/scripts/EnrichDO_exampleTest.R\n\nThe **input data case** is stored at inst/extdata/Alzheimer_curated.csv\n\n**Output example** of enrichment result is available in inst/examples/result.txt\n\nThe **thesis data** is in thesisData folder (<https://github.com/liangcheng-hrbmu/EnrichDO/tree/devel/thesisData>) and extdata_interpretation.txt explains the data source.\n"
+    },
+    {
+      "url": "https://www.bioconductor.org/packages/devel/bioc/html/EnrichDO.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:42:46.884742+00:00",
+      "content": "This is the\n**development**\nversion of EnrichDO; for the stable release version, see\n[EnrichDO](/packages/release/bioc/html/EnrichDO.html)\n.\n## a Global Weighted Model for Disease Ontology Enrichment Analysis\n**Bioconductor version:**\nDevelopment (3.24)\nTo implement disease ontology (DO) enrichment analysis, this package is designed and presents a double weighted model based on the latest annotations of the human genome with DO terms, by integrating the DO graph topology on a global scale. This package exhibits high accuracy that it can identify more specific DO terms, which alleviates the over enriched problem. The package includes various statistical models and visualization schemes for discovering the associations between genes and diseases from biological big data.\n**Author:**\nLiang Cheng [aut], Haixiu Yang [aut], Hongyu Fu [aut, cre]\n**Maintainer:**\nHongyu Fu <2287531995 at qq.com>\n**Citation (from within R, entercitation(\"EnrichDO\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(version=\n'devel'\n)\nBiocManager\n::\ninstall\n(\n\"EnrichDO\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"EnrichDO\")\n### Details\nbiocViews\n[Annotation](../../BiocViews.html#___Annotation)\n,\n[GeneSetEnrichment](../../BiocViews.html#___GeneSetEnrichment)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Visualization](../../BiocViews.html#___Visualization)\nVersion\n1.7.0\nIn Bioconductor since\nBioC 3.20 (R-4.4) (1.5 years)\nLicense\nMIT + file\n[LICENSE](../licenses/EnrichDO/LICENSE)\nDepends\nR (>= 4.0.0)\nImports\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[Rgraphviz](../../bioc/html/Rgraphviz.html)\n,\n[hash](http://cran.rstudio.com/web/packages/hash/index.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[graph](../../bioc/html/graph.html)\n,\n[magrittr](http://cran.rstudio.com/web/packages/magrittr/index.html)\n, methods,\n[pheatmap](http://cran.rstudio.com/web/packages/pheatmap/index.html)\n, graphics, utils,\n[purrr](http://cran.rstudio.com/web/packages/purrr/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n, stats\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    }
+  ]
+}

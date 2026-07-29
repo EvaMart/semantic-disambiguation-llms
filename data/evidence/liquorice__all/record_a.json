@@ -1,0 +1,147 @@
+{
+  "case_id": "liquorice__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/liquorice/cmd/None",
+    "created_at": "2025-04-02T12:02:52.102702",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:07:15.070524",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/liquorice/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "liquorice",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "LIQUORICE"
+      ],
+      "links": [],
+      "webpage": [
+        "http://liquorice.computational-epigenetics.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Detection of epigenetic signatures in liquid biopsies based on whole-genome sequencing data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Eleni M Tomazou",
+          "email": "eleni.tomazou@ccri.at",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Peter Peneder",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Christoph Bock",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Whole genome sequencing",
+          "uri": "http://edamontology.org/topic_3673"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence motif recognition",
+          "uri": "http://edamontology.org/operation_0239"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bf33b57beba26405d0af"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/liquorice/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://liquorice.computational-epigenetics.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:08:38.921862+00:00",
+      "content": "# Quickstart\nLIQUORICE\nis a bioinformatic command-line-tool and python package for bias correction and quantification of changes in sequencing coverage around regions of interest in cfDNA WGS datasets.\nLIQUORICE\ncan be used to detect and quantify tissue or cancer-specific epigenetic signatures in liquid biopsies.\nThe tool takes four different files as input:\n* a FASTA file of the reference genome\n* an indexed BAM file containing the aligned paired-end whole-genome sequencing reads of a liquid biopsy sample\n* a BIGWIG mappability file, available for download for hg19 and hg38[here](https://doi.org/10.5281/zenodo.5521424)\n* one or more BED files representing a set of regions of interest (such as DNase I hypersensitivity sites or enhancer regions specific for a tissue or tumor). Read more[here](intro.html#region-sets-anchor).\nYou can install\nLIQUORICE\nlike so (\n[details](intro.html#installation-anchor)\n):\n# to install on Linux\nconda\ncreate\n-n\nLIQUORICE\n-c\nbioconda\n-c\nconda-forge\nliquorice\nray-core\n# to activate the environment\nconda\nactivate\nLIQUORICE\n# or: 'source activate LIQUORICE' for older conda versions\nYou can test\nLIQUORICE\non a small test dataset we provide by following the example below. Please note that the .bam and .bw file used in this example should only be used for testing purposes.\nThey have been processed to keep the file size small.\n# Set desired nr. of cpus\nN_CPUS\n=\n5\n# download and unzip the reference genome and reference mappability file\nwget\nhttps://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/p12/hg38.p12.fa.gz\ngunzip\nhg38.p12.fa.gz\nwget\nhttps://github.com/epigen/LIQUORICE/raw/master/liquorice/data/hg38.p12.fa.fai\nwget\nhttps://github.com/epigen/LIQUORICE/raw/master/liquorice/data/hg38.fa.mappability_100bp.subsetted_for_testdata.bw\n# download .bam file of a healthy control liquid biopsy sample (pre-processed to keep the size small)\nwget\nhttps://github.com/epigen/LIQUORICE/raw/master/liquorice/data/Ctrl_17_testdata.bam\nwget\nhttps://github.com/epigen/LIQUORICE/raw/master/liquorice/data/Ctrl_17_testdata.bam.bai\n# download .bed file for universally accessible DHSs\nwget\nhttps://github.com/epigen/LIQUORICE/raw/master/liquorice/data/universal_DHSs.bed\n# run LIQUORICE\nLIQUORICE\n--bamfile\nCtrl_17_testdata.bam\n--refgenome_fasta\n\"hg38.p12.fa\"\n\\\n--mappability_bigwig\n\"hg38.fa.mappability_100bp.subsetted_for_testdata.bw\"\n\\\n--bedpathlist\n\"universal_DHSs.bed\"\n\\\n--blacklist\n\"hg38\"\n--n_cpus\n\"\n${\nN_CPUS\n}\n\"\n--extend_to\n15000"
+    }
+  ]
+}

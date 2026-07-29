@@ -1,0 +1,256 @@
+{
+  "case_id": "sparse__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/sparse/cmd/1.8.9",
+    "created_at": "2025-04-02T12:42:03.989963",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:57:36.472576",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/sparse/cmd/1.8.9",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "sparse",
+      "type": "cmd",
+      "version": [
+        "1.8.9"
+      ],
+      "label": [
+        "SPARSE"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bioinf.uni-freiburg.de/Software/SPARSE"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Very efficient structure-based alignment of RNAs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "de.NBI"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA-like (text)",
+          "uri": "http://edamontology.org/format_2200",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "RNA sequence",
+            "uri": "http://edamontology.org/data_3495"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "RNA sequence",
+            "uri": "http://edamontology.org/data_3495"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ClustalW format",
+          "uri": "http://edamontology.org/format_1982",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Alignment",
+            "uri": "http://edamontology.org/data_1916"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Alignment",
+            "uri": "http://edamontology.org/data_1916"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Alignment",
+            "uri": "http://edamontology.org/data_1916"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "newick",
+          "uri": "http://edamontology.org/format_1910",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Phylogenetic tree",
+            "uri": "http://edamontology.org/data_0872"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "EPS",
+          "uri": "http://edamontology.org/format_3466",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "RNA structure",
+            "uri": "http://edamontology.org/data_1465"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.bioinf.uni-freiburg.de/Software/SPARSE/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Milad Miladi",
+          "email": "miladim@informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Sebastian Will",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "University Freiburg",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "rnateam",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Rolf Backofen",
+          "email": "rna@rna.informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Sebastian Will",
+          "email": "will@bioinf.uni-leipzig.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rolf Backofen",
+          "email": "rna@rna.informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Sebastian Will",
+          "email": "will@bioinf.uni-leipzig.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure-based sequence alignment",
+          "uri": "http://edamontology.org/operation_0294"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82b0010e2f3aa0b3b921f"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/sparse/cmd/1.8.9"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bioinf.uni-freiburg.de/Software/SPARSE",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:14:36.731983+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://www.bioinf.uni-freiburg.de/Software/SPARSE/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:14:38.312197+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "case_id": "bridger__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/bridger/cmd/None",
+    "created_at": "2025-04-02T11:48:50.335007",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:06:28.567602",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/bridger/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "bridger",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Bridger"
+      ],
+      "links": [],
+      "webpage": [
+        "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "De novo transcriptome assembler for RNA-Seq data. It uses RNA-Seq reads as input in fasta or fastq format, outputs all transcripts in fasta format, without using a reference genome. It works in two steps: First, Bridger partitions the sequence data into many individual splicing graphs, each capturing the full transcriptional complexity at a given gene or no more than a few genes. Then, it uses a rigorous mathematical model called minimum path cover to search an optimal set of paths."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://sourceforge.net/projects/rnaseqassembly/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "BSL-1.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "xhuang@astate.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptome assembly",
+          "uri": "http://edamontology.org/operation_3258"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a89bd3b8acd1a2f9b947"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/bridger/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T18:23:17.289800+00:00",
+      "project_metadata": {
+        "description": null,
+        "sections": []
+      }
+    },
+    {
+      "url": "https://sourceforge.net/projects/rnaseqassembly/",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T18:23:19.923854+00:00",
+      "project_metadata": {
+        "description": null,
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/rnaseqassembly/activity/",
+              "/p/rnaseqassembly/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Frnaseqassembly%2F"
+            ]
+          },
+          {
+            "text": "Follow RNA-Seq Assembly\nRNA-Seq Assembly Web Site",
+            "hrefs": [
+              "https://rnaseqassembly.sourceforge.io/"
+            ]
+          },
+          {
+            "text": "User Ratings\n5.0\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n1\n0\n0\n0\n0\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\nzchang\nPosted 2013-06-26\nBridger is an efficient de novo transcriptome assembler for RNA-Seq data. It expects as input RNA-Seq reads (single or paired) in fasta or fastq format, outputs all transcripts in fasta format, without using a reference genome. Briefly, it works in two steps: First, Bridger partitions the sequence data into many individual splicing graphs, each capturing the full transcriptional complexity at a given gene or no more than a few genes. Then, for each splicing graph, Bridger uses a rigorous mathematical model called minimum path cover to search an optimal set of paths (transcripts) that can be supported by sequence data and could explain all observed splicing events of each locus.\n…\nRead More »\nRead more reviews >",
+            "hrefs": [
+              "/projects/rnaseqassembly/reviews/#reviews",
+              "#"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nRegistered\n2013-01-21",
+            "hrefs": []
+          }
+        ]
+      }
+    }
+  ]
+}

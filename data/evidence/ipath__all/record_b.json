@@ -1,0 +1,322 @@
+{
+  "case_id": "ipath__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-ipath/lib/1.8.0,bioconda_recipes/bioconductor-ipath/lib/1.12.0,bioconductor/ipath/lib/1.13.0,bioconductor/ipath/lib/1.17.0,github/iPath/None/None",
+    "data": {
+      "name": "bioconductor-ipath",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.8.0",
+        "1.13.0",
+        "1.17.0",
+        "1.12.0"
+      ],
+      "label": [
+        "bioconductor-ipath",
+        "iPath"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/iPath",
+        "https://bioconductor.org/packages/3.20/bioc/html/iPath.html",
+        "https://bioconductor.org/packages/3.18/bioc/html/iPath.html"
+      ],
+      "download": [
+        "https://bioarchive.galaxyproject.org/iPath_1.12.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-ipath/bioconductor-ipath_1.12.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/iPath/iPath_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/iPath_1.8.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/iPath/iPath_1.8.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-ipath/bioconductor-ipath_1.8.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/iPath_1.8.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/iPath_1.12.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/iPath",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/suke18/iPath",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioarchive.galaxyproject.org/iPath_1.12.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-ipath/bioconductor-ipath_1.12.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/iPath/iPath_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/iPath_1.8.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/iPath/iPath_1.8.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-ipath/bioconductor-ipath_1.8.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/iPath_1.8.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/iPath_1.12.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "IPath pipeline analysis.",
+        "IPath is the Bioconductor package used for calculating personalized pathway score and test the association with survival outcomes. Abundant single-gene biomarkers have been identified and used in the clinics. However, hundreds of oncogenes or tumor-suppressor genes are involved during the process of tumorigenesis. We believe individual-level expression patterns of pre-defined pathways or gene sets are better biomarkers than single genes. In this study, we devised a computational method named iPath to identify prognostic biomarker pathways, one sample at a time. To test its utility, we conducted a pan-cancer analysis across 14 cancer types from The Cancer Genome Atlas and demonstrated that iPath is capable of identifying highly predictive biomarkers for clinical outcomes, including overall survival, tumor subtypes, and tumor stage classifications. We found that pathway-based biomarkers are more robust and effective than single genes.",
+        "IPath is the Bioconductor package used for calculating personalized pathway score and test the association with survival outcomes.  Abundant single-gene biomarkers have been identified and used in the clinics.  However, hundreds of oncogenes or tumor-suppressor genes are involved during the process of tumorigenesis.  We believe individual-level expression patterns of pre-defined pathways or gene sets are better biomarkers than single genes. In this study, we devised a computational method named iPath to identify prognostic biomarker pathways, one sample at a time. To test its utility, we conducted a pan-cancer analysis across 14 cancer types from The Cancer Genome Atlas and demonstrated that iPath is capable of identifying highly predictive biomarkers for clinical outcomes, including overall survival, tumor subtypes, and tumor stage classifications. We found that pathway-based biomarkers are more robust and effective than single genes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "BiocParallel",
+        "survminer",
+        "r-survminer",
+        "r-survival",
+        "survival",
+        "bioconductor-biocparallel >=1.40.0,<1.41.0",
+        "r-ggpubr",
+        "Rcpp (>= 1.0.5)",
+        "r-mclust",
+        "ggplot2",
+        "r-rcpparmadillo",
+        "stats",
+        "mclust",
+        "R (>= 4.1)",
+        "ggpubr",
+        "matrixStats",
+        "bioconductor-biocparallel >=1.36.0,<1.37.0",
+        "r-matrixstats",
+        "r-base",
+        "r-rcpp >=1.0.5"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-ipath/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-ipath/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Kenong Su",
+          "email": "kenong.su@emory.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Zhaohui Qin",
+          "email": "zhaohui.qin@emory.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Timothy Su",
+          "email": "kenongsu@Timothys-MBP.fios-router.home",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "iPath",
+        "ipath"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/iPath",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:53.323388+00:00",
+      "content": "This is the\n**released**\nversion of iPath; for the devel version, see\n[iPath](/packages/devel/bioc/html/iPath.html)\n.\n## iPath pipeline for detecting perturbed pathways at individual level\n**Bioconductor version:**\nRelease (3.23)\niPath is the Bioconductor package used for calculating personalized pathway score and test the association with survival outcomes. Abundant single-gene biomarkers have been identified and used in the clinics. However, hundreds of oncogenes or tumor-suppressor genes are involved during the process of tumorigenesis. We believe individual-level expression patterns of pre-defined pathways or gene sets are better biomarkers than single genes. In this study, we devised a computational method named iPath to identify prognostic biomarker pathways, one sample at a time. To test its utility, we conducted a pan-cancer analysis across 14 cancer types from The Cancer Genome Atlas and demonstrated that iPath is capable of identifying highly predictive biomarkers for clinical outcomes, including overall survival, tumor subtypes, and tumor stage classifications. We found that pathway-based biomarkers are more robust and effective than single genes.\n**Author:**\nKenong Su [aut, cre], Zhaohui Qin [aut]\n**Maintainer:**\nKenong Su <kenong.su at emory.edu>\n**Citation (from within R, entercitation(\"iPath\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"iPath\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"iPath\")\n### Details\nbiocViews\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[Pathways](../../BiocViews.html#___Pathways)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Survival](../../BiocViews.html#___Survival)\nVersion\n1.18.0\nIn Bioconductor since\nBioC 3.14 (R-4.1) (4.5 years)\nLicense\nGPL-2\nDepends\nR (>= 4.1),\n[mclust](http://cran.rstudio.com/web/packages/mclust/index.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[survival](http://cran.rstudio.com/web/packages/survival/index.html)\nImports\n[Rcpp](http://cran.rstudio.com/web/packages/Rcpp/index.html)\n(>= 1.0.5),\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[ggpubr](http://cran.rstudio.com/web/packages/ggpubr/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[survminer](http://cran.rstudio.com/web/packages/survminer/index.html)\n, stats\nSystem Requirements\nC++11\nURL\n<>\nBug Reports\n[https://github.com/suke18/iPath/issues](https://github.com/suke18/iPath/issues)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/iPath.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:56.158794+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[iPath](/packages/iPath/)\n.\n## iPath pipeline for detecting perturbed pathways at individual level\n**Bioconductor version:**\n3.20\niPath is the Bioconductor package used for calculating personalized pathway score and test the association with survival outcomes. Abundant single-gene biomarkers have been identified and used in the clinics. However, hundreds of oncogenes or tumor-suppressor genes are involved during the process of tumorigenesis. We believe individual-level expression patterns of pre-defined pathways or gene sets are better biomarkers than single genes. In this study, we devised a computational method named iPath to identify prognostic biomarker pathways, one sample at a time. To test its utility, we conducted a pan-cancer analysis across 14 cancer types from The Cancer Genome Atlas and demonstrated that iPath is capable of identifying highly predictive biomarkers for clinical outcomes, including overall survival, tumor subtypes, and tumor stage classifications. We found that pathway-based biomarkers are more robust and effective than single genes.\n**Author:**\nKenong Su [aut, cre], Zhaohui Qin [aut]\n**Maintainer:**\nKenong Su <kenong.su at emory.edu>\n**Citation (from within R, entercitation(\"iPath\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"iPath\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"iPath\")\n### Details\nbiocViews\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[Pathways](../../BiocViews.html#___Pathways)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Survival](../../BiocViews.html#___Survival)\nVersion\n1.12.0\nIn Bioconductor since\nBioC 3.14 (R-4.1) (3.5 years)\nLicense\nGPL-2\nDepends\nR (>= 4.1),\n[mclust](http://cran.rstudio.com/web/packages/mclust/index.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[survival](http://cran.rstudio.com/web/packages/survival/index.html)\nImports\n[Rcpp](http://cran.rstudio.com/web/packages/Rcpp/index.html)\n(>= 1.0.5),\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[ggpubr](http://cran.rstudio.com/web/packages/ggpubr/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[survminer](http://cran.rstudio.com/web/packages/survminer/index.html)\n, stats\nSystem Requirements\nC++11\nURL\n<>\nBug Reports\n[https://github.com/suke18/iPath/issues](https://github.com/suke18/iPath/issues)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/iPath.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:58.533297+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[iPath](/packages/iPath/)\n.\n## iPath pipeline for detecting perturbed pathways at individual level\n**Bioconductor version:**\n3.18\niPath is the Bioconductor package used for calculating personalized pathway score and test the association with survival outcomes. Abundant single-gene biomarkers have been identified and used in the clinics. However, hundreds of oncogenes or tumor-suppressor genes are involved during the process of tumorigenesis. We believe individual-level expression patterns of pre-defined pathways or gene sets are better biomarkers than single genes. In this study, we devised a computational method named iPath to identify prognostic biomarker pathways, one sample at a time. To test its utility, we conducted a pan-cancer analysis across 14 cancer types from The Cancer Genome Atlas and demonstrated that iPath is capable of identifying highly predictive biomarkers for clinical outcomes, including overall survival, tumor subtypes, and tumor stage classifications. We found that pathway-based biomarkers are more robust and effective than single genes.\n**Author:**\nKenong Su [aut, cre], Zhaohui Qin [aut]\n**Maintainer:**\nKenong Su <kenong.su at emory.edu>\n**Citation (from within R, entercitation(\"iPath\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"iPath\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"iPath\")\n### Details\nbiocViews\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[Pathways](../../BiocViews.html#___Pathways)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Survival](../../BiocViews.html#___Survival)\nVersion\n1.8.0\nIn Bioconductor since\nBioC 3.14 (R-4.1) (2.5 years)\nLicense\nGPL-2\nDepends\nR (>= 4.1), mclust,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n, survival\nImports\nRcpp (>= 1.0.5), matrixStats, ggpubr, ggplot2, survminer, stats\nSystem Requirements\nC++11\nURL\n<>\nBug Reports\n[https://github.com/suke18/iPath/issues](https://github.com/suke18/iPath/issues)\nSee More\nSuggests\nrmarkdown,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n, knitr\nLinking To\nRcpp, RcppArmadillo\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/iPath/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/iPath",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:29:01.276459+00:00"
+    },
+    {
+      "url": "https://github.com/suke18/iPath",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:29:02.277636+00:00",
+      "repo_metadata": {
+        "id": 380047189,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzODAwNDcxODk=",
+        "name": "iPath",
+        "full_name": "suke18/iPath",
+        "private": false,
+        "owner": {
+          "login": "suke18",
+          "id": 12088548,
+          "node_id": "MDQ6VXNlcjEyMDg4NTQ4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/12088548?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/suke18",
+          "html_url": "https://github.com/suke18",
+          "followers_url": "https://api.github.com/users/suke18/followers",
+          "following_url": "https://api.github.com/users/suke18/following{/other_user}",
+          "gists_url": "https://api.github.com/users/suke18/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/suke18/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/suke18/subscriptions",
+          "organizations_url": "https://api.github.com/users/suke18/orgs",
+          "repos_url": "https://api.github.com/users/suke18/repos",
+          "events_url": "https://api.github.com/users/suke18/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/suke18/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/suke18/iPath",
+        "description": "iPath pipeline analysis",
+        "fork": false,
+        "url": "https://api.github.com/repos/suke18/iPath",
+        "forks_url": "https://api.github.com/repos/suke18/iPath/forks",
+        "keys_url": "https://api.github.com/repos/suke18/iPath/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/suke18/iPath/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/suke18/iPath/teams",
+        "hooks_url": "https://api.github.com/repos/suke18/iPath/hooks",
+        "issue_events_url": "https://api.github.com/repos/suke18/iPath/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/suke18/iPath/events",
+        "assignees_url": "https://api.github.com/repos/suke18/iPath/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/suke18/iPath/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/suke18/iPath/tags",
+        "blobs_url": "https://api.github.com/repos/suke18/iPath/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/suke18/iPath/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/suke18/iPath/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/suke18/iPath/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/suke18/iPath/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/suke18/iPath/languages",
+        "stargazers_url": "https://api.github.com/repos/suke18/iPath/stargazers",
+        "contributors_url": "https://api.github.com/repos/suke18/iPath/contributors",
+        "subscribers_url": "https://api.github.com/repos/suke18/iPath/subscribers",
+        "subscription_url": "https://api.github.com/repos/suke18/iPath/subscription",
+        "commits_url": "https://api.github.com/repos/suke18/iPath/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/suke18/iPath/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/suke18/iPath/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/suke18/iPath/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/suke18/iPath/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/suke18/iPath/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/suke18/iPath/merges",
+        "archive_url": "https://api.github.com/repos/suke18/iPath/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/suke18/iPath/downloads",
+        "issues_url": "https://api.github.com/repos/suke18/iPath/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/suke18/iPath/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/suke18/iPath/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/suke18/iPath/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/suke18/iPath/labels{/name}",
+        "releases_url": "https://api.github.com/repos/suke18/iPath/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/suke18/iPath/deployments",
+        "created_at": "2021-06-24T20:50:04Z",
+        "updated_at": "2023-03-05T05:14:05Z",
+        "pushed_at": "2021-07-18T21:50:22Z",
+        "git_url": "git://github.com/suke18/iPath.git",
+        "ssh_url": "git@github.com:suke18/iPath.git",
+        "clone_url": "https://github.com/suke18/iPath.git",
+        "svn_url": "https://github.com/suke18/iPath",
+        "homepage": null,
+        "size": 3147,
+        "stargazers_count": 2,
+        "watchers_count": 2,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 3,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 3,
+        "watchers": 2,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": null
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-ipath/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:29:03.617135+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nipath\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nipath\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nipath\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nipath\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nipath\n:\n<\ntag\n>\n(see\n[bioconductor-ipath/tags](https://quay.io/repository/biocontainers/bioconductor-ipath?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-ipath/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-ipath/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "case_id": "dar__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/dar/db/None",
+    "created_at": "2025-08-26T15:30:57.977478",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:23:09.076946",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/dar/db/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "dar",
+      "type": "db",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "DAR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://dar.biocomp.unibo.it/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "DAR is a database mapping disease-associated enzyme into Reactome pathways."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Bologna Biocomputing Group"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "UniProt accession",
+            "uri": "http://edamontology.org/data_3021"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein name",
+            "uri": "http://edamontology.org/data_1009"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Gene name",
+            "uri": "http://edamontology.org/data_2299"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Disease ID",
+            "uri": "http://edamontology.org/data_1150"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Disease name",
+            "uri": "http://edamontology.org/data_3668"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Pathway ID (reactome)",
+            "uri": "http://edamontology.org/data_1155"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "EC number",
+            "uri": "http://edamontology.org/data_1011"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein report",
+            "uri": "http://edamontology.org/data_0896"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://dar.biocomp.unibo.it/help/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "CC-BY-NC-4.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "ELIXIR-ITA-BOLOGNA",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Giulia Babbi",
+          "email": "giulia.babbi@unibo.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Castrense Savojardo",
+          "email": "castrense.savojardo2@unibo.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Pier Luigi Martelli",
+          "email": "pierluigi.martelli@unibo.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rita Casadio",
+          "email": "rita.casadio@unibo.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathology",
+          "uri": "http://edamontology.org/topic_0634"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Human genetics",
+          "uri": "http://edamontology.org/topic_3574"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Rare diseases",
+          "uri": "http://edamontology.org/topic_3325"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Query and retrieval",
+          "uri": "http://edamontology.org/operation_0224"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "68adb711b94758ef79db05b9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/dar/db/None"
+  },
+  "evidence": [
+    {
+      "url": "https://dar.biocomp.unibo.it/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:43:42.151601+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://dar.biocomp.unibo.it/help/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:43:44.175656+00:00",
+      "content": "This section describe how to use the DAR database website. Statistics\n              about data available in DAR can be found in the\n[Statistics page](/statistics/)\n. Data can be\n              downloaded from the\n[Download page](/downloads/)\n.\n#### The DAR home page - search the database\n#### **Figure 1**. The DAR home page search form\nThe\n[DAR home page](/)\n(Figure 1) represents the main access point\n              to the database, allowing the user to make queries by different search fields.\n              In particular, using a selection field, the user can choice to search by the\n              following keys:\n* UniProtKB accession\n* Gene symbol\n* Disease ID (either MONDO, OMIM or Orphanet)\n* Disease name\n* Reactome pathway ID\n* Reactome pathway name\n* Reactome root pathway\n* EC number (either 4- or 1-digit EC number)\nAfter selecting the search field, the user can specifiy the serach value in the text area.\n              All the queries support autocompletion (Figure 2), to help the user properly selecting the input values.\n              The query can be submitted using the\n**Search**\nbutton.\n#### **Figure 2**. The DAR autocompletion\n#### Browse DAR\n#### **Figure 3**. Browse DAR\nThe user can choose to explore the database content by browsing DAR by\n              different entities. Clicking on the\n**BROWSE**\nentry of the menu on top of the page (Figure 3), the user can\n          choose to brwose DAR by:\n* Diseases\n* Reactomes\n* Enzymes\n* EC numbers\nClicking on one of the above browse keys, teh user is redirected to a page containing\n              all entries of the selected type contained in DAR. For instance, in Figure 4 it is shown the\n              Browse by Reactome page. Clicking on the Reactome ID, the user is redirected to the corresponding result page\n              (see next section).\n#### **Figure 4**. Browse DAR by Reactomes\n#### DAR search results\n#### **Figure 5**. DAR result page\nUpon query submission, DAR returns to the user a result page (Figure 5) containing a summary table\n              and the data organized in a tabular format. Each row reports a disease-enzyme association alongside\n              several additional information, including:\n* EC numbers\n* Reactome pathways (both those directly annotated on the gene/protein as well as those obtained expanding the former\n                through the complete Reactome hierarchical tree)\n* Reactome Root names where the annotated pathways map to\n* All Reactions (from Reactome) associated to the enzymes\nFrom the table, clicking on the UniProtKB accession or the gene symbol, the user is redirected on the\n              corresponding UniProtKB page. Clicking on disease ID, Reactome IDs or Reactions, a tooltip opens\n              showing details about all these fields  as well as links to reference resources:\n* Monarch/OMIM/Orphanet for diseases (Figure 6)\n* Reactome web site for pathways (Figure 7)\n* Reactome web site for reactions (Figure 8)\n#### **Figure 6**. The disease tooltip\n#### **Figure 7**. The Reactome tooltip\n#### **Figure 8**. The Reaction tooltip"
+    }
+  ]
+}

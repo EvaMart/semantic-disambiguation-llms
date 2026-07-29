@@ -1,0 +1,136 @@
+{
+  "case_id": "locuszoomr__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/locuszoomr/undefined/None",
+    "created_at": "2026-02-23T16:10:40.823478",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:59:45.342792",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/locuszoomr/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "locuszoomr",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "locuszoomr"
+      ],
+      "links": [],
+      "webpage": [
+        "https://cran.r-project.org/package=locuszoomr"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Locuszoomr is an R package that allows users to generate publication-ready regional gene locus plots similar to the LocusZoom web interface. It leverages the LDlink API and allows integration with Bioconductor databases for gene annotation and provides flexibility for customization."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Myles J Lewis",
+          "email": "myles.lewis@qmul.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "GWAS study",
+          "uri": "http://edamontology.org/topic_3517"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Query and retrieval",
+          "uri": "http://edamontology.org/operation_0224"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome annotation",
+          "uri": "http://edamontology.org/operation_0362"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Scatter plot plotting",
+          "uri": "http://edamontology.org/operation_2940"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6df04393fdfaf890c2ce"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/locuszoomr/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://cran.r-project.org/package=locuszoomr",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:54:31.505879+00:00",
+      "content": "## locuszoomr: Gene Locus Plot with Gene Annotations\nPublication-ready regional gene locus plots similar to those produced by the web interface 'LocusZoom' <\n[https://my.locuszoom.org](https://my.locuszoom.org)\n>, but running locally in R. Genetic or genomic data with gene annotation tracks are plotted via R base graphics, 'ggplot2' or 'plotly', allowing flexibility and easy customisation including laying out multiple locus plots on the same page. It uses the 'LDlink' API <\n[https://ldlink.nih.gov/?tab=apiaccess](https://ldlink.nih.gov/?tab=apiaccess)\n> to query linkage disequilibrium data from the 1000 Genomes Project and can overlay this on plots <\n[doi:10.1093/bioadv/vbaf006](https://doi.org/10.1093%2Fbioadv%2Fvbaf006)\n>.\nVersion:\n0.3.8\nDepends:\nR (≥ 3.5)\nImports:\n[AnnotationFilter](https://www.bioconductor.org/packages/release/bioc/html/AnnotationFilter.html)\n,\n[BiocGenerics](https://www.bioconductor.org/packages/release/bioc/html/BiocGenerics.html)\n,\n[cowplot](../cowplot/index.html)\n,\n[dplyr](../dplyr/index.html)\n,\n[ensembldb](https://www.bioconductor.org/packages/release/bioc/html/ensembldb.html)\n,\n[GenomeInfoDb](https://www.bioconductor.org/packages/release/bioc/html/GenomeInfoDb.html)\n,\n[GenomicRanges](https://www.bioconductor.org/packages/release/bioc/html/GenomicRanges.html)\n,\n[gggrid](../gggrid/index.html)\n,\n[ggplot2](../ggplot2/index.html)\n,\n[ggrepel](../ggrepel/index.html)\n,\n[graphics](../../../doc/manuals/r-patched/packages/graphics/refman/graphics.html)\n,\n[grDevices](../../../doc/manuals/r-patched/packages/grDevices/refman/grDevices.html)\n,\n[grid](../../../doc/manuals/r-patched/packages/grid/refman/grid.html)\n,\n[IRanges](https://www.bioconductor.org/packages/release/bioc/html/IRanges.html)\n,\n[LDlinkR](../LDlinkR/index.html)\n,\n[memoise](../memoise/index.html)\n,\n[plotly](../plotly/index.html)\n,\n[rlang](../rlang/index.html)\n,\n[rtracklayer](https://www.bioconductor.org/packages/release/bioc/html/rtracklayer.html)\n,\n[zoo](../zoo/index.html)\nSuggests:\n[AnnotationHub](https://www.bioconductor.org/packages/release/bioc/html/AnnotationHub.html)\n,\n[EnsDb.Hsapiens.v75](https://www.bioconductor.org/packages/release/data/annotation/html/EnsDb.Hsapiens.v75.html)\n,\n[knitr](../knitr/index.html)\n,\n[rmarkdown](../rmarkdown/index.html)\nPublished:\n2025-03-03\nDOI:\n[10.32614/CRAN.package.locuszoomr](https://doi.org/10.32614/CRAN.package.locuszoomr)\nAuthor:\nMyles Lewis\n<https://orcid.org/0000-0001-9365-5345>\n[aut,\n    cre]\nMaintainer:\nMyles Lewis  <myles.lewis at qmul.ac.uk>\nBugReports:\n[https://github.com/myles-lewis/locuszoomr/issues](https://github.com/myles-lewis/locuszoomr/issues)\nLicense:\n[GPL (≥ 3)](../../licenses/GPL-3)\nURL:\n[https://github.com/myles-lewis/locuszoomr](https://github.com/myles-lewis/locuszoomr)\nNeedsCompilation:\nno\nLanguage:\nen-gb\nCitation:\n[locuszoomr citation info](citation.html)\nMaterials:\n[README](readme/README.html)\n,\n[NEWS](news/news.html)\nCRAN checks:\n[locuszoomr results](../../checks/check_results_locuszoomr.html)\n#### Documentation:\n#### Downloads:\n#### Linking:\nPlease use the canonical form\n[https://CRAN.R-project.org/package=locuszoomr](https://CRAN.R-project.org/package=locuszoomr)\nto link to this page."
+    }
+  ]
+}

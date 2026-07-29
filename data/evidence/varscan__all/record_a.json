@@ -1,0 +1,143 @@
+{
+  "case_id": "varscan__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/varscan/None/None",
+    "created_at": "2025-04-02T15:43:11.360748",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:36:16.460826",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/varscan//",
+        "source_url": "https://sourceforge.net/projects/varscan"
+      }
+    ],
+    "data": {
+      "name": "varscan",
+      "type": null,
+      "version": [],
+      "label": [
+        "varscan"
+      ],
+      "links": [],
+      "webpage": [
+        "http://varscan.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/varscan"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/varscan",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Variant detection in massively parallel sequencing. For one sample, calls SNPs, indels, and consensus genotypes. For tumor-normal pairs, further classifies each variant as Germline, Somatic, or LOH, and also detects somatic copy number changes. THE LATEST VERSION IS AVAILABLE ON GITHUB."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/varscan/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://varscan.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:17:58.777167+00:00",
+      "content": "### IMPORTANT NOTICE\nAs of version 2.4.0 (August 2015), VarScan 2 has moved to\n**GitHub**\n. Please visit:\n[http://dkoboldt.github.io/varscan](http://dkoboldt.github.io/varscan)\nto get the latest version. This site is being maintained for historical/support purposes only.\n## VarScan Overview\nThe advent of massively parallel sequencing technologies has fundamentally changed the study of genetics.  New platforms\nlike the Illumina HiSeq2000 yield unprecedented levels of sequencing throughput. The analysis and interpretation\nof data from\n[next-generation sequencing](http://massgenomics.org)\n(NGS) platforms presents a substantial informatics challenge. VarScan is a platform-independent software tool \ndeveloped at the\n[Genome Institute at Washington University](http://genome.wustl.edu)\nto detect variants in NGS data.\n[Sequencing Platforms and Variant Types](#varscan-platform-variant-types)\n[Why Use VarScan?](#why-use-varscan)\n[Installing VarScan](#install-varscan)\n[Citing VarScan](#cite-varscan)\n[Release Notes and Announcements](#varscan-release-notes)\n### Sequencing Platforms and Variant Types\nVarScan is a platform-independent mutation caller for\n**targeted, exome, and whole-genome**\nresequencing data generated on Illumina, SOLiD, Life/PGM, Roche/454, and similar instruments. The newest version, VarScan 2, is written in Java, so it runs on most operating systems. It can be used to detect different types of variation:\n### Why Use VarScan?\nMost of the published variant callers for next-generation sequencing data employ a probabilistic framework, such as Bayesian statistics, to detect variants and assess confidence in them. These approaches generally work quite well, but can be confounded by numerous factors such as\n**extreme read depth, pooled samples, and contaminated or impure samples**\n. In contrast, VarScan employs a robust\n**heuristic/statistic**\napproach to call variants that meet desired thresholds for read depth, base quality, variant allele frequency, and statistical significance.\nVarScan is under continued development and improvement at a\n**leading genome center**\nwith early access to new sequencing technologies, substantial computing resources, immense public/private datasets, and established expertise in sequencing, genetics, and genomics.\n#### Detecting Subclonal Mutations\nA 2013 study by Stead et al evaluated several somatic mutation callers including MuTect, Strelka, and VarScan2. They found that\n**[VarScan2 performed best overall](http://www.ncbi.nlm.nih.gov/pubmed/23766071)**\nwith sequencing depths of 100x, 250x, 500x and 1000x required to accurately identify variants present at 10%, 5%, 2.5% and 1% respectively.\n### Installing VarScan\nThe new release (VarScan 2) is written in Java and thus runs \non any operating system (Linux, UNIX, Mac OSX, even Windows) through the Java Virtual Machine. To install it, \nyou must\n[download the VarScan JAR file](https://sourceforge.net/projects/varscan/files/)\nfrom SourceForge. Then, run VarScan from the command line:\njava -jar VarScan.jar\nUsage information will be displayed.\nFor details on using VarScan, please see the\n[User's Manual](doc/index.html)\n.\n### Citing VarScan\nPlease note the version number, and cite the publications below with URL to cite VarScan:\n**VarScan 1:**\nKoboldt DC, Chen K, Wylie T, Larson DE, McLellan MD, Mardis ER, Weinstock GM, Wilson RK, & Ding L (2009). VarScan: variant detection in massively parallel sequencing of individual and pooled samples.\nBioinformatics (Oxford, England), 25\n(17), 2283-5 PMID:\n[19542151](http://www.ncbi.nlm.nih.gov/pubmed/19542151)\n**VarScan 2:**\nKoboldt, D., Zhang, Q., Larson, D., Shen, D., McLellan, M., Lin, L., Miller, C., Mardis, E., Ding, L., & Wilson, R. (2012). VarScan 2: Somatic mutation and copy number alteration discovery in cancer by exome sequencing\nGenome Research\nDOI:\n[10.1101/gr.129684.111](http://dx.doi.org/10.1101/gr.129684.111)\n**URL:**\nhttp://varscan.sourceforge.net\n### Release Notes\n04-29-2015\nVarScan v2.3.8 released\nwith\nfpfilter integration\n. This expands and replaces the functionality\nof the fpfilter.pl accessory script.\n07-15-2014\nVarScan v2.3.7 released\nwith\nSAMtools 0-depth fixes\n. This should address crashes or \nmissing columns due to sites with 0 depth in the SAMtools mpileup output.\n01-30-2013\nVarScan v2.3.4 released\nwith\nbetter VCF compatibility\n. You can now specify a file of ordered sample names for multi-sample variant calling.\n08-09-2012\nVarScan v2.3.1 released\nwith bug fixes,\nextended VCF compatibility, and more copynumber calling features.\n. Multi-sample VCF output now has\n[quality scores](germline-calling.html#variant-quality-score)\n.\n05-01-2012\nVarScan v2.2.11 released\nwith base quality parsing fix and\nVCF output option for somatic mutations\n.\n03-23-2012\nVarScan v2.2.10 released\nwith documentation, VCF column order, and somaticFilter fixes.\n02-29-2012\nHappy Leap Day:\nUser's manual and documentation updated\nto cover mpileup/multi-sample calling, somatic CNA detetion, and other items.\n02-03-2012\nVarScan 2 published\nin\n_Genome Research_\nwith demonstration of\n[somatic mutation and copy number alteration](http://www.massgenomics.org/2012/02/exome-based-copy-number-analysis-with-varscan-2.html)\ncalling.\n10-14-2011\nVarScan v2.2.8 released\nwith new somatic calling features: Tumor-normal\n[mpileup](http://samtools.sourceforge.net/mpileup.shtml)\ncompatibility and\n[VCF 4.1 output](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)\noption.\n08-16-2011\nVarScan v2.2.7 released\nwith copyCaller post-processing,\n[mpileup](http://samtools.sourceforge.net/mpileup.shtml)\ncompatibility for \nmultiple-sample calling, and\n[VCF 4.0 output](http://www.1000genomes.org/node/101)\noption.\n07-29-2011\nNew VarScan copynumber function\nfor identifying copy number changes in tumor-normal exome pairs.\nSee the\n[copy number calling](copy-number-calling.html)\nsection for details.\n04-29-2011\nNew Support FAQ launched!\nFind answers to\n[frequently-asked questions](support-faq.html)\nabout VarScan usage, \nparameters, input/output, and other topics.\n04-28-2011\nVarScan v2.2.5 released!\nNew features include normal and tumor purity input parameters for somatic mutation calling, \nwhich can improve sensitivity for genomes with reduced tumor cellularity, or matched normal samples that contain some \ntumor cells (e.g. leukemias)."
+    },
+    {
+      "url": "https://sourceforge.net/projects/varscan",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T18:18:01.241303+00:00",
+      "project_metadata": {
+        "description": "Variant detection in massively parallel sequencing. For one sample, calls SNPs, indels, and consensus genotypes. For tumor-normal pairs, further classifies each variant as Germline, Somatic, or LOH, and also detects somatic copy number changes. THE LATEST VERSION IS AVAILABLE ON GITHUB",
+        "sections": [
+          {
+            "text": "Features\nCalls SNPs and Indels from SAMtools pileup files\nFilters variants by coverage, read depth, variant frequency, and base quality\nDetermines somatic status (Somatic, Germline, LOH) for Tumor-Normal pairs\nCompares, merges, and intersects two lists of variants\nLimits variant calls to a set of target positions or target regions\nFree for non-commercial use.",
+            "hrefs": []
+          },
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/varscan/activity/",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fvarscan%2F",
+              "/p/varscan/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nNon-Profit Open Software License 3.0 (Non-Profit OSL 3.0)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow VarScan\nVarScan Web Site",
+            "hrefs": [
+              "http://varscan.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Ratings\n5.0\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n3\n0\n0\n0\n0\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n0\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\nmarcophoenix\nPosted 2013-06-06\nVery useful. Thanks.\n1\nuser\nfound this review helpful.\nfgiorgi\nPosted 2012-05-10\nGreat tool. This guy is a genius!\ndkoboldt\nPosted 2010-01-22\nWe use VarScan at the Genome Center at Washington University to call variants in Roche/454 and Illumina/Solexa data.\nRead more reviews >",
+            "hrefs": [
+              "/projects/varscan/reviews/#reviews",
+              "#"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nScience/Research\nUser Interface\nCommand-line\nProgramming Language\nJava\nRelated Categories\nJava Bio-Informatics Software\nRegistered\n2010-01-13",
+            "hrefs": [
+              "/directory/java/",
+              "/directory/bio-informatics/java/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

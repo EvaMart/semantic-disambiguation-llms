@@ -1,0 +1,298 @@
+{
+  "case_id": "pangolin__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pangolin/cmd/None",
+    "created_at": "2025-04-02T12:18:33.173131",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:45:03.834645",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pangolin/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pangolin",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Pangolin"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/tkzeng/Pangolin"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Pangolin is a deep-learning based method for predicting splice site strengths (for details, see Zeng and Li, Genome Biology 2022). It is available as a command-line tool that can be run on a VCF or CSV file containing variants of interest; Pangolin will predict changes in splice site strength due to each variant, and return a file of the same format. Pangolin's models can also be used with custom sequences."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "VCF",
+          "uri": "http://edamontology.org/format_3016",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence",
+            "uri": "http://edamontology.org/data_2044"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence",
+            "uri": "http://edamontology.org/data_2044"
+          }
+        }
+      ],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Yang I Li",
+          "email": "yangili1@uchicago.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Tony Zeng",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA splicing",
+          "uri": "http://edamontology.org/topic_3320"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Splice site prediction",
+          "uri": "http://edamontology.org/operation_0433"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence merging",
+          "uri": "http://edamontology.org/operation_0232"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Alternative splicing prediction",
+          "uri": "http://edamontology.org/operation_0264"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant classification",
+          "uri": "http://edamontology.org/operation_3225"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8357710e2f3aa0b3bc33a"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pangolin/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/tkzeng/Pangolin",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:33:44.995274+00:00",
+      "repo_metadata": {
+        "id": 350834236,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzNTA4MzQyMzY=",
+        "name": "Pangolin",
+        "full_name": "tkzeng/Pangolin",
+        "private": false,
+        "owner": {
+          "login": "tkzeng",
+          "id": 21118492,
+          "node_id": "MDQ6VXNlcjIxMTE4NDky",
+          "avatar_url": "https://avatars.githubusercontent.com/u/21118492?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tkzeng",
+          "html_url": "https://github.com/tkzeng",
+          "followers_url": "https://api.github.com/users/tkzeng/followers",
+          "following_url": "https://api.github.com/users/tkzeng/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tkzeng/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tkzeng/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tkzeng/subscriptions",
+          "organizations_url": "https://api.github.com/users/tkzeng/orgs",
+          "repos_url": "https://api.github.com/users/tkzeng/repos",
+          "events_url": "https://api.github.com/users/tkzeng/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tkzeng/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/tkzeng/Pangolin",
+        "description": "Pangolin is a deep-learning method for predicting splice site strengths.",
+        "fork": false,
+        "url": "https://api.github.com/repos/tkzeng/Pangolin",
+        "forks_url": "https://api.github.com/repos/tkzeng/Pangolin/forks",
+        "keys_url": "https://api.github.com/repos/tkzeng/Pangolin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/tkzeng/Pangolin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/tkzeng/Pangolin/teams",
+        "hooks_url": "https://api.github.com/repos/tkzeng/Pangolin/hooks",
+        "issue_events_url": "https://api.github.com/repos/tkzeng/Pangolin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/tkzeng/Pangolin/events",
+        "assignees_url": "https://api.github.com/repos/tkzeng/Pangolin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/tkzeng/Pangolin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/tkzeng/Pangolin/tags",
+        "blobs_url": "https://api.github.com/repos/tkzeng/Pangolin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/tkzeng/Pangolin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/tkzeng/Pangolin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/tkzeng/Pangolin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/tkzeng/Pangolin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/tkzeng/Pangolin/languages",
+        "stargazers_url": "https://api.github.com/repos/tkzeng/Pangolin/stargazers",
+        "contributors_url": "https://api.github.com/repos/tkzeng/Pangolin/contributors",
+        "subscribers_url": "https://api.github.com/repos/tkzeng/Pangolin/subscribers",
+        "subscription_url": "https://api.github.com/repos/tkzeng/Pangolin/subscription",
+        "commits_url": "https://api.github.com/repos/tkzeng/Pangolin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/tkzeng/Pangolin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/tkzeng/Pangolin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/tkzeng/Pangolin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/tkzeng/Pangolin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/tkzeng/Pangolin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/tkzeng/Pangolin/merges",
+        "archive_url": "https://api.github.com/repos/tkzeng/Pangolin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/tkzeng/Pangolin/downloads",
+        "issues_url": "https://api.github.com/repos/tkzeng/Pangolin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/tkzeng/Pangolin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/tkzeng/Pangolin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/tkzeng/Pangolin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/tkzeng/Pangolin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/tkzeng/Pangolin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/tkzeng/Pangolin/deployments",
+        "created_at": "2021-03-23T19:33:33Z",
+        "updated_at": "2026-05-05T18:45:13Z",
+        "pushed_at": "2024-06-17T00:42:58Z",
+        "git_url": "git://github.com/tkzeng/Pangolin.git",
+        "ssh_url": "git@github.com:tkzeng/Pangolin.git",
+        "clone_url": "https://github.com/tkzeng/Pangolin.git",
+        "svn_url": "https://github.com/tkzeng/Pangolin",
+        "homepage": "",
+        "size": 194608,
+        "stargazers_count": 87,
+        "watchers_count": 87,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 45,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 26,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 45,
+        "open_issues": 26,
+        "watchers": 87,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 45,
+        "subscribers_count": 4
+      },
+      "readme_content": "# Pangolin\n\nPangolin is a deep-learning based method for predicting splice site strengths (for details, see [Zeng and Li, Genome Biology 2022](https://doi.org/10.1186/s13059-022-02664-4)). It is available as a command-line tool that can be run on a VCF or CSV file containing variants of interest; Pangolin will predict changes in splice site strength due to each variant, and return a file of the same format. Pangolin's models can also be used with custom sequences.\n\nPangolin can be run on Google Colab, which provides free acess to GPUs and other computing resources: https://colab.research.google.com/github/tkzeng/Pangolin/blob/main/PangolinColab.ipynb\n\nSee below for information on usage and local installation.\n\n### Installation\n* Prerequisites: Python 3.6 or higher and conda, which can both be installed using Miniconda: https://docs.conda.io/en/latest/miniconda.html\n* Install PyTorch: https://pytorch.org/get-started/locally/\n  * If a supported GPU is available, installation with GPU support is recommended (choose an option under \"Compute Platform\")\n* Install other dependencies:\n  ```\n  conda install -c conda-forge pyvcf\n  pip install gffutils biopython pandas pyfastx\n  ```\n* Install Pangolin:\n  ```\n  git clone https://github.com/tkzeng/Pangolin.git\n  cd Pangolin\n  pip install .\n  ```\n\n### Usage (command-line)\n\n1. Create an annotation database from a GTF file using `scripts/create_db.py`. This will take several minutes. By default, it looks for the Ensembl_canonical tag to identify a primary transcript for each gene. Example usage:\n   ```\n   python scripts/create_db.py gencode.v38lift37.annotation.gtf.gz\n   # output: gencode.v38lift37.annotation.db\n   ```\n\n   Annotation databases for GENCODE Release 38 (released 5/5/21) can be downloaded from: https://www.dropbox.com/sh/6zo0aegoalvgd9f/AADWN_cGIWpvVN9BYJ37vGmZa?dl=0\n   * `gencode.v38.annotation.db`: GENCODE gene annotations for GRCh38 for transcripts with the Ensembl_canonical tag\n      ```\n      # download annotation file\n      wget https://www.dropbox.com/sh/6zo0aegoalvgd9f/AADOhGYJo8tbUhpscp3wSFj6a/gencode.v38.annotation.db\n      ```\n   * `gencode.v38lift37.annotation.db`: GENCODE gene annotations for GRCh38 (lifted to GRCh37) for transcripts with the Ensembl_canonical, appris_principal, appris_candidate, or appris_candidate_longest tags\n      ```\n      # download annotation file\n      wget https://www.dropbox.com/sh/6zo0aegoalvgd9f/AAA9Q90Pi1UqSzX99R_NM803a/gencode.v38lift37.annotation.db\n      ```\n\n2. Run Pangolin on a VCF or CSV file containing a list of variants. Under default settings, the maximum increase and decrease in score within 50 bases of the variant, along with their positions, will be reported. Format in the output file: `gene|pos:largest_increase|pos:largest_decrease|`\n   * Only substitutions and simple insertions/deletions (either the REF or ALT field is a single base) are currently supported.\n   * Variants are skipped if: they are not contained in a gene, defined by the annotation file; are within 5000 bases of the chromosome ends; are deletions larger than twice the input parameter -d; or do not match sequences from the reference FASTA file.\n\n    Example usage:\n    ```\n    pangolin examples/brca.vcf GRCh37.primary_assembly.genome.fa.gz gencode.v38lift37.annotation.db brca_pangolin\n    ```\n    See full options below:\n    ```\n    usage: pangolin [-h] [-c COLUMN_IDS] [-m {False,True}] [-s SCORE_CUTOFF] [-d DISTANCE] variant_file reference_file annotation_file output_file\n\n    positional arguments:\n      variant_file          VCF or CSV file with a header (see COLUMN_IDS option).\n      reference_file        FASTA file containing a reference genome sequence.\n      annotation_file       gffutils database file. Can be generated using create_db.py.\n      output_file           Prefix for output file. Will be a VCF/CSV if variant_file is VCF/CSV.\n\n    optional arguments:\n      -h, --help            show this help message and exit\n      -c COLUMN_IDS, --column_ids COLUMN_IDS\n                            (If variant_file is a CSV) Column IDs for: chromosome, variant position, reference bases, and alternative bases. Separate IDs by commas. (Default: CHROM,POS,REF,ALT)\n      -m {False,True}, --mask {False,True}\n                            If True, splice gains (increases in score) at annotated splice sites and splice losses (decreases in score) at unannotated splice sites will be set to 0. (Default: True)\n      -s SCORE_CUTOFF, --score_cutoff SCORE_CUTOFF\n                            Output all sites with absolute predicted change in score >= cutoff, instead of only the maximum loss/gain sites.\n      -d DISTANCE, --distance DISTANCE\n                            Number of bases on either side of the variant for which splice scores should be calculated. (Default: 50)\n    ```\n\n### Usage (custom)\n\nSee `scripts/custom_usage.py`\n\n### Citation\n\nIf you use Pangolin, please cite:\n\nZeng, T., Li, Y.I. Predicting RNA splicing from DNA sequence using Pangolin. Genome Biol 23, 103 (2022). https://doi.org/10.1186/s13059-022-02664-4\n"
+    }
+  ]
+}

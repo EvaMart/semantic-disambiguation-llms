@@ -1,0 +1,184 @@
+{
+  "case_id": "multiwgcna__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-multiwgcna/lib/1.0.0,bioconductor/multiwgcna/lib/1.5.0,bioconductor/multiwgcna/lib/1.9.3",
+    "data": {
+      "name": "bioconductor-multiwgcna",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.5.0",
+        "1.9.3",
+        "1.0.0"
+      ],
+      "label": [
+        "bioconductor-multiwgcna",
+        "multiWGCNA"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/multiWGCNA",
+        "https://bioconductor.org/packages/3.18/bioc/html/multiWGCNA.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/multiWGCNA_1.0.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/multiWGCNA_1.0.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/multiWGCNA/multiWGCNA_1.0.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-multiwgcna/bioconductor-multiwgcna_1.0.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/multiWGCNA",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/multiWGCNA_1.0.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/multiWGCNA_1.0.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/multiWGCNA/multiWGCNA_1.0.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-multiwgcna/bioconductor-multiwgcna_1.0.0_src_all.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An R package for deeping mining gene co-expression networks in multi-trait expression data. Provides functions for analyzing, comparing, and visualizing WGCNA networks across conditions. multiWGCNA was designed to handle the common case where there are multiple biologically meaningful sample traits, such as disease vs wildtype across development or anatomical region."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "r-ggalluvial",
+        "bioconductor-dcanr >=1.18.0,<1.19.0",
+        "stringr",
+        "r-data.table",
+        "r-flashclust",
+        "r-dplyr",
+        "r-stringr",
+        "flashClust",
+        "methods",
+        "patchwork",
+        "data.table",
+        "r-scales",
+        "SummarizedExperiment",
+        "R (>= 4.3.0)",
+        "reshape2",
+        "r-reshape2",
+        "r-igraph",
+        "ggplot2",
+        "igraph",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "ggalluvial",
+        "magrittr",
+        "r-wgcna",
+        "tidyr",
+        "dplyr",
+        "scales",
+        "dcanr",
+        "r-patchwork",
+        "cowplot",
+        "ggraph",
+        "ggrepel",
+        "r-readr",
+        "readr",
+        "r-base",
+        "r-cowplot",
+        "r-ggrepel",
+        "WGCNA"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-multiwgcna/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-multiwgcna/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Dario Tommasini",
+          "email": "dtommasini0@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0002-1214-6547"
+        },
+        {
+          "type": null,
+          "name": "Brent Fogel",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "multiwgcna"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/multiWGCNA",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:30:51.718207+00:00",
+      "content": "This is the\n**released**\nversion of multiWGCNA; for the devel version, see\n[multiWGCNA](/packages/devel/bioc/html/multiWGCNA.html)\n.\n## multiWGCNA\n**Bioconductor version:**\nRelease (3.23)\nAn R package for deeping mining gene co-expression networks in multi-trait expression data. Provides functions for analyzing, comparing, and visualizing WGCNA networks across conditions. multiWGCNA was designed to handle the common case where there are multiple biologically meaningful sample traits, such as disease vs wildtype across development or anatomical region.\n**Author:**\nDario Tommasini [aut, cre]\n[ORCID: 0000-0002-1214-6547](https://orcid.org/0000-0002-1214-6547)\n, Brent Fogel [aut, ctb]\n**Maintainer:**\nDario Tommasini <dtommasini0 at gmail.com>\n**Citation (from within R, entercitation(\"multiWGCNA\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"multiWGCNA\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"multiWGCNA\")\n### Details\nbiocViews\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Regression](../../BiocViews.html#___Regression)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.10.0\nIn Bioconductor since\nBioC 3.18 (R-4.3) (2.5 years)\nLicense\nGPL-3\nDepends\nR (>= 4.3.0),\n[ggalluvial](http://cran.rstudio.com/web/packages/ggalluvial/index.html)\nImports\n[stringr](http://cran.rstudio.com/web/packages/stringr/index.html)\n,\n[readr](http://cran.rstudio.com/web/packages/readr/index.html)\n,\n[WGCNA](http://cran.rstudio.com/web/packages/WGCNA/index.html)\n,\n[magrittr](http://cran.rstudio.com/web/packages/magrittr/index.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[reshape2](http://cran.rstudio.com/web/packages/reshape2/index.html)\n,\n[data.table](http://cran.rstudio.com/web/packages/data.table/index.html)\n,\n[patchwork](http://cran.rstudio.com/web/packages/patchwork/index.html)\n,\n[scales](http://cran.rstudio.com/web/packages/scales/index.html)\n,\n[igraph](http://cran.rstudio.com/web/packages/igraph/index.html)\n,\n[flashClust](http://cran.rstudio.com/web/packages/flashClust/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[dcanr](../../bioc/html/dcanr.html)\n,\n[cowplot](http://cran.rstudio.com/web/packages/cowplot/index.html)\n,\n[ggrepel](http://cran.rstudio.com/web/packages/ggrepel/index.html)\n, methods,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[ggraph](http://cran.rstudio.com/web/packages/ggraph/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/multiWGCNA.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:30:54.410355+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[multiWGCNA](/packages/multiWGCNA/)\n.\n## multiWGCNA\n**Bioconductor version:**\n3.18\nAn R package for deeping mining gene co-expression networks in multi-trait expression data. Provides functions for analyzing, comparing, and visualizing WGCNA networks across conditions. multiWGCNA was designed to handle the common case where there are multiple biologically meaningful sample traits, such as disease vs wildtype across development or anatomical region.\n**Author:**\nDario Tommasini [aut, cre]\n<https://orcid.org/0000-0002-1214-6547>\n, Brent Fogel [aut, ctb]\n**Maintainer:**\nDario Tommasini <dtommasini0 at gmail.com>\n**Citation (from within R, entercitation(\"multiWGCNA\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"multiWGCNA\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"multiWGCNA\")\n### Details\nbiocViews\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Regression](../../BiocViews.html#___Regression)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.0.0\nIn Bioconductor since\nBioC 3.18 (R-4.3) (0.5 years)\nLicense\nGPL-3\nDepends\nR (>= 4.3.0), ggalluvial\nImports\nstringr, readr, WGCNA, dplyr, reshape2, data.table, patchwork, scales, igraph, flashClust, ggplot2,\n[dcanr](../../bioc/html/dcanr.html)\n, cowplot, ggrepel, methods,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/multiWGCNA",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:30:56.745999+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-multiwgcna/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:30:57.298215+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nmultiwgcna\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nmultiwgcna\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nmultiwgcna\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nmultiwgcna\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nmultiwgcna\n:\n<\ntag\n>\n(see\n[bioconductor-multiwgcna/tags](https://quay.io/repository/biocontainers/bioconductor-multiwgcna?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-multiwgcna/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-multiwgcna/README.html)"
+    }
+  ]
+}

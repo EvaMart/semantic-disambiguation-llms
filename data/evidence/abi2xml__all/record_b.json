@@ -1,0 +1,111 @@
+{
+  "case_id": "abi2xml__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/abi2xml/cmd/1.2",
+    "created_at": "2025-04-02T12:52:23.618861",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:33:56.503682",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/abi2xml/cmd/1.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "abi2xml",
+      "type": "cmd",
+      "version": [
+        "1.2"
+      ],
+      "label": [
+        "abi2xml"
+      ],
+      "links": [],
+      "webpage": [
+        "http://abi2xml.sourceforge.net/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Abi2xml is a command line utility to convert an abi trace file to an xml file. Abi trace files contain DNA sequence data and are e.g. produced by ABI PRISM TM 377 DNA sequencers."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://abi2xml.sourceforge.net/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://sourceforge.net/projects/abi2xml/support?source=navbar",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Formatting",
+          "uri": "http://edamontology.org/operation_0335"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "69dfcc046ec017e1a4204fb4"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/abi2xml/cmd/1.2"
+  },
+  "evidence": [
+    {
+      "url": "http://abi2xml.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:33:48.018695+00:00",
+      "content": "Command-line tool for converting the ABIF file format to XML.\nThe first version of the command-line tool\n**abi2xml**\nwas written in 2003 by Erik Sjölund then working at\n[Karolinska Institutet](https://ki.se/en)\n. It was meant to serve\nthe purpose of parsing the binary file format coming from an\n**ABI PRISM TM 377 DNA Sequencer**\nand writing the information as plain text in to an XML file.\nIn February 2020 the source code was migrated from the\n[original Sourceforge repository](https://sourceforge.net/projects/abi2xml/)\nin to\n[Github](https://github.com/eriksjolund/abi2xml/)\n. The migrated source code came from the file\n_abi2xml-1.2.tar.gz_\nthat was released in 2006.\nThe ABIF file format is described in this publication:\n[Raw Data File Formats,\nand the Digital and Analog Raw Data Streams\nof the ABI PRISM TM 377 DNA Sequencer](http://www.cs.cmu.edu/afs/cs/project/genome/WWW/Papers/clark.html)\nby Clark Tibbetts, Ph. D. Professor of Microbiology, Vanderbilt University, August 1995.\n[Applied Biosystems](https://en.wikipedia.org/wiki/Applied_Biosystems)\nlater published their own specification.\nThe PDF document\n[Applied Biosystems Genetic Analysis Data File Format](https://github.com/dridk/QAbifReader/blob/master/ABIF_File_Format.pdf)\nis still available at the\n[QAbifReader Github repo](https://github.com/dridk/QAbifReader/)\n.\n### Alternative 1: building from source\n<#alternative-1-building-from-source>\nThe qt library version 4 (4.1 or higher) required for building abi2xml. The qt library is available for Linux, Microsoft Windows and Mac OS X and others.\nAfter qt has been installed, unpack the abi2xml sources and run\nqmake && make && make install\n### Alternative 2: installing prebuilt binary\n<#alternative-2-installing-prebuilt-binary>\nIf you are running Windows on a 32-bit (i386) platform you can download the file abi2xml-1.2.zip and unzip it. If your Windows computer lacks zip support you first have to install 7-zip to be able to unzip the file.\nUsage:\nabi2xml -i binaryfile -o xmlfile\nOther option flags are also available. To list them type\nabi2xml --help\n.\n[erik@linux]$ abi2xml --help\nabi2xml 1.2\n\nThis program parses the binary file format coming from an\nABI PRISM TM 377 DNA Sequencer and writes the information out as\nan xml file\n\nUsage: abi2xml [OPTIONS]...\n\n  -h, --help                    Print help and exit\n  -V, --version                 Print version and exit\n  -i, --input-file=STRING       input abi file\n  -o, --output-file=STRING      output xml file\n  -I, --input-dir=STRING        input dir with abi files\n  -O, --output-dir=STRING       output dir\n  -s, --abi-file-suffix=STRING  suffix of abi files ( used with --input-dir )\n                                  (default=`abi')\n  -a, --int-vector-as-attribute write integer vectors inside attributes ( It\n                                  makes file size smaller )\n  -e, --input-encoding=STRING   input string encoding.  Available encodings\n                                  listed at:\n                                  http://doc.trolltech.com/3.0/qtextcodec.html\n                                  (default=`Apple Roman')\nTo convert a whole directory of ABI files to XML\n[erik@linux]$ abi2xml -I dir_with_abi_files -O output_dir\nIf you want to test abi2xml but you don't have any ABI files, you may use the file\n_staden-src-1-6-0/userdata/Sample_671.ab1_\nfound in the\n_staden-src-1-6-0.tar.gz_\nfrom the Staden project.\nAn XSLT script can be useful when you want to retrieve information from the XML file.\nTake a look in the\n[xslt_examples](/eriksjolund/abi2xml/blob/master/xslt_examples)\nsub directory. There you find some example scripts.\nYou run a XSLT script like this:\nxsltproc xsltscript abi2xml-generated-xmlfile\n[QAbifReader](https://github.com/dridk/QAbifReader/)\n, Qt5 ABIF file reader for Genetic Analysis. License: GPL v2. Programming language: C++.\n[ABIParser.py](https://www.bioinformatics.org/wiki/ABIParser.py)\nis a python module for parsing ABI files. License: GPL v2. Programming language: Python.\n[ABITrace java class](https://biojava.org/docs/api/org/biojava/nbio/core/sequence/io/ABITrace.html)\nin\n[Biojava](https://biojava.org/)\n. License: LGPL. Programming language: Java.\n### Bioperl - Bio::SeqIO::abi\n<#bioperl---bioseqioabi>\nBio::SeqIO::abi is a perl module in\n[Bioperl](https://bioperl.org/)\nfor parsing ABI files. It doesn't actually parse the abi files but uses the Staden package for that ( see Section 5.5, “Staden” ). License: \"You may distribute this module under the same terms as perl itself\". Programming language: Perl.\n[Emboss](https://en.wikipedia.org/wiki/EMBOSS)\nincludes abiview, an application that parses an abi file and converts the information to vector or bitmap images or to text files. License: GPL. Programming language: C.\n[Staden](https://en.wikipedia.org/wiki/Staden_Package)\nhas capabilities to extract information from abi trace files ( e.g. the program extract_seq ). License: BSD. Programming language: C.\n## References to abi2xml in scientific literature\n<#references-to-abi2xml-in-scientific-literature>\nabi2xml was referenced"
+    }
+  ]
+}

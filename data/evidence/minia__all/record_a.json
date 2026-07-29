@@ -1,0 +1,180 @@
+{
+  "case_id": "minia__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/minia/cmd/1.6906",
+    "created_at": "2025-04-02T12:05:46.130922",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:21:10.421371",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/minia/cmd/1.6906",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "minia",
+      "type": "cmd",
+      "version": [
+        "1.6906"
+      ],
+      "label": [
+        "Minia"
+      ],
+      "links": [],
+      "webpage": [
+        "http://minia.genouest.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Short-read assembler based on a de Bruijn graph, capable of assembling a human genome on a desktop computer in a day."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "GATB"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ-like format (text)",
+          "uri": "http://edamontology.org/format_2182",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence (raw)",
+            "uri": "http://edamontology.org/data_2975"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence (raw)",
+            "uri": "http://edamontology.org/data_2975"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence assembly",
+            "uri": "http://edamontology.org/data_0925"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://minia.genouest.org/files/minia.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "CECILL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "GenOuest",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rayan Chikhi",
+          "email": "chikhi@psu.edu",
+          "maintainer": false,
+          "url": "http://rayan.chikhi.name/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Guillaume Rizk",
+          "email": "guillaume.rizk@irisa.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome assembly",
+          "uri": "http://edamontology.org/operation_0525"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "de Novo sequencing",
+          "uri": "http://edamontology.org/operation_3644"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828fb10e2f3aa0b3b8121"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/minia/cmd/1.6906"
+  },
+  "evidence": [
+    {
+      "url": "http://minia.genouest.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:18:56.452713+00:00",
+      "content": "Minia is a short-read assembler based on a de Bruijn graph, capable of assembling a human genome on a desktop computer in a day. The output of Minia is a set of contigs. Minia produces results of similar contiguity and accuracy to other de Bruijn assemblers (e.g. Velvet).\n[Minia 2.0.7 Linux 64-bits binaries](https://github.com/GATB/minia/releases/download/v2.0.7/minia-v2.0.7-bin-Linux.tar.gz)\n(\n[Source code](https://github.com/GATB/minia/releases/download/v2.0.7/minia-v2.0.7-Source.tar.gz)\n)\n(\n[Legacy codebase](./files/minia-1.6906.tar.gz)\n)\n### For the impatient\nA typical Minia command line looks like:\n./minia -in\nreads.fa\n-kmer-size\n31\n-abundance-min\n3\n-out\noutput_prefix\nType\n./minia\nfor a quick explanation of the parameters.\nFor more information, refer to the\n[manual](files/minia.pdf)\n.\n[KmerGenie](http://kmergenie.bx.psu.edu)\ncan be used to determine the best k-mer size, minimum abundance of correct k-mers, and genome size estimation for your dataset.\n### Support\nPlease use\n[Biostars](https://www.biostars.org/t/minia/)\n(dynamic FAQ system, click \"New Post\", top right corner) to report bugs or ask any question. (An archive of posts between 2012 and 2014 can be found\n[here](http://biostar.genouest.org/)\n.)\n## Articles\nMinia is mainly described in the\n[WABI 2012 article](#article)\n. Different authors proposed and implemented improvements in a\n[WABI 2013 article](#cascading)\n. Minia now uses these improvements by default.\n### Original article: Space-efficient and exact de Bruijn graph representation based on a Bloom filter\n#### Abstract\nThe de Bruijn graph data structure is widely used in next-generation sequencing (NGS). Many programs, e.g.\n_de novo_\nassemblers, rely on in-memory representation of this graph. However, current techniques for representing the de Bruijn graph of a human genome require a large amount of memory (> 30 GB).\nWe propose a new encoding of the de Bruijn graph, which occupies an order of magnitude less space than current representations. The encoding is based on a Bloom filter, with an additional structure to remove critical false positives. An assembly software implementing this structure, Minia, performed a complete\n_de novo_\nassembly of human genome short reads using 5.7 Gb of memory in 23 hours.\n#### Example\nIn this example, the de Bruijn graph consists of seven nodes (green). They are hashed and inserted in a Bloom filter. The Bloom filter creates false positives (black and red). Only the false positives that are immediate neighbors of the true nodes are critical for assembly (red). By storing only the Bloom filter and the set of critical false positives, we can perform assembly on the exact de Bruijn graph.\n#### PDF and Citation\nR. Chikhi, G. Rizk.\n[Space-efficient and exact de Bruijn graph representation based on a Bloom filter](https://hal.inria.fr/hal-00868805/document)\n, WABI 2012 (\n[conference version](files/minia.june-wabi-submission.pdf)\n)\n@inproceedings{minia,\n author = {Chikhi, Rayan and Rizk, Guillaume},\n title = {Space-Efficient and Exact de Bruijn Graph Representation Based on a Bloom Filter.},\n booktitle = {WABI},\n pages = {236-248},\n publisher = {Springer},\n series = {Lecture Notes in Computer Science},\n volume = 7534,\n year = 2012\n}\n#### Steps to reproduce the human genome assembly from the article\nDownload these raw human genome reads:\n[SRX016231](ftp://ftp.ddbj.nig.ac.jp/ddbj_database/dra/fastq/SRA010/SRA010896/SRX016231/)\n, convert them to FASTA and concatenate them into a single file (HG_reads_all_untrimed.fa).\nLaunch Minia as follows:\n./minia HG_reads_all_untrimed.fa 31 3 2700000000 results_prefix\n### Using cascading Bloom filters to improve the memory usage for de Brujin graphs\n#### Abstract\nDe Brujin graphs are widely used in bioinformatics for processing\nnext-generation sequencing (NGS) data. Due to the very large size of\nNGS datasets, it is essential to represent de Bruijn graphs compactly,\nand several approaches to this problem have been proposed recently.\nIn this work, we show how to reduce the memory required by the\nalgorithm of Chikhi and Rizk (WABI, 2012) that represents de Brujin\ngraphs using Bloom filters. Our method requires 30% to 40% less\nmemory with respect to their method, with insignificant impact to\nconstruction time. At the same time, our experiments showed a better\nquery time compared to their method. This is, to our knowledge, the\nbest practical representation for de Bruijn graphs.\n#### PDF and Citation\nK. Salikhov, G. Sacomoto and G. Kucherov.\n[Using cascading Bloom filters to improve the memory usage for de Brujin graphs](files/cascading-wabi13.pdf)\n, WABI 2013\n@incollection{cascading,\n  title={Using cascading Bloom filters to improve the memory usage for de Brujin graphs},\n  author={Salikhov, Kamil and Sacomoto, Gustavo and Kucherov, Gregory},\n  booktitle={Algorithms in Bioinformatics},\n  pages={364--376},\n  year={2013},\n  publisher={Springer}\n}"
+    },
+    {
+      "url": "http://minia.genouest.org/files/minia.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:18:58.513409+00:00",
+      "content": ""
+    }
+  ]
+}

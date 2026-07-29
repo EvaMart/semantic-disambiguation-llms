@@ -1,0 +1,111 @@
+{
+  "case_id": "uchime__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/uchime/cmd/4.2",
+    "created_at": "2026-03-18T17:28:17.484943",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T00:08:23.576379",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/uchime/cmd/4.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "uchime",
+      "type": "cmd",
+      "version": [
+        "4.2"
+      ],
+      "label": [
+        "uchime"
+      ],
+      "links": [],
+      "webpage": [
+        "https://drive5.com/uchime/uchime_download.html"
+      ],
+      "download": [
+        "https://drive5.com/uchime/uchime4.2.40_src.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://drive5.com/uchime/uchime4.2.40_src.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "UCHIME2 is an algorithm for detecting chimeric sequences."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/uchime/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/uchime/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://drive5.com/uchime/uchime_download.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/uchime/cmd/4.2"
+  },
+  "evidence": [
+    {
+      "url": "https://drive5.com/uchime/uchime_download.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:45:15.156813+00:00",
+      "content": "**Bug report**\nIn version 4.1 of the \n\t\tpublic-domain version of UCHIME, \n\t\tsequences in the query and reference database file MUST match case (i.e, \n\t\tquery and reference sequences must all be upper-case or all lower-case), \n\t\totherwise chimera detection will fail with no warning. This bug is fixed \n\t\tin v4.2.\nThe public-domain version of UCHIME does\n        not support the --self option. Instead you should use the --selfid\n        option, which ignores reference sequences that are 100% identical to the\n        query. This is intended for use in benchmarking for measuring false\n        positives using a database of trusted chimera-free sequences.\n**Documentation**\nSee here for\n[UCHIME \n\t\tdocumentation](/usearch/manual/uchime_algo.html)\nin the\n[USEARCH \n\t\tmanual](/usearch/manual/)\n. Please note that the public-domain source code is frozen at \n\t\tversion 4.2, so some features and options that are supported by the \n\t\tUSEARCH implementation of UCHIME are not supported in the public domain \n\t\tversion.\n**Downloads**"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/uchime/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:45:17.446653+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nuchime\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nuchime\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nuchime\n:\n<\ntag\n>\n(see\n[uchime/tags](https://quay.io/repository/biocontainers/uchime?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/uchime/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/uchime/README.html)"
+    }
+  ]
+}

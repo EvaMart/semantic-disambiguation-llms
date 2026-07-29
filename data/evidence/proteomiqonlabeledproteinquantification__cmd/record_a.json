@@ -1,0 +1,276 @@
+{
+  "case_id": "proteomiqonlabeledproteinquantification__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/proteomiqon-labeledproteinquantification/cmd/0.0.3",
+    "created_at": "2025-04-02T11:53:45.929210",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:52:12.022365",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/proteomiqon-labeledproteinquantification/cmd/0.0.3",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "proteomiqon-labeledproteinquantification",
+      "type": "cmd",
+      "version": [
+        "0.0.3"
+      ],
+      "label": [
+        "proteomiqon-labeledproteinquantification"
+      ],
+      "links": [],
+      "webpage": [
+        "https://csbiology.github.io/ProteomIQon/"
+      ],
+      "download": [
+        "https://www.nuget.org/api/v2/package/ProteomIQon.LabeledProteinQuantification/0.0.3"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/CSBiology/ProteomIQon",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://www.nuget.org/api/v2/package/ProteomIQon.LabeledProteinQuantification/0.0.3"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "After quantification and protein inference are performed, it is known which peptide originated from which protein, as well as the intensity of each peptide. \nThe information available for each peptide now needs to be aggragated for their proteins. This tool performs the aggregation from the peptides to the protein in several steps. \nThe first step for the labeled protein quantification is the aggregation of the differently labeled peptides. Peptides with the same sequence, modifications and\ncharge are aggregated and the ratio between the intensity from the light and heavy version is calculated. \nThe next two aggregation steps are optional. One of them is the aggregation based on charge state. Similarily to the first step, peptides with the same sequence \nand modifications, but different charge states are being aggregated. \nThe next optional step does the same for peptides with the same sequence, but different modification. Those steps build upon each other. \nThe last step is the aggregation of all peptides of a protein. \nThe result of each aggregation step is given as a tab separated file. The aggregation is performed according to the given parameters for each step. \nIf an optional aggregation is not performed, the next step takes the result from the prior aggregation. \nFor example, if aggregation by charge and modification are skipped, the protein aggregation gets a collection of peptides, where a peptidesequence can occur \nwith different charge states and midifications."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "dotnet-runtime =5.0",
+        "openssl =1.1"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://csbiology.github.io/ProteomIQon/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/proteomiqon-labeledproteinquantification/cmd/0.0.3"
+  },
+  "evidence": [
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:54:16.465030+00:00",
+      "content": "<https://fsharp.org/>\nThe ProteomIQon is a collection of open source computational proteomics tools to build pipelines for the evaluation of MS derived proteomics data\nwritten in F#. The current state of the tool chain allows handle tasks like signal detection, peptide identification, quantification and protein inference.\nEach ProteomIQon tool is concerned with a specific task. This makes the tool-chain flexibel and easily extendable.\nAn example of a prototypical chaining of tools to identify and quantify a mix of 14N and 15N labeled proteins can be found in the\n[here]()\n.\nWe are currently working on the\n[cwl tool and workflow descriptions](https://github.com/common-workflow-language)\n, so you can expect a to see more workflow graphs in the near future!\nAll tools are available using\n[nuget](https://www.nuget.org/profiles/CSBiology)\nand soon via BioConda.\nEach tool is described in detail on its corresponding documentation page, accessible via the navigation pane, if you think a functionality is missing, feel free to contact us or to join us as a contributor!\nThe ProteomIQon core is referenced by all tools. It contains mainly serializable data transfer objects such as tool results and tool parameters, as well as their mapping to domain specific types.\nThis is also the place for any kind of code reusable across tools such as thin wrappers around data readers, logging or CLI formatting.\nThe documentation and tutorials for this library are automatically generated (using the F# Formatting) from .fsx and .md files in the docs folder. If you find a typo, please submit a pull request!\nPlease refer to the CSB\n[Contribution guidelines](https://github.com/CSBiology/BioFSharp/blob/developer/.github/CONTRIBUTING.md)\nWant to get in touch with us? We recently joined the twitter crowd:\n<https://twitter.com/cs_biology>"
+    },
+    {
+      "url": "https://github.com/CSBiology/ProteomIQon",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:54:19.140650+00:00",
+      "repo_metadata": {
+        "id": 184274046,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxODQyNzQwNDY=",
+        "name": "ProteomIQon",
+        "full_name": "CSBiology/ProteomIQon",
+        "private": false,
+        "owner": {
+          "login": "CSBiology",
+          "id": 16578616,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE2NTc4NjE2",
+          "avatar_url": "https://avatars.githubusercontent.com/u/16578616?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/CSBiology",
+          "html_url": "https://github.com/CSBiology",
+          "followers_url": "https://api.github.com/users/CSBiology/followers",
+          "following_url": "https://api.github.com/users/CSBiology/following{/other_user}",
+          "gists_url": "https://api.github.com/users/CSBiology/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/CSBiology/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/CSBiology/subscriptions",
+          "organizations_url": "https://api.github.com/users/CSBiology/orgs",
+          "repos_url": "https://api.github.com/users/CSBiology/repos",
+          "events_url": "https://api.github.com/users/CSBiology/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/CSBiology/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/CSBiology/ProteomIQon",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/CSBiology/ProteomIQon",
+        "forks_url": "https://api.github.com/repos/CSBiology/ProteomIQon/forks",
+        "keys_url": "https://api.github.com/repos/CSBiology/ProteomIQon/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/CSBiology/ProteomIQon/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/CSBiology/ProteomIQon/teams",
+        "hooks_url": "https://api.github.com/repos/CSBiology/ProteomIQon/hooks",
+        "issue_events_url": "https://api.github.com/repos/CSBiology/ProteomIQon/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/CSBiology/ProteomIQon/events",
+        "assignees_url": "https://api.github.com/repos/CSBiology/ProteomIQon/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/CSBiology/ProteomIQon/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/CSBiology/ProteomIQon/tags",
+        "blobs_url": "https://api.github.com/repos/CSBiology/ProteomIQon/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/CSBiology/ProteomIQon/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/CSBiology/ProteomIQon/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/CSBiology/ProteomIQon/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/CSBiology/ProteomIQon/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/CSBiology/ProteomIQon/languages",
+        "stargazers_url": "https://api.github.com/repos/CSBiology/ProteomIQon/stargazers",
+        "contributors_url": "https://api.github.com/repos/CSBiology/ProteomIQon/contributors",
+        "subscribers_url": "https://api.github.com/repos/CSBiology/ProteomIQon/subscribers",
+        "subscription_url": "https://api.github.com/repos/CSBiology/ProteomIQon/subscription",
+        "commits_url": "https://api.github.com/repos/CSBiology/ProteomIQon/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/CSBiology/ProteomIQon/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/CSBiology/ProteomIQon/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/CSBiology/ProteomIQon/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/CSBiology/ProteomIQon/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/CSBiology/ProteomIQon/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/CSBiology/ProteomIQon/merges",
+        "archive_url": "https://api.github.com/repos/CSBiology/ProteomIQon/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/CSBiology/ProteomIQon/downloads",
+        "issues_url": "https://api.github.com/repos/CSBiology/ProteomIQon/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/CSBiology/ProteomIQon/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/CSBiology/ProteomIQon/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/CSBiology/ProteomIQon/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/CSBiology/ProteomIQon/labels{/name}",
+        "releases_url": "https://api.github.com/repos/CSBiology/ProteomIQon/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/CSBiology/ProteomIQon/deployments",
+        "created_at": "2019-04-30T14:10:34Z",
+        "updated_at": "2026-02-04T13:02:53Z",
+        "pushed_at": "2026-02-09T10:05:48Z",
+        "git_url": "git://github.com/CSBiology/ProteomIQon.git",
+        "ssh_url": "git@github.com:CSBiology/ProteomIQon.git",
+        "clone_url": "https://github.com/CSBiology/ProteomIQon.git",
+        "svn_url": "https://github.com/CSBiology/ProteomIQon",
+        "homepage": "https://csbiology.github.io/ProteomIQon/",
+        "size": 37648,
+        "stargazers_count": 14,
+        "watchers_count": 14,
+        "language": "F#",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 6,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 6,
+        "open_issues": 1,
+        "watchers": 14,
+        "default_branch": "dev",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "CSBiology",
+          "id": 16578616,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE2NTc4NjE2",
+          "avatar_url": "https://avatars.githubusercontent.com/u/16578616?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/CSBiology",
+          "html_url": "https://github.com/CSBiology",
+          "followers_url": "https://api.github.com/users/CSBiology/followers",
+          "following_url": "https://api.github.com/users/CSBiology/following{/other_user}",
+          "gists_url": "https://api.github.com/users/CSBiology/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/CSBiology/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/CSBiology/subscriptions",
+          "organizations_url": "https://api.github.com/users/CSBiology/orgs",
+          "repos_url": "https://api.github.com/users/CSBiology/repos",
+          "events_url": "https://api.github.com/users/CSBiology/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/CSBiology/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 6,
+        "subscribers_count": 4
+      },
+      "readme_content": "[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6335068.svg)](https://doi.org/10.5281/zenodo.6335068)\n[![Made with F#](https://img.shields.io/badge/Made%20with-FSharp-rgb(184,69,252).svg)](https://fsharp.org/)\n![GitHub contributors](https://img.shields.io/github/contributors/CSBiology/ProteomIQon)\n\nThe ProteomIQon \n----------------------\n\nThe ProteomIQon is a collection of open source computational proteomics tools to build pipelines for the evaluation of MS derived proteomics data\nwritten in F#. Each tool is described in detail on its corresponding [documentation page](http://csbiology.github.io/ProteomIQon).\n\n<img src=\"https://github.com/CSBiology/ProteomIQon/blob/master/docs/img/PillarsOfCompProt.png\" width=\"750\" height=\"400\" />\n\nThe Core Project\n------------------\n\nThe ProteomIQon core is referenced by all tools. It contains mainly serializable data transfer objects such as tool results and tool parameters, as well as their mapping to domain specific types. This is also the place for any kind of code reusable across tools such as thin wrappers around data readers, logging or CLI formatting. \n\nDocumentation\n-------------\n\nThe documentation and tutorials for this library are automatically generated (using the F# Formatting) from *.fsx and *.md files in the docs folder. If you find a typo, please submit a pull request!\n\nContributing\n------------\n\nPlease refer to the CSB [Contribution guidelines](.github/CONTRIBUTING.md)\n\nCommunity/Social\n----------------\n\nWant to get in touch with us? We recently joined the twitter crowd:\n\n[![Twitter Follow](https://img.shields.io/twitter/follow/cs_biology.svg?style=social)](https://twitter.com/cs_biology)\n\nCitation\n----------------\n\nWhen using ProteomIQon in scientifc or commercial releases, please cite us using the following DOI: `10.5281/zenodo.6335068`\n\n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6335068.svg)](https://doi.org/10.5281/zenodo.6335068)\n"
+    },
+    {
+      "url": "https://www.nuget.org/api/v2/package/ProteomIQon.LabeledProteinQuantification/0.0.3",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:54:21.033385+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:54:53.874339+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nproteomiqon\n-\nlabeledproteinquantification\nto add into an existing workspace instead, run:\npixi\nadd\nproteomiqon\n-\nlabeledproteinquantification\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nproteomiqon\n-\nlabeledproteinquantification\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nproteomiqon\n-\nlabeledproteinquantification\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nproteomiqon\n-\nlabeledproteinquantification\n:\n<\ntag\n>\n(see\n[proteomiqon-labeledproteinquantification/tags](https://quay.io/repository/biocontainers/proteomiqon-labeledproteinquantification?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html)"
+    }
+  ]
+}

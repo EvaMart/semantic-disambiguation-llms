@@ -1,0 +1,284 @@
+{
+  "case_id": "stellar__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/stellar/cmd/1.4",
+    "created_at": "2025-04-02T12:49:22.116386",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:17:23.805831",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/stellar/cmd/1.4",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "stellar",
+      "type": "cmd",
+      "version": [
+        "1.4"
+      ],
+      "label": [
+        "Stellar"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.seqan.de/projects/stellar/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A local pairwise aligner that has full sensitivity, i.e. guarantees to report all matches of a given minimal length and maximal error rate. The aligner is composed of two steps, filtering and verification. For filtering it applies the SWIFT algorithm, for which we have developed a new, exact verification strategy."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/seqan/seqan/tree/master/apps/stellar",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.seqan.de/contact-us/birte-kehr/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data quality management",
+          "uri": "http://edamontology.org/topic_3572"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Alignment",
+          "uri": "http://edamontology.org/operation_2928"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2c229b57beba26405d443"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/stellar/cmd/1.4"
+  },
+  "evidence": [
+    {
+      "url": "http://www.seqan.de/projects/stellar/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:45:45.706349+00:00",
+      "content": "## Abstract\nLarge-scale comparison of genomic sequences requires reliable tools for the search of local alignments. Practical local\naligners are in general fast but heuristic, and hence often miss significant matches. We provide here the local pairwise\naligner STELLAR that has full sensitivity, i.e. guarantees to report all matches of a given minimal length and maximal\nerror rate. The aligner is composed of two steps, filtering and verification. For filtering it applies the SWIFT\nalgorithm, for which we have developed a new, exact verification strategy. STELLAR is very practical and fast on very\nlong sequences which makes it a suitable new tool for finding local alignments in the edit or hamming distance model.\n## Links\n## Please Cite\n* B. Kehr,\n    D. Weese,\n    K. Reinert,[“STELLAR: fast and exact local alignments”](http://www.biomedcentral.com/1471-2105/12/S9/S15), vol. 12, iss. S9, 2011-10-03.cite this publication@article{fu_mi_publications1092,abstract={Background\nLarge-scale comparison of genomic sequences requires reliable tools for the search of local alignments. Practical local aligners are in general fast, but heuristic, and hence sometimes miss significant matches.\n\nResults\nWe present here the local pairwise aligner STELLAR that has full sensitivity for {\\ensuremath{\\epsilon}}-alignments, i.e. guarantees to report all local alignments of a given minimal length and maximal error rate. The aligner is composed of two steps, filtering and verification. We apply the SWIFT algorithm for lossless filtering, and have developed a new verification strategy that we prove to be exact. Our results on simulated and real genomic data confirm and quantify the conjecture that heuristic tools like BLAST or BLAT miss a large percentage of significant local alignments.\n\nConclusions\nSTELLAR is very practical and fast on very long sequences which makes it a suitable new tool for finding local alignments between genomic sequences under the edit distance model. Binaries are freely available for Linux, Windows, and Mac OS X at http://www.seqan.de/projects/stellar. The source code is freely distributed with the SeqAn C++ library version 1.3 and later at http://www.seqan.de.},author={B. Kehr and D. Weese and K. Reinert},journal={BMC Bioinformatics},month={October},number={S9},pages={S15},publisher={BioMed Central},title={STELLAR: fast and exact local alignments},url={http://publications.imp.fu-berlin.de/1092/},volume={12},year={2011}}\n## Contact\nFor questions, comments, or suggestions please contact:\n[Birte Kehr](/people/#birte_kehr)"
+    },
+    {
+      "url": "https://github.com/seqan/seqan/tree/master/apps/stellar",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:45:48.798365+00:00",
+      "repo_metadata": {
+        "id": 6383869,
+        "node_id": "MDEwOlJlcG9zaXRvcnk2MzgzODY5",
+        "name": "seqan",
+        "full_name": "seqan/seqan",
+        "private": false,
+        "owner": {
+          "login": "seqan",
+          "id": 1752144,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE3NTIxNDQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1752144?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/seqan",
+          "html_url": "https://github.com/seqan",
+          "followers_url": "https://api.github.com/users/seqan/followers",
+          "following_url": "https://api.github.com/users/seqan/following{/other_user}",
+          "gists_url": "https://api.github.com/users/seqan/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/seqan/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/seqan/subscriptions",
+          "organizations_url": "https://api.github.com/users/seqan/orgs",
+          "repos_url": "https://api.github.com/users/seqan/repos",
+          "events_url": "https://api.github.com/users/seqan/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/seqan/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/seqan/seqan",
+        "description": "SeqAn's official repository.",
+        "fork": false,
+        "url": "https://api.github.com/repos/seqan/seqan",
+        "forks_url": "https://api.github.com/repos/seqan/seqan/forks",
+        "keys_url": "https://api.github.com/repos/seqan/seqan/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/seqan/seqan/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/seqan/seqan/teams",
+        "hooks_url": "https://api.github.com/repos/seqan/seqan/hooks",
+        "issue_events_url": "https://api.github.com/repos/seqan/seqan/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/seqan/seqan/events",
+        "assignees_url": "https://api.github.com/repos/seqan/seqan/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/seqan/seqan/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/seqan/seqan/tags",
+        "blobs_url": "https://api.github.com/repos/seqan/seqan/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/seqan/seqan/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/seqan/seqan/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/seqan/seqan/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/seqan/seqan/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/seqan/seqan/languages",
+        "stargazers_url": "https://api.github.com/repos/seqan/seqan/stargazers",
+        "contributors_url": "https://api.github.com/repos/seqan/seqan/contributors",
+        "subscribers_url": "https://api.github.com/repos/seqan/seqan/subscribers",
+        "subscription_url": "https://api.github.com/repos/seqan/seqan/subscription",
+        "commits_url": "https://api.github.com/repos/seqan/seqan/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/seqan/seqan/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/seqan/seqan/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/seqan/seqan/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/seqan/seqan/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/seqan/seqan/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/seqan/seqan/merges",
+        "archive_url": "https://api.github.com/repos/seqan/seqan/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/seqan/seqan/downloads",
+        "issues_url": "https://api.github.com/repos/seqan/seqan/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/seqan/seqan/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/seqan/seqan/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/seqan/seqan/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/seqan/seqan/labels{/name}",
+        "releases_url": "https://api.github.com/repos/seqan/seqan/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/seqan/seqan/deployments",
+        "created_at": "2012-10-25T08:02:15Z",
+        "updated_at": "2026-04-30T11:14:13Z",
+        "pushed_at": "2026-04-30T11:13:53Z",
+        "git_url": "git://github.com/seqan/seqan.git",
+        "ssh_url": "git@github.com:seqan/seqan.git",
+        "clone_url": "https://github.com/seqan/seqan.git",
+        "svn_url": "https://github.com/seqan/seqan",
+        "homepage": "https://www.seqan.de",
+        "size": 170358,
+        "stargazers_count": 502,
+        "watchers_count": 502,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 171,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 108,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "alignment",
+          "bioinfomatics",
+          "blast",
+          "bwt",
+          "cpp14",
+          "fasta",
+          "fastq-format",
+          "high-performance",
+          "htslib",
+          "indexing",
+          "sam-bam",
+          "seqan",
+          "sequence-alignments",
+          "simd",
+          "suffixarray"
+        ],
+        "visibility": "public",
+        "forks": 171,
+        "open_issues": 108,
+        "watchers": 502,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "seqan",
+          "id": 1752144,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE3NTIxNDQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1752144?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/seqan",
+          "html_url": "https://github.com/seqan",
+          "followers_url": "https://api.github.com/users/seqan/followers",
+          "following_url": "https://api.github.com/users/seqan/following{/other_user}",
+          "gists_url": "https://api.github.com/users/seqan/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/seqan/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/seqan/subscriptions",
+          "organizations_url": "https://api.github.com/users/seqan/orgs",
+          "repos_url": "https://api.github.com/users/seqan/repos",
+          "events_url": "https://api.github.com/users/seqan/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/seqan/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 171,
+        "subscribers_count": 38
+      },
+      "readme_content": "# SeqAn - The Library for Sequence Analysis\n\n[![build status][1]][2]\n[![license][3]][4]\n[![latest release][5]][6]\n[![platforms][7]][8]\n[![start][9]][10]\n[![twitter][11]][12]\n\n[1]: https://img.shields.io/github/actions/workflow/status/seqan/seqan/ci_linux.yml?branch=main&style=flat&logo=github&label=SeqAn%20CI \"Open GitHub actions page\"\n[2]: https://github.com/seqan/seqan/actions?query=branch%3Amain\n[3]: https://img.shields.io/badge/license-BSD-green.svg \"Open license file\"\n[4]: https://github.com/seqan/seqan/blob/main/LICENSE\n[5]: https://img.shields.io/github/release/seqan/seqan.svg \"Get the latest release\"\n[6]: https://github.com/seqan/seqan/releases/latest\n[7]: https://img.shields.io/badge/platform-linux%20%7C%20bsd%20%7C%20osx%20%7C%20win-informational.svg \"Open our API documentation\"\n[8]: https://docs.seqan.de/seqan/main/\n[9]: https://img.shields.io/github/stars/seqan/seqan.svg?style=social \"See who starred us\"\n[10]: https://github.com/seqan/seqan/stargazers\n[11]: https://img.shields.io/twitter/follow/SeqAnLib.svg?label=follow&style=social \"Follow us on Twitter\"\n[12]: https://twitter.com/seqanlib\n\n| **NOTE <br> [SeqAn3 is out and hosted in a different repository](https://github.com/seqan/seqan3)**  |\n|:----------------------------------------------------------------------------------------------------:|\n| We recommend using SeqAn3 for new applications.                                                      |\n\n## What Is SeqAn?\n\nSeqAn is an open source C++ library of efficient algorithms and data structures for the analysis of sequences with the focus on biological data.\nOur library applies a unique generic design that guarantees high performance, generality, extensibility, and integration with other libraries.\nSeqAn is easy to use and simplifies the development of new software tools with a minimal loss of performance.\n\n## License\n\nThe SeqAn library itself, the tests and demos are licensed under the very permissive 3-clause BSD License.\nThe licenses for the applications themselves can be found in the LICENSE files.\n\n## Prerequisites\n\nOlder compiler versions might work but are neither supported nor tested.\n\n### Linux, macOS, FreeBSD\n  * GCC ≥ 13\n  * Clang/LLVM ≥ 18\n  * Intel oneAPI C++ Compiler 2025.0 (IntelLLVM)\n\n### Windows\n  * Visual C++ ≥ 17.0 / Visual Studio ≥ 2022\n\n### Architecture support\n  * Intel/AMD platforms, including optimisations for modern instruction sets (`POPCNT`, `SSE4`, `AVX2`, `AVX512`)\n  * All Debian release architectures supported, including most ARM and all PowerPC platforms.\n\n### Build system\n  * To build tests, demos, and official SeqAn applications you also need CMake ≥ 3.12.\n\nSome official applications might have additional requirements or only work on a subset of platforms.\n\n## Documentation Resources\n\n* [Getting Started](https://seqan.readthedocs.io/en/main/Tutorial/GettingStarted)\n* [Manual](https://seqan.readthedocs.io/en/main)\n* [Tutorial](https://seqan.readthedocs.io/en/main/index.html#tutorials)\n* [How-Tos](https://seqan.readthedocs.io/en/main/Tutorial/HowTo)\n* [API Documentation (stable)](https://docs.seqan.de/seqan/main/)\n\n### Building a SeqAn Application (*apps* Directory)\n\nTo build an application from the `apps` directory, you can pass `-DSEQAN_BUILD_SYSTEM=APP:<APPNAME>` to CMake. \\\n`<APPNAME>` is the name of one of the subdirectories in the `apps` directory. \\\nIn the examples below, we build the `mason2` application.\n\n```bash\n# To clone a specific release, replace `main` with the desired tag, e.g., `seqan-v2.5.1`.\ngit clone --depth 1 --branch main https://github.com/seqan/seqan.git\ncd seqan\nmkdir -p build\ncmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DSEQAN_BUILD_SYSTEM=APP:mason2\ncmake --build build --parallel\nls build/bin # Binaries are available in the `build/bin` directory.\n```\n\n## Contact\n\n* [Mailing List](https://lists.fu-berlin.de/listinfo/seqan-dev#subscribe)\n* [GitHub Project (issues, source code)](https://github.com/seqan/seqan)\n"
+    }
+  ]
+}

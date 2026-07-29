@@ -1,0 +1,136 @@
+{
+  "case_id": "gdsctools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gdsctools/cmd/None",
+    "created_at": "2025-04-02T11:58:45.398948",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:45:32.208577",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gdsctools/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gdsctools",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GDSCTools"
+      ],
+      "links": [],
+      "webpage": [
+        "http://gdsctools.readthedocs.io/en/master/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Mining pharmacogenomic interactions in cancer."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://gdsctools.readthedocs.io/en/master/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Thomas Cokelaer",
+          "email": "thomas.cokelaer@pasteur.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Mathew J Garnett",
+          "email": "mg12@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Julio Saez-Rodriguez",
+          "email": "saezrodriguez.rwth@aachen.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Drug development",
+          "uri": "http://edamontology.org/topic_3373"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pharmacogenomics",
+          "uri": "http://edamontology.org/topic_0208"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein-protein interaction analysis",
+          "uri": "http://edamontology.org/operation_2949"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8280910e2f3aa0b3b787c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gdsctools/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://gdsctools.readthedocs.io/en/master/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:38.878125+00:00",
+      "content": "# GDSCTools documentation\nCurrent version: 1.0.1, Jan 09, 2018\n<https://pypi.python.org/pypi/gdsctools>\n<http://travis-ci.org/CancerRxGene/gdsctools>\n<https://coveralls.io/github/CancerRxGene/gdsctools?branch=master>\n<http://gdsctools.readthedocs.io/en/master/?badge=master>\n**GDSCTools**\nis a free open-source Python library dedicated to the study of drug\nresponses in the context of the\n[GDSC (Genomics of Drug Sensitivity in Cancer)](http://www.cancerrxgene.org/)\nproject.  The main developer is\n[Thomas Cokelaer (Institut Pasteur)](https://research.pasteur.fr/en/member/thomas-cokelaer/)\n, and it is a\njoint effort of the groups of\n[Mathew Garnett (Sanger Institute)](http://www.sanger.ac.uk/people/directory/garnett-mathew)\nand\n[Julio Saez-Rodriguez (RWTH Aachen & EMBL-EBI)](http://www.combine.rwth-aachen.de/index.php/people/julio-saez-rodriguez.html)\n.\nIt contains utilities to find significant associations between drugs and genomic\nfeatures (e.g., gene mutation) based on an\n[ANOVA](anova_partone.html#anova-partone)\nanalysis. Other methods, such\nas multi-factorial linear models based on\n[Elastic Net](regression.html#multivariate-regression)\nare also available.\nBesides, the library should also be useful for manipulating dedicated data sets\nsuch as\n[IC50](data.html#data)\n(drug response) or\n[MoBEM](omnibem.html#omnibem)\n(genomic features) data structures. Hence,\nwe hope that GDSCTools serves as basis for other scientists to develop further\nmethods.\nGet started with GDSCTools\nVisit our example gallery\nBrowse the full documentation\n**GDSCTools**\nis written in Python. If you are a developer and/or knows\nalready about the Python ecosystem and the\n**pip**\ncommand, just type\nthe following command in a\n[Terminal](glossary.html#term-terminal)\nto install\n**GDSCTools**\n:\nadd the option\n--upgrade\nto get the latest release. Conversely, if you are not\nfamiliar with Python or the command above, please see the\n[Installation](installation.html#installation)\nsection\nfor further details. Note also that we strongly recommend to use Anaconda to install dependencies (e.g., numpy, matplotlib);\n**GDSCTools**\nis available on bioconda channel:\nIn the following example, we provide a short Python snippet that uses the\n**GDSCTools**\nlibrary. You can either copy and paste the code in a file, and execute it or type the commands in an\n[IPython](glossary.html#term-ipython)\nshell. With this example we investigate the associations between the\n[IC50](glossary.html#term-ic50)\nof a given drug (across 52 breast cancer cell lines) and a genomic feature (here, TP53 mutation). Drugs are refer to by a unique identifier (here 1047):\nfrom\ngdsctools\nimport\nANOVA\n,\nic50_test\ngdsc\n=\nANOVA\n(\nic50_test\n)\ngdsc\n.\nset_cancer_type\n(\n'breast'\n)\ndf\n=\ngdsc\n.\nanova_one_drug_one_feature\n(\n1047\n,\n'TP53_mut'\n,\nshow\n=\nTrue\n)\n(\n[Source code](.//index-1.py)\n,\n[png](.//index-1.png)\n,\n[hires.png](.//index-1.hires.png)\n,\n[pdf](.//index-1.pdf)\n)\nThe\ndf\nobject returned in the last statement is a dataframe that contains information explained in\n[Regression analysis](anova_parttwo.html#regression)\nsection.\nThe previous example may be verbose with comments and warnings. You may\nset the verbose option to False and ignore warnings as follows:\nimport\nwarnings\nwarnings\n.\nsimplefilter\n(\n\"ignore\"\n,\n\"exceptions.Warning\"\n)\ngdsc\n=\nANOVA\n(\nic50_test\n,\nverbose\n=\nFalse\n)\nWe will see more examples on how to use\n**GDSCTools**\nto perform more\nsystematic studies. However, let us note that\n**GDSCTools**\nalso provide\na standalone application called\n**gdsctools_anova**\n,\nwhich can be used within a standard\n[Terminal](glossary.html#term-terminal)\n(same\noutput as in the previous example):\ngdsctools_anova\n--\ninput\n-\nic50\n<\nic50\nfilename\n>\n--\ndrug\n1047\n--\nfeature\nTP53_mut\nIf you want to have a go, please download this\n[IC50example](_downloads/test_IC50.csv)\n, which is required as an input.\nNote that by default,\n**GDSCTools**\nloads a set of 50 genomic features and 1001 cell\nlines but in general, you should provide your own genomic feature file (see\n[Data Format and Readers](data.html#data)\n). The default data set contains only a small set of genomic features and can be downloaded:\n[GenomicFeatureexample](_downloads/genomic_features.tsv.gz)\n, and adapted to your needs."
+    }
+  ]
+}

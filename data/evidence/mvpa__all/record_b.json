@@ -1,0 +1,282 @@
+{
+  "case_id": "mvpa__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/mvp_a/cmd/None,biotools/multi-omics_visualization_platform/undefined/None",
+    "data": {
+      "name": "mvp_a",
+      "type": [
+        "cmd",
+        "undefined"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MVP_A",
+        "Multi-omics Visualization Platform"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/galaxyproteomics/mvpapplication-git.git"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An extensible Galaxy plug-In for multi-omics data visualization and exploration.\n\nThe Galaxy MVP visualization plugin enables viewing of results produced from workflows integrating genomic sequencing data and mass spectrometry proteomics data.",
+        "A plug-in to the Galaxy bioinformatics workbench which enables visualization of mass spectrometry-based proteomics data integrated with genomic and/or transcriptomic sequencing data.  Useful for verifying quality of results and characterizing novel peptide sequences identified using a multi-omic proteogenomic approach."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "mzTab",
+          "uri": "http://edamontology.org/format_3681",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identifier",
+            "uri": "http://edamontology.org/data_0988"
+          }
+        }
+      ],
+      "output": [],
+      "documentation": [
+        {
+          "type": "training_material",
+          "url": "https://training.galaxyproject.org/training-material/topics/proteomics/tutorials/proteogenomics-novel-peptide-analysis/tutorial.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecules",
+          "uri": "http://edamontology.org/topic_0154"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteogenomics",
+          "uri": "http://edamontology.org/topic_3922"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide identification",
+          "uri": "http://edamontology.org/operation_3631"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82d1010e2f3aa0b3b9b07"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "multi-omics_visualization_platform"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/galaxyproteomics/mvpapplication-git.git",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:38:46.263254+00:00",
+      "repo_metadata": {
+        "id": 215606072,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMTU2MDYwNzI=",
+        "name": "mvpapplication-git",
+        "full_name": "galaxyproteomics/mvpapplication-git",
+        "private": false,
+        "owner": {
+          "login": "galaxyproteomics",
+          "id": 10677424,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEwNjc3NDI0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/10677424?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/galaxyproteomics",
+          "html_url": "https://github.com/galaxyproteomics",
+          "followers_url": "https://api.github.com/users/galaxyproteomics/followers",
+          "following_url": "https://api.github.com/users/galaxyproteomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/galaxyproteomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/galaxyproteomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/galaxyproteomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/galaxyproteomics/orgs",
+          "repos_url": "https://api.github.com/users/galaxyproteomics/repos",
+          "events_url": "https://api.github.com/users/galaxyproteomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/galaxyproteomics/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/galaxyproteomics/mvpapplication-git",
+        "description": "The Galaxy MVP visualization plugin enables viewing of results produced from workflows integrating genomic sequencing data and mass spectrometry proteomics data.",
+        "fork": false,
+        "url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git",
+        "forks_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/forks",
+        "keys_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/teams",
+        "hooks_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/hooks",
+        "issue_events_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/events",
+        "assignees_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/tags",
+        "blobs_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/languages",
+        "stargazers_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/stargazers",
+        "contributors_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/contributors",
+        "subscribers_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/subscribers",
+        "subscription_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/subscription",
+        "commits_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/merges",
+        "archive_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/downloads",
+        "issues_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/labels{/name}",
+        "releases_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/galaxyproteomics/mvpapplication-git/deployments",
+        "created_at": "2019-10-16T17:29:58Z",
+        "updated_at": "2021-10-28T14:19:57Z",
+        "pushed_at": "2022-08-10T19:47:26Z",
+        "git_url": "git://github.com/galaxyproteomics/mvpapplication-git.git",
+        "ssh_url": "git@github.com:galaxyproteomics/mvpapplication-git.git",
+        "clone_url": "https://github.com/galaxyproteomics/mvpapplication-git.git",
+        "svn_url": "https://github.com/galaxyproteomics/mvpapplication-git",
+        "homepage": null,
+        "size": 1154,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "JavaScript",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 1,
+        "watchers": 1,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "galaxyproteomics",
+          "id": 10677424,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEwNjc3NDI0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/10677424?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/galaxyproteomics",
+          "html_url": "https://github.com/galaxyproteomics",
+          "followers_url": "https://api.github.com/users/galaxyproteomics/followers",
+          "following_url": "https://api.github.com/users/galaxyproteomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/galaxyproteomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/galaxyproteomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/galaxyproteomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/galaxyproteomics/orgs",
+          "repos_url": "https://api.github.com/users/galaxyproteomics/repos",
+          "events_url": "https://api.github.com/users/galaxyproteomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/galaxyproteomics/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 2,
+        "subscribers_count": 4
+      },
+      "readme_content": "# MVPApplication\n\nThe Galaxy-based MVP visualization plugin enables viewing of results produced from workflows integrating genomic sequencing data and mass spectrometry (MS)-based proteomics data, commonly known as proteogenomics. The multi-functional tool allows for organization and filtering of results, quality assessment of tandem mass spectrometry (MS/MS) data matched to peptide sequences, and visualization of data at both the protein and gene level. A user can, with relatively few keystrokes, filter and order large datasets down to a manageable subset. Due to the tools use of server-side caching, large data sets are handled as quickly as small datasets.\n\n# Install\n\nDownload the latest release and untar the tarball into the galaxy/config/plugins/visualizations directory.\n\n"
+    },
+    {
+      "url": "https://training.galaxyproject.org/training-material/topics/proteomics/tutorials/proteogenomics-novel-peptide-analysis/tutorial.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:38:48.741070+00:00",
+      "content": "The third and the last workflow in the proteogenomics tutorial is to identifying the “\n**Novel peptides**\n” using BlastP and to localize the peptides to its genomic coordinates. Inputs from both workflow 1 and 2 will be used in this workflow.\nPlease look at the following tutorials in this proteogenomics series before starting this tutorial:\n* [Proteogenomics database creation](/training-material/topics/proteomics/tutorials/proteogenomics-dbcreation/tutorial.html)\n* [Proteogenomics database search](/training-material/topics/proteomics/tutorials/proteogenomics-dbsearch/tutorial.html)\nIn this tutorial, we will deal with:\n* [Pretreatments](#pretreatments)\n* [Peptide Selection](#peptide-selection)\n* [Obtain Peptide genomic Coordinates](#obtain-peptide-genomic-coordinates)\n* [Multiomics Visualization Platform (MVP)](#multiomics-visualization-platform-mvp)\n* [Classify Peptides](#classify-peptides)\n* [Final Summary Output](#final-summary-output)[Conclusion](#conclusion)\n# Pretreatments<#pretreatments>\nAll the files to run this workflow can be obtained from the\n[second tutorial](/training-material/topics/proteomics/tutorials/proteogenomics-dbsearch/tutorial.html)\noutput. Once the tabular output is generated, we convert this tabular report into a FASTA file. This can be achieved by using the Tabular to FASTA convertion tool.\n__\nHands On: data organization\n<#hands-on-data-organization>\n* The inputs for this workflow are:**Fasta file**– “**Peptides for BlastP analysis**” From (Proteogenomics 2: Database Search)**Tabular file**– “**PeptideShaker_PSM**” From (Proteogenomics 2: Database Search)**Mz to sqlite**From (Proteogenomics 2: Database Search)**Genomic mapping sqlite**From (Proteogenomics 1: Database Creation)**Reference Annotation File**From (Proteogenomics 1: Database Creation)If you do not have these files from the previous tutorials in this series, you can import them from[Zenodo](https://doi.org/10.5281/zenodo.13270741)__Copyhttps://zenodo.org/records/15391695/files/Peptides_for_Blast-P_analysis.fasta\nhttps://zenodo.org/records/15390920/files/PeptideShaker_PSM.tabular\nhttps://zenodo.org/record/1489208/files/mz_to_sqlite.mz.sqlite\nhttps://zenodo.org/record/1489208/files/genomic_mapping_sqlite.sqlite\nhttps://zenodo.org/records/1489208/files/Mus_musculus.GRCm38.86.gtf\n* Verify that the mz_to_sqlite file has the formatmz.sqlite__Tip: Changing the datatype<#tip-changing-the-datatype>Click on the__galaxy-pencil**pencil icon**for the dataset to edit its attributesIn the central panel, click__galaxy-chart-select-data**Datatypes**tab on the topIn the__galaxy-chart-select-data**Assign Datatype**, selectmz.sqlitefrom “_New Type_” dropdownTip: you can start typing the datatype into the field to filter the dropdown menuClick the**Save**button\n[Link to here](#hands-on-data-organization)\n|\n__\n[FAQs](./faqs/)\n|\n[Gitter Chat](https://gitter.im/Galaxy-Training-Network/Lobby)\n|\n[Help Forum](https://help.galaxyproject.org)\n# Peptide Selection<#peptide-selection>\n[BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi)\nis a web-based tool used to compare biological sequences. BlastP, matches protein sequences against a protein database. More specifically, it looks at the amino acid sequence of proteins and can detect and evaluate the amount of differences between say, an experimentally derived sequence and all known amino acid sequences from a database. It can then find the most similar sequences and allow for the identification of known proteins or for the identification of potential peptides associated with novel proteoforms.\nThe first step in this tutorial is to perform BLAST-P analysis using the NCBI-NR database. The output from BLASTP will determine the identification of the novel peptides. The result is a tabular file with 25 columns containing all the information regarding the alignment of these peptides with the sequences in the NCBI-NR database.\n__\nHands On: NCBI BLAST+ blastp\n<#hands-on-ncbi-blast-blastp>\n* __**NCBI BLAST+ blastp**(__Galaxy version 2.16.0+galaxy0)with the following parameters:__param-file**Protein query sequence(s)**-Peptides for Blast-P analysis.fasta**Subject database/sequences**-Locally installed BLAST database**Protein BLAST database**-NCBI-NR(dated)**Type of BLAST**-blast-p short**Set expectation value cutoff**-200000.0**Output format**-Tabular (extended 25 columns)**Advanced Options**-show advanced options**Scoring matrix and gap costs**-PAM30**Gap Costs**-Existence:9 Extension:1**Maximum hits to consider/show**-1**Maximum number of HSPs (alignments) to keep for any single query-subject pair**-1**Word size for wordfinder algorithm**-2**Multiple hits window size: use 0 to specify 1-hit algorithm, leave blank for default**-40**Minimum score to add a word to the BLAST lookup table**-11**Composition-based statistics**-0: no composition-based statistics\n* Click**Run Tool**and inspect the query results file after it turned green.\n[Link to here](#hands-on-ncbi-blast-blastp)\n|\n__\n[FAQs](./faqs/)\n|\n[Gitter Chat](https://gitter.im/Galaxy-Training-Network/Lobby)\n|\n[Help Forum](https://help.galaxyproject.org)\nOnce Blast-P search is performed, it provides a tabular output containing “\n**Novel peptides**\n”. Now this output is further processed by comparing the Novel Peptide output with the PSM report for selecting only distinct peptides which meet the criteria.\n* __**Query Tabular**(__Galaxy version 3.3.2)with the following parameters:\n* Click**Run Tool**and inspect the query results file after it turned green.\n* Rename the output asPSM_Novel_Peptides\n[Link to here](#hands-on-query-tabular)\n|\n__\n[FAQs](./faqs/)\n|\n[Gitter Chat](https://gitter.im/Galaxy-Training-Network/Lobby)\n|\n[Help Forum](https://help.galaxyproject.org)\nOnce this step is completed, a tabular output containing novel proteoforms are displayed. These novel proteforms fulfill our criteria of not being present in the existing NCBI repository. The next step is to remove any duplicate sequences. For this, we use the Query tabular tool again to select distinct sequences from the tabular output.\n* __**Query Tabular**(__Galaxy version 3.3.2)__param-repeat**Insert Database Table**_“Tabular Dataset for Table”_: Result ofQuery TabularSection**Filter Dataset Input**__param-repeat**Insert Filter Tabular Input Lines**_“Filter by”_:skip leading lines_“Skip lines”_:1Section**Table Options**_“Specify Name for Table”_:psm_“Use first line as column names”_:No_“Specify Column Names (comma-separated list)”_:ID,Proteins,Sequence_“Only load the columns you have named into database”_:Yes_“SQL Query to generate tabular output”_:__CopySELECT distinct Sequence from psm_“include query result column headers”_:Yes\n* Click**Run Tool**and inspect the query results file after it turned green.\n* Rename the output asNovel Peptides\n[Link to here](#hands-on-query-tabular-1)\n|\n__\n[FAQs](./faqs/)\n|\n[Gitter Chat](https://gitter.im/Galaxy-Training-Network/Lobby)\n|\n[Help Forum](https://help.galaxyproject.org)\nThe next tool in the workflow is the Peptide genomic coordinate tool which takes the “novel peptides” as the input along with the mztosqlite file and the genomic mapping sqlite file (obtained during creation of the database). This tool helps create a bed file with the genomic coordinate information of the peptides based on the sqlite files.\n# Obtain Peptide genomic Coordinates<#obtain-peptide-genomic-coordinates>\nGets genomic coordinate of peptides based on the information in mzsqlite and genomic mapping sqlite files. This program\nloads two sqlite databases (mzsqlite and genomic mapping sqlite files) and calculates the genomic coordinates of the\npeptides provided as input. This outputs bed file for peptides.\n__\nHands On: Peptide genomic Coordinate\n<#hands-on-peptide-genomic-coordinate>\n* Run__**Peptide genomic Coordinate**(__Galaxy version 1.0.0)with the following parameters:\n* Click**Run Tool**and inspect the resulting files\n[Link to here](#hands-on-peptide-genomic-coordinate)\n|\n__\n[FAQs](./faqs/)\n|\n[Gitter Chat](https://gitter.im/Galaxy-Training-Network/Lobby)\n|\n[Help Forum](https://help.galaxyproject.org)\n# Multiomics Visualization Platform (MVP)<#multiomics-visualization-platform-mvp>\nThe Multiomics Visualization Platform is a Galaxy visualization plugin that allows the user to browse the selected proteomics data. It uses the SQlite database which allows the data to be filtered and aggregated in a user-defined manner. It allows various features such as; the PSM can be displayed with a lorikeet spectral view, the selected peptide can be displayed in a protein view and an IGV browser is also available for the selected protein. The step-by-step guide shown below will provide a walkthrough on how to use this plugin (NOTE: the example shown below is a representative peptide that is subjected to change, so while you are running this tool please take a look at the “Novel Peptide” output from the previous steps).\nThe spectra belonging to these “Novel peptides” can be viewed using MVP, this can be achieved by selecting the output from the\nmz to sqlite tool\n(Generated in the second workflow).\n**Make sure the database associated with the dataset ismm10**\nHere is a step-by-step guide to obtain the proteogenomic view of the “Novel peptides”.\n* Click on the**Visualize in MVP application**, it will open up options for visualization application in the center pane, Select**MVP Application**from the options (or Right-click to open in a new window).This will open in the Center Pane. Select the MVP application.This is how it will look.\n* Click on**Load from Galaxy**to open the list of peptides you would like to view.This will open a dropdown list. Select the novel peptides from there.\n* Select**Novel Peptides**from the right hand side.\n* Select any peptide, For eg:DGDLENPVLYSGAV, and then click on**PSMs for Selected Peptide**.\n* If you scroll down, the PSM associated with the peptide will be displayed. By clicking on the PSM, the_Lorikeet_values will be shown. The Lorikeet visualization is interactive, i.e the user can change the values or select any\nparameter and click on Update button to view these changes.\n* For a Protein centric view, click on**View in Protein**, it will open up all the proteins associate with the\npeptides. For eg: Select theDGDLENPVLYSGAVpeptide and click on the first protein. The chromosome location\nof the peptide will be displayed.Once you click on protein it will show the list of proteins the belongs to the peptides.Once you select the protein that you want to visualize you can click on the protein view.\n* Clicking on the arrow marks will open up the IGV(js) visualization tool, where-in the genomic localization of the\npeptide will be displayed.\n* To add tracks to your IGV viewer, click on**Add Track**. This will open up a list of tracks that are compatible\nto view in your IGV viewer. For eg. Select thePep_gen_coordinate.bedfile and then click on**Load Track**.\nThis will open up the bed will below the nucleotide sequence.\n* By clicking the wheel, you can select the**three frame translate**which will show the three frame translated\nregion of your sequence.\n* The IGV is inbuilt in the MVP viewer and is very interactive, you could also load more tracks such as the aligned\nproBAM file (from HISAT) or the identified probam file (one of the input file).\nMVP has many useful features beyond those covered in this workshop and is under active development.\n[Link to here](#hands-on-guide-to-mvp)\n|\n__\n[FAQs](./faqs/)\n|\n[Gitter Chat](https://gitter.im/Galaxy-Training-Network/Lobby)\n|\n[Help Forum](https://help.galaxyproject.org)\n# Classify Peptides<#classify-peptides>\nGiven chromosomal locations of peptides in a BED file, PepPointer classifies them as CDS, UTR, exon, intron, or intergene.\n* __**Peppointer**(__Galaxy version 0.1.3)with the following parameters:__param-select_“Choose the source of the GTF file”_-From History__param-file_“GTF file with the genome of interest”_-Mus_musculus.GRCm38.86.gtf__param-file_“BED file with chromosomal coordinates of peptides”_:Bed file from Peptide genomic coordinate tool\n* Click**Run Tool**and inspect the query results file after it turned green.\nThis tool provides a bed output with the classification of the genomic location of the peptides.The Mus-musculus GTF file will be in your history if you have completed the proteogenomics 1 tutorial.\n[Link to here](#hands-on-peppointer)\n|\n__\n[FAQs](./faqs/)\n|\n[Gitter Chat](https://gitter.im/Galaxy-Training-Network/Lobby)\n|\n[Help Forum](https://help.galaxyproject.org)\nThe final tool for this workflow generates a tabular output that summarizes the information after running these workflows. The final summary output consists of the Peptide sequence, the spectra associated with the peptides, the protein accession number, the chromosome number, Start and Stop of the genomic coordinate, the annotation, the genomic coordinate entry for viewing in Integrative Genomics Viewer (IGV), MVP or UCSC genome browser and the URL for viewing it on UCSC genome browser. This summary is created with the help of the query tabular tool.\n# Final Summary Output<#final-summary-output>\n* __**Query Tabular**(__Galaxy version 3.3.2)__param-repeat**Insert Database Table**Section**Table Options**:_“Specify Name for Table”_:bed_pep_pointer_“Use first line as column names”_:No_“Specify Column Names (comma-separated list)”_:chrom,start,end,peptide,score,strand,annot_“Only load the columns you have named into database”_:No__param-repeat**Insert Database Table**Section**Filter Dataset Input**__param-repeat**Insert Filter Tabular Input Lines**_“Filter by”_:skip leading lines_“Skip lines”_:1Section**Table Options**_“Specify Name for Table”_:psm_“Use first line as column names”_:No_“Specify Column Names (comma-separated list)”_:ID,Proteins,Sequence,AAs_Before,AAs_After,Position,Modified_Sequence,Variable_Modifications,Fixed_Modifications,Spectrum_File,Spectrum_Title,Spectrum_Scan_Number,RT,mz,Measured_Charge,Identification_Charge,Theoretical_Mass,Isotope_Number,Precursor_mz_Error_ppm,Localization_Confidence,Probabilistic_PTM_score,Dscore,Confidence,Validation_“Only load the columns you have named into database”_:No_“SQL Query to generate tabular output”_:__CopySELECT psm.Sequence AS PeptideSequence,\ncount(psm.Sequence) AS SpectralCount,\npsm.Proteins AS Proteins,\nbed_pep_pointer.chrom AS Chromosome,\nbed_pep_pointer.start AS Start,\nbed_pep_pointer.end AS End,\nbed_pep_pointer.strand AS Strand,\nbed_pep_pointer.annot AS Annotation,\nbed_pep_pointer.chrom||':'||bed_pep_pointer.start||'-'||bed_pep_pointer.end AS GenomeCoordinate,\n'https://genome.ucsc.edu/cgi-bin/hgTracks?db=mm10&position='||bed_pep_pointer.chrom||'%3A'||bed_pep_pointer.start||'-'||bed_pep_pointer.end AS UCSC_Genome_Browser\nFROM psm\nINNER JOIN bed_pep_pointer on bed_pep_pointer.peptide = psm.Sequence\nGROUP BY psm.Sequence_“include query result column headers”_:Yes\n* Click**Run Tool**and inspect the query results file after it turns green. If everything goes well, it should look similar:\n* Rename output asFinal_Summary_Novel_Peptides\nThe Final summary displays a tabular output containing the list of novel peptides and its corresponding protein. It also provides the users with the chromosomal location of the novel proteoform along with the peptide’s start and end position.\tThe output also features the strand information, gene\tannotation and the genomic coordinates in a specific format that could be used on IGV or UCSC browser. It also provides the user with a\tUCSC Genome Browser link, which the user can directly copy and paste it on a web browser to learn more about the novel proteoform. Here we are demonstrating the use of proteogenomics workflow on an example trimmed mouse dataset. This study explores the possibilities for downstream biological /functional analysis of peptides corresponding to novel proteoforms.\n[Link to here](#hands-on-query-tabular-2)\n|\n__\n[FAQs](./faqs/)\n|\n[Gitter Chat](https://gitter.im/Galaxy-Training-Network/Lobby)\n|\n[Help Forum](https://help.galaxyproject.org)\n## Conclusion<#conclusion>\nThis completes the proteogenomics workflow analysis. This training workflow uses mouse data. For any other organism, the data, tool parameters and workflow will need to be modified accordingly. This workflow is also available at\n[usegalaxy.eu](https://usegalaxy.eu/)\n. All the tools are in the most stable version here (published in 2018), the tools are subject to changes and upgrades, hence there could be minor formatting that would be required.\nThis workflow was developed by the Galaxy-P team at the University of Minnesota.\nFor more information about Galaxy-P or our ongoing work, please visit us at\n[galaxyp.org](http://galaxyp.org)"
+    }
+  ]
+}

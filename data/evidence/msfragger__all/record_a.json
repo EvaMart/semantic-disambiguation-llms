@@ -1,0 +1,185 @@
+{
+  "case_id": "msfragger__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/msfragger/cmd/None",
+    "created_at": "2025-08-26T15:33:38.369176",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:17:44.437903",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/msfragger/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "msfragger",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MSFragger"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.nesvilab.org/software"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A database search tool for performing mass spectometry data similarity comparisons. For that it uses a fragment ion indexing method."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "mzML",
+          "uri": "http://edamontology.org/format_3244",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzXML",
+          "uri": "http://edamontology.org/format_3654",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "MGF",
+          "uri": "http://edamontology.org/format_3651",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Thermo RAW",
+          "uri": "http://edamontology.org/format_3712",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "pepXML",
+          "uri": "http://edamontology.org/format_3655",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [
+        {
+          "name": "Other",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Alexey Nesvizhskii",
+          "email": "nesvi@umich.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein modifications",
+          "uri": "http://edamontology.org/topic_0601"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide database search",
+          "uri": "http://edamontology.org/operation_3646"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Spectral library search",
+          "uri": "http://edamontology.org/operation_3801"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8294310e2f3aa0b3b83a6"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/msfragger/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.nesvilab.org/software",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:19:59.855599+00:00",
+      "content": "PTM-Shepherd automates characterization of PTM profiles detected in open searches based on attributes such as amino acid localization, fragmentation spectra similarity, retention time shifts, and relative modification rates. PTM-Shepherd can also perform multi-experiment comparisons for studying changes in modification profiles, e.g. in data generated in different laboratories or under different conditions.\nGeiszler, D. J., Kong, A. T., Avtonomov, D. M., Yu, F., Leprevost, F. V., & Nesvizhskii, A. I. PTM-Shepherd: analysis and summarization of post-translational and chemical modifications from open search results. bioRxiv 2020.07.08.192583."
+    }
+  ]
+}

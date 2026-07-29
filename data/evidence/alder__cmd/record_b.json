@@ -1,0 +1,112 @@
+{
+  "case_id": "alder__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/alder/cmd/1.03",
+    "created_at": "2025-04-02T11:53:03.389245",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:51:25.288766",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/alder/cmd/1.03",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "alder",
+      "type": "cmd",
+      "version": [
+        "1.03"
+      ],
+      "label": [
+        "alder"
+      ],
+      "links": [],
+      "webpage": [
+        "http://cb.csail.mit.edu/cb/alder/"
+      ],
+      "download": [
+        "http://cb.csail.mit.edu/cb/alder/alder_v1.03.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://cb.csail.mit.edu/cb/alder/alder_v1.03.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The ALDER software computes the weighted linkage disequilibrium (LD) statistic for making inference about population admixture."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "fftw"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/alder/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/alder/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Custom OSS",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c79b5bd3b8acd1a2f9b398"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/alder/cmd/1.03"
+  },
+  "evidence": [
+    {
+      "url": "http://cb.csail.mit.edu/cb/alder/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:21:19.773556+00:00",
+      "content": "## Current release: ALDER v1.03 (March 5, 2013)\nThe ALDER software computes the weighted linkage disequilibrium (LD)\nstatistic for making inference about population admixture described\nin:\n**Abstract**\n(excerpt):\n\nLong-range migrations and the resulting admixture between populations\nhave been an important force shaping human genetic diversity.  Most\nexisting methods for detecting and reconstructing historical admixture\nevents are based on allele frequency divergences or patterns of\nancestry segments in chromosomes of admixed individuals.  An emerging\nnew approach harnesses the exponential decay of admixture-induced\nlinkage disequilibrium (LD) as a function of genetic distance.  Here,\nwe comprehensively develop LD-based inference into a versatile tool\nfor investigating admixture.  We present a new weighted LD statistic\nthat can be used to infer mixture proportions as well as dates with\nfewer constraints on reference populations than previous methods.  We\ndefine an LD-based three-population test for admixture and identify\nscenarios in which it can detect admixture that previous formal tests\ncannot.  We further show that we can discover phylogenetic\nrelationships between populations by comparing weighted LD curves\nobained using a suite of references.  Finally, we describe several\nimprovements to the computation and fitting of weighted LD curves that\ngreatly increase the robustness and speed of the computation.\nWeighted LD decay curves for Mbuti Pygmies using various reference populations.\nAdmixture analysis using weighted LD decay curves was first proposed\nby\n[Moorjani et al. (PLoS Genetics, 2011)](http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1001373)\n, whose ROLLOFF software\npackage, described more fully in\n[Patterson et al. (Genetics, 2012)](http://genetics.med.harvard.edu/reich/Reich_Lab/Software_files/2012_Genetics_Patterson_112.145037.full.pdf)\n,\ninfers admixture dates from weighted LD curves.  ALDER extends the\ngeneral methodology of ROLLOFF, the most notable advances being:\n* a new form of the weighted LD statistic that is more robust and\n    makes the amplitude of the weighted LD curve interpretable\n* a variant of the statistic that calculates unbiased weighted LD\n    using the test population itself as one reference\n* a statistical test for admixture\n* automatic determination of the minimum genetic distance at which\n    to start curve fitting (to avoid confounding signal from\n    background LD)\n* calculation of the affine term (i.e., horizontal asymptote of the\n    curve) using inter-chromosome SNP pairs\n* a fast Fourier transform (FFT) algorithm for computing weighted LD\n    that provides speedup of multiple orders of magnitude.\nFor reference, the ROLLOFF software is included in the ADMIXTOOLS package on the\n[Reich Lab software page](http://genetics.med.harvard.edu/reich/Reich_Lab/Software.html)\n.\n## Source Code\nOur source code and a Linux executable can be downloaded here for academic and non-profit use:\nThe package contains a detailed README explaining how to install and use the software.\n### Change Log\n* Version 1.03 (Mar 5, 2013):Applied compatibility patch for Mac OS X contributed by Ryan Rauum.  (Program behavior is identical to v1.02.)\n* Version 1.02 (Feb 9, 2013):[alder_v1.02.tar.gz](alder_v1.02.tar.gz)Added support for input in \"packed geno\" format (2 bits/genotype).Added option 'print_jackknife_fits' to display decay and amplitude fits\ncorresponding to individual jackknife reps.Fixed bug causing crash in cases with long-range LD.Added check for empty parameters; exit with error message instead of\ncrashing.Fixed bug in LD correlation check output when parameter\n'approx_ld_corr: NO' is set.Fixed bug causing failure to set LD correlation threshold to\ninfinity in cases where long-range correlated LD is discovered on a\npass after the first.\n* Version 1.01 (Nov 15, 2012; internal):Added 'snp_outname' param: filename to which to write IDs of SNPs\nused in the analysis.\n* Version 1.0 (Oct 31, 2012):[alder_v1.0.tar.gz](alder_v1.0.tar.gz)\n## Contact\nWe welcome feedback, questions and suggestions.  Contact information is available at the primary authors' websites:"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/alder/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:21:22.261813+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nalder\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nalder\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nalder\n:\n<\ntag\n>\n(see\n[alder/tags](https://quay.io/repository/biocontainers/alder?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/alder/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/alder/README.html)"
+    }
+  ]
+}

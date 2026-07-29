@@ -1,0 +1,69 @@
+{
+  "case_id": "plasmidfinder__all__pair_2",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/plasmidfinder/cmd/2.1.6+galaxy1,toolshed/plasmidfinder/cmd/2.1.6+galaxy1,galaxy_metadata/plasmidfinder/cmd/2.1.6+galaxy2",
+    "data": {
+      "name": "plasmidfinder",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2.1.6+galaxy1",
+        "2.1.6+galaxy2"
+      ],
+      "label": [
+        "PlasmidFinder"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Plasmid identification in bacteria."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n      **What it does**\n      PlasmidFinder characterize plasmid sequences into whole genome sequencing.\n      It is based on the [plasmidfinder database](https://bitbucket.org/genomicepidemiology/plasmidfinder_db/) with hundreds sequences.\n      **Input**\n      PlasmidFinder takes raw data (with a k-mer analysisi) as reads or genome assembly (blastn analysis) to search plasmids.\n      **Output**\n      Some output files are availables\n      - A fasta file with all available sequences detected in the genome\n      - A fasta file with all plasmid sequences from the database\n      - A summary of the analysis in tabular format\n      - A Raw result file in text format\n      - A JSON file could be use for other boinformatic analysis\n      - A log file with analysis parameters\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c832ca10e2f3aa0b3bb472"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,108 @@
+{
+  "case_id": "disco__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/disco/cmd/1.0",
+    "created_at": "2025-04-02T11:54:52.717430",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:08:32.928033",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/disco/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "disco",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "DISCO"
+      ],
+      "links": [],
+      "webpage": [
+        "https://donaldlab.cs.duke.edu/software/DISCO/index.php"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "DISCO is software to perform structure determination of protein homo-oligomers with cyclic symmetry.DISCO computes oligomeric protein structures using geometric constraints derived from RDCs and intermolecular distance restraints such as NOEs or disulfide bonds. When a reliable subunit structure can be calculated from intramolecular restraints, DISCO guarantees that all satisfying oligomer structures will be discovered, yet can run in minutes to hours on only a single desktop-class computer."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://donaldlab.cs.duke.edu/index.php",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structural biology",
+          "uri": "http://edamontology.org/topic_1317"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein sequence analysis",
+          "uri": "http://edamontology.org/operation_2479"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bdaab57beba26405ce51"
+        },
+        {
+          "$oid": "67e2bdaab57beba26405ce50"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/disco/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://donaldlab.cs.duke.edu/software/DISCO/index.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:41:08.520786+00:00",
+      "content": "# Software Developed by the Donald Lab\nDISCO\n[Download DISCO v1.0](download.php)\n|\n[Download Source](downloadSource.php)\n|\n[License](license.php)\n|\n[Contact](contact.php)\nWelcome to the website for the DISCO software. Here, you can download the newest version\n\tof\n[DISCO](download.php)\n, the\n[source code of DISCO](downloadSource.php)\n,\n\tread the\n[license agreement](license.php)\n, and\n[e-mail us inquiries](contact.php)\n.\nInstructions for installing and using DISCO, as well as citation instructions and the licensing\n\tagreement can be found in the README file included in the distribution.\nAbout DISCO\nDISCO is software to perform structure determination of protein homo-oligomers with cyclic\n\tsymmetry, and was developed in the lab of Prof. Bruce Donald at Duke University. DISCO\n\tcomputes oligomeric protein structures using geometric constraints derived from RDCs and\n\tintermolecular distance restraints such as NOEs or disulfide bonds. When a reliable subunit\n\tstructure can be calculated from intramolecular restraints, DISCO guarantees that\n\tall satisfying oligomer structures will be discovered, yet can run in minutes to hours on\n\tonly a single desktop-class computer. For further description of DISCO, please refer to\n\tour primary publications:\n* Jeffrey W. Martin, Anthony K. Yan, Chris Bailey-Kellogg, Pei Zhou, and\n\t\tBruce R. Donald. A graphical method for analyzing distance restraints\n\t\tusing residual dipolar couplings for structure determination of symmetric\n\t\tprotein homo-oligomers. Protein Science, 20(6):970-985, 2011.\n* [http://dx.doi.org/10.1002/pro.620](http://dx.doi.org/10.1002/pro.620)\n* Jeffrey W. Martin, Anthony K. Yan, Chris Bailey-Kellogg, Pei Zhou, and\n\t\tBruce R. Donald. A geometric arrangement algorithm for structure determination\n\t\tof symmetric protein homo-oligomers from NOEs and RDCs.\n\t\tJournal of Computational Biology, 18(11): 1507-1523, 2011.\n* [http://dx.doi.org/10.1089/cmb.2011.0173](http://dx.doi.org/10.1089/cmb.2011.0173)\nWe used DISCO recently in a project on the design and structure\ndetermination of a new antigenic membrane-bound MPER trimer for\nexamining immunogenic responses to the HIV-1 viral coat protein\ngp41. This new design and structure, called gp41-M-MAT, provides\nimportant structural information that can further illuminate HIV\nvaccine development efforts.  In particular, DISCO was used to help\nsolve the structure.  Our solution structure is also an important\naddition to the relatively small number of multimeric\nmembrane-associated structures determined using solution state NMR.\nHere is the structure:\n[PDB Deposition 2m7w](http://www.rcsb.org/pdb/explore.do?structureId=2m7w)\n:\nNMR Solution Structure of gp41-M-MAT, a membrane\nassociated MPER trimer from HIV-1 gp41,\nby\n[J. Martin](http://www.cs.duke.edu/donaldlab/people_martin.php)\n,\n P. Reardon, H. Sage, D. Moses, A. Munir,\nB. Haynes,\n          L. Spicer, and\n[B. R. Donald](http://www.cs.duke.edu/brd)\n[*](#corresponding)\n[Images and\nSummary  of Results](http://www.cs.duke.edu/~brd/structures/2m7w/)\nHere is our paper on this structure:\nStructure\nof an HIV-1 Neutralizing Antibody Target: A Lipid\n  Bound gp41 Envelope Membrane Proximal Region Trimer.\nby P. Reardon, H. Sage,\nD. Moses,\n[J. Martin](http://www.cs.duke.edu/donaldlab/people_martin.php)\n,\n[B. R. Donald](../../)\n,\n A. Munir, \nB. Haynes, and\n          L. Spicer.\n**PNAS**\n2014; 111(4):1391-6.\n[Read the open-access\n[PDF (PNAS website )](http://www.pnas.org/content/111/4/1391.long)\n]\nThis work is also of central interest to us, because gp41-M-MAT is an\nunusual and important designed protein, and\n[our laboratory](http://www.cs.duke.edu/donaldlab/)\nis very\nfocused on protein design.  In addition, there are implications more\nbroadly for structural biology and also for NMR\nmethodology. Specifically, as you may know, the majority of proteins\nin modern cells are complexes comprised of symmetric\nhomo-oligomers. However, comparatively few of these have been\nstructurally characterized (i.e., few have had their 3D structures\ndetermined from experimental measurements). Similarly, it is difficult\nto determine the structures of membrane-bound and membrane-associated\nproteins (even though such proteins are common and are very\nimportant). We have spent nearly 10 years developing a robust\nmethodology for using NMR and novel computational algorithms to\nreliably determine the structure of these (relatively) large,\nsymmetric, membrane-bound protein complexes, and our\n[PNAS](#pnas14)\npaper represents the culmination and\napplication of those advanced computational techniques, (whose\nsoftware we have released open-source). For background, see the\n[DISCO](http://www.cs.duke.edu/donaldlab/software/DISCO/)\npaper in\n[Protein Science](#ps11)\n, above, and also\nmy\n[textbook\n(MIT Press, 2011)](http://www.cs.duke.edu/~brd/books/asmb11/amazon.html)\n.\nDISCO is free software and can be redistributed and/or modified under the terms\n\tof the GNU Lesser General Public License as published by the Free Software Foundation,\n\teither version 3 of the License, or (optionally) any later version. DISCO is distributed\n\tin the hope that they will be useful, but WITHOUT ANY WARRANTY; without even the implied\n\twarranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser\n\tGeneral Public License for more details. Full licensing details, including citation\n\trequirements for the various different modules of the software, are found in the README\n\tfile within the DISCO distribution.\nDISCO uses the arrangements package from\n[CGAL](http://cgal.org/)\ngenerously provided by the\n[computational geometry lab](http://acg.cs.tau.ac.il/)\nat\n\tTel Aviv University."
+    }
+  ]
+}

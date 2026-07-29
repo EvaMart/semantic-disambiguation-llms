@@ -1,0 +1,125 @@
+{
+  "case_id": "ulysses__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/ulysses/cmd/None",
+    "created_at": "2025-04-02T12:51:07.034077",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:36:56.301317",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ulysses/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ulysses",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Ulysses"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.lcqb.upmc.fr/ulysses/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Chimeric python/R tool that is designed to provide an accurate detection of low-frequency structural variations in large insert-size sequencing libraries."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.lcqb.upmc.fr/ulysses/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "alexandre.gillet-markowska@upmc.fr",
+          "maintainer": false,
+          "url": "http://www.lcqb.upmc.fr/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure analysis",
+          "uri": "http://edamontology.org/operation_2480"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82b2d10e2f3aa0b3b9391"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ulysses/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.lcqb.upmc.fr/ulysses/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:23:45.575286+00:00",
+      "content": "ULYSSES : Accurate detection of structural\n        variants from large insert mate-pair next generation sequencing\nVersion 1.0, September 2014\nContacts: Alexandre Gillet-Markowska and Ingrid Lafontaine\nalexandre.gillet-markowska/ at / upmc.fr\ningrid.lafontaine / at / upmc.fr\nLaboratoire de Biologie Computationnelle et Quantitative.\nUPMC UFR 927. CNRS UMR 7238\n# Cite\n      Ulysses in your papers\nIf you use Ulysses for your publications, please read and cite:\n[Ulysses:\n          accurate detection of low-frequency structural variations in large\n          insert-size sequencing libraries](http://bioinformatics.oxfordjournals.org/cgi/content/full/btu730?%20ijkey=fiLPQEO731TMaNt&keytype=ref)\nAlexandre Gillet-Markowska; Hugues Richard; Gilles Fischer; Ingrid\n        Lafontaine\nBioinformatics 2015;\ndoi: 10.1093/bioinformatics/btu730\n[Bibtex](Gillet-Markowska2015.bib)\n#\n# Quick\n      start\nInstall R\nsudo apt-get update\nsudo apt-get install r-base\nsudo R\nInstall R\n      “qvalue” and “IRanges” libraries\nsudo R\nsource(\"http://bioconductor.org/biocLite.R\")\nbiocLite(\"IRanges\")\nbiocLite(\"qvalue\")\nInstall python “pysam” API :\nsudo pip pysam\nPython\n[Networkx](http://networkx.github.io/documentation/latest/install.html)\nextention is also required\nsudo pip install networkx\nPython\n      \"NumPy\" extension is also required.\nsudo apt-get install python-numpy\nUsage example\nwget\n[https://github.com/gillet/ulysses/archive/ulysses-v1.0.zip](https://github.com/gillet/ulysses/archive/ulysses-v1.0.zip)\nunzip master.zip\ncd ulysses-master/example\n../ReadBAM.py example.bam -p example_params\n../Ulysses.py -p example_params\n# Introduction\nULYSSES allows detecting the full spectrum of structural\n      variants (SV) from a paired-sequence next generation sequencing library,\n      including deletions (DEL), segmental duplications (DUP), inversions (INV),\n      insertion (INS), reciprocal translocations (RT) and non-reciprocal\n      translocations (NRT).\nULYSSES takes as input files a library of aligned read-pairs\n      (RP) in SAM/BAM format. It is composed of 2 main parts (part1: library\n      parsing and part 2: SV detection)\n# Download\nYou can download Ulysses code\n[here](https://github.com/gillet/ulysses/archive/ulysses-v1.0.zip)\nor directly at the command line:\nwget\n[https://github.com/gillet/ulysses/archive/ulysses-v1.0.zip](https://github.com/gillet/ulysses/archive/ulysses-v1.0.zip)\n# Dependencies\nPlease see the official installation instructions for your running system,\n      following the links given below. Detailed instructions for R and required\n      R packages are given at the end of the manual.\nR:\n[http://www.R-project.org/](http://www.R-project.org/)\nR packages:\nIranges and qvalue packages from BioConductor\n[http://www.bioconductor.org/](http://www.bioconductor.org/)\nSee\n[http://www.bioconductor.org/install/index.html#install-bioconductor-packages](http://www.bioconductor.org/install/index.html#install-bioconductor-packages)\nTwo\n      additionnal python extentions are required: “pysam”:\n[https://github.com/pysam-developers/pysam](https://code.google.com/p/pysam/)\nand\n      \"NumPy\":\n[http://www.numpy.org/](http://www.numpy.org/)\n# Installation\nUlysse is written in Python 2.7 and in R version 2.14. It has been tested\n      only on Linux computers with Ubuntu.\nA directory\n      \"ulysses-master\" containing Ulysses scripts will be created.\nunzip ulysses-v1.0.zip\n# The input data FILE\nULYSSES takes as input a library of Paired-Sequences mapped onto a\n      reference genome as input. The format is BAM/SAM. The (BAM/SAM) file must\n      contain a header section and be sorted by read coordinates.\n# The parameter FILE\nA parameter file is required to launch the program. A default file\n      (ulysses_params) is proposed. Users can set some parameter values by\n      modifying them in the file or with the command line options.\n**parameter**\n**type**\n**default value**\n**description\n                      and notes**\nin\nstring\nnone\nName\n                    of the input BAM/SAM file\nmapq\ninteger\n20\nMinimal\n                    mapping read quality score. The 2 reads of a RP must have\n                    mapping quality score > mapq to be considered\nout\nstring\nin+\"_Ulysses\"\nPrefix\n                    of the detection output files. (the name of the files are\n                    completed by the types of detected SV (results by SV unit or\n                    by RP unit)\nstats\nstring\nin+\"_stats.txt\"\nCreated\n                    by ULYSSES. Contains informations required for launching the\n                    detection and setting the detection parameters (see table\n                    description of the file)\nrange\nstring\nall\nIndicates\n                    the chromosomes on which the detection must be performed.\n                    Default value \"all\" for detection on all chromsomes. To\n                    specify the desired chromosomes, indicate their ID. use a\n                    dash to define a continuous series (1-5 for chromosomes 1 2\n                    3 and 4) and a coma to separate chromosomes or series.\n                    (A,D,E,G-H). There is no need to specify the\n                    inter-chromosomal pairs because they are all considered for\n                    detection.\nNsv\ninteger\n10000\nMaximum\n                    number of detected SV\nfdr\nreal\n0.01\nUpper\n                    threshold for statistical significance of a given SV\n                    candidate\nn\ninteger\n6\nMultiplicative\n                    factor for MAD, used to define detection parameters\n_d_\n_n_\nand\n_ISC_\n_n_\nannotation\nstring\nN/A\n(optional)\n                    GFF annotation file. Improve the distinction between\n                    reciprocal translocations and inversions.\n# USAGE\n## Parsing of the library in BAM/SAM format\nBefore performing the detection of the structural variants\n      (SV), ULYSSES reads and parses the original BAM/SAM file to estimate\n      statistics on the library (mean, mad, stdev of RP insert sizes) and to\n      select the discordant RP potentially describing an SV. It then creates a\n      temporary BAM files for each chromosome, containing selected discordant RP\n      for intra-chromosomal SV candidates and a BAM file containing selected\n      discordant RP for inter-chromosomal SV.\nTo launch this step, run the ReadBAM program:\n[PATH]/ReadBAM.py bamfile_name\nreplace [PATH] by the address of the directory ULYSSES.v1.0.\n      To run the program within\nthe directory ULYSSES.v1.0, the command line becomes:\n./ReadBAM.py bamfile_name\nOptional arguments for ReadBAM\n**option**\n**type**\n**default value**\n**description\n                      and notes**\np\nstring\nulysses_params\nName\n                    of the parameter file. If the file does not exist, create\n                    the file with default parameters.\nmapq\ninteger\n20\nMinimal\n                    mapping read quality score. The 2 reads of a RP must have\n                    mapping quality score > mapq to be considered\nn\ninteger\n6\nMultiplicative\n                    factor for MAD, used to define detection parameters\n_d_\n_n_\nand\n_ISC_\n_n_\nout\nstring\nin+\"_ulysses\"\nPrefix\n                    of the detection output files. (the name of the files are\n                    completed by the types of detected SV (results by SV unit or\n                    by RP unit)\nstats\nstring\nin+\"_stats.txts\"\nCreated\n                    by ULYSSES. Contains informations required for launching the\n                    detection and setting the detection parameters (see table\n                    description of the file)\n## Detection and statistical validation of SV\nTo launch this step, run the Ulysses.py program\nDefault :\n[PATH]/Ulysses.py\nReplace [PATH] by the address of the directory ULYSSES.v1.0.\nTo run the program within the directory ULYSSES.v1.0, the\n      command line becomes:\n./Ulysses.py\nCommand line options for ULYSSES\n**option**\n**type**\n**default value**\n**description\n                      and notes**\nn\ninteger\n6\nMultiplicative\n                    factor for MAD, used to define detection parameters\n_d_\n_n_\nand\n_ISC_\n_n_\np\nstring\nulysses_params\nName\n                    of the parameter file.\nout\nstring\nin+\"_ulysses\"\nPrefix\n                    of the detection output files. (the name of the files are\n                    completed by the types of detected SV and their type\n                    (results by SV unit or by RP unit)\nstats\nstring\nin+\"_stats.txts\"\nCreated\n                    by ULYSSES. Contains informations required for launching the\n                    detection and setting the detection parameters (see table\n                    description of the file)\nrange\nstring\nall\nIndicates\n                    the chromosomes on which the detection must be performed.\n                    Default value \"all\" for detection on all chromsomes. To\n                    specify the desired chromosomes, indicate their ID. use a\n                    dash to define a continuous series (1-5 for chromosomes 1 2\n                    3 and 4) and a coma to separate chromosomes or series.\n                    (A,D,E,G-H). There is no need to specify the\n                    inter-chromosomal pairs because they are all considered for\n                    detection. (PEUT ETRE LAISSER UNE OPTION POUR RESTREINDRE\n                    LES PAIRES)\nNsv\ninteger\n10000\nMaximum\n                    number of detected SV\nfdr\nreal\n0.01\nUpper\n                    threshold for statistical significance of a given SV\n                    candidate\na\nstring\nN/A\n(optional)\n                    GFF annotation file. Improve the distinction between\n                    reciprocal translocations and inversions.\ntypesv\nstring\nALL\nDUP,\n                    DEL, INV, INTER (detection for typesv only). ALL (detection\n                    for all SV types). \"--stats\" can be added to any SV type to\n                    re-launch the statistical analysis (e.g.: DUP--stats) or use\n                    \"-statsmod True\".\nstatsmod\nstring\nFALSE\nIf\nTRUE\n, only the statistical\n                    validation module is performed on candidate detected SV\nvcf\nstring\nFALSE\nProviding\n            a library name activates VCF output.\nNote that the parsing is performed with the specified values\n      of the parameter n. If you want to run the detection with another n value,\n      the parsing step must be done again.\nYou can run the detection step several times from the same\n      parsing step if:\n* You want to modify the Nsv parameter.\n* You want to perform the detection on some chromosomes.\n* You want to perform the detection of the SV of your choice.\n* You want to run only the statistical validation modules, when\n          modifying the fdr parameter, add \"--stats\" to the svtype.\nfor example:\n[PATH]Ulysses.py –typesv DEL--stats –fdr 0.001\n# Output\nFour outputfiles are created for each SV type : duplication (DUP),\n      deletion (DEL), small inversion (sINS), inversion (INV), non-reciprocal\n      translocation (NRT), reciprocal translocation (RT).\nTwo outputfiles give the SV candidate properties for all detected SV\n      (_bySV.csv) and for only those SV that successfully passed the statistical\n      validation tests (_bySV.stats.csv). Similarly, two outputfiles contains\n      both the SV properties and the description of each corresponding RP, for\n      all SV candidates (_byRP.csv) and for only those SV that successfully\n      passed the statistical validation tests (_bySV.stats.csv).\nVCF output can optionnaly be provided if \"-vcf LIB_NAME\" option is\n      specified.\n# File formats\n## Annotation file\nThe annotation file is mandatory. If given, ULYSSES will use\n      the position of the centromere to better distinguish inversions from\n      reciprocal translocations.\nThe accepted format is GFF (see\n[http://www.sanger.ac.uk/resources/software/gff/spec.html](http://www.sanger.ac.uk/resources/software/gff/spec.html)\n)\nThe fields of a GFF file are:\n<seqname> <source> <feature> <start>\n      <end> <score> <strand> <frame> [attributes]\n      [comments]\nIf you have an annotation file in EMBL or GENBANK format,\n      you can convert them online :\n[http://www.ebi.ac.uk/Tools/sfc/readseq/](http://www.ebi.ac.uk/Tools/sfc/readseq/)\n,\nor within a genome browser like Artemis :\nhttp://www.sanger.ac.uk/resources/software/artemis/\nIf you have an annotation file in BED format, you can\n      convert it in Galaxy\n[http://main.g2.bx.psu.edu/](http://main.g2.bx.psu.edu/)\n## Statistics file\nA statistics file is automatically created during the\n      parsing of the library.\nIt contains the following information:\n**Information**\n**Description**\nRP_type\nType\n                    of the Paired sequences (mate pairs or paired ends) in the\n                    library\nRead_length\nLength\n                    of the reads\nChromosome_prefix\nPrefix\n                    of chromosome ID\nMean\nMean\n                    of the Insert sizes (IS)\nMedian\nMedian\n                    of the IS\nMAD\nMedian\n                    absolut deviation of the IS\nstdev\nStandard\n                    deviation of the IS\nnDUP\nNumber\n                    of discordant RP compatible with a duplication\nnDEL\nNumber\n                    of discordant RP compatible with a deletion\nnINV\nNumber\n                    of discordant RP compatible with an inversion\nnInter\nNumber\n                    of discordant RP compatible with a Inter chromosomal SV\ngenome_length\nGenome\n                    length retrieved from the BAM file header\nchromosome name / length\nList\n                    of all chromosomes and their length retrieved from the BAM\n                    file header\n## Outpufiles:\nThe outputfile describing each SV per line (_bySV.csv and\n      _bySV.stats.csv) contains the first 18 columns described in the table\n      below.\nThe outputfile describing each RP of each SV (_byRP.csv and\n      _byRP.stats.csv) per line contains all the columns described in the table\n      below.\nThe _stats.csv files contain only those SV that have\n      successfully passed the statistical validation steps.\n**Column**\n**Name**\n**Description**\n1\nLibrary\nName of the library\n2\n(pair of) chromosome(s)\nChromosome (or chromosome pair for\n                    interchromosomal SV)\n3\nID\nID of the SV (by chromosome)\n4\nnbRP\nNumber of RP describing the SV\n5\nnbA\nnb of RP describing the SV on junction A\n6\nnbB\nnb of RP describing the SV on junction B. (only\n                    for 2 junctions SV. Set to -1 for 1 junction SV)\n7\nleft_borderA\n5' border of the SV on junction A\n8\nright_borderA\n3' border of the SV on junction A\n9\ndeltaA\nSV range on junction A between right and left\n                    borders\n10\ncen_posA\nFour digit code giving the position of reads\n                    with respect to centromere (L for left arm and R for right\n                    arm) and strand orientation (+/-). The first two digits for\n                    read1 and the last two digits for read2\n11\nleft_borderB\n5' border of the SV on junction B\n12\nright_borderB\n3' border of the SV on junction B\n13\ndeltaB\nSV range on junction B between right and left\n                    borders\n14\ncen_posB\nFour digit code giving the position of reads\n                    with respect to centromere (L for left arm and R for right\n                    arm) and strand orientation (+/-). The first two digits for\n                    read1 and the last two digits for read2\n15\nSV_size_min\nMinimum estimated SV size\n16\nSV_size_max\nMaximum estimated SV size\n17\np-balanced\nFor SV with two junctions only. P-value of the\n                    binomial test (see methods)\n18\ncov\nlocal sequence coverage\n19\nAvrQual\nAverage RP qualities\n20\np-value\nP-value of the SV statistical validation test\n21\nRP\nRead-Pair name\n22\nstr1\nStrand orientation of read1\n23\nchr1\nChromosome of read1\n24\npos1\nCoordinate of read1\n25\nstr2\nStrand orientation of read2\n26\nchr2\nChromosome of read2\n27\npos2\nCoordinate of read2\n28\nL\nLength of the Insert Size\n#\n# Detailed description for installation of dependencies\n3) R\nLinux Ubuntu\nsudo apt-get update\nsudo apt-get install r-base r-base-dev\nMac OS X\nSee\n      cran.r-project.org/doc/manuals/R-admin.html#Installing-R-under-OS-X\n3) IRanges and\n      qvalue R packages\nLinux Ubuntu and Mac OS X (on a terminal\n      window)\nsudo R\nsource(\"http://bioconductor.org/biocLite.R\")\nbiocLite(\"IRanges\")\nbiocLite(\"qvalue\")\n4)\n      Three additionnal python extentions are required:\n“pysam”:\n[https://github.com/pysam-developers/pysam](https://code.google.com/p/pysam/)\n<https://code.google.com/p/pysam/>\nsudo pip install pysam\nand\n      \"NumPy\":\n[http://www.numpy.org/](http://www.numpy.org/)\nand\n[Networkx](http://networkx.github.io/documentation/latest/install.html)"
+    }
+  ]
+}

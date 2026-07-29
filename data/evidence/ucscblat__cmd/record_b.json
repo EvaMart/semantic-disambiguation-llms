@@ -1,0 +1,68 @@
+{
+  "case_id": "ucscblat__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/ucsc_blat/cmd/1.2,toolshed/ucsc_blat/cmd/1.2",
+    "data": {
+      "name": "ucsc_blat",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.2"
+      ],
+      "label": [
+        "UCSC BLAT Alignment Tool"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Standalone blat sequence search command line tool."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n        \nBLAT\n====\nBLAT is a bioinformatics software a tool which performs rapid mRNA/DNA and cross-species protein alignments. \n\nblat (version: v340)- Standalone blat sequence search command line tool. \n-------------------------------------------------------------------------\n\nusage:\n++++++\n\n  $ blat database query [-ooc=11.ooc] output.psl\n\nwhere:\n   database and query are each either a .fa, .nib or .2bit file,\n   or a list of these files with one file name per line.\n   -ooc=11.ooc tells the program to load over-occurring 11-mers from\n   an external file.  This will increase the speed\n   by a factor of 40 in many cases, but is not required.\n   output.psl is the name of the output file.  \n\ndocumentation:\n++++++++++++++\n\nSee Blat documentation (http://genome.ucsc.edu/goldenPath/help/blatSpec.html) \n\nSource code:\n++++++++++++\n\nhttp://hgdownload.cse.ucsc.edu/admin/exe/\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c7a990d3b8acd1a2f9baec"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

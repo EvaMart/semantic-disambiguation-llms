@@ -1,0 +1,142 @@
+{
+  "case_id": "adjustpkl__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/adjustpkl/None/None",
+    "created_at": "2025-04-02T15:44:49.388412",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:38:50.236120",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/adjustpkl//",
+        "source_url": "https://sourceforge.net/projects/adjustpkl"
+      }
+    ],
+    "data": {
+      "name": "adjustpkl",
+      "type": null,
+      "version": [],
+      "label": [
+        "adjustpkl"
+      ],
+      "links": [],
+      "webpage": [
+        "https://binfalse.de/software/adjustpkl/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/adjustpkl"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/adjustpkl",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Adjusting PKL-Files derived from MS-experiments.\n\nThe development of the project has been MOVED TO https://github.com/binfalse/adjustpkl."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/adjustpkl/None/None"
+  },
+  "evidence": [
+    {
+      "url": "https://binfalse.de/software/adjustpkl/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:33:52.234753+00:00",
+      "content": "Recalibrating PKL-Files derived from\nMS\n-experiments.\nAs I just heard it often happens that the output of mass spectrometry experiments is shifted by a constant\nppm\nvalue. That may happen if the room temperature changes (caused by a perverse air conditioner or one of your trainees again leaved the door open), what invalidates the calibration of a\n[TOF](http://en.wikipedia.org/wiki/Time-of-flight)\ninstrument. All further analysis will fail or bring wrong scores although you know the\n_m/z_\nvalues of all peaks should be shifted to the right by 55.2 ppm to get the correct values…\nRepeating the experiments is often very expensive and of course time consuming, but here is the solution!\nWith this tool you can shift all m/z values of such an\n[PKL](http://www.matrixscience.com/help/data_file_help.html#QTOF)\n-file. You can decide whether to shift all spectra or just a single one of the file! After shifting the data just save it as new PKL-file, so the original values are not lost.\nThere is also a small spectrum viewer to visually validate the resulting spectra. In figure 1 you can see a screen shot taken from an example PKL-file.\nFigure 2 displays a result of a\n[Mascot](http://www.matrixscience.com/search_form_select.html)\nsearch before and after shifting of a spectrum. As you can see all scores increase more or less while the expects decrease, denoting a more secure hit.\nIt’s written in JAVA to have it\nOS\nindependent, all you need is a\nJRE\n, get it from\n[Java](http://www.java.com/)\n(also free).\nFor bugs or feature requests just send me a\n[ping](/contact/)\nand I’ll see what I can do..\n## Download\nBinaries and sourcecode are available from\n[adjustPKL @ GitHub](https://github.com/binfalse/adjustpkl)\n.\ngit clone https://github.com/binfalse/adjustpkl"
+    },
+    {
+      "url": "https://sourceforge.net/projects/adjustpkl",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:33:54.305097+00:00",
+      "project_metadata": {
+        "description": "Adjusting PKL-Files derived from MS-experiments.\nThe development of the project has been MOVED TO\nhttps://github.com/binfalse/adjustpkl",
+        "sections": [
+          {
+            "text": "Features\nadjust one single spectrum of a PKL file\nadjust all spectra of a PKL file\nsimple viewer for spectra\nread/write of PKL files",
+            "hrefs": []
+          },
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/adjustpkl/activity/",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fadjustpkl%2F",
+              "/p/adjustpkl/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nData Formats\n,\nChemistry\n,\nBio-Informatics\nLicense\nGNU General Public License version 3.0 (GPLv3)",
+            "hrefs": [
+              "/directory/bio-informatics/",
+              "/directory/chemistry/",
+              "/directory/data-formats/"
+            ]
+          },
+          {
+            "text": "Follow adjustPKL\nadjustPKL Web Site",
+            "hrefs": [
+              "https://binfalse.de/software/adjustpkl/"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof adjustPKL!",
+            "hrefs": [
+              "/projects/adjustpkl/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nAdvanced End Users, End Users/Desktop, Science/Research\nUser Interface\nJava Swing\nProgramming Language\nJava\nRelated Categories\nJava Data Formats Software\n,\nJava Chemistry Software\n,\nJava Bio-Informatics Software\nRegistered\n2011-01-02",
+            "hrefs": [
+              "/directory/chemistry/java/",
+              "/directory/bio-informatics/java/",
+              "/directory/java/",
+              "/directory/data-formats/java/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

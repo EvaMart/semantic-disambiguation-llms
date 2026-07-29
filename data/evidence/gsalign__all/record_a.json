@@ -1,0 +1,130 @@
+{
+  "case_id": "gsalign__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gs-align/cmd/None",
+    "created_at": "2025-04-02T11:59:20.254478",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:48:45.328757",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gs-align/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gs-align",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GS-align"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.glycanstructure.org/gsalign"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "GS-align is a novel computational method for glycan structure alignment and similarity measurement. GS-align generates possible alignments between two glycan structures through iterative maximum clique search and fragment superposition, and the optimal alignment is determined by the maximum structural similarity score, GS-score whose significance is size-independent."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.glycanstructure.org/gsalign",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ilya Vakser",
+          "email": "vakser@ku.edu",
+          "maintainer": false,
+          "url": "http://im.compbio.ku.edu/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Sandor Vajda",
+          "email": "vajda@bu.edu",
+          "maintainer": false,
+          "url": "http://im.compbio.ku.edu/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Carbohydrates",
+          "uri": "http://edamontology.org/topic_0152"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure analysis",
+          "uri": "http://edamontology.org/topic_0081"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure comparison",
+          "uri": "http://edamontology.org/operation_2483"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure alignment",
+          "uri": "http://edamontology.org/operation_0295"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827d210e2f3aa0b3b763d"
+        },
+        {
+          "$oid": "67c827d210e2f3aa0b3b763e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gs-align/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.glycanstructure.org/gsalign",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:02.552680+00:00",
+      "content": "Glycans play critical roles in many biological processes, and their structural diversity is key for specific protein-glycan recognition. GS-align is a novel computational method for glycan structure alignment and similarity measurement. GS-align generates possible alignments between two glycan structures through iterative maximum clique search and fragment superposition, and the optimal alignment is determined by the maximum structural similarity score, GS-score whose significance is size-independent.\n### 1. Installation\nClick\n[here](/static/gsalign.tar.gz)\nto download the GS-align software package including example PDB glycan structures.\nThe source code of GS-align (gsalign.cpp) is written in C++ and can be easily compiled using C++ GNU compiler by\n>g++ -c gsalign.cpp\n>g++ -o gsalign gsalign.o\n### 2. Preparing input glycan structures\nInput glycan structure files for GS-align must be in PDB format and be ended with \"TER\". Users can prepare an input structure by manually extracting the glycan coordinate data from a PDB file. We also recommend use of Glycan Reader (\n[http://www.charmm-gui.org/input/glycan](http://www.charmm-gui.org/input/glycan)\n), which is our web-based tool for automated glycan identification and simulation preparation (Jo et al. J. Comput. Chem. 2011, 32: 3135-3141).\nGS-align needs information on which glycosidic oxygen is linked to which residue for the calculation of GS-score. However, it is not easy to manually assign the glycosidic oxygen information only based on the context in the PDB file. The GS-align software package contains an auxiliary program (AssignOGAtoms.java) to automatically assigned the glycosidic oxygens after renumbering the residue sequences.\n>javac AssignOGAtoms.java (for compile)\n>java AssignOGAtoms [glycan structure file in PDB format] (for execution)\n### 3. Running GS-align\n-s1\nglycan structure 1 (PDB format)\n-s2\nglycan structure 2 (PDB format)\n-n\nGS-score normalization option (default = 1)\n1: normalize using larger glycan\n2: normalize using smaller glycan\n3: normalize using -s1 structure\n-o\noutput option (default = 1)\n1: score only\n2: score, superposed -s2 structure with matrix, and sequence alignment\n(Example) >gsalign -s1 1L6X_A_glycan_OG.pdb -s2 4KU1_B_glycan_OG.pdb -n 1 -o 2\n### 4. Outputs\nGS-score\ncalculated using all aligned residue pairs\nRMSD (Å)\ncalculated using aligned residue pairs within 5 Å\nali_struct.pdb\nthe PDB coordinates of -s2 structure aligned onto -s1 structure\nmatrix.txt\ntranslational and rotational matrix to align -s2 structure onto -s1 structure\nSeq. Alignment\na list of -s2 residues aligned onto -s1 residues within 5 Å"
+    }
+  ]
+}

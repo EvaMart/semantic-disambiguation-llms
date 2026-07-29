@@ -1,0 +1,233 @@
+{
+  "case_id": "flexynesis__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/flexynesis/undefined/None",
+    "created_at": "2026-02-23T16:08:16.133112",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:42:42.248815",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/flexynesis/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "flexynesis",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Flexynesis"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pypi.org/project/flexynesis/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Flexynesis is a deep learning framework designed for integrating multi-omics data, focusing on usability and adaptability for applications like precision oncology. It streamlines data processing and enables rigorous model evaluation with features like unsupervised feature selection and compatibility with various data types and modeling approaches."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": null,
+          "uri": "http://edamontology.org/topic_4021"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Splitting",
+          "uri": "http://edamontology.org/operation_3359"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d604393fdfaf890bd41"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/flexynesis/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pypi.org/project/flexynesis/",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-15T00:51:33.585337+00:00",
+      "project_metadata": {
+        "author_email": "Bora Uyar <bora.uyar@mdc-berlin.de>, Taras Savchyn <Taras.Savchyn@mdc-berlin.de>, Ricardo Wurmus <Ricardo.Wurmus@mdc-berlin.de>, Ahmet Sarigun <Ahmet.Sariguen@mdc-berlin.de>",
+        "classifiers": [
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12"
+        ],
+        "description": "\n<p align=\"center\">\n  <img alt=\"logo\" src=\"https://github.com/BIMSBbioinfo/flexynesis/raw/main/img/logo.png\" width=\"40%\">\n</p>\n<p align=\"center\">\n  <a href=\"https://doi.org/10.1038/s41467-025-63688-5\">\n    <img src=\"https://img.shields.io/badge/DOI-10.1038%2Fs41467--025--63688--5-blue\" alt=\"DOI\">\n  </a>\n</p>\n\n<table align=\"center\">\n  <tr>\n    <th align=\"center\">Packages (downloads)</th>\n    <th align=\"center\" colspan=\"2\">Tutorials</th>\n    <th align=\"center\" colspan=\"2\">Models</th>\n  </tr>\n  <tr>\n    <td align=\"center\">\n      <a href=\"https://pypi.org/project/flexynesis/\">\n        <img src=\"https://img.shields.io/pepy/dt/flexynesis?label=PyPI\" alt=\"PyPI Downloads\"/>\n      </a><br>\n      <a href=\"https://anaconda.org/bioconda/flexynesis\">\n        <img src=\"https://img.shields.io/conda/dn/bioconda/flexynesis?label=Bioconda\" alt=\"Bioconda Downloads\"/>\n      </a><br>\n      <a href=\"https://hub.docker.com/repository/docker/borauyar/flexynesis/\">\n        <img src=\"https://img.shields.io/docker/pulls/borauyar/flexynesis?label=Docker\" alt=\"Docker Pulls\"/>\n      </a>\n    </td>\n    <!-- Tutorials Ubuntu -->\n    <td align=\"center\">\n      <b>Ubuntu</b><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/tutorials.yml?branch=main&job=Tutorials%20Python%203.11%20on%20ubuntu-latest&label=Py3.11\"/><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/tutorials.yml?branch=main&job=Tutorials%20Python%203.12%20on%20ubuntu-latest&label=Py3.12\"/><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/tutorials.yml?branch=main&job=Tutorials%20Python%203.13%20on%20ubuntu-latest&label=Py3.13\"/><br>\n    </td>\n    <!-- Tutorials macOS -->\n    <td align=\"center\">\n      <b>macOS</b><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/tutorials.yml?branch=main&job=Tutorials%20Python%203.11%20on%20macos-latest&label=Py3.11\"/><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/tutorials.yml?branch=main&job=Tutorials%20Python%203.12%20on%20macos-latest&label=Py3.12\"/><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/tutorials.yml?branch=main&job=Tutorials%20Python%203.13%20on%20macos-latest&label=Py3.13\"/><br>\n    </td>\n    <!-- Models Ubuntu -->\n    <td align=\"center\">\n      <b>Ubuntu</b><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/models.yml?branch=main&job=Python%203.11%20on%20ubuntu-latest&label=Py3.11\"/><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/models.yml?branch=main&job=Python%203.12%20on%20ubuntu-latest&label=Py3.12\"/><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/models.yml?branch=main&job=Python%203.13%20on%20ubuntu-latest&label=Py3.13\"/><br>\n    </td>\n    <!-- Models macOS -->\n    <td align=\"center\">\n      <b>macOS</b><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/models.yml?branch=main&job=Python%203.11%20on%20macos-latest&label=Py3.11\"/><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/models.yml?branch=main&job=Python%203.12%20on%20macos-latest&label=Py3.12\"/><br>\n      <img src=\"https://img.shields.io/github/actions/workflow/status/BIMSBbioinfo/flexynesis/models.yml?branch=main&job=Python%203.13%20on%20macos-latest&label=Py3.13\"/><br>\n    </td>\n  </tr>\n</table>\n\n\n\n# Flexynesis: deep learning toolkit for interpretable multi-omics integration and clinical outcome prediction\n\nFlexynesis is a deep learning suite for multi-omics data integration, designed for (pre-)clinical endpoint prediction. It supports diverse neural architectures — from fully connected networks and supervised variational autoencoders to graph convolutional and multi-triplet models — with flexible options for omics layer fusion, automated feature selection, and hyperparameter optimization.\n\nBuilt with interpretability in mind, Flexynesis incorporates integrated gradients (via Captum) for marker discovery, helping researchers move beyond black-box models.\n\nThe framework is continuously benchmarked on public datasets, particularly in oncology, and has been applied to tasks such as drug response prediction in patients and preclinical models (cell lines, PDXs), cancer subtype classification, and clinically relevant outcomes in regression, classification, survival, and cross-modality settings.\n\n<p align=\"center\">\n  <img alt=\"workflow\" src=\"https://github.com/BIMSBbioinfo/flexynesis/raw/main/img/graphical_abstract.jpg\">\n</p>\n\n# Installation\n\nFlexynesis requires **Python 3.11+**.  \nYou can install the latest release from PyPI:\n\n```bash\npip install flexynesis\n```\n\n# Citing our work\n\nIn order to refer to our work, please cite our manuscript published at [Nature Communications](https://www.nature.com/articles/s41467-025-63688-5). \n\n# Getting started with Flexynesis\n\n## Command-line tutorial\n\n- [Getting Started with Flexynesis](https://bimsbstatic.mdc-berlin.de/akalin/buyar/flexynesis/site/getting_started/)\n\n## Jupyter notebooks for interactive usage\n\n- [Modeling Breast Cancer Subtypes](https://github.com/BIMSBbioinfo/flexynesis/blob/main/examples/tutorials/brca_subtypes.ipynb)\n- [Survival Markers of Lower Grade Gliomas](https://github.com/BIMSBbioinfo/flexynesis/blob/main/examples/tutorials/survival_subtypes_LGG_GBM.ipynb)\n- [Unsupervised Analysis of Bone Marrow Cells](https://github.com/BIMSBbioinfo/flexynesis/blob/main/examples/tutorials/unsupervised_analysis_single_cell.ipynb)\n\n## Running Flexynesis on [Galaxy](https://usegalaxy.eu/)\n\n- See [Galaxy Training Network Tutorials](https://github.com/BIMSBbioinfo/flexynesis/discussions/107)\n\n## Docker\n\n- See how to run a [Docker image of Flexynesis](https://github.com/BIMSBbioinfo/flexynesis/discussions/110#discussion-8836611). \n\n# Benchmarks\n\nFor the latest benchmark results see: \nhttps://bimsbstatic.mdc-berlin.de/akalin/buyar/flexynesis-benchmark-datasets/dashboard.html\n\nThe code for the benchmarking pipeline is at: https://github.com/BIMSBbioinfo/flexynesis-benchmarks\n\n# Documentation\n\n[Flexynesis Documentation](https://bimsbstatic.mdc-berlin.de/akalin/buyar/flexynesis/site/getting_started/) was generated using [mkdocs](https://mkdocstrings.github.io/) \n\n```\npip install mkdocstrings[python]\nmkdocs build --clean\n```\n\n# Contact\n\nFor questions, suggestions, or collaborations: Open an [issue](https://github.com/BIMSBbioinfo/flexynesis/issues) or create a [discussion](https://github.com/BIMSBbioinfo/flexynesis/discussions).  \n\n# License \n\nFlexynesis is released under a PolyForm Noncommercial License 1.0.0. \nPlease contact us for permission to use it for commercial purposes. \n© 2025 Bioinformatics and Omic Data Science Platform, Max Delbrück Center for Molecular Medicine (MDC).\n\n",
+        "description_content_type": "text/markdown",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "dynamic": [
+          "License-File"
+        ],
+        "license": "# PolyForm Noncommercial License 1.0.0  <https://polyformproject.org/licenses/noncommercial/1.0.0>  ## Acceptance  In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.  ## Copyright License  The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to [Distribution License](#distribution-license) and make changes or new works based on the software according to [Changes and New Works License](#changes-and-new-works-license).  ## Distribution License  The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by [Changes and New Works License](#changes-and-new-works-license).  ## Notices  You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.  For example:  > Required Notice: © 2025 Bioinformatics and Omic Data Science Platform, Max Delbrück Center for Molecular Medicine (MDC).  ## Changes and New Works License  The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.  ## Patent License  The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.  ## Noncommercial Purposes  Any noncommercial purpose is a permitted purpose.  ## Personal Uses  Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.  ## Noncommercial Organizations  Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.  ## Fair Use  You may have \"fair use\" rights for the software under the law. These terms do not limit them.  ## No Other Rights  These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.  ## Patent Defense  If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.  ## Violations  The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.  ## No Liability  ***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***  ## Definitions  The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.  **You** refers to the individual or entity agreeing to these terms.  **Your company** is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.  **Control** means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.  **Your licenses** are all the licenses granted to you for the software under these terms.  **Use** means anything you do with the software requiring one of your licenses. ",
+        "name": "flexynesis",
+        "package_url": "https://pypi.org/project/flexynesis/",
+        "project_url": "https://pypi.org/project/flexynesis/",
+        "project_urls": {
+          "homepage": "https://github.com/BIMSBbioinfo/flexynesis"
+        },
+        "provides_extra": [
+          "test"
+        ],
+        "release_url": "https://pypi.org/project/flexynesis/1.1.10/",
+        "requires_dist": [
+          "matplotlib",
+          "numpy",
+          "pandas",
+          "lightning",
+          "pyyaml",
+          "scikit-optimize",
+          "scipy",
+          "seaborn",
+          "torch",
+          "torchvision",
+          "tqdm",
+          "umap-learn",
+          "rich",
+          "captum",
+          "ipywidgets",
+          "torch_geometric",
+          "ipykernel",
+          "lifelines",
+          "papermill",
+          "scikit-survival",
+          "python-louvain",
+          "xgboost",
+          "pot",
+          "geomloss",
+          "plotnine",
+          "safetensors",
+          "pytest; extra == \"test\""
+        ],
+        "requires_python": ">=3.11",
+        "summary": "A deep-learning based multi-omics bulk sequencing data integration suite with a focus on (pre-)clinical endpoint prediction.",
+        "version": "1.1.10",
+        "yanked": false,
+        "releases": [
+          "0.1.0",
+          "0.1.1",
+          "0.1.3",
+          "0.1.4",
+          "0.1.5",
+          "0.1.6",
+          "0.1.7",
+          "0.1.8",
+          "0.1.9",
+          "0.2.0",
+          "0.2.1",
+          "0.2.10",
+          "0.2.11",
+          "0.2.12",
+          "0.2.13",
+          "0.2.14",
+          "0.2.16",
+          "0.2.17",
+          "0.2.18",
+          "0.2.19",
+          "0.2.2",
+          "0.2.20",
+          "0.2.3",
+          "0.2.4",
+          "0.2.5",
+          "0.2.6",
+          "0.2.7",
+          "0.2.8",
+          "0.2.9",
+          "1.0.1",
+          "1.0.2",
+          "1.0.3",
+          "1.0.4",
+          "1.0.5",
+          "1.0.6",
+          "1.0.7",
+          "1.0.8",
+          "1.1.0",
+          "1.1.1",
+          "1.1.10",
+          "1.1.3",
+          "1.1.4",
+          "1.1.5",
+          "1.1.6",
+          "1.1.7",
+          "1.1.8",
+          "1.1.9"
+        ]
+      }
+    }
+  ]
+}

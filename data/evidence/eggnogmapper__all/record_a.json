@@ -1,0 +1,305 @@
+{
+  "case_id": "eggnogmapper__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/eggnog-mapper/db/1",
+    "created_at": "2025-04-02T11:57:03.923169",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:14:26.782341",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/eggnog-mapper/db/1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "eggnog-mapper",
+      "type": "db",
+      "version": [
+        "1"
+      ],
+      "label": [
+        "EggNOG-mapper"
+      ],
+      "links": [],
+      "webpage": [
+        "http://beta-eggnogdb.embl.de/#/app/emapper"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "For fast functional annotation of novel sequences. It uses precomputed orthologous groups and phylogenies from the eggNOG database to transfer functional information from fine-grained orthologs only. Its common uses include the annotation of novel genomes, transcriptomes or even metagenomic gene catalogs.\n\nThe use of orthology predictions for functional annotation permits a higher precision than traditional homology searches, as it avoids transferring annotations from close paralogs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "de.NBI"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/jhcepas/eggnog-mapper/wiki",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "European Molecular Biology Laboratory (EMBL)",
+          "email": null,
+          "maintainer": false,
+          "url": "https://www.embl.de/",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "HD-HuB",
+          "email": null,
+          "maintainer": false,
+          "url": "https://www.hd-hub.de/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Georg Zeller",
+          "email": "zeller@embl.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Daniel Mende",
+          "email": "danielrmende@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7ab4dd3b8acd1a2f9bdda"
+        },
+        {
+          "$oid": "67c7ab4dd3b8acd1a2f9bdd9"
+        },
+        {
+          "$oid": "67c7ab4ed3b8acd1a2f9bddb"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/eggnog-mapper/db/1"
+  },
+  "evidence": [
+    {
+      "url": "http://beta-eggnogdb.embl.de/#/app/emapper",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:54:50.044159+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/jhcepas/eggnog-mapper/wiki",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:54:52.390348+00:00",
+      "repo_metadata": {
+        "id": 40899497,
+        "node_id": "MDEwOlJlcG9zaXRvcnk0MDg5OTQ5Nw==",
+        "name": "eggnog-mapper",
+        "full_name": "eggnogdb/eggnog-mapper",
+        "private": false,
+        "owner": {
+          "login": "eggnogdb",
+          "id": 44813203,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ0ODEzMjAz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/44813203?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/eggnogdb",
+          "html_url": "https://github.com/eggnogdb",
+          "followers_url": "https://api.github.com/users/eggnogdb/followers",
+          "following_url": "https://api.github.com/users/eggnogdb/following{/other_user}",
+          "gists_url": "https://api.github.com/users/eggnogdb/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/eggnogdb/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/eggnogdb/subscriptions",
+          "organizations_url": "https://api.github.com/users/eggnogdb/orgs",
+          "repos_url": "https://api.github.com/users/eggnogdb/repos",
+          "events_url": "https://api.github.com/users/eggnogdb/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/eggnogdb/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/eggnogdb/eggnog-mapper",
+        "description": "Fast genome-wide functional annotation through orthology assignment",
+        "fork": false,
+        "url": "https://api.github.com/repos/eggnogdb/eggnog-mapper",
+        "forks_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/forks",
+        "keys_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/teams",
+        "hooks_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/hooks",
+        "issue_events_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/events",
+        "assignees_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/tags",
+        "blobs_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/languages",
+        "stargazers_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/stargazers",
+        "contributors_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/contributors",
+        "subscribers_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/subscribers",
+        "subscription_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/subscription",
+        "commits_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/merges",
+        "archive_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/downloads",
+        "issues_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/labels{/name}",
+        "releases_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/deployments",
+        "created_at": "2015-08-17T14:02:53Z",
+        "updated_at": "2026-05-12T14:46:00Z",
+        "pushed_at": "2026-05-04T06:06:28Z",
+        "git_url": "git://github.com/eggnogdb/eggnog-mapper.git",
+        "ssh_url": "git@github.com:eggnogdb/eggnog-mapper.git",
+        "clone_url": "https://github.com/eggnogdb/eggnog-mapper.git",
+        "svn_url": "https://github.com/eggnogdb/eggnog-mapper",
+        "homepage": "http://eggnog-mapper.embl.de",
+        "size": 99580,
+        "stargazers_count": 734,
+        "watchers_count": 734,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 119,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 157,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "annotations",
+          "functional-annotation",
+          "genomics",
+          "orthology-assignments"
+        ],
+        "visibility": "public",
+        "forks": 119,
+        "open_issues": 157,
+        "watchers": 734,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "eggnogdb",
+          "id": 44813203,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ0ODEzMjAz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/44813203?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/eggnogdb",
+          "html_url": "https://github.com/eggnogdb",
+          "followers_url": "https://api.github.com/users/eggnogdb/followers",
+          "following_url": "https://api.github.com/users/eggnogdb/following{/other_user}",
+          "gists_url": "https://api.github.com/users/eggnogdb/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/eggnogdb/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/eggnogdb/subscriptions",
+          "organizations_url": "https://api.github.com/users/eggnogdb/orgs",
+          "repos_url": "https://api.github.com/users/eggnogdb/repos",
+          "events_url": "https://api.github.com/users/eggnogdb/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/eggnogdb/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 119,
+        "subscribers_count": 13
+      },
+      "readme_content": "[![Build Status](https://travis-ci.com/eggnogdb/eggnog-mapper.svg?branch=master)](https://travis-ci.com/eggnogdb/eggnog-mapper)\n[![European Galaxy server](https://img.shields.io/badge/usegalaxy-.eu-brightgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS40LjAiPgogICA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPgogICAgICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgICAgICAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyI+CiAgICAgICAgIDx0aWZmOlJlc29sdXRpb25Vbml0PjI8L3RpZmY6UmVzb2x1dGlvblVuaXQ+CiAgICAgICAgIDx0aWZmOkNvbXByZXNzaW9uPjE8L3RpZmY6Q29tcHJlc3Npb24+CiAgICAgICAgIDx0aWZmOk9yaWVudGF0aW9uPjE8L3RpZmY6T3JpZW50YXRpb24+CiAgICAgICAgIDx0aWZmOlBob3RvbWV0cmljSW50ZXJwcmV0YXRpb24+MjwvdGlmZjpQaG90b21ldHJpY0ludGVycHJldGF0aW9uPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KD0UqkwAAAn9JREFUOBGlVEuLE0EQruqZiftwDz4QYT1IYM8eFkHFw/4HYX+GB3/B4l/YP+CP8OBNTwpCwFMQXAQPKtnsg5nJZpKdni6/6kzHvAYDFtRUT71f3UwAEbkLch9ogQxcBwRKMfAnM1/CBwgrbxkgPAYqlBOy1jfovlaPsEiWPROZmqmZKKzOYCJb/AbdYLso9/9B6GppBRqCrjSYYaquZq20EUKAzVpjo1FzWRDVrNay6C/HDxT92wXrAVCH3ASqq5VqEtv1WZ13Mdwf8LFyyKECNbgHHAObWhScf4Wnj9CbQpPzWYU3UFoX3qkhlG8AY2BTQt5/EA7qaEPQsgGLWied0A8VKrHAsCC1eJ6EFoUd1v6GoPOaRAtDPViUr/wPzkIFV9AaAZGtYB568VyJfijV+ZBzlVZJ3W7XHB2RESGe4opXIGzRTdjcAupOK09RA6kzr1NTrTj7V1ugM4VgPGWEw+e39CxO6JUw5XhhKihmaDacU2GiR0Ohcc4cZ+Kq3AjlEnEeRSazLs6/9b/kh4eTC+hngE3QQD7Yyclxsrf3cpxsPXn+cFdenF9aqlBXMXaDiEyfyfawBz2RqC/O9WF1ysacOpytlUSoqNrtfbS642+4D4CS9V3xb4u8P/ACI4O810efRu6KsC0QnjHJGaq4IOGUjWTo/YDZDB3xSIxcGyNlWcTucb4T3in/3IaueNrZyX0lGOrWndstOr+w21UlVFokILjJLFhPukbVY8OmwNQ3nZgNJNmKDccusSb4UIe+gtkI+9/bSLJDjqn763f5CQ5TLApmICkqwR0QnUPKZFIUnoozWcQuRbC0Km02knj0tPYx63furGs3x/iPnz83zJDVNtdP3QAAAABJRU5ErkJggg==)](https://usegalaxy.eu/root?tool_id=eggnog_mapper)\n\n# Overview\n**EggNOG-mapper** is a tool for fast functional annotation of novel sequences. It uses precomputed orthologous groups and phylogenies from the eggNOG database (http://eggnog5.embl.de) to transfer functional information from fine-grained orthologs only.\n\nCommon uses of eggNOG-mapper include the annotation of novel genomes, transcriptomes or even metagenomic gene catalogs.\n\nThe use of orthology predictions for functional annotation permits a higher precision than traditional homology searches (i.e. BLAST searches), as it avoids transferring annotations from close paralogs (duplicate genes with a higher chance of being involved in functional divergence).\n\nBenchmarks comparing different eggNOG-mapper options against BLAST and InterProScan [can be found here](https://github.com/jhcepas/emapper-benchmark/blob/master/benchmark_analysis.ipynb).\n\nEggNOG-mapper is also available as a public online resource: http://eggnog-mapper.embl.de\n\n# Documentation\nhttps://github.com/jhcepas/eggnog-mapper/wiki\n\n# Citation\n\nIf you use this software, please cite:\n```\n[1] eggNOG-mapper v2: functional annotation, orthology assignments, and domain \n    prediction at the metagenomic scale. Carlos P. Cantalapiedra, \n    Ana Hernandez-Plaza, Ivica Letunic, Peer Bork, Jaime Huerta-Cepas. 2021.\n    Molecular Biology and Evolution, msab293, https://doi.org/10.1093/molbev/msab293\n\n[2] eggNOG 5.0: a hierarchical, functionally and phylogenetically annotated\n    orthology resource based on 5090 organisms and 2502 viruses. Jaime\n    Huerta-Cepas, Damian Szklarczyk, Davide Heller, Ana Hernández-Plaza, Sofia\n    K Forslund, Helen Cook, Daniel R Mende, Ivica Letunic, Thomas Rattei, Lars\n    J Jensen, Christian von Mering, Peer Bork Nucleic Acids Res. 2019 Jan 8;\n    47(Database issue): D309–D314. doi: 10.1093/nar/gky1085 \n```\n\nPlease, cite also the underlying algorithm used for the search step of eggNOG-mapper, and Prodigal if it was used for gene prediction:\n```\n[HMMER] Accelerated Profile HMM Searches. \n        Eddy SR. 2011. PLoS Comput. Biol. 7:e1002195.\n\n[DIAMOND] Sensitive protein alignments at tree-of-life scale using DIAMOND.\n          Buchfink B, Reuter K, Drost HG. 2021.\n          Nature Methods 18, 366–368 (2021). https://doi.org/10.1038/s41592-021-01101-x\n\n[MMSEQS2] MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets.\n          Steinegger M & Söding J. 2017. Nat. Biotech. 35, 1026–1028. https://doi.org/10.1038/nbt.3988\n\n[PRODIGAL] Prodigal: prokaryotic gene recognition and translation initiation site identification.\n           Hyatt et al. 2010. BMC Bioinformatics 11, 119. https://doi.org/10.1186/1471-2105-11-119.\n\n```"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "case_id": "percolator__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/percolator/cmd/None",
+    "created_at": "2025-04-02T12:19:53.385804",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:46:46.005409",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/percolator/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "percolator",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Percolator"
+      ],
+      "links": [],
+      "webpage": [
+        "http://noble.gs.washington.edu/proj/percolator/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Semi-supervised learning for peptide identification from MS/MS data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "XML",
+          "uri": "http://edamontology.org/format_2332",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "XML",
+          "uri": "http://edamontology.org/format_2332",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/percolator/percolator/wiki/example",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Blind peptide database search",
+          "uri": "http://edamontology.org/operation_3647"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein fragment weight comparison",
+          "uri": "http://edamontology.org/operation_2929"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein identification",
+          "uri": "http://edamontology.org/operation_3767"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide identification",
+          "uri": "http://edamontology.org/operation_3631"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Target-Decoy",
+          "uri": "http://edamontology.org/operation_3649"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Validation of peptide-spectrum matches",
+          "uri": "http://edamontology.org/operation_3648"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829ed10e2f3aa0b3b8961"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/percolator/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://noble.gs.washington.edu/proj/percolator/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:40:51.447160+00:00",
+      "content": "## Semi-supervised learning for peptide identification from\nshotgun proteomics datasets\n### Lukas Käll,\nJesse D. Canterbury,\nJason Weston,\nWilliam Stafford Noble and\nMichael J. MacCoss\n_Nature Methods_\n4:923 - 925, November 2007\n### Abstract\nShotgun proteomics uses liquid chromatography-tandem mass spectrometry\nto identify proteins in complex biological samples. We describe an\nalgorithm, called Percolator, for improving the rate of peptide\nidentifications from a collection of tandem mass spectra. Percolator\nuses semi-supervised machine learning to discriminate between correct\nand decoy spectrum identifications, correctly assigning peptides to\n17% more spectra from a tryptic dataset and up to 77% more spectra\nfrom non-tryptic digests, relative to a fully supervised approach.\n* Download the Percolator software[here](http://percolator.ms).\nFor the experiments reported in the paper, Percolator version 1.01 was\nused.\n* Supplementary data:\n* For the \"Yeast 1\" spectra, we generated[10 sets of decoy PSMs](data/shuffled.sqt.tar.gz)using 10 decoy databases\n([1](data/decoy1.fasta.gz),[2](data/decoy2.fasta.gz),[3](data/decoy3.fasta.gz),[4](data/decoy4.fasta.gz),[5](data/decoy5.fasta.gz),[6](data/decoy6.fasta.gz),[7](data/decoy7.fasta.gz),[8](data/decoy8.fasta.gz),[9](data/decoy9.fasta.gz),[10](data/decoy0.fasta.gz))\n.\n* The yeast-01 data is available in[tab delimited format](data/yeast-01.tab.gz).\n* We used the following SEQUEST[parameter file](data/yeast.params)and[target database](data/yeast.fasta.gz)for the yeast data.\n* We used the following SEQUEST[parameter file](data/worm.params)and[target database](data/worm.fasta.gz)for the worm data.\nThe\nms2\nand\nsqt\nfile formats are described\nin\n[McDonaldet al.(2004)](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=pubmed&cmd=Retrieve&list_uids=15317041)\n."
+    },
+    {
+      "url": "https://github.com/percolator/percolator/wiki/example",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:40:54.391299+00:00",
+      "repo_metadata": {
+        "id": 228735,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMjg3MzU=",
+        "name": "percolator",
+        "full_name": "percolator/percolator",
+        "private": false,
+        "owner": {
+          "login": "percolator",
+          "id": 95488,
+          "node_id": "MDQ6VXNlcjk1NDg4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/95488?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/percolator",
+          "html_url": "https://github.com/percolator",
+          "followers_url": "https://api.github.com/users/percolator/followers",
+          "following_url": "https://api.github.com/users/percolator/following{/other_user}",
+          "gists_url": "https://api.github.com/users/percolator/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/percolator/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/percolator/subscriptions",
+          "organizations_url": "https://api.github.com/users/percolator/orgs",
+          "repos_url": "https://api.github.com/users/percolator/repos",
+          "events_url": "https://api.github.com/users/percolator/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/percolator/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/percolator/percolator",
+        "description": "Semi-supervised learning for peptide identification from shotgun proteomics datasets ",
+        "fork": false,
+        "url": "https://api.github.com/repos/percolator/percolator",
+        "forks_url": "https://api.github.com/repos/percolator/percolator/forks",
+        "keys_url": "https://api.github.com/repos/percolator/percolator/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/percolator/percolator/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/percolator/percolator/teams",
+        "hooks_url": "https://api.github.com/repos/percolator/percolator/hooks",
+        "issue_events_url": "https://api.github.com/repos/percolator/percolator/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/percolator/percolator/events",
+        "assignees_url": "https://api.github.com/repos/percolator/percolator/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/percolator/percolator/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/percolator/percolator/tags",
+        "blobs_url": "https://api.github.com/repos/percolator/percolator/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/percolator/percolator/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/percolator/percolator/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/percolator/percolator/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/percolator/percolator/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/percolator/percolator/languages",
+        "stargazers_url": "https://api.github.com/repos/percolator/percolator/stargazers",
+        "contributors_url": "https://api.github.com/repos/percolator/percolator/contributors",
+        "subscribers_url": "https://api.github.com/repos/percolator/percolator/subscribers",
+        "subscription_url": "https://api.github.com/repos/percolator/percolator/subscription",
+        "commits_url": "https://api.github.com/repos/percolator/percolator/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/percolator/percolator/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/percolator/percolator/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/percolator/percolator/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/percolator/percolator/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/percolator/percolator/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/percolator/percolator/merges",
+        "archive_url": "https://api.github.com/repos/percolator/percolator/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/percolator/percolator/downloads",
+        "issues_url": "https://api.github.com/repos/percolator/percolator/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/percolator/percolator/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/percolator/percolator/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/percolator/percolator/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/percolator/percolator/labels{/name}",
+        "releases_url": "https://api.github.com/repos/percolator/percolator/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/percolator/percolator/deployments",
+        "created_at": "2009-06-16T16:42:16Z",
+        "updated_at": "2026-05-13T23:47:37Z",
+        "pushed_at": "2026-04-27T14:31:26Z",
+        "git_url": "git://github.com/percolator/percolator.git",
+        "ssh_url": "git@github.com:percolator/percolator.git",
+        "clone_url": "https://github.com/percolator/percolator.git",
+        "svn_url": "https://github.com/percolator/percolator",
+        "homepage": "http://percolator.ms",
+        "size": 59682,
+        "stargazers_count": 141,
+        "watchers_count": 141,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 45,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 24,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 45,
+        "open_issues": 24,
+        "watchers": 141,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 45,
+        "subscribers_count": 21
+      },
+      "readme_content": "## Percolator\n[![Build status](https://github.com/percolator/percolator/actions/workflows/build.yml/badge.svg)](https://github.com/percolator/percolator/actions/workflows/build.yml) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](code_of_conduct.md)\n\nThis repository holds the source code for percolator and format\nconverters software packages; a software for postprocessing of shotgun\nproteomics data.\n\nThe source code is hosted at github, binary downloads can be found in the release repository:\nhttps://github.com/percolator/percolator/releases\n\nThe building procedure is cmake-based. Helper scripts for building on\ndifferent platforms can be found in: admin/builders/\n\nThe cleanest way to build is to use the vagrant virtual machine\nsystem, which can be setup using the script: admin/vagrant/manager.sh\n"
+    }
+  ]
+}

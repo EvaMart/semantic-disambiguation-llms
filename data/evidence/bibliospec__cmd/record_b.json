@@ -1,0 +1,102 @@
+{
+  "case_id": "bibliospec__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bibliospec/cmd/1.0",
+    "created_at": "2025-04-02T11:43:42.692247",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:43:37.138522",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/bibliospec/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "bibliospec",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "bibliospec"
+      ],
+      "links": [],
+      "webpage": [
+        "https://skyline.ms/project/home/software/BiblioSpec/begin.view?"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The BiblioSpec Spetral Library tool suite."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bibliospec/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bibliospec/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Apache 2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/bibliospec/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://skyline.ms/project/home/software/BiblioSpec/begin.view?",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:26:46.903770+00:00",
+      "content": "**BiblioSpec**\nis a suite of software tools for creating and searching MS/MS peptide spectrum libraries.\n## New in version 2.0\nBiblioSpec 2.0 stores spectrum libraries as\n[sqlite3](http://www.sqlite.org/)\nfiles. Sqlite3 is a light-weight, open-source database format which can be read and manipulated with any sqlite3 tools in addition to BiblioSpec. For more information about the library format, see the\n[file formats](/home/software/BiblioSpec/wiki-page.view?name=BiblioSpec%20input%20and%20output%20file%20formats)\npage. The new format is a departure from\n[version 1.0](http://proteome.gs.washington.edu/software/bibliospec/v1.0/documentation/index.html)\nwhich uses a unique binary format. This means that tools and libraries from the two versions are not compatible. There is, however, a\n[conversion tool](/home/software/BiblioSpec/wiki-page.view?name=LibToSqlite3)\nfor turning a version 1.0 library into a sqlite3 library.\n## BiblioSpec components\nThe\n**BiblioSpec**\npackage contains the following programs:\n* [BlibBuild](/home/software/BiblioSpec/wiki-page.view?name=BlibBuild)creates a library of peptide MS/MS spectra from a variety of different database search results.\n* [BlibFilter](/home/software/BiblioSpec/wiki-page.view?name=BlibFilter)removes redundant spectra from a library.\n* [BlibSearch](/home/software/BiblioSpec/wiki-page.view?name=BlibSearch)searches a spectrum library for matches to query spectra, printing the results to a[report file.](/home/software/BiblioSpec/wiki-page.view?name=BiblioSpec%20input%20and%20output%20file%20formats)\n* [BlibToMS2](/home/software/BiblioSpec/wiki-page.view?name=BlibToMS2)writes a library in a text[MS2](/home/software/BiblioSpec/wiki-page.view?name=BiblioSpec%20input%20and%20output%20file%20formats)file format.\n* [LibToSqlite3](/home/software/BiblioSpec/wiki-page.view?name=LibToSqlite3)converts a[BiblioSpec 1.0](http://proteome.gs.washington.edu/software/bibliospec/v1.0/documentation/index.html)library to a 2.0 library in sqlite3 format.\n## Download\nBiblioSpec is freely available under the BSD license.\n[Click here to go to the Download and build page](/home/software/BiblioSpec/wiki-page.view?name=Download%20and%20build)\n.\nSeveral reference libraries will be available soon for download.\n## More information\nAn overview of all\n[file formats](/home/software/BiblioSpec/wiki-page.view?name=BiblioSpec%20input%20and%20output%20file%20formats)\nincluding a list of all the database search files that can be used to build libraries."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:26:50.115367+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbibliospec\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbibliospec\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbibliospec\n:\n<\ntag\n>\n(see\n[bibliospec/tags](https://quay.io/repository/biocontainers/bibliospec?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bibliospec/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bibliospec/README.html)"
+    }
+  ]
+}

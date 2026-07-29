@@ -1,0 +1,274 @@
+{
+  "case_id": "preseq__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/preseq/cmd/None",
+    "created_at": "2025-04-02T12:57:59.096183",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:07:17.103782",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/preseq/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "preseq",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "preseq"
+      ],
+      "links": [],
+      "webpage": [
+        "http://smithlabresearch.org/software/preseq/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This package is aimed at predicting and number of distinct reads and how many will be expected from additional sequencing using an initial sequencing experiment. The estimates can then be used to examine the utility of further sequencing, optimize the sequencing depth, or to screen multiple libraries to avoid low complexity samples."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/smithlabcode/preseq",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://smithlabresearch.org/people/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Prediction and recognition",
+          "uri": "http://edamontology.org/operation_2423"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829f210e2f3aa0b3b8989"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/preseq/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://smithlabresearch.org/software/preseq/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:39:53.250115+00:00",
+      "content": "The preseq package is aimed at predicting and estimating the complexity of a genomic sequencing library, equivalent to predicting and estimating the number of redundant reads from a given sequencing depth and how many will be expected from additional sequencing using an initial sequencing experiment. The estimates can then be used to examine the utility of further sequencing, optimize the sequencing depth, or to screen multiple libraries to avoid low complexity samples.\nHere is a link to the latest development branch at\n[Github.](https://github.com/smithlabcode/preseq)\n_**For users doing single-cell DNA sequencing:**The Preseq package includes new functionality designed for single-cell genome resequencing projects, in particular to predict the genomic coverage for single-cell DNA sequencing experiments. This functionality, which is called gc_extrap in the software, was presented at ISMB/ECCB 2013 and has recently been published online in Bioinformatics. The poster can be found[here](https://smithlabresearch.org/wp-content/uploads/ISMB2013.pdf), the paper can be found[here](http://bioinformatics.oxfordjournals.org/content/early/2014/08/08/bioinformatics.btu540.full.pdf+html), and basic usage is explained in the manual._\n### **Installing a pre-compiled binary**\nWe provide pre-compiled binary releases for version 2.0 for your convenience. This is to save time and effort from compiling and building preseq yourself. Please choose the appropriate binary for your platform.\n[preseq_linux_v2.0.tar.bz2](https://smithlabresearch.org/downloads/preseq_linux_v2.0.tar.bz2)\n[preseq_osx_v2.0.tar.bz2](https://smithlabresearch.org/downloads/preseq_osx_v2.0.tar.bz2)\nIn the following example, we use the Linux binary. Unpack the compressed archive\n$ tar -jxvf preseq_linux_v2.0.tar.bz2\nyou can now change into the directory\n$ cd preseq_linux_v2.0/\nand can start using preseq. See the usage guide or manual below for more information.\n### Building preseq from the source code\nClick to download the latest preseq\n[source code](https://github.com/smithlabcode/preseq/releases/download/v3.1.2/preseq-3.1.2.tar.gz)\n(version 3.1.2), or you can clone the latest version from our\n[Github repository](https://github.com/smithlabcode/preseq)\n.  In the latter case recursive cloning is required to ensure the necessary submodules are included.\n### System requirements\n64-bit machine, GCC version >= 4.1\n### Installation\nTo install preseq, download the compressed archive. Unpack it using\n$ tar -zxvf preseq-3.1.2.tar.gz\nMove into the preseq directory and configure:\n$ cd preseq-3.1.2\n$ ./configure --prefix=/where/to/install\nIf you would like to read in bam input , then HTSLib needs to be installed (\n[http://www.htslib.org/download/](http://www.htslib.org/download/)\n). Configure with the following flag:\n$ ./configure --enable-hts\nCompile and install the tools:\n$ make\n$ make install\n### Quick usage guide\nThere are five main programs in the preseq package: c_curve, lc_extrap, gc_extrap, bound_pop, and pop_size. The first two require as input a sorted bed or bam file, with duplicate reads included. bound_pop requires a sorted bed or mapped read (mr) file. The bam file can be sorted with the samtools (\n[http://samtools.sourceforge.net/](http://samtools.sourceforge.net/)\n) sort functions. The bed or mr file should be sorted by chromosome, start position, end position, and strand and can be done with the command line function sort\n$ sort -k 1,1 -k 2,2n -k 3,3n -k 6,6 input.bed > input.sort.bed\nc_curve computes the expected yield of distinct reads for experiments smaller than the input experiment in a .bed or .bam file through resampling. The full set of parameters can be outputed by simply typing the program name. If output.txt is the desired output file name and input.bed is the input .bed file, then simply type\n$ preseq c_curve -o output.txt input.sort.bed\nlc_extrap computes the expected future yield of distinct reads and bounds on the number of total distinct reads in the library and the associated confidence intervals. The -o parameter specifies the output file for the expected future yield. Our new module, pop_size, estimates the number of unique species in a sample, and receives input identical to lc_extrap.\n$ preseq lc_extrap -o yield.txt  input.sort.bed\nIf the input is in sorted bam format, then the option -B must be included. If the input is paired end, the option -P should be included. In this case only concordantly mapped reads are counted. c_curve and lc_extrap take count files, either as a text file histogram of duplicate counts or a text file column of duplicate counts, as input. The corresponding flags are -H and -V. gc_extrap computes the expected genomic coverage for deeper sequencing for single cell sequencing experiments.  The input should be a mr or bed file.  The tool to-mr is provided to convert sorted bam or sam files to mapped read format.\n$ preseq gc_extrap -o coverage_curve.txt input.sort.mr\nFor fast estimates, lc_extrap or gc_extrap may be run in quick mode with the option -Q. This predicts the complexity without bootstrapping, so that confidence intervals will be missing. This significantly reduces the computation time.\nbound_pop estimates the total size of the population in the sample, known as the species richness, with a nonparametric moment-based estimator.  Typical input will be a text file with a single column of duplicate counts.\n$ preseq bound_pop -o estim_species_richness.txt -V input.txt\nPreseq uses rational function approximations to Good and Toulmin’s (1956) non-parametric empirical Bayes power series estimator. For more information, see the preseq\n[manual](https://smithlabresearch.org/manuals/preseqmanual.pdf)\nor\n[paper](http://www.nature.com/nmeth/journal/vaop/ncurrent/full/nmeth.2375.html)\n, published in Nature Methods in the April 2013 issue.  For more information on gc_extrap, see our\n[poster](https://smithlabresearch.org/wp-content/uploads/ISMB2013.pdf)\npresented at ISMB/ECCB 2013 in Berlin.\nQuestions, comments, advice, or bugs can be sent to Andrew D. Smith at andrewds@usc.edu. Thank you for using preseq.\n### R package\nAn R package called preseqR makes the functionality of preseq available in the R statistical computing environment. It estimates the expected number of species as a function of the number of captures, which is called the species discovery curve or species accumulation curve in Ecology. Not only does preseqR covers the basic functionality of the preseq program, but it also functions to fit a zero-truncated negative binomial (ZTNB) distribution to the number of individuals captured for each observed species and extrapolate species accumulation curve. You can download\n[the R package](http://cran.r-project.org/web/packages/preseqR/index.html)\nfrom CRAN.\n### The library complexity challenge\nYou are always welcome to compare the performance of preseq with other software on predicting library complexity.\n[See this page for more information.](https://smithlabresearch.org/software/preseq/challenge/)"
+    },
+    {
+      "url": "https://github.com/smithlabcode/preseq",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:40:00.630580+00:00",
+      "repo_metadata": {
+        "id": 19129917,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxOTEyOTkxNw==",
+        "name": "preseq",
+        "full_name": "smithlabcode/preseq",
+        "private": false,
+        "owner": {
+          "login": "smithlabcode",
+          "id": 7265986,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjcyNjU5ODY=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7265986?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/smithlabcode",
+          "html_url": "https://github.com/smithlabcode",
+          "followers_url": "https://api.github.com/users/smithlabcode/followers",
+          "following_url": "https://api.github.com/users/smithlabcode/following{/other_user}",
+          "gists_url": "https://api.github.com/users/smithlabcode/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/smithlabcode/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/smithlabcode/subscriptions",
+          "organizations_url": "https://api.github.com/users/smithlabcode/orgs",
+          "repos_url": "https://api.github.com/users/smithlabcode/repos",
+          "events_url": "https://api.github.com/users/smithlabcode/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/smithlabcode/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/smithlabcode/preseq",
+        "description": "Software for predicting library complexity and genome coverage in high-throughput sequencing.",
+        "fork": false,
+        "url": "https://api.github.com/repos/smithlabcode/preseq",
+        "forks_url": "https://api.github.com/repos/smithlabcode/preseq/forks",
+        "keys_url": "https://api.github.com/repos/smithlabcode/preseq/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/smithlabcode/preseq/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/smithlabcode/preseq/teams",
+        "hooks_url": "https://api.github.com/repos/smithlabcode/preseq/hooks",
+        "issue_events_url": "https://api.github.com/repos/smithlabcode/preseq/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/smithlabcode/preseq/events",
+        "assignees_url": "https://api.github.com/repos/smithlabcode/preseq/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/smithlabcode/preseq/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/smithlabcode/preseq/tags",
+        "blobs_url": "https://api.github.com/repos/smithlabcode/preseq/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/smithlabcode/preseq/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/smithlabcode/preseq/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/smithlabcode/preseq/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/smithlabcode/preseq/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/smithlabcode/preseq/languages",
+        "stargazers_url": "https://api.github.com/repos/smithlabcode/preseq/stargazers",
+        "contributors_url": "https://api.github.com/repos/smithlabcode/preseq/contributors",
+        "subscribers_url": "https://api.github.com/repos/smithlabcode/preseq/subscribers",
+        "subscription_url": "https://api.github.com/repos/smithlabcode/preseq/subscription",
+        "commits_url": "https://api.github.com/repos/smithlabcode/preseq/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/smithlabcode/preseq/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/smithlabcode/preseq/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/smithlabcode/preseq/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/smithlabcode/preseq/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/smithlabcode/preseq/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/smithlabcode/preseq/merges",
+        "archive_url": "https://api.github.com/repos/smithlabcode/preseq/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/smithlabcode/preseq/downloads",
+        "issues_url": "https://api.github.com/repos/smithlabcode/preseq/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/smithlabcode/preseq/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/smithlabcode/preseq/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/smithlabcode/preseq/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/smithlabcode/preseq/labels{/name}",
+        "releases_url": "https://api.github.com/repos/smithlabcode/preseq/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/smithlabcode/preseq/deployments",
+        "created_at": "2014-04-25T01:23:26Z",
+        "updated_at": "2026-05-04T06:15:49Z",
+        "pushed_at": "2025-12-24T03:31:18Z",
+        "git_url": "git://github.com/smithlabcode/preseq.git",
+        "ssh_url": "git@github.com:smithlabcode/preseq.git",
+        "clone_url": "https://github.com/smithlabcode/preseq.git",
+        "svn_url": "https://github.com/smithlabcode/preseq",
+        "homepage": "https://preseq.readthedocs.io",
+        "size": 13511,
+        "stargazers_count": 95,
+        "watchers_count": 95,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 17,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 19,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "capture-recapture",
+          "capture-recapture-models",
+          "library-complexity",
+          "sequencing",
+          "sequencing-coverage"
+        ],
+        "visibility": "public",
+        "forks": 17,
+        "open_issues": 19,
+        "watchers": 95,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "smithlabcode",
+          "id": 7265986,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjcyNjU5ODY=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7265986?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/smithlabcode",
+          "html_url": "https://github.com/smithlabcode",
+          "followers_url": "https://api.github.com/users/smithlabcode/followers",
+          "following_url": "https://api.github.com/users/smithlabcode/following{/other_user}",
+          "gists_url": "https://api.github.com/users/smithlabcode/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/smithlabcode/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/smithlabcode/subscriptions",
+          "organizations_url": "https://api.github.com/users/smithlabcode/orgs",
+          "repos_url": "https://api.github.com/users/smithlabcode/repos",
+          "events_url": "https://api.github.com/users/smithlabcode/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/smithlabcode/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 17,
+        "subscribers_count": 12
+      },
+      "readme_content": "[![GitHub all releases](https://img.shields.io/github/downloads/smithlabcode/preseq/total?label=GitHub%20downloads)](https://github.com/smithlabcode/preseq/releases)\n[![Anaconda-Server Badge](https://anaconda.org/bioconda/preseq/badges/version.svg)](https://anaconda.org/bioconda/preseq)\n[![Install with Conda](https://anaconda.org/bioconda/preseq/badges/platforms.svg)](https://anaconda.org/bioconda/preseq)\n[![Install with Conda](https://img.shields.io/conda/dn/bioconda/preseq?label=Conda%20downloads)](https://anaconda.org/bioconda/preseq)\n[![Documentation Status](https://readthedocs.org/projects/preseq/badge/?version=latest)](https://preseq.readthedocs.io/en/latest/?badge=latest)\n[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)\n\nThis is the README file for the preseq package. The preseq package is\naimed at predicting the yield of distinct reads from a genomic library\nfrom an initial sequencing experiment. The estimates can then be used\nto examine the utility of further sequencing, optimize the sequencing\ndepth, or to screen multiple libraries to avoid low complexity\nsamples.\n\nSYSTEM REQUIREMENTS\n========================================================================\nThe preseq software will only run on 64-bit UNIX-like operating\nsystems and was developed on both Linux and Mac. The preseq software\nrequires a C++ compiler that supports C++11.\n\nINSTALLATION\n========================================================================\n### Installing from a release\n\n1. Download `preseq-x.tar.gz` from the releases tab of this repository.\n2. Unpack the archive:\n```console\n$ tar -zxvf preseq-x.tar.gz\n```\n3. Move into the preseq directory and create a build directory:\n```console\n$ cd preseq-x\n$ mkdir build && cd build\n```\n4. Run the configuration script:\n```console\n$ ../configure\n```\nIf you do not want to install preseq system-wide, or if you do\nnot have admin privileges, specify a prefix directory:\n```console\n$ ../configure --prefix=/some/reasonable/place\n```\nFinally, if you want to build with HTSlib support (for the `to-mr`\nprogram) then you need to specify the following:\n```console\n$ ../configure --enable-hts\n```\nAnd if you installed HTSlib yourself in some non-standard directory,\nyou must specify the location like this:\n```console\n$ ../configure --enable-hts CPPFLAGS='-I /path/to/htslib/headers' \\\n    LDFLAGS='-L/path/to/htslib/lib'\n```\n5. Compile and install the tools:\n```console\n$ make\n$ make install\n```\n\n### Installing from source\n\nDevelopers looking to use the latest commits can compile the cloned\nrepository using the `Makefile` within the `src` directory. The\nprocess is simple:\n```console\n$ cd src/\n$ make\n```\nIf the desired input is in `.bam` format, `htslib` is required. Type\n```console\n$ make HAVE_HTSLIB=1 all\n```\nThe HTSLib library can be obtained here:\nhttp://www.htslib.org/download.\n\nINPUT FILE FORMATS\n========================================================================\nThe input to preseq can be in 3 general formats:\n1. Mapped read locations in BED or BAM file format. The file should be\n   sorted by chromosome, start position, end position, and finally\n   strand if in BED format. If the file is in BAM format, then the\n   file should be sorted using `bamtools` or `samtools sort`.\n2. The \"counts histogram\" which will have, for each count 1,2,..., the\n   number of unique \"species\" (e.g. reads, or anything else) that\n   appear with that count. Examples can be found in the data directory\n   within the preseqR subdirectory. Note these should not have a count\n   for \"0\", and they should not have any header above the counts. Just\n   two columns of numbers, with the first column sorted and unique.\n3. The counts themselves, so just a file with one count on each\n   line. These will be made into the \"counts histogram\" inside preseq\n   right away.\n\nUSAGE EXAMPLES\n========================================================================\nEach program included in this software package will print a list of\noptions if executed without any command line arguments. Many of the\nprograms use similar options (for example, output files are specified\nwith '-o').\n\nWe have provided a data directory to test each of our programs.\nChange to the `data` directory and try some of our commands.\nTo predict the yield of a future experiment, use `lc_extrap`.\nFor the most basic usage of `lc_extrap` to compute the expected yield,\nuse the command on the following data:\n```console\n$ preseq lc_extrap -o yield_estimates.txt SRR1003759_5M_subset.mr\n```\nIf the input file is in `.bam` format, use the `-B` flag:\n```console\n$ preseq lc_extrap -B -o yield_estimates.txt SRR1106616_5M_subset.bam\n```\nFor the counts histogram format, use the `-H` flag:\n```console\n$ preseq lc_extrap -H -o yield_estimates.txt SRR1301329_1M_read.txt\n```\n\nThe yield estimates will appear in yield_estimates.txt, and will be a\ncolumn of future experiment sizes in `TOTAL_READS`, a column of the\ncorresponding expected distinct reads in `EXPECTED_DISTINCT`, followed\nby two columns giving the corresponding confidence intervals.\n\nTo investigate the past yield of an experiment, use `c_curve`.\n`c_curve` can take in the same file formats as `lc_extrap` by using\nthe same flags. The estimates will appear in estimates.txt with two\ncolumns.  The first column gives the total number of reads in a\ntheoretically smaller experiment and the second gives the\ncorresponding number of distinct reads.\n\n`bound_pop` provides an estimate for the species richness of the\nsampled population. The input file formats and corresponding flags are\nidentical to `c_curve` and `lc_extrap`. The output provides the median\nspecies richness in the first column and the confidence intervals in\nthe next two columns.\n\nFinally, `gc_extrap` predicts the expected genomic coverage for a\nfuture experiment.  It produces the coverage in an output format\nidentical to `lc_extrap`. `gc_extrap` can only take in files in BED\nand mapped reads format (using the `-B` flag for BED):\n```console\n$ preseq gc_extrap -B -o coverage_estimates.txt SRR1003759_5M_subset.mr\n```\n\nMore data is available in the `additional_data.txt` file in the `data`\ndirectory.  For an extended write-up on our programs, please read the\nmanual in the `docs` directory.\n\nHISTORY\n========================================================================\nPreseq was originally developed by Timothy Daley and Andrew D. Smith\nat University of Southern California.\n\n**v3.2.0:**\nUpdates to the repo in preparation for putting preseq in conda\n\n**v3.1.2:**\nTwo headers were added.\n\n**v3.1.0:**\nA mode `pop_size` has been added that uses the continued fraction\napproximation to the Good-Toulmin model and extrapolates as far as\npossible. Although `bound_pop` provides a good and reliable\nlower-bound, this new mode will give a more accurate estimate of the\npopulation size (e.g. total number of distinct molecules). It's not\nperfect yet, and in some cases if the population is more than a\nbillion times larger than the sample, it will still only give a lower\nbound. But it works well on most data sets.\n\n**v3.0.2:**\nGSL has been completely removed, and a data directory has been added\nfor users to test our programs.\n\n**v3.0.1:**\nWe no longer require users to have GSL for all modules except for\n`bound_pop`. Users interested in using `bound_pop` can install GSL and\nfollow the instructions above to configure with GSL.\n\n**v3.0.0:**\nThe main change to this version is that if BAM/SAM format will be used\nas input, the HTSLib library must be installed on the system when\npreseq is built. Installation instructions above have been updated\ncorrespondingly. We also updated to use C++11, so a more recent\ncompiler is required, but these days C++11 is usually supported.\n\n**v2.0.3:**\nA bug in defect mode was fixed and a rng seed was added to allow for\nreproducibility.\n\n**v2.0.0:**\nWe have added a new module, `bound_pop`, to estimate a lower bound of\nthe population sampled from.  Interpolation is calculated by\nexpectation rather than subsampling, dramatically improving the speed.\n\n**v1.0.2:**\nWe have switched the dependency on the BamTools API to SAMTools, which\nwe believe will be more convenient for most users of preseq. Minor\nbugs have been fixed, and algorithms have been refined to more\naccurately construct counts histograms and extrapolate the complexity\ncurve. More options have been added to `lc_extrap`. `c_curve` and\n`lc_extrap` are now both under a single binary for easier use, and\ncommands will now be written as `preseq lc_extrap [OPTIONS]`\nFurthermore, there are updates to the manual for any minor issues\nencountered when compiling the preseq binary.\n\nWe released an R package called\n[preseqR](http://cran.r-project.org/web/packages/preseqR/index.html)\nalong with preseq. This makes most of the preseq functionality\navailable in the R statistical environment, and includes some new\nfunctionality. The preseqR directory contains all required source code\nto build this R package.\n\nCONTACT INFORMATION\n========================================================================\nAndrew D. Smith <andrewds@usc.edu> and Timothy Daley <tdaley@stanford.edu>\n\nhttp://smithlabresearch.org\n\nLICENSE\n========================================================================\n```txt\nThe preseq software for estimating library complexity\nCopyright (C) 2014-2022 Timothy Daley, Andrew D Smith, Chao Deng\n                        University of Southern California\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or (at\nyour option) any later version.\n\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\n\nYou should have received a copy of the GNU General Public License\nalong with this program.  If not, see <http://www.gnu.org/licenses/>.\n```\n"
+    }
+  ]
+}

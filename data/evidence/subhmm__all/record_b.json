@@ -1,0 +1,126 @@
+{
+  "case_id": "subhmm__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/subhmm/undefined/None",
+    "created_at": "2025-04-02T12:59:20.714202",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:14:23.238205",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/subhmm/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "subhmm",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "subHMM"
+      ],
+      "links": [],
+      "webpage": [
+        "https://dceg.cancer.gov/tools/analysis/subhmm"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A hidden Markov modeling approach for identifying tumor subclones in next-generation sequencing studies.\n\nModel for Identifying Tumor Subclones R Package.\n\n||| CORRECT NAME OF TOOL COULD ALSO BE 'subHMM hidden Markov model-based'."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Bin Zhu",
+          "email": "bin.zhu@nih.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence profile generation",
+          "uri": "http://edamontology.org/operation_0296"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Copy number estimation",
+          "uri": "http://edamontology.org/operation_3233"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Haplotype mapping",
+          "uri": "http://edamontology.org/operation_0487"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8324310e2f3aa0b3baf46"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/subhmm/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://dceg.cancer.gov/tools/analysis/subhmm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:41:18.897179+00:00",
+      "content": "### Description\nA Hidden Markov Modeling Approach for Identifying Tumor Subclones in Next-Generation Sequencing Studies.\n### Details\nAllele-specific copy number alteration (ASCNA) analysis is for identifying copy number abnormalities in tumor cells. Unlike normal cells, tumor cells are heterogeneous with a combination of dominant and minor subclones with distinct copy number profiles. Estimating the clonal proportion and identifying main and subclone genotypes across the genome is important for understanding tumor progression. Several ASCNA tools have recently been developed, but they have been limited to the identification of subclone regions, and not the genotype of the subclones. This package uses a hidden Markov model-based approach that estimates both sub-clone region as well as region-specific subclone genotype and clonal proportion. A hidden state variable is specified which represents the conglomeration of clonal genotypes and subclone status. A two-step algorithm for parameter estimation is implemented, where in the first step, a standard hidden Markov model with this conglomerated state space is fit. Then, in the second step, region-specific estimates of the clonal proportions are obtained by maximizing region-specific pseudo-likelihoods.\n### Download R Project\n### Download Source Code\n### Reference\nChoo-Wosoba H., Albert P.S., Zhu B.\n[A hidden Markov modeling approach for identifying tumor subclones in next-generation sequencing studies](https://www.ncbi.nlm.nih.gov/pubmed/32282873)\n.\n_Biostatistics_\n2020: kxaa013\n### Support\nQuestions, please contact Dr. Bin Zhu (bin.zhu@nih.gov)"
+    }
+  ]
+}

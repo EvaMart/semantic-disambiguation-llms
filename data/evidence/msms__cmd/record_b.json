@@ -1,0 +1,102 @@
+{
+  "case_id": "msms__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/msms/cmd/2.6.1",
+    "created_at": "2025-04-02T11:50:10.125556",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:46:53.103218",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/msms/cmd/2.6.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "msms",
+      "type": "cmd",
+      "version": [
+        "2.6.1"
+      ],
+      "label": [
+        "msms"
+      ],
+      "links": [],
+      "webpage": [
+        "http://mgltools.scripps.edu/packages/MSMS/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "MSMS is a program written in the C programming language to compute molecular surfaces."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/msms/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/msms/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Free for academic use",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/msms/cmd/2.6.1"
+  },
+  "evidence": [
+    {
+      "url": "http://mgltools.scripps.edu/packages/MSMS/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:00.022682+00:00",
+      "content": "_NOTE: MAC users please note that**MGLTools is NOT working under the Catalina OS**. We strongly advise to refrain from upgrading your OS to Catalina. We will send email to the mailing list if and when MGLTools or an alternative will be available for this version of Mac OS. If you already are using Catalina, we recommend install[VirtualBox](https://www.virtualbox.org/wiki/Downloads)and running MGLtools inside the virtual box._\nThew MGLTools software suite was developed in the Sanner lab at the Center for Computational Structural Biology (CCRB) formerly known as the\n[Molecular Graphics Laboratory (MGL)](http://mgl.scripps.edu/)\nof\n[The Scripps Research Institute](http://www.scripps.edu/)\nfor visualization and analysis of molecular structures. Navigation portlet on the left has links to downloads, screenshots, documentation section of this website where you can find more information about MGLTools. MGLTools comprises:\n* the Python Molecular Viewer (PMV), a general purpose molecular viewer\n* AutoDockTools (ADT) a set of PMV commands specifically developed to support AutoDock users\n* Vision, a visual programing environment.\nThese software tools are highly integrated and based on reusable software components implemented in Python and C++ (With Python bindings). The underlying Graphical Tool Kit is Tk.\nWhile still widely used, we have shifting the development of our Graphical User Interfaces to Qt and we will gradually replace these tools with Qt-based versions. The first such new tools is\n[AGFR](http://agfr.scripps.edu)\n, a tool for specifying, computing and visualizing AutoDock affinity maps.\nThe latest version of MGLtools is 1.5.7 which provides:\n* a redesigned dashboard widget\n* a sequence viewer widget\n* performance optimizations\n* new commands for superimposition and RMSD calculations\n## MSMS\nMSMS can be downloaded independently of mgltools.\n[Download MSMS binaries here](http://ccsb.scripps.edu/msms)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/msms/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:10.666106+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

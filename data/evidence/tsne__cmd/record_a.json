@@ -1,0 +1,269 @@
+{
+  "case_id": "tsne__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/t-sne/cmd/None",
+    "created_at": "2025-04-02T12:59:25.779731",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:14:46.262634",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/t-sne/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "t-sne",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "t-SNE"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/systemsgenomics/t-sne.cancermaps"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Data-driven characterization of molecular phenotypes across heterogeneous sample collections.\n\nScripts for t-SNE map generation, evaluation and sample remapping.\n\nDetailed User Guide: link. See use case examples for more information on usage in example dataset.\n\nQuality control using infoMeasures.R. Evaluation of method and parameter choices. At this step it is wise to verify that the separation of the samples (e.g. clusters in a t-SNE map) reflects biology and not the data provider. We recommend to use established molecular subtypes for the disease in question."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Rare Disease"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Matti Nykter",
+          "email": "matti.nykter@tuni.fi",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Merja Heinäniemi",
+          "email": "merja.heinaniemi@uef.fi",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene structure",
+          "uri": "http://edamontology.org/topic_0114"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Rare diseases",
+          "uri": "http://edamontology.org/topic_3325"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene-set enrichment analysis",
+          "uri": "http://edamontology.org/operation_2436"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Dimensionality reduction",
+          "uri": "http://edamontology.org/operation_3935"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/operation_2429"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Essential dynamics",
+          "uri": "http://edamontology.org/operation_3891"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82f0e10e2f3aa0b3ba8d6"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/t-sne/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/systemsgenomics/t-sne.cancermaps",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:24:43.912573+00:00",
+      "repo_metadata": {
+        "id": 118123637,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMTgxMjM2Mzc=",
+        "name": "t-sne.cancermaps",
+        "full_name": "systemsgenomics/t-sne.cancermaps",
+        "private": false,
+        "owner": {
+          "login": "systemsgenomics",
+          "id": 35600340,
+          "node_id": "MDQ6VXNlcjM1NjAwMzQw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/35600340?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/systemsgenomics",
+          "html_url": "https://github.com/systemsgenomics",
+          "followers_url": "https://api.github.com/users/systemsgenomics/followers",
+          "following_url": "https://api.github.com/users/systemsgenomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/systemsgenomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/systemsgenomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/systemsgenomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/systemsgenomics/orgs",
+          "repos_url": "https://api.github.com/users/systemsgenomics/repos",
+          "events_url": "https://api.github.com/users/systemsgenomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/systemsgenomics/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/systemsgenomics/t-sne.cancermaps",
+        "description": "The methods presented were developed for multi-center and multi-platform datasets to allow distinguishing technical variation, evaluating the robustness of the obtained biological stratifications via comparisons between studies and inclusion of new sample sets and data types, as they become available. Benchmarking data from hematological malignancies (Hemap dataset) and source code is available for download, together with installation instructions for required software. ",
+        "fork": false,
+        "url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps",
+        "forks_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/forks",
+        "keys_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/teams",
+        "hooks_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/hooks",
+        "issue_events_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/events",
+        "assignees_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/tags",
+        "blobs_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/languages",
+        "stargazers_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/stargazers",
+        "contributors_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/contributors",
+        "subscribers_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/subscribers",
+        "subscription_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/subscription",
+        "commits_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/merges",
+        "archive_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/downloads",
+        "issues_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/labels{/name}",
+        "releases_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/systemsgenomics/t-sne.cancermaps/deployments",
+        "created_at": "2018-01-19T12:38:34Z",
+        "updated_at": "2025-09-23T11:09:48Z",
+        "pushed_at": "2019-05-07T11:36:29Z",
+        "git_url": "git://github.com/systemsgenomics/t-sne.cancermaps.git",
+        "ssh_url": "git@github.com:systemsgenomics/t-sne.cancermaps.git",
+        "clone_url": "https://github.com/systemsgenomics/t-sne.cancermaps.git",
+        "svn_url": "https://github.com/systemsgenomics/t-sne.cancermaps",
+        "homepage": null,
+        "size": 36,
+        "stargazers_count": 2,
+        "watchers_count": 2,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 2,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 0,
+        "subscribers_count": 2
+      },
+      "readme_content": "# Scripts for t-SNE map generation, evaluation and sample remapping\nDetailed User Guide: link. See use case examples for more information on usage in example dataset. \n\n- 1) To generate a t-SNE map from the required objects use the provided function CancerMap in **Cancermap.R** \n\n- 2) Quality control using **infoMeasures.R**. Evaluation of method and parameter choices. At this step it is wise to verify that the separation of the samples (e.g. clusters in a t-SNE map) reflects biology and not the data provider. We recommend to use established molecular subtypes for the disease in question. \n\n- 3) Remapping new samples to existing t-SNE map **run_remapping.R**. \n\n- 4) Plotting cancermaps and any color vector to t-SNE map using **Plot_cancermap_clusters.R, Plot_color_vector.R**\n\n# Use Case Examples: t-SNE map optimization, remapping and data integration\n\nMore information: \nMehtonen & Polonen et al. https://doi.org/10.1093/nar/gkz281\n\nUse case 1: Find optimal parameters to use for t-SNE projection\n\nUse case 2: Remap new samples to existing t-SNE map\n\nUse case 3: Comparing an independent dataset with Hemap samples using t-SNE maps and gene set analysis\n\n### Download example data:\nThe normalized data matrix is available for download from the web resource for further integrative analysis using standard R/Bioconductor software. The required objects are available as RData files and facilitate joint analysis of new datasets.\n**Download data under cloned git folder Example_useCases/DATA**. This way, wrapper scripts work without modifying paths to read datasets in R.\n\nhttps://drive.google.com/open?id=18i6EPHNDJyrAfZTLadKWfHQt3NxNd_za\n\n\n### How to run example use cases:\nExecute in R:\n    \n```R\nsource(\"Evaluate_cancermap_NMI.R\") # Use Case 1\nsource(\"Remapping2Cancermap.R\") # Use Case 2\nsource(\"Dataset_cancermap_comparison.R\") # Use Case 3\n```\n\n### Main Inputs:\n- **Use Case 1:** \n * Hemap AML data set\n * Hemap AML data set id (GSEid) per sample\n\n- **Use Case 2:** \n * Hemap ALL data set\n * Hemap ALL t-SNE map coordinates\n * Remapping data set\n\n- **Use Case 3:** \n * Hemap ALL data set\n * Ross ALL data set\n * Cytogenetic annotations for both data sets\n\n### Main Outputs:\n- **Use Case 1:** \n * NMI plot to find optimal parameters for t-SNE projection\n\n- **Use Case 2:** \n * Hemap ALL data set visualized together with new remapped samples\n * Coordinates for new samples\n\n- **Use Case 3:** \n * Visualize Hemap ALL clusters in ROSS ALL map (using gene set scores)\n * Visualize cytogenetic data in both datasets\n\n\n### Libraries:\n\n**R libraries:**\nThese R libraries are needed, for easy install, execute in R:\n\nRunning note: use Rtsne 0.10 or 0.9 to reproduce cancermap coordinates in Mehtonen & Polonen et al.\n    \n```R\n# Packages, if not found, install automatically.\nlist.of.packages <- c(\"Rtsne\", \"LPCM\", \"foreach\", \"ggplot2\", \"data.table\", \"uuid\", \"reshape2\", \"gridExtra\", \"RColorBrewer\", \"doParallel\", \"parallel\")\nnew.packages <- list.of.packages[!(list.of.packages %in% installed.packages()[,\"Package\"])]\n\nif(length(new.packages)) install.packages(new.packages)\n\nif(!\"GSVA\" %in% installed.packages()[,\"Package\"]) {\n  source(\"http://bioconductor.org/biocLite.R\")\n  biocLite(\"GSVA\")\n}\n```\n\n**Remapping Algorithm**\n\ncblas (and g++) is required!\n\nFirst you need to compile the remapping program linking against cblas. Proceed to useCase2-directory and compile as follows. \"Usually\" the following will work:\n```shell\ng++ quadtree.cpp bh_tsne_remapping.cpp -o bh_tsne_remapping -O3 -I/usr/include -L/usr/lib64/atlas -lcblas\n```\nFor CentOS/Fedora/RedHat use '-lsatlas' instead of '-lcblas'\n```shell\ng++ quadtree.cpp bh_tsne_remapping.cpp -o bh_tsne_remapping -O3 -I/usr/include -L/lib64/atlas -lsatlas\n```\nIf you are using a conda environment, you can install f.e. openBLAS easily\n```shell\nconda install -c conda-forge openblas\n```\nThen compile\n```shell\ng++ quadtree.cpp bh_tsne_remapping.cpp -o bh_tsne_remapping -O3 -I/path/to/conda/env/include -L/path/to/conda/env/lib -lcblas\n```\n"
+    }
+  ]
+}

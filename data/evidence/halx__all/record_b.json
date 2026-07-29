@@ -1,0 +1,213 @@
+{
+  "case_id": "halx__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/hal-x/lib/None",
+    "created_at": "2025-04-02T12:00:22.021782",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:54:23.540395",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/hal-x/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "hal-x",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "HAL-x"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pypi.org/project/hal-x/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Package for performing clustering for high-dimensional data. This packages uses heavily scikit-learn and FFT accelerated t-SNE."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Pankaj Mehta",
+          "email": "pankajm@bu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "James Anibal",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biomedical science",
+          "uri": "http://edamontology.org/topic_3344"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Clustering",
+          "uri": "http://edamontology.org/operation_3432"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Linkage analysis",
+          "uri": "http://edamontology.org/operation_0283"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c833d410e2f3aa0b3bba31"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/hal-x/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pypi.org/project/hal-x/",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-14T23:31:52.902333+00:00",
+      "project_metadata": {
+        "author": "Alexandre Day",
+        "author_email": "alexandre.day1@gmail.com",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3.8"
+        ],
+        "description": "# Hierarchical Agglomerative Learning (HAL)\nPackage for performing clustering for high-dimensional data. This packages uses heavily scikit-learn and FFT accelerated t-SNE.\n\n# System requirement\n* Has been tested on latest version of OS X and Linux\n* (OPTIONAL) The dynamical plotting requires Chrome, Safari or Firefox (without *ad blockers* !).\n# Requirement:\nPython 3.6 or later versions.\n\n# Installing (once)\nActivate an [Anaconda](https://conda.io/docs/user-guide/tasks/manage-environments.html) Python 3 environment\n```\nsource activate YOUR_CONDA_ENVIRONMENT\nconda config --add channels conda-forge\nconda install cython numpy fftw scipy\npip install hal-x\n```\n# Updating\nFor future versions of the package, you can upgrade using:\n```\npip install hal-x --upgrade\n```\n# Small example\n```\nfrom hal import HAL  # this imports the class HAL() \nfrom sklearn.datasets import make_blobs\nfrom hal import metric\nimport numpy as np\n\n# Setting random seed, in case you want to re-run example but keep saved data in info_hal/ \nnp.random.seed(0)\n\n# Generate some data. \nX,ytrue = make_blobs(n_samples=10000,n_features=12,centers=10) # 10 gaussians in 12 dimensions, 10000 data points\n\n# The HAL constructor has many optional parameters (documentation coming soon)\nmodel = HAL(clf_type='svm', warm_start=False) # using linear SVMs (fastest) for agglomeration. Other options are 'rf' and 'nb' (random forest, and naive bayes)\n\n# builds model -> will save data in file info_hal\nmodel.fit(X)\n\n# rendering of results using javascript (with optional feature naming)\nfeature_name = ['feat_%i'%i for i in range(12)]\n\n# Now that your model is fitted, let's visualize the clustering hierarchy. This will give us an idea of how to choose the cv score for the final prediction\nmodel.plot_tree(feature_name = feature_name)\n\n# In the visualization, we see that cv above ~ 0.86 will yield perfect clustering\n# In order to generate the corresponding final clustering labels, use the predict function\nypred95 = model.predict(X, cv=0.95) # Predict with score of 0.95\nypred50 = model.predict(X, cv=0.5) # Predict with score of 0.5\n\n# You can check the accuracy of your predictions against the true labels using the convenient metric functions:\nprint(\"Normalized mutual information score: %.4f\"%metric.NMI(ypred95, ytrue))\nprint(\"Normalized mutual information score: %.4f\"%metric.NMI(ypred50, ytrue))\n\n# The fitted model information is in directory info_hal. To reload that information for later use, just:\nmodel.load()\n\n# To load t-SNE coordinates:\nmodel.load('tsne')\n```\n\n\n\n",
+        "description_content_type": "text/markdown",
+        "download_url": "",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "home_page": "https://alexandreday.github.io/",
+        "keywords": "",
+        "license": "MIT",
+        "maintainer": "",
+        "maintainer_email": "",
+        "name": "hal-x",
+        "package_url": "https://pypi.org/project/hal-x/",
+        "platform": "",
+        "project_url": "https://pypi.org/project/hal-x/",
+        "project_urls": {
+          "Homepage": "https://alexandreday.github.io/"
+        },
+        "release_url": "https://pypi.org/project/hal-x/0.994/",
+        "requires_python": "",
+        "summary": "Clustering via hierarchical agglomerative learning",
+        "version": "0.994",
+        "yanked": false,
+        "releases": [
+          "0.5",
+          "0.51",
+          "0.52",
+          "0.53",
+          "0.6",
+          "0.61",
+          "0.62",
+          "0.63",
+          "0.64",
+          "0.65",
+          "0.66",
+          "0.67",
+          "0.68",
+          "0.69",
+          "0.70",
+          "0.72",
+          "0.73",
+          "0.74",
+          "0.75",
+          "0.76",
+          "0.77",
+          "0.78",
+          "0.79",
+          "0.80",
+          "0.81",
+          "0.82",
+          "0.83",
+          "0.84",
+          "0.85",
+          "0.86",
+          "0.87",
+          "0.88",
+          "0.89",
+          "0.9",
+          "0.91",
+          "0.93",
+          "0.94",
+          "0.95",
+          "0.96",
+          "0.97",
+          "0.98",
+          "0.99",
+          "0.991",
+          "0.992",
+          "0.993",
+          "0.994"
+        ]
+      }
+    }
+  ]
+}

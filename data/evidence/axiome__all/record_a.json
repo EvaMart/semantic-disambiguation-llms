@@ -1,0 +1,120 @@
+{
+  "case_id": "axiome__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/axiome/cmd/None",
+    "created_at": "2025-04-02T11:36:19.207550",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:54:36.451704",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/axiome/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "axiome",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "AXIOME"
+      ],
+      "links": [],
+      "webpage": [
+        "http://neufeld.github.io/AXIOME/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Automation, eXtension, and Integration Of Microbial Ecology is a highly flexible and extensible management tool for popular microbial ecology analysis packages that promotes reproducibility and customization in microbial research."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://neufeld.github.io/AXIOME/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Dr. Josh Neufeld",
+          "email": "jneufeld@uwaterloo.ca",
+          "maintainer": false,
+          "url": "http://neufeld.github.io/AXIOME/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbial ecology",
+          "uri": "http://edamontology.org/topic_3697"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Ecology",
+          "uri": "http://edamontology.org/topic_0610"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a9b9d3b8acd1a2f9bb2b"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/axiome/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://neufeld.github.io/AXIOME/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:22:03.979461+00:00",
+      "content": "AXIOME is a way of automating analyses with the\n[QIIME](http://qiime.sourceforge.net/)\n(Quantitative Insights Into Microbial Ecology) and\n[mothur](http://mothur.org)\ntoolkits. Given a file of input data and analyses, it generates a Makefile to perform the analyses. It also includes other analyses not found in QIIME or mothur.\n# Dependencies\nTo build, you will need: GNU autotools, valac, libgee-dev, libmagic-dev, zlib1g-dev, libbz2-dev, libxml2-dev\nTo run, it will need: gawk, make, bzip2, gzip, and R.\nSome features require: pandaseq, blast2, gnuplot\n# Install\nUbuntu users can\n[download packages](https://launchpad.net/%7Eneufeldlab/+archive/ppa/)\n. These can be installed with:\nsudo apt-add-repository ppa:neufeldlab/ppa && sudo apt-get update && sudo apt-get install axiome\n.\nThe source package can be built with\n./autogen.sh && ./configure && make && make install\n.\nAXIOME can be installed on MacOS, but it is somewhat tricky. Install all the packages needed using Fink or MacPorts. You will then have to manually upgrade\n[GLib](http://ftp.gnome.org/pub/gnome/sources/glib/)\nto at least 2.31.0 and\n[Gee](http://ftp.gnome.org/pub/gnome/sources/libgee/)\nto 0.6 and install them both on top of the version managed by Fink.\n[Vala](http://ftp.acc.umu.se/pub/gnome/sources/vala/)\nis required, but not available in Fink. Install at least version 0.14, but the latest version is recommended.\n# Usage\nAXIOME automates the activity of QIIME using a main tool called axiome and a configuration file. A sample configuration file is included, called sample.ax. Information about how to use the tool and the contents of the configuration file can be found in the manual page, which can be viewed by typing man axiome or using the\nLinux GUI help\n.\n# License\n[GPLv3+](http://gplv3.fsf.org/)\n# Authors\nMichael Hall (\n[mwhall@uwaterloo.ca](mwhall@uwaterloo.ca)\n)\nMichael Lynch (\n[mdjlynch@gmail.com](mdjlynch@gmail.com)\n)\nAndre Masella (\n[andre@masella.name](andre@masella.name)\n)\n# Contact\nDr. Josh Neufeld (\n[jneufeld@uwaterloo.ca](jneufeld@uwaterloo.ca)\n)\n# Download\nYou can download this project in either\n[zip](http://github.com/neufeld/axiome/zipball/master)\nor\n[tar](http://github.com/neufeld/axiome/tarball/master)\nformats. It can be installed and updated automatically on Ubuntu system from\n[Neufeld Lab's PPA](https://launchpad.net/%7Eneufeldlab/+archive/ppa)\n.\nYou can also clone the project with\n[Git](http://git-scm.com/)\nby running:\n$ git clone git://github.com/neufeld/axiome"
+    }
+  ]
+}

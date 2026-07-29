@@ -1,0 +1,132 @@
+{
+  "case_id": "phewas__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/phewas/lib/None",
+    "created_at": "2025-04-02T12:20:19.831325",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:47:30.425138",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/phewas/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "phewas",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PheWAS"
+      ],
+      "links": [],
+      "webpage": [
+        "https://phewascatalog.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Analyze many phenotypes compared to a single genetic variant (or other attribute). This method was originally described using electronic medical record (EMR) data from EMR-linked in the Vanderbilt DNA biobank, BioVU, but can also be applied to other richly phenotyped sets. ::DEVELOPER Biomedical Language Processing Lab."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://www.vumc.org/cpm/cpm-blog/phewas-phenome-wide-association-studies",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "josh.denny@vanderbilt.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Biobank",
+          "uri": "http://edamontology.org/topic_3337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network analysis",
+          "uri": "http://edamontology.org/operation_2497"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829f610e2f3aa0b3b89a3"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/phewas/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://phewascatalog.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:26:08.456180+00:00",
+      "content": "### Version X addresses the following issues:\n#### *More phenotypes\nPhecodes were designed to support replication of genotype/phenotype associations in the GWAS catalog. \n        Thus, we focused on creating codes that capture common/complex diseases found in adults. Many specific ICD codes were aggregated into broad phecodes, \n        particularly in chapters relating to pregnancy, congenital anomalies, and neonatology. PhecodeX adds granularity across the coding structure and includes 3612 phecodes, \n        compared with 1851 phecodes in v1.2. These added phecodes are meant to facilitate new research applications, such as the study of Mendelian disease or pregnancy-related conditions.\n#### *New Look\nEach phecodeX label is prefixed by a two-letter label indicating the category, \n      followed by an underscore and a three-digit root code. In contrast, v1.2 phecodes were labeled with three-digit root codes, \n        similar to ICD-9s. The character prefixes make phecodeX visually distinct from v1.2 and ICD codes, \n        and prevent programs like R and Excel from corrupting codes by interpreting them as integers (e.g., phecode “008” being transformed to “8”). \n        The numeric component of each phecodeX code is unique, even without the prefix.\n#### *New categories\nPhecodeX introduces a new section for genetic conditions that includes 324 phecodes for specific genetic diagnoses and \n        chromosomal anomalies (e.g., Rett syndrome, Trisomy 18, and DiGeorge syndrome). PhecodeX also includes a new neonatal section. \n        The 'injuries/poisonings' section in v1.2 has been removed from phecodeX.\n#### *Alignment with ICD-10\nPhecodes were developed before the release of ICD-10, and their structure largely conforms to the ICD-9 coding system. \n        ICD-10 introduced new, more granular concepts that were not captured in the previous system. The new version created 574 new codes that pertain to ICD-10 only codes. \n        These codes are marked as “1” in the icd10_only column and their phecode string ends with a “*”.\n#### *Multi-mapping\nThe original phecode structure was based on a 1-to-1 mapping (each ICD mapped to a unique phecode). \n        To incorporate ICD-10s into the map, we needed to do away with the 1-to-1 convention. For version X, \n        we created new phecodes that took advantage of this new flexibility, which is particular helpful for infectious disease phenotypes. \n        For example, V 1.2 maps “Streptococcus pneumoniae” to pneumonia, in the respiratory section; \n        Version X maps “Streptococcus pneumoniae” to phecodes for pneumonia as well as streptococcus infections (in the ID section).\n### PheWAS R integration:\nPhecodeX is compatible with the popular\n[R PheWAS](https://github.com/PheWAS/PhecodeX)\npackage. Instructions to use phecodeX are on\n[GitHub](https://github.com/PheWAS/PhecodeX)\n### Caveats:\nMany of the phenotypes added to phecodeX are for rare conditions and symptoms,and many of the phecodes for common/complex disease are highly similar between v1.2 and phecodeX. \n      Thus, both phecode versions may produce highly similar results in analyses relating to common diseases of adulthood.\n      A large number of studies have been published using phecodes v1.2, including publically available catalogs on this site and on\n[pheweb](https://pheweb.org/)\n, a site hosted by University of Michigan. For this reason, \n       researchers may chose to continue using phecodes v1.2, which has been shown to be suitable for the study of common/complex diseases. \n      We encourage researchers to experiment with both maps to determine which is right for their project.\n### Projects that use phecodeX:\nThe added granularity of phecodeX was instrumental in several published studies, including work relating to\n[perinatal risk factors,](https://pubmed.ncbi.nlm.nih.gov/35393523/)\n[hereditary cancer syndromes,](https://pubmed.ncbi.nlm.nih.gov/35446370/)\n[PheWAS analysis with PheTK](https://academic.oup.com/bioinformatics/article-abstract/41/1/btae719/7919600)\n[\n[PheTK GitHub](https://github.com/nhgritctran/PheTK)\n], and a\n[knowledgebase](https://pubmed.ncbi.nlm.nih.gov/37164621/)\ndesigned to interpret PheWAS results.\n### Future work:\nThe utility of phecodes has always been grounded in their ability to reproduce known associations. With this mindset, we are working on studies that compare phecodes V1.2 \n      and phecodeX in terms of their ability to replicate known genetic associations and to rare disease. Stay tuned.\n### Maps:\n#### For a full list of phecodeX maps, including unrolled maps, check out our[Github page](https://github.com/PheWAS/PhecodeXVocabulary)\nThe following files contain a map of ICD-9 to phecodes, ICD-10 to phecodes, and phecode strings.\n### Downloads:\n#### Phecode information file:\n#### [phecodeX_info.csv](_w_1363a1239df54a938a5d90282b2411a7/data/phecodeX_info.csv.zip)This file includes phecodes, phecodes strings, category labels, and information relating to sex-specific codes\nWe provide ICD to phecode map files that support both ICD-9 and -10 Clinical modification (CM), \n           the extended version of ICDs used by the United States (US), as well as the WHO version of ICD-10. \n           If you are using ICD codes from the US, use the 'CM' files; otherwise, use the 'WHO' files.\n#### ICD to phecode map, unrolled:\nThe unrolled map file maps ICD codes to phecodes. The relationships are 'unrolled' such that a child phecode is mapped to all parents \n         (e.g. 'Type 2 diabetes' implies 'Diabetes mellitus'). The 'flag' column indicates whether the ICD is an ICD-9 code or ICD-10 code. \n         This file is useful for translating ICDs to phecodes, which can be done using join in mysql or merge in R (with ICD and vocubulary_id as keys).\n#### [phecodeX_unrolled_ICD_CM.csv](_w_1363a1239df54a938a5d90282b2411a7/data/phecodeX_unrolled_ICD_CM.csv.zip)Compatible with the clinical modification (CM) ICD-9 and -10 codes.\n#### ICD to phecode map, descriptive:\nThis is a highly descriptive mapping file that includes ICDs and phecodes along with their descriptive labels. \n         It is useful for browsing how phecodes are defined. The file is 'flat' meaning the ICD->phecode relationships are not unrolled.\n#### [phecodeX_ICD_CM_map_flatv.csv](_w_1363a1239df54a938a5d90282b2411a7/data/phecodeX_ICD_CM_map_flat.csv.zip)Compatible with the clinical modification (CM) ICD-9 and -10 codes.\nFor more information about phecodeX files and formatting, see our GitHub repositories for\n[phecodeX](https://github.com/PheWAS/PhecodeXVocabulary)\nShare your comments and thoughts about phecodeX to\n[lisa.bastarache@vumc.org](mailto:lisa.bastarache@vumc.org)\n### Expert consultation:\nIn creating the phecodes, we consulted with 21 clinicians, many of whom use phecodes regularly, \n       for advice on how best to structure the phecodes. We are so grateful for their help! \n       Crack team of clinicians who helped with phecodes:\nApril Barnado,Julie Bastarache,Elly Brokamp,Meredith Campbell,Jeff Goldstein,Beth Ann Malow,Johnathan Mosley,Travis Osterman,\nDolly Padovani-Claudio,Andrea Ramirez,Dan Roden,Bryce Schuler,Eddie Siew,Bill Stead,Jen Sucre,Isaac Thomsen,Rory Tinker,Sara Van Driest,\nColin Walsh,Jeremy Warner,Quinn Wells,Lee Wheless,\ninformatics expertise:\nMegan Shuey, Ida Aka, Adam Lewis\n### Learn more:\nIf you'd like to read more about phecodes in general, this\n[paper](https://pubmed.ncbi.nlm.nih.gov/34465180/)\nprovides a detailed overview."
+    },
+    {
+      "url": "https://www.vumc.org/cpm/cpm-blog/phewas-phenome-wide-association-studies",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:26:15.123477+00:00",
+      "content": "Methods to identify gene-disease associations primarily rely on clinical trials or observational cohorts and, more recently, Electronic Medical Record-linked DNA Biobanks.  At Vanderbilt, we have used an EMR-linked DNA biobank called BioVU to derive case and controls populations using data within the EMR to define clinical phenotypes.  Genetic data for these EMR-linked association studies are redeposited into BioVU for future EMR-linked studies.  This has opened the possibility of \"reverse GWAS\" or\n**\"Phenome-wide association studies\" (PheWAS).**\n**PheWAS using ICD9 codes**\nOur EMR-based PheWAS uses a custom-developed grouping of International Classification of Disease, 9th edition (ICD9) codes.  These groupings loosely follow the 3-digit (category) and section groupings defined with the ICD9 code system itself, but vary to include, for example, all hypertension codes (401-405) as one grouping.  Each custom PheWAS code group also has an associated control group that excludes other related conditions (e.g., a patient with Graves disease cannot be a control for thyroiditis).\n[Our original PheWAS in 2010](http://bioinformatics.oxfordjournals.org/content/26/9/1205.full)\nusing ICD9 codes replicated previously known gene-disease associations for 4/7 diseases (see publication) using records from BioVU, the Vanderbilt DNA biobank.  Replicated associations included multiple sclerosis, rheumatoid arthritis, Crohn's disease, and ischemic heart disease. The original PheWAS had 744 clinical case groups.\n[A 2013 study](http://www.nature.com/nbt/journal/v31/n12/full/nbt.2749.html)\nusing this revised model with 1645 hierarchically arranged phenotypes analyzed 3144 SNPs, replicated 210/751 associations (including 66% of those with adequate sample size), and noted 63 new, potentially pleiotropic associations.  See\n[http://phewascatalog.org](http://phewascatalog.org)\n,  an online catalog of these results.\n**Running Your Own PheWAS**\nThe R PheWAS Package is the preferred method to run PheWAS currently. It allows for adjustment and supports the hierarchical model of the PheWAS codes.\n[Click here to go to that page](https://www.vumc.org/cpm/center-precision-medicine-blog/phewas-r-package)\n.\nAlternatively, you can perform PheWAS running a perl script. The files necessary are available in this zip file :\n[perl_phewas.zip](https://medschool.vanderbilt.edu/cpm/sites/vumc.org.cpm/files/public_files/perl_phewas.zip)\nand described below.\n* code translation file (original 2010 PheWAS): This file groups ICD9 codes into \"phewas codes\" of like ICD9 codes. It also defines control ranges (\"phewas exclude range\") for each \"phewas code\".\n* phewas.pl: A PERL script that takes as its input tab-delimited genotype files, a file containing all ICD9 files for an individual, and a file with race and gender for each individual. It has various options available in the header of the file.\n* code_translation_updated.txt: This file contains the latest PheWAS code groupings (~1600 code groups), now arranged hierarchically.  A Boolean value \"rollup\" defines whether the code can be rolled-up to the parent number above it (e.g., \"427.3\" can be rolled up to \"427\").  Note: Rollup functionality is not supported in the PERL script currently available.  Please use the PheWAS R package that supports the newest hierarchy as well as provide graphing options.\nThis package contains methods for performing PheWAS. Please contact\n[PheWAS@vumc.org](mailto:PheWAS@vumc.org)\n. if you encounter any errors or apparent bugs. The documentation is done natively in R. The command ?PheWAS once the package is loaded will direct you to the package description, including references to each function and an example. The command vignette(\"PheWAS-package\") will display the package vignette with further \"How to's\". It can also be accessed online inside the github\n[here](https://github.com/PheWAS/PheWAS/blob/master/inst/doc/PheWAS-package.pdf)\n.\nIf you would like to participate in development or report a bug, you can find the github repository at\n[https://github.com/PheWAS/PheWAS](https://github.com/PheWAS/PheWAS)\n. The newest information about the package is always available there!\nThere is one reliable method for installing the most up-to-date version of the package. Please use the\n[devtools package you can download here](http://cran.r-project.org/web/packages/devtools/index.html)\nby running the following in R:\ninstall.packages(\"devtools\")\nlibrary(devtools)\ninstall_github(\"PheWAS/PheWAS\")\nlibrary(PheWAS)\nTo run the example code in R, one can use the R standard example function after loading the package:\nPheWAS\nby\nJosh Denny, MD MS\nis licensed under a\n[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-nc-sa/4.0/)\n.\n**Key references:**\n* Denny JC, Ritchie MD, Basford M, Pulley J, Bastarache L, Brown-Gentry K, Wang D, Masys DR, Roden DM, Crawford DC. PheWAS: Demonstrating the feasibility of a phenome-wide scan to discover gene-disease associations. Bioinformatics. 2010 Mar 24. PMID: 20335276\n* Denny JC, Bastarache L, Ritchie MD, Carroll RJ, Zink R, Mosley JD, Field JR, Pulley JM, Ramirez AH, Bowton E, Basford MA, Carrell DS, Peissig PL, Kho AN, Pacheco JA, Rasmussen LV, Crosslin DR, Crane PK, Pathak J, Bielinski SJ, Pendergrass SA, Xu H, Hindorff LA, Li R, Manolio TA, Chute CG, Chisholm RL, Larson EB, Jarvik GP, Brilliant MH, McCarty CA, Kullo IJ, Haines JL, Crawford DC, Masys DR, Roden DM. Systematic comparison of phenome-wide association study of electronic medical record data and genome-wide association study data. Nat Biotechnol. 2013 Dec;31(12):1102-10\n* Carroll RJ, Bastarache L, Denny JCR PheWAS: data analysis and plotting tools for phenome-wide association studies in the R environment. Bioinformatics. 2014 Aug 15;30(16):2375-6"
+    }
+  ]
+}

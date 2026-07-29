@@ -1,0 +1,205 @@
+{
+  "case_id": "ppi__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/ppi/rest/None,biotools/ppi/soap/None,biotools/ppi/web/None",
+    "data": {
+      "name": "ppi",
+      "type": [
+        "rest",
+        "soap",
+        "web"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "HyPPI"
+      ],
+      "links": [],
+      "webpage": [
+        "http://proteinsplus.zbh.uni-hamburg.de/#ppi",
+        "https://proteins.plus/help/ppi"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "HyPPI classifies a protein-protein complex concerning its interaction type into permanent, transient or crystal artifact. Permanent protein-protein complexes are only stable in their complexed state and the subunits would denature upon complex dissociation. Transient protein-protein complexes are stable in the complexed form as well as in the monomeric depending of the necessary function of the complex. Crystal artifacts have no biological function and are artifically formed during crystallization process. The discrimination is performed using two characteristics of the protein-protein complex, the hydrophobicity of the interface (ΔGHydrophobic) and the quotient of interface area ratios (IF-quotient). The IF-quotient takes the symmetry of the protein-protein interface into account.",
+        "HyPPI classifies a protein-protein complex based on its interaction type into permanent, transient, or crystal artifact. Permanent protein-protein complexes are only stable in their complexed state. Their subunits would denature upon dissociation of the protein-protein complex. Transient protein-protein complexes are stable in the complexed as well as in the monomeric form, depending on the necessary function of the complex. Crystal artifacts have no biological function and are artificially formed during the crystallization process. The discrimination is performed using two characteristics of the protein-protein complex, the hydrophobicity of the interface (ΔGhydrophobic) and the quotient of interface area ratios (IF-quotient). The IF-quotient considers whether the protein-protein interface is symmetric."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "de.NBI-biodata",
+        "de.NBI"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PDB",
+          "uri": "http://edamontology.org/format_1476",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein structure",
+            "uri": "http://edamontology.org/data_1460"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Score",
+            "uri": "http://edamontology.org/data_1772"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://proteins.plus/help/index",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://proteinsplus.zbh.uni-hamburg.de/help/index",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": "http://proteinsplus.zbh.uni-hamburg.de/#ppi",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Other",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "ProteinsPlus Support",
+          "email": "proteinsplus.zbh@lists.uni-hamburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "University of Hamburg, ZBH - Center for Bioinformatics",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "University of Hamburg - Center for Bioinformatics",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "rarey-office@zbh.uni-hamburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein interactions",
+          "uri": "http://edamontology.org/topic_0128"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein structure analysis",
+          "uri": "http://edamontology.org/operation_2406"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein-protein interaction analysis",
+          "uri": "http://edamontology.org/operation_2949"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein-protein binding site prediction",
+          "uri": "http://edamontology.org/operation_2464"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein interaction prediction",
+          "uri": "http://edamontology.org/operation_2492"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82a1010e2f3aa0b3b8a80",
+        "67c8297e10e2f3aa0b3b85cc"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://proteinsplus.zbh.uni-hamburg.de/#ppi",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:32:05.607562+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://proteins.plus/help/ppi",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:32:08.194447+00:00",
+      "content": "### 4. Results\nA PPI run results in a probability approximation  for each interaction type\n            (permanent, transient, and artificial contact). Additionally, the interface chains can be depicted in the NGL\n            viewer by clicking the “Display interface” check box.\nClick on image to jump to that page.\n</2ozr#ppi>"
+    },
+    {
+      "url": "https://proteins.plus/help/index",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:32:10.456840+00:00",
+      "content": "# Website Usage Documentation\n### Please select the service you are interested in:\n# Tutorial\n# REST API Usage Documentation\nAPI requests can be sent with the command line tool\n[curl](https://curl.haxx.se)\nor with a browser rest\n      client plugin. The API allows the user to create jobs for the respective tools with the HTTP method POST, each\n      requiring a different set of parameters.\nCalculation results can then be accessed and downloaded with the HTTP method GET.\n      The base url for current version (v1) is https://proteins.plus/api.\nFor performance and security reasons, the API endpoints are subject to rate limiting (30 jobs/minute).\n      Inidividual rate limits for some of the tools with heavy CPU/RAM usage do exist (e.g., for DoGSiteScorer).\n      Please consider using the offline versions of the tools in case you need higher throughput (\n[Software Server ZBH](https://software.zbh.uni-hamburg.de)\n).\n      Exceeding the limit, a HTTP status code 429 with the message \"Throttle limit reached. Retry later\" will be sent.\nCustom PDBs can be used in order to create tool jobs. These PDBs have to be added priorly:\n**Sample Call (curl):**\ncurl -F pdb_file[pathvar]=@/path/myfile.pdb -X POST https://proteins.plus/api/pdb_files_rest -H \"Accept: application/json\"\nThe HTTP status code 202 is returned if the PDB is still loading and 200 if the PDB was successfully loaded.\n400 is returned if an error occurrs. The response contains an id that can subsequently be used for tool calls instead of a pdb code.\n### Please select the service you are interested in:\n# KNIME nodes\nKNIME is a free open-source and easy to use tool to create workflows to analyze your chemical data.\n    We offer various nodes to integrate the ProteinsPlus tools into your KNIME workflows."
+    },
+    {
+      "url": "http://proteinsplus.zbh.uni-hamburg.de/help/index",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:32:12.985009+00:00",
+      "content": "# Website Usage Documentation\n### Please select the service you are interested in:\n# Tutorial\n# REST API Usage Documentation\nAPI requests can be sent with the command line tool\n[curl](https://curl.haxx.se)\nor with a browser rest\n      client plugin. The API allows the user to create jobs for the respective tools with the HTTP method POST, each\n      requiring a different set of parameters.\nCalculation results can then be accessed and downloaded with the HTTP method GET.\n      The base url for current version (v1) is https://proteins.plus/api.\nFor performance and security reasons, the API endpoints are subject to rate limiting (30 jobs/minute).\n      Inidividual rate limits for some of the tools with heavy CPU/RAM usage do exist (e.g., for DoGSiteScorer).\n      Please consider using the offline versions of the tools in case you need higher throughput (\n[Software Server ZBH](https://software.zbh.uni-hamburg.de)\n).\n      Exceeding the limit, a HTTP status code 429 with the message \"Throttle limit reached. Retry later\" will be sent.\nCustom PDBs can be used in order to create tool jobs. These PDBs have to be added priorly:\n**Sample Call (curl):**\ncurl -F pdb_file[pathvar]=@/path/myfile.pdb -X POST https://proteins.plus/api/pdb_files_rest -H \"Accept: application/json\"\nThe HTTP status code 202 is returned if the PDB is still loading and 200 if the PDB was successfully loaded.\n400 is returned if an error occurrs. The response contains an id that can subsequently be used for tool calls instead of a pdb code.\n### Please select the service you are interested in:\n# KNIME nodes\nKNIME is a free open-source and easy to use tool to create workflows to analyze your chemical data.\n    We offer various nodes to integrate the ProteinsPlus tools into your KNIME workflows."
+    }
+  ]
+}

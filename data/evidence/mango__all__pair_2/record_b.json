@@ -1,0 +1,133 @@
+{
+  "case_id": "mango__all__pair_2",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/mango/cmd/0.0.5",
+    "created_at": "2025-04-02T11:46:15.993367",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:44:43.855923",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/mango/cmd/0.0.5",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mango",
+      "type": "cmd",
+      "version": [
+        "0.0.5"
+      ],
+      "label": [
+        "mango"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/bdgenomics/mango"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/bdgenomics/mango",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A scalable genomic visualization tool."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "dask",
+        "distributed",
+        "modin",
+        "openjdk >=8,<9",
+        "pyspark ==2.4.4",
+        "psutil",
+        "python >3",
+        "cigar ==0.1.3",
+        "ipython ==7.8.0",
+        "ipywidgets ==7.0.0",
+        "matplotlib ==2.0.2",
+        "ipykernel >=5.1.2",
+        "widgetsnbextension >=3.5.0",
+        "traitlets >=4.3.0,<5.0",
+        "traittypes >=0.0.6"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/mango/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/mango/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://github.com/bdgenomics/mango",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Apache 2",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/mango/cmd/0.0.5"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/bdgenomics/mango",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:44:35.504871+00:00",
+      "repo_metadata": null,
+      "readme_content": null
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mango/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:44:36.405883+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmango\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmango\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmango\n:\n<\ntag\n>\n(see\n[mango/tags](https://quay.io/repository/biocontainers/mango?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/mango/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/mango/README.html)"
+    }
+  ]
+}

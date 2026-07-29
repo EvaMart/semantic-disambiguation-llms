@@ -1,0 +1,157 @@
+{
+  "case_id": "sbw__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/sbw/None/None",
+    "created_at": "2025-04-02T15:43:19.194322",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:36:31.218219",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/sbw//",
+        "source_url": "https://sourceforge.net/projects/sbw"
+      }
+    ],
+    "data": {
+      "name": "sbw",
+      "type": null,
+      "version": [],
+      "label": [
+        "sbw"
+      ],
+      "links": [],
+      "webpage": [
+        "http://sbw.sf.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/sbw"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/sbw",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The Systems Biology Workbench(SBW) is a framework for application intercommunications. It uses a broker-based, distributed, message-passing architecture, supports many languages including Java, C++, Perl & Python, and runs under Linux,OSX & Win32.\n\nIt comes with a large number of modules, encompassing the whole modeling cycle: creating computational models, simulating and analyzing them, visualizing the information, in order to improve the models. All using community standards, such as SED-ML, SBML and MIRIAM."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/sbw/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://sbw.sf.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:58:49.417367+00:00",
+      "content": "SBW messages come in four flavours:\n* Send Messages\n* Call Messages - blocking messages\n* Reply Messages\n* Error Messages\nCall/Send Message Format\nReply Message Format\nError Message Format\nData Types\nSBW supports seven basic data types:\nbyte, boolean, integer (32-bit), double (64 bit), string, array and list\nEach data type is proceeded by a type type to indicate the type of data that follows. For example the data type\n_byte,_\nactually comprises of two bytes, one byte to indicate that the following type is a byte and the data byte itself. Boolean types are represented in exactly the same way as a byte type, the value of the byte when set to zero represents\n_false_\nand a value of one\n_true_\n.\nInteger and double data types have the following structures.\nThe string data type has the following structure. The string itself is made up of an unsigned 32-bit integer denoting the number of bytes in the string. The remainder of the data consists of the sequence of characters that make up the string which is also null terminated.\nArrays are multi-dimensional objects of arbitrary size containing homogeneous data. Arrays start with a header made up of one byte indicating the data type stored in the array, and an integer indicating the number of dimensions, followed by a sequence of integers, one for each dimension, denoting the number of elements in each dimension. The header is therefore (2 + 4 + 4d) bytes long, where d equals the number of dimensions of the array. Array access can be optimized at the module if it is known that the data type has a fixed size. This is especially the case for simple types such as integers and doubles. In these cases, the application can carry out block copies of the data in order to greatly improve performance. The array type has the following structure:\nLists are recursively defined structures for storing heterogeneous data. This means that lists can be used to store other lists which allows complex relationships to be represented. A list is a much simpler structure that an array. A list starts with a list type byte, followed by a 32-bit integer indicating the number of items in the list. Each items in the list can be any of the data types previously described, including a list. The list type has the following structure.\nThis simple binary protocoll has been implemented in language bindings available for every major programming language."
+    },
+    {
+      "url": "https://sourceforge.net/projects/sbw",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T23:58:51.976811+00:00",
+      "project_metadata": {
+        "description": "The Systems Biology Workbench(SBW) is a framework for application intercommunications. It uses a broker-based, distributed, message-passing architecture, supports many languages including Java, C++, Perl & Python, and runs under Linux,OSX & Win32.\nIt comes with a large number of modules, encompassing the whole modeling cycle: creating computational models, simulating and analyzing them, visualizing the information, in order to improve the models. All using community standards, such as SED-ML, SBML and MIRIAM.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/sbw/activity/",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fsbw%2F",
+              "/p/sbw/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nObject Brokering\n,\nDistributed Computing\n,\nBio-Informatics\nLicense\nBSD License",
+            "hrefs": [
+              "/directory/bio-informatics/",
+              "/directory/distributed-computing/",
+              "/directory/object-brokering/"
+            ]
+          },
+          {
+            "text": "Follow SBW (Systems Biology Workbench)\nSBW (Systems Biology Workbench) Web Site",
+            "hrefs": [
+              "http://sbw.sf.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof SBW (Systems Biology Workbench)!",
+            "hrefs": [
+              "/projects/sbw/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nOperating Systems\nBSD\n,\nLinux\n,\nMac\n,\nWindows\nIntended Audience\nDevelopers, End Users/Desktop\nUser Interface\nNon-interactive (Daemon)\nProgramming Language\nC\n,\nC#\n,\nC++\n,\nDelphi/Kylix\n,\nJava\n,\nPython\nRelated Categories\nC# Object Brokering Software\n,\nC# Distributed Computing Software\n,\nC# Bio-Informatics Software\n,\nPython Object Brokering Software\n,\nPython Distributed Computing Software\n,\nPython Bio-Informatics Software\n,\nC++ Object Brokering Software\n,\nC++ Distributed Computing Software\n,\nC++ Bio-Informatics Software\n,\nC Object Brokering Software\n,\nC Distributed Computing Software\n,\nC Bio-Informatics Software\n,\nDelphi/Kylix Object Brokering Software\n,\nDelphi/Kylix Distributed Computing Software\n,\nDelphi/Kylix Bio-Informatics Software\nRegistered\n2002-07-19",
+            "hrefs": [
+              "/directory/object-brokering/python/",
+              "/directory/bio-informatics/delphi/kylix/",
+              "/directory/distributed-computing/c#/",
+              "/directory/bio-informatics/c++/",
+              "/directory/object-brokering/c/",
+              "/directory/bio-informatics/c#/",
+              "/directory/python/",
+              "/directory/java/",
+              "/directory/linux/",
+              "/directory/bsd/",
+              "/directory/distributed-computing/python/",
+              "/directory/distributed-computing/c++/",
+              "/directory/object-brokering/delphi/kylix/",
+              "/directory/c-plus-plus/",
+              "/directory/object-brokering/c++/",
+              "/directory/c-sharp/",
+              "/directory/delphi-kylix/",
+              "/directory/mac/",
+              "/directory/object-brokering/c#/",
+              "/directory/bio-informatics/c/",
+              "/directory/c/",
+              "/directory/distributed-computing/delphi/kylix/",
+              "/directory/bio-informatics/python/",
+              "/directory/distributed-computing/c/",
+              "/directory/windows/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

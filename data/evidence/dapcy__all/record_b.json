@@ -1,0 +1,126 @@
+{
+  "case_id": "dapcy__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/dapcy/undefined/None",
+    "created_at": "2026-02-23T16:07:52.709203",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:23:08.347527",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/dapcy/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "dapcy",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "DAPCy"
+      ],
+      "links": [],
+      "webpage": [
+        "https://uhasselt-bioinfo.gitlab.io/dapcy/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "DAPCy is a Python package for the Discriminant Analysis of Principal Components (DAPC) method, designed to infer population structure from genetic markers. It addresses computational limitations of existing R implementations and offers enhanced scalability and efficiency."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Alejandro Correa Rojo",
+          "email": "alejandro.correarojo@vito.be",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Population genetics",
+          "uri": "http://edamontology.org/topic_3056"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Essential dynamics",
+          "uri": "http://edamontology.org/operation_3891"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Dimensionality reduction",
+          "uri": "http://edamontology.org/operation_3935"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Principal component analysis",
+          "uri": "http://edamontology.org/operation_3960"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d484393fdfaf890bc64"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/dapcy/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://uhasselt-bioinfo.gitlab.io/dapcy/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:50:53.467524+00:00",
+      "content": "<https://gitlab.com/uhasselt-bioinfo/dapcy/-/releases>\n<https://gitlab.com/uhasselt-bioinfo/dapcy/-/commits/main>\n<https://pypi.org/project/dapcy/>\n<https://anaconda.org/bioconda/dapcy>\n<https://gitlab.com/uhasselt-bioinfo/dapcy/-/blob/main/LICENSE>\n# Welcome to the DAPCy documentation\nDAPCy is a Python package for the Discriminant Analysis of Principal Components (DAPC) method for population genetics. This is a multivariate method for inferring population structure based on genetic markers (e.g., SNP data) that employs both principal component analysis (PCA) - to reduce the dimensionality of the data - and discriminant analysis (DA) - to build a predictive model that aims to optimally differentiate between groups. It can be used both for known genetic groups, but also when there is no prior knowledge on existing genetic clusters, in which case these will be identified using a clustering approach.\nDAPCy is a re-implementation of the DAPC method that was originally proposed by\n[Jombart et al. (2010)](https://doi.org/10.1186/1471-2156-11-94)\n(available in the R package\n[adegenet](https://adegenet.r-forge.r-project.org/)\n). DAPCy is designed for fast and robust analysis of large genomic datasets with low memory consumption, thanks to its use of sparse matrices and truncated singular value decomposition for the computation of principal components. In the absence of meta-data (e.g., population or geographical groups),\n_de novo_\nclustering can be used prior to the discriminant analysis step. After training, the final classifier can be easily exported as a pickle file and deployed elsewhere. Moreover, DAPCy offers additional training schemes (e.g., stratified cross-validation) and hyperparameter tuning options. Lastly, since it makes use of the scikit-learn API for machine learning workflows, it allows for more customization options for experienced users.\nFor a quick overview of DAPCy, you can check out the\n[introductory tutorial](tutorial.html)\nwhich makes use of the\n[Plasmodium falciparumPf7 dataset](https://wellcomeopenresearch.org/articles/8-22/v1)\nas a case study. An\n[API reference](reference.html)\nwith a description of all included functions is available for further information.\n## Installation\nDAPCy is available via\npip\n(on\n[PyPi](https://pypi.org/project/dapcy/)\n) or\nconda\n/\nmamba\n(on the\n[bioconda channel](https://anaconda.org/bioconda/dapcy)\n). It should ideally be installed inside a\n[virtual environment](https://realpython.com/python-virtual-environments-a-primer/)\n.\nNote: DAPCy support for VCF is currently not available natively on Windows platforms due to its dependency on\n[bio2zarr](https://github.com/sgkit-dev/bio2zarr)\n(which in turn depends on\n[Cyvcf2](https://github.com/brentp/cyvcf2)\n). We suggest Windows users to install the package inside a\n[WSL environment](https://learn.microsoft.com/en-us/windows/wsl/install)\nif they need to import VCF files. Note that using a Zarr file as an input is still possible on Windows.\nNote: While Python >= 3.13 is supported, conda users need to use Python ≤ 3.12 until upstream packages are updated to avoid pinned version conflicts in environments (due to cyvcf2 and/or bed-reader not having conda builds >= 3.12).\npip\n:\npython -m venv <my-env>\nsource <my-env>/bin/activate\npip install dapcy\nconda\n/\nmamba\n:\nconda create --name <my-env>\nconda activate <my-env>\nconda install -c bioconda dapcy\n## Documentation and tutorial\nFor more information on how to use DAPCy, please refer to the documentation:\n[https://uhasselt-bioinfo.gitlab.io/dapcy/reference/](https://uhasselt-bioinfo.gitlab.io/dapcy/reference/)\n.\n### Tutorial: The_Plasmodium falciparum_Pf7 dataset from the MalariaGEN Consortium\nWe have created a tutorial on how to use the package, using the\n[Plasmodium falciparumPf7 dataset](https://wellcomeopenresearch.org/articles/8-22/v1)\nas a case study and made it available\n[here](https://uhasselt-bioinfo.gitlab.io/dapcy/tutorial/)\n. You can also download the\n[associated Jupyter notebook](https://gitlab.com/uhasselt-bioinfo/dapcy/-/raw/main/docs/tutorial.ipynb?ref_type=heads&inline=false)\nfrom this repository to play around with the code yourself. All files used in the tutorial can be found in this\n[Zenodo archive](https://zenodo.org/doi/10.5281/zenodo.12804434)\n.\nWe have also provided a simple\n[example script](https://gitlab.com/uhasselt-bioinfo/dapcy/-/tree/main/example_script?ref_type=heads)\nin the git repository.\n## Citation\nIf you use DAPCy in your own work, you can cite:\nAlejandro Correa Rojo, Pieter Moris, Hanne Meuwissen, Pieter Monsieurs, Dirk Valkenborg, DAPCy: a Python package for the discriminant analysis of principal components method for population genetic analyses, Bioinformatics Advances, Volume 5, Issue 1, 2025, vbaf143, https://doi.org/10.1093/bioadv/vbaf143\n## Release notes\nSee\n[https://uhasselt-bioinfo.gitlab.io/dapcy/about/release_notes/](https://uhasselt-bioinfo.gitlab.io/dapcy/about/release_notes/)\n.\n## Source code\nAll source code is available in the GitLab repository: [\n[https://gitlab.com/uhasselt-bioinfo/dapcy/](https://gitlab.com/uhasselt-bioinfo/dapcy/)\n].\n## Contributors"
+    }
+  ]
+}

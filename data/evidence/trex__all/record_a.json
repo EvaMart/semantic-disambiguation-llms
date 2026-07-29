@@ -1,0 +1,160 @@
+{
+  "case_id": "trex__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/trex/undefined/None",
+    "created_at": "2025-04-02T12:50:10.328864",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:31:03.133457",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/trex/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "trex",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "TRex"
+      ],
+      "links": [],
+      "webpage": [
+        "http://trex.run/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast multi-animal tracking system with markerless identification, and 2D estimation of posture and visual fields."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "http://trex.run/install",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://trex.run/docs",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Tristan Walter",
+          "email": "twalter@ab.mpg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Iain D Couzin",
+          "email": "icouzin@ab.mpg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ecology",
+          "uri": "http://edamontology.org/topic_0610"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Zoology",
+          "uri": "http://edamontology.org/topic_3500"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Imaging",
+          "uri": "http://edamontology.org/topic_3382"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure prediction (turns)",
+          "uri": "http://edamontology.org/operation_0469"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8320910e2f3aa0b3bad29"
+        },
+        {
+          "$oid": "67c8320910e2f3aa0b3bad2a"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/trex/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://trex.run/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:16:01.292036+00:00",
+      "content": "## $TRexv2.0.0\n# install TRex using\n[Miniforge](https://conda-forge.org/miniforge/)\n[conda](https://conda-forge.org/miniforge/)\ncreate -n track -c trexing trex\n(copy)\n### documentation\nhelp can be found\n[here](/docs)\n. the docs cover a lot of the frequently asked questions and, for the more practically inclined, give some real-world\n[examples](/docs/examples.html)\n, too.\n### read more\nour open-access paper has just been published in\n[eLife](https://doi.org/10.7554/eLife.64000)\n!\nwe also have a\n[preprint](http://preprint.trex.run/)\n."
+    },
+    {
+      "url": "http://trex.run/install",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:16:03.427514+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://trex.run/docs",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:16:07.037711+00:00",
+      "content": "@article {walter2020trex,\narticle_type = {journal},\ntitle = {TRex, a fast multi-animal tracking system with markerless identification, and 2D estimation of posture and visual fields},\nauthor = {Walter, Tristan and Couzin, Iain D},\neditor = {Lentink, David},\nvolume = 10,\nyear = 2021,\nmonth = {feb},\npub_date = {2021-02-26},\npages = {e64000},\ncitation = {eLife 2021;10:e64000},\ndoi = {10.7554/eLife.64000},\nurl = {https://doi.org/10.7554/eLife.64000},\njournal = {eLife},\nissn = {2050-084X},\npublisher = {eLife Sciences Publications, Ltd},\n}\nCopy to clipboard"
+    }
+  ]
+}

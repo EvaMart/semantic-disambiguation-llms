@@ -1,0 +1,107 @@
+{
+  "case_id": "pm4ngs__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pm4ngs/undefined/0.0.6",
+    "created_at": "2025-04-02T12:15:22.853675",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:26:25.283336",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pm4ngs/undefined/0.0.6",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pm4ngs",
+      "type": "undefined",
+      "version": [
+        "0.0.6"
+      ],
+      "label": [
+        "PM4NGS"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pm4ngs.readthedocs.io/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PM4NGS is designed to generate a standard organizational structure for Next Generation Sequencing (NGS) data analysis. It includes a directory structure for the project, several Jupyter notebooks for data management and CWL workflows for pipeline execution."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://pm4ngs.readthedocs.io/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "CC0-1.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Roberto Vera Alvarez",
+          "email": "veraalva@ncbi.nlm.nih.gov",
+          "maintainer": false,
+          "url": "https://www.ncbi.nlm.nih.gov/research/staff/veraalvarez/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pm4ngs/undefined/0.0.6"
+  },
+  "evidence": [
+    {
+      "url": "https://pm4ngs.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:23:28.259945+00:00",
+      "content": "## Introduction\n[PM4NGS](https://github.com/ncbi/pm4ngs)\nwas designed to generate a standard organizational structure for Next Generation Sequencing\n(NGS) data analysis. It includes a directory structure for the project, several Jupyter notebooks for data management\nand CWL workflows for pipeline execution.\nOur work was inspired by a manuscript by Prof. William Noble in 2009:\n[A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)\n. We recommend reading this paper for a better\nunderstanding of the guiding principles of our project.\nThe project is composed of three main parts.\n* A project organizational structure which define standard files and directories for the project\n* Jupyter Notebooks as user interfaces for data management and visualization\n* CWL workflows that execute the data analysis\n**PM4NGS**\nsource code includes the templates used by\n**cookiecutter**\nto generate the project\norganizational structure and the Jupyter notebooks. The CWL workflows are defined in a separate GitHub project named:\n[cwl-ngs-workflows-cbb](https://github.com/ncbi/cwl-ngs-workflows-cbb)\n.\n## Public Domain notice\n**National Center for Biotechnology Information.**\n_This software is a \"United States Government Work\" under the terms of the United States\nCopyright Act. It was written as part of the authors' official duties as United States\nGovernment employees and thus cannot be copyrighted. This software is freely available\nto the public for use. The National Library of Medicine and the U.S. Government have not\nplaced any restriction on its use or reproduction._\n_Although all reasonable efforts have been taken to ensure the accuracy and reliability\nof the software and data, the NLM and the U.S. Government do not and cannot warrant the\nperformance or results that may be obtained by using this software or data. The NLM and\nthe U.S. Government disclaim all warranties, express or implied, including warranties\nof performance, merchantability or fitness for any particular purpose._\n_Please cite NCBI in any work or product based on this material._"
+    }
+  ]
+}

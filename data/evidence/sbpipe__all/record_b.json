@@ -1,0 +1,103 @@
+{
+  "case_id": "sbpipe__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/sbpipe/cmd/4.21.0,bioconda_recipes/sbpipe/lib/4.21.0",
+    "data": {
+      "name": "sbpipe",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "4.21.0"
+      ],
+      "label": [
+        "sbpipe"
+      ],
+      "links": [],
+      "webpage": [
+        "http://sbpipe.readthedocs.io/"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/s/sbpipe/sbpipe-4.21.0.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/s/sbpipe/sbpipe-4.21.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "SBpipe is a collection of pipelines for systems modelling of biological networks. It allows mathematical modellers to automatically repeat the tasks of model simulation and parameter estimation, and extract robustness information from these repeat sequences in a solid and consistent manner, facilitating model development and analysis. SBpipe can run models implemented in COPASI, Python or coded in any other programming language using Python as a wrapper module. Pipelines can run on multicore computers, Sun Grid Engine (SGE), Load Sharing Facility (LSF) clusters, or via Snakemake."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "colorlog",
+        "python",
+        "pyyaml",
+        "r-sbpiper 1.8.*"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/sbpipe/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/sbpipe/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e2dc0eac7ee6cb57891299"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://sbpipe.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:20.163859+00:00",
+      "content": "# SBpipe\nSBpipe allows mathematical modellers to automatically repeat the tasks of model simulation\nand parameter estimation, and extract robustness information from these repeat sequences\nin a solid and consistent manner, facilitating model development and analysis.\nSBpipe can run models implemented in COPASI, Python or coded in any other programming\nlanguage using Python as a wrapper module.\nPipelines can run on multicore computers, Sun Grid Engine (SGE), Load Sharing Facility\n(LSF) clusters, or via Snakemake.\n**Project info**\nCopyright © 2015-2018, Piero Dalle Pezze\nAffiliation: The Babraham Institute, Cambridge, CB22 3AT, UK\nLicense: MIT License (\n[https://opensource.org/licenses/MIT](https://opensource.org/licenses/MIT)\n)\nHome Page:\n[http://sbpipe.readthedocs.io](http://sbpipe.readthedocs.io)\nAnaconda Cloud:\n[https://anaconda.org/bioconda/sbpipe](https://anaconda.org/bioconda/sbpipe)\nPyPI:\n[https://pypi.org/project/sbpipe](https://pypi.org/project/sbpipe)\nsbpiper (R dependency for data analysis):\n[https://cran.r-project.org/package=sbpiper](https://cran.r-project.org/package=sbpiper)\nsbpipe_snake (Snakemake workflows for SBpipe):\n[https://github.com/pdp10/sbpipe_snake](https://github.com/pdp10/sbpipe_snake)\nMailing list:\n[sbpipe@googlegroups.com](mailto:sbpipe%40googlegroups.com)\nForum:\n[https://groups.google.com/forum/#!forum/sbpipe](https://groups.google.com/forum/#!forum/sbpipe)\nGitHub (dev):\n[https://github.com/pdp10/sbpipe](https://github.com/pdp10/sbpipe)\nTravis-CI (dev):\n[https://travis-ci.org/pdp10/sbpipe](https://travis-ci.org/pdp10/sbpipe)\nIssues / Feature requests (dev):\n[https://github.com/pdp10/sbpipe/issues](https://github.com/pdp10/sbpipe/issues)\nCitation: Dalle Pezze P, Le Novère N. SBpipe: a collection of pipelines for automating repetitive\nsimulation and analysis tasks.\n_BMC Systems Biology_\n. 2017 Apr;11:46.\n[https://doi.org/10.1186/s12918-017-0423-3](https://doi.org/10.1186/s12918-017-0423-3)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/sbpipe/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:22.618677+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nsbpipe\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nsbpipe\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nsbpipe\n:\n<\ntag\n>\n(see\n[sbpipe/tags](https://quay.io/repository/biocontainers/sbpipe?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/sbpipe/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/sbpipe/README.html)"
+    }
+  ]
+}

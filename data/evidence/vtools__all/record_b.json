@@ -1,0 +1,465 @@
+{
+  "case_id": "vtools__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/vtools/cmd/1.1.0,bioconda_recipes/vtools/lib/1.1.0,github/vtools/None/None",
+    "data": {
+      "name": "vtools",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.1.0"
+      ],
+      "label": [
+        "vtools"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/LUMC/vtools"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/v/v-tools/v-tools-1.1.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/LUMC/vtools",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/v/v-tools/v-tools-1.1.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Various tools operating over VCF files. Uses cyvcf2 and cython under the hood for speed."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python",
+        "click",
+        "tqdm",
+        "numpy",
+        "cyvcf2"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/vtools/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/vtools/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/LUMC/vtools/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "MIT License",
+          "url": "http://choosealicense.com/licenses/mit/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ruben Vorderman",
+          "email": "r.h.p.vorderman@lumc.nl",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Redmar van den Berg",
+          "email": "RedmarvandenBerg@lumc.nl",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "rrvandenberg",
+          "email": "r.r.van_den_berg@lumc.nl",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "ngs-analysis",
+          "uri": "https://github.com/topics/ngs-analysis"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioinformatics",
+          "uri": "https://github.com/topics/bioinformatics"
+        },
+        {
+          "vocabulary": "",
+          "term": "vcf",
+          "uri": "https://github.com/topics/vcf"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioinformatics-tool",
+          "uri": "https://github.com/topics/bioinformatics-tool"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/LUMC/vtools",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:54:31.088352+00:00",
+      "repo_metadata": {
+        "id": 185588608,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxODU1ODg2MDg=",
+        "name": "vtools",
+        "full_name": "LUMC/vtools",
+        "private": false,
+        "owner": {
+          "login": "LUMC",
+          "id": 1418997,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE0MTg5OTc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1418997?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/LUMC",
+          "html_url": "https://github.com/LUMC",
+          "followers_url": "https://api.github.com/users/LUMC/followers",
+          "following_url": "https://api.github.com/users/LUMC/following{/other_user}",
+          "gists_url": "https://api.github.com/users/LUMC/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/LUMC/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/LUMC/subscriptions",
+          "organizations_url": "https://api.github.com/users/LUMC/orgs",
+          "repos_url": "https://api.github.com/users/LUMC/repos",
+          "events_url": "https://api.github.com/users/LUMC/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/LUMC/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/LUMC/vtools",
+        "description": "  Various tools operating over VCF files. Uses cyvcf2 and cython under the hood for speed",
+        "fork": false,
+        "url": "https://api.github.com/repos/LUMC/vtools",
+        "forks_url": "https://api.github.com/repos/LUMC/vtools/forks",
+        "keys_url": "https://api.github.com/repos/LUMC/vtools/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/LUMC/vtools/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/LUMC/vtools/teams",
+        "hooks_url": "https://api.github.com/repos/LUMC/vtools/hooks",
+        "issue_events_url": "https://api.github.com/repos/LUMC/vtools/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/LUMC/vtools/events",
+        "assignees_url": "https://api.github.com/repos/LUMC/vtools/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/LUMC/vtools/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/LUMC/vtools/tags",
+        "blobs_url": "https://api.github.com/repos/LUMC/vtools/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/LUMC/vtools/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/LUMC/vtools/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/LUMC/vtools/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/LUMC/vtools/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/LUMC/vtools/languages",
+        "stargazers_url": "https://api.github.com/repos/LUMC/vtools/stargazers",
+        "contributors_url": "https://api.github.com/repos/LUMC/vtools/contributors",
+        "subscribers_url": "https://api.github.com/repos/LUMC/vtools/subscribers",
+        "subscription_url": "https://api.github.com/repos/LUMC/vtools/subscription",
+        "commits_url": "https://api.github.com/repos/LUMC/vtools/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/LUMC/vtools/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/LUMC/vtools/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/LUMC/vtools/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/LUMC/vtools/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/LUMC/vtools/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/LUMC/vtools/merges",
+        "archive_url": "https://api.github.com/repos/LUMC/vtools/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/LUMC/vtools/downloads",
+        "issues_url": "https://api.github.com/repos/LUMC/vtools/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/LUMC/vtools/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/LUMC/vtools/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/LUMC/vtools/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/LUMC/vtools/labels{/name}",
+        "releases_url": "https://api.github.com/repos/LUMC/vtools/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/LUMC/vtools/deployments",
+        "created_at": "2019-05-08T10:58:45Z",
+        "updated_at": "2023-08-07T13:27:14Z",
+        "pushed_at": "2023-08-07T13:27:06Z",
+        "git_url": "git://github.com/LUMC/vtools.git",
+        "ssh_url": "git@github.com:LUMC/vtools.git",
+        "clone_url": "https://github.com/LUMC/vtools.git",
+        "svn_url": "https://github.com/LUMC/vtools",
+        "homepage": null,
+        "size": 209,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "bioinformatics-tool",
+          "ngs-analysis",
+          "vcf"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 1,
+        "watchers": 1,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "LUMC",
+          "id": 1418997,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE0MTg5OTc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1418997?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/LUMC",
+          "html_url": "https://github.com/LUMC",
+          "followers_url": "https://api.github.com/users/LUMC/followers",
+          "following_url": "https://api.github.com/users/LUMC/following{/other_user}",
+          "gists_url": "https://api.github.com/users/LUMC/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/LUMC/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/LUMC/subscriptions",
+          "organizations_url": "https://api.github.com/users/LUMC/orgs",
+          "repos_url": "https://api.github.com/users/LUMC/repos",
+          "events_url": "https://api.github.com/users/LUMC/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/LUMC/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 1,
+        "subscribers_count": 5
+      },
+      "readme_content": "[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/vtools/README.html)\n\nvtools\n======\n\nLittle toolset operating over VCF files. Uses cyvcf2 and cython under\nthe hood for speed.\n\n## Installation\n\n### PyPI\nvtools is now on pip! Since the 'vtools' name is already taken by another\npackage, installing _this_ vtools requires installing the following:\n\n```bash\npip install v-tools\n```\n\nAfter installation, tools will still be called `vtools-<tool>`. Programmatic\naccess also simply works with\n\n```python\nimport vtools\n```\n\n### Conda\n\n```bash\nconda install -c bioconda vtools\n```\n\n\nTools\n-----\n\n### vtools-filter\n\nFilter VCF files based on a few criteria. Will output both a filtered VCF\nfile, and a VCF file containing all the filtered-out variants.\n\n####  Filter criteria\n\n| name | meaning | optional |\n| ---- | ------- | -------- |\n| NON_CANONICAL | Non-canonical chromosome | Yes |\n| INDEX_UNCALLED | Index uncalled or homozygous reference | Yes |\n| TOO_HIGH_GONL_AF | Too high GonL allele frequency | Yes |\n| TOO_HIGH_GNOMAD_AF | Too high GnomAD allele frequency | Yes |\n| LOW_GQ | Too low GQ on index sample | Yes |\n| DELETED_ALLELE | The only ALT allele is a deleted allele | No |\n\n#### Configuration \n\nConfiguration of filters goes by a little JSON file. \nSee [here](cfg/example-filter.json) for an example.\n\n\n#### Usage\n\n```bash\nUsage: vtools-filter [OPTIONS]\n\nOptions:\n  -i, --input PATH                Path to input VCF file  [required]\n  -o, --output PATH               Path to output (filtered) VCF file\n                                  [required]\n  -t, --trash PATH                Path to trash VCF file  [required]\n  -p, --params-file PATH          Path to filter params json  [required]\n  --index-sample TEXT             Name of index sample  [required]\n  --immediate-return / --no-immediate-return\n                                  Immediately write filters to file upon\n                                  hitting one filter criterium. Default = True\n  --help                          Show this message and exit.\n\n```\n\n### vtools-stats\n\nCollects some general statistics about a VCF file, and writes a json to\nstdout.\n\n#### Usage\n\n```bash\nUsage: vtools-stats [OPTIONS]\n\nOptions:\n  -i, --input FILE  Input VCF file  [required]\n  --help            Show this message and exit.\n```\n\n### vtools-gcoverage\n\nCollect coverage metrics over a gVCF file for every exon or every transcript\nin a refFlat file. This assumes the input VCF file is at least similar to\nGATK's gVCF files. gVCF files are only expected to have one sample; if\nyour input file contains multiple samples, we simply take the first only.\n\nOutput is a simple TSV file with the following columns\n\n| column | meaning |\n| ------ | ------- |\n| exon | exon number |\n| gene | gene name / symbol / id |\n| mean_dp | mean DP value over the exon |\n| mean_gq | mean GQ value over the exon* |\n| median_dp | median DP value over the exon |\n| median_gq | median GQ value over the exon |\n| perc_at_least_{10, 20, 30, 50, 100}_dp | Percentage of exon with DP value over value |\n| perc_at_least_{10, 29, 30, 50, 90}_gq | Percentage of exon with GQ value over exon | \n| transcript | transcript name / symbol / id |\n\n*: mean GQ value is computed by first calculating the P-value of all GQ \nvalues, then calculating the mean over these P-values, and lastly \nconverting this number back to a phred score.\n\n#### Usage\n\n```bash\nUsage: vtools-gcoverage [OPTIONS]\n\nOptions:\n  -I, --input-gvcf PATH          Path to input VCF file  [required]\n  -R, --refflat-file PATH        Path to refFlat file  [required]\n  --per-exon / --per-transcript  Collect metrics per exon or per transcript\n  --help                         Show this message and exit.\n```\n\n### vtools-evaluate\n\nEvaluate a VCF file to a baseline VCF file containing true positives. \nWe only consider variants that are present in both VCF files. This makes\nit useful when the two VCF files have been produced by wildly different\ntechnologies. E.g, when comparing a WES VCF file vs a SNP array, this\ntool can be quite useful.\n\nOutput is a simple JSON file listing counts of concordant and discordant\nalleles and some other metrics. It is also possible to output the discordant\nVCF records.\n\nMultisample VCF files are allowed; the samples to be evaluated have to be set \nthrough a CLI argument.\n\nVariants from the `--call-vcf` are filtered to have a Genotype Quality (GQ) of\nat least 30 by default. This can be overruled by specifying `--min-qual 0`.\nThe optional flag `--min-depth` can be used to set the minimum read coverage.\n\n#### Usage\n\n```bash\nUsage: vtools-evaluate [OPTIONS]\n\nOptions:\n  -c, --call-vcf PATH           Path to VCF with calls to be evaluated\n                                [required]\n  -p, --positive-vcf PATH       Path to VCF with known calls  [required]\n  -cs, --call-samples TEXT      Sample(s) in call-vcf to consider. May be\n                                called multiple times  [required]\n  -ps, --positive-samples TEXT  Sample(s) in positive-vcf to consider. May be\n                                called multiple times  [required]\n  -s, --stats PATH              Path to output stats json file\n  -dc, --discordant PATH        Path to output gzipped discordant vcf file\n  -mq, --min-qual FLOAT         Minimum quality of variants to consider\n  -md, --min-depth INTEGER      Minimum depth of variants to consider\n  --help                        Show this message and exit.\n```\n\n## License\n\nMIT\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/vtools/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:54:32.747425+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nvtools\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nvtools\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nvtools\n:\n<\ntag\n>\n(see\n[vtools/tags](https://quay.io/repository/biocontainers/vtools?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/vtools/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/vtools/README.html)"
+    },
+    {
+      "url": "https://github.com/LUMC/vtools/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:54:35.922643+00:00",
+      "repo_metadata": {
+        "id": 185588608,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxODU1ODg2MDg=",
+        "name": "vtools",
+        "full_name": "LUMC/vtools",
+        "private": false,
+        "owner": {
+          "login": "LUMC",
+          "id": 1418997,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE0MTg5OTc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1418997?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/LUMC",
+          "html_url": "https://github.com/LUMC",
+          "followers_url": "https://api.github.com/users/LUMC/followers",
+          "following_url": "https://api.github.com/users/LUMC/following{/other_user}",
+          "gists_url": "https://api.github.com/users/LUMC/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/LUMC/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/LUMC/subscriptions",
+          "organizations_url": "https://api.github.com/users/LUMC/orgs",
+          "repos_url": "https://api.github.com/users/LUMC/repos",
+          "events_url": "https://api.github.com/users/LUMC/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/LUMC/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/LUMC/vtools",
+        "description": "  Various tools operating over VCF files. Uses cyvcf2 and cython under the hood for speed",
+        "fork": false,
+        "url": "https://api.github.com/repos/LUMC/vtools",
+        "forks_url": "https://api.github.com/repos/LUMC/vtools/forks",
+        "keys_url": "https://api.github.com/repos/LUMC/vtools/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/LUMC/vtools/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/LUMC/vtools/teams",
+        "hooks_url": "https://api.github.com/repos/LUMC/vtools/hooks",
+        "issue_events_url": "https://api.github.com/repos/LUMC/vtools/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/LUMC/vtools/events",
+        "assignees_url": "https://api.github.com/repos/LUMC/vtools/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/LUMC/vtools/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/LUMC/vtools/tags",
+        "blobs_url": "https://api.github.com/repos/LUMC/vtools/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/LUMC/vtools/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/LUMC/vtools/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/LUMC/vtools/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/LUMC/vtools/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/LUMC/vtools/languages",
+        "stargazers_url": "https://api.github.com/repos/LUMC/vtools/stargazers",
+        "contributors_url": "https://api.github.com/repos/LUMC/vtools/contributors",
+        "subscribers_url": "https://api.github.com/repos/LUMC/vtools/subscribers",
+        "subscription_url": "https://api.github.com/repos/LUMC/vtools/subscription",
+        "commits_url": "https://api.github.com/repos/LUMC/vtools/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/LUMC/vtools/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/LUMC/vtools/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/LUMC/vtools/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/LUMC/vtools/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/LUMC/vtools/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/LUMC/vtools/merges",
+        "archive_url": "https://api.github.com/repos/LUMC/vtools/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/LUMC/vtools/downloads",
+        "issues_url": "https://api.github.com/repos/LUMC/vtools/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/LUMC/vtools/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/LUMC/vtools/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/LUMC/vtools/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/LUMC/vtools/labels{/name}",
+        "releases_url": "https://api.github.com/repos/LUMC/vtools/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/LUMC/vtools/deployments",
+        "created_at": "2019-05-08T10:58:45Z",
+        "updated_at": "2023-08-07T13:27:14Z",
+        "pushed_at": "2023-08-07T13:27:06Z",
+        "git_url": "git://github.com/LUMC/vtools.git",
+        "ssh_url": "git@github.com:LUMC/vtools.git",
+        "clone_url": "https://github.com/LUMC/vtools.git",
+        "svn_url": "https://github.com/LUMC/vtools",
+        "homepage": null,
+        "size": 209,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "bioinformatics-tool",
+          "ngs-analysis",
+          "vcf"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 1,
+        "watchers": 1,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "LUMC",
+          "id": 1418997,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE0MTg5OTc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1418997?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/LUMC",
+          "html_url": "https://github.com/LUMC",
+          "followers_url": "https://api.github.com/users/LUMC/followers",
+          "following_url": "https://api.github.com/users/LUMC/following{/other_user}",
+          "gists_url": "https://api.github.com/users/LUMC/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/LUMC/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/LUMC/subscriptions",
+          "organizations_url": "https://api.github.com/users/LUMC/orgs",
+          "repos_url": "https://api.github.com/users/LUMC/repos",
+          "events_url": "https://api.github.com/users/LUMC/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/LUMC/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 1,
+        "subscribers_count": 5
+      },
+      "readme_content": "[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/vtools/README.html)\n\nvtools\n======\n\nLittle toolset operating over VCF files. Uses cyvcf2 and cython under\nthe hood for speed.\n\n## Installation\n\n### PyPI\nvtools is now on pip! Since the 'vtools' name is already taken by another\npackage, installing _this_ vtools requires installing the following:\n\n```bash\npip install v-tools\n```\n\nAfter installation, tools will still be called `vtools-<tool>`. Programmatic\naccess also simply works with\n\n```python\nimport vtools\n```\n\n### Conda\n\n```bash\nconda install -c bioconda vtools\n```\n\n\nTools\n-----\n\n### vtools-filter\n\nFilter VCF files based on a few criteria. Will output both a filtered VCF\nfile, and a VCF file containing all the filtered-out variants.\n\n####  Filter criteria\n\n| name | meaning | optional |\n| ---- | ------- | -------- |\n| NON_CANONICAL | Non-canonical chromosome | Yes |\n| INDEX_UNCALLED | Index uncalled or homozygous reference | Yes |\n| TOO_HIGH_GONL_AF | Too high GonL allele frequency | Yes |\n| TOO_HIGH_GNOMAD_AF | Too high GnomAD allele frequency | Yes |\n| LOW_GQ | Too low GQ on index sample | Yes |\n| DELETED_ALLELE | The only ALT allele is a deleted allele | No |\n\n#### Configuration \n\nConfiguration of filters goes by a little JSON file. \nSee [here](cfg/example-filter.json) for an example.\n\n\n#### Usage\n\n```bash\nUsage: vtools-filter [OPTIONS]\n\nOptions:\n  -i, --input PATH                Path to input VCF file  [required]\n  -o, --output PATH               Path to output (filtered) VCF file\n                                  [required]\n  -t, --trash PATH                Path to trash VCF file  [required]\n  -p, --params-file PATH          Path to filter params json  [required]\n  --index-sample TEXT             Name of index sample  [required]\n  --immediate-return / --no-immediate-return\n                                  Immediately write filters to file upon\n                                  hitting one filter criterium. Default = True\n  --help                          Show this message and exit.\n\n```\n\n### vtools-stats\n\nCollects some general statistics about a VCF file, and writes a json to\nstdout.\n\n#### Usage\n\n```bash\nUsage: vtools-stats [OPTIONS]\n\nOptions:\n  -i, --input FILE  Input VCF file  [required]\n  --help            Show this message and exit.\n```\n\n### vtools-gcoverage\n\nCollect coverage metrics over a gVCF file for every exon or every transcript\nin a refFlat file. This assumes the input VCF file is at least similar to\nGATK's gVCF files. gVCF files are only expected to have one sample; if\nyour input file contains multiple samples, we simply take the first only.\n\nOutput is a simple TSV file with the following columns\n\n| column | meaning |\n| ------ | ------- |\n| exon | exon number |\n| gene | gene name / symbol / id |\n| mean_dp | mean DP value over the exon |\n| mean_gq | mean GQ value over the exon* |\n| median_dp | median DP value over the exon |\n| median_gq | median GQ value over the exon |\n| perc_at_least_{10, 20, 30, 50, 100}_dp | Percentage of exon with DP value over value |\n| perc_at_least_{10, 29, 30, 50, 90}_gq | Percentage of exon with GQ value over exon | \n| transcript | transcript name / symbol / id |\n\n*: mean GQ value is computed by first calculating the P-value of all GQ \nvalues, then calculating the mean over these P-values, and lastly \nconverting this number back to a phred score.\n\n#### Usage\n\n```bash\nUsage: vtools-gcoverage [OPTIONS]\n\nOptions:\n  -I, --input-gvcf PATH          Path to input VCF file  [required]\n  -R, --refflat-file PATH        Path to refFlat file  [required]\n  --per-exon / --per-transcript  Collect metrics per exon or per transcript\n  --help                         Show this message and exit.\n```\n\n### vtools-evaluate\n\nEvaluate a VCF file to a baseline VCF file containing true positives. \nWe only consider variants that are present in both VCF files. This makes\nit useful when the two VCF files have been produced by wildly different\ntechnologies. E.g, when comparing a WES VCF file vs a SNP array, this\ntool can be quite useful.\n\nOutput is a simple JSON file listing counts of concordant and discordant\nalleles and some other metrics. It is also possible to output the discordant\nVCF records.\n\nMultisample VCF files are allowed; the samples to be evaluated have to be set \nthrough a CLI argument.\n\nVariants from the `--call-vcf` are filtered to have a Genotype Quality (GQ) of\nat least 30 by default. This can be overruled by specifying `--min-qual 0`.\nThe optional flag `--min-depth` can be used to set the minimum read coverage.\n\n#### Usage\n\n```bash\nUsage: vtools-evaluate [OPTIONS]\n\nOptions:\n  -c, --call-vcf PATH           Path to VCF with calls to be evaluated\n                                [required]\n  -p, --positive-vcf PATH       Path to VCF with known calls  [required]\n  -cs, --call-samples TEXT      Sample(s) in call-vcf to consider. May be\n                                called multiple times  [required]\n  -ps, --positive-samples TEXT  Sample(s) in positive-vcf to consider. May be\n                                called multiple times  [required]\n  -s, --stats PATH              Path to output stats json file\n  -dc, --discordant PATH        Path to output gzipped discordant vcf file\n  -mq, --min-qual FLOAT         Minimum quality of variants to consider\n  -md, --min-depth INTEGER      Minimum depth of variants to consider\n  --help                        Show this message and exit.\n```\n\n## License\n\nMIT\n"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "case_id": "swissmodel__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/swissmodel/undefined/None",
+    "created_at": "2026-02-23T16:10:07.662178",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:27:07.507980",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/swissmodel/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "swissmodel",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Swiss-Model Structure Assessment"
+      ],
+      "links": [],
+      "webpage": [
+        "https://swissmodel.expasy.org/assess"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The Swiss-Model Structure Assessment web server provides a user-friendly dashboard for evaluating and benchmarking structural models of proteins and nucleic acids, integrating stereochemistry and quality assessment metrics."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://swissmodel.expasy.org/assess/help",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Torsten Schwede",
+          "email": "torsten.schwede@unibas.ch",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein structure analysis",
+          "uri": "http://edamontology.org/topic_2814"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular modelling",
+          "uri": "http://edamontology.org/topic_2275"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Imaging",
+          "uri": "http://edamontology.org/topic_3382"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure comparison",
+          "uri": "http://edamontology.org/operation_2488"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0267"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein modelling",
+          "uri": "http://edamontology.org/operation_0477"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein structure validation",
+          "uri": "http://edamontology.org/operation_0321"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6dcf4393fdfaf890c18e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/swissmodel/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://swissmodel.expasy.org/assess",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:06:02.820222+00:00",
+      "content": "The Structure Assessment service integrates various tools and annotations with sequence and structure viewers to simplify exploration of quality and structural features of macromolecular models. The assessment may be standalone or with comparison to a reference structure.\nYou can find more information\n[here](/assess/help)\n, or find examples based on a\n[CAMEO target](/assess/example/01)\nor a\n[CASP15 target](/assess/example/02)\n.\nWaterhouse AM, Studer G, Robin X, Bienert S, Tauriello G, Schwede T\nThe structure assessment web server: for proteins, complexes and more.\nThis website is free and open to all users and there is no login requirement. This website uses cookies, see\n[terms of use](/docs/terms_of_use)\n.\n# Start a new Structure Assessment Project\nStart Assessment"
+    },
+    {
+      "url": "https://swissmodel.expasy.org/assess/help",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:06:04.936079+00:00",
+      "content": "# Structure Assessment Introduction\nThe Model Results page of SWISS-MODEL provides the user with an essential, first glance view of a homology model showing ligands, global and local quality, target-template alignments.\nThe Structure Assessment page (\n[Waterhouse et al.](/docs/references/#structureassessment)\n) aims to provide more detailed structural information of those homology models, with alternative displays and by running additional software tools.\nIt is also possible to upload your own structures to be structurally assessed. The uploaded structure can be assessed against a known reference structure, if a reference structure is uploaded on the input page. This allows calculation of lDDT, the local difference distance test, as well as other comparison-to-reference scores.\n# Structure Assessment Input\nSWISS-MODEL homology models can be sent directly to the Structure Assessment page. Open the drop down menu within the model details on the results page of your SWISS-MODEL project.\nUpload your own structure in PDB / mmCIF format. It is possible to add several structures at a time in a tar or zip archive. If you are logged in, or if you provide an email, the new project will be associated with your account at SWISS-MODEL.\nIf you want to assess your model against a known reference structure, again PDB / mmCIF format files are allowed.\nThe uploaded coordinates are validated on the fly to ensure they can be handled properly by the different tools that are offered by the server. Errors are immediately reported.\nPDBx/mmCIF files are converted to legacy PDB files representing the first biological assembly or the assymetric unit if no assembly is defined. Chains will be renamed in the process. Additionally, empty chain name will be renamed to any character which is not yet occupied by any other chain.\nProjects will be deleted automatically from our servers after two weeks.\n# Membrane Prediction\nComputes the most likely membrane location based on structural information using the membrane finding algorithm of the QMEANBrane tool (\n[Studer et al.](/docs/references/#qmeanbrane)\n) which is based on the solvation model described for the Orientations of Proteins in Membranes database (\n[Lomize et al.](/docs/references/#proteinsInMembranes)\n). The results serve as input for a classification based on energetic and geometric criteria. If a transmembrane segment is likely, it gets displayed in the 3D viewer. The full parameters are available in the downloadable JSON file.\nClassification performance was tested on biological assemblies from the SWISS-MODEL template library (242530 as of September 2020). Incomplete biological assemblies of viral capsids often have large hydrophobic patches and are prone to misclassification and represent a known failure mode. Biological assemblies of viral capsids have thus been dropped from performance analysis.\nClassification parameters were chosen to minimise number of false positives (precision: 99.9%) at the cost of increased number of false negatives (recall: 93.8%). In other words: if a transmembrane segment is reported, it is likely correct but we may miss some.\nPotential failure modes:\n* Incomplete / wrong biological assemblies\n* Poor theoretical models\n* Small transmembrane anchors such as single helices\n* Structures with multiple transmembrane segments\n# Ramachandran Plots\nA Ramachandran plot is a way to visualize energetically favoured regions for backbone dihedral angles against of amino acid residues in protein structure.\n[Wikipedia](https://en.wikipedia.org/wiki/Ramachandran_plot)\nTo determine the contours of favoured regions, data was extracted from 12,521 non redundant experimental structures (pairwise sequence identity cutoff 30%, X-ray resolution cutoff 2.5Å) as culled from\n[PISCES](/docs/references/#pisces)\n. Histograms with a binning of 4 degrees were then used to count Φ (Phi; C-N-CA-C) / Ψ (Psi; N-CA-C-N) occurences for all displayed categories. The number of observed Φ / Ψ pairs determines the contour lines.\nGeneral (No Proline or Glycine)\nΨ\nΦ\nGlycine Only\nΨ\nΦ\nProline Only\nΨ\nΦ\nPre-Proline Only\nΨ\nΦ\n99.7% are within the first contour line\n95.0% are within the second contour line\n80.0% are within the third contour line\n# MolProbity\n[MolProbity](http://molprobity.biochem.duke.edu/)\nis a structure-validation web service that provides evaluation of model quality at both the global and local levels for both proteins and nucleic acids.\nThe SWISS-MODEL Structure Assessment page runs MolProbity version 4.4 as available from\n[https://github.com/rlabduke/MolProbity](https://github.com/rlabduke/MolProbity)\n.\nThe Structure Assessment page hopes to show the most relevant scores provided by MolProbity and help the user easily identify where residues of low quality lie in their model or structure. A table of results is presented to the user. For per-residue scores (or residue-pair), problematic residues are sorted in decreasing order of quality, so that the lowest quality residue (or residue-pair) is presented first. A tooltip provides the score for the residue (or residue-pair). The following table can be considered as rough guideline. More detailed information can be found in the relevant MolProbity\n[publication](/docs/references/#molprobity)\nor\n[help page](http://molprobity.biochem.duke.edu/help/validation_options/summary_table_guide.html)\nScore\nComment\nGoal\nMolProbity Score\nCombined protein quality score that reflects the crystallographic resolution at which such a quality would be expected\nAs low as possible\nClash Score\nvan der Waals sphere overlap > 0.4Å\nAs low as possible\nRamachandran Favoured\nBackbone dihedrals in area occupied by ≥98% of Ramachandran statistics\n≥ 98%\nRamachandran Outliers\nBackbone dihedrals in area occupied by ≤0.05% of Ramachandran statistics\n≤ 0.05%\nRotamer Outliers\nUnlikely conformations given rotamer statistics\n≤ 0.3%\nC-Beta Deviations\nPosition deviates from ideal by > 0.25Å\nZero\nBad Bonds\n> 4σ deviations from ideal\n< 0.01%\nBad Angles\n> 4σ deviations from ideal\n< 0.1%\nCis Prolines/Non-Prolines\nω backbone dihedral angle between -30° and 30°\n≤ 0.05% for non-prolines, No suitable cutoff for prolines, ∼5% of prolines are CIS\nTwisted Prolines/Non-Prolines\nω backbone dihedral angle >30° from planar (0°/180°)\nZero\n# Quality Estimate\nQMEAN (\n[Studer et al.](/docs/references/#qmean)\n) is a composite estimator based on different geometrical properties and provides both global (i.e. for the entire structure) and local (i.e. per residue) absolute quality estimates on the basis of\n_one single model_\n. Please read the\n[SWISS-MODEL help](/docs/help/#qmean)\nand for full details, please refer to the\n[publication](/docs/references/#qmean)\n.\nFor SWISS-MODEL Homology models, QMEAN will have been calculated during the normal modelling pipeline process. For uploaded structures, QMEAN will be started as a separate job using the QMEANDisCo method.\n# Residue Quality\nThe residues found in all protein polypeptide chains of the model are displayed in an interactive sequence display. Each residue is displayed by its one letter code.\nBy default, the secondary structure of the protein is displayed above each residue code as a single letter. DSSP (Define Secondary Structure of Proteins) is calculated using the DSSP implementation in OpenStructure.\n* B = residue in isolated β-bridge\n* C = loop or irregular\n* E = extended strand, participates in β ladder\n* G = 3-helix (310 helix)\n* H = α-helix\n* I = 5 helix (π-helix)\n* T = hydrogen bonded turn\n* S = bend\nAdditionally, if \"model quality assessment\" or \"compare to reference\" have been performed, bar charts for QMEANDisCo and pLDDT respectively are displayed above the residue. The actual values are visible as a tooltip.\nTo toggle the display of DSSP, QMEANDisCo or pLDDT, click the\nicon to the top left of the sequence.\n# Comparison to Reference\nComparison to Reference uses the command line \"\n[compare-structures action](https://openstructure.org/docs/actions/)\n\" of the computational structural biology framework OpenStructure. If you wish to run the action from the command line you will find installation instructions\n[here](https://openstructure.org/download)\n.\n## Chain Mapping\nAutomatic detection of a one-to-one relationship of reference and model chains.\nThe mapped chains are displayed in a table, non-mapped chains are displayed separately if present.\nIn detail: to be considered, chains must have at least 10 residues for peptides, 4 for nucleotides - only considering residues which have all required backbone atoms. For peptide residues that means N, CA, C and CB (no CB for GLY), for nucleotide residues that means O5’, C5’, C4’, C3’ and O3’. The chain mapping is a three step process:\n* Group chemically identical chains in reference using pairwise alignments and a sequence identity threshold of 95%.\n* Map model chains to these groups based on pairwise alignments.\n* Obtain one-to-one mapping by enumerating possible chain assignments and optimize for QS-score.\nChain mapping comes with factorial complexity. If reference and model are homo-octamers, there are 8!=40320 possible mappings. If the number of chains in model and reference are\n≤\n12, the full solution space is enumerated and optimal QS-score is guaranteed. For larger complexes, a greedy heuristic is used instead.\n## Interface Scores\nInterface centric comparison scores to assess individual interfaces as well as full complexes. The first part lists all pairs of chains in the reference and their respective counterparts in the model with non-zero contacts in the reference (for contact definition, see Fnat in \"DockQ/DockQ-wave\" section below). Given the F\nnat\ndefinition, only protein-protein interfaces are listed, even though protein-RNA interfaces impact global QS-scores. Furthermore, QS-score is symmetric. As a consequence, global QS-score is not simply a function of the listed per-interface scores but is affected by additional model interfaces in case of different stoichiometry or wrongly modelled interfaces. Displays:\n* **Reference:**Pair of reference chains - interactively hooked up with 3D viewer\n* **Model:**Same for the respective model chains\n* **Contacts:**Number of native contacts (for contact definition, see Fnatin \"DockQ/DockQ-wave\" section below)\n* **DockQ:**Interface specific DockQ score as described below\n* **QS-score:**Interface specific QS-score as described below\nThe second part displays scores intended to compare full complexes at once using the global QS-score and the QS-best variant as well as a variant of the DockQ score: DockQ-wave.\n### QS-score / QS-best\nQS-score (\n[Bertoni et al.](/docs/references/#qsqe)\n) quantifies the similarity between interfaces as a function of shared interface contacts. QS-score can be evaluated on a per-interface basis but, as opposed to many interface comparison tools, the default mode is global and compares full complexes at once. QS-score thereby discriminates between alternative quaternary structures and binding modes. QS-best is a variant which will be described below.\n[Bertoni et al.](/docs/references/#qsqe)\nintroduce a 4 bin classification scheme\n_Incorrect_\n(QS-score < 0.1),\n_Acceptable_\n(0.1 ≤ QS-score < 0.3),\n_Medium_\n(0.3 ≤ QS-score < 0.7) and\n_High_\n(QS-score ≥ 0.7) that resemble the interface quality classification in CAPRI (\n[Lensink et al.](https://doi.org/10.1002/prot.24428)\n). QS-score and QS-best occurences are colored accordingly.\nIn detail:\n* QS-score = weighted_scores / (weight_sum + weight_extra_all)\n* QS-best = weighted_scores / (weight_sum + weight_extra_mapped)\nwith:\n* weighted_scores = sum(w(min(d1,d2)) * (1 - abs(d1-d2)/12)) for shared\n* weight_sum = sum(w(min(d1,d2))) for shared\n* weight_extra_mapped = sum(w(d)) for all mapped but non-shared\n* weight_extra_all = sum(w(d)) for all non-shared\n* w(d) = 1 if d≤5Å, exp(-2 * ((d-5.0)/4.28)^2) else\nIn the formulas above:\n* **d:**CB-CB (CA for GLY, C3' for nucleotides) distance of an**inter-chain contact**(**d1**,**d2**for**shared**contacts).\n* **mapped:**we could map chains of two structures and align the respective residues\n* **shared:**pairs of residues which are**mapped**and have**inter-chain contact**in both structures.\n* **inter-chain contact:**CB-CB pairs (CA for GLY, C3' for nucleotides) with distance≤12Å\n* **w(d):**weighting function (prob. of 2 res. to interact given distance) from[Xu et al.](https://doi.org/10.1016/j.jmb.2008.06.002)\nIn words: QS-score assesses distance differences of inter-chain contacts that are present in both, reference and model, and can be mapped (see\n**inter-chain contact**\nand\n**mapped**\ndefinitions above). Their contribution is weighted by the probablity that they actually interact with each other (see\n**w(d)**\ndefinition above). QS-score is lowered by any inter-chain contact that is only present in one of the structures by adding the respective interaction probability to the denominator (see weight_extra_all formula above). This has two consequences: 1) QS-score is symmetric, i.e. it does not matter which structure is the model and which structure is the reference 2) Different quaternary structures or additional interfaces/contacts in general have a negative impact on QS-score.\nThe QS-best variant: Only considers inter-chain contacts between residues that can be mapped between model and reference (see\n**inter-chain contact**\nand\n**mapped**\ndefinitions above). That only considers the part of the structure that is present in both, the model and the reference, and can be useful if the model is a substructure of the reference, or if the reference is not fully resolved.\n### DockQ/DockQ-wave\nDockQ (\n[Basu et al.](https://doi.org/10.1371/journal.pone.0161879)\n) strictly processes single interfaces and aims to provide a continuous protein-protein docking model quality measure derived by combining 3 measures commonly used in CAPRI (\n[Lensink et al.](https://doi.org/10.1002/prot.24428)\n): F\nnat\n, LRMS and iRMS. DockQ-wave scores full complexes and is a weighted average of per-interface DockQ scores. Weights are derived from the number of native contacts (contacts in reference) of each interface.\n[Basu et al.](https://doi.org/10.1371/journal.pone.0161879)\nintroduce a 4 bin classification scheme\n_Incorrect_\n(DockQ < 0.23),\n_Acceptable_\n(0.23 ≤ DockQ < 0.49),\n_Medium_\n(0.49 ≤ DockQ < 0.8) and\n_High_\n(DockQ ≥ 0.8) that resemble the interface quality classification in CAPRI (\n[Lensink et al.](https://doi.org/10.1002/prot.24428)\n). DockQ-wave and DockQ occurences are colored accordingly.\nIn detail: DockQ operates on single interfaces between two chains and is based on the following three quality measures common in CAPRI:\n* **Fnat:**Fraction of native contacts that are conserved in model. A contact is defined as a pair of residues in distinct chains that have at least one heavy atom within 5Åof each other\n* **LRMS:**RMSD based on N, CA, C, O atoms. The larger reference chain is considered receptor whereas the smaller is the ligand. The full model is superposed onto the reference based on the mapped receptor positions using a[Kabsch superposition](https://en.wikipedia.org/wiki/Kabsch_algorithm). LRMS is defined as the RMSD of the resulting ligand positions.\n* **iRMS:**RMSD based on N, CA, C, O atoms. The reference interface is defined as all residues participating in contacts as for Fnatbut with increased distance threshold of 10Å. iRMS is defined as the minimum RMSD between these interface positions and the respective model positions as computed with a[Kabsch superposition](https://en.wikipedia.org/wiki/Kabsch_algorithm).\nDockQ combines these measures with:\nDockQ(F\nnat\n, LRMS, iRMS, d\n1\n, d\n2\n)=(F\nnat\n+RMS\nscaled\n(LRMS,d\n1\n)+RMS\nscaled\n(iRMS,d\n2\n))/3\nwith:\n* d1: 8.5Å\n* d2: 1.5Å\n* RMSscaled(RMS,di)=1/(1+(RMS/di)2)\nRMS\nscaled\neffectively scales RMSD values in a range [0, 1] (high RMSD, i.e. bad stuff converges to 0). The scaling factor d\ni\ncontrols how fast this convergence occurs with a score of 0.5 when RMS approaches d\ni\n.\n## Comparison Scores\n### lDDT\nThe local distance difference test (\n[Mariani et al.](/docs/references/#lddt)\n). lDDT assesses the differences in interatomic distances between model and reference structure and is thus inherently superposition free. As opposed to the original publication, lDDT displayed here natively supports oligomers as well as RNA/DNA. Interatomic distances across interfaces get treated as any other pairwise distance.\nThe global lDDT for the full model is displayed in the result table.\nPer-residue lDDT values are available\nin the interactive sequence display which also allows to map lDDT as a rainbow color gradient (0.0\n1.0) onto the model in the 3D viewer by clicking on the\nicon. If stereochemical irregularities are present, they're displayed right underneath the global lDDT score.\nIn detail: Each interatomic distance\n≤\n15\nÅ\nin the reference structure is compared with its model counterpart. lDDT computes the fraction of distance differences below a threshold\n_d_\n. The finally reported value is the average over 4 fractions computed with thresholds [0.5, 1.0, 2.0, 4.0].\nSome residues are symmetric, i.e. allow different mappings that are chemically equivalent. An example are the OD1/OD2 atoms in aspartic acid (ASP). Symmetries can additionally be found in GLU, LEU, VAL, ARG, PHE, TYR. lDDT first pre-processes each residue that contains symmetric atoms and computes lDDT of the symmetric atoms with respect to all fixed atoms (i.e. all atoms from other residues in the whole reference that are not symmetric). lDDT1: with the original mapping, lDDT2: with swapped mapping (ASP example: OD1 becomes OD2 and vice versa). Whatever mapping scores higher makes it into the final lDDT computation.\nFurthermore, lDDT considers stereochemistry. Prior to lDDT computations, the model is checked for serious stereochemical irregularities.\n**Clashes:**\natoms that are closer than their van der Waals radii minus a tolerance of 1.5\nÅ\n.\n**Bad bonds:**\nBond lengths that are more than 12 standard deviations from expected lengths.\n**Bad angles:**\nBond angles that are more than 12 standard deviations from expected angles. With bond length/angle statistics from\n[CCP4 MON_LIB](https://www.ccp4.ac.uk/html/mon_lib.html)\n. lDDT is reduced by removing the full sidechain if any of the sidechain atoms is involved by such irregularities or by removing the full residue if the backbone is involved. The latter results in per-residue lDDT of 0.0. Backbone definition for amino acids: (N, CA, C, O), for nucleotides: (P, OP1, OP2, OP3, O5', C5', C4', C3', C2', C1', O4', O3', O2').\n### TM-score\nTM-score\n[(Zhang and Skolnick 2004)](https://doi.org/10.1002/prot.20264)\n, as computed with US-align\n[(Zhang et al. 2022)](https://doi.org/10.1038/s41592-022-01585-1)\n, assesses the topological similarity of macromolecular complexes including RNA. US-align provides a chain mapping which may differ to the one used for all other scores. It is available in the downloadable raw results.\n### RMSD\nUses Cα (C3' for nucleotides) positions of all mapped residues to to derive an RSMD using a\n[Kabsch superposition](https://en.wikipedia.org/wiki/Kabsch_algorithm)\n. This may be susceptible to outliers.\n## Mismatching Residues\nThe described scores rely on sequence alignments to establish a residue-residue relationship between model and reference. In case of mismatches (>5% of aligned columns) we display a warning. Backbone only scores (QS-score, DockQ, RMSD) may still be informative in this case but we leave it to the user to check whether the displayed alignments are sensible. Full atomic scores on the other hand expect all atoms of the reference to be present in the model. In case of mismatches, atoms beyond the backbone are different and the scores become invalid. This is the case for lDDT. The score is still displayed but greyed out.\n# Sequence Search\nBeta functionality\nThe sequence search takes every protein chain of the model and searches a database of AlphaFold model sequences. This is not the entire UniProt database, but a subset and uses sequences which may not be up to date or may now be obsolete.\nThis beta functionality is intended to be replaced by a full UniProt sequence search in the future.\nIf your structure is a hybrid of several proteins, the alignment will most likely not be correct. Insertions are indicated, a future version may perform another lookup to match the extra segment.\nThe beta functionality search is performed using a k-mer search algorithm (k=5), heavily inspired by (\n[Goddard](/docs/references#goddard)\n).\nThose matches which are ≥ 90% sequence identity and with at least 20 residues are considered as a hit for purposes of mapping sequence features to the model.\nThe hits are then ordered by:\n* Most sequence features"
+    }
+  ]
+}

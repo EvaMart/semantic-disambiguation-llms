@@ -1,0 +1,145 @@
+{
+  "case_id": "kallisto__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/kallisto/cmd/None",
+    "created_at": "2025-04-02T12:56:05.320312",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:58:59.722850",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/kallisto/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "kallisto",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "kallisto"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pachterlab.github.io/kallisto/about.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A program for quantifying abundances of transcripts from RNA-Seq data, or more generally of target sequences using high-throughput sequencing reads. It is based on the novel idea of pseudoalignment for rapidly determining the compatibility of reads with targets, without the need for alignment."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://pachterlab.github.io/kallisto/starting",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://pachterlab.github.io/kallisto/manual",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "BSD-2-Clause",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://groups.google.com/forum/#!forum/kallisto-sleuth-users",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression profiling",
+          "uri": "http://edamontology.org/operation_0314"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a04dd3b8acd1a2f9b48e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/kallisto/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pachterlab.github.io/kallisto/about.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:22:25.121455+00:00",
+      "content": "**kallisto**\nis a program for quantifying abundances of transcripts from bulk and single-cell RNA-Seq data, or more generally of target sequences using high-throughput sequencing reads. It is based on the novel idea of\n_pseudoalignment_\nfor rapidly determining the compatibility of reads with targets, without the need\nfor alignment. On benchmarks with standard RNA-Seq data,\n**kallisto**\ncan\n    quantify 30 million human reads in less than 3  minutes on a Mac desktop\n    computer using only the read sequences and a transcriptome index that\n    itself takes less than 10 minutes to build. Pseudoalignment of reads\n    preserves the key information needed for quantification, and\n**kallisto**\nis therefore not only fast, but also as accurate as existing\n    quantification tools. In fact, because the pseudoalignment procedure is\n    robust to errors in the reads, in many benchmarks\n**kallisto**\nsignificantly outperforms existing tools.\n**kallisto**\nis described in detail in:\nNicolas L Bray, Harold Pimentel, Páll Melsted and Lior Pachter,\n[Near-optimal probabilistic RNA-seq quantification](http://www.nature.com/nbt/journal/v34/n5/full/nbt.3519.html)\n, Nature Biotechnology\n**34**\n, 525–527 (2016), doi:10.1038/nbt.3519\nTo use\n**kallisto**\n[download the software](download.html)\nand visit the\n[Getting started](starting.html)\npage for a quick tutorial. More information about kallisto, including a demonstration of its use, is available in the materials from the\n[first kallisto-sleuth workshop](https://pachterlab.github.io/kallisto-sleuth-workshop-2016/)\n.\n**kallisto**\ncan now also be used for efficient\n[pre-processing of single-cell RNA-seq](https://pachterlab.github.io/kallistobustools/)\n."
+    },
+    {
+      "url": "https://pachterlab.github.io/kallisto/starting",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:22:27.734551+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://pachterlab.github.io/kallisto/manual",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:22:48.844268+00:00",
+      "content": "#### Compiling\ngit clone https://github.com/pachterlab/kallisto\ncd kallisto\nmkdir build\ncd build\ncmake ..\nmake\nmake install\nIf you don’t want to install kallisto system-wide and only want the executable binary, don’t run make install – make will already have generated the binary and have put it at: kallisto/build/src/kallisto\n#### kallisto\nTyping\nkallisto\nproduces a list of usage options, which are:\nkallisto 0.50.0\n\nUsage: kallisto <CMD> [arguments] ..\n\nWhere <CMD> can be one of:\n\n    index         Builds a kallisto index\n    quant         Runs the quantification algorithm\n    quant-tcc     Runs quantification on transcript-compatibility counts\n    bus           Generate BUS files for single-cell data\n    h5dump        Converts HDF5-formatted results to plaintext\n    inspect       Inspects and gives information about an index\n    version       Prints version information\n    cite          Prints citation information\n\nRunning kallisto <CMD> without arguments prints usage information for <CMD>\nThe usage commands are:\n#### index\nkallisto index\nbuilds an index from a FASTA formatted file of target sequences. The arguments for the index command are:\nkallisto 0.50.0\nBuilds a kallisto index\n\nUsage: kallisto index [arguments] FASTA-files\n\nRequired argument:\n-i, --index=STRING          Filename for the kallisto index to be constructed \n\nOptional argument:\n-k, --kmer-size=INT         k-mer (odd) length (default: 31, max value: 31)\n-d, --d-list=STRING         Path to a FASTA-file containing sequences to mask from quantification\n    --make-unique           Replace repeated target names with unique names\n    --aa                    Generate index from a FASTA-file containing amino acid sequences\n    --distinguish           Generate index where sequences are distinguished by the sequence name\n-t, --threads=INT           Number of threads to use (default: 1)\n-m, --min-size=INT          Length of minimizers (default: automatically chosen)\n-e, --ec-max-size=INT       Maximum number of targets in an equivalence class (default: no maximum)\nThe Fasta file supplied can be either in plaintext or gzipped format. Note: Do not supply the genome Fasta file; the Fasta file must be a transcriptome Fasta.\n#### quant\nkallisto quant\nruns the quantification algorithm. The arguments for the quant command are:\nkallisto 0.50.0\nComputes equivalence classes for reads and quantifies abundances\n\nUsage: kallisto quant [arguments] FASTQ-files\n\nRequired arguments:\n-i, --index=STRING            Filename for the kallisto index to be used for\n                              quantification\n-o, --output-dir=STRING       Directory to write output to\n\nOptional arguments:\n-b, --bootstrap-samples=INT   Number of bootstrap samples (default: 0)\n    --seed=INT                Seed for the bootstrap sampling (default: 42)\n    --plaintext               Output plaintext instead of HDF5\n    --single                  Quantify single-end reads\n    --single-overhang         Include reads where unobserved rest of fragment is\n                              predicted to lie outside a transcript\n    --fr-stranded             Strand specific reads, first read forward\n    --rf-stranded             Strand specific reads, first read reverse\n-l, --fragment-length=DOUBLE  Estimated average fragment length\n-s, --sd=DOUBLE               Estimated standard deviation of fragment length\n                              (default: -l, -s values are estimated from paired\n                               end data, but are required when using --single)\n-t, --threads=INT             Number of threads to use (default: 1)\n**kallisto**\ncan process either single-end or paired-end reads. The default running mode is paired-end and requires an even number of FASTQ files represented as pairs, e.g.\nkallisto quant -i index -o output pairA_1.fastq pairA_2.fastq pairB_1.fastq pairB_2.fastq\nFor single-end mode you supply the\n--single\nflag, as well as the\n-l\nand\n-s\noptions, and list any number of FASTQ files, e.g\nkallisto quant -i index -o output --single -l 200 -s 20 file1.fastq.gz file2.fastq.gz file3.fastq.gz\nFASTQ files can be either plaintext or\ngzipped.\n**Important note:**\nonly supply one sample at a time to\n_kallisto_\n. The\nmultiple FASTQ (pair) option is for users who have samples that span multiple\nFASTQ files.\nIn the case of single-end reads, the -l option must be used to specify the average fragment length. Typical Illumina libraries produce fragment lengths ranging from 180–200 bp but it’s best to determine this from a library quantification with an instrument such as an Agilent Bioanalyzer. For paired-end reads, the average fragment length can be directly estimated from the reads and the program will do so if -l is not used (this is the preferred run mode). For reads that are produced by 3’-end sequencing, the\n--single-overhang\noption does not discard reads where the expected fragment size goes beyond the transcript start.\nThe number of bootstrap samples is specified using -b. Note that because of the large amount of data that may be produced when the number of bootstrap samples is high,\n**kallisto**\noutputs bootstrap results in HDF5 format. The\nh5dump\ncommand can be used afterwards to convert this output to plaintext, however most convenient is to analyze bootstrap results with\n**sleuth**\n.\nkallisto quant\nproduces three\n**output**\nfiles by default:\n* **abundance.h5**is a HDF5 binary file containing run info, abundance\nesimates, bootstrap estimates, and transcript length information length. This\nfile can be read in by**sleuth**\n* **abundance.tsv**is a plaintext file of the abundance estimates. It does\nnot contains bootstrap estimates. Please use the--plaintextmode to output\nplaintext abundance estimates. Alternatively,kallisto h5dumpcan be used\nto output an HDF5 file to plaintext. The first line contains a header for\neach column, including[estimated counts, TPM, effective length](https://haroldpimentel.wordpress.com/2014/05/08/what-the-fpkm-a-review-rna-seq-expression-units/).\n* **run_info.json**is a json file containing information about the run\n##### Optional arguments\n* -t, --threadsspecifies the number of threads to be used both for pseudoalignment and running bootstrap. The default value is 1 thread, specifying more than the number of bootstraps or the number of cores on your machine has no additional effect.\n* --fr-strandedruns kallisto in strand specific mode, only fragments where the**first**read in the pair pseudoaligns to the**forward**strand of a transcript are processed. If a fragment pseudoaligns to multiple transcripts, only the transcripts that are consistent with the first read are kept.\n* --rf-strandedsame as--fr-strandedbut the**first**read maps to the**reverse**strand of a transcript.\n##### Legacy options:\nThese options are only supported in kallisto versions before 0.50.0. To use them install an older version of kallisto (recommended: 0.48.0).\nkallisto quant:\n* --biaslearns parameters for a model of sequences specific bias and corrects the abundances accordlingly.\n* --fusiondoes normal quantification, but additionally looks for reads that do not pseudoalign because they are potentially from fusion genes. All output is written to the filefusion.txtin the output folder.\n--pseudobam\noutputs all pseudoalignments to a file\npseudoalignments.bam\nin the output directory. This BAM file contains the pseudoalignments in BAM format, ordered by reads so that each pseudoalignment of a read is adjacent in the BAM file.\n--genomebam\nconstructs the pseudoalignments to the transcriptome, but projects the transcript alignments to genome coordinates, resulting in split-read alignments. When the\n--genomebam\noption is supplied at GTF file must be given with the\n--gtf\noption. The GTF file, which can be plain text or gzipped, translates transcripts into genomic coordinates. We recommend downloading a the cdna FASTA files and GTF files from the same data source. The\n--chromosomes\noption can provide a length of the genomic chromosomes, this option is not neccessary, but gives a more consistent BAM header, some programs may require this for downstream analysis.\n**kallisto**\ndoes not require the genome sequence to do pseudoalignment, but downstream tools such as genome browsers will probably need it.\nA detailed description of the SAM output is\n[here](pseudobam.html)\n.\n#### quant-tcc\nkallisto quant\nruns the EM algorithm to produce estimated counts from a transcript-compatibility-counts matrix file (which is in a MatrixMarket format where each column is an equivalence class and each row is a sample). The necessary files can all be generated from\nbustools count\nin bustools.\nkallisto 0.50.0\nGenerates BUS files for single-cell sequencing\n\nUsage: kallisto bus [arguments] FASTQ-files\n\nRequired arguments:\n-o, --output-dir=STRING       Directory to write output to\n\nOptional arguments:\n-i, --index=STRING            Filename for the kallisto index to be used\n                              (required if file with names of transcripts not supplied)\n-T, --txnames=STRING          File with names of transcripts\n                              (required if index file not supplied)\n-e, --ec-file=FILE            File containing equivalence classes\n                              (default: equivalence classes are taken from the index)\n-f, --fragment-file=FILE      File containing fragment length distribution\n                              (default: effective length normalization is not performed)\n--long                        Use version of EM for long reads\n-p, --platform=STRING         [PacBio or ONT] used for sequencing\n-l, --fragment-length=DOUBLE  Estimated average fragment length\n-s, --sd=DOUBLE               Estimated standard deviation of fragment length\n                              (note: -l, -s values only should be supplied when\n                               effective length normalization needs to be performed\n                               but --fragment-file is not specified)\n-t, --threads=INT             Number of threads to use (default: 1)\n-g, --genemap                 File for mapping transcripts to genes\n                              (required for obtaining gene-level abundances)\n-G, --gtf=FILE                GTF file for transcriptome information\n                              (can be used instead of --genemap for obtaining gene-level abundances)\n-b, --bootstrap-samples=INT   Number of bootstrap samples (default: 0)\n    --matrix-to-files         Reorganize matrix output into abundance tsv files\n    --matrix-to-directories   Reorganize matrix output into abundance tsv files across multiple directories\n    --seed=INT                Seed for the bootstrap sampling (default: 42)\n    --plaintext               Output plaintext only, not HDF5\n#### bus\nkallisto bus\nworks with raw FASTQ files for single-cell RNA-Seq datasets. For each read the cell barcode and UMI information and the equivalence class resulting from pseudoalignment are stored in a\n[BUS](https://github.com/BUStools/BUS)\nfile\noutput.bus\nstored in the output directory directory, along with\nmatrix.ec\nand\ntranscripts.txt\nwhich store information about the equivalence classes and transcript names for downstream processing.\nkallisto 0.50.0\nGenerates BUS files for single-cell sequencing\n\nUsage: kallisto bus [arguments] FASTQ-files\n\nRequired arguments:\n-i, --index=STRING            Filename for the kallisto index to be used for\n                              pseudoalignment\n-o, --output-dir=STRING       Directory to write output to\n-x, --technology=STRING       Single-cell technology used \n\nOptional arguments:\n-l, --list                    List all single-cell technologies supported\n-B, --batch=FILE              Process files listed in FILE\n-t, --threads=INT             Number of threads to use (default: 1)\n-b, --bam                     Input file is a BAM file\n-n, --num                     Output number of read in flag column (incompatible with --bam)\n-N, --numReads                Maximum number of reads to process from supplied input\n-T, --tag=STRING              5′ tag sequence to identify UMI reads for certain technologies\n    --fr-stranded             Strand specific reads for UMI-tagged reads, first read forward\n    --rf-stranded             Strand specific reads for UMI-tagged reads, first read reverse\n    --unstranded              Treat all read as non-strand-specific\n    --paired                  Treat reads as paired\n    --long                    Treat reads as long\n    --aa                      Align to index generated from a FASTA-file containing amino acid sequences\n    --inleaved                Specifies that input is an interleaved FASTQ file\n    --batch-barcodes          Records both batch and extracted barcode in BUS file\n    --verbose                 Print out progress information every 1M proccessed reads\nTo process the\noutput.bus\nfile further use\n[bustools](https://github.com/BUStools/bustools)\n; examples of downstream processing can be seen in\n[dataset specific notebooks](https://github.com/BUStools/Notebooks)\navailable from the\n[bustools repository](https://github.com/BUStools)\n.\nRunning\nkallisto bus -l\ngives a list of currently supported single cell technologies\nList of supported single-cell technologies\n\nshort name       description\n----------       -----------\n10xv1            10x version 1 chemistry\n10xv2            10x version 2 chemistry\n10xv3            10x version 3 chemistry\nBulk             Bulk RNA-seq\nSmartSeq2        Smart-seq2\nBDWTA            BD Rhapsody WTA\nCELSeq           CEL-Seq\nCELSeq2          CEL-Seq version 2\nDropSeq          DropSeq\ninDropsv1        inDrops version 1 chemistry\ninDropsv2        inDrops version 2 chemistry\ninDropsv3        inDrops version 3 chemistry\nSCRBSeq          SCRB-Seq\nSmartSeq3        Smart-seq3\nSPLiT-seq        SPLiT-seq\nSureCell         SureCell for ddSEQ\nVisium           10x Visium Spatial Transcriptomics\nWhen specifying the input the short name can be used to indicate the technology.\nAdditionally\nkallisto bus\nwill accept a string specifying a new technology in the format of\nbc:umi:seq\nwhere each of\nbc\n,\numi\nand\nseq\nare a triplet of integers separated by a comma, denoting the file index, start and stop of the sequence used. For example to specify the\n10xV2\ntechnology we would use\n0,0,16:0,16,26:1,0,0\n. The first part\nbc\nis\n0,0,16\nindicating it is in the 0-th file (also known as the first file in plain english), the barcode starts at the 0-th bp and ends at the 16-th bp in the sequence (i.e. 16bp barcode), the UMI is similarly in the same file, right after the barcode in position 16-26 (a 10bp UMI), finally the sequence is in a separate file, starts at 0 and ends at 0 (in this case stopping at 0 means there is no limit, we use the entire sequence).\n##### Batch files\nUsing the –batch option in\nkallisto bus\nallows you to supply a list of fastq files in a separate text file (each line represents a unique sample or cell).\nThe format of the batch file is\n#id file1 file 2\ncell1 cell1_1.fastq.gz cell1_1.fastq.gz\ncell2 cell2_1.fastq.gz cell2_1.fastq.gz\ncell3 cell3_1.fastq.gz cell3_1.fastq.gz\n...\n#### h5dump\nkallisto h5dump\nconverts\n[HDF5](https://www.hdfgroup.org/HDF5/whatishdf5.html)\n-formatted results to\nplaintext. The arguments for the h5dump command are:\nkallisto 0.46.0\nConverts HDF5-formatted results to plaintext\n\nUsage:  kallisto h5dump [arguments] abundance.h5\n\nRequired argument:\n-o, --output-dir=STRING       Directory to write output to\n#### inspect\nkallisto inspect\ncan output the Target de Bruijn Graph in the index in two ways, as a file in\nGFA\n[format](https://github.com/GFA-spec/GFA-spec)\nor it can map the contigs of the graph and and equivalence classes in a\nBED\nformat that can be visualized using\n[IGV](http://software.broadinstitute.org/software/igv/)\nkallisto 0.50.0\n\nUsage: kallisto inspect INDEX-file\n\nOptional arguments:\n-t, --threads=INT       Number of threads\n#### version\nkallisto version\ndisplays the current version of the software.\n#### cite\nkallisto cite\ndisplays the citation for the paper."
+    }
+  ]
+}

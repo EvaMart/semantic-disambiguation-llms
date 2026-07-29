@@ -1,0 +1,111 @@
+{
+  "case_id": "rbpred__web",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/rbpred/web/None",
+    "created_at": "2025-04-02T12:58:21.782083",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:09:22.827915",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/rbpred/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rbpred",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "rbpred"
+      ],
+      "links": [],
+      "webpage": [
+        "https://webs.iiitd.edu.in/raghava/rbpred/home.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "‘RB-Pred’ web-based server, a first of its kind worldwide, is an attempt for forecasting leaf blast severity based on the weather variables which may help the farmers and plant pathologists in timely prediction of rice blast in their areas."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Dr Gajendra P.S. Raghava",
+          "email": null,
+          "maintainer": false,
+          "url": "https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Computational biology",
+          "uri": "http://edamontology.org/topic_3307"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a5410e2f3aa0b3b8cc7"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/rbpred/web/None"
+  },
+  "evidence": [
+    {
+      "url": "https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:54:32.322674+00:00",
+      "content": "#### **INTRODUCTION**\n**[Rice blast](lesion.jpg)(Pyricularia grisea) continues to be the most destructive disease of rice despite decades of research towards its control. Weather has a very important role to play in the appearance, multiplication and spread of the[blast fungus](cycle.jpg). Weather-based forecasting systems reduce the cost of production by optimizing the timing and frequency of application of control measures and ensure operator, consumer and environmental safety by reducing chemical usage. Thus, if a sound forewarning system is developed, the explosive nature of the disease could be prevented by timely application of the control measures.**\n**�RB-Pred� web-based server, a first of its kind worldwide, is an attempt for forecasting[leaf blast](leaf_blast.jpg)severity based on the weather variables which may help the farmers and plant pathologists in timely prediction of rice blast in their areas and ultimately, in their decision making process.**\n**[RB-Pred](submit.html)predicts rice leaf blast severity (%) based on the weather parameters input by the user. It uses the regression module called[support vector regression (SVR)](svr.jpg)of a powerful machine learning technique called[support vector machine (SVM)](http://www.cs.cornell.edu/People/tj/svm_light/). The SVM learns how to classify from a training set of feature vectors, whose expected outputs are already known. The training enables a binary classifying[SVM](svm.jpg)to define a plane in the feature space, which optimally separates the training vectors of two classes. When a new feature vector is inputted, its class is predicted on the basis of which side of the plane it maps.**\n**IMAGE GALLERY**\n<lesion.jpg>\n<data.jpg>\n<THP1.jpg>\n<AMS1.jpg>"
+    }
+  ]
+}

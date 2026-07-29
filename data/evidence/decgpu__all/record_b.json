@@ -1,0 +1,114 @@
+{
+  "case_id": "decgpu__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/decgpu/cmd/None",
+    "created_at": "2025-04-02T11:55:27.103435",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:27:51.780223",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/decgpu/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "decgpu",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "DecGPU"
+      ],
+      "links": [],
+      "webpage": [
+        "http://decgpu.sourceforge.net/homepage.htm#latest"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Parallel and distributed error correction algorithm for high-throughput short reads."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://decgpu.sourceforge.net/homepage.htm#latest",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Dr. Yongchao Liu",
+          "email": "ntuliuyc@outlook.com",
+          "maintainer": false,
+          "url": "https://yongchao-liu.github.io/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing error detection",
+          "uri": "http://edamontology.org/operation_3195"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827b310e2f3aa0b3b74fe"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/decgpu/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://decgpu.sourceforge.net/homepage.htm#latest",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:59:42.425803+00:00",
+      "content": "**DecGPU**\n(\n**D**\nistributed short read\n**E**\nrror\n**C**\norrection on\n**GPU**\ns) is the first parallel and \ndistributed error correction algorithm for high-throughput short reads using CUDA and MPI parallel programming models. \nPerforman evaluation using simulated and real datasets revealed that our algorithm demonstrates superior performance, \nin terms of error correction quality and execution speed, to the Hybrid SHREC error correction algorithm \nThe distributed feature of our algorithm makes it feasible and flexible for the error correction of large-scale datasets.\nThis algorithm has been reported by\n[Genome Technology Magazine](http://www.genomeweb.com/informatics/next-gen-gpus)\n(in the article \"\n[Next-Gen GPUs](data/genometechnologymagazine.pdf)\n\" written by Matthew Dublin, 2011)\nDecGPU provides CPU-based and GPU-based versions,\nwhere the CPU-based version employs coarse-grained and fine-grained parallelism\nusing the MPI and OpenMP parallel programming models, and the GPU-based\nversion takes advantage of the CUDA and MPI parallel programming models and\nemploys a hybrid CPU+GPU computing model to maximize the performance by\noverlapping the CPU and GPU computation.\n### Other related papers\n### Input:\n* **-fasta**infile1 [infile2] (input reads file in FASTA format)\n* **-fastq**infile1 [infile2] (input reads file in FASTQ format)\n### Correct:\n* **-k**<integer> (the kmer size (odd number between 0 and 32), default value: 21 )\n* **-paired**(indicating all the input reads are paired-end internally, and the output are also paired)\n* **-minmulti**<integer> (the minimum multiplicty cutoff, default value: 6 )\n* **-minvotes**<integer> (the mininum votes per nucleotide per position, default value: 3 )\n* **-numsearch**<integer> (the number of searches, default value: 1 )\n* **-maxtrim**<integer> (the maximum number of bases that can be trimmed, default value: 4 )\n* **-est_bf_size**(estimate the bloom filter size (recommended for small datasets, use the MAX size by default)\n* **-numthreads**<integer> (the number of OpenMP threads per process, default value: 2 )\n### Others:\n* **-version**(print out the version)\n* A \"configure\" script has been provided. Users can generate a Makefile for either the CPU-based\n    or the GPU-based version. The following are some typical example usages**(a)**For CUDA-enabled GPUs, you can simply run configure with the architecture capablity specified../configure --with-cuda=sm_13 --with-mvapich=~/MVAPICH/ --with-openfabric=/opt/ofed/lib64./configure --with-cuda=sm_13 --with-cudasdkdir=~/NVIDIA_GPU_Computing_SDK --with-mvapich=~/MVAPICH/ --with-openfabric=/opt/ofed/lib64/./configure --with-cuda=sm_13 --with-cudasdkdir=~/NVIDIA_GPU_Computing_SDK --with-openmpi=~/OPENMPI/./configure --prefix=~/test --with-cuda=sm_13 --with-cudasdkdir=~/NVIDIA_GPU_Computing_SDK --with-mpich=/opt/mpich2/gnu**(b)**For CPUs, you must not specify the option \"--with-cuda\"../configure --with-mpich=/opt/mpich2/gnu/./configure --prefix=~/test --with-openmpi=~/OPENMPI/./configure --with-mvapich=~/MVAPICH/./configure --with-mvapich=~/MVAPICH/ --with-openfabric=/opt/ofed/lib64**(c)**the option \"--with-seqname\" can be specified to use the same sequence name as the original sequences when output../configure --with-mpich=/opt/mpich2/gnu/ --with-seqname./configure --with-cuda=sm_13 --with-mvapich=~/MVAPICH/ --with-openfabric=/opt/ofed/lib64 --with-seqname**(d)**After running \"configure\"make [&& make install]\n* DecGPU works with FASTA and FASTQ file formats. For paired-end reads, it assumes\n  that each read is next to its mate read. In other words,if the reads are indexed from 0, then\n  reads 0 and 1 are paired, 2 and 3 are paired, 4 and 5 etc. If you want to keep the sequence pairs\n  are outputed together (in pairs), please specify the \"-paired\" option when performing error correction,\n  otherwise, the sequence order will be disturbed.If you have paired reads stored in two different FASTA (FASTQ) files but in corresponding order,\n  the bundled Perl script shuffleSequences_fasta.pl and shuffleSequences_fastq.pl\n  (we use the scripts provided in Velvet) will merge the two files into one as approximate. To use it, type:./shuffleSequences_fasta.pl reads_1.fa reads_2.fa output.fa\n* When running on a GPU cluster, you must make sure that the number of MPI processes running on\n  a node must not be more than the number of available GPUs. This constraint can be ensured using a\n  hostfile. An example of hostfile is as follows, where each node contains two GPUs.compute-0-0 slots=2 max-slots=2compute-0-1 slots=2 max-slots=2compute-0-2 slots=2 max-slots=2compute-0-3 slots=2 max-slots=2\n* Running the program using mpirun command (using OpenMPI for this case)./decgpu -help\" or \"./decgpu -?\"to get command line optionsmpirun -hostfile gpuhostfile -np 8 ./decgpu directory -fastq readsIn.fastqmpirun -hostfile cpuhostfile -np 8 ./decgpu directory -fastq readsIn.fastq -numthreads 4./decgpu directory -fastq readsIn.fastq -numthreads 4./decgpu directory -fasta readsIn.fasta -k 29 -minmulti 10 -numthreads 4./decgpu directory -fasta readsIn.fasta -k 29 -minmulti 10 -maxtrim 0 -numthreads 4When you specify the \"-minmulti\" value,we recommend specifying the \"-minvotes\" to be at least half of \"-minmulti\".\n* Aug 1, 2012 (Release 1.0.7)Added some synchronization points after some file operations for MPI processes.\nIf any questions or improvements, please feel free to contact\n[Liu, Yongchao](http://yongchao-liu.github.io)\n."
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "case_id": "rvs__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-rvs/lib/1.24.0,bioconda_recipes/bioconductor-rvs/lib/1.28.0,bioconductor/rvs/lib/1.29.0,bioconductor/rvs/lib/1.33.0,biotools/rvs_software/lib/None,biotools/rvs-r/lib/None,biotools/h4rvs/lib/None",
+    "data": {
+      "name": "bioconductor-rvs",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.29.0",
+        "1.28.0",
+        "1.33.0",
+        "None",
+        "1.24.0"
+      ],
+      "label": [
+        "RVS",
+        "h4RVS",
+        "bioconductor-rvs",
+        "RVs-r"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/bioc/html/RVS.html",
+        "https://bioconductor.org/packages/3.20/bioc/html/RVS.html",
+        "https://bioconductor.org/packages/release/bioc/html/RVS.html",
+        "https://bioconductor.org/packages/RVS",
+        "http://bioconductor.org/packages/release/bioc/html/RVS.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/RVS/RVS_1.28.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/RVS_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/RVS_1.28.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/RVS_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/RVS/RVS_1.24.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rvs/bioconductor-rvs_1.24.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/RVS_1.28.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rvs/bioconductor-rvs_1.28.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/RVS",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/RVS/RVS_1.28.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/RVS_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/RVS_1.28.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/RVS_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/RVS/RVS_1.24.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rvs/bioconductor-rvs_1.24.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/RVS_1.28.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-rvs/bioconductor-rvs_1.28.0_src_all.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Rare Variant Sharing (RVS) implements tests of association and linkage between rare genetic variant genotypes and a dichotomous phenotype, e.g. a disease status, in family samples. The tests are based on probabilities of rare variant sharing by relatives under the null hypothesis of absence of linkage and association between the rare variants and the phenotype and apply to single variants or multiple variants in a region (e.g. gene-based test).",
+        "Detection of rare disease variants in extended pedigrees using RVS.\n\nComputes estimates of the probability of related individuals sharing a rare variant.\n\nRare Variant Sharing (RVS) implements tests of association and linkage between rare genetic variant genotypes and a dichotomous phenotype, e.g. a disease status, in family samples. The tests are based on probabilities of rare variant sharing by relatives under the null hypothesis of absence of linkage and association between the rare variants and the phenotype and apply to single variants or multiple variants in a region (e.g. gene-based test).\n\nExomeSeq, Genetics, GenomeWideAssociation, ImmunoOncology, Software, VariantDetection, WholeGenome.",
+        "Inferring disease risk genes from sequencing data in multiplex pedigrees through sharing of rare variants.\n\nComputes estimates of the probability of related individuals sharing a rare variant.\n\nRare Variant Sharing (RVS) implements tests of association and linkage between rare genetic variant genotypes and a dichotomous phenotype, e.g. a disease status, in family samples. The tests are based on probabilities of rare variant sharing by relatives under the null hypothesis of absence of linkage and association between the rare variants and the phenotype and apply to single variants or multiple variants in a region (e.g. gene-based test)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-kinship2",
+        "R.utils",
+        "r-grain",
+        "R (>= 3.5.0)",
+        "bioconductor-snpstats >=1.56.0,<1.57.0",
+        "methods",
+        "snpStats",
+        "bioconductor-snpstats >=1.52.0,<1.53.0",
+        "GENLIB",
+        "r-r.utils",
+        "r-base",
+        "stats",
+        "utils",
+        "kinship2",
+        "gRain",
+        "r-genlib"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "Rare Disease"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-rvs/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-rvs/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2",
+          "url": null
+        },
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Alexandre Bureau",
+          "email": "alexandre.bureau@fmed.ulaval.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Ingo Ruczinski",
+          "email": "ingo@jhu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Rare diseases",
+          "uri": "http://edamontology.org/topic_3325"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Collapsing methods",
+          "uri": "http://edamontology.org/operation_3791"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Haplotype mapping",
+          "uri": "http://edamontology.org/operation_0487"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Imputation",
+          "uri": "http://edamontology.org/operation_3557"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82f0010e2f3aa0b3ba893",
+        "67c82f0310e2f3aa0b3ba8a7"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "rvs",
+        "h4rvs",
+        "rvs_software",
+        "rvs-r"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/RVS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:20:02.510634+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[RVS](/packages/RVS/)\n.\n## Computes estimates of the probability of related individuals sharing a rare variant\n**Bioconductor version:**\n3.18\nRare Variant Sharing (RVS) implements tests of association and linkage between rare genetic variant genotypes and a dichotomous phenotype, e.g. a disease status, in family samples. The tests are based on probabilities of rare variant sharing by relatives under the null hypothesis of absence of linkage and association between the rare variants and the phenotype and apply to single variants or multiple variants in a region (e.g. gene-based test).\n**Author:**\nAlexandre Bureau, Ingo Ruczinski, Samuel Younkin, Thomas Sherman\n**Maintainer:**\nThomas Sherman <tomsherman159 at gmail.com>\n**Citation (from within R, entercitation(\"RVS\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RVS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RVS\")\n### Details\nbiocViews\n[ExomeSeq](../../BiocViews.html#___ExomeSeq)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[GenomeWideAssociation](../../BiocViews.html#___GenomeWideAssociation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[VariantDetection](../../BiocViews.html#___VariantDetection)\n,\n[WholeGenome](../../BiocViews.html#___WholeGenome)\nVersion\n1.24.0\nIn Bioconductor since\nBioC 3.6 (R-3.4) (6.5 years)\nLicense\nGPL-2\nDepends\nR (>= 3.5.0)\nImports\nGENLIB, gRain,\n[snpStats](../../bioc/html/snpStats.html)\n, kinship2, methods, stats, utils\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/RVS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:20:05.119589+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[RVS](/packages/RVS/)\n.\n## Computes estimates of the probability of related individuals sharing a rare variant\n**Bioconductor version:**\n3.20\nRare Variant Sharing (RVS) implements tests of association and linkage between rare genetic variant genotypes and a dichotomous phenotype, e.g. a disease status, in family samples. The tests are based on probabilities of rare variant sharing by relatives under the null hypothesis of absence of linkage and association between the rare variants and the phenotype and apply to single variants or multiple variants in a region (e.g. gene-based test).\n**Author:**\nAlexandre Bureau, Ingo Ruczinski, Samuel Younkin, Thomas Sherman\n**Maintainer:**\nAlexandre Bureau <alexandre.bureau at fmed.ulaval.ca>\n**Citation (from within R, entercitation(\"RVS\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RVS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RVS\")\n### Details\nbiocViews\n[ExomeSeq](../../BiocViews.html#___ExomeSeq)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[GenomeWideAssociation](../../BiocViews.html#___GenomeWideAssociation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[VariantDetection](../../BiocViews.html#___VariantDetection)\n,\n[WholeGenome](../../BiocViews.html#___WholeGenome)\nVersion\n1.28.0\nIn Bioconductor since\nBioC 3.6 (R-3.4) (7.5 years)\nLicense\nGPL-2\nDepends\nR (>= 3.5.0)\nImports\n[GENLIB](http://cran.rstudio.com/web/packages/GENLIB/index.html)\n,\n[gRain](http://cran.rstudio.com/web/packages/gRain/index.html)\n,\n[snpStats](../../bioc/html/snpStats.html)\n,\n[kinship2](http://cran.rstudio.com/web/packages/kinship2/index.html)\n, methods, stats, utils,\n[R.utils](http://cran.rstudio.com/web/packages/R.utils/index.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/RVS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:20:07.354845+00:00",
+      "content": "This is the\n**released**\nversion of RVS; for the devel version, see\n[RVS](/packages/devel/bioc/html/RVS.html)\n.\n## Computes estimates of the probability of related individuals sharing a rare variant\n**Bioconductor version:**\nRelease (3.23)\nRare Variant Sharing (RVS) implements tests of association and linkage between rare genetic variant genotypes and a dichotomous phenotype, e.g. a disease status, in family samples. The tests are based on probabilities of rare variant sharing by relatives under the null hypothesis of absence of linkage and association between the rare variants and the phenotype and apply to single variants or multiple variants in a region (e.g. gene-based test).\n**Author:**\nAlexandre Bureau, Ingo Ruczinski, Samuel Younkin, Thomas Sherman\n**Maintainer:**\nAlexandre Bureau <alexandre.bureau at fmed.ulaval.ca>\n**Citation (from within R, entercitation(\"RVS\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RVS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RVS\")\n### Details\nbiocViews\n[ExomeSeq](../../BiocViews.html#___ExomeSeq)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[GenomeWideAssociation](../../BiocViews.html#___GenomeWideAssociation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[VariantDetection](../../BiocViews.html#___VariantDetection)\n,\n[WholeGenome](../../BiocViews.html#___WholeGenome)\nVersion\n1.34.0\nIn Bioconductor since\nBioC 3.6 (R-3.4) (8.5 years)\nLicense\nGPL-2\nDepends\nR (>= 3.5.0)\nImports\n[GENLIB](http://cran.rstudio.com/web/packages/GENLIB/index.html)\n,\n[gRain](http://cran.rstudio.com/web/packages/gRain/index.html)\n,\n[snpStats](../../bioc/html/snpStats.html)\n,\n[kinship2](http://cran.rstudio.com/web/packages/kinship2/index.html)\n, methods, stats, utils,\n[R.utils](http://cran.rstudio.com/web/packages/R.utils/index.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/RVS",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:20:09.631749+00:00",
+      "content": "This is the\n**released**\nversion of RVS; for the devel version, see\n[RVS](/packages/devel/bioc/html/RVS.html)\n.\n## Computes estimates of the probability of related individuals sharing a rare variant\n**Bioconductor version:**\nRelease (3.23)\nRare Variant Sharing (RVS) implements tests of association and linkage between rare genetic variant genotypes and a dichotomous phenotype, e.g. a disease status, in family samples. The tests are based on probabilities of rare variant sharing by relatives under the null hypothesis of absence of linkage and association between the rare variants and the phenotype and apply to single variants or multiple variants in a region (e.g. gene-based test).\n**Author:**\nAlexandre Bureau, Ingo Ruczinski, Samuel Younkin, Thomas Sherman\n**Maintainer:**\nAlexandre Bureau <alexandre.bureau at fmed.ulaval.ca>\n**Citation (from within R, entercitation(\"RVS\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RVS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RVS\")\n### Details\nbiocViews\n[ExomeSeq](../../BiocViews.html#___ExomeSeq)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[GenomeWideAssociation](../../BiocViews.html#___GenomeWideAssociation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[VariantDetection](../../BiocViews.html#___VariantDetection)\n,\n[WholeGenome](../../BiocViews.html#___WholeGenome)\nVersion\n1.34.0\nIn Bioconductor since\nBioC 3.6 (R-3.4) (8.5 years)\nLicense\nGPL-2\nDepends\nR (>= 3.5.0)\nImports\n[GENLIB](http://cran.rstudio.com/web/packages/GENLIB/index.html)\n,\n[gRain](http://cran.rstudio.com/web/packages/gRain/index.html)\n,\n[snpStats](../../bioc/html/snpStats.html)\n,\n[kinship2](http://cran.rstudio.com/web/packages/kinship2/index.html)\n, methods, stats, utils,\n[R.utils](http://cran.rstudio.com/web/packages/R.utils/index.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/RVS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:20:11.872929+00:00",
+      "content": "This is the\n**released**\nversion of RVS; for the devel version, see\n[RVS](/packages/devel/bioc/html/RVS.html)\n.\n## Computes estimates of the probability of related individuals sharing a rare variant\n**Bioconductor version:**\nRelease (3.23)\nRare Variant Sharing (RVS) implements tests of association and linkage between rare genetic variant genotypes and a dichotomous phenotype, e.g. a disease status, in family samples. The tests are based on probabilities of rare variant sharing by relatives under the null hypothesis of absence of linkage and association between the rare variants and the phenotype and apply to single variants or multiple variants in a region (e.g. gene-based test).\n**Author:**\nAlexandre Bureau, Ingo Ruczinski, Samuel Younkin, Thomas Sherman\n**Maintainer:**\nAlexandre Bureau <alexandre.bureau at fmed.ulaval.ca>\n**Citation (from within R, entercitation(\"RVS\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"RVS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"RVS\")\n### Details\nbiocViews\n[ExomeSeq](../../BiocViews.html#___ExomeSeq)\n,\n[Genetics](../../BiocViews.html#___Genetics)\n,\n[GenomeWideAssociation](../../BiocViews.html#___GenomeWideAssociation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[VariantDetection](../../BiocViews.html#___VariantDetection)\n,\n[WholeGenome](../../BiocViews.html#___WholeGenome)\nVersion\n1.34.0\nIn Bioconductor since\nBioC 3.6 (R-3.4) (8.5 years)\nLicense\nGPL-2\nDepends\nR (>= 3.5.0)\nImports\n[GENLIB](http://cran.rstudio.com/web/packages/GENLIB/index.html)\n,\n[gRain](http://cran.rstudio.com/web/packages/gRain/index.html)\n,\n[snpStats](../../bioc/html/snpStats.html)\n,\n[kinship2](http://cran.rstudio.com/web/packages/kinship2/index.html)\n, methods, stats, utils,\n[R.utils](http://cran.rstudio.com/web/packages/R.utils/index.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/RVS",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T18:20:14.338621+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-rvs/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:20:29.669000+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nrvs\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nrvs\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nrvs\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nrvs\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nrvs\n:\n<\ntag\n>\n(see\n[bioconductor-rvs/tags](https://quay.io/repository/biocontainers/bioconductor-rvs?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-rvs/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-rvs/README.html)"
+    }
+  ]
+}

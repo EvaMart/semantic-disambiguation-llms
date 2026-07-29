@@ -1,0 +1,1 @@
+scp -r data/evidence/ bsc619075@transfer1.bsc.es:/gpfs/projects/bsc23/semantic-disambiguation/data/evidence/

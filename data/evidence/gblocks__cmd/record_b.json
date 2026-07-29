@@ -1,0 +1,73 @@
+{
+  "case_id": "gblocks__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/gblocks/cmd/0.91b,galaxy_metadata/gblocks/cmd/1.0.0,toolshed/gblocks/cmd/0.91b,toolshed/gblocks/cmd/None,galaxy_metadata/gblocks/cmd/0.91b+galaxy0",
+    "data": {
+      "name": "gblocks",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.91b",
+        "None",
+        "1.0.0",
+        "0.91b+galaxy0"
+      ],
+      "label": [
+        "Gblocks",
+        "gblocks"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Selection of conserved blocks from multiple alignments for their use in phylogenetic analysis.",
+        "Convert Aligned FASTA to phylip Extended."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nAbout Gblocks\n\nVersion 0.91b, January 2002\n\nCopyrightose Castresana\n\nGblocks is a computer program written in ANSI C language that eliminates poorly aligned \npositions and divergent regions of an alignment of DNA or protein sequences. These \npositions may not be homologous or may have been saturated by multiple substitutions and it \nis convenient to eliminate them prior to phylogenetic analysis. Gblocks selects blocks in a \nsimilar way as it is usually done by hand but following a reproducible set of conditions. \nThe selected blocks must fulfill certain requirements with respect to the lack of large \nsegments of contiguous nonconserved positions, lack of gap positions and high conservation \nof flanking positions, making the final alignment more suitable for phylogenetic analysis. \nGblocks outputs several files to visualize the selected blocks. The use of a program such \nas Gblocks reduces the necessity of manually editing multiple alignments, makes the \nautomation of phylogenetic analysis of large data sets feasible and, finally, facilitates \nthe reproduction of the alignments and subsequent phylogenetic analysis by other \nresearchers. Gblocks is very fast in processing alignments and it is therefore highly \nsuitable for large-scale phylogenetic analyses.\n\nSeveral parameters can be modified to make the selection of blocks more or less stringent. \nIn general, a relaxed selection of blocks is better for short alignments, whereas a \nstringent selection is more adequate for longer ones. Be aware that the default options of \nGblocks are stringent.\n\n    Talavera, G., and Castresana, J. (2007). Improvement of phylogenies after removing \ndivergent and ambiguously aligned blocks from protein sequence alignments. Systematic \nBiology 56, 564-577.\n\n    Castresana, J. (2000). Selection of conserved blocks from multiple alignments for their \nuse in phylogenetic analysis. Molecular Biology and Evolution 17, 540-552.\n\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c8283210e2f3aa0b3b79f6"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

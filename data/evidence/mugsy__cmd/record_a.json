@@ -1,0 +1,109 @@
+{
+  "case_id": "mugsy__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/mugsy/cmd/1.2.3",
+    "created_at": "2025-04-02T11:53:10.849537",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:55:28.404257",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/mugsy/cmd/1.2.3",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mugsy",
+      "type": "cmd",
+      "version": [
+        "1.2.3"
+      ],
+      "label": [
+        "mugsy"
+      ],
+      "links": [],
+      "webpage": [
+        "http://mugsy.sourceforge.net/"
+      ],
+      "download": [
+        "http://downloads.sourceforge.net/project/mugsy/mugsy_x86-64-v1r2.3.tgz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://downloads.sourceforge.net/project/mugsy/mugsy_x86-64-v1r2.3.tgz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Mugsy is a multiple whole genome aligner."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "sed"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/mugsy/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/mugsy/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic License 2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/mugsy/cmd/1.2.3"
+  },
+  "evidence": [
+    {
+      "url": "http://mugsy.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:23:08.818257+00:00",
+      "content": "Mugsy is a multiple whole genome aligner. Mugsy uses Nucmer for\npairwise alignment, a custom graph based segmentation procedure for\nidentifying collinear regions, and the segment-based progressive\nmultiple alignment strategy from Seqan::TCoffee. Mugsy accepts draft\ngenomes in the form of multi-FASTA files and does not require a\nreference genome.\ncd /path/to/install\ntar xvzf mugsy_x86-64-vNrN.tgz\nThe release bundle is compiled for x86-64-bit Linux and invoked from a Perl wrapper script. (A pre-compiled version for Mac OSX is not yet available)\n* Edit mugsyenv.sh and add path to the installation area\nexport MUGSY_INSTALL=/path/to/install/mugsy\nmugsyenv.sh can then be sourced before invoking mugsy. Alternatively, you can add \nMUGSY_INSTALL to your environment.\nmugsy --directory /data/output --prefix mygenomes genome1.fasta genome2.fasta genome3.fasta\nThis example will align three genomes and output a file\n/data/output/mygenomes.maf. The --directory setting is also used for\nstoring temporary files during the run.\nThe prefix of each input filename will be used as the genome name in\nthe output files (eg. genome1 from genome1.fsa).  Header lines in the\nFASTA files should not contain ':' or '-' to avoid parsing problems.\n* View or parse MAF output\nThe output of Mugsy is Multiple Alignment Format\n(MAF).\nOne option for browsing is\n[GMAJ](http://globin.cse.psu.edu/dist/gmaj/)\n, which provides a\nreference-based stand-alone viewer for MAF files.\njava -jar gmaj.jar mygenomes.maf\nIf the pre-compiled binaries are not compatible with your machine, you may see errors like\nERROR: prenuc returned non-zero, please file a bug report\nTo compile Mugsy on your machine, run\nsvn co https://mugsy.svn.sourceforge.net/svnroot/mugsy/trunk mugsy_trunk\ncd mugsy_trunk\nmake\nmake install\nmake dist\nIf this succeeds, it will create a file mugsy_x86-64-XXX.tgz containing a fresh set of executables"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:23:10.694739+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmugsy\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmugsy\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmugsy\n:\n<\ntag\n>\n(see\n[mugsy/tags](https://quay.io/repository/biocontainers/mugsy?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/mugsy/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/mugsy/README.html)"
+    }
+  ]
+}

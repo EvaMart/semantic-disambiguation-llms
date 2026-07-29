@@ -1,0 +1,66 @@
+{
+  "case_id": "lisica__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/lisica/cmd/1.0,toolshed/lisica/cmd/1.0",
+    "data": {
+      "name": "lisica",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "LiSiCA"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Software for Ligand-Based Virtual Screening."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n        \n***********\nDescription\n***********\nLiSiCA (Ligand Similarity using Clique Algorithm) is a ligand-based virtual screening software that searches for 2D and 3D similarities between a reference compound and a database of target compounds which should be represented in a Mol2 format. The similarities are expressed using the Tanimoto coefficients and the target compounds are ranked accordingly.\n\n******\nHelp\n******\n    Use: ./lisica -R <reference molecule> -T <target molecules> [parameters]\n\n    **Parameters**\n    \n    -n  the number of CPUs to use  \n    -d  product graph dimension, possible input: 2, 3 \n    -m  maximum allowed atom spatial distance for 3D product graph\n    -s  maximum allowed shortest path size for 2D product graph\n    -h  consider hydrogens\n        \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

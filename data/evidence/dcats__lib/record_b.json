@@ -1,0 +1,192 @@
+{
+  "case_id": "dcats__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-dcats/lib/1.0.0,bioconda_recipes/bioconductor-dcats/lib/1.4.0,bioconductor/dcats/lib/1.5.0,bioconductor/dcats/lib/1.9.0",
+    "data": {
+      "name": "bioconductor-dcats",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.5.0",
+        "1.0.0",
+        "1.9.0",
+        "1.4.0"
+      ],
+      "label": [
+        "DCATS",
+        "bioconductor-dcats"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.20/bioc/html/DCATS.html",
+        "https://bioconductor.org/packages/DCATS",
+        "https://bioconductor.org/packages/3.18/bioc/html/DCATS.html"
+      ],
+      "download": [
+        "https://depot.galaxyproject.org/software/bioconductor-dcats/bioconductor-dcats_1.4.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/DCATS_1.4.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/DCATS_1.0.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/DCATS_1.4.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/DCATS/DCATS_1.4.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-dcats/bioconductor-dcats_1.0.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/DCATS_1.0.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/DCATS/DCATS_1.0.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/DCATS",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://depot.galaxyproject.org/software/bioconductor-dcats/bioconductor-dcats_1.4.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/DCATS_1.4.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/DCATS_1.0.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/DCATS_1.4.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/DCATS/DCATS_1.4.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-dcats/bioconductor-dcats_1.0.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/DCATS_1.0.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/DCATS/DCATS_1.0.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Methods to detect the differential composition abundances between conditions in singel-cell RNA-seq experiments, with or without replicates.  It aims to correct bias introduced by missclaisification and enable controlling of confounding covariates. To avoid the influence of proportion change from big cell types, DCATS can use either total cell number or specific reference group as normalization term.",
+        "Methods to detect the differential composition abundances between conditions in singel-cell RNA-seq experiments, with or without replicates. It aims to correct bias introduced by missclaisification and enable controlling of confounding covariates. To avoid the influence of proportion change from big cell types, DCATS can use either total cell number or specific reference group as normalization term."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "MCMCpack",
+        "R (>= 4.1.0)",
+        "matrixStats",
+        "e1071",
+        "r-robustbase",
+        "aod",
+        "r-e1071",
+        "r-matrixstats",
+        "r-mcmcpack",
+        "r-aod",
+        "r-base",
+        "stats",
+        "robustbase"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-dcats/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-dcats/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Xinyi Lin",
+          "email": "linxy29@connect.hku.hk",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0002-7780-2461"
+        },
+        {
+          "type": null,
+          "name": "Chuen Chau",
+          "email": "hadley@posit.co",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Yuanhua Huang",
+          "email": "jenny@posit.co",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Joshua W.K. Ho",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "dcats"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/DCATS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:07:04.899692+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[DCATS](/packages/DCATS/)\n.\n## Differential Composition Analysis Transformed by a Similarity matrix\n**Bioconductor version:**\n3.20\nMethods to detect the differential composition abundances between conditions in singel-cell RNA-seq experiments, with or without replicates. It aims to correct bias introduced by missclaisification and enable controlling of confounding covariates. To avoid the influence of proportion change from big cell types, DCATS can use either total cell number or specific reference group as normalization term.\n**Author:**\nXinyi Lin [aut, cre]\n[ORCID: 0000-0002-7780-2461](https://orcid.org/0000-0002-7780-2461)\n, Chuen Chau [aut], Yuanhua Huang [aut], Joshua W.K. Ho [aut]\n**Maintainer:**\nXinyi Lin <linxy29 at connect.hku.hk>\n**Citation (from within R, entercitation(\"DCATS\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"DCATS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"DCATS\")\n### Details\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/DCATS",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:07:07.924221+00:00",
+      "content": "This is the\n**released**\nversion of DCATS; for the devel version, see\n[DCATS](/packages/devel/bioc/html/DCATS.html)\n.\n## Differential Composition Analysis Transformed by a Similarity matrix\n**Bioconductor version:**\nRelease (3.23)\nMethods to detect the differential composition abundances between conditions in singel-cell RNA-seq experiments, with or without replicates. It aims to correct bias introduced by missclaisification and enable controlling of confounding covariates. To avoid the influence of proportion change from big cell types, DCATS can use either total cell number or specific reference group as normalization term.\n**Author:**\nXinyi Lin [aut, cre]\n[ORCID: 0000-0002-7780-2461](https://orcid.org/0000-0002-7780-2461)\n, Chuen Chau [aut], Yuanhua Huang [aut], Joshua W.K. Ho [aut]\n**Maintainer:**\nXinyi Lin <linxy29 at connect.hku.hk>\n**Citation (from within R, entercitation(\"DCATS\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"DCATS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"DCATS\")\n### Details\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/DCATS.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:07:10.284826+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[DCATS](/packages/DCATS/)\n.\n## Differential Composition Analysis Transformed by a Similarity matrix\n**Bioconductor version:**\n3.18\nMethods to detect the differential composition abundances between conditions in singel-cell RNA-seq experiments, with or without replicates. It aims to correct bias introduced by missclaisification and enable controlling of confounding covariates. To avoid the influence of proportion change from big cell types, DCATS can use either total cell number or specific reference group as normalization term.\n**Author:**\nXinyi Lin [aut, cre]\n<https://orcid.org/0000-0002-7780-2461>\n, Chuen Chau [aut], Yuanhua Huang [aut], Joshua W.K. Ho [aut]\n**Maintainer:**\nXinyi Lin <linxy29 at connect.hku.hk>\n**Citation (from within R, entercitation(\"DCATS\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"DCATS\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"DCATS\")\n### Details\nbiocViews\n[Normalization](../../BiocViews.html#___Normalization)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.0.0\nIn Bioconductor since\nBioC 3.18 (R-4.3) (0.5 years)\nLicense\nMIT + file\n[LICENSE](../licenses/DCATS/LICENSE)\nDepends\nR (>= 4.1.0), stats\nImports\nMCMCpack, matrixStats, robustbase, aod, e1071\nSystem Requirements\nURL\n<>\nSee More\nSuggests\ntestthat (>= 3.0.0), knitr, Seurat, SeuratObject, tidyverse, rmarkdown,\n[BiocStyle](../../bioc/html/BiocStyle.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/DCATS/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/DCATS",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T22:07:12.640020+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-dcats/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:07:13.143160+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\ndcats\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\ndcats\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\ndcats\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\ndcats\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\ndcats\n:\n<\ntag\n>\n(see\n[bioconductor-dcats/tags](https://quay.io/repository/biocontainers/bioconductor-dcats?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-dcats/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-dcats/README.html)"
+    }
+  ]
+}

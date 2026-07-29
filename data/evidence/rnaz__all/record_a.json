@@ -1,0 +1,163 @@
+{
+  "case_id": "rnaz__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/rnaz/web/None",
+    "created_at": "2025-04-02T12:31:41.691776",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:00:47.635837",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/rnaz/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rnaz",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RNAz"
+      ],
+      "links": [],
+      "webpage": [
+        "http://rna.tbi.univie.ac.at/cgi-bin/RNAz/RNAz.cgi"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Detects functional RNA secondary structures in multiple sequence alignments based on thermodynamic stability and structural conservation."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://rna.tbi.univie.ac.at/cgi-bin/RNAz/RNAz.cgi?PAGE=1&TYPE=H",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Unlicense",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "rna@tbi.univie.ac.at",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure prediction",
+          "uri": "http://edamontology.org/topic_0082"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0278"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0267"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA secondary structure alignment",
+          "uri": "http://edamontology.org/operation_0502"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA secondary structure analysis",
+          "uri": "http://edamontology.org/operation_2439"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a5210e2f3aa0b3b8cba"
+        },
+        {
+          "$oid": "67c82a5210e2f3aa0b3b8cb9"
+        },
+        {
+          "$oid": "67c82a5310e2f3aa0b3b8cbb"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/rnaz/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://rna.tbi.univie.ac.at/cgi-bin/RNAz/RNAz.cgi",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:28:16.211397+00:00",
+      "content": ""
+    },
+    {
+      "url": "http://rna.tbi.univie.ac.at/cgi-bin/RNAz/RNAz.cgi?PAGE=1&TYPE=H",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:28:18.792358+00:00",
+      "content": "The\nRNAz approach\nRNAz [1] detects functional RNA secondary structures in multiple sequence\nalignment based on two characteristic features: (i) thermodynamic\nstability, (ii) structural conservation.\nThermodynamic stability\nIt is easy to calculate the MFE as a measure of thermodynamic stability\nfor a sequence using e.g. RNAfold [2]. However, the MFE depends on the\nlength and the base composition of the sequence and is, therefore,\ndifficult to interpret in absolute terms. RNAz calculates a normalized\nmeasure of thermodynamic stability by comparing the MFE m of a given\n(native) sequence to the MFEs of a large number of random sequences of\nthe same length and base composition. A z-score is calculated as z =\n(m-μ)/σ,where μ and σ are the mean\nand standard deviations, resp., of\nthe MFEs of the random samples. Negative z-scores indicate that a\nsequence is more stable than expected by chance. RNAz does not actually\nsample random sequences but approximates z-scores, which is much faster\nbut of the same accuracy.\nStructural\nconservation\nRNAz predicts a consensus secondary structure for an alignment by using the\nRNAalifold approach [3]. RNAalifold works almost exactly as single\nsequence folding algorithms (e.g. RNAfold), with the main difference\nthat the energy model is augmented by covariance information.\nCompensatory mutations (e.g. a CG pair mutates to a UA pair) and\nconsistentmutations (e.g. AU mutates to GU) give a\n\"bonus\" energy while inconsistent mutations (e.g. CG mutates to CA)\nyield a penalty. This\nresults in a consensus MFE E\nA\n. RNAz compares\nthis consensus MFE to the average MFE of the individual sequences\n<E>\nand calculates a structure conservation index: SCI = E\nA\n/<E>.\nThe SCI will be high if the sequences fold together equally well as if\nfolded individually. On the other hand, SCI will be low if no consensus\nfold can be found.\nPutting\nit together\nThe two independent diagnostic features of structural ncRNAs, z-score and\nSCI, are finally used to classify an alignment as \"structural RNA\" or\n\"other\". For this purpose, RNAz uses a support vector machine (SVM)\nlearning algorithm which is trained an a large test set of well known\nncRNAs. RNAz reports a \"RNA class probability\" or P-value. Alignments with\nP>0.5 are classified as functional RNA. It is important to note that RNAz\ncannot distinguish functional RNA elements which are part of ncRNAs from\nelements which are cis-regulatory elements of mRNAs.\n[1] Washietl S, Hofacker IL, Stadler PF.\n[Fast\n          and reliable prediction of noncoding RNAs](http://www.pnas.org/cgi/content/abstract/0409169102v1)\n_Proc. Natl. Acad. Sci. U.S.A._\n**102**\n: 2454-2459, 2005\n[2] Hofacker IL, Fontana W, Stadler PF, Bonhoeffer LS, Tacker M, and\nSchuster P.\n[Fast folding and comparison of RNA secondary structures](http://www.tbi.univie.ac.at/papers/Abstracts/93-07-044abs.html)\n.\n_Monatsh Chem_\n, 1994.\n**125**\n:167-188.\n[3] Hofacker IL, Fekete M, and\nStadler PF.\n[Secondary structure prediction for aligned RNA sequences.](http://dx.doi.org/10.1016/S0022-2836(02)00308-X)\n_J\nMol Biol_\n, 2002.\n**319**\n:1059-1066.\nUsing the server\nChoosing mode of\noperation\nThe web server operates in two different modes: In\n_Standard\nAnalysis_\nmode, usually one single alignment is analyzed. In this mode,\nit is also possible to analyze more than one alignments in one session, but\nthe alignments are treated to be independent from each other. In\n_Genomic\nscreen_\nmode, a large number of alignments covering a genomic region can\nbe screened and the results from all alignments are integrated in the\nend.\nUploading alignments\nMultiple sequence alignments can be provided by cut-and-paste or\nuploaded as file. The server can currently read the following alignment\nformats: CLUSTALW, FASTA, PHYLIP,NEXUS, MAF, and XMFA. Alignments can be\ngenerated by any sequence based alignment program. However, one should not\nuse \"structurally enhanced\" alignments generated by programs that consider\nRNA structures. Although this appears counter-intuitive, one has to keep in\nmind that\nRNAz\nwas trained on pure sequence alignments and\nstructural alignments could result in artifactually high scores even for\nalignments without conserved RNA structure.\nTo perform a screen of genomic regions in\n_Genomic Screen mode_\nyour alignments need to fulfill some requirements: The identifier of the\nfirst sequence in the first alignment is used as\n_reference_\n.  Each\nprovided alignment must contain a sequence with this identifier and at\nleast for this reference sequence correct genomic positions must be\nprovided in the alignment. The identifier can be of the form\nspecies.chrom\n.  In that case each alignment is required to have a\nsequence from the reference species. Below examples of valid alignments in\nMAF and XMFA format are shown, with\nsacCer1\nas reference that must\nbe present in all other alignments.\n##maf version=1\na score=119673.000000\ns sacCer1.chr4     1352453 73 - 1531914 GCCTTGTTGGCGCAATCGGTAGCGCGTATGACTCTT...\ns sacBay.contig_465   14962 73 -  57401 GCCTTGTTGGCGCAATCGGTAGCGCGTATGACTCTT...\ns sacKlu.Contig1694    137 73 +    4878 GCCTTGTTGGCGCAATCGGTAGCGCGTATGACTCTT...\ns sacCas.Contig128     258 73 +     663 GCTTCAGTAGCTCAGTCGGAAGAGCGTCAGTCTCAT...\n>1:1352453-1352526 + sacCer1.chr4\n1531914 GCCTTGTTGGCGCAATCGGTAGCGCGTATGACTCTT...\n>2:14962-15035 - sacBay.contig_465\nGCCTTGTTGGCGCAATCGGTAGCGCGTATGACTCTT...\n>3:137-210 + sacKlu.Contig1694\nGCCTTGTTGGCGCAATCGGTAGCGCGTATGACTCTT...\n>4:258-331 + sacCas.Contig128\nGCTTCAGTAGCTCAGTCGGAAGAGCGTCAGTCTCAT...\n= score = 119673\nChoosing\npreprocessing options\nThe RNAz algorithm works globally, i.e. the given alignment is scored\nas a whole. For long alignments (e.g alignment of a whole chromosome),\nthis is neither computationally tractable nor biologically meaningful.\nTherefore, long alignments are scanned in overlapping windows. The\nwindow and step-size can be set by the user. By default, a window size\nof 120 and a step-size of 40 is used. This window size appears large\nenough to detect local secondary structures within long ncRNAs and, on\nthe other hand, small enough to find short secondary structures without\nloosing the signal in a much too long window.\nIn addition to this step, alignments are filtered in various ways\nbefore they are analyzed with RNAz. In particular, automatically\ngenerated genomic alignments are full of gap-rich regions, dubious\naligned fragments, or low complexity regions. Such alignments are\nunlikely to contain true conserved structures and, in some cases, can\ncause artifactual predictions. Sequences that contain for example too\nmany gaps or too many repeat-masked letters are therefore filtered out.\nThe RNAz program in its current implementation can only analyze alignments\nwith up to six sequences. Six sequences usually hold enough information\nto allow reasonable predictions. If there are more sequences in the\ngiven alignment, the server selects an optimal subset of sequences. A\ngreedy algorithm is used that gradually selects sequences to optimize\nfor a given target diversity in the alignment. By default, a subset of\nsix sequences is chosen which is optimized for a mean pairwise sequence\nidentity of 80%.\nChoosing output options\nAt this stage, the user can choose different types of outputs to be\ngenerated. It is recommended to use the \"Generate web-site\" option since\nthis output provides the best overview of the results (see below). For long\njobs it is also recommended to provide an e-mail address to which a\nnotification will be sent upon completion of the job.\nUnderstanding the output\nIn\n_Standard Analysis_\nmode, an overview of each uploaded alignment is\nshown. Windows containing predicted secondary structures are highlighted\nand detailed information (z-score, structure conservation index, RNAz\nP-value, etc.) is shown in a table (see below). Arrows pointing to the\nright indicate forward reading direction relative to the uploaded\nalignment, while arrows pointing to the left indicate the reverse\ncomplement.\nResults of an indivdual\nwindow\nLocation\n80 - 200\nIn Standard analysis\nmode this is the location of the window in the alignment. For genomic screens, the genomic\nlocation will be displayed.\nLength\n120\nLength of the window\n(including gap columns).\nSequences\n6\nNumber of sequences in\nthe alignment.\nColumns\n117\nNumber of\n            alignment columns (essentially Length without gap-only\n            columns).\nReading direction\nforward\n\"Forward\" means in the same direction\nas given in the uploaded alignment. \"Reverse\" means the reverse complement\nof the uploaded alignment.\nMean pairwise identity\n80.69\nAverage pairwise\nidentity of the sequences in the alignment.\nMean single sequence MFE\n-36.27\nAverage minimum free energy of the\nindividual sequences folded by RNAfold.\nConsensus MFE\n-31.53\nConsensus minimum free energy\n as calculated by the RNAalifold algorithm. It can be split into two\nterms as described below.\nEnergy contribution\n-30.48\nThe first term of the\nconsensus MFE, which is the average folding energy from the standard energy\nmodel.\nCovariance contribution\n-1.05\nThis is the second\nterm of the consenus MFE and\nindicates \"bonus\" or \"penalty\" energies for compensatory/consistent and\ninconsistent mutations, respectively.\nCombinations/Pair\n1.28\n\"Combinations/Pair\" is a value that helps\nquantifying compensatory/consistent mutations. It is the number of\ndifferent base pair combinations in the consensus structure divided by\nthe overall number of pairs in the consensus structure.\nMean z-score\n-2.64\nz-score\ncalculated by RNAz. A z-score is calculated as z = (m-μ)/σ, where\nμ and σ are the mean and standard deviations, resp., of the MFEs\nof comparable random samples. Negative z-scores indicate that a sequence is more stable than expected by chance.\nStructure conservation\nindex\n0.87\nThe SCI compares the\nconsensus MFE E\nA\nderived by RNAalifold to the\naverage MFE of the individual sequences <E> (SCI = E\nA\n/<E>).\nThe SCI will be high if the sequences fold together equally well as if\nfolded individually.\nSVM decision value\n1.57\nRaw SVM\n            score. For internal use only. It is converted to the more\n            intuitive RNA-class probability (see below).\nSVM RNA-class probability\n0.964815\nIn\n            alignments with P>0.5 a functional RNA is predicted. The\n            higher this value, the more confident is the prediction.\nPrediction\nRNA\n\"RNA\" if the\n            SVM RNA-class probability is higher than 0.50, \"other\"\n            otherwise.\nGraphical representation\nThe predicted consensus secondary structure model is shown in various\nrepresentations. Each representation uses the same coloring scheme for\nhighlighting the mutational pattern with respect to the structure. If one\npredicted base-pair is formed by several different combinations of\nnucleotides consistent or compensatory mutations have taken place. This is\nindicated by different colors (see below). Pale colors indicate that a\nbase-pair cannot be formed in some sequences of the alignment.\nSecondary structure plot:\nStructure annotated alignment. The alignment window is annotated with\nthe predicted secodnary structure in dot/bracket notation and shaded\naccording to the coloring scheme explained above. \".\"stands for an unpaired\nbase, \"(\" corresponds to a paired base whose other base involved in the\npair is further 3' and \")\" corresponds to a paired base whose other base\ninvolved in the pair is further 5'.\n\"Dot-Plot\": The figure below shows an example of a \"dot plot\" of the\nbase-pairing matrix. In the upper half, the pairing-matrix of all bases are\nshown with the pairing probability proportional to the squares shown. In\nthe lower half, shows the pairing matrix of the MFE structure with one\nsquare for each predicted pair in this consensus structure.\nThe figure below shows the single sequences of the alignment in FASTA\nformat together with their secondary structure in the dot/bracket notation\nand the MFE predicted by RNAfold. The last row is the consensus sequence\ntogether with the consensus structure and consensus MFE predicted by\nRNAalifold.\nGenomic\nscreens\nIn\n_Genomic Screen_\nmode all overlapping windows with predicted RNA\nstructures are combined to non-overlapping \"loci\". An overview table shows\nall these loci with their genomic location. In addition, a short overview\nof all windows contained within a locus is presented. More detailed\ninformations and graphical representations as outlined above, can be\naccessed by following the hyperlinks. The figure below shows a typical\ngenomic screen results with user uploaded custom annotation."
+    }
+  ]
+}

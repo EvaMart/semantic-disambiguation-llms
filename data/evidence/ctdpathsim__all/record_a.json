@@ -1,0 +1,152 @@
+{
+  "case_id": "ctdpathsim__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconductor/ctdpathsim/lib/0.99.16",
+    "created_at": "2025-04-02T15:37:52.243753",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T02:37:42.127110",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconductor/CTDPathSim/lib/0.99.16",
+        "source_url": "https://git.bioconductor.org/packages/CTDPathSim"
+      }
+    ],
+    "data": {
+      "name": "ctdpathsim",
+      "type": "lib",
+      "version": [
+        "0.99.16"
+      ],
+      "label": [
+        "CTDPathSim"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/CTDPathSim"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/CTDPathSim",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CTDPathSim is a computational pipeline to compute similarity scores between patient samples and cell lines using a pathway activity-based approach. CTDPathSim integrates sample-specific expression and methylation profiles utilizing a deconvolution method. CTDPathSim has four main computational steps.  Step 1. Computing sample-specific deconvoluted methylation profile.  Step 2. Computing sample-specific deconvoluted expression profile.  Step 3. Computing sample and cell line-specific biological pathways.  Step 4. Computing sample-cell line pathway activity-based similarity score."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "R (>= 4.0)",
+        "clue",
+        "data.table",
+        "dplyr",
+        "gplots",
+        "grDevices",
+        "gsubfn",
+        "gtools",
+        "Matrix",
+        "matrixcalc",
+        "matrixStats",
+        "parallel",
+        "pathfindR",
+        "pathfindR.data",
+        "plyr",
+        "quadprog",
+        "RColorBrewer",
+        "readr",
+        "reshape",
+        "reshape2",
+        "sqldf",
+        "statmod",
+        "stats",
+        "stringr",
+        "tidyr",
+        "utils",
+        "xlsx"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Banabithi Bose",
+          "email": "banabithi.bose@marquette.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Serdar Bozdag",
+          "email": "serdar.bozdag@marquette.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Matthew Moravec",
+          "email": "matt.moravec222@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconductor/ctdpathsim/lib/0.99.16"
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/CTDPathSim",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:58:59.981761+00:00",
+      "content": "# Removed Packages\nA list of packages removed from Bioconductor along\nwith their last-available landing pages.\n## Packages deprecated in Bioconductor 3.23 (to be removed in 3.24)\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.23\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\n## Packages removed with Bioconductor 3.22 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\nWorkflow Packages:\n## Packages removed with Bioconductor 3.21 release\nSoftware Packages:\nNote:\n[zlibbioc](/packages/3.19/bioc/html/zlibbioc.html)\nis deprecated but will be given an extra 6 months\n(removed in 3.22) to allow multiple dependencies to adapt.\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.20 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.19 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.18 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.17 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.16 release\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.15 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.14 release\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.13 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.12 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.11 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.10 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.9 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.8 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.7 release\nSoftware Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.6 release\nSoftware Packages:\nExperimental Data Packages:\n## Packages removed with Bioconductor 3.5 release\nSoftware Packages:\nExperimental Data Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.4 release\nSoftware Packages:\nExperimental Data Packages:\n## Packages removed with Bioconductor 3.3 release\nNo packages were removed with this release.\n17 packages were marked as deprecated, to be removed in the next release.\n## Packages removed with Bioconductor 3.2 release\nNo packages were removed with this release.\n## Packages removed with Bioconductor 3.1 release\n## Packages removed with Bioconductor 3.0 release\n## Packages removed with Bioconductor 2.14 release\n## Packages removed with Bioconductor 2.13 release\n## Packages removed with Bioconductor 2.12 release\n## Packages removed with Bioconductor 2.11 release\n## Packages removed with Bioconductor 2.10 release\n## Packages removed with Bioconductor 2.9 release\n## Packages removed with Bioconductor 2.8 release\n## Packages removed with Bioconductor 2.7 release\n## Packages removed with Bioconductor 2.6 release\n## Packages removed with Bioconductor 2.5 release\n## Packages removed with Bioconductor 2.4 release\n## Packages removed with Bioconductor 2.3 release\n## Packages removed with Bioconductor 2.2 release\n## Packages removed with Bioconductor 2.1 release\n## Packages removed with Bioconductor 2.0 release\n## Packages removed with Bioconductor 1.9 release\n## Packages removed with Bioconductor 1.8 release\n## Packages removed with Bioconductor 1.7 release"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/CTDPathSim",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:59:02.378335+00:00"
+    }
+  ]
+}

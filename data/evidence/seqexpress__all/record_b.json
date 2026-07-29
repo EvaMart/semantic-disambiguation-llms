@@ -1,0 +1,130 @@
+{
+  "case_id": "seqexpress__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/seqexpress/app/1.3.2",
+    "created_at": "2025-04-02T12:46:08.502320",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:11:14.668858",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/seqexpress/app/1.3.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "seqexpress",
+      "type": "app",
+      "version": [
+        "1.3.2"
+      ],
+      "label": [
+        "SeqExpress"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.seqexpress.com/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Comprehensive analysis and visualisation package for gene expression experiments. It is used to assign functional enrichment scores to clusters, using a combination of specially developed techniques and general statistical methods. These results can be explored using the in built ontology browsing tool or through the generated web pages."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.seqexpress.com/help.htm#tutorials",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.seqexpress.com/about.htm",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ontology and terminology",
+          "uri": "http://edamontology.org/topic_0089"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ontology visualisation",
+          "uri": "http://edamontology.org/operation_3559"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Enrichment analysis",
+          "uri": "http://edamontology.org/operation_3501"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "69dfc6b26ec017e1a4204f7e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/seqexpress/app/1.3.2"
+  },
+  "evidence": [
+    {
+      "url": "http://www.seqexpress.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:12:19.360762+00:00",
+      "content": "SeqExpress is an integrated analysis and desktop visualisation program for  gene expression experiments.\n### What's new\n[SeqExpress 1.3 is available](seqexpress131.exe)\n. This is the first release to support the integration of heterogeneous information about gene function, gene expression and chromosome location. Linked visualisations are provided to allow for the\n[visual exploration](help/views.htm)\nof expression experiments, chromosome features, ontology graphs, hierarchies, clusters and probabilistic models. SeqExpress can also be used to create\n[models](help/clustering.htm#model)\nand\n[graphs](help/graphgeneration.htm)\nwhich can be used to identify complex features within the data (e.g. to identify genes which have both a similar expression profile and are located on the same part of a chromosome).\n[On line help is available](help.htm)\n.\n<help/MainViewer.htm>\nThe\n[current version of SeqExpress](download.htm#client)\nincludes tools for the building and partitioning of ontology based graphs, the identification of mixture modes and updated visualisations. The\n[standard SeqExpress release](download.htm#client)\nis a 6MB download. An optional\n[shared data and annotation server](download.htm#main)\nis available, which integrates with the Gene Expression Omnibus.\nIf you wish to use specialised ontologies with SeqExpress then\n[SeqExplorer, an open-source ontology visualisation and manipulation tool](download.htm#seqexplorer)\n, is provided.\n# OVERVIEW\nSeqExpress can be freely disseminated to anyone with no restrictions or fees associated with it's usage. Email based support for the software is provided free of charge by the author. SeqExpress runs as a standalone application, an optional server is available to support project working.\nThe SeqExpress gene expression application suite provides: a\n[number of clustering and analysis](#clustering)\ntechniques; integrated\n[gene expression and analysis result visualisations](#visualisations)\n,\n[integration with the Gene Expression Omnibus](#integration)\n; and an optional\n[data sharing architecture](#datasharing)\n. SeqExpress is free, user-friendly and runs under Windows.\n# VISUALISATIONS\nA number of\n[visual tools](help/views.htm)\nare provided for: the direct examination of\n[gene expression data;](help/expressionViews.htm)\nrepresentation of\n[gene expression variance](help/varianceViews.htm)\n;\n[hierarchical and model-based category](help/modelgraphviews.htm)\nvisualisers; the\n[results of the clustering algorithms](help/clusterviews.htm)\n;\n[genome feature visualisations](help/genomeView.htm)\n; and the\n[visual exploration of ontologies](help/ontologyviews.htm)\n[.](help/clusterviews.htm)\n### Expression Data  Visualisations\nTools are provided for visualising gene expression data, these include\n[parallel coordinate plots](help/expressionViews.htm#project)\n,\n[n-dimensional scatter plots](help/expressionViews.htm#scatter)\nand\n[histograms](help/expressionViews.htm#histogram)\n. Table based views are also provide for\n[editing lists of genes](help/geneViews.htm#geneeditor)\n, displaying related\n[gene annotations and experimental results](help/geneViews.htm#genetable)\n.\n###\n### Gene Variance Visualisations\nTools are provided for visualisation the variance that occurs within gene expression profiles. This variance can either be defined as being the variance across replicate experiments or can be based on a\n[model](help/clustering.htm#model)\n. In the current beta the implementation of these visualisations is incomplete.\n###\n### Analysis Visualisations\nVisualisations are provided to explore the results of both\n[hierarchical analysis](help/modelgraphviews.htm#hier)\nand\n[probability model analysi](help/modelgraphviews.htm#prob)\ns.\n###\n### Cluster Visualisations\nVisual tools are provided for both the examination of the results of a cluster analysis (\n[intra-cluster analysis](help/clusterviews.htm#view)\n) and for the comparison of different sets of clusters (\n[inter-cluster analysis](help/clusterviews.htm#compare)\n).\n###\n### Ontology Visualisations\nA number of different  visualisations are provided for the exploration of ontologies, these are available both within SeqExpress or as a\n[separate tool](help/seqexplorer.htm)\n. Matrix, treemap, table and graph based views are supported.\n###\n### Genome Feature Visualisations\nChromosomes (or contigs) and associated features can be explored in SeqExpress. Additionally a genome browsing tool is also available, which uses a variety of different layout/packing options to show the features on a chromosome/contig.\n# ANALYSIS TOOLS\nSeqExpress includes a number of novel clustering algorithms and analysis tools which have been specialized to deal with different types of gene expression data. More information is available in the help pages. A  number of partitioning, hierarchical and probabilistic clustering algorithms are available within SeqExpress, In brief, SeqExpress has inbuilt support for:\n[Cluster discovery and validation](help/clustering.htm#distance)\n. Clusters can be found using a variety of distance measures, once found the clusters can be validated by finding their C-Index (using either the same or different distance measure). The clusters will divide the genes into distinct (non-overlapping) sub sets.\n[Cluster Refinement .](help/refineclusters.htm)\nOnce clusters have been found they can be refined by either looking for enrichment of a predefined category (e.g. do any of the clusters have a particularly high or low concentration of any gene ontology term) or by looking for a mixture of models (e.g. looking for a mixture of normal sub-distributions).\n[Heuristic based](help/clustering.htm#sub)\napproaches are available for the analysis of gene expression experiments. One analysis is available explicity for SAGE experiments, another is provided for discovering correlations between gene expression profiles and gene proximity on a chromosome.\n[Discovering graphs.](help/clustering.htm#graph)\nGraph of genes can be generated that represent either the results of an expression experiment, the proximity of genes to each other on a chromosome or the relationship between known gene functions (as described in an ontology). One set of criteria can be used to define the graph, another can be used to encode lengths to the edges between the connected nodes. These graph can then be partitioned into clusters.\n[Discovering mixtures of models](help/clustering.htm#model)\n. Models and associated gene probabilities can be found using SeqExpress. These models can represent information in an ontology, the location of features on a chromosome or the expression of genes. Once found the models can be used to generate clusters, can be combined together to answer complex questions or can be used as a template for further analysis.\n[Building gene hierarchies](help/hcluster.htm)\n. These will establish a hierarchical structure which represents the differences between the different gene expression profiles. A variety of tools are provided and each differs in terms of speed and descriptive power (SDD is the quickest method, however hierarchical analysis using a complex distance function can be the most descriptive). Additionally some are more suitable for different types and distributions of data (SDD is suitable for SAGE).\n[Data filtering, transforming and constraining](help/DataMenu.htm)\nare supported. Genes can be filtered out of the experiment either by direct manipulation or by specifying a set of numeric values. Rank, log, proportional and normalization data transformation procedures can also be applied to the data sets.\n[Searching](help/searchingOptions.htm)\n. A number of options are available to search the expression profiles (based on keyword, gene ontology term, numeric value, or though an interactive 'what if' tool). Predefined categories of genes (e.g. gene regulation modules) can be also be loaded into the system to aid analysis.\n[Projection techniques](help/Projections.htm)\nare provided to study both co-occurance and co-variance properties of the data sets. Additionally a projection is available to aid in the validation of clusters.\n# DATA INTEGRATION\n<help/geotool.htm>\nThe purpose of the\n[GEO integration tool](help/geotool.htm)\nis to provide a convenient means for the local analysis of remote publicly available experiments. As the tool is designed for convenience, as much of the data retrieving, file parsing and database loading process is automated. Where possible a ‘one-click’ access approach is adopted, so that associated data files (e.g. annotation or platform files) are retrieved automatically and database configuration rules are used for parsing. In situations where choices have to be made (e.g. selection of values in experimental data files, choices on which annotations are required), simple wizards are provided. Information about relationships between the different annotation types is used to provide automatic mappings of identifiers. For example, if a platform file has Unigene identifiers, then the GO  terms for each entry will be resolved at run time (by matching the platform row id to the Unigene cluster, then to the corresponding set of LocusLink ids, and finally to the Gene Ontology terms).\nThe system uses inbuilt rules for the parsing of commonly used annotations, and mappings between identifiers can be edited by the user. Due to the high throughput the local database is continually maintained (through memory parameters, regular defragmentation, statistics calculations and integrity checks).\n# SHARING INFORMATIONn\nSmall groups (up to 5 clients) can share a common SeqExpress server, which acts as a central repository for both annotations and experiment results. The client is available as a separate download, and must run on the same LAN as the server machine. Additionally SeqExpress integrates with R, and as with the SeqExpress server, this can be local or remote.\n_Last updated: 05/July/2008_"
+    },
+    {
+      "url": "http://www.seqexpress.com/help.htm#tutorials",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:12:28.448376+00:00",
+      "content": "**[Introduction to SeqExpress](help/MainViewer.htm)**\n[Genes](help/MainViewer.htm#gene)\n: Groups/clusters of genes can be created using a number of different biological characteristics (proposed gene function, genome location, co-expression).\n[Experiments](help/MainViewer.htm#experiment)\n: Details of different experiments can be viewed. If required the experiment data can be transformed, constrained or filtered. Alternatively a covariance (or co-occurance) analysis can be performed.\n[Models](help/MainViewer.htm#model)\n: Mixtures of models can be used to categorize experiments. These models can be to compare results against a 'reference' set of experiments.\n[Graphs and Hierarchies](help/MainViewer.htm#graph)\n: Graphs and hierarchies of genes can be constructed and edited. These can be used to generate clusters of genes based on function, location or expression.\n[Gene Functions](help/MainViewer.htm#function)\n: Shows details about gene functions (defined using an ontology). The function information can be used in conjunction with other information (e.g. location or expression data) to construct graphs, hierarchies or refine clusters.\n[Gene Locations](help/MainViewer.htm#genome)\n: Genome feature locations on chromosomes/contigs can be used to identify co-regulated genes. This information can be visualised and used to construct both graphs and models.\n**[Visualisations](help/views.htm)**\n[Gene Views:](help/geneViews.htm)\n[Gene Table](help/geneViews.htm#genetable)\ngives information about genes, their individual experiment expression value, associated annotations and any descriptions; and\n[Gene List Editor](help/geneViews.htm#geneeditor)\nallows for the editing of sets of genes\n[Gene Expression Visualisations:](help/expressionViews.htm)\n[Scatter plots](help/expressionViews.htm#scatter)\nare provided for examining covariance (bivariance) between the experimental data sets;\n[Histograms](help/expressionViews.htm#histogram)\nare provided for looking at the distribution of the data; and\n[Parallel projections](help/expressionViews.htm#project)\nto show all the the expression profiles.\n[Gene Variance Visualisations:](help/varianceViews.htm)\n[Gene Spectrums](help/varianceViews.htm#spectrums)\nwhich show the variance that occurs in a single expression experiment; and\n[Gene Clouds](help/varianceViews.htm#clouds)\nwhich can be used to compare the variance that occurs within two experiments\n[Cluster Analysis Visualisations:](help/clusterviews.htm)\n[Cluster comparison](help/clusterviews.htm#compare)\ntool is provided to compare the results of two different cluster analyses or the results of a cluster analysis against a biological relevant categorization (e.g. cell cycle, disease state, regulatory networks information); and\n[Cluster viewers](help/clusterviews.htm)\nare provided to examine differences/similarities between the clusters resulting from an individual analysis/algorithm.\n[Chromosome Location Visualisations:](help/genomeView.htm)\na\n[Genome viewer](help/genomeView.htm)\nfor the visualisation of the position of genetic elements on a chromosome\n[Gene Ontology Visualisations:](help/ontologyviews.htm)\n[TreeMap visualisations](help/ontologyviews.htm#treemap)\nfor examination of scores associated with concepts (e.g. number of assigned instances);\n[Ontology Graph visualisations](help/ontologyviews.htm#graph)\nfor the analysis of interrelationships within the ontology; and\n[Table Visualisations](help/ontologyviews.htm#list)\nfor the viewing and editing of the specific concept details\n[Model and Hierarchy Visualisations:](help/modelgraphviews.htm)\n[Probability Model visualisations](help/modelgraphviews.htm#prob)\nare provided for exploring the results of a mixture model analysis by showing the probabilities of each gene belonging to each model; and\n[Dendograms](help/modelgraphviews.htm#hier)\nare provided for viewing the hierarchical relationships within the data which have been established using one of the hierarchical cluster techniques.\n**[Tools](help/clustering.htm)**\n[Using Models](help/clustering.htm#model)\n: Tools are available for\n[generating models](help/modelgeneration.htm)\n, fitting them to new data sets and\n[generating clusters from them](help/clustering.htm#model)\n.\n[Using Graphs](help/clustering.htm#graph)\nand\n[Hierarchies:](help/clustering.htm#hier)\nTools are available to build both\n[graphs](help/graphgeneration.htm)\nand\n[hierarchies](help/hcluster.htm)\n, these can then be partitioned to generate clusters of genes.\n[Using Heuristics](help/clustering.htm#sub)\n: Specialised workflows are available to identify specific clusters (e.g. SAGE data)\n[Using Distance Measure](help/clustering.htm#distance)\n: Clusters can be derived using a variety of distance based partitioning cluster algorithms.\n[Refining and Validating Clusters:](help/refineclusters.html)\nOnce clusters have been identified they can be refined using functional enrichment or their size and shape can be altered using probababilistic models. Clusters can also be validated by calculating their c-index.\n[Finding Concepts:](help/Projections.htm)\nco-occurance and co-variance projections can be calculated.\n[Transforming Data](help/DataMenu.htm)\n: a variety of options are available for filtering, constraining and transforming the data."
+    }
+  ]
+}

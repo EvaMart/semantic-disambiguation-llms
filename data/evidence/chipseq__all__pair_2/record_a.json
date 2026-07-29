@@ -1,0 +1,138 @@
+{
+  "case_id": "chipseq__all__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/chip-seq/None/None",
+    "created_at": "2025-04-02T15:43:53.613851",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:34:44.159538",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/chip-seq//",
+        "source_url": "https://sourceforge.net/projects/chip-seq"
+      }
+    ],
+    "data": {
+      "name": "chip-seq",
+      "type": null,
+      "version": [],
+      "label": [
+        "chip-seq"
+      ],
+      "links": [],
+      "webpage": [
+        "http://chip-seq.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/chip-seq"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/chip-seq",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The ChIP-Seq software provides methods for the analysis of ChIP-seq data and other types of mass genome annotation data. The most common analysis tasks include positional correlation analysis, peak detection, and genome partitioning into signal-rich and signal-depleted regions."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/chip-seq/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://chip-seq.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:35:37.553529+00:00",
+      "content": "The ChIP-Seq tools have been designed to be simple, fast and highly modular. Each program carries out a well defined data processing procedure that can potentially fit into a pipeline framework.\nAs an internal working format, the ChIP-Seq programs use a compact format called SGA (Simplified Genome Annotation). SGA files are single-line-oriented and tab-delimited text files with the following five mandatory fields:\n* **Sequence name (Char String)**\n* **Feature (Char String)**\n* **Sequence Position (Integer)**\n* **Strand (+/- or 0)**\n* **Read Counts (Integer)**\nAny number of additional fields may be added containing application-specific information.\nThe Chip-Seq programs require SGA files to be sorted by sequence name, position, and strand.\nNote that SGA is a generic format that can be used to represent other genome annotations, e.g. the location of transcription start sites (TSS) or cross-genome conservation scores.\nOrientation-less features will be associated with a strand value of 0.\nTechnically, the programs are fast and are able to carry out data analysis\nacross an entire SGA-formatted data file (which can be several hundreds of MBs) in a few\nminutes, thus allowing high-throughput genomic data analysis.\nThe programs are documented by UNIX style man pages and a README file that explains the installation procedure. The current distribution also contains a number of auxiliary Perl scripts as well as C programs for reformatting and other pre- and post-processing tasks."
+    },
+    {
+      "url": "https://sourceforge.net/projects/chip-seq",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T21:35:39.971022+00:00",
+      "project_metadata": {
+        "description": "The ChIP-Seq software provides methods for the analysis of ChIP-seq data and other types of mass genome annotation data. The most common analysis tasks include positional correlation analysis, peak detection, and genome partitioning into signal-rich and signal-depleted regions.",
+        "sections": [
+          {
+            "text": "Features\nSimple Tools\nFast algorithms\nGeneric methods when possible\nC-programs for elementary procedures\nAuxiliary Perl tools to perform format conversion tasks",
+            "hrefs": []
+          },
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/chip-seq/activity/",
+              "/p/chip-seq/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fchip-seq%2F"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 3.0 (GPLv3)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow ChIP-Seq\nChIP-Seq Web Site",
+            "hrefs": [
+              "http://chip-seq.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof ChIP-Seq!",
+            "hrefs": [
+              "/projects/chip-seq/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nOperating Systems\nBSD\n,\nLinux\nIntended Audience\nAdvanced End Users, Science/Research\nUser Interface\nCommand-line, Web-based\nProgramming Language\nC\n,\nPerl\nDatabase Environment\nFlat-file\nRelated Categories\nPerl Bio-Informatics Software\n,\nC Bio-Informatics Software\nRegistered\n2008-11-06",
+            "hrefs": [
+              "/directory/bio-informatics/c/",
+              "/directory/c/",
+              "/directory/bio-informatics/perl/",
+              "/directory/perl/",
+              "/directory/linux/",
+              "/directory/bsd/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

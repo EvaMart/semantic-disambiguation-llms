@@ -1,0 +1,131 @@
+{
+  "case_id": "dense__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/dense/undefined/None",
+    "created_at": "2026-02-23T16:07:53.915032",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:24:14.097316",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/dense/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "dense",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "DENSE"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioi2.i2bc.paris-saclay.fr/django/denovodb/dense-run/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "DENSE (DE Novo emerged gene SEarch) is a Nextflow pipeline for identifying de novo emerged genes in eukaryotes. It combines phylostratigraphy and genome comparisons and is accessible via a command-line tool and a web server for the filtering step."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Anne Lopes",
+          "email": "anne.lopes@i2bc.paris-saclay.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogeny",
+          "uri": "http://edamontology.org/topic_0084"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "de Novo sequencing",
+          "uri": "http://edamontology.org/operation_3644"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene prediction",
+          "uri": "http://edamontology.org/operation_2454"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d494393fdfaf890bc71"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/dense/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://bioi2.i2bc.paris-saclay.fr/django/denovodb/dense-run/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:47:23.752054+00:00",
+      "content": "### Run the DENSE pipeline\n_**Note:**Due to resource limitations, the interactive web server does not currently execute the\n        phylostratygraphy step of DENSE. Instead, users must provide their own TRG list, which consists in a\n        simple file containing CDS IDs (which can be found in the genome GFF3 file). For the model organisms\n        included in DeNovoDB, users can readily select and download this list, including the option to modify\n        the phylostratum threshold used to define TRGs. Also, please note that this web server is limited to a \n        total upload of 1Gb. If your files are large, we recommend you to use DENSE through command line instead._\n#### Submission form\nFill in the form below to submit a job with DENSE. Fields marked with a star (*) are mandatory."
+    }
+  ]
+}

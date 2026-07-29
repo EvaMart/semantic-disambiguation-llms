@@ -1,0 +1,176 @@
+{
+  "case_id": "iso2l__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/iso2l/app/None",
+    "created_at": "2025-04-02T12:56:01.420636",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:58:37.073977",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/iso2l/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "iso2l",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "iso2l"
+      ],
+      "links": [],
+      "webpage": [
+        "http://blog.binfalse.de/software/iso2l/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Calculates the isotopic distribution of a chemical formula or a amino acid chain."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Chemical formula format",
+          "uri": "http://edamontology.org/format_2035",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Atomic occupancy",
+            "uri": "http://edamontology.org/data_1857"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Raw sequence format",
+          "uri": "http://edamontology.org/format_2571",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein sequence",
+            "uri": "http://edamontology.org/data_2976"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PNG",
+          "uri": "http://edamontology.org/format_3603",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Plot",
+            "uri": "http://edamontology.org/data_2884"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://binfalse.de/software/iso2l/iso2l-usage/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Isotopic distributions calculation",
+          "uri": "http://edamontology.org/operation_3632"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plotting",
+          "uri": "http://edamontology.org/operation_3441"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/iso2l/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://blog.binfalse.de/software/iso2l/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:38:22.663616+00:00",
+      "content": "**iso2l**\n(\n**ˈaisəutuːl**\n, spoken isotool) is an easy to use software to calculate the isotopic distribution of a chemical formula or an amino acid chain.\nIt was first developed in a little group of three student as a project in the third semester of our bioinformatics study at the\n[Martin-Luther-Universität Halle-Wittenberg](http://www.uni-halle.de)\n. This team contained:\n* Martin Scharm\n* Christoph Ruttkies\n* Steffi Dornfeldt\nThe first version from year 2007 was revived in 2011 by myself to delete some bugs and add some special new features. All versions are available in the Download section.\nFeel free to contact one of us or leave a response to this article."
+    },
+    {
+      "url": "https://binfalse.de/software/iso2l/iso2l-usage/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:38:24.844110+00:00",
+      "content": "Usage of iso2l.\n## Input\nTo compute an isotopic distribution of a compound type its chemical formula to the upper text field. The tool is also able to determine the elemental composition from amino acid chains. It tries to guess the type of input, if that fails you can give a hint with the chooser in the upper left corner, see figure 1.\nHere are some samples for input:\n* C2H5OH\n* GluGlyValAsnAspAsnGluGluGlyPhePheSerAlaArg\n* MMAKWLLGLWLAILLVDRPG\n* (C(H)2O)6\n## GUI interaction\n#### Settings\n</wp-content/uploads/2011/05/C100S10-wo-MS.png>\nC100S10 w/o MS mode\nIn the upper left side of the window you’ll find the settings. Top-down and left-right you can define:\nStretch peaks\nScale the peaks, so that the most abundant isotope is 100%\nDisplay Name\nDisplay the components name in the upper right corner of the graphic\nName\nChoose a name for the compound that will be displayed in the graphic.  If you leave this field empty and regardless checked the box to display the name the input string will be displayed\nMS mode and resolution\n</wp-content/uploads/2011/05/C100S10-w-MS.png>\nC100S10 w/ MS mode\nMS mode displays the isotopic pattern as expected by mass spectrometry instruments. Without this mode you'll see a theoretical graphic, each isotope gives a single peak. But MS instruments aren't able to distinguish between two peak with a mass of ±0.000001\n_m/z_\n. If you enable MS mode the tool a peak is converted to a normal distribution, its variance is approximated by the resolution of the MS instrument. You can define the FWHM resolution in the text field. Compare figures 2 and 3, especially look take a look at the peak at ≈1521.7. Without MS mode this peaks is much smaller, because it contains many overlying peaks. With MS mode enabled these peak-distributions support each other.\nMinimum abu.\nChoose the minimum abundance for a peak, other peaks are filtered.\nRound abun. and mass\nHere you can decide how to round the values of a peak. The calculated values are multiplied with these values, rounded to integers and after wards divided.\nAssume for example a peak has a mass of 1.2345 and you choose a round value of 10, the final mass will become $$\\frac{\\lfloor 1.2345 \\cdot 10 \\rceil}{10} = 1.2.$$ A round value of 100 would result in 1.23. Its also possible to choose values <1, so a mass of 12.345 with a round value of 0.1 will result in 10.\n#### Output\nThe results are displayed in form of a table and a graphic. The table contains masses and abundances of each peak. Its initially sorted by abundances, but you can resort the values by clicking the header.\nThe graphic contains a visual feedback of the isotopic cluster. If you hover with your mouse you’ll see the abundance and mass at this point. You can zoom into a specific mass window, just right click on one border of the mass window to show and move to the other boundary before releasing the right button. Of course you can zoom into an area of this area again. Double-click to switch one zoom back, or right-click and choose\n_Full unzoom_\nto get back to the initial zoom level.\n## Export\nThe results can be exported with the buttons in the upper right corner.\n_Copy table_\nwill copy the contents of the table to your clipboard so you can paste them to any editor of your choice.\n_Save graphics_\nwill create an image of the displayed graphic, you can decide where to save it.\nThere are also two shortcuts for saving and copying.\nCtrl+C\nwill copy the table, while\nCtrl+S\nwill save the graphics. So you are able to save a graphic with a fade, see figure 4."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "case_id": "predictor__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/predictor/undefined/None",
+    "created_at": "2025-04-02T12:57:58.480601",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:07:15.879772",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/predictor/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "predictor",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "predictor"
+      ],
+      "links": [],
+      "webpage": [
+        "https://predictor.ncats.io/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Novel Consensus Architecture To Improve Performance of Large-Scale Multitask Deep Learning QSAR Models.\n\nAdvances in the development of high-throughput screening and automated chemistry have rapidly accelerated the production of chemical and biological data, much of them freely accessible through literature aggregator services such as ChEMBL and PubChem. Here, we explore how to use this comprehensive mapping of chemical biology space to support the development of large-scale quantitative structure-activity relationship (QSAR) models. We propose a new deep learning consensus architecture (DLCA) that combines consensus and multitask deep learning approaches together to generate large-scale QSAR models."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Chemistry",
+          "uri": "http://edamontology.org/topic_3314"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Literature and language",
+          "uri": "http://edamontology.org/topic_3068"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Aggregation",
+          "uri": "http://edamontology.org/operation_3436"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8332810e2f3aa0b3bb7cb"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/predictor/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://predictor.ncats.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:26:04.097113+00:00",
+      "content": "**NCATS Predictor**\nis a website for scientific community to obtain\nQSAR\ndata sets and models related to the \n  \t\t\tNCATS projects.  \n  \t\t\tNCATS Predictor allows the simultaneous prediction of different biological activities and physico-chemical properties of compounds. \n  \t\t\tThe service allows to input the different types of structure identifiers: Smiles, SDF files, Images of chemical structures. As output,\n  \t\t\t the service provides predictions from the models calculated for each submitted compound. In addition, the service estimates and reports the applicability domain of each QSAR model. \n  \t\t\t This calculation is performed for each compound with the result that each prediction is annotated with either \"\nIn AD\n\" or \"\nOut of AD\n\", indicating whether one can be confident in the prediction or not. \n  \t\t\tThis service can be used by researchers for virtual screening of drug-like compounds with desirable biological profile as well as for structure optimization of the compound of interest.\nA self-contained instance of NCATS Predictor is available at\n<https://hub.docker.com/r/ncats/predx/?>\nPublication:\n[https://pubs.acs.org/doi/10.1021/acs.jcim.9b00526](https://pubs.acs.org/doi/10.1021/acs.jcim.9b00526)"
+    }
+  ]
+}

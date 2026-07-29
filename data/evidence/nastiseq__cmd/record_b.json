@@ -1,0 +1,68 @@
+{
+  "case_id": "nastiseq__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/nastiseq/cmd/1.0,toolshed/nastiseq/cmd/1.0",
+    "data": {
+      "name": "nastiseq",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "NASTIseq"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Identify cis-NATs using ssRNA-seq."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n.. class:: infomark\n\n**What it does**\n\n  Pairs of RNA molecules transcribed from partially or entirely complementary loci\n  are called cis-natural antisense transcripts (cis-NATs),\n  and they play key roles in the regulation of gene expression in many organisms.\n  A promising experimental tool for profiling sense and antisense transcription\n  is strand-specific RNA sequencing (ssRNA-seq). `NASTIseq`_  is to identify\n  cis-NATs using ssRNA-seq. `NASTIseq`_  is based on model comparison that incorporates\n  the inherent variable efficiency of generating perfectly strand-specific libraries.\n  Applying the method to the ssRNA-seq data from whole root and\n  cell-type specific Arabidopsis libraries confirmed most of\n  the known cis-NAT pairs and identified hundreds of additional cis-NAT pairs.\n\n.. _NASTIseq: https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/\n\n.. class:: infomark\n\n**Inputs**\n\n  ``Annotation file``:  the annotation in `gtf`_ format\n\n  .. _gtf: http://www.ensembl.org/info/website/upload/gff.html\n\n  ``Known pairs``: a table of two  column  matrix,  with  each  row  contains  the\n  names of a known pair of cis-natural antisense transcripts. Example as following::\n\n          AT2G46910       AT2G46915\n          AT3G12250       AT3G12260\n          AT5G50315       AT5G50320\n\n  ``Read count of sense strand``: a table of N by M matrix of read count for reads that mapped\n  to  the  sense  strand.   N  is  the  number  of  gene  loci.   M  is  the\n  number of biological replicates in the sample.  Each\n  rowname must be a unique locus name. Example as following::\n\n          AT1G38440       0       2       0\n          AT1G43171       2       8       1\n          AT1G67670       3       7       0\n\n  ``Read count of antisense strand``: a table of N by M matrix of read count for reads that mapped\n  to  the  antisense  strand.    N  is  the  number  of  gene  loci.   M  is  the\n  number of biological replicates in the sample.  Each\n  rowname must be a unique locus name. Example as following::\n\n          AT1G38440       0       0       0\n          AT1G43171       0       0       0\n          AT1G67670       0       0       2\n\n  Read counts can be obtained using popular software such as `RSamtools`_.\n\n.. _RSamtools: http://bioconductor.org/packages/release/bioc/html/Rsamtools.html\n\n.. class:: infomark\n\n**Outputs**\n\n  ``New pairs``: a table of two  column  matrix,  with  each  row  contains  the\n  names of a new pair of cis-natural antisense transcripts. Example as following::\n\n        AT1G76630       AT1G76640\n        AT2G06045       AT2G06050\n        AT4G30100       AT4G30110\n\n\n  ``New orphans``: a list of new orphan transcripts. Example as following::\n\n        ATMG00030\n        AT5G49440\n        AT2G11240\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c7a22fd3b8acd1a2f9b519"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

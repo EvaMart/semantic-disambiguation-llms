@@ -1,0 +1,69 @@
+{
+  "case_id": "alevin__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/alevin/cmd/1.3.0+galaxy2,toolshed/alevin/cmd/1.3.0+galaxy2",
+    "data": {
+      "name": "alevin",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.3.0+galaxy2"
+      ],
+      "label": [
+        "Alevin"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Quantification and analysis of 3’ tagged-end single-cell sequencing data."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n        Salmon is a lightweight method for quantifying transcript abundance from RNA–seq reads, combining a dual-phase parallel inference algorithm and feature-rich bias models with an ultra-fast read mapping procedure.\n\n        The salmon package contains 4 tools:\n\n            * Index: creates a salmon index\n\n            * Quant: quantifies a sample (Reads or mapping-based)\n\n            * Alevin: Single-cell analysis\n\n            * Quantmerge: Merges multiple quantifications into a single file\n\n        Galaxy divides these four into three separate tools in the IUC toolshed:\n\n            * Salmon quant\n\n            * Salmon quantmerge\n\n            * Alevin\n        \n    \n        Alevin is a tool — integrated with the salmon software — that introduces a family of algorithms for quantification and analysis of 3’ tagged-end single-cell sequencing data. Currently alevin supports the following two major droplet based single-cell protocols:\n\n            * Drop-seq\n\n            * 10x-Chromium v1/2/3\n\n        Alevin works under the same indexing scheme (as salmon) for the reference, and consumes the set of FASTA/Q files(s) containing the Cellular Barcode(CB) + Unique Molecule identifier (UMI) in one read file and the read sequence in the other. Given just the transcriptome and the raw read files, alevin generates a cell-by-gene count matrix (in a fraction of the time compared to other tools).\n\n        Alevin works in two phases. In the first phase it quickly parses the read file containing the CB and UMI information to generate the frequency distribution of all the observed CBs, and creates a lightweight data-structure for fast-look up and correction of the CB. In the second round, alevin utilizes the read-sequences contained in the files to map the reads to the transcriptome, identify potential PCR/sequencing errors in the UMIs, and performs hybrid de-duplication while accounting for UMI collisions. Finally, a post-abundance estimation CB whitelisting procedure is done and a cell-by-gene count matrix is generated.\n\n        For further information regarding the tool and its optional parameters, visit the `Alevin <https://salmon.readthedocs.io/en/latest/alevin.html?highlight=alevin>`__ and `Salmon <https://salmon.readthedocs.io/en/latest/index.html>`__ wikis.\n        \n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c82a3110e2f3aa0b3b8ba1",
+        "67c7a95bd3b8acd1a2f9ba8c"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

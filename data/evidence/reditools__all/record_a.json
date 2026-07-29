@@ -1,0 +1,143 @@
+{
+  "case_id": "reditools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/reditools/None/None",
+    "created_at": "2025-04-02T15:43:22.803013",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:37:43.772555",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/reditools//",
+        "source_url": "https://sourceforge.net/projects/reditools"
+      }
+    ],
+    "data": {
+      "name": "reditools",
+      "type": null,
+      "version": [],
+      "label": [
+        "reditools"
+      ],
+      "links": [],
+      "webpage": [
+        "http://reditools.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/reditools"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/reditools",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "REDItools are python scripts developed with the aim to study RNA editing at genomic scale by next generation sequencing data. RNA editing is a post-transcriptional phenomenon involving the insertion/deletion or substitution of specific bases in precise RNA localizations. In human, RNA editing occurs by deamination of cytosine to uridine (C-to-U) or mostly by the adenosine to inosine (A-to-I) conversion through ADAR enzymes. A-to-I substitutions may have profound functional consequences and have been linked to a variety of human diseases including neurological and neurodegenerative disorders or cancer. NGS technologies offer a unique opportunity to investigate RNA editing. REDItools are simple python scripts conceived to investigate RNA editing at large-scale.\nREDItools are now hosted at https://github.com/BioinfoUNIBA/REDItools."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/reditools/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://reditools.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:55:06.995993+00:00",
+      "content": "### REDItools (Thispageisunderrevision…pleasebepatient!)\nREDItools are\npython\nscripts\ndeveloped\nwith\n  the\naim\nto\nstudy\nRNA\n  editing\nat\ngenomic\nscale by\nnext\ngeneration\nsequencing\ndata.\nRNA\n  editing\nis\na post-\ntranscriptional\nphenomenon\ninvolving\nthe\ninsertion\n/\ndeletion\nor\nsubstitution\nof\nspecific\nbases\nin precise RNA\nlocalizat\nions\n.\nIn human, RNA editing\noccurs\nby\ndeamination\nof\ncytosine\nto uridine (C-to-U) or\nmostly\nby the adenosine to inosine (A-to-I)\nconversion\nthroug\nh\nADAR\nenzymes\n.\nA-to-I\nsubstitutions\nmay\nhave\nprofound\nfunctional\nconsequences\nand\nhave\nbeen\nlinked\nto a\nvariety\nof human\ndiseases\nincluding\nneurological\nan\nd\n  neurodegenerative\ndisorders\nor\ncancer\n.\nNext\ngeneration\nsequencing\ntechnologies\noffer\nthe\nunique\nopportunity\nto\ninvestigate\nin\ndepth\nRNA editing\neven\nthough\nno\ndedicated\nsoftware\nhas\nbeen\nreleased\nup to\nnow\n. REDItools are\nsimple\npython\nscripts\nconceived\nto\n  facilitate the\ninvestigation\nof RNA editing\nat\nlarge-scale and\ndevoted\nto\nresearch\ngroups\nthat\nwould\nto\nexplore\nsuch\nphenomenon\nin\nown\ndata\nbut\ndon’t\nhave\nsufficient\nbioinformatics\nskills\n.\nThey\nwork\non\nmain\noperating\nsystems\n, can\nhandle\nreads\nfrom\nwhatever\nplatform\nin the standard BAM format and\nimplement\na\nvariety\nof\nfilters\n. REDItools\nenable\nthe\nanalysis\nof RNA editing\nat\nthree\nlevels\n:\n1.\n**REDItoolDnaRna.py**\n:\ncompares\nRNA-\nSeq\nand DNA-\nSeq\ndata from the\nsame\nsample;\n2.\n**REDItoolKnown.py**\n:\nexplores\nknown\nediting\nevents\nin RNA-\nSeq\nexperiments\n;\n3.\n**REDItoolDenovo.py**\n:\npredicts\n_de novo_\nediting\nevents\nusing\nonly\nRNA-\nSeq\ndata.\nREDItools include\nalso\naccessory\nscripts:\n* **FilterTable.py**:filtersin or out positions in REDItooltables;\n* **AnnotateTable.py**:annotatespositions in REDItooltables;\n* **SearchinTable.py**:searchespositions in REDItooltables;\n* **selectPositions.py**:filtersout positions in REDItooltablesaccordingtodifferentcriteria;\n* **REDItoolBlatCorrection.py**:usesBlattodetectreadmappingerrors;\n* **SortTable.py**:sortsan inputtable(new fromversion1.0.3);\n* **SortGFF.py**:sortsan input GFF/GTF file (new fromversion1.0.3);\n* **tableToTabix.py**:convertsan inputtabletotabix(new fromversion1.0.3);\n* **GFFToTabix.py**:convertsan input GFF/GTF totabix(new fromversion1.0.3);\n* **TableToGFF.py**:convertsan input REDItooltableto GFF (new fromversion1.0.3).\n#### Prerequisites\nREDItools\nrequire\npython\n2.6 or 2.7\navailable\nat\npython\n[web-site](http://www.python.org)\n.\nAll\nscripts\nhave\nnot\nbeen\ntested\non\npython\n3.\nTwo\nexternal\nmodules\nneed\nto be\ninstalled\n:\n* pysammoduleversion0.6 or 0.7 (madatory)availableon[Google Code](http://code.google.com/p/pysam/)\n* fishermoduleversion0.1.4 (optional)availableatpython[web-site](http://pypi.python.org/pypi/fisher/)\nREDItools are\nexpected\nto work\non\nunix\n/\nlinux\nbased\noperating\nsystems\nrunning\npython\n2.6+ and\nPysam\n0.6+.\n  Windows\nusers\ncan\nonly\nmanipulate\noutput REDItools\ntables\nsince\na\nPysam\nversion\nfor\nwindows\nin\nnot\nyet\navailable\n.\nTo\nperform\nBlat\ncorrection\nand format\nalignment\nexchange\n(SAM to BAM\n  and vice versa) the\nfollowing\npackages\nshould\nbe\ninstalled\nor\nalready\npresent\nin\nyour\npath\n:\n#### Installation\nEach\nREDItool script can be\nexecuted\nindependently\n. For\nexample\n:\npython\nREDItoolDnaRna.py\n-h\nThe package can\nalso\nbe\ninstalled\nas\n:\ngunzip\nreditools-1.0.x.tar.gz tar –\nxvf\nreditools-1.0.x.tar cd reditools-1.0.x\npython\nsetup.py\ninstall\n#### Fewexamples\nREDItools\nhave\nbeen\nsuccessfully\ntested\non:\n* Mac OS X 10.8.8runningpython2.7.2,Cython0.14.1,Pysam0.6\n       andfisher0.1.4\n* LinuxCentOS6runningpython2.7.2,Cython0.15.1,Pysam0.7 andfisher0.1.4\nREDItoolDnaRna.py\n-i\nrnaseq.bam\n-j\ndnaseq.bam\n-f\nreference.fa\n-o\noutputfolder\nREDItoolKnown.py -i\nrnaseq.bam\n-f\nreference.fa\n-l knownEditingSites.txt REDItoolDenovo.py -i\nrnaseq.bam\n-f\nreference.fa\nA\ntesting\ndataset\ncan be\nfound\n[here](http://srv00.ibbe.cnr.it/reditools/data/testREDItools.tar.gz)\n.\n#### Documentation\nMain\ndocumentation\ncan be\nfound\n[here](http://srv00.ibbe.cnr.it/reditools/)\n.\n  (\nPlease\nnote\nthat\ndocumentation\nis\nunder\nrevision\nand\nnot\ncompletely\nupdated\n.\nSorry\nfor the\ninconvenient\n.\n)\n#### Cite\nIf\nyou\nuse\nour\ntools\nin\nyour\nwork,\nplease\ncite\nus\n:\nPicardi E and Pesole G\n_[REDItools:\n  high-throughputRNA editingdetectionmade easy](http://www.ncbi.nlm.nih.gov/pubmed/23742983)_\nBioinformatics\n2013\n#### License\nREDItools are\nreleased\nunder the\n[MITlicense](http://opensource.org/licenses/mit-license.php)\n.\n#### Contact\nFor\nfurther\ndetails\nor\nbugs\nor\nsuggestions\n,\nplease\ncontact\nErnesto Picardi\nat\nernesto.picardi\nat\ngmail\ndot\ncom"
+    },
+    {
+      "url": "https://sourceforge.net/projects/reditools",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T23:55:09.151829+00:00",
+      "project_metadata": {
+        "description": "REDItools are python scripts developed with the aim to study RNA editing at genomic scale by next generation sequencing data. RNA editing is a post-transcriptional phenomenon involving the insertion/deletion or substitution of specific bases in precise RNA localizations. In human, RNA editing occurs by deamination of cytosine to uridine (C-to-U) or mostly by the adenosine to inosine (A-to-I) conversion through ADAR enzymes. A-to-I substitutions may have profound functional consequences and have been linked to a variety of human diseases including neurological and neurodegenerative disorders or cancer. NGS technologies offer a unique opportunity to investigate RNA editing. REDItools are simple python scripts conceived to investigate RNA editing at large-scale.\nREDItools are now hosted at\nhttps://github.com/BioinfoUNIBA/REDItools",
+        "sections": [
+          {
+            "text": "Features\nRNA editing",
+            "hrefs": []
+          },
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/reditools/activity/feed",
+              "/p/reditools/activity/",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Freditools%2F"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nMIT License",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow reditools\nreditools Web Site",
+            "hrefs": [
+              "http://reditools.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Ratings\n5.0\nout of 5 stars\n★★★★★\n★★★★\n★★★\n★★\n★\n1\n0\n0\n0\n0\nease\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n5\n/ 5\nfeatures\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n5\n/ 5\ndesign\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n5\n/ 5\nsupport\n1 of 5\n2 of 5\n3 of 5\n4 of 5\n5 of 5\n5\n/ 5",
+            "hrefs": []
+          },
+          {
+            "text": "User Reviews\nFilter Reviews:\nAll\nAll\n★★★★★\n★★★★\n★★★\n★★\n★\ntasakis\nPosted 2018-02-23\nAmazing, straightforward tool for RNA editing detection! Great support form the developers.\nRead more reviews >",
+            "hrefs": [
+              "/projects/reditools/reviews/#reviews",
+              "#"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nOperating Systems\nBSD\n,\nLinux\n,\nMac\nIntended Audience\nScience/Research\nProgramming Language\nPython\nRelated Categories\nPython Bio-Informatics Software\nRegistered\n2015-02-23",
+            "hrefs": [
+              "/directory/python/",
+              "/directory/mac/",
+              "/directory/bio-informatics/python/",
+              "/directory/linux/",
+              "/directory/bsd/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

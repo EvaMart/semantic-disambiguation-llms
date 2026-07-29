@@ -1,0 +1,339 @@
+{
+  "case_id": "coconet__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/coconet-binning/cmd/1.1.0,biotools/coconet-viral/cmd/None,bioconda_recipes/coconet-binning/lib/1.1.0,github/CoCoNet/None/1.1.0",
+    "data": {
+      "name": "coconet-binning",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "0.54",
+        "0.3",
+        "0.8",
+        "0.52",
+        "0.4",
+        "1.1.0",
+        "None"
+      ],
+      "label": [
+        "CoCoNet",
+        "coconet-binning"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/Puumanamana/CoCoNet"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/c/coconet-binning/coconet-binning-1.1.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/Puumanamana/CoCoNet",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/c/coconet-binning/coconet-binning-1.1.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "CoCoNet is an efficient deep learning tool for viral metagenome binning.",
+        "Tool for unsupervised contig binning from viral metagenomes.",
+        "A contig binning tool from viral metagenomes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python =3.7",
+        "biopython",
+        "hnswlib",
+        "pysam>=0.16",
+        "pytorch>=1.0",
+        "scikit-learn",
+        "pybind11",
+        "scikit-bio >=0.5.6",
+        "pyyaml",
+        "python-igraph >=0.8",
+        "psutil",
+        "scipy",
+        "h5py",
+        "numpy",
+        "pandas >=1.0"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/coconet-binning/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/coconet-binning/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://github.com/Puumanamana/CoCoNet",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://coconet.readthedocs.io/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Apache 2.0",
+          "url": null
+        },
+        {
+          "name": "Apache-2.0",
+          "url": null
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://choosealicense.com/licenses/apache-2.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Mahdi Belcaid",
+          "email": "mahdi@hawaii.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Cedric",
+          "email": "carisdak@hawaii.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbial ecology",
+          "uri": "http://edamontology.org/topic_3697"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Read binning",
+          "uri": "http://edamontology.org/operation_3798"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "k-mer counting",
+          "uri": "http://edamontology.org/operation_3472"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c8319510e2f3aa0b3baa44"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "CoCoNet",
+        "coconet-viral"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/Puumanamana/CoCoNet",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:02:51.990985+00:00",
+      "repo_metadata": {
+        "id": 193295276,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxOTMyOTUyNzY=",
+        "name": "CoCoNet",
+        "full_name": "Puumanamana/CoCoNet",
+        "private": false,
+        "owner": {
+          "login": "Puumanamana",
+          "id": 39426440,
+          "node_id": "MDQ6VXNlcjM5NDI2NDQw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/39426440?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Puumanamana",
+          "html_url": "https://github.com/Puumanamana",
+          "followers_url": "https://api.github.com/users/Puumanamana/followers",
+          "following_url": "https://api.github.com/users/Puumanamana/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Puumanamana/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Puumanamana/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Puumanamana/subscriptions",
+          "organizations_url": "https://api.github.com/users/Puumanamana/orgs",
+          "repos_url": "https://api.github.com/users/Puumanamana/repos",
+          "events_url": "https://api.github.com/users/Puumanamana/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Puumanamana/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Puumanamana/CoCoNet",
+        "description": "Tool for unsupervised contig binning from viral metagenomes",
+        "fork": false,
+        "url": "https://api.github.com/repos/Puumanamana/CoCoNet",
+        "forks_url": "https://api.github.com/repos/Puumanamana/CoCoNet/forks",
+        "keys_url": "https://api.github.com/repos/Puumanamana/CoCoNet/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Puumanamana/CoCoNet/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Puumanamana/CoCoNet/teams",
+        "hooks_url": "https://api.github.com/repos/Puumanamana/CoCoNet/hooks",
+        "issue_events_url": "https://api.github.com/repos/Puumanamana/CoCoNet/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Puumanamana/CoCoNet/events",
+        "assignees_url": "https://api.github.com/repos/Puumanamana/CoCoNet/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Puumanamana/CoCoNet/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Puumanamana/CoCoNet/tags",
+        "blobs_url": "https://api.github.com/repos/Puumanamana/CoCoNet/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Puumanamana/CoCoNet/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Puumanamana/CoCoNet/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Puumanamana/CoCoNet/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Puumanamana/CoCoNet/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Puumanamana/CoCoNet/languages",
+        "stargazers_url": "https://api.github.com/repos/Puumanamana/CoCoNet/stargazers",
+        "contributors_url": "https://api.github.com/repos/Puumanamana/CoCoNet/contributors",
+        "subscribers_url": "https://api.github.com/repos/Puumanamana/CoCoNet/subscribers",
+        "subscription_url": "https://api.github.com/repos/Puumanamana/CoCoNet/subscription",
+        "commits_url": "https://api.github.com/repos/Puumanamana/CoCoNet/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Puumanamana/CoCoNet/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Puumanamana/CoCoNet/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Puumanamana/CoCoNet/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Puumanamana/CoCoNet/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Puumanamana/CoCoNet/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Puumanamana/CoCoNet/merges",
+        "archive_url": "https://api.github.com/repos/Puumanamana/CoCoNet/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Puumanamana/CoCoNet/downloads",
+        "issues_url": "https://api.github.com/repos/Puumanamana/CoCoNet/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Puumanamana/CoCoNet/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Puumanamana/CoCoNet/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Puumanamana/CoCoNet/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Puumanamana/CoCoNet/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Puumanamana/CoCoNet/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Puumanamana/CoCoNet/deployments",
+        "created_at": "2019-06-23T01:44:58Z",
+        "updated_at": "2026-04-16T09:11:36Z",
+        "pushed_at": "2021-10-22T10:48:07Z",
+        "git_url": "git://github.com/Puumanamana/CoCoNet.git",
+        "ssh_url": "git@github.com:Puumanamana/CoCoNet.git",
+        "clone_url": "https://github.com/Puumanamana/CoCoNet.git",
+        "svn_url": "https://github.com/Puumanamana/CoCoNet",
+        "homepage": "",
+        "size": 7328,
+        "stargazers_count": 18,
+        "watchers_count": 18,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 4,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 4,
+        "watchers": 18,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "CoCoNet documentation\n=====================\n\n.. image:: https://travis-ci.org/Puumanamana/CoCoNet.svg?branch=master\n    :target: https://travis-ci.org/Puumanamana/CoCoNet\n.. image:: https://codecov.io/gh/Puumanamana/CoCoNet/branch/master/graph/badge.svg\n    :target: https://codecov.io/gh/Puumanamana/CoCoNet\n.. image:: https://readthedocs.org/projects/coconet/badge/?version=latest\n    :target: https://coconet.readthedocs.io/\n.. image:: https://api.codacy.com/project/badge/Grade/552eeafebb52496ebb409f421bd4edb6\n    :target: https://www.codacy.com/manual/Puumanamana/CoCoNet?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=Puumanamana/CoCoNet&amp;utm_campaign=Badge_Grade\n.. image:: https://anaconda.org/bioconda/coconet-binning/badges/version.svg\n    :target: https://anaconda.org/bioconda/coconet-binning\n\nCitation\n---------------------------\nCédric G Arisdakessian, Olivia Nigro, Grieg Steward, Guylaine Poisson, Mahdi Belcaid, CoCoNet: An Efficient Deep Learning Tool for Viral Metagenome Binning, Bioinformatics, 2021;, btab213, https://doi.org/10.1093/bioinformatics/btab213\n\nDescription\n-----------\n\nCoCoNet (Composition and Coverage Network) is a binning method for viral metagenomes. It leverages deep learning to abstract the modeling of the k-mer composition and the coverage for binning contigs assembled form viral metagenomic data. Specifically, our method uses a neural network to learn from the metagenomic data a flexible function for predicting the probability that any pair of contigs originated from the same genome. These probabilities are subsequently combined to infer bins, or clusters representing the species present in the sequenced samples. Our approach was specifically designed for diverse viral metagenomes, such as those found in environmental samples (e.g., oceans, soil, etc.).\n\nInstall\n-------\n\nInstall latest PyPi release (recommended)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n.. code-block:: bash\n\n   pip3 install --user numpy\n   pip3 install --user coconet-binning\n\nFor more installation options, see the `documentation <https://coconet.readthedocs.io/getting-started.html>`_\n   \nBasic usage\n-----------\n\nCoCoNet is available as the command line program. For a list of all the options, open a terminal and run:\n\n.. code-block:: bash\n\n    coconet run -h\n\nFor more details, please see the documentation on `ReadTheDocs <https://coconet.readthedocs.io>`_\n\nChecking the installation\n-------------------------\n\nA test dataset is provided in this repository in tests/sim_data. To quickly verify the installation worked, you can simply download the repository and run the test command as follows:\n\n.. code-block:: bash\n\n   git clone https://github.com/Puumanamana/CoCoNet\n   cd CoCoNet\n   make test\n\nContribute\n----------\n\n- Issue Tracker: `github <https://github.com/Puumanamana/CoCoNet/issues>`__\n- Source Code: `github <https://github.com/Puumanamana/CoCoNet>`__\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/coconet-binning/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:02:53.508418+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\ncoconet\n-\nbinning\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\ncoconet\n-\nbinning\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ncoconet\n-\nbinning\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ncoconet\n-\nbinning\n:\n<\ntag\n>\n(see\n[coconet-binning/tags](https://quay.io/repository/biocontainers/coconet-binning?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/coconet-binning/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/coconet-binning/README.html)"
+    },
+    {
+      "url": "https://coconet.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:02:55.412838+00:00",
+      "content": "# CoCoNet documentation\n<https://travis-ci.org/Puumanamana/CoCoNet>\n<https://codecov.io/gh/Puumanamana/CoCoNet>\n<https://coconet.readthedocs.io/>\n<https://www.codacy.com/manual/Puumanamana/CoCoNet?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=Puumanamana/CoCoNet&amp;utm_campaign=Badge_Grade>\n<https://anaconda.org/bioconda/coconet-binning>\n## Citation\nCédric G Arisdakessian, Olivia Nigro, Grieg Steward, Guylaine Poisson, Mahdi Belcaid, CoCoNet: An Efficient Deep Learning Tool for Viral Metagenome Binning, Bioinformatics, 2021;, btab213,\n[https://doi.org/10.1093/bioinformatics/btab213](https://doi.org/10.1093/bioinformatics/btab213)\n## Description\nCoCoNet (Composition and Coverage Network) is a binning method for viral metagenomes. It leverages deep learning to abstract the modeling of the k-mer composition and the coverage for binning contigs assembled form viral metagenomic data. Specifically, our method uses a neural network to learn from the metagenomic data a flexible function for predicting the probability that any pair of contigs originated from the same genome. These probabilities are subsequently combined to infer bins, or clusters representing the species present in the sequenced samples. Our approach was specifically designed for diverse viral metagenomes, such as those found in environmental samples (e.g., oceans, soil, etc.).\n## Install\n### Install latest PyPi release (recommended)\npip3 install --user numpy\npip3 install --user coconet-binning\nFor more installation options, see the\n[documentation](https://coconet.readthedocs.io/getting-started.html)\n## Basic usage\nCoCoNet is available as the command line program. For a list of all the options, open a terminal and run:\nFor more details, please see the documentation on\n[ReadTheDocs](https://coconet.readthedocs.io)\n## Checking the installation\nA test dataset is provided in this repository in tests/sim_data. To quickly verify the installation worked, you can simply download the repository and run the test command as follows:\ngit clone https://github.com/Puumanamana/CoCoNet\ncd\nCoCoNet\nmake\ntest"
+    }
+  ]
+}

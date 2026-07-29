@@ -1,0 +1,69 @@
+{
+  "case_id": "phageterm__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/phageterm/cmd/1.0.11,toolshed/phageterm/cmd/1.0.11,galaxy_metadata/phageterm/cmd/1.0.12",
+    "data": {
+      "name": "phageterm",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.11",
+        "1.0.12"
+      ],
+      "label": [
+        "PhageTerm"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Determine Bacteriophage Termini and Packaging Mode using randomly fragmented NGS data."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nPhageTerm software is a tool to determine phage termini and packaging mode from high throughput sequences\nthat rely on the random fragmentation of DNA (e.g. Illumina TruSeq, but NOT Nextera).\n\n-----\n\n**Methods**\n\nOur methods is based on the detection of biases in the number of reads that start at natural DNA termini compared to elsewhere along the phage genome.\nPreprint manuscript: http://biorxiv.org/content/early/2017/02/16/108100\nSource Code: https://sourceforge.net/projects/phageterm.\n\n-----\n\n**Inputs**\n\n- Raw reads file in fastq format\n- Phage genome in fasta format\n- Raw paired-ends reads file in fastq format (optional)\n- Host genome in fasta format (optional)\n\n-----\n\n**Options**\n\nName of the phage being analyzed by the user (Default: my_phage)\nLength of the seed used for reads in the mapping process (Default: 20)\nLength of the surrounding used to merge close peaks in the analysis process (Default: 20)\nDefine phage target mean coverage (Default: 250)\n\n-----\n\n**Outputs**\n\n- Report (.pdf)\n- Statistical table (.csv)\n- Phage Sequence (.fasta)\n- Cohesive or DTR sequence (.fasta)\n\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e6c2834737f09779337160"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

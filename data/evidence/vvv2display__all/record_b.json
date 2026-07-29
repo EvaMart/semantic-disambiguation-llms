@@ -1,0 +1,552 @@
+{
+  "case_id": "vvv2display__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/vvv2_display/cmd/0.1.10,toolshed/vvv2_display/cmd/0.1.10,biotools/vvv2_display/cmd/0.2.5.0,galaxy_metadata/vvv2_display/cmd/0.2.3.5,github/vvv2_display/None/0.2.3.3,github/vvv2_display/None/0.2.5.0",
+    "data": {
+      "name": "vvv2_display",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.1.9-beta",
+        "0.1.10",
+        "0.1.2-alpha",
+        "0.2.3.9",
+        "0.2.3.8",
+        "0.1.8-beta",
+        "0.2.2",
+        "0.2.3.1",
+        "0.2.3.5",
+        "0.2.3.3",
+        "0.2.3.7",
+        "0.1.5-beta",
+        "v0.1.1-alpha",
+        "0.2.0",
+        "0.1.4-beta",
+        "0.2.1",
+        "0.1.3-beta",
+        "0.2.3.2",
+        "0.2.3.4",
+        "0.1.6-beta",
+        "0.2.4.0",
+        "0.2.5.0",
+        "0.1.7-beta",
+        "0.2.3.6"
+      ],
+      "label": [
+        "vvv2_display: Display SNP proportions and CDS of an assembly in png image",
+        "vvv2_display"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/ANSES-Ploufragan/vvv2_display"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/ANSES-Ploufragan/vvv2_display",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "toolshed",
+        "galaxy_metadata",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Create png file of variants proportions in an assembly/reference including CDS positions using output of vadr 1.5.1 (annotation) and vardict-java 1.8.3 (variant calling).",
+        "Display SNP proportions (vardict outputs), CDS (vadr annotations) of an assembly/genome, coverage depth (samtools depth), in png image and a tsv file, filtering results to summarize analyses (alignment, variant calling, annotation)."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "VCF",
+          "uri": "http://edamontology.org/format_3016",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence variations",
+            "uri": "http://edamontology.org/data_3498"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PNG",
+          "uri": "http://edamontology.org/format_3603",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Annotated text",
+            "uri": "http://edamontology.org/data_3779"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "VCF",
+          "uri": "http://edamontology.org/format_3016",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence variations",
+            "uri": "http://edamontology.org/data_3498"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n[vvv2_display.py]\nAim: Display of SNP proportions, annotations, for an assembly\nin:\n- vardict variant calling output\n- vadr assembly annotations\nout:\n- png file (image of SNP proportion alongside the assembly with CDS positions)\n- txt file with variant calling summary, location in CDS and surround DNA sequence.\n\nusage: vvv2_display.py [-h] [-p FILE] [-f FILE] [-s FILE] [-n FILE] [-r FILE]\n\noptional arguments:\n  -h, --help            show this help message and exit\n  -p FILE, --pass_tbl_f FILE\n                        in: tabular file of vadr annotations, with pass status\n  -f FILE, --fail_tbl_f FILE\n                        in: tabular file of vadr annotations, with fail status\n  -s FILE, --seq_stat_f FILE\n                        in: seq stat file of vadr annotator\n  -n FILE, --vcf_f FILE\n                        in: vcf variant file provided by vardict\n  -r FILE, --png_var_f FILE\n                        out: png file with variant proportions and annotations\n    "
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/ANSES-Ploufragan/vvv2_display/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        },
+        {
+          "name": "GNU General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/gpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Fabrice Touzain",
+          "email": "fabrice.touzain@anses.fr",
+          "maintainer": false,
+          "url": "https://github.com/ANSES-Ploufragan/vvv2_display",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "f.touzain",
+          "email": "fabrice.touzain@anses.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "FTouzain",
+          "email": "fabrice.touzain@anses.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Virology",
+          "uri": "http://edamontology.org/topic_0781"
+        },
+        {
+          "vocabulary": "",
+          "term": "annotation",
+          "uri": "https://github.com/topics/annotation"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioinformatics",
+          "uri": "https://github.com/topics/bioinformatics"
+        },
+        {
+          "vocabulary": "",
+          "term": "display",
+          "uri": "https://github.com/topics/display"
+        },
+        {
+          "vocabulary": "",
+          "term": "variant-calling",
+          "uri": "https://github.com/topics/variant-calling"
+        },
+        {
+          "vocabulary": "",
+          "term": "virus",
+          "uri": "https://github.com/topics/virus"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Base position variability plotting",
+          "uri": "http://edamontology.org/operation_0287"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly visualisation",
+          "uri": "http://edamontology.org/operation_3184"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "699c6e0b4393fdfaf890c3d4",
+        "67e6c2fc4737f0977933722a"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/ANSES-Ploufragan/vvv2_display",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:50:28.342965+00:00",
+      "repo_metadata": {
+        "id": 493997839,
+        "node_id": "R_kgDOHXHPDw",
+        "name": "vvv2_display",
+        "full_name": "ANSES-Ploufragan/vvv2_display",
+        "private": false,
+        "owner": {
+          "login": "ANSES-Ploufragan",
+          "id": 43985978,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQzOTg1OTc4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/43985978?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ANSES-Ploufragan",
+          "html_url": "https://github.com/ANSES-Ploufragan",
+          "followers_url": "https://api.github.com/users/ANSES-Ploufragan/followers",
+          "following_url": "https://api.github.com/users/ANSES-Ploufragan/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ANSES-Ploufragan/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ANSES-Ploufragan/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ANSES-Ploufragan/subscriptions",
+          "organizations_url": "https://api.github.com/users/ANSES-Ploufragan/orgs",
+          "repos_url": "https://api.github.com/users/ANSES-Ploufragan/repos",
+          "events_url": "https://api.github.com/users/ANSES-Ploufragan/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ANSES-Ploufragan/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/ANSES-Ploufragan/vvv2_display",
+        "description": "Create png file of variants proportions in an assembly/reference including CDS positions using output of vadr 1.5.1 (annotation) and vardict-java 1.8.3 (variant calling)",
+        "fork": false,
+        "url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display",
+        "forks_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/forks",
+        "keys_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/teams",
+        "hooks_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/hooks",
+        "issue_events_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/events",
+        "assignees_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/tags",
+        "blobs_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/languages",
+        "stargazers_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/stargazers",
+        "contributors_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/contributors",
+        "subscribers_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/subscribers",
+        "subscription_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/subscription",
+        "commits_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/merges",
+        "archive_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/downloads",
+        "issues_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/labels{/name}",
+        "releases_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/deployments",
+        "created_at": "2022-05-19T09:07:13Z",
+        "updated_at": "2026-02-26T15:23:40Z",
+        "pushed_at": "2026-02-26T15:24:31Z",
+        "git_url": "git://github.com/ANSES-Ploufragan/vvv2_display.git",
+        "ssh_url": "git@github.com:ANSES-Ploufragan/vvv2_display.git",
+        "clone_url": "https://github.com/ANSES-Ploufragan/vvv2_display.git",
+        "svn_url": "https://github.com/ANSES-Ploufragan/vvv2_display",
+        "homepage": "",
+        "size": 5458,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "annotation",
+          "bioinformatics",
+          "display",
+          "variant-calling",
+          "virus"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 1,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "ANSES-Ploufragan",
+          "id": 43985978,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQzOTg1OTc4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/43985978?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ANSES-Ploufragan",
+          "html_url": "https://github.com/ANSES-Ploufragan",
+          "followers_url": "https://api.github.com/users/ANSES-Ploufragan/followers",
+          "following_url": "https://api.github.com/users/ANSES-Ploufragan/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ANSES-Ploufragan/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ANSES-Ploufragan/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ANSES-Ploufragan/subscriptions",
+          "organizations_url": "https://api.github.com/users/ANSES-Ploufragan/orgs",
+          "repos_url": "https://api.github.com/users/ANSES-Ploufragan/repos",
+          "events_url": "https://api.github.com/users/ANSES-Ploufragan/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ANSES-Ploufragan/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "# vvv2_display\n\n# Description\n\nTools to create:\n- a _.png_ image file describing all variants (obtained from vardict-java variant caller) alongside a genome/assembly (to provide) with their proportion (ordinates), with CDS descriptions (obtained from vadr annotator). At the top of the figure can be displayed the coverage depth repartition (if `-o cov_depth_f` option is provided).\n- a _.tsv_ file describing all details of significant variants (according to the proportion threshold chosen by the user, default: 7 percents)\n- [optional] a _.vcf_ file describing all significant variants (according to the proportion threshold)\n\nPython/R scripts and Galaxy wrapper to use them.\n\nIt uses the results of:\n- vadr >= 1.4.1 for annotation (of reference/assembly, tested with vadr 1.6.4 too)\n- vardict-java 1.8.3 for variant calling (of BAM alignement using reference/assembly and reads)\n\n# Programs\n\n- ```vvv2_display.py```: main script running each step of analyses\nThis script can be run independently, once __vvv2__ conda environment is installed and activated.\nType ```./vvv2_display.py``` then enter to get help on how to use it.\n\n- ```PYTHON_SCRIPTS/convert_tbl2json.py```: \nConvert ```vadr``` annotation output .tbl file to json\n\n- ```PYTHON_SCRIPTS/convert_vcffile_to_readablefile.py```: \nConvert ```vardict-java``` variant calling vcf file to human readable txt file\n\n- ```PYTHON_SCRIPTS/correct_multicontig_vardict_vcf.py```: \nCorrect ```vadr``` annotation output .tbl file for contigs positions when the assembly provided is composed of more than one contig.\n\n<!-- - ```R_SCRIPTS/visualize_coverage_depth.R```: -->\n<!-- Create a .png file showing coverage depth alongside the genome, from a bam alignment file. -->\n\n- ```R_SCRIPTS/visualize_snp_v4.R```:\nCreate a .png file showing on the same png figure:\n  - coverage depth repartition alongside the genome/assembly (if `-o cov_depth_d` option provided)\n  - variant proportions alongside the genome/assembly and CDS positions.\n\n# Installation\n\nUse conda environment:\n```\nconda create -n vvv2_display -y\nconda activate vvv2_display\nmamba/conda install -c bioconda -c conda-forge vvv2_display\n```\nPrefer mamba installation if completely new conda environments (faster). Do not mix mamba and conda.\n\nDescription:\n```\nvvv2_display.py -h\n```\n\nTypical usage:\n```bash\nvvv2_display.py -p res_vadr_pass.tsv -f res_vadr_fail.tsv -s res_vadr_seqstat.txt -n res_vardict_all.vcf -r res_vvv2_display.png -u res_vvv2_display_snp_summary.tsv -o cov_depth_f.txt -y -w 10 -x res_vvv2_display_snp_summary.vcf\n```\nwhere:\n  - `res_vadr_pass.tsv` is the 'pass' file of vadr annotation program run on the genome/assembly (__input__)\n  - `res_vadr_fail.tsv` is the 'fail' file of vadr annotation program (__input__)\n  - `res_vadr_seqstat.txt` is the 'seqstat' file of vadr annotation program (__input__)\n  - `res_vardict_all.vcf` is the result of vardict-java variant caller (__input__)\n  - `res_vvv2_display.png` is the name of the main output file (will be created) (__main output__)\n  - `res_vvv2_display_snp_summary.tsv` is the name of the main output file (will be __always__ created, this option __allow to choose its name__) (__main output__)\n  - `cov_depth_f.txt` is the coverage depth by position, provided by `samtools depth` run on the bam alignement file (__optional input__)\n  - `-y` tells to display coverage depth in _linear scale_ (default _log10 scale_) (__optional input__)\n  - `-w 10` tells to set var significant threshold at _10%_ (default _7%_): graphics display all variants, tsv summary will keep only significant ones (representation higher than this threshold) (__optional input__)\n  - `res_vvv2_display_snp_summary.vcf` is the summary of significatn variants in vcf format (__optional output__)\n\n> All other options are for Galaxy wrapper compatibility (these are intermediate temporary files that must appear as parameter for Galaxy wrapper but are not used in a usual command line call)\n\nMinimal usage:\n```bash\nvvv2_display.py -p res_vadr_pass.tsv -f res_vadr_fail.tsv -s res_vadr_seqstat.txt -n res_vardict_all.vcf -r res_vvv2_display.png [-o cov_depth_f.txt]\n```\n\n# Output example\n\nExample is obtained on Turkey Coronavirus sequencing data, with as reference, the first draft assembly.\n\n* png file:\n\n![img/res_vvv2.png](img/res_vvv2.png)\n\n> Dotted vertical dash lines are contig boundaries.\n\n\n* tsv summary file:\n```\nindice\tposition\tposition_ori\tref\talt\tfreq\tgene\tprot\tlseq\trseq\tisHomo*\n1\t6388\t6388\tA\tG\t0.1429\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP3  putative papain-like protease\tGTATGGTCATCAAAATACAT\tGTATTGTAGAAATTGTGATG\tno\n2\t6622\t6622\tA\tG\t0.0833\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP3  putative papain-like protease\tGGAAGCATTGAAATGTGAAC\tGAAGAAAGCTGTTTTTCTTA\tno\n3\t6838\t6838\tA\tG\t0.1429\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP3  putative papain-like protease\tTATAATTTCTGTAGATACTG\tAGTTTGTGACATTTTGTCTA\tno\n4\t7014\t7014\tR\tA\t0.8824\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP3  putative papain-like protease\tCTGATAAATTAACACCTCGT\tTACCGTCATATGGTATAGAC\tno\n5\t7833\t7833\tG\tA\t0.0909\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP4\tATGCACCTGGAGCTTTACCA\tATTGTTTTAATGGTGATAAT\tno\n6\t8110\t8110\tT\tA\t0.0833\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP4\tTAGTACATTCTTTACTGGTG\tAGAACTTATGTTTAATATGG\tno\n7\t9328\t9328\tA\tG\t0.1034\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP5  putative 3C-like proteinase\tCCTACATGGTGAGTTCTATG\tTGCATTACACACTGGAACGG\tno\n8\t13404\t48\tA\tC\t0.1429\tintergene\tintergene\tTTTAGTTGATCTTAGAACGT\tGTTAGTGGGAACATCCAATA\tno\n9\t15255\t1358\tA\tT\t0.0882\t1ab\tsimilar to ORF1ab polyprotein,similar to NSP13:GBSEP:putative helicase\tGTTGTCAATACCGTTAGTAT\tCTGTGGTAATCATAAACCAA\tno\n10\t15319\t1422\tC\tT\t0.0769\t1ab\tsimilar to ORF1ab polyprotein,similar to NSP13:GBSEP:putative helicase\tAGCGAAAATGTTGATGATTT\tTACAGGGCTAATTGTGCTGG\tno\n11\t15326\t1429\tA\tG\t0.08\t1ab\tsimilar to ORF1ab polyprotein,similar to NSP13:GBSEP:putative helicase\tATGTTGATGATTTTAATCAA\tCTAATTGTGCTGGCAGCGAA\tno\n12\t19937\t6040\tG\tA\t0.0714\t1ab\tsimilar to ORF1ab polyprotein,similar to NSP16:GBSEP:putative 2-O-ribose methyltransferase\tAAAATTTATATGACATTGCA\tTAACAGAGACAAGTTGGCAC\tno\n13\t21092\t7195\tT\tC\t0.0811\tS\tsimilar to spike protein\tGTTTCTTATGATTATCAGTG\tTTACGTGGTGATAACACTGG\tno\n14\t25794\t11897\tTT\tAA\t0.0838\t5b\t5b protein\tCTTAACAAAGCAGGACAAGC\tAGGATTAGATTGTGTTTACT\tno\n\n*NB: an homopolymer region is set to 'yes' if there is a succession of at least 3 identical nucleotides.\n     it looks like a restrictive measure, but Ion Torrent and Nanopore sequencing are very bad on such region, so make sure you verify these variants.\n```\n\n# Test set\n\nInput data files to test the program are provided in the __test-data__ directory when you clone the repository of vvv2_display program.\n\nThen you can run one of the following command depending on your expected graphical output.\n\n* if you __don't want coverage depth__ graphical display in the picture or __do not have coverage depth informations__ of your sample:\n```\nvvv2_display.py -p test-data/res2_vadr_pass.tbl -f test-data/res2_vadr_fail.tbl -s test-data/res2_vadr.seqstat -n test-data/res2_vardict.vcf -r test-data/res2_vvv2.png -u test-data/res2_vvv2.tsv\n```\n\n* if you __want coverage depth graphical display__ in the picture (log scale)\n```\nvvv2_display.py -p test-data/res2_vadr_pass.tbl -f test-data/res2_vadr_fail.tbl -s test-data/res2_vadr.seqstat -n test-data/res2_vardict.vcf -o test-data/res2_covdepth.txt -r test-data/res2_vvv2.png -u test-data/res2_vvv2.tsv\n```\n\n* if you __want coverage depth graphical display__ in the picture (normal scale)\n```\nvvv2_display.py -p test-data/res2_vadr_pass.tbl -f test-data/res2_vadr_fail.tbl -s test-data/res2_vadr.seqstat -n test-data/res2_vardict.vcf -o test-data/res2_covdepth.txt -r test-data/res2_vvv2.png -u test-data/res2_vvv2.tsv -y\n```\n\n# Citation\n\nPlease, if you use __vvv2_display__ and publish results, cite:\n- The __article__: Flageul, Alexandre, Edouard Hirchaud, Céline Courtillon, Flora Carnet, Paul Brown, Béatrice Grasland, and Fabrice Touzain. \"vvv2_align_SE, vvv2_align_PE / __vvv2_display__: Galaxy-Based Workflows and Tool Designed to Perform, Summarize and Visualize Variant Calling and Annotation in Viral Genome Assemblies\". _Viruses_. 2025;17:1385. https://doi.org/10.3390/v17101385.\n\nAnd for __vardict-java__ and __vadr__, respectively:\n- Lai, Zhongwu, Aleksandra Markovets, Miika Ahdesmaki, Brad Chapman, Oliver Hofmann, Robert McEwen, Justin Johnson, Brian Dougherty, J. Carl Barrett, and Jonathan R. Dry. “__VarDict__: A Novel and Versatile Variant Caller for next-Generation Sequencing in Cancer Research.” _Nucleic Acids Research_ 44, no. 11 (June 20, 2016): e108–e108. https://doi.org/10.1093/nar/gkw227.\n- Schäffer, Alejandro A., Eneida L. Hatcher, Linda Yankie, Lara Shonkwiler, J. Rodney Brister, Ilene Karsch-Mizrachi, and Eric P. Nawrocki. “__VADR__: Validation and Annotation of Virus Sequence Submissions to GenBank.” _BMC Bioinformatics_ 21, no. 1 (December 2020): 211. https://doi.org/10.1186/s12859-020-3537-3.\n\n# Galaxy wrapper\n\n- ```vvv2_display.xml```:\nAllow Galaxy integration of ```vvv2_display.py```. vvv2_display can be used in Galaxy pipelines.\n> it can be found in the __Galaxy toolshed__ at https://toolshed.g2.bx.psu.edu/repository\n\n# Related Galaxy workflows on workflowhub\n\n* with bwa-mem2 alignment of __Illumina paired-end__ sequencing data (Mi-seq, Nextseq, Novaseq, Hiseq, Iseq):\nhttps://workflowhub.eu/workflows/1738\n* with bwa-mem2 alignment of __Illumina__ or __Proton__ __single-end__ sequencing data:\nhttps://workflowhub.eu/workflows/1739\n* with bwa-mem2 alignment of __Nanopore__ sequencing data (MinION, PromethION, GridION):\nhttps://workflowhub.eu/workflows/1740\n* with minimap2 alignment of __Pacbio__ sequencing data (high quality long reads):\nhttps://workflowhub.eu/workflows/1741\n\n\n# Additional informations / data for upstream programs\n\n* Poster of the program accepted in JOBIM 2025 conference in Bordeaux (France, July 2025), can be found here:\n  [doi: 10.5281/zenodo.16918391](https://zenodo.org/records/16918392) or accessed using these QRcode (A0 pdf, __2.7 MB__):\n\n  ![QRcode_poster](img/QRcode_poster.png)\n  \n\n* Additional vadr database for specific viruses:\n  - Porcin Circo Virus: [doi: 10.5281/zenodo.15065124](https://zenodo.org/records/15065124)\n\n# Fundings\n\n* EMERGEN/EMERGEN2 ANR project involving:\n  - Agence Nationale de Sécurité Sanitaire de l'Alimentation, de l'Environnement et du Travail\n  - Santé Publique France\n* Conseil régional de Bretagne"
+    },
+    {
+      "url": "https://github.com/ANSES-Ploufragan/vvv2_display/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:50:30.594743+00:00",
+      "repo_metadata": {
+        "id": 493997839,
+        "node_id": "R_kgDOHXHPDw",
+        "name": "vvv2_display",
+        "full_name": "ANSES-Ploufragan/vvv2_display",
+        "private": false,
+        "owner": {
+          "login": "ANSES-Ploufragan",
+          "id": 43985978,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQzOTg1OTc4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/43985978?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ANSES-Ploufragan",
+          "html_url": "https://github.com/ANSES-Ploufragan",
+          "followers_url": "https://api.github.com/users/ANSES-Ploufragan/followers",
+          "following_url": "https://api.github.com/users/ANSES-Ploufragan/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ANSES-Ploufragan/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ANSES-Ploufragan/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ANSES-Ploufragan/subscriptions",
+          "organizations_url": "https://api.github.com/users/ANSES-Ploufragan/orgs",
+          "repos_url": "https://api.github.com/users/ANSES-Ploufragan/repos",
+          "events_url": "https://api.github.com/users/ANSES-Ploufragan/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ANSES-Ploufragan/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/ANSES-Ploufragan/vvv2_display",
+        "description": "Create png file of variants proportions in an assembly/reference including CDS positions using output of vadr 1.5.1 (annotation) and vardict-java 1.8.3 (variant calling)",
+        "fork": false,
+        "url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display",
+        "forks_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/forks",
+        "keys_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/teams",
+        "hooks_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/hooks",
+        "issue_events_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/events",
+        "assignees_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/tags",
+        "blobs_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/languages",
+        "stargazers_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/stargazers",
+        "contributors_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/contributors",
+        "subscribers_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/subscribers",
+        "subscription_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/subscription",
+        "commits_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/merges",
+        "archive_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/downloads",
+        "issues_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/labels{/name}",
+        "releases_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/ANSES-Ploufragan/vvv2_display/deployments",
+        "created_at": "2022-05-19T09:07:13Z",
+        "updated_at": "2026-02-26T15:23:40Z",
+        "pushed_at": "2026-02-26T15:24:31Z",
+        "git_url": "git://github.com/ANSES-Ploufragan/vvv2_display.git",
+        "ssh_url": "git@github.com:ANSES-Ploufragan/vvv2_display.git",
+        "clone_url": "https://github.com/ANSES-Ploufragan/vvv2_display.git",
+        "svn_url": "https://github.com/ANSES-Ploufragan/vvv2_display",
+        "homepage": "",
+        "size": 5458,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "annotation",
+          "bioinformatics",
+          "display",
+          "variant-calling",
+          "virus"
+        ],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 1,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "ANSES-Ploufragan",
+          "id": 43985978,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQzOTg1OTc4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/43985978?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ANSES-Ploufragan",
+          "html_url": "https://github.com/ANSES-Ploufragan",
+          "followers_url": "https://api.github.com/users/ANSES-Ploufragan/followers",
+          "following_url": "https://api.github.com/users/ANSES-Ploufragan/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ANSES-Ploufragan/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ANSES-Ploufragan/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ANSES-Ploufragan/subscriptions",
+          "organizations_url": "https://api.github.com/users/ANSES-Ploufragan/orgs",
+          "repos_url": "https://api.github.com/users/ANSES-Ploufragan/repos",
+          "events_url": "https://api.github.com/users/ANSES-Ploufragan/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ANSES-Ploufragan/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 0,
+        "subscribers_count": 1
+      },
+      "readme_content": "# vvv2_display\n\n# Description\n\nTools to create:\n- a _.png_ image file describing all variants (obtained from vardict-java variant caller) alongside a genome/assembly (to provide) with their proportion (ordinates), with CDS descriptions (obtained from vadr annotator). At the top of the figure can be displayed the coverage depth repartition (if `-o cov_depth_f` option is provided).\n- a _.tsv_ file describing all details of significant variants (according to the proportion threshold chosen by the user, default: 7 percents)\n- [optional] a _.vcf_ file describing all significant variants (according to the proportion threshold)\n\nPython/R scripts and Galaxy wrapper to use them.\n\nIt uses the results of:\n- vadr >= 1.4.1 for annotation (of reference/assembly, tested with vadr 1.6.4 too)\n- vardict-java 1.8.3 for variant calling (of BAM alignement using reference/assembly and reads)\n\n# Programs\n\n- ```vvv2_display.py```: main script running each step of analyses\nThis script can be run independently, once __vvv2__ conda environment is installed and activated.\nType ```./vvv2_display.py``` then enter to get help on how to use it.\n\n- ```PYTHON_SCRIPTS/convert_tbl2json.py```: \nConvert ```vadr``` annotation output .tbl file to json\n\n- ```PYTHON_SCRIPTS/convert_vcffile_to_readablefile.py```: \nConvert ```vardict-java``` variant calling vcf file to human readable txt file\n\n- ```PYTHON_SCRIPTS/correct_multicontig_vardict_vcf.py```: \nCorrect ```vadr``` annotation output .tbl file for contigs positions when the assembly provided is composed of more than one contig.\n\n<!-- - ```R_SCRIPTS/visualize_coverage_depth.R```: -->\n<!-- Create a .png file showing coverage depth alongside the genome, from a bam alignment file. -->\n\n- ```R_SCRIPTS/visualize_snp_v4.R```:\nCreate a .png file showing on the same png figure:\n  - coverage depth repartition alongside the genome/assembly (if `-o cov_depth_d` option provided)\n  - variant proportions alongside the genome/assembly and CDS positions.\n\n# Installation\n\nUse conda environment:\n```\nconda create -n vvv2_display -y\nconda activate vvv2_display\nmamba/conda install -c bioconda -c conda-forge vvv2_display\n```\nPrefer mamba installation if completely new conda environments (faster). Do not mix mamba and conda.\n\nDescription:\n```\nvvv2_display.py -h\n```\n\nTypical usage:\n```bash\nvvv2_display.py -p res_vadr_pass.tsv -f res_vadr_fail.tsv -s res_vadr_seqstat.txt -n res_vardict_all.vcf -r res_vvv2_display.png -u res_vvv2_display_snp_summary.tsv -o cov_depth_f.txt -y -w 10 -x res_vvv2_display_snp_summary.vcf\n```\nwhere:\n  - `res_vadr_pass.tsv` is the 'pass' file of vadr annotation program run on the genome/assembly (__input__)\n  - `res_vadr_fail.tsv` is the 'fail' file of vadr annotation program (__input__)\n  - `res_vadr_seqstat.txt` is the 'seqstat' file of vadr annotation program (__input__)\n  - `res_vardict_all.vcf` is the result of vardict-java variant caller (__input__)\n  - `res_vvv2_display.png` is the name of the main output file (will be created) (__main output__)\n  - `res_vvv2_display_snp_summary.tsv` is the name of the main output file (will be __always__ created, this option __allow to choose its name__) (__main output__)\n  - `cov_depth_f.txt` is the coverage depth by position, provided by `samtools depth` run on the bam alignement file (__optional input__)\n  - `-y` tells to display coverage depth in _linear scale_ (default _log10 scale_) (__optional input__)\n  - `-w 10` tells to set var significant threshold at _10%_ (default _7%_): graphics display all variants, tsv summary will keep only significant ones (representation higher than this threshold) (__optional input__)\n  - `res_vvv2_display_snp_summary.vcf` is the summary of significatn variants in vcf format (__optional output__)\n\n> All other options are for Galaxy wrapper compatibility (these are intermediate temporary files that must appear as parameter for Galaxy wrapper but are not used in a usual command line call)\n\nMinimal usage:\n```bash\nvvv2_display.py -p res_vadr_pass.tsv -f res_vadr_fail.tsv -s res_vadr_seqstat.txt -n res_vardict_all.vcf -r res_vvv2_display.png [-o cov_depth_f.txt]\n```\n\n# Output example\n\nExample is obtained on Turkey Coronavirus sequencing data, with as reference, the first draft assembly.\n\n* png file:\n\n![img/res_vvv2.png](img/res_vvv2.png)\n\n> Dotted vertical dash lines are contig boundaries.\n\n\n* tsv summary file:\n```\nindice\tposition\tposition_ori\tref\talt\tfreq\tgene\tprot\tlseq\trseq\tisHomo*\n1\t6388\t6388\tA\tG\t0.1429\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP3  putative papain-like protease\tGTATGGTCATCAAAATACAT\tGTATTGTAGAAATTGTGATG\tno\n2\t6622\t6622\tA\tG\t0.0833\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP3  putative papain-like protease\tGGAAGCATTGAAATGTGAAC\tGAAGAAAGCTGTTTTTCTTA\tno\n3\t6838\t6838\tA\tG\t0.1429\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP3  putative papain-like protease\tTATAATTTCTGTAGATACTG\tAGTTTGTGACATTTTGTCTA\tno\n4\t7014\t7014\tR\tA\t0.8824\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP3  putative papain-like protease\tCTGATAAATTAACACCTCGT\tTACCGTCATATGGTATAGAC\tno\n5\t7833\t7833\tG\tA\t0.0909\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP4\tATGCACCTGGAGCTTTACCA\tATTGTTTTAATGGTGATAAT\tno\n6\t8110\t8110\tT\tA\t0.0833\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP4\tTAGTACATTCTTTACTGGTG\tAGAACTTATGTTTAATATGG\tno\n7\t9328\t9328\tA\tG\t0.1034\t1a\tORF1a,ORF1ab polyprotein [exception ribosomal slippage],NSP5  putative 3C-like proteinase\tCCTACATGGTGAGTTCTATG\tTGCATTACACACTGGAACGG\tno\n8\t13404\t48\tA\tC\t0.1429\tintergene\tintergene\tTTTAGTTGATCTTAGAACGT\tGTTAGTGGGAACATCCAATA\tno\n9\t15255\t1358\tA\tT\t0.0882\t1ab\tsimilar to ORF1ab polyprotein,similar to NSP13:GBSEP:putative helicase\tGTTGTCAATACCGTTAGTAT\tCTGTGGTAATCATAAACCAA\tno\n10\t15319\t1422\tC\tT\t0.0769\t1ab\tsimilar to ORF1ab polyprotein,similar to NSP13:GBSEP:putative helicase\tAGCGAAAATGTTGATGATTT\tTACAGGGCTAATTGTGCTGG\tno\n11\t15326\t1429\tA\tG\t0.08\t1ab\tsimilar to ORF1ab polyprotein,similar to NSP13:GBSEP:putative helicase\tATGTTGATGATTTTAATCAA\tCTAATTGTGCTGGCAGCGAA\tno\n12\t19937\t6040\tG\tA\t0.0714\t1ab\tsimilar to ORF1ab polyprotein,similar to NSP16:GBSEP:putative 2-O-ribose methyltransferase\tAAAATTTATATGACATTGCA\tTAACAGAGACAAGTTGGCAC\tno\n13\t21092\t7195\tT\tC\t0.0811\tS\tsimilar to spike protein\tGTTTCTTATGATTATCAGTG\tTTACGTGGTGATAACACTGG\tno\n14\t25794\t11897\tTT\tAA\t0.0838\t5b\t5b protein\tCTTAACAAAGCAGGACAAGC\tAGGATTAGATTGTGTTTACT\tno\n\n*NB: an homopolymer region is set to 'yes' if there is a succession of at least 3 identical nucleotides.\n     it looks like a restrictive measure, but Ion Torrent and Nanopore sequencing are very bad on such region, so make sure you verify these variants.\n```\n\n# Test set\n\nInput data files to test the program are provided in the __test-data__ directory when you clone the repository of vvv2_display program.\n\nThen you can run one of the following command depending on your expected graphical output.\n\n* if you __don't want coverage depth__ graphical display in the picture or __do not have coverage depth informations__ of your sample:\n```\nvvv2_display.py -p test-data/res2_vadr_pass.tbl -f test-data/res2_vadr_fail.tbl -s test-data/res2_vadr.seqstat -n test-data/res2_vardict.vcf -r test-data/res2_vvv2.png -u test-data/res2_vvv2.tsv\n```\n\n* if you __want coverage depth graphical display__ in the picture (log scale)\n```\nvvv2_display.py -p test-data/res2_vadr_pass.tbl -f test-data/res2_vadr_fail.tbl -s test-data/res2_vadr.seqstat -n test-data/res2_vardict.vcf -o test-data/res2_covdepth.txt -r test-data/res2_vvv2.png -u test-data/res2_vvv2.tsv\n```\n\n* if you __want coverage depth graphical display__ in the picture (normal scale)\n```\nvvv2_display.py -p test-data/res2_vadr_pass.tbl -f test-data/res2_vadr_fail.tbl -s test-data/res2_vadr.seqstat -n test-data/res2_vardict.vcf -o test-data/res2_covdepth.txt -r test-data/res2_vvv2.png -u test-data/res2_vvv2.tsv -y\n```\n\n# Citation\n\nPlease, if you use __vvv2_display__ and publish results, cite:\n- The __article__: Flageul, Alexandre, Edouard Hirchaud, Céline Courtillon, Flora Carnet, Paul Brown, Béatrice Grasland, and Fabrice Touzain. \"vvv2_align_SE, vvv2_align_PE / __vvv2_display__: Galaxy-Based Workflows and Tool Designed to Perform, Summarize and Visualize Variant Calling and Annotation in Viral Genome Assemblies\". _Viruses_. 2025;17:1385. https://doi.org/10.3390/v17101385.\n\nAnd for __vardict-java__ and __vadr__, respectively:\n- Lai, Zhongwu, Aleksandra Markovets, Miika Ahdesmaki, Brad Chapman, Oliver Hofmann, Robert McEwen, Justin Johnson, Brian Dougherty, J. Carl Barrett, and Jonathan R. Dry. “__VarDict__: A Novel and Versatile Variant Caller for next-Generation Sequencing in Cancer Research.” _Nucleic Acids Research_ 44, no. 11 (June 20, 2016): e108–e108. https://doi.org/10.1093/nar/gkw227.\n- Schäffer, Alejandro A., Eneida L. Hatcher, Linda Yankie, Lara Shonkwiler, J. Rodney Brister, Ilene Karsch-Mizrachi, and Eric P. Nawrocki. “__VADR__: Validation and Annotation of Virus Sequence Submissions to GenBank.” _BMC Bioinformatics_ 21, no. 1 (December 2020): 211. https://doi.org/10.1186/s12859-020-3537-3.\n\n# Galaxy wrapper\n\n- ```vvv2_display.xml```:\nAllow Galaxy integration of ```vvv2_display.py```. vvv2_display can be used in Galaxy pipelines.\n> it can be found in the __Galaxy toolshed__ at https://toolshed.g2.bx.psu.edu/repository\n\n# Related Galaxy workflows on workflowhub\n\n* with bwa-mem2 alignment of __Illumina paired-end__ sequencing data (Mi-seq, Nextseq, Novaseq, Hiseq, Iseq):\nhttps://workflowhub.eu/workflows/1738\n* with bwa-mem2 alignment of __Illumina__ or __Proton__ __single-end__ sequencing data:\nhttps://workflowhub.eu/workflows/1739\n* with bwa-mem2 alignment of __Nanopore__ sequencing data (MinION, PromethION, GridION):\nhttps://workflowhub.eu/workflows/1740\n* with minimap2 alignment of __Pacbio__ sequencing data (high quality long reads):\nhttps://workflowhub.eu/workflows/1741\n\n\n# Additional informations / data for upstream programs\n\n* Poster of the program accepted in JOBIM 2025 conference in Bordeaux (France, July 2025), can be found here:\n  [doi: 10.5281/zenodo.16918391](https://zenodo.org/records/16918392) or accessed using these QRcode (A0 pdf, __2.7 MB__):\n\n  ![QRcode_poster](img/QRcode_poster.png)\n  \n\n* Additional vadr database for specific viruses:\n  - Porcin Circo Virus: [doi: 10.5281/zenodo.15065124](https://zenodo.org/records/15065124)\n\n# Fundings\n\n* EMERGEN/EMERGEN2 ANR project involving:\n  - Agence Nationale de Sécurité Sanitaire de l'Alimentation, de l'Environnement et du Travail\n  - Santé Publique France\n* Conseil régional de Bretagne"
+    }
+  ]
+}

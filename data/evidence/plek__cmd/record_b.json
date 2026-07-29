@@ -1,0 +1,136 @@
+{
+  "case_id": "plek__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/plek/cmd/1.2",
+    "created_at": "2025-04-02T11:34:14.043521",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:38:27.626426",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/plek/cmd/1.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "plek",
+      "type": "cmd",
+      "version": [
+        "1.2"
+      ],
+      "label": [
+        "plek"
+      ],
+      "links": [],
+      "webpage": [
+        "https://sourceforge.net/projects/plek"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/plek/files/PLEK.1.2.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://sourceforge.net/projects/plek/files/PLEK.1.2.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Predictor of long non-coding RNAs and mRNAs based on k-mer scheme."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/plek/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/plek/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0-or-later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/plek/cmd/1.2"
+  },
+  "evidence": [
+    {
+      "url": "https://sourceforge.net/projects/plek",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T18:40:38.584817+00:00",
+      "project_metadata": {
+        "description": "INSTALLATION\nPre-requisite:\n1. Linux\n2. C/C++ compiler (i.e. gcc, g++)\n3. Python 2.5.0 or later versions (\nhttp://www.python.org/\n)\nSteps:\n1. Download PLEK.1.2.tar.gz from\nhttps://sourceforge.net/projects/plek/files/\nand decompress it.\n$ tar zvxf PLEK.1.2.tar.gz\n2. Compile PLEK.\n$ cd PLEK.1.2\n$ python PLEK_setup.py\nUSAGE\npython PLEK.py -fasta fasta_file -out output_file -thread number_of_threads\n-minlength min_length_of_sequence -isoutmsg 0_or_1 -isrmtempfile 0_or_1\nExamples:\n1. $ python PLEK.py -fasta PLEK_test.fa -out predicted -thread 10\n2. $ python PLEK.py -fasta PLEK_test.fa -out predicted -thread 10 -minlength 150\nWe upgraded PLEK to PLEKv2.:\nhttps://doi.org/10.1186/s12864-024-10662-y\nAimin Li, Haotian Zhou, Siqi Xiong, et al. PLEKv2: predicting lncRNAs and mRNAs based on intrinsic sequence features and the coding-net model. BMC Genomics 2024, 25(1):756.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/plek/activity/",
+              "/p/plek/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fplek%2F"
+            ]
+          },
+          {
+            "text": "Follow PLEK\nPLEK Web Site",
+            "hrefs": [
+              "http://www.ibiomedical.net/plek/"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof PLEK!",
+            "hrefs": [
+              "/projects/plek/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nRegistered\n2013-11-09",
+            "hrefs": []
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/plek/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:40:45.302890+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nplek\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nplek\n:\n<\ntag\n>\n(see\n[plek/tags](https://quay.io/repository/biocontainers/plek?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/plek/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/plek/README.html)"
+    }
+  ]
+}

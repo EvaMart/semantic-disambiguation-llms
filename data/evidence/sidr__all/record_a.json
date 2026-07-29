@@ -1,0 +1,121 @@
+{
+  "case_id": "sidr__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/sidr/cmd/None",
+    "created_at": "2025-04-02T12:39:46.753479",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:10:39.928783",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/sidr/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "sidr",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SIDR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://sidr.readthedocs.io/en/latest/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tool to filter Next Generation Sequencing (NGS) data based on a chosen target organism. It uses data fron BLAST (or similar classifiers) to train a Decision Tree model to classify sequence data as either belonging to the target organism, or belonging to something else. This classification can be used to filter the data for later assembly."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://sidr.readthedocs.io/en/latest/#documentation",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Janna L. Fierst",
+          "email": "jlfierst@ua.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Taxonomic classification",
+          "uri": "http://edamontology.org/operation_3460"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82abe10e2f3aa0b3b9028"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/sidr/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://sidr.readthedocs.io/en/latest/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:22:45.972532+00:00",
+      "content": "# Welcome to SIDR’s documentation!\nSIDR (Sequence Identification with Decision tRees, pronounced\n_cider_\n) is a tool to filter Next Generation Sequencing (NGS) data based on a chosen target organism. SIDR uses data fron BLAST (or similar classifiers) to train a Decision Tree model to classify sequence data as either belonging to the target organism, or belonging to something else. This classification can be used to filter the data for later assembly.\nThere are two ways to run SIDR. The first, or default, method takes a number of bioinformatics files as input and calculates relevant statistics from them. The second, or custom, method takes a specifically formatted tab-delimited file with your chosen statistics and uses that directly to train the model."
+    },
+    {
+      "url": "https://sidr.readthedocs.io/en/latest/#documentation",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:22:50.024501+00:00",
+      "content": "# Welcome to SIDR’s documentation!\nSIDR (Sequence Identification with Decision tRees, pronounced\n_cider_\n) is a tool to filter Next Generation Sequencing (NGS) data based on a chosen target organism. SIDR uses data fron BLAST (or similar classifiers) to train a Decision Tree model to classify sequence data as either belonging to the target organism, or belonging to something else. This classification can be used to filter the data for later assembly.\nThere are two ways to run SIDR. The first, or default, method takes a number of bioinformatics files as input and calculates relevant statistics from them. The second, or custom, method takes a specifically formatted tab-delimited file with your chosen statistics and uses that directly to train the model."
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "case_id": "bedtools__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bedtools/cmd/2.31.1,bioconda_recipes/bedtools/cmd/2.27.1,bioconda_recipes/bedtools/cmd/2.26.0gx,bioconda_recipes/bedtools/cmd/2.23.0,bioconda_recipes/bedtools/cmd/2.22,biotools/bedtools/cmd/None,biotools/bedtools/suite/None",
+    "data": {
+      "name": "bedtools",
+      "type": [
+        "cmd",
+        "suite"
+      ],
+      "version": [
+        "2.22",
+        "2.31.1",
+        "2.27.1",
+        "2.26.0gx",
+        "2.23.0",
+        "None"
+      ],
+      "label": [
+        "BEDTools",
+        "bedtools"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bedtools.readthedocs.org/",
+        "https://github.com/arq5x/bedtools2"
+      ],
+      "download": [
+        "https://github.com/arq5x/bedtools2/releases/download/v2.22.1/bedtools-2.22.1.tar.gz",
+        "https://github.com/arq5x/bedtools2/releases/download/v2.27.1/bedtools-2.27.1.tar.gz",
+        "https://github.com/arq5x/bedtools2/archive/v2.23.0.tar.gz",
+        "https://github.com/arq5x/bedtools2/releases/download/v2.26.0/bedtools-2.26.0.tar.gz",
+        "https://github.com/arq5x/bedtools2/releases/download/v2.31.1/bedtools-2.31.1.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/arq5x/bedtools2",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/arq5x/bedtools2/releases/download/v2.22.1/bedtools-2.22.1.tar.gz",
+        "https://github.com/arq5x/bedtools2/releases/download/v2.27.1/bedtools-2.27.1.tar.gz",
+        "https://github.com/arq5x/bedtools2/archive/v2.23.0.tar.gz",
+        "https://github.com/arq5x/bedtools2/releases/download/v2.26.0/bedtools-2.26.0.tar.gz",
+        "https://github.com/arq5x/bedtools2/releases/download/v2.31.1/bedtools-2.31.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A swiss army knife for genome arithmetic.  https://github.com/arq5x/bedtools2.",
+        "A powerful toolset for genome arithmetic.",
+        "BEDTools is an extensive suite of utilities for comparing genomic features in BED format."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "zlib"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics",
+        "bedtools"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bedtools/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bedtools/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://bedtools.readthedocs.io/en/latest/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "GPL v2",
+          "url": null
+        },
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Bedtools Discussion Forum",
+          "email": null,
+          "maintainer": false,
+          "url": "https://groups.google.com/forum/?fromgroups#!forum/bedtools-discuss",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/operation_2429"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7a7aed3b8acd1a2f9b7a3"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://bedtools.readthedocs.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:39:12.162163+00:00",
+      "content": "# Tutorial\n* We have developed a fairly comprehensive[tutorial](http://quinlanlab.org/tutorials/bedtools/bedtools.html)that demonstrates both the basics, as well as some more advanced examples of how bedtools can help you in your research. Please have a look.\n* Robert Aboukhalil has developed[sandbox.bio](https://sandbox.bio/)an excellent, web-based playground for the bedtools tutorial and other widely-used genomics tools.\n# Important notes\n* As of version 2.28.0, bedtools now supports the CRAM format via the use of[htslib](https://github.com/samtools/htslib). Specify the reference genome associated with your CRAM file via the CRAM_REFERENCE environment variable. Bedtools will look for this environment variable when it needs to access sequence data from the CRAM file (e.g.,bamtofastq).\n* With the exception of BAM files,bedtoolsassumes all input files are TAB delimited.\n* bedtoolsalso assumes that all input files use UNIX line endings.\n* Unless you use the-sortedoption,bedtoolscurrently does not support chromosomes larger than 512Mb\n* When using the -sorted option with files whose chromosomes are not lexicographically sorted (e.g., sort -k1,1 -k2,2n for BED files), one must provide a genome file (-g) defining the expected chromosome order.\n* bedtoolsrequires that chromosome naming schemes are identical in files that you are comparing (e.g., ‘chr1’ in one file and ‘1’ in another won’t work).\n* .fai files may be used as genome (-g) files.\n# Interesting Usage Examples\nIn addition, here are a few examples of how bedtools has been used for genome research. If you have interesting examples, please send them our way and we will add them to the list.\n# Performance\nAs of version 2.18,\nbedtools\nis substantially more scalable thanks to improvements we have made in the algorithm used to process datasets that are pre-sorted\nby chromosome and start position. As you can see in the plots below, the speed and memory consumption scale nicely\nwith sorted data as compared to the poor scaling for unsorted data. The current version of bedtools intersect is as fast as (or slightly faster) than the\nbedops\npackage’s\nbedmap\nwhich uses a similar algorithm for sorted data.  The plots below represent counting the number of intersecting alignments from exome capture BAM files against CCDS exons.\nThe alignments have been converted to BED to facilitate comparisons to\nbedops\n. We compare to the bedmap\n--ec\noption because similar error checking is enforced by\nbedtools\n.\nNote: bedtools could not complete when using 100 million alignments and the R-Tree algorithm used for unsorted data owing to a lack of memory.\n<_images/speed-comparo.png>\n<_images/memory-comparo.png>\nCommands used:\n# bedtools sorted\n$ bedtools intersect\n\\\n-a ccds.exons.bed -b aln.bam.bed\n\\\n-c\n\\\n-sorted\n# bedtools unsorted\n$ bedtools intersect\n\\\n-a ccds.exons.bed -b aln.bam.bed\n\\\n-c\n# bedmap (without error checking)\n$ bedmap --echo --count --bp-ovr\n1\n\\\nccds.exons.bed aln.bam.bed\n# bedmap (no error checking)\n$ bedmap --ec --echo --count --bp-ovr\n1\n\\\nccds.exons.bed aln.bam.bed\n# Brief example\nLet’s imagine you have a BED file of ChiP-seq peaks from two different\nexperiments. You want to identify peaks that were observed in\n_both_\nexperiments\n(requiring 50% reciprocal overlap) and for those peaks, you want to find to\nfind the closest, non-overlapping gene. Such an analysis could be conducted\nwith two, relatively simple bedtools commands.\n# intersect the peaks from both experiments.\n# -f 0.50 combined with -r requires 50% reciprocal overlap between the\n# peaks from each experiment.\n$ bedtools intersect -a exp1.bed -b exp2.bed -f\n0\n.50 -r > both.bed\n# find the closest, non-overlapping gene for each interval where\n# both experiments had a peak\n# -io ignores overlapping intervals and returns only the closest,\n# non-overlapping interval (in this case, genes)\n$ bedtools closest -a both.bed -b genes.bed -io > both.nearest.genes.txt\n# License\nbedtools is freely available under a GNU Public License (Version 2).\nPlease enable JavaScript to view the\n[comments powered by Disqus.](http://disqus.com/?ref_noscript)\n[comments powered by](http://disqus.com)"
+    },
+    {
+      "url": "https://github.com/arq5x/bedtools2",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:39:15.530027+00:00",
+      "repo_metadata": {
+        "id": 15059334,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNTA1OTMzNA==",
+        "name": "bedtools2",
+        "full_name": "arq5x/bedtools2",
+        "private": false,
+        "owner": {
+          "login": "arq5x",
+          "id": 72291,
+          "node_id": "MDQ6VXNlcjcyMjkx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/72291?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/arq5x",
+          "html_url": "https://github.com/arq5x",
+          "followers_url": "https://api.github.com/users/arq5x/followers",
+          "following_url": "https://api.github.com/users/arq5x/following{/other_user}",
+          "gists_url": "https://api.github.com/users/arq5x/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/arq5x/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/arq5x/subscriptions",
+          "organizations_url": "https://api.github.com/users/arq5x/orgs",
+          "repos_url": "https://api.github.com/users/arq5x/repos",
+          "events_url": "https://api.github.com/users/arq5x/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/arq5x/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/arq5x/bedtools2",
+        "description": "bedtools - the swiss army knife for genome arithmetic",
+        "fork": false,
+        "url": "https://api.github.com/repos/arq5x/bedtools2",
+        "forks_url": "https://api.github.com/repos/arq5x/bedtools2/forks",
+        "keys_url": "https://api.github.com/repos/arq5x/bedtools2/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/arq5x/bedtools2/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/arq5x/bedtools2/teams",
+        "hooks_url": "https://api.github.com/repos/arq5x/bedtools2/hooks",
+        "issue_events_url": "https://api.github.com/repos/arq5x/bedtools2/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/arq5x/bedtools2/events",
+        "assignees_url": "https://api.github.com/repos/arq5x/bedtools2/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/arq5x/bedtools2/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/arq5x/bedtools2/tags",
+        "blobs_url": "https://api.github.com/repos/arq5x/bedtools2/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/arq5x/bedtools2/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/arq5x/bedtools2/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/arq5x/bedtools2/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/arq5x/bedtools2/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/arq5x/bedtools2/languages",
+        "stargazers_url": "https://api.github.com/repos/arq5x/bedtools2/stargazers",
+        "contributors_url": "https://api.github.com/repos/arq5x/bedtools2/contributors",
+        "subscribers_url": "https://api.github.com/repos/arq5x/bedtools2/subscribers",
+        "subscription_url": "https://api.github.com/repos/arq5x/bedtools2/subscription",
+        "commits_url": "https://api.github.com/repos/arq5x/bedtools2/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/arq5x/bedtools2/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/arq5x/bedtools2/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/arq5x/bedtools2/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/arq5x/bedtools2/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/arq5x/bedtools2/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/arq5x/bedtools2/merges",
+        "archive_url": "https://api.github.com/repos/arq5x/bedtools2/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/arq5x/bedtools2/downloads",
+        "issues_url": "https://api.github.com/repos/arq5x/bedtools2/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/arq5x/bedtools2/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/arq5x/bedtools2/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/arq5x/bedtools2/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/arq5x/bedtools2/labels{/name}",
+        "releases_url": "https://api.github.com/repos/arq5x/bedtools2/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/arq5x/bedtools2/deployments",
+        "created_at": "2013-12-09T21:18:03Z",
+        "updated_at": "2026-05-13T14:07:46Z",
+        "pushed_at": "2025-03-11T19:16:43Z",
+        "git_url": "git://github.com/arq5x/bedtools2.git",
+        "ssh_url": "git@github.com:arq5x/bedtools2.git",
+        "clone_url": "https://github.com/arq5x/bedtools2.git",
+        "svn_url": "https://github.com/arq5x/bedtools2",
+        "homepage": "",
+        "size": 48705,
+        "stargazers_count": 1035,
+        "watchers_count": 1035,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 295,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 285,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 295,
+        "open_issues": 285,
+        "watchers": 1035,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 295,
+        "subscribers_count": 55
+      },
+      "readme_content": "![shamalamadingdong](https://github.com/arq5x/bedtools2/blob/master/docs/bedtools.swiss.png \"foo\")\n\nbedtools - the swiss army knife for genome arithmetic         \n=====================================================\n\n[Download current version](https://github.com/arq5x/bedtools2/releases/latest)\n\n[Documentation](http://bedtools.readthedocs.org)\n\n[Cheat-sheet from Ilya Levantis](https://gist.github.com/ilevantis/6d6ecf8718a5803acff736c2dffc933e)\n\nSummary\n-------\nCollectively, the bedtools utilities are a swiss-army knife of tools for a wide-range of genomics analysis tasks. The most widely-used tools enable genome arithmetic: that is, set theory on the genome. For example, bedtools allows one to intersect, merge, count, complement, and shuffle genomic intervals from multiple files in widely-used genomic file formats such as BAM, BED, GFF/GTF, VCF.\n\nWhile each individual tool is designed to do a relatively simple task (e.g., intersect two interval files), quite sophisticated analyses can be conducted by combining multiple bedtools operations on the UNIX command line.\n\nPerformance\n-----------\nAs of version 2.18, ``bedtools`` is substantially more scalable thanks to improvements we have made in the algorithm used to process datasets that are pre-sorted\nby chromosome and start position. As you can see in the plots below, the speed and memory consumption scale nicely\nwith sorted data as compared to the poor scaling for unsorted data. The current version of bedtools intersect is as fast as (or slightly faster) than the ``bedops`` package's ``bedmap`` which uses a similar algorithm for sorted data.  The plots below represent counting the number of intersecting alignments from exome capture BAM files against CCDS exons.\nThe alignments have been converted to BED to facilitate comparisons to ``bedops``. We compare to the bedmap ``--ec`` option because similar error checking is enforced by ``bedtools``.\n\n\n**Note:** bedtools could not complete when using 100 million alignments and the R-Tree algorithm used for unsorted data.\n\n\n![Speed Comparison](http://bedtools.readthedocs.org/en/latest/_images/speed-comparo.png)\n![Memory Comparison](http://bedtools.readthedocs.org/en/latest/_images/memory-comparo.png)\n\n\nDetails\n-------\nFirst created through urgency and adrenaline by Aaron Quinlan Spring 2009. \nMaintained by the Quinlan Laboratory at the University of Virginia.\n\n1. **Lead developers**:           Aaron Quinlan, Hao Hou, Brent Pedersen, Neil Kindlon\n2. **Significant contributions**: John Marshall, Assaf Gordon, Royden Clark, Ryan Dale\n3. **Repository**:                https://github.com/arq5x/bedtools2\n4. **Stable releases**:           https://github.com/arq5x/bedtools2/releases\n5. **Documentation**:             http://bedtools.readthedocs.org\n6. **License**:                   Released under MIT license\n\n\nCitation\n--------\n*Please cite the following article if you use BEDTools in your research*:\n  * Quinlan AR and Hall IM, 2010. BEDTools: a flexible suite of utilities for comparing genomic features. Bioinformatics. 26, 6, pp. 841–842. \n\nAlso, if you use *pybedtools*, please cite the following.\n  * Dale RK, Pedersen BS, and Quinlan AR. Pybedtools: a flexible Python library for manipulating genomic datasets and annotations. Bioinformatics (2011). doi:10.1093/bioinformatics/btr539\n\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bedtools/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:39:16.797857+00:00",
+      "content": "2.31.1-3\n,\n2.31.1-2\n,\n2.31.1-1\n,\n2.31.1-0\n,\n2.31.0-3\n,\n2.31.0-2\n,\n2.31.0-1\n,\n2.31.0-0\n,\n2.30.0-3\n,\n2.31.1-3\n,\n2.31.1-2\n,\n2.31.1-1\n,\n2.31.1-0\n,\n2.31.0-3\n,\n2.31.0-2\n,\n2.31.0-1\n,\n2.31.0-0\n,\n2.30.0-3\n,\n2.30.0-2\n,\n2.30.0-1\n,\n2.30.0-0\n,\n2.29.2-0\n,\n2.29.1-1\n,\n2.29.1-0\n,\n2.29.0-3\n,\n2.29.0-2\n,\n2.29.0-1\n,\n2.29.0-0\n,\n2.28.0-0\n,\n2.27.1-9\n,\n2.27.1-8\n,\n2.27.1-7\n,\n2.27.1-6\n,\n2.27.1-5\n,\n2.27.1-4\n,\n2.27.1-3\n,\n2.27.1-2\n,\n2.27.1-1\n,\n2.27.1-0\n,\n2.27.0-4\n,\n2.27.0-3\n,\n2.27.0-2\n,\n2.27.0-1\n,\n2.27.0-0\n,\n2.26.0-0\n,\n2.26.0gx-4\n,\n2.26.0gx-3\n,\n2.26.0gx-2\n,\n2.26.0gx-1\n,\n2.26.0gx-0\n,\n2.25.0-5\n,\n2.25.0-4\n,\n2.25.0-3\n,\n2.25.0-2\n,\n2.25.0-1\n,\n2.25.0-0\n,\n2.24.0-0\n,\n2.23.0-7\n,\n2.23.0-6\n,\n2.23.0-5\n,\n2.23.0-4\n,\n2.23.0-3\n,\n2.23.0-2\n,\n2.23.0-1\n,\n2.23.0-0\n,\n2.22-7\n,\n2.22-6\n,\n2.22-5\n,\n2.22-4\n,\n2.22-3\n,\n2.22-2\n,\n2.22-1\n,\n2.22-0\n,\n2.20.1-2\n,\n2.20.1-1\n,\n2.20.1-0\n,\n2.19.1-2\n,\n2.19.1-1\n,\n2.19.1-0\n,\n2.17.0-0\n,\n2.16.2-1\n,\n2.16.2-0"
+    },
+    {
+      "url": "http://bedtools.readthedocs.io/en/latest/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:39:18.794813+00:00",
+      "content": "# Tutorial\n* We have developed a fairly comprehensive[tutorial](http://quinlanlab.org/tutorials/bedtools/bedtools.html)that demonstrates both the basics, as well as some more advanced examples of how bedtools can help you in your research. Please have a look.\n* Robert Aboukhalil has developed[sandbox.bio](https://sandbox.bio/)an excellent, web-based playground for the bedtools tutorial and other widely-used genomics tools.\n# Important notes\n* As of version 2.28.0, bedtools now supports the CRAM format via the use of[htslib](https://github.com/samtools/htslib). Specify the reference genome associated with your CRAM file via the CRAM_REFERENCE environment variable. Bedtools will look for this environment variable when it needs to access sequence data from the CRAM file (e.g.,bamtofastq).\n* With the exception of BAM files,bedtoolsassumes all input files are TAB delimited.\n* bedtoolsalso assumes that all input files use UNIX line endings.\n* Unless you use the-sortedoption,bedtoolscurrently does not support chromosomes larger than 512Mb\n* When using the -sorted option with files whose chromosomes are not lexicographically sorted (e.g., sort -k1,1 -k2,2n for BED files), one must provide a genome file (-g) defining the expected chromosome order.\n* bedtoolsrequires that chromosome naming schemes are identical in files that you are comparing (e.g., ‘chr1’ in one file and ‘1’ in another won’t work).\n* .fai files may be used as genome (-g) files.\n# Interesting Usage Examples\nIn addition, here are a few examples of how bedtools has been used for genome research. If you have interesting examples, please send them our way and we will add them to the list.\n# Performance\nAs of version 2.18,\nbedtools\nis substantially more scalable thanks to improvements we have made in the algorithm used to process datasets that are pre-sorted\nby chromosome and start position. As you can see in the plots below, the speed and memory consumption scale nicely\nwith sorted data as compared to the poor scaling for unsorted data. The current version of bedtools intersect is as fast as (or slightly faster) than the\nbedops\npackage’s\nbedmap\nwhich uses a similar algorithm for sorted data.  The plots below represent counting the number of intersecting alignments from exome capture BAM files against CCDS exons.\nThe alignments have been converted to BED to facilitate comparisons to\nbedops\n. We compare to the bedmap\n--ec\noption because similar error checking is enforced by\nbedtools\n.\nNote: bedtools could not complete when using 100 million alignments and the R-Tree algorithm used for unsorted data owing to a lack of memory.\n<_images/speed-comparo.png>\n<_images/memory-comparo.png>\nCommands used:\n# bedtools sorted\n$ bedtools intersect\n\\\n-a ccds.exons.bed -b aln.bam.bed\n\\\n-c\n\\\n-sorted\n# bedtools unsorted\n$ bedtools intersect\n\\\n-a ccds.exons.bed -b aln.bam.bed\n\\\n-c\n# bedmap (without error checking)\n$ bedmap --echo --count --bp-ovr\n1\n\\\nccds.exons.bed aln.bam.bed\n# bedmap (no error checking)\n$ bedmap --ec --echo --count --bp-ovr\n1\n\\\nccds.exons.bed aln.bam.bed\n# Brief example\nLet’s imagine you have a BED file of ChiP-seq peaks from two different\nexperiments. You want to identify peaks that were observed in\n_both_\nexperiments\n(requiring 50% reciprocal overlap) and for those peaks, you want to find to\nfind the closest, non-overlapping gene. Such an analysis could be conducted\nwith two, relatively simple bedtools commands.\n# intersect the peaks from both experiments.\n# -f 0.50 combined with -r requires 50% reciprocal overlap between the\n# peaks from each experiment.\n$ bedtools intersect -a exp1.bed -b exp2.bed -f\n0\n.50 -r > both.bed\n# find the closest, non-overlapping gene for each interval where\n# both experiments had a peak\n# -io ignores overlapping intervals and returns only the closest,\n# non-overlapping interval (in this case, genes)\n$ bedtools closest -a both.bed -b genes.bed -io > both.nearest.genes.txt\n# License\nbedtools is freely available under a GNU Public License (Version 2).\nPlease enable JavaScript to view the\n[comments powered by Disqus.](http://disqus.com/?ref_noscript)\n[comments powered by](http://disqus.com)"
+    }
+  ]
+}

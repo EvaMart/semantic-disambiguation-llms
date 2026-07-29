@@ -1,0 +1,122 @@
+{
+  "case_id": "fastme__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/fastme/cmd/2.1.4.2,galaxy_metadata/fastme/cmd/2.0.0,bioconda_recipes/fastme/cmd/2.1.6.1,toolshed/fastme/cmd/2.1.4.2,toolshed/fastme/cmd/2.0.0,bioconda_recipes/fastme/cmd/2.1.6.3,galaxy_metadata/fastme/cmd/2.1.6.3+galaxy0",
+    "data": {
+      "name": "fastme",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2.1.6.3+galaxy0",
+        "2.1.4.2",
+        "2.1.6.1",
+        "2.1.6.3",
+        "2.0.0"
+      ],
+      "label": [
+        "FastME",
+        "fastme"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.atgc-montpellier.fr/fastme/binaries.php"
+      ],
+      "download": [
+        "https://gite.lirmm.fr/atgc/FastME/-/archive/v2.1.6.1/FastME-v2.1.6.1.tar.gz",
+        "https://gite.lirmm.fr/atgc/FastME/-/archive/v2.1.6.3/FastME-v2.1.6.3.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://gite.lirmm.fr/atgc/FastME/-/archive/v2.1.6.1/FastME-v2.1.6.1.tar.gz",
+        "https://gite.lirmm.fr/atgc/FastME/-/archive/v2.1.6.3/FastME-v2.1.6.3.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A comprehensive, accurate and fast distance-based phylogeny inference program.",
+        "Distance-based inference of phylogenetic trees."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/fastme/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/fastme/README.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n.. class:: infomark\n\n**FastME** version 2.1.5 http://www.atgc-montpellier.fr/fastme\n\n.. class:: infomark\n\n**Galaxy integration** Provided by Southgreen & Andres Gwendoline (Institut Français de Bioinformatique) & Marcon Valentin (IFB & INRA)\n\n.. class:: infomark\n\n**Support** For any questions about Galaxy integration, please send an e-mail to alexis.dereeper@ird.fr\n\n-----\n\n\n############\nFastME 2.0\n############\n\n-----------\nDescription\n-----------\n\nComprehensive, accurate and fast distance-based phylogeny inference program\n\nFastME provides distance algorithms to infer phylogenies. It's based on balanced minimum evolution, which is the very principle of NJ.\n\nFastME included Nearest Neighbor Interchange (NNI) and also Subtree Pruning and Regrafting (SPR), while remaining as fast as NJ and providing a number of facilities: distance estimation for DNA and proteins with various models and options, bootstrapping, and parallel computations.\n\nFor further informations, please visit FastME website_\n\n.. _website: http://www.atgc-montpellier.fr/fastme/usersguide.php\n\n\n------------\nDependencies\n------------\nFASTME\n        fastme_ 2.1.5 , Conda version\n\n.. _fastme: https://anaconda.org/bioconda/fastme\n\n\n---------------------------------------------------\n\n---------------\nWorking example\n---------------\n\nInput files\n===========\n\n**Phylip file**::\n\n\n  4   120\n  Orangutan   CCAAACGACA TTTCATATGC TGTCATTTCT GAAGATATGA GACAAGTGAG CTGTCCGGAA\n  Gorilla     CCAAACAACA TTTCATGTGC TGTCATTTCT GAAGATATGA GACAAGTGAG CTCTCCGAAA\n  Human       CCAAACAACA TTTCATGTGC TGTCATTTCT GAAGATAAGA GACAAGTGAG CTCTCCGAAA\n  Chimp       CCAAACAACA TTTCATGTGC TGTCATTTCT GAAGATATGA GACAAGTGAG CTCTCCGAAA\n\n              CCAACATATC AGACATATGT GAATTTCAAT TATTGTACGG GCATCCTGGG CTCTCAAAGT\n              CCAAGATATC AGACATTTAT GAATTTCAAT TATTGTACGG GCATCCTGGG CTCTCAAAGT\n              CCAAGATACC AGACATTTGT GAATTTCAAT TATTGTACTG GCATCCTGGG CTCTCAAAGT\n              CCAAGATATC AGACATTTAT GAATTTCAAT TATTGTACTG GCATCCTGGG CTCTCAAAGT\n\n\n\nParameters\n==========\n\n::\n\n  Output name: Newick tree\n  Evolutionary model : TN93\n  Distance method : BIONJ\n\n\nOutput file\n===========\n\n**Newick tree**::\n\n    ((Gorilla:0.005755,Orangutan:0.020680):0.001063,Human:0.006655,Chimp:0.002132);\n\n-----\n\nOPTIONS\n=======\n\n\n  -i file, --input_data=file\n        The input data file contains sequence alignment(s) or a distance matrix(ces).\n\n  -u input_tree_file, --user_tree=input_tree_file\n        FastME may use an existing topology available in the input user tree file which corresponds to the input dataset.\n\n  -o output_tree_file, --output_tree=output_tree_file\n        FastME will write the infered tree into the output tree file.\n\n  -O output_matrix_file, --output_matrix=output_matrix_file\n        Use output matrix file option if you want FastME to write the distances\n        matrix computed from the input alignment in the output matrix file.\n\n  -I output_information_file, --output_info=output_information_file\n        Use this option if you want FastME to write information\n        about its execution in the output information file.\n\n  -B output_bootstrap_trees_file, --output_boot=output_bootstrap_trees_file\n        Use this option if you want FastME to write bootstrap trees\n        in the bootstrap trees file.\n\n  -a, --append\n        Use this option to append results to existing output files (if any).\n        By default output files will be overwritten.\n\n  -m method, --method=method\n        FastME computes a tree using a distance algorithm.\n        You may choose this method from:\n        TaxAdd_(B)alME, TaxAdd_(O)LSME, B(I)ONJ (default),\n        (N)J or (U)NJ.\n\n  -d model, --dna=model\n        Use this option if your input data file contains DNA sequences alignment(s).\n        You may also indicate the evolutionary [model] which can be choosen from:\n        (p)-distance, R(Y) symmetric, (R)Y, (J)C69, (K)2P, F8(1), F8(4) (default), (T)N93, (L)ogDet.\n\n  -p model, --protein=model\n        Use this option if your input data file contains protein sequences alignment(s).\n        You may also indicate the evolutionary [model] which can be choosen from:\n        (p)-distance, (F)81 like, (L)G (default), (W)AG, (J)TT, Day(h)off, (D)CMut, (C)pRev,\n        (M)tREV, (R)tREV, HIV(b), H(I)Vw or FL(U).\n\n  -r, --remove_gap\n        Use this option to completely remove any site which has a gap in\n        any sequence. By default, FastME is doing pairwise deletion of gaps.\n\n  -e, --equilibrium\n        The equilibrium frequencies for DNA are always estimated by counting\n        the occurence of the nucleotides in the input alignment.\n        For amino-acid sequences, the equilibrium frequencies are estimated\n        using the frequencies defined by the substitution model.\n        Use this option if you whish to estimate the amino-acid frequencies\n        by counting their occurence in the input alignment.\n\n  -g alpha, --gamma=alpha\n       Use this option if you wish to have gamma distributed rates across sites.\n       By default, FastME runs with no gamma variation.\n       If running FastME with gamma distributed rates across sites, the [alpha] default value is 1.0.\n       Only helpful when the input data file contains sequences alignment(s).\n\n  -n NNI, --nni=NNI\n        Use this option to do [NNI] tree topology improvement.\n        You may choose the [NNI] type from:\n        NNI_(B)alME (default) or NNI_(O)LS.\n\n  -s, --spr\n        Use this option to do SPR tree topology improvement.\n\n  -w branch, --branch_length=branch\n        Use this option to indicate the branch length to assign to the tree.\n        Only helpful when not improving the tree topology (no NNI nor SPR).\n        You may choose the branch length from:\n        (B)alLS (default), (O)LS or (n)one. (n)one is only available with BIONJ, NJ or UNJ.\n\n  -D datasets, --datasets=datasets\n        Use this option to indicate the number of datasets in your input\n        data file. Default value is 1.\n\n  -b replicates, --bootstrap=replicates\n        Use this option to indicate the number of replicates FastME will\n        do for bootstrapping. Default value is 0.\n        Only helpful when the input data file contains sequences alignment(s).\n\n  -z seed, --seed=seed\n        Use this option to initialize randomization with seed value. Only helpful when bootstrapping.\n\n  -c  Use this option if you want FastME only to compute distance matrix.\n        Only helpful when the input data file contains sequences alignment(s).\n\n  -T number_of_threads, --nb_threads=number_of_threads\n        Use this option to set the number of threads to use.\n        Default number of threads is 4.\n\n  -v value, --verbose=value\n        Sets the verbose level to value [0-3]. Default value is 0\n\n  -V, --version\n        Prints the FastME version.\n\n  -h, --help  Display this usage.\n\n\n    "
+        },
+        {
+          "type": "general",
+          "url": "http://www.atgc-montpellier.fr/fastme/binaries.php",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPLv3",
+          "url": null
+        },
+        {
+          "name": "GPL-3.0-only",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c8278b10e2f3aa0b3b73a5",
+        "67c8276d10e2f3aa0b3b72a8"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://www.atgc-montpellier.fr/fastme/binaries.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:22:20.652952+00:00",
+      "content": "Une nouvelle version du site de la plateforme de bioinformatics de montpellier va bientôt sera en ligne le 15 juin 2026.\nUn aperçu du nouveau site est d'ores et déjà visible sur\n[https://website.atgc-montpellier.fr](https://website.atgc-montpellier.fr)\nATGC, Montpellier Bioinformatics Platform will migrate to a new plateform on June 15, 2026.\nTry our new website now :\n[https://website.atgc-montpellier.fr](https://website.atgc-montpellier.fr)\n## FastME 2.0: a comprehensive, accurate and fast distance-based phylogeny inference program.\nLefort V., Desper R., Gascuel O.\nFastME provides distance algorithms to infer phylogenies. FastME is based on balanced minimum evolution, which is the very principle of NJ. FastME improves over NJ by performing topological moves using fast, sophisticated algorithms. The first version of FastME only included Nearest Neighbor Interchange (NNI). The new 2.0 version also includes Subtree Pruning and Regrafting (SPR), while remaining as fast as NJ and providing a number of facilities: distance estimation for DNA and proteins with various models and options, bootstrapping, and parallel computations.\n#### FastME is now available on[GitLab](https://gite.lirmm.fr/atgc/FastME/).\n### Files in the package\n* Executable files for Linux, Mac OS and Windows systems. These binaries use PHYLIP like or command line interface, options are described in the[user's quide](http://www.atgc-montpellier.fr/fastme/usersguide.php).\n* Source code.\n* Example datasets.\n* The manual (pdf format).\n### Copyright 2002-2007 Rick Desper, Olivier Gascuel\n### Copyright 2007-2015 Olivier Gascuel, Vincent Lefort\nFastME is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.\nFastME is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\nSee the\n[GNU General Public License](http://www.gnu.org/copyleft/gpl.html)\nfor more details."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fastme/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:22:23.258733+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nfastme\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nfastme\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nfastme\n:\n<\ntag\n>\n(see\n[fastme/tags](https://quay.io/repository/biocontainers/fastme?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/fastme/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/fastme/README.html)"
+    }
+  ]
+}

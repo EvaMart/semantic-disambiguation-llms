@@ -1,0 +1,127 @@
+{
+  "case_id": "dimont__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/dimont/cmd/None",
+    "created_at": "2025-04-02T11:56:04.844375",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:31:24.037064",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/dimont/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "dimont",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Dimont"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.jstacs.de/index.php/Dimont"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Dimont is a universal tool for de-novo motif discovery. Dimont has successfully been applied to ChIP-seq, ChIP-exo and protein-binding microarray (PBM) data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.jstacs.de/api/index.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.jstacs.de/index.php/Acknowledgements",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-on-chip",
+          "uri": "http://edamontology.org/topic_3179"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence motif discovery",
+          "uri": "http://edamontology.org/operation_0238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827b910e2f3aa0b3b7543"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/dimont/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.jstacs.de/index.php/Dimont",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:21:07.187081+00:00",
+      "content": "by Jan Grau, Stefan Posch, Ivo Grosse, and Jens Keilwagen\nDimont is a universal tool for de-novo motif discovery. Dimont has successfully been applied to ChIP-seq, ChIP-exo and protein-binding microarray (PBM) data.\nWe provide Dimont as a public web-server, a web-application that can be installed in a local Galaxy server, and as a command line program.\n## Paper\nIf you use Dimont, please cite\nJ. Grau, S. Posch, I. Grosse, and J. Keilwagen.\n[A general approach for discriminative de-novo motif discovery from high-throughput data](http://nar.oxfordjournals.org/content/early/2013/09/19/nar.gkt831)\n.\n_Nucleic Acids Research_\n, 41(21):e197, 2013. doi: \n10.1093/nar/gkt831\n## Dimont web-server\nDimont is available as a public web-server at\n[galaxy.informatik.uni-halle.de](http://galaxy.informatik.uni-halle.de)\n.\n## Dimont @ Galaxy toolshed\nDimont,\n[DimontPredictor](/index.php/Dimont#DimontPredictor)\n,\n[DimontGenomeScan](/index.php/Dimont#DimontGenomeScan)\n, and a\n[data extraction](/index.php/Dimont#Data_preparation)\ntool are also available from the\n[Galaxy tool shed](http://toolshed.g2.bx.psu.edu)\nin repository\n[dimont_motif_discovery](http://toolshed.g2.bx.psu.edu/view/grau/dimont_motif_discovery)\n. From the toolshed, all tools can be installed with minimal effort from the Galaxy admin interface.\n## Dimont @ Chipster\nDimont is also provided with\n[Chipster](http://chipster.csc.fi)\nstarting from Chipster release 2.11.\n## Download\nDimont is implemented in Java using Jstacs. You can download the command line application as a\n[Jar](http://www.jstacs.de/download.php?which=Dimont)\n.\nIn addition, we provide the\n[Jar of the Galaxy web-application](http://www.jstacs.de/download.php?which=DimontWeb)\nfor installing it in your local\n[Galaxy](http://getgalaxy.org)\nserver.\nDimont will be part of the next public release of the Jstacs library.\n## Running the command line application\nFor running the command line application, Java v1.6 or later is required.\nThe arguments of the command line application have the following meaning:\nname\ncomment\ntype\nhome\nHome directory (The path to the directory containing the input file. Output files are written to this directory as well., default = ./)\nString\ndata\nInput file (The file name of the file containing the input sequences in annotated FastA format (see below))\nString\ninfix\nInfix (a infix to be used for all output files (model, sequence logos, predicted binding sites))\nString\nposition\nPosition tag (The tag for the position information in the FastA-annotation of the input file)\nString\nvalue\nValue tag (The tag for the value information in the FastA-annotation of the input file)\nString\nsd\nStandard deviation (The standard deviation of the position distribution centered at the position specified by the position tag, valid range = [1.0, 10000.0], default = 75.0)\nDouble\nweightingFactor\nWeighting factor (The value for weighting the data; either a value between 0 and 1, or a description relative to the standard deviation (e.g. +4sd), default = 0.2)\nDouble\nstarts\nStarts (The number of pre-optimization runs., valid range = [1, 100], default = 20)\nInteger\nmotifWidth\nInitial motif width (The motif width that is used initially, may be adjusted during optimization., valid range = [1, 50], default = 15)\nInteger\nmotifOrder\nMarkov order of motif model (The Markov order of the model for the motif., valid range = [0, 3], default = 0)\nInteger\nbgOrder\nMarkov order of background model (The Markov order of the model for the background sequence and the background sequence, -1 defines uniform distribution., valid range = [-1, 5], default = -1)\nInteger\ness\nEquivalent sample size (Reflects the strength of the prior on the model parameters., valid range = [0.0, Infinity], default = 4.0)\nDouble\ndelete\nDelete BSs from profile (A switch for deleting binding site positions of discovered motifs from the profile before searching for futher motifs., default = true)\nBoolean\nthreads\nCompute threads (The number of threads that are use to evaluate the objective function and its gradient., valid range = [1, 128], OPTIONAL)\nInteger\nInput sequences must be supplied in an annotated FastA format. In the annotation of each sequence, you need to provide a value that reflects the confidence that this sequence is bound by the factor of interest. Such confidences may be peak statistics (e.g., number of fragments under a peak) for ChIP data or signal intensities for PBM data. In addition, you need to provide an anchor position within the sequence. In case of ChIP data, this anchor position could for instance be the peak summit. For instance, an annotated FastA file for ChIP-exo data comprising sequences of length 100 centered around the peak summit could look like:\n> peak: 50; signal: 515\nggccatgtgtatttttttaaatttccac...\n> peak: 50; signal: 199\nGGTCCCCTGGGAGGATGGGGACGTGCTG...\n...\nwhere the anchor point is given as 50 for the first two sequences, and the confidence amounts to 515 and 199, respectively. The FastA comment may contain additional annotations of the format\nkey1 : value1; key2: value2;....\n. We also provide an\n[example](http://www.jstacs.de/downloads/dimont-example.fa)\ninput file.\nAccordingly, you would need to set the parameter \"position\" to\npeak\nand the parameter \"value\" to\nsignal\nfor the input file.\nFor the initial motif width and the number of pre-optimization runs, we provide default values that worked well in our studies on ChIP and PBM data. However, you may want adjust these parameters to meet your prior information.\nThe parameter \"motifOrder\" sets the order of the inhomogeneous Markov model used for modeling the motif. If this parameter is set to\n0\n, you obtain a position weight matrix (PWM) model. If it is set to\n1\n, you obtain a weight array matrix (WAM) model. You can set the order of the motif model to at most\n3\n.\nThe parameter \"bgOrder\" sets the order of the homogeneous Markov model used for modeling positions not covered by a motif. If this parameter is set to\n-1\n, you obtain a uniform distribution, which worked well for ChIP data. For PBM data, orders of up to\n4\nresulted in an increased prediction performance in our case studies. The maximum allowed value is\n5\n.\nThe parameter \"weightingFactor\" defines the proportion of sequences that you expect to be bound by the targeted factor with high confidence. For ChIP data, the default value of\n0.2\ntypically works well. For PBM data, containing a large number of unspecific probes, this parameter should be set to a lower value, e.g. 0.01.\nThe \"ess\" reflects the strength of the influence of the prior on the model parameters, where higher values smooth out the parameters to a greater extent.\nThe parameter \"delete\" defines if BSs of already discovered motifs should be deleted, i.e., \"blanked out\", from the sequence before searching for futher motifs.\nUsing the parameter \"threads\" you can set the number of threads that are used by Dimont. If you do not provide a value for this parameter, all available threads are used.\nFor instance, you can start Dimont on the\n[example](http://www.jstacs.de/downloads/dimont-example.fa)\ninput file by calling\njava -jar Dimont.jar home=./ data=dimont-example.fa infix=example position=peak value=signal threads=2\nusing a PWM as motif model, a uniform distribution as background model and two threads for optimization.\nFor larger data sets, the standard memory allocation of Java may not be sufficient. You can increase the amount of RAM allocated by the virtual machine using the VM parameters\n-Xms\nand\n-Xmx\n. To start Dimont using initially 512MB and a maximum of 2GB of RAM, you call\njava -Xms512M -Xmx2G -jar Dimont.jar home=./ data=dimont-example.fa infix=example position=peak value=signal threads=2\n## Data preparation\nWe provide a\n[Perl script](http://www.jstacs.de/downloads/extract_data.pl)\nfor generating an annotated FastA file in the format required by Dimont from chromosome sequences and a BED file.\nThe chromosome sequences should be provided in a directory containing one FastA file for each chromosome, where the filename should match the chromosome identifier of the BED file with extension\n.fa\n. For instance, if chromosome 1 is identified as\nchr1\nin the BED file, the corresponding sequence should be available in a file\nchr1.fa\n.\nThe complete list of parameters of this Perl script is\nperl extract_data.pl <chromDir> <bedfile> <chromcol> <poscol> <widthcol> <statcol> <outfile>\n   \n   <chromDir>: the directory containing the chromosome FastAs (as \n               typically downloaded from UCSC as \"chromFa\"): one FastA per\n               chromosome, one sequence per file\n   <bedfile>:  the file containing the peaks in tabular format, \n               e.g., bed, gff, narrowPeak\n   <chromcol>: the column of <bedfile> containing the chromosome\n   <poscol>:   the column of <bedfile> containing the position relative to\n               the chromosome start\n   <widthcol>: either i) <int> the column of <bedfile> containing the width of \n                         the peak or any region to be extracted \n                         symmetrically around <poscol>\n               or    ii) f<int> a fixed width of all regions, centered at the\n                         position given in <poscol>, e.g., f100 for a fixed\n                         width of 100 bp\n   <statcol>:  the column of <bedfile> containing the peak statistic\n               or a similar measure of confidence\n   <outfile>:  the path to the output file, written as FastA\n## ChIP-seq input data\nWe thank Xiaotu Ma, Ashwinikumar Kulkarni, and Michael Q. Zhang for kindly providing the ChIP-seq binding regions compiled for their publication\n[X. Ma, A. Kulkarni, Z. Zhang, Z. Xuan, R. Serfling, and M. Q. Zhang. A highly efficient and effective motif discovery method for chip-seq/chip-chip data using positional information. Nucleic Acids Research, 40(7):e50, 2012.](http://nar.oxfordjournals.org/content/40/7/e50.abstract)\nBased on these data, we provide\n[Dimont input data](http://www.jstacs.de/downloads/chipseq-data.zip)\nin the annotated FastA format required by Dimont.\nIf you use these data, please cite above publication and all appropriate original publications related to the data. In the archive, you find a ReadMe file containing the references to the original publications for each of the data sets.\n## DimontPredictor\nIn addition to the Dimont application, we also provide a command line program and a web-application of a prediction program that can be used to predict binding sites for motifs discovered by Dimont in small (training or test) data sets.\nThis tool loads a Dimont model from the XML output of a previous Dimont run. In addition to the input parameters explained above, you can specify a threshold on the p-value of predicted binding sites.\nDimontPredictor may be useful if you, for instance, want to predict binding sites of a previously discovered motifs in other data sets, or if you want to try different p-values for filtering predictions.\nHowever, you should not use this tool for genomewide scans (cf. below).\nYou can download Jars of the\n[command line program](http://www.jstacs.de/download.php?which=DimontPredictor)\nand\n[web-application](http://www.jstacs.de/download.php?which=DimontPredictorWeb)\nof DimontPredictor.\nThe web-application of DimontPredictor is also installed at\n[galaxy.informatik.uni-halle.de](http://galaxy.informatik.uni-halle.de)\n.\nIf you like to use the DimontPredictor with\n[Slim models](http://www.jstacs.de/index.php/Slim)\n, you need to download the\n[SlimDimontPredictor](http://www.jstacs.de/downloads/SlimDimontPredictor.jar)\n, which is currently only available as command line application.\n## DimontGenomeScan\nIn addition to the Dimont and DimontPredictor, we also provide a command line program for genomewide scans. This tool loads a Dimont model from the XML output of a previous Dimont run and a genome to be scanned in fastA format.\nYou can download the DimontGenomeScan as a\n[Jar](http://www.jstacs.de/downloads/DimontGenomeScan.jar)\n.\n## Installing the web-application\nThe command-line program behind the web-application is a Jar as well, so Java is required on the server running Galaxy.\nTo install this command line program in Galaxy, copy it to the desired destination in the Galaxy\ntools\ndirectory.\nThe command line application writes its Galaxy tool definition file itself. If you are in the directory containing the command-line program for Galaxy, you can create the tool definition file by calling\njava -jar DimontWeb.jar --create DimontWeb.xml\nAfterwards, this directory contains the tool definition file\nDimontWeb.xml\n. Now you can register Dimont in the Galaxy\ntool_conf.xml\nfile. For details, see the\n[Galaxy tutorial for adding new tools](http://wiki.g2.bx.psu.edu/Admin/Tools/Add%20Tool%20Tutorial)\n."
+    },
+    {
+      "url": "http://www.jstacs.de/api/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:21:09.504842+00:00",
+      "content": "Generated Documentation (Untitled)\n<noscript>\n<div>JavaScript is disabled on your browser.</div>\n</noscript>\n<h2>Frame Alert</h2>\n<p>This document is designed to be viewed using the frames feature. If you see this message, you are using a non-frame-capable web client. Link to <a href=\"overview-summary.html\">Non-frame version</a>.</p>"
+    }
+  ]
+}

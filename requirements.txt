@@ -1,0 +1,53 @@
+# Dev / local-testing environment — mirrors MN5 versions where the package
+# crosses the MN5↔local boundary (inference stack, schemas, tokenisers).
+# CUDA/NVIDIA/vLLM/serving packages are omitted; they are MN5-only.
+# Python 3.12.1 (match MN5: python3.12 -m venv .venv)
+
+# ── Core inference stack ────────────────────────────────────────────────────
+torch==2.10.0
+transformers==5.8.0
+accelerate==1.13.0
+tokenizers==0.22.2
+safetensors==0.7.0
+sentencepiece==0.2.1
+
+# ── Schema validation + retry ───────────────────────────────────────────────
+pydantic==2.13.4
+pydantic_core==2.46.4
+annotated-types==0.7.0
+tenacity>=8.0
+
+# ── HuggingFace ecosystem ───────────────────────────────────────────────────
+huggingface_hub==1.14.0
+filelock==3.25.2
+fsspec==2026.2.0
+
+# ── Numeric / ML foundations ────────────────────────────────────────────────
+numpy==2.2.6
+regex==2026.5.9
+sympy==1.14.0
+mpmath==1.3.0
+networkx==3.6.1
+
+# ── General utilities ───────────────────────────────────────────────────────
+packaging==26.2
+tqdm==4.67.3
+PyYAML==6.0.3
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+typing_extensions==4.15.0
+requests==2.33.1
+urllib3==2.7.0
+certifi==2026.4.22
+charset-normalizer==3.4.7
+idna==3.14
+setuptools==80.10.2
+
+# ── Dev / test tools ────────────────────────────────────────────────────────
+pytest>=8.0
+ruff>=0.4
+
+# ── Local-only: evidence download (never installed on MN5) ──────────────────
+playwright>=1.40
+readability-lxml>=0.8
+beautifulsoup4>=4.12

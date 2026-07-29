@@ -1,0 +1,127 @@
+{
+  "case_id": "edgepro__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/edge-pro/cmd/None",
+    "created_at": "2025-04-02T11:56:36.938875",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:33:43.707681",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/edge-pro/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "edge-pro",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "EDGE-pro"
+      ],
+      "links": [],
+      "webpage": [
+        "https://ccb.jhu.edu/software/EDGE-pro/index.shtml"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Estimate gene expression from prokaryotic RNA-seq.It uses Bowtie2 for alignment but, unlike TopHat and Cufflinks, does not allow spliced alignments. It also handles overlapping genes, a common phenomenon in bacteria that is largely absent in eukaryotes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://ccb.jhu.edu/software/EDGE-pro/MANUAL",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Not licensed",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "edge.comments@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression profiling",
+          "uri": "http://edamontology.org/operation_0314"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8278d10e2f3aa0b3b73b8"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/edge-pro/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://ccb.jhu.edu/software/EDGE-pro/index.shtml",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:25:03.448757+00:00",
+      "content": "### _About EDGE-pro_\n**EDGE-pro**\n(\n**E**\nstimated\n**D**\negree of\n**G**\nene\n**E**\nxpression in\n**PRO**\nkaryotes) \n               is an efficient software system to estimate gene expression levels in prokaryotic \n               genomes from RNA-seq data.  EDGE-pro uses Bowtie2 for alignment and then estimates\n\t       expression directly from the alignment results.\nEDGE-pro includes routines to assign reads aligning to overlapping gene regions\n\t       accurately.  15% or more of bacterial genes overlap other genes, making this\n\t       a significant problem for bacterial RNA-seq, one that is generally ignored by\n\t       programs designed for eukaryotic RNA-seq experiments.\n### _Obtaining the Software_\nThis software is\n[OSI Certified Open \n            Source Software](http://www.opensource.org/docs/definition.php)\n.\n<http://www.opensource.org/docs/definition.php>\nClick to\n[download the EDGE-pro \n            software (v1.3.1)](EDGE_pro_v1.3.1.tar.gz)\n(Released 05/31/2013, current size is over 500MB)\nTo extract the files to the current directory type\n**tar -vxf EDGE_pro_v1.3.1.tar.gz**\nThe software was developed and tested on a Linux x86_64 system.  Instructions \n            for other platforms are provided in the\n[MANUAL](MANUAL)\n.\n### **Questions/Comments/Requests**\nSend an e-mail to\n[edge.comments@gmail.com](mailto:edge.comments@gmail.com)\n.\n### **References**\nPlease reference our paper:\nT. Magoc, D. Wood, and S.L. Salzberg.\n[EDGE-pro: \n\t    Estimated Degree of Gene Expression in Prokaryotic Genomes](http://www.la-press.com/edge-pro-estimated-degree-of-gene-expression-in-prokaryotic-genomes-article-a3586-abstract)\n.\nEvolutionary Bioinformatics\nvol.9, pp.127-136, 2013.\n### **Funding**\nThis work is supported in part by NIH grants R01-LM006845-S, \n\t    R01-HG006677, and R01-HG006102 to S.L. Salzberg."
+    },
+    {
+      "url": "https://ccb.jhu.edu/software/EDGE-pro/MANUAL",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:25:06.291131+00:00",
+      "content": "EDGE-pro (Estimated Degree of Gene Expression for Prokaryotes) quantifies the expression level of each gene in a bacterial organism.\n\nINSTALATION\n-----------\nDownload the package and run\ntar -vxf EDGE.tar (to untar the file)\nIf counts.cpp code is changed, use Makefile to compile the new code.\nBinaries for Bowtie2 that are included in this package are built for linux-x86_64 machine. If you have a different platform, please download the correct version of Bowtie2 from Bowtie2 sourceforge website http://sourceforge.net/projects/bowtie-bio/files/bowtie2/  or build binaries from the source code also available at Bowtie2 sourceforge website. Also, you may want to download a newer version of Bowtie2 as it is being constantly developed. \n\nUSAGE:\n------\n[OMP_NUM_THREADS=n] PATH/edge.pl <-g genome> <-p ptt> <-r rnt> <-u reads> [options]\n\nCOMBINE MULTIPLE FILES:\n-----------------------\nSince some genomes contain multiple chromosomes and/or plasmids, the corresponding files for each chromosome/plasmid must be combined before inputing them into EDGE-pro:\nCombine all genome files using cat *.fasta > genome.fasta\nCombine all ptt files using cat *.ptt > genome.ptt\nCombine all rnt files using cat *.rnt > genome.rnt\nWARNING: All 3 types of files must have the same order of chromosomes/plasmids (e.g. if chr1 is before chr2 in genome.fasta file, then chr1 must be before chr2 in ptt and rnt files as well). If there is no ptt or rnt file for one of chromosomes/plasmids, place this chromosome/plasmid at the end of the file.\n\nMULTIPLE READS FILES:\n---------------------\nIf multiple fastq files of reads exist for the same sample, the fastq files might be combined using:\ncat reads1 reads2 > reads \nif reads in both files are of the same length. Otherwise, please run the pipeline separately on each files of reads, and combine the counts from separate runs at the end using:\n./addColumn.perl <file1> <file2> 2 2 <prefix> <order>\nfile1 is the counts file obtained from the first run of pipeline (it is of the form prefix.counts_x, where prefix is the PREFIX value when ./run.perl is run, and x is the order --see below for the explanation of the output files).\nIf reads are paired-end reads, do not combine first and second mates.\n\nRUNNING EDGE-pro:\n-------------\n./edge.pl script must be in the working directory or it should be called by PATH/edge.pl, where PATH is replaced by absolute or relative path to the directory where run.perl is located since specification by -s (see optional files/parameters) only refers to scripts other than edge.pl.\n\nMANDATORY FILES:\n----------------\n-g genome: fasta file containing bacterial genome. If multiple chromosomes/plasmids exist, they must be combined into one file before running EDGE-pro (see \"combined multiple files\" above)\n-p ptt: ptt file with coordinates of coding genes, in Genbank format. If multiple chromosomes/plasmids exist, see \"combine multiple files\" above.\n-r rnt: rnt file with coordinates of rRNAs and tRNAs, in Genbank format. If multiple chromosomes/plasmids exist, see \"combine multiple files\" above.\n-u reads: fastq file of reads. If multiple fastq files exists, see \"multiple reads files\" above. \n\nOPTIONAL FILES/PARAMETERS:\n--------------------------\n-v reads2: fastq file of mates in paired-end data. If this file is not entered, single-end reads are assumed.\n-m min: min is an integer value. It is minimum insert size in paired-end library. Default: 0.\n-M max: max is an integer value. It is maximum insert size in paired-end library. Default: 500.\n-t threads: threads is an integer value. It is the number of threads to be used by Bowtie2. Default: 1.\nOMP_NUM_THREADS is an integer environmental optional parameter that specifies the number of threads to be used to count per base coverage. Note that it is entered before the command ./edge.pl. Default: 16.\n-s source_dir: It is a string specifying the absolute of relative path to the directory that contains all scripts. Default: working directory.\n-o prefix: It is a string specifying the prefix of all output files. Default: out.\n-w window: It is an integer specifying the window size close to overlapping region used to approximate the coverage of a gene close to the overlapping region in order to distrbute the coverage of the overlapping region between two overlapping genes. Default: 100.\n-i untranslated region: It is an integer specifying the window size of the untranslated region bewteen the initial transcription site and the start codon. Default: 40.\n-x similarity: It is a decimal number spcifying the percentage used to determine when two coverage values are considered similar. For example, if the similarity is x, and coverage of a region is C, then another region is considered similarly expressed if its coverage is in the interval [(1-x)*C,(1+x)*C]. Default: 0.15.\n-l read length: It is an integer specifying the read length. If read length is not specofied, the first 1000 reads are used to approximate the read length.\n-c min coverage: It is an integer specifying the minimum average coverage of gene for gene to be considered expressed. Coverage less than specified is assumed to be noise and gene is considered to not be expressed. Default: 3.\n-n count type: It is 0 or 1 specifying how to count reads that map to multiple places. 0 denotes giving a partial count to each place where the read maps. 1 denotes picking randomly one of the places where the read maps and assigning full count to that one place. Default: 0.\n\".\n\nOUTPUT FILES:\n-------------\nAll output files are named prefix.*_x, where prefix is specified by parameter -o, x is a number/order that speficies the \"order number\" of a gene/plasmid to which the output corresponds (the order is assigned based on the order in which chromosomes/plasmids are listed in the reference genome's fasta file, starting with 0), and the * is replaced by one of the following:\nrpkm: the most important file. It contains for each gene: gene name, start and end coordinates of the gene, average coverage for the gene, number of reads mapping the gene, and the RPKM value of the gene.\ncounts: It contains the position in the genome, and the number of reads mapped to that position (i.e. coverage for each base)\nuniqueCounts: Same as 'counts' file, but numbers are based only on the uniquelly mapped reads.\nmultipleCounts: Same as 'counts' file, but numbers are based only on the reads mapped to multiple places.\nalignments: Bowtie2 output file.\nnumberReads: Total number of mapped reads (i.e., numberUniqueReads+numnerMultiReads).\nnumberUniqueReads: number of uniquelly mapped reads.\nnumberMultiReads: number of reads mapped to multiple places.\nrRNA.numberReads: number of reads mapped to rRNAs.\nrpkm.numberReads: number of reads used in calculating RPKM values (i.e., numberReads-rRNA.numberReads).\n\nDIFFERENTIAL EXPRESSION:\n------------------------\nEDGE-pro does not calculate differential expression between multiple samples. However, the EDGE-pro package provides a script to convert EDGE-pro output to format used by DESeq software, a stand-alone tool for calculating differential expression. The script can be called on any number of EDGE-pro files:\nPATH/edgeToDeseq.perl <file1> <file2> <..>\nwhere each input <filex> is EDGE-pro output file of rpkkm values, which has a form prefix.rpkm_x.\nThe script assumes that all input files have same number and order of genes, which will be the case in the EDGE-pro output files for the same chromosome/plasmid. If multiple chromosomes/plasmids exist, it is recommended that the script edgeToDeseq.perl and subsequently DESeq be run on each chromosome/plasmid separately. \nDESeq program is available for download from http://www-huber.embl.de/users/anders/DESeq/\n\nCITATION:\n---------\nIf you use this program, please cite:\nMagoc, T., Wood, D., and Salzberg, S., \"EDGE-pro: Estimated Degree of Gene Expression in Prokaryotic Genomes\", Evolutionary Bioinformatics, vol. 9, pp. 127-136, 2013.\n\nCOMMENTS/QUESTIONS/REQUESTS:\n----------------------------\nSend an e-mail to edge.comments@gmail.com\n\nEXAMPLE\n-------\nThe 'example' directory, which is included in tar file, contains five files:\nCjejuni.fa: genome file\nCjejuni.ptt: ptt file\nCjejuni.rnt: rnt file\nwild1.fastq: reads from one sample\nwild2.fastq: reads from second sample\n\nYou can enter the 'example' directory by typing \ncd example\nand then see the content of the directory by typing\nls\n\nTo run EDGE-pro, type:\n../edge.pl -g Cjejuni.fa -p Cjejuni.ptt -r Cjejuni.rnt -u wild1.fastq -s ..\nIn this example, the source code is in directory one level higher, so we call EDGE-pro by specifying \"..\" in front of edge.pl and we specify the path to source code by \"..\". If for example, the code was downloaded into the directory /home/packages/edge, we would run EDGE-pro by\n/home/packages/edge -g Cjejuni.fa -p Cjejuni.ptt -r Cjejuni.rnt -u wild1.fastq -s /home/packages/edge\n\nIf your computer allows the usage of multiple threads, you may run EDGE-pro by \nOMP_NUM_THREADS=8 ../edge.pl -g Cjejuni.fa -p Cjejuni.ptt -r Cjejuni.rnt -u wild1.fastq -s .. -t 16\nHere, we allow count.cpp module (coverage per base count) to run on 8 threads, and alignment by Bowtie2 to run on 16 threads.\n\nThe most important output file will be out.rpkm_0.\nSince C.jejuni has only one chromosome/plasmid, there is only one rpkm output file, denoted by \"_0\" at the end. If there were multiple chromosomes/plasmids, the output files would be\nout.rpkm_0, out.rpkm_1, out.rpkm_2, etc.\n\nIf you want to change the prefix of output files, run\n../edge.pl -g Cjejuni.fa -p Cjejuni.ptt -r Cjejuni.rnt -u wild1.fastq -s .. -o wild1\nThe rpkm output file will be \nwild1.rpkm_0\n\nIf you have paired-end reads, run\n../edge.pl -g Cjejuni.fa -p Cjejuni.ptt -r Cjejuni.rnt -u wild1.fastq -s .. -v file2.fastq\nfile2.fastq is not included in this example package. It is the fastq file of mates.\n\nFor paired-end data, minimum and maximum insert sizes could be specified to be used by Bowtie2 by setting parameters -m min and -M max.\n\nEDGE-pro does not perform differential expression between multiple samples, but EDGE-pro package provides a script to convert EDGE-pro output files into format used by a stand-alone differential expression tool DESeq. To do this, run EDGE-pro on each sample:\n../edge.pl -g Cjejuni.fa -p Cjejuni.ptt -r Cjejuni.rnt -u wild1.fastq -s .. -o wild1\n../edge.pl -g Cjejuni.fa -p Cjejuni.ptt -r Cjejuni.rnt -u wild2.fastq -s .. -o wild2\nThe rpkm outputs will be wild1.rpkm_0 and wild2.rpkm_0. To convert these outputs into input used by DESeq, run\n../edgeToDeseq.perl wild1.rpkm_0 wild2.rpkm_0 \n(If source code is elsewhere, replace \"..\" by the path to source code.)\nThe output of edgeToDeseq will be in 'deseqFile' file.\nIf more than two files are to be analized by DESeq, all the files could be combined by one call to edgeToDeseq.perl:\nPATH/edgeToDeseq.perl <file1> <file2> <file3> <..>"
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "case_id": "pepquery__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/pepquery/cmd/2.0.2,galaxy_metadata/pepquery/cmd/1.6.2+galaxy1,toolshed/pepquery/cmd/1.6.2+galaxy1,github/PepQuery/None/None",
+    "data": {
+      "name": "pepquery",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.6.2+galaxy1",
+        "2.0.2"
+      ],
+      "label": [
+        "PepQuery",
+        "pepquery"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/bzhanglab/PepQuery",
+        "http://pepquery.org/"
+      ],
+      "download": [
+        "http://www.pepquery.org/data/pepquery-2.0.2.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/bzhanglab/PepQuery",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "http://www.pepquery.org/data/pepquery-2.0.2.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "github",
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PepQuery is a peptide-centric search engine for novel peptide identification and validation.",
+        "Peptide-centric search engine for novel peptide identification and validation.",
+        "PepQuery: a targeted peptide search engine."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "openjdk >=11"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/pepquery/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/pepquery/README.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**PepQuery**\n\nPepQuery_ is a peptide-centric search engine for novel peptide identification and validation. Cancer genomics studies have identified a large number of genomic alterations that may lead to novel, cancer-specific protein sequences. Proteins resulted from these genomic alterations are attractive candidates for cancer biomarkers and therapeutic targets. The leading approach to proteomic validation of genomic alterations is to analyze tandem mass spectrometry (MS/MS) data using customized proteomics databases created from genomics data. Such analysis is time-consuming and requires thorough training and detailed knowledge in proteomics data analysis, leading to a gap between MS/MS data and the cancer genomics community. PepQuery does not require customized databases and allows quick and easy proteomic validation of genomic alterations.\n\n**Inputs**\n    - A sequence to match, one of the following:\n\n      - A peptide string or a history dataset with a list of peptides \n      - A protein string or a history dataset with a protein fasta \n      - A DNA string that is at least 60 base pairs in length\n\n    - A mass spectrometry MGF file \n    - A reference protein fasta database, peptides matching a reference sequence will be excluded.  \n    - An optional tags file for no-enzyme immunopeptidomics search \n\n      - See:  http://pepquery.org/data/PepQuery_for_immunopeptidomics_data.pdf\n\n**Outputs**\n    - PSM annotation - tabular with columns: \n      \n      - peptide Query calc_mr observed_mz charge pepSeq m_label m_mz m_intensity mz intensity\n\n    - Detail - tabular with columns: \n      \n      - *report_spectrum_file* spectrum_title peptide modification pep_mass score\n\n    - PSM - tabular with columns: \n      \n      - peptide modification n *report_spectrum_file* spectrum_title charge exp_mass ppm pep_mass mz score n_db total_db n_random total_random pvalue\n\n    - PSM Rank - tabular with columns: \n      \n      - peptide modification n *report_spectrum_file* spectrum_title charge exp_mass ppm pep_mass mz score n_db total_db n_random total_random pvalue rank *n_ptm*\n\n    - An MGF with the best matching spectrums\n\n    The *report_spectrum_file* is an optional field that can be added.  \n\n    The *n_ptm* field is added when using unrestricted modification searching (-um).\n    \n.. _PepQuery: http://pepquery.org/document.html\n\n    "
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/bzhanglab/PepQuery/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        },
+        {
+          "name": "GNU General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/gpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "wenbostar",
+          "email": "wenbostar@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "mass-spectrometry",
+          "uri": "https://github.com/topics/mass-spectrometry"
+        },
+        {
+          "vocabulary": "",
+          "term": "proteogenomics",
+          "uri": "https://github.com/topics/proteogenomics"
+        },
+        {
+          "vocabulary": "",
+          "term": "proteomics",
+          "uri": "https://github.com/topics/proteomics"
+        },
+        {
+          "vocabulary": "",
+          "term": "peptide-identification",
+          "uri": "https://github.com/topics/peptide-identification"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c8297810e2f3aa0b3b858c",
+        "67e6c2814737f0977933715d"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "PepQuery"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/bzhanglab/PepQuery",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:07:43.648799+00:00",
+      "repo_metadata": {
+        "id": 100501866,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMDA1MDE4NjY=",
+        "name": "PepQuery",
+        "full_name": "bzhanglab/PepQuery",
+        "private": false,
+        "owner": {
+          "login": "bzhanglab",
+          "id": 45279605,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ1Mjc5NjA1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/45279605?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/bzhanglab",
+          "html_url": "https://github.com/bzhanglab",
+          "followers_url": "https://api.github.com/users/bzhanglab/followers",
+          "following_url": "https://api.github.com/users/bzhanglab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/bzhanglab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/bzhanglab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/bzhanglab/subscriptions",
+          "organizations_url": "https://api.github.com/users/bzhanglab/orgs",
+          "repos_url": "https://api.github.com/users/bzhanglab/repos",
+          "events_url": "https://api.github.com/users/bzhanglab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/bzhanglab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/bzhanglab/PepQuery",
+        "description": "PepQuery: a targeted peptide search engine",
+        "fork": false,
+        "url": "https://api.github.com/repos/bzhanglab/PepQuery",
+        "forks_url": "https://api.github.com/repos/bzhanglab/PepQuery/forks",
+        "keys_url": "https://api.github.com/repos/bzhanglab/PepQuery/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/bzhanglab/PepQuery/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/bzhanglab/PepQuery/teams",
+        "hooks_url": "https://api.github.com/repos/bzhanglab/PepQuery/hooks",
+        "issue_events_url": "https://api.github.com/repos/bzhanglab/PepQuery/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/bzhanglab/PepQuery/events",
+        "assignees_url": "https://api.github.com/repos/bzhanglab/PepQuery/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/bzhanglab/PepQuery/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/bzhanglab/PepQuery/tags",
+        "blobs_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/bzhanglab/PepQuery/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/bzhanglab/PepQuery/languages",
+        "stargazers_url": "https://api.github.com/repos/bzhanglab/PepQuery/stargazers",
+        "contributors_url": "https://api.github.com/repos/bzhanglab/PepQuery/contributors",
+        "subscribers_url": "https://api.github.com/repos/bzhanglab/PepQuery/subscribers",
+        "subscription_url": "https://api.github.com/repos/bzhanglab/PepQuery/subscription",
+        "commits_url": "https://api.github.com/repos/bzhanglab/PepQuery/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/bzhanglab/PepQuery/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/bzhanglab/PepQuery/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/bzhanglab/PepQuery/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/bzhanglab/PepQuery/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/bzhanglab/PepQuery/merges",
+        "archive_url": "https://api.github.com/repos/bzhanglab/PepQuery/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/bzhanglab/PepQuery/downloads",
+        "issues_url": "https://api.github.com/repos/bzhanglab/PepQuery/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/bzhanglab/PepQuery/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/bzhanglab/PepQuery/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/bzhanglab/PepQuery/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/bzhanglab/PepQuery/labels{/name}",
+        "releases_url": "https://api.github.com/repos/bzhanglab/PepQuery/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/bzhanglab/PepQuery/deployments",
+        "created_at": "2017-08-16T15:04:00Z",
+        "updated_at": "2026-02-10T10:52:13Z",
+        "pushed_at": "2024-05-01T05:51:18Z",
+        "git_url": "git://github.com/bzhanglab/PepQuery.git",
+        "ssh_url": "git@github.com:bzhanglab/PepQuery.git",
+        "clone_url": "https://github.com/bzhanglab/PepQuery.git",
+        "svn_url": "https://github.com/bzhanglab/PepQuery",
+        "homepage": "http://pepquery.org",
+        "size": 336,
+        "stargazers_count": 15,
+        "watchers_count": 15,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": true,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 27,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "mass-spectrometry",
+          "peptide-identification",
+          "proteogenomics",
+          "proteomics"
+        ],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 27,
+        "watchers": 15,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "bzhanglab",
+          "id": 45279605,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ1Mjc5NjA1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/45279605?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/bzhanglab",
+          "html_url": "https://github.com/bzhanglab",
+          "followers_url": "https://api.github.com/users/bzhanglab/followers",
+          "following_url": "https://api.github.com/users/bzhanglab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/bzhanglab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/bzhanglab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/bzhanglab/subscriptions",
+          "organizations_url": "https://api.github.com/users/bzhanglab/orgs",
+          "repos_url": "https://api.github.com/users/bzhanglab/repos",
+          "events_url": "https://api.github.com/users/bzhanglab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/bzhanglab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 2,
+        "subscribers_count": 5
+      },
+      "readme_content": "# PepQuery\nPepQuery: a targeted peptide search engine for identifying or validating known and novel peptides of interest in MS-based proteomics data.\n\n**Web server**: http://pepquery.org/\n\nPepQuery can be used in two ways:\n1. [Online version](http://pepquery2.pepquery.org/): search a peptide of interest in curated large-scale proteomics MS/MS datasets;\n2. [Standalone version](http://pepquery.org/download.html): batch search a list of peptides in any MS/MS datasets.\n\n## How to cite:\n\nWen, B., et al. (2019). \"PepQuery enables fast, accurate, and convenient proteomic validation of novel genomic alterations.\" **Genome research** 29(3): 485-493. [Manuscript](https://genome.cshlp.org/content/29/3/485.full)\n\nWen, B., Li, K., Zhang, Y. et al. (2020). \"Cancer neoantigen prioritization through sensitive and reliable proteogenomics analysis.\" **Nature Communications** 11, 1759. [Manuscript](https://doi.org/10.1038/s41467-020-15456-w)\n\nWen, B., Zhang, B. (2023) PepQuery2 democratizes public MS proteomics data for rapid peptide searching. **Nature Communications** 14, 2213. [Manuscript](https://doi.org/10.1038/s41467-023-37462-4)\n"
+    },
+    {
+      "url": "http://pepquery.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:07:45.261175+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pepquery/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:07:49.299834+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\npepquery\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\npepquery\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\npepquery\n:\n<\ntag\n>\n(see\n[pepquery/tags](https://quay.io/repository/biocontainers/pepquery?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/pepquery/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/pepquery/README.html)"
+    },
+    {
+      "url": "https://github.com/bzhanglab/PepQuery/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:07:51.408084+00:00",
+      "repo_metadata": {
+        "id": 100501866,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMDA1MDE4NjY=",
+        "name": "PepQuery",
+        "full_name": "bzhanglab/PepQuery",
+        "private": false,
+        "owner": {
+          "login": "bzhanglab",
+          "id": 45279605,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ1Mjc5NjA1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/45279605?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/bzhanglab",
+          "html_url": "https://github.com/bzhanglab",
+          "followers_url": "https://api.github.com/users/bzhanglab/followers",
+          "following_url": "https://api.github.com/users/bzhanglab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/bzhanglab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/bzhanglab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/bzhanglab/subscriptions",
+          "organizations_url": "https://api.github.com/users/bzhanglab/orgs",
+          "repos_url": "https://api.github.com/users/bzhanglab/repos",
+          "events_url": "https://api.github.com/users/bzhanglab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/bzhanglab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/bzhanglab/PepQuery",
+        "description": "PepQuery: a targeted peptide search engine",
+        "fork": false,
+        "url": "https://api.github.com/repos/bzhanglab/PepQuery",
+        "forks_url": "https://api.github.com/repos/bzhanglab/PepQuery/forks",
+        "keys_url": "https://api.github.com/repos/bzhanglab/PepQuery/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/bzhanglab/PepQuery/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/bzhanglab/PepQuery/teams",
+        "hooks_url": "https://api.github.com/repos/bzhanglab/PepQuery/hooks",
+        "issue_events_url": "https://api.github.com/repos/bzhanglab/PepQuery/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/bzhanglab/PepQuery/events",
+        "assignees_url": "https://api.github.com/repos/bzhanglab/PepQuery/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/bzhanglab/PepQuery/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/bzhanglab/PepQuery/tags",
+        "blobs_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/bzhanglab/PepQuery/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/bzhanglab/PepQuery/languages",
+        "stargazers_url": "https://api.github.com/repos/bzhanglab/PepQuery/stargazers",
+        "contributors_url": "https://api.github.com/repos/bzhanglab/PepQuery/contributors",
+        "subscribers_url": "https://api.github.com/repos/bzhanglab/PepQuery/subscribers",
+        "subscription_url": "https://api.github.com/repos/bzhanglab/PepQuery/subscription",
+        "commits_url": "https://api.github.com/repos/bzhanglab/PepQuery/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/bzhanglab/PepQuery/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/bzhanglab/PepQuery/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/bzhanglab/PepQuery/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/bzhanglab/PepQuery/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/bzhanglab/PepQuery/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/bzhanglab/PepQuery/merges",
+        "archive_url": "https://api.github.com/repos/bzhanglab/PepQuery/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/bzhanglab/PepQuery/downloads",
+        "issues_url": "https://api.github.com/repos/bzhanglab/PepQuery/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/bzhanglab/PepQuery/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/bzhanglab/PepQuery/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/bzhanglab/PepQuery/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/bzhanglab/PepQuery/labels{/name}",
+        "releases_url": "https://api.github.com/repos/bzhanglab/PepQuery/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/bzhanglab/PepQuery/deployments",
+        "created_at": "2017-08-16T15:04:00Z",
+        "updated_at": "2026-02-10T10:52:13Z",
+        "pushed_at": "2024-05-01T05:51:18Z",
+        "git_url": "git://github.com/bzhanglab/PepQuery.git",
+        "ssh_url": "git@github.com:bzhanglab/PepQuery.git",
+        "clone_url": "https://github.com/bzhanglab/PepQuery.git",
+        "svn_url": "https://github.com/bzhanglab/PepQuery",
+        "homepage": "http://pepquery.org",
+        "size": 336,
+        "stargazers_count": 15,
+        "watchers_count": 15,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": true,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 27,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "mass-spectrometry",
+          "peptide-identification",
+          "proteogenomics",
+          "proteomics"
+        ],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 27,
+        "watchers": 15,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "bzhanglab",
+          "id": 45279605,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ1Mjc5NjA1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/45279605?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/bzhanglab",
+          "html_url": "https://github.com/bzhanglab",
+          "followers_url": "https://api.github.com/users/bzhanglab/followers",
+          "following_url": "https://api.github.com/users/bzhanglab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/bzhanglab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/bzhanglab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/bzhanglab/subscriptions",
+          "organizations_url": "https://api.github.com/users/bzhanglab/orgs",
+          "repos_url": "https://api.github.com/users/bzhanglab/repos",
+          "events_url": "https://api.github.com/users/bzhanglab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/bzhanglab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 2,
+        "subscribers_count": 5
+      },
+      "readme_content": "# PepQuery\nPepQuery: a targeted peptide search engine for identifying or validating known and novel peptides of interest in MS-based proteomics data.\n\n**Web server**: http://pepquery.org/\n\nPepQuery can be used in two ways:\n1. [Online version](http://pepquery2.pepquery.org/): search a peptide of interest in curated large-scale proteomics MS/MS datasets;\n2. [Standalone version](http://pepquery.org/download.html): batch search a list of peptides in any MS/MS datasets.\n\n## How to cite:\n\nWen, B., et al. (2019). \"PepQuery enables fast, accurate, and convenient proteomic validation of novel genomic alterations.\" **Genome research** 29(3): 485-493. [Manuscript](https://genome.cshlp.org/content/29/3/485.full)\n\nWen, B., Li, K., Zhang, Y. et al. (2020). \"Cancer neoantigen prioritization through sensitive and reliable proteogenomics analysis.\" **Nature Communications** 11, 1759. [Manuscript](https://doi.org/10.1038/s41467-020-15456-w)\n\nWen, B., Zhang, B. (2023) PepQuery2 democratizes public MS proteomics data for rapid peptide searching. **Nature Communications** 14, 2213. [Manuscript](https://doi.org/10.1038/s41467-023-37462-4)\n"
+    }
+  ]
+}

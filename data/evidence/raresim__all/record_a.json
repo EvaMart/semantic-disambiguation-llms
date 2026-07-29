@@ -1,0 +1,144 @@
+{
+  "case_id": "raresim__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/raresim/lib/None",
+    "created_at": "2025-04-02T12:28:49.243974",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:57:52.190267",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/raresim/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "raresim",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RAREsim"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A simulation method for very rare genetic variants."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "Not licensed",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Megan Null",
+          "email": "mnull@collegeofidaho.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Josée Dupuis",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Pezhman Sheinidashtegol",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Audrey E. Hendricks",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathology",
+          "uri": "http://edamontology.org/topic_0634"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Human biology",
+          "uri": "http://edamontology.org/topic_2815"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic mapping",
+          "uri": "http://edamontology.org/operation_0282"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8355510e2f3aa0b3bc285"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/raresim/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:02:31.168124+00:00",
+      "content": "Full text links\nCite\nDisplay options\nDisplay options\nFormat\nAbstract\nPubMed\nPMID\n## Abstract\nIdentification of rare-variant associations is crucial to full characterization of the genetic architecture of complex traits and diseases. Essential in this process is the evaluation of novel methods in simulated data that mirror the distribution of rare variants and haplotype structure in real data. Additionally, importing real-variant annotation enables in silico comparison of methods, such as rare-variant association tests and polygenic scoring methods, that focus on putative causal variants. Existing simulation methods are either unable to employ real-variant annotation or severely under- or overestimate the number of singletons and doubletons, thereby reducing the ability to generalize simulation results to real studies. We present RAREsim, a flexible and accurate rare-variant simulation algorithm. Using parameters and haplotypes derived from real sequencing data, RAREsim efficiently simulates the expected variant distribution and enables real-variant annotations. We highlight RAREsim's utility across various genetic regions, sample sizes, ancestries, and variant classes.\n**Keywords:**\nRAREsim; rare variants; simulated data; simulated genetic variants.\nCopyright © 2022 American Society of Human Genetics. Published by Elsevier Inc. All rights reserved.\n[PubMed Disclaimer](/disclaimer/)\n## Conflict of interest statement\nDeclaration of interests C.R.G. owns stock in 23andMe.\n## Figures\n<https://cdn.ncbi.nlm.nih.gov/pmc/blobs/04be/9069075/78817b4c30a6/gr1.jpg>\n**Figure 1**\nFlowchart of RAREsim Flowchart describing…\n**Figure 1**\nFlowchart of RAREsim Flowchart describing the RAREsim simulation process. Simulation parameters can be…\n**Figure 1**\nFlowchart of RAREsim Flowchart describing the RAREsim simulation process. Simulation parameters can be estimated from target data, default parameters, or user-defined parameters (gray).\n∗\nHaplotypes must include information at all sequencing bases to allow for an abundance of variants for subsequent pruning.\n<https://cdn.ncbi.nlm.nih.gov/pmc/blobs/04be/9069075/a313f4b19b34/gr2.jpg>\n**Figure 2**\nEvaluation of function fit (A)…\n**Figure 2**\nEvaluation of function fit (A) “Number of variants” function: fitted “number of variants”…\n**Figure 2**\nEvaluation of function fit (A) “Number of variants” function: fitted “number of variants” functions for all cM blocks. The median block is shown in black, and the 5\nth\nand 95\nth\nblocks are shown in dark blue. The observed target data (\n∗\n) for the median block are close to the fitted function for all four ancestries. Sample sizes up to 15,000 are shown here. The full sample size for the non-Finnish European sample is in Figure S3. (B) AFS function: difference between the gnomAD target data and estimates from the AFS function for the proportion of variants in each MAC bin for all chromosome 19 blocks by ancestry and MAC bin. All absolute differences are within 0.05, indicating the AFS function fits the target data well.\n<https://cdn.ncbi.nlm.nih.gov/pmc/blobs/04be/9069075/d2fe60b16465/gr3.jpg>\n**Figure 3**\nEvaluation of RAREsim The distribution…\n**Figure 3**\nEvaluation of RAREsim The distribution and number of variants simulated via RAREsim (pink),…\n**Figure 3**\nEvaluation of RAREsim The distribution and number of variants simulated via RAREsim (pink), HAPGEN2 with only polymorphic SNVs (default, green), and HAPGEN2 with all sequencing bases (yellow) are compared to those from gnomAD (blue) for the cM block with the median number of base pairs. Ancestry-specific simulations are shown for African (n = 8,128; left) and non-Finnish European (n = 56,885; right), where the sample size observed in gnomAD v2.1 was matched. RAREsim emulates the expected number of variants within each MAC bin, whereas the other simulation methods either grossly underestimate (HAPGEN2 with polymorphic SNVs) or overestimate (HAPGEN2 with all sequencing bp) the number of variants.\n<https://cdn.ncbi.nlm.nih.gov/pmc/blobs/04be/9069075/7ccb26a7eaa3/gr4.jpg>\n**Figure 4**\nGeneralizability of default parameters Utility…\n**Figure 4**\nGeneralizability of default parameters Utility of RAREsim’s ancestry-specific default parameters for different chromosomes…\n**Figure 4**\nGeneralizability of default parameters Utility of RAREsim’s ancestry-specific default parameters for different chromosomes (A), sample sizes (B and C), intergenic regions (B), and other target datasets (B and C). RAREsim simulations closely approximate the observed number of variants (y axis) in each MAC bin (x axis) in all scenarios. (A) Simulations using South Asian default parameters for chromosome 6 GENCODE region. (B) Simulation of a sample size of 21,042 with African-ancestry default parameters (derived from n = 8,128) for an intergenic region from gnomAD v3. (C) Simulation of a sample size of 41,246 to match a British sample from the UK Biobank under non-Finnish European default parameters (derived from n = 56,885).\n## References\n* Povysil G., Petrovski S., Hostyk J., Aggarwal V., Allen A.S., Goldstein D.B. Rare-variant collapsing analyses for complex traits: guidelines and applications. Nat. Rev. Genet. 2019;20:747–759. doi: 10.1038/s41576-019-0177-4.\n            \n              \n                \n                  -[DOI](https://doi.org/10.1038/s41576-019-0177-4)-[PubMed](/31605095/)\n* Karczewski K.J., Francioli L.C., Tiao G., Cummings B.B., Alföldi J., Wang Q., Collins R.L., Laricchia K.M., Ganna A., Birnbaum D.P., et al. Genome Aggregation Database Consortium The mutational constraint spectrum quantified from variation in 141,456 humans. Nature. 2020;581:434–443. doi: 10.1038/s41586-020-2308-7.\n            \n              \n                \n                  -[DOI](https://doi.org/10.1038/s41586-020-2308-7)-[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7334197/)-[PubMed](/32461654/)\n* Auton A., Brooks L.D., Durbin R.M., Garrison E.P., Kang H.M., Korbel J.O., Marchini J.L., McCarthy S., McVean G.A., Abecasis G.R., 1000 Genomes Project Consortium A global reference for human genetic variation. Nature. 2015;526:68–74. doi: 10.1038/nature15393.\n            \n              \n                \n                  -[DOI](https://doi.org/10.1038/nature15393)-[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4750478/)-[PubMed](/26432245/)\n* Walter K., Min J.L., Huang J., Crooks L., Memari Y., McCarthy S., Perry J.R., Xu C., Futema M., Lawson D., et al. UK10K Consortium The UK10K project identifies rare variants in health and disease. Nature. 2015;526:82–90. doi: 10.1038/nature14962.\n            \n              \n                \n                  -[DOI](https://doi.org/10.1038/nature14962)-[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4773891/)-[PubMed](/26367797/)\n* Barbitoff Y.A., Skitchenko R.K., Poleshchuk O.I., Shikov A.E., Serebryakova E.A., Nasykhova Y.A., Polev D.E., Shuvalova A.R., Shcherbakova I.V., Fedyakov M.A., et al. Whole-exome sequencing provides insights into monogenic disease prevalence in Northwest Russia. Mol. Genet. Genomic Med. 2019;7:e964. doi: 10.1002/mgg3.964.\n            \n              \n                \n                  -[DOI](https://doi.org/10.1002/mgg3.964)-[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6825859/)-[PubMed](/31482689/)\n## Publication types\n* Research Support, N.I.H., Extramural\n* Research Support, Non-U.S. Gov't\n## MeSH terms\n* Genetic Variation* / geneticsMultifactorial Inheritance\n[x]\nCite\nCopy\nFormat:\nAMA\nAPA\nMLA\nNLM"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "case_id": "praline__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/praline/web/None",
+    "created_at": "2025-04-02T12:16:13.453924",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:42:42.823395",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/praline/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "praline",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PRALINE"
+      ],
+      "links": [],
+      "webpage": [
+        "http://ibivu.cs.vu.nl/programs/pralinewww/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Praline is a multiple sequence alignment program that can integrate information from sequence similarity searches and secondary structure prediction."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "JIB.tools"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "faq",
+          "url": "http://www.ibi.vu.nl/programs/pralinewww/help.php",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://www.ibi.vu.nl/programs/pralinewww/help.php",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": "http://www.ibi.vu.nl/programs/pralinewww/help.php",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Centre for Integrative Bioinformatics VU (IBIVU), Vrije Universiteit",
+          "email": "bioinf-l@few.vu.nl",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structure prediction",
+          "uri": "http://edamontology.org/topic_0082"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure",
+          "uri": "http://edamontology.org/topic_3542"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein folds and structural domains",
+          "uri": "http://edamontology.org/topic_0736"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence similarity search",
+          "uri": "http://edamontology.org/operation_0346"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0278"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0267"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Multiple sequence alignment",
+          "uri": "http://edamontology.org/operation_0492"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829dd10e2f3aa0b3b88e6"
+        },
+        {
+          "$oid": "67c829dd10e2f3aa0b3b88e3"
+        },
+        {
+          "$oid": "67c829dd10e2f3aa0b3b88e9"
+        },
+        {
+          "$oid": "67c829dd10e2f3aa0b3b88e8"
+        },
+        {
+          "$oid": "67c829dd10e2f3aa0b3b88e4"
+        },
+        {
+          "$oid": "67c829dd10e2f3aa0b3b88e5"
+        },
+        {
+          "$oid": "67c829dd10e2f3aa0b3b88e7"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/praline/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://ibivu.cs.vu.nl/programs/pralinewww/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:45:58.726413+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://www.ibi.vu.nl/programs/pralinewww/help.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:46:02.118667+00:00",
+      "content": "> Assigning gap opening and gap extension penalties\nGap penalties are an essential part of protein sequence alignment when using dynamic\n   programming. Gaps in an alignment correspond to an insertion/deletion event in evolution,\n   which can turn out to be more significant than, for example, a single mutation. Without\n   proper gap penalties, dynamic programming will result in scores that are not ideal and\n   alignments that will not show the insertions or deletions that are likely to have occurred\n   due to evolutionary pressures. The most widely used scheme to penalise the alignment score\n   for insertion/deletion events is that of\naffine\ngap penalties (and also used in PRALINE):\nP = P\no\n+ P\nx\n*l,\n, where\nP\no\nis\n   the gap opening penalty (paid once for each gap),\nP\nx\nthe gap extension penalty (paid for each gap position) and\nl\nthe number of gap positions (length of the gap).\n   This penalty is assigned when a gap is being inserted and is subtracted from the total score\n   causing the score of the amino acid pair being aligned to drop. The higher the gap penalties,\n   the stricter the insertion of gaps into the alignment and as a result the less gaps inserted.\n   Too high values will force a gap-less alignment, while too low gap penalties will lead to\n   alignments with very many gaps to allow (near) identical amino acids to be aligned.\nIn both cases the alignment will be inaccurate and wrong. The way the gap penalties\n   affect the alignment is directly dependant on the residue exchange matrix you are using.\n   Unfortunately, there is not yet a theory as to how the gap penalties should be chosen given\n   a particular residue exchange matrix used. Therefore, gap penalties are set empirically:\n   For example, penalties of 12 and 1 (default) might work well with BLOSUM62, but the\n   suggested values for PAM250 are 10 and 1.\nFurther reading suggestions:\n* Heringa J., Frishman D. and Argos P. (1997) Computational Methods Relating Protein\n   Sequences and Structure,inProtein: A Comprehensive\n   Treatise, Vol. 1, Pages 165-268, JAI Press.\n> Choosing between residue exchange matrices\nThe alignment or matching of two protein sequences is thought to be an attempt to simulate\n   evolution. In some cases the evolutionary traces are available, but in most cases they are\n   unclear, ambiguous, or not there at all. Therefore, when two sequences are tested for there\n   similarity it is important to consider the evolutionary changes that have occurred for the\n   one sequence to arrive into the form of the second. This is done by taking the minimum number\n   of mutations that may have occurred during the evolution of the two sequences. Dayhoff et\n   al (1978, 1983) performed a comparison of 72 protein families (1300 sequences) and recorded\n   the frequencies of residue substitution. These scores were tabulated and converted into\n   mutational probabilities for one amino acid mutation in 100 (1%). This matrix of\n   probabilities was named PAM-1 and is converted through a series of 250 self-multiplications\n   to give the PAM-250 matrix. The most commonly used PAM-250 matrix is the PAM-250 log-odds\n   matrix. Since then researchers have constructed new PAM-250 matrices based on larger databases\n   (Jones, 1992 -23,000 sequences; Gonnet\net al\n, 1992\n   -1.7 million residues). In 1992, Henikoff and Henikoff constructed a new residue substitution\n   matrix called BLOSUM62, based on 2000 multiple sequence alignments with pairwise sequence\n   identity of 62% or less, that they constructed from the PROSITE (Bairoch, 1993) database.\n   So, these matrices hold the estimated evolutionary information of amino acid mutations and in\n   conjunction with gap penalties are used by dynamic programming to give the optimal alignment\n   of two sequences.\nPRALINE offers a small selection of the available residue exchange matrices for scoring\n   the alignments, including Dayhoff's PAM250 log odds matrix and BLOSUM62 (default). We cannot\n   suggest any vital preference appart from the fact that the high number PAM and low number\n   BLOSUM matrices (e.g. BLOSUM45 and PAM250) have been designed for divergent sequences, while\n   the high number BLOSUM and low number PAM matrices (e.g. BLOSUM80 and PAM1) are applicable\n   to more closely related sequences. The default BLOSUM62 performs well in cases tested up\n   to now.\nFurther reading suggestions:\n* Heringa J., Frishman D. and Argos P. (1997) Computational Methods Relating Protein\n   Sequences and Structure,inProtein: A Comprehensive\n   Treatise, Vol. 1, Pages 165-268, JAI Press.\n> What is and why use a global progressive alignment strategy?\nA global alignment strategy aligns sequences over their whole length. This means that\n   highly conserved segments or motifs are not considered as an inseparable unit, unless the\n   composition of the alignments is such that these regions have no large intervening insertions\n   or deletions. Therefore, a global alignment strategy is optimal for sequences of high to\n   medium sequence similarity. The cases of medium to low sequence similarity are best aligned\n   using a local alignment algorithm such as Dialign2. However, local alignment algorithms keep\n   conserved segments in place and align the remaining sequence between them, which makes the\n   alignment less accurate than global strategies in cases of point mutations.\n> How to use pre-profile preprocessing to enhance alignments\nPre-profile processing is an optimisation technique used to minimise the incorporation\n   of erroneous information during progressive alignment. The difference between this strategy\n   and the standard global strategy is that the sequences to be aligned are represented by\n   pre-profiles instead of single sequences.\nFirst, every sequence pair is given a score, according to their pair-wise alignment score:\n* In the Global pre-profile processing strategy, the score\n      is the global alignment score of the pairs.\n* In the PSI-BLAST pre-profile processing strategy, we use the E-value score of each\n          hit from the database.\nA user defined minimum score can then be used as a threshold to incorporate or exclude\n   sequences from the pre-profiles, building more consistent and useful pre-profiles for the\n   alignment. A threshold higher than the maximum score means no sequences are included in\n   the pre-profiles and so the pre-profiles only contain a single sequence. On the other hand,\n   if the threshold is lower than the minimum score, the preprofiles include all sequences.\n   In addition, if a negative number threshold is used, then the assessment of the\n   pre-processing scores is done taking sequence length into consideration. In the PSI-BLAST\n   approach, we rely on PSI-BLAST to only include database hits that score higher than the\n   set E-value cut-off.\n> Using DSSP or predicted secondary structure information\nThe PRALINE software currently allows the incorporation\n   of DSSP-defined secondary structure information to guide the inclusion of gaps outside\n   segment regions. If no DSSP is available, a choice of 4 prediction methods is available\n   to determine the secondary structure for those sequences that do not have a PDB structure.\n   The choice of prediction method to use for the alignment is left to the user's discretion.\n   For help, we have compiled the table below where we provide the publication reference and\n   links to the\n[EVA Server](http://eva.compbio.ucsf.edu/~eva/sec/res_sec.html)\nevaluation figures for each method, if available.\n**Please note**\n: DSSP information is found based on your (FASTA) sequence definition line.\n   It should only be a PDB identifier. For example, these description lines are fine: \">102L_A\", \">102L|A\" and \">102LA\".\n   For any other description line, DSSP is not extracted. No description may follow the sequence identifier.\n   Thus: \">pdb|102L|A\" \">gi|157829524|pdb|102L|A\" but also \">102L_A \" (note the trailing space) are skipped.\nMethod\nPublication\nEVA assessment Link\nPSIPRED\nJones, 1999\n[Go to EVA](http://eva.compbio.ucsf.edu/~eva/sec/method/psipred.html)\nSSPRO4\nPollastri\net al\n, 2001\n[Go to EVA](http://eva.compbio.ucsf.edu/~eva/sec/method/sspro4.html)\nPORTER\nPollastri and McLysaght, 2005\n[Go to EVA](http://eva.compbio.ucsf.edu/~eva/sec/method/porter.html)\nYASPIN\nLin\net al\n, 2005\n[Go to EVA](http://eva.compbio.ucsf.edu/~eva/sec/method/yaspin.html)\n> Using predicted transmembrane structure information\nThe PRALINE software also allows the incorporation\n   predicted transmembrane structure information. Currently the user can make a choice\n   out of 3 prediction methods to guide the creation transmembrane-aware multiple\n   alignments. For help, we have compiled the table below where we provide the\n   publication reference.\nMethod\nPublication\nPHOBIUS\nKall\net al\n, 2005\nTMHMM2.0\nKrogh\net al\n, 2001\nHMMTOP2.1\nTusnady and Simon, 2001\n> Trees in protein sequence alignment\nPRALINE trees are not evolutionary dendrograms, but simply show the relationship\n   between the sequences as determined by the alignment.\n> How to customize colours in PRALINE\nIf you have selected the Custom Colour Scheme option,\n   you will see this table before the job is submitted. Select the colour you would like\n   each amino acid to appear in from the options below:\nA/A\nGray\nBlue\nYellow\nOrange\nRed\nGreen\nPink\nNo colour\nAlanin [A]"
+    }
+  ]
+}

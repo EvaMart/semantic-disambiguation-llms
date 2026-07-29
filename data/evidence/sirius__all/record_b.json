@@ -1,0 +1,203 @@
+{
+  "case_id": "sirius__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/sirius/cmd/None,biotools/sirius/app/None",
+    "data": {
+      "name": "sirius",
+      "type": [
+        "cmd",
+        "app"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Sirius"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bio.informatik.uni-jena.de/sirius"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tool for metabolite identification using mass spectrometry."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Proteomics",
+        "ms-utils"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "MGF",
+          "uri": "http://edamontology.org/format_3651",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzML",
+          "uri": "http://edamontology.org/format_3244",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzXML",
+          "uri": "http://edamontology.org/format_3654",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Chemical formula",
+            "uri": "http://edamontology.org/data_0846"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "xlsx",
+          "uri": "http://edamontology.org/format_3620",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Chemical formula",
+            "uri": "http://edamontology.org/data_0846"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzTab",
+          "uri": "http://edamontology.org/format_3681",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Evidence",
+            "uri": "http://edamontology.org/data_2042"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "training_material",
+          "url": "https://bio.informatik.uni-jena.de/sirius-training/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Sebastian Boecker",
+          "email": "sebastian.boecker@uni-jena.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metabolomics",
+          "uri": "http://edamontology.org/topic_3172"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Natural product identification",
+          "uri": "http://edamontology.org/operation_3803"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Image annotation",
+          "uri": "http://edamontology.org/operation_3553"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mass spectrum visualisation",
+          "uri": "http://edamontology.org/operation_3694"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Isotopic distributions calculation",
+          "uri": "http://edamontology.org/operation_3632"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82a2910e2f3aa0b3b8b55"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://bio.informatik.uni-jena.de/sirius",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:14:44.713239+00:00",
+      "content": "HCI Data Source: markdown, Import: https://raw.githubusercontent.com/boecker-lab/sirius/stable/README.md, Section:\n<https://www.gnu.org/licenses/agpl-3.0>\n<https://shields.io/>\n<https://github.com/sirius-ms/sirius/actions/workflows/distribute.yaml>\n<https://gitter.im/sirius-ms/general?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge>\n_Our methods are offered to the scientific community as freely available resources. (Re-)distribution of the\nmethods, in whole or in part, for commercial purposes is prohibited.\nThe SIRIUS web services (CSI:FingerID, CANOPUS, MSNovelist and others) hosted by the[Böcker group](https://bio.informatik.uni-jena.de/)are for academic research and education use only.\nPlease review the[terms of service](https://bio.informatik.uni-jena.de/terms-of-service-fsu-csi)of the academic version for details.\nFor non-academic users, the[Bright Giant GmbH](https://bright-giant.com)provides licenses and all related services.\nWe ask that users of our tools cite the corresponding papers in any resulting publications._\nSIRIUS is a java-based software framework for the analysis of LC-MS/MS data of metabolites and other \"small molecules of biological interest\".\nSIRIUS integrates a collection of our tools, including CSI:FingerID (with\n[COSMIC](https://bio.informatik.uni-jena.de/software/cosmic/)\n),\n[ZODIAC](https://bio.informatik.uni-jena.de/software/zodiac/)\n,\n[CANOPUS](https://bio.informatik.uni-jena.de/software/canopus/)\n. In particular, both the\ngraphical user interface and the command line version of SIRIUS seamlessly integrate the CSI:FingerID, CANOPUS and MSNovelist web services.\nMain developers of SIRIUS are the\n[Böcker group](https://bio.informatik.uni-jena.de/)\nand the\n[Bright Giant GmbH](https://bright-giant.com)\n## Download Links\n### Documentation\n### SIRIUS+CSI:FingerID GUI and CLI - Version 6.3.5 (2026-05-11)\n##### These versions include the Java Runtime Environment, so there is no need to install Java separately! Just download, install/unpack and execute.\n* for Windows (x86-64/amd64/x64):[msi](https://github.com/sirius-ms/sirius/releases/download/v6.3.5/sirius-6.3.5-win-x64.msi)/[zip](https://github.com/sirius-ms/sirius/releases/download/v6.3.5/sirius-6.3.5-win-x64.zip)\n* for Mac (x86-64/amd64/x64):[pkg](https://github.com/sirius-ms/sirius/releases/download/v6.3.5/sirius-6.3.5-macos-x64.pkg)/[zip](https://github.com/sirius-ms/sirius/releases/download/v6.3.5/sirius-6.3.5-macos-x64.zip)\n* for Mac (arm64/aarch64/apple silicon):[pkg](https://github.com/sirius-ms/sirius/releases/download/v6.3.5/sirius-6.3.5-macos-arm64.pkg)/[zip](https://github.com/sirius-ms/sirius/releases/download/v6.3.5/sirius-6.3.5-macos-arm64.zip)\n* for Linux (x86-64/amd64/x64):[zip](https://github.com/sirius-ms/sirius/releases/download/v6.3.5/sirius-6.3.5-linux-x64.zip)\n* for Linux (arm64/aarch64):[zip](https://github.com/sirius-ms/sirius/releases/download/v6.3.5/sirius-6.3.5-linux-arm64.zip)\nAll (including previous) releases can be found\n[here](https://github.com/sirius-ms/sirius/releases)\n.\nFor Windows and MacOS, the installer version of SIRIUS (msi/pkg) should be preferred but might require administrator permissions.\nThese installer packages are signed by\n[Bright Giant](https://bright-giant.com)\nto verify the package provider’s identity, and should therefore trigger no or only mild security warnings from the operating system during installation.\nSee the\n[documentation](https://v6.docs.sirius-ms.io/install)\nfor details.\nUser accounts can be created directly via the SIRIUS GUI. Please, use your\n**institutional email address**\n. SIRIUS\nweb services are free for academic use. Usually academic institutions are identified by their\nemail domain and access will be granted automatically. In some cases, further validation of your academic may be required.\n[See also SIRIUS Documentation – Account and License](https://v6.docs.sirius-ms.io/account-and-license/)\n.\n### Contact\n### Integration of CSI:FingerID, CANOPUS and MSNovelist\nFragmentation trees and spectra can be directly uploaded from SIRIUS to the CSI:FingerID, CANOPUS and MSNovelist web services.\nResults are retrieved from the web service and can be displayed in the SIRIUS graphical user interface. This functionality is\nalso available for the SIRIUS command-line tool. Training structures for CSI:FingerID's predictors are available through the CSI:FingerID web API:\n### Fragmentation Tree Computation\nThe manual interpretation of tandem mass spectra is time-consuming and\nnon-trivial. SIRIUS analyses the fragmentation pattern resulting in\na hypothetical fragmentation tree, in which nodes are annotated with\nmolecular formulas of the fragments and arcs (edges) represent fragmentation\nevents (losses). SIRIUS allows for the automated and high-throughput analysis of\nsmall-compound MS data beyond elemental composition without requiring\ncompound structures or a mass spectral database.\n### Isotope Pattern Analysis\nSIRIUS deduces molecular formulas of small compounds by ranking isotope\npatterns from mass spectra of high resolution. After preprocessing, the\noutput of a mass spectrometer is a list of peaks which corresponds to\nthe masses of the sample molecules and their abundance. In principle,\nelemental compositions of small molecules can be identified using only\naccurate masses. However, even with very high mass accuracy, many\nformulas are obtained in higher mass regions. High resolution mass\nspectrometry allows us to determine the isotope pattern of sample\nmolecule with outstanding accuracy and apply this information to\nidentify the elemental composition of the sample molecule. SIRIUS can be\ndownloaded either as graphical user interface (see Sirius GUI) or as\ncommand-line tool.\n## Main citations\nKai Dührkop, Markus Fleischauer, Marcus Ludwig, Alexander A. Aksenov, Alexey V. Melnik, Marvin Meusel, Pieter C. Dorrestein, Juho Rousu and Sebastian Böcker.\n[SIRIUS 4: Turning tandem mass spectra into metabolite structure information.](https://doi.org/10.1038/s41592-019-0344-8)\n_Nature Methods_\n16, 299–302, 2019.\nMichael A. Stravs and Kai Dührkop, Sebastian Böcker and Nicola Zamboni.\n[MSNovelist: De novo structure generation from mass spectra.](https://doi.org/10.1038/s41592-022-01486-3)\n_Nature Methods_\n19, 865–870, 2022. (Cite if you are using: MSNovelist)\nMartin A. Hoffmann, Louis-Félix Nothias, Marcus Ludwig, Markus Fleischauer, Emily C. Gentry, Michael Witting, Pieter C. Dorrestein, Kai Dührkop and Sebastian Böcker.\n[High-confidence structural annotation of metabolites absent from spectral libraries.](https://doi.org/10.1038/s41587-021-01045-9)\n_Nature Biotechnology_\n40, 411–421, 2022. (Cite if you are using:\n_CSI:FingerID_\n,\n_COSMIC_\n)\nKai Dührkop, Louis-Félix Nothias, Markus Fleischauer, Raphael Reher, Marcus Ludwig, Martin A. Hoffmann, Daniel Petras, William H. Gerwick, Juho Rousu, Pieter C. Dorrestein and Sebastian Böcker.\n[Systematic classification of unknown metabolites using high-resolution fragmentation mass spectra.](https://doi.org/10.1038/s41587-020-0740-8)\n_Nature Biotechnology_\n, 2021. (Cite if you are using\n_CANOPUS_\n)\nYannick Djoumbou Feunang, Roman Eisner, Craig Knox, Leonid Chepelev, Janna Hastings, Gareth Owen, Eoin Fahy, Christoph Steinbeck, Shankar Subramanian, Evan Bolton, Russell Greiner, David S. Wishart.\n[ClassyFire: automated chemical classification with a comprehensive, computable taxonomy.](https://doi.org/10.1186/s13321-016-0174-y)\n_Journal of Cheminformatics_\n8, 61, 2016. (\n_ClassyFire_\npublication; cite this if you are using\n_CANOPUS_\n)\nMarcus Ludwig, Louis-Félix Nothias, Kai Dührkop, Irina Koester, Markus Fleischauer, Martin A. Hoffmann, Daniel Petras, Fernando Vargas, Mustafa Morsy, Lihini Aluwihare, Pieter C. Dorrestein, Sebastian Böcker.\n[Database-independent molecular formula annotation using Gibbs sampling through ZODIAC.](https://doi.org/10.1038/s42256-020-00234-6)\n_Nature Machine Intelligence_\n2, 629–641, 2020. (Cite if you are using\n_ZODIAC_\n)\nKai Dührkop and Sebastian Böcker.\n[Fragmentation trees reloaded.](http://dx.doi.org/10.1007/978-3-319-16706-0_10)\n_Journal of Cheminformatics_\n8, 5, 2016. (Cite this for\n_fragmentation pattern analysis and fragmentation tree computation_\n)\nKai Dührkop, Huibin Shen, Marvin Meusel, Juho Rousu, and Sebastian Böcker.\n[Searching molecular structure databases with tandem mass spectra using CSI:FingerID](http://dx.doi.org/10.1073/pnas.1509788112)\n.\n_Proceedings of the National Academy of Sciences U S A_\n112(41), 12580-12585, 2015. (cite this when\n_using CSI:FingerID_\n)\nSebastian Böcker, Matthias C. Letzel, Zsuzsanna Lipták and Anton Pervukhin.\n[SIRIUS: decomposing isotope patterns for metabolite identification.](http://bioinformatics.oxfordjournals.org/content/25/2/218.full)\n_Bioinformatics_\n25(2), 218-224, 2009. (Cite this for\n_isotope pattern analysis_\n)\n### Additional citations\nDavid S Wishart , Siyang Tian , Dana Allen , Eponine Oler , Harrison Peters , Vicki W Lui , Vasuk Gautam , Yannick Djoumbou-Feunang , Russell Greiner , Thomas O Metz.\n[BioTransformer 3.0—a web server for accurately predicting metabolic transformation products](https://doi.org/10.1093/nar/gkac313)\nNucleic Acids Research, 50(W1), W115–W123, 2022. (Cite if you are using: Biotransformer for structure database generation)\nShipei Xing, Sam Shen, Banghua Xu, Xiaoxiao Li and Tao Huan.\n[BUDDY: molecular formula discovery via bottom-up MS/MS interrogation.](https://doi.org/10.1038/s41592-023-01850-x)\n_Nature Methods_\n20, 881–890, 2023. (Cite if you are using: Bottom-up molecular formula generation)\nMarcus Ludwig, Kai Dührkop and Sebastian and Böcker.\n[Bayesian networks for mass spectrometric metabolite identification via molecular fingerprints.](http://doi.org/10.1093/bioinformatics/bty245)\n_Bioinformatics_\n, 34(13): i333-i340. 2018. Proc. of Intelligent Systems for Molecular Biology (ISMB 2018). (Cite for CSI:FingerID Scoring)\nW. Timothy J. White, Stephan Beyer, Kai Dührkop, Markus Chimani and\nSebastian Böcker.\n[Speedy Colorful\nSubtrees.](http://dx.doi.org/10.1007/978-3-319-16706-0_10)\nIn\n_Proc. of\nComputing and Combinatorics Conference (COCOON 2015)_\n, volume 9198 of\n_Lect Notes Comput Sci_\n, pages 310-322. Springer, Berlin, 2015. (cite\nthis on\n_why computations are swift_\n, even on a laptop computer)\nHuibin Shen, Kai Dührkop, Sebastian Böcker and Juho Rousu.\n[Metabolite\nIdentification through Multiple Kernel Learning on Fragmentation\nTrees.](http://dx.doi.org/10.1093/bioinformatics/btu275)\n_Bioinformatics_\n, 30(12):i157-i164, 2014. Proc. of\n_Intelligent Systems\nfor Molecular Biology_\n(ISMB 2014). (Introduces\n_the machinery behind\nCSI:FingerID_\n)\nImran Rauf, Florian Rasche, François Nicolas and\nSebastian Böcker.\n[Finding Maximum Colorful Subtrees in\npractice.](http://dx.doi.org/10.1089/cmb.2012.0083)\n_J Comput Biol_\n,\n20(4):1-11, 2013. (More, earlier work on\n_why computations are swift_\ntoday)\nHeinonen, M.; Shen, H.; Zamboni, N.; Rousu, J.\n[Metabolite\nidentification and molecular fingerprint prediction through machine\nlearning](http://dx.doi.org/10.1093/bioinformatics/bts437)\n.\n_Bioinformatics_\n, 2012. Vol. 28, nro 18, pp. 2333-2341. (Introduces the\n_idea of predicting molecular fingerprints_\nfrom tandem MS data)\nFlorian Rasche, Aleš Svatoš, Ravi Kumar Maddula, Christoph Böttcher, and\nSebastian Böcker.\n[Computing Fragmentation Trees from Tandem Mass\nSpectrometry\nData](http://pubs.acs.org/doi/abs/10.1021/ac101825k)\n.\n_Analytical\nChemistry_\n(2011) 83 (4): 1243–1251. (Cite this for\n_introduction of\nfragmentation trees_\nas used by SIRIUS)\nSebastian Böcker and Florian Rasche.\n[Towards de novo identification of metabolites by analyzing\ntandem mass\nspectra](http://bioinformatics.oxfordjournals.org/content/24/16/i49.abstract)\n.\n_Bioinformatics_\n(2008) 24 (16): i49-i55. (The very\n_first paper to\nmention fragmentation trees_\nas used by SIRIUS)\n## License\nStarting with version 4.4.27, SIRIUS is licensed under the\n[GNU Affero General\nPublic License (GPL)](https://www.gnu.org/licenses/agpl-3.0.txt)\n. If you integrate SIRIUS into other software, we\nstrongly encourage you to make the usage of SIRIUS as well as the literature to cite transparent to the user.\n## Acknowledgements\n#### Thanks for supporting the development of SIRIUS!\n<https://www.mscj.uni-jena.de>"
+    },
+    {
+      "url": "https://bio.informatik.uni-jena.de/sirius-training/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:14:50.653397+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

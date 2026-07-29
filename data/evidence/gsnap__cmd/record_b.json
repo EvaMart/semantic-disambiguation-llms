@@ -1,0 +1,69 @@
+{
+  "case_id": "gsnap__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/gsnap/cmd/2.0.0,toolshed/gsnap/cmd/None,toolshed/gsnap/cmd/2.0.0",
+    "data": {
+      "name": "gsnap",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "None",
+        "2.0.0"
+      ],
+      "label": [
+        "GSNAP",
+        "gsnap"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "GSNAP version 2012-12-20. \n\t             GMAP: A Genomic Mapping and Alignment Program for mRNA and EST Sequences, and\n                 GSNAP: Genomic Short-read Nucleotide Alignment Program.",
+        "Genomic Short-read Nucleotide Alignment Program."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nGSNAP_ (Genomic Short-read Nucleotide Alignment Program) is a short read aligner which can align both single- and paired-end reads as short as 14nt and of arbitrarily long length. It can detect short- and long-distance splicing, including interchromosomal splicing, in individual reads, using probabilistic models or a database of known splice sites. Our program also permits SNP-tolerant alignment to a reference space of all possible combinations of major and minor alleles, and can align reads from bisulfite-treated DNA for the study of methylation state. It is developed by Thomas D. Wu of Genentech, Inc.  \nPublication_ citation: Thomas D. Wu, Serban Nacu \"Fast and SNP-tolerant detection of complex variants and splicing in short reads. Bioinformatics. 2010 Apr 1;26(7):873-81. Epub 2010 Feb 10.\n\n.. _GSNAP: http://research-pub.gene.com/gmap/\n.. _Publication: http://bioinformatics.oupjournals.org/cgi/content/full/26/7/873\nhttp://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844994/?tool=pubmed\n\n------\n\n**Know what you are doing**\n\n.. class:: warningmark\n\nYou will want to read the README_\n\n.. _README: http://research-pub.gene.com/gmap/src/README\n\n------\n\n**Input formats**\n\nInput to GSNAP should be either in FASTQ or FASTA format.  \n\nThe FASTQ input may include quality scores, which will then be included in SAM\noutput, if that output format is selected. \n\nFor FASTA format, you should include one line per read (or end of a\npaired-end read).  The same FASTA file can have a mixture of\nsingle-end and paired-end reads of varying lengths, if desired.\n\nSingle-end reads:\n\nEach FASTA entry should contain one short read per line, like this\n\n>Header information\nAAAACATTCTCCTCCGCATAAGCCTGCGTCAGATTA\n\nEach short read can have a different length.  However, the entire read\nneeds to be on a single line, and may not wrap around multiple lines.\nIf it extends to a second line, GSNAP will think that the read is\npaired-end.\n\n\nPaired-end reads:\n\nEach FASTA entry should contain two short reads, one per line, like\nthis\n\n>Header information\nAAAACATTCTCCTCCGCATAAGCCTAGTAGATTA\nGGCGTAGGTAGAAGTAGAGGTTAAGGCGCGTCAG\n\nBy default, the program assumes that the second end is in the reverse\ncomplement direction compared with the first end.  If they are in the\nsame direction, you may need to use the --circular-input (or -c) flag.\n\n( The Galaxy tool: \"FASTA Width formatter\"  can be used to reformat fasta files to have single line sequences. )\n\n------\n\n**Output formats in GSNAP**\n\nSAM output format\n\nDefault GSNAP format\n  See the README_\n\n\n\n\n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

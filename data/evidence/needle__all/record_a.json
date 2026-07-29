@@ -1,0 +1,267 @@
+{
+  "case_id": "needle__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/needle/cmd/r6",
+    "created_at": "2025-04-02T12:57:05.745988",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:08:01.498137",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/needle/cmd/r6",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "needle",
+      "type": "cmd",
+      "version": [
+        "r6"
+      ],
+      "label": [
+        "needle"
+      ],
+      "links": [],
+      "webpage": [
+        "http://emboss.open-bio.org/rel/rel6/apps/needle.html"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "http://emboss.open-bio.org/html/adm/ch01s01.html",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Needleman-Wunsch global alignment of two sequences."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "EMBOSS"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence record",
+            "uri": "http://edamontology.org/data_0849"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence record",
+            "uri": "http://edamontology.org/data_0849"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Comparison matrix",
+            "uri": "http://edamontology.org/data_0874"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Pair sequence alignment",
+            "uri": "http://edamontology.org/data_1381"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "citation_instructions",
+          "url": "http://emboss.open-bio.org/html/use/pr02s04.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://emboss.open-bio.org/rel/rel6/apps/needle.html",
+          "content": null
+        },
+        {
+          "type": "terms_of_use",
+          "url": "http://emboss.open-bio.org/html/dev/ch01s01.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "EMBOSS Contributors",
+          "email": null,
+          "maintainer": false,
+          "url": "http://emboss.open-bio.org/html/use/pr01s01.html",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "EMBL-EBI",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "UK MRC",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "Wellcome Trust",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "UK BBSRC",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "EMBOSS",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "EMBOSS",
+          "email": "emboss@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "emboss@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "emboss-bug@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid structure analysis",
+          "uri": "http://edamontology.org/topic_0097"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Alignment",
+          "uri": "http://edamontology.org/operation_2928"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2c2f2b57beba26405d544"
+        },
+        {
+          "$oid": "67e2c2f1b57beba26405d542"
+        },
+        {
+          "$oid": "67e2c2f2b57beba26405d543"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/needle/cmd/r6"
+  },
+  "evidence": [
+    {
+      "url": "http://emboss.open-bio.org/rel/rel6/apps/needle.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:31:21.938315+00:00",
+      "content": "</>\n**needle**\n## Wiki\nThe master copies of EMBOSS documentation are available\nat\n[http://emboss.open-bio.org/wiki/Appdocs](http://emboss.open-bio.org/wiki/Appdocs)\non the EMBOSS Wiki.\nPlease help by correcting and extending the Wiki pages.\n## Function\nNeedleman-Wunsch global alignment of two sequences\n## Description\n**needle**\nreads two input sequences and writes their optimal global sequence alignment to file. It uses the Needleman-Wunsch alignment algorithm to find the optimum alignment (including gaps) of two sequences along their entire length. The algorithm uses a dynamic programming method to ensure the alignment is optimum, by exploring all possible alignments and choosing the best. A scoring matrix is read that contains values for every possible residue or nucleotide match. Needle finds the alignment with the maximum possible score where the score of an alignment is equal to the sum of the matches taken from the scoring matrix, minus penalties arising from opening and extending gaps in the aligned sequences.  The substitution matrix and gap opening and extension penalties are user-specified.\n### Algorithm\nThe Needleman-Wunsch algorithm is a member of the class of algorithms that can calculate the best score and alignment of two sequences in the order of\nmn\nsteps, where\nn\nand\nm\nare the sequence lengths.  These dynamic programming algorithms were first developed for protein sequence comparison by Needleman and Wunsch, though similar methods were independently devised during the late 1960's and early 1970's for use in the fields of speech processing and computer science.\nAn important problem is the treatment of gaps, i.e., spaces inserted to optimise the alignment score. A penalty is subtracted from the score for each gap opened (the 'gap open' penalty) and a penalty is subtracted from the score for the total number of gap spaces multiplied by a cost (the 'gap extension' penalty). Typically, the cost of extending a gap is set to be 5-10 times lower than the cost for opening a gap.\nPenalty for a gap of\nn\npositions is calculated using the following formula:\ngap opening penalty + (n - 1) * gap extension penalty\nIn a Needleman-Wunsch global alignment, the entire length of each sequence is aligned. The sequences might be partially overlapping or one sequence might be aligned entirely internally to the other.  There is no penalty for the hanging ends of the overlap. In bioinformatics, it is usually reasonable to assume that the sequences are incomplete and there should be no penalty for failing to align the missing bases.\n## Usage\nHere is a sample session with\n**needle**\n%\n**needle tsw:hba_human tsw:hbb_human**\nNeedleman-Wunsch global alignment of two sequences\nGap opening penalty [10.0]:\n****\nGap extension penalty [0.5]:\n****\nOutput alignment [hba_human.needle]:\n****\n[Go to the input files for this example](#input.1)\n[Go to the output files for this example](#output.1)\n## Command line arguments\nNeedleman-Wunsch global alignment of two sequences\nVersion: EMBOSS:6.4.0.0\n\n   Standard (Mandatory) qualifiers:\n  [-asequence]         sequence   Sequence filename and optional format, or\n                                  reference (input USA)\n  [-bsequence]         seqall     Sequence(s) filename and optional format, or\n                                  reference (input USA)\n   -gapopen            float      [10.0 for any sequence] The gap open penalty\n                                  is the score taken away when a gap is\n                                  created. The best value depends on the\n                                  choice of comparison matrix. The default\n                                  value assumes you are using the EBLOSUM62\n                                  matrix for protein sequences, and the\n                                  EDNAFULL matrix for nucleotide sequences.\n                                  (Floating point number from 1.0 to 100.0)\n   -gapextend          float      [0.5 for any sequence] The gap extension,\n                                  penalty is added to the standard gap penalty\n                                  for each base or residue in the gap. This\n                                  is how long gaps are penalized. Usually you\n                                  will expect a few long gaps rather than many\n                                  short gaps, so the gap extension penalty\n                                  should be lower than the gap penalty. An\n                                  exception is where one or both sequences are\n                                  single reads with possible sequencing\n                                  errors in which case you would expect many\n                                  single base gaps. You can get this result by\n                                  setting the gap open penalty to zero (or\n                                  very low) and using the gap extension\n                                  penalty to control gap scoring. (Floating\n                                  point number from 0.0 to 10.0)\n  [-outfile]           align      [*.needle] Output alignment file name\n                                  (default -aformat srspair)\n\n   Additional (Optional) qualifiers:\n   -datafile           matrixf    [EBLOSUM62 for protein, EDNAFULL for DNA]\n                                  This is the scoring matrix file used when\n                                  comparing sequences. By default it is the\n                                  file 'EBLOSUM62' (for proteins) or the file\n                                  'EDNAFULL' (for nucleic sequences). These\n                                  files are found in the 'data' directory of\n                                  the EMBOSS installation.\n   -endweight          boolean    [N] Apply end gap penalties.\n   -endopen            float      [10.0 for any sequence] The end gap open\n                                  penalty is the score taken away when an end\n                                  gap is created. The best value depends on\n                                  the choice of comparison matrix. The default\n                                  value assumes you are using the EBLOSUM62\n                                  matrix for protein sequences, and the\n                                  EDNAFULL matrix for nucleotide sequences.\n                                  (Floating point number from 1.0 to 100.0)\n   -endextend          float      [0.5 for any sequence] The end gap\n                                  extension, penalty is added to the end gap\n                                  penalty for each base or residue in the end\n                                  gap. This is how long end gaps are\n                                  penalized. (Floating point number from 0.0\n                                  to 10.0)\n\n   Advanced (Unprompted) qualifiers:\n   -[no]brief          boolean    [Y] Brief identity and similarity\n\n   Associated qualifiers:\n\n   \"-asequence\" associated qualifiers\n   -sbegin1            integer    Start of the sequence to be used\n   -send1              integer    End of the sequence to be used\n   -sreverse1          boolean    Reverse (if DNA)\n   -sask1              boolean    Ask for begin/end/reverse\n   -snucleotide1       boolean    Sequence is nucleotide\n   -sprotein1          boolean    Sequence is protein\n   -slower1            boolean    Make lower case\n   -supper1            boolean    Make upper case\n   -sformat1           string     Input sequence format\n   -sdbname1           string     Database name\n   -sid1               string     Entryname\n   -ufo1               string     UFO features\n   -fformat1           string     Features format\n   -fopenfile1         string     Features file name\n\n   \"-bsequence\" associated qualifiers\n   -sbegin2            integer    Start of each sequence to be used\n   -send2              integer    End of each sequence to be used\n   -sreverse2          boolean    Reverse (if DNA)\n   -sask2              boolean    Ask for begin/end/reverse\n   -snucleotide2       boolean    Sequence is nucleotide\n   -sprotein2          boolean    Sequence is protein\n   -slower2            boolean    Make lower case\n   -supper2            boolean    Make upper case\n   -sformat2           string     Input sequence format\n   -sdbname2           string     Database name\n   -sid2               string     Entryname\n   -ufo2               string     UFO features\n   -fformat2           string     Features format\n   -fopenfile2         string     Features file name\n\n   \"-outfile\" associated qualifiers\n   -aformat3           string     Alignment format\n   -aextension3        string     File name extension\n   -adirectory3        string     Output directory\n   -aname3             string     Base file name\n   -awidth3            integer    Alignment width\n   -aaccshow3          boolean    Show accession number in the header\n   -adesshow3          boolean    Show description in the header\n   -ausashow3          boolean    Show the full USA in the alignment\n   -aglobal3           boolean    Show the full sequence in alignment\n\n   General qualifiers:\n   -auto               boolean    Turn off prompts\n   -stdout             boolean    Write first file to standard output\n   -filter             boolean    Read first file from standard input, write\n                                  first file to standard output\n   -options            boolean    Prompt for standard and additional values\n   -debug              boolean    Write debug output to program.dbg\n   -verbose            boolean    Report some/full command line options\n   -help               boolean    Report command line options and exit. More\n                                  information on associated and general\n                                  qualifiers can be found with -help -verbose\n   -warning            boolean    Report warnings\n   -error              boolean    Report errors\n   -fatal              boolean    Report fatal errors\n   -die                boolean    Report dying program messages\n   -version            boolean    Report version number and exit\nQualifier\nType\nDescription\nAllowed values\nDefault\nStandard (Mandatory) qualifiers\n[-asequence]\n(Parameter 1)\nsequence\nSequence filename and optional format, or reference (input USA)\nReadable sequence\n**Required**\n[-bsequence]\n(Parameter 2)\nseqall\nSequence(s) filename and optional format, or reference (input USA)\nReadable sequence(s)\n**Required**\n-gapopen\nfloat\nThe gap open penalty is the score taken away when a gap is created. The best value depends on the choice of comparison matrix. The default value assumes you are using the EBLOSUM62 matrix for protein sequences, and the EDNAFULL matrix for nucleotide sequences.\nFloating point number from 1.0 to 100.0\n10.0 for any sequence\n-gapextend\nfloat\nThe gap extension, penalty is added to the standard gap penalty for each base or residue in the gap. This is how long gaps are penalized. Usually you will expect a few long gaps rather than many short gaps, so the gap extension penalty should be lower than the gap penalty. An exception is where one or both sequences are single reads with possible sequencing errors in which case you would expect many single base gaps. You can get this result by setting the gap open penalty to zero (or very low) and using the gap extension penalty to control gap scoring.\nFloating point number from 0.0 to 10.0\n0.5 for any sequence\n[-outfile]\n(Parameter 3)\nalign\nOutput alignment file name\n(default -aformat srspair)\n_<*>_\n.needle\nAdditional (Optional) qualifiers\n-datafile\nmatrixf\nThis is the scoring matrix file used when comparing sequences. By default it is the file 'EBLOSUM62' (for proteins) or the file 'EDNAFULL' (for nucleic sequences). These files are found in the 'data' directory of the EMBOSS installation.\nComparison matrix file in EMBOSS data path\nEBLOSUM62 for protein\nEDNAFULL for DNA\n-endweight\nboolean\nApply end gap penalties.\nBoolean value Yes/No\nNo\n-endopen\nfloat\nThe end gap open penalty is the score taken away when an end gap is created. The best value depends on the choice of comparison matrix. The default value assumes you are using the EBLOSUM62 matrix for protein sequences, and the EDNAFULL matrix for nucleotide sequences.\nFloating point number from 1.0 to 100.0\n10.0 for any sequence\n-endextend\nfloat\nThe end gap extension, penalty is added to the end gap penalty for each base or residue in the end gap. This is how long end gaps are penalized.\nFloating point number from 0.0 to 10.0\n0.5 for any sequence\nAdvanced (Unprompted) qualifiers\n-[no]brief\nboolean\nBrief identity and similarity\nBoolean value Yes/No\nYes\nAssociated qualifiers\n\"-asequence\" associated sequence qualifiers\n-sbegin1\n-sbegin_asequence\ninteger\nStart of the sequence to be used\nAny integer value\n0\n-send1\n-send_asequence\ninteger\nEnd of the sequence to be used\nAny integer value\n0\n-sreverse1\n-sreverse_asequence\nboolean\nReverse (if DNA)\nBoolean value Yes/No\nN\n-sask1\n-sask_asequence\nboolean\nAsk for begin/end/reverse\nBoolean value Yes/No\nN\n-snucleotide1\n-snucleotide_asequence\nboolean\nSequence is nucleotide\nBoolean value Yes/No\nN\n-sprotein1\n-sprotein_asequence\nboolean\nSequence is protein\nBoolean value Yes/No\nN\n-slower1\n-slower_asequence\nboolean\nMake lower case\nBoolean value Yes/No\nN\n-supper1\n-supper_asequence\nboolean\nMake upper case\nBoolean value Yes/No\nN\n-sformat1\n-sformat_asequence\nstring\nInput sequence format\nAny string\n-sdbname1\n-sdbname_asequence\nstring\nDatabase name\nAny string\n-sid1\n-sid_asequence\nstring\nEntryname\nAny string\n-ufo1\n-ufo_asequence\nstring\nUFO features\nAny string\n-fformat1\n-fformat_asequence\nstring\nFeatures format\nAny string\n-fopenfile1\n-fopenfile_asequence\nstring\nFeatures file name\nAny string\n\"-bsequence\" associated seqall qualifiers\n-sbegin2\n-sbegin_bsequence\ninteger\nStart of each sequence to be used\nAny integer value\n0\n-send2\n-send_bsequence\ninteger\nEnd of each sequence to be used\nAny integer value\n0\n-sreverse2\n-sreverse_bsequence\nboolean\nReverse (if DNA)\nBoolean value Yes/No\nN\n-sask2\n-sask_bsequence\nboolean\nAsk for begin/end/reverse\nBoolean value Yes/No\nN\n-snucleotide2\n-snucleotide_bsequence\nboolean\nSequence is nucleotide\nBoolean value Yes/No\nN\n-sprotein2\n-sprotein_bsequence\nboolean\nSequence is protein\nBoolean value Yes/No\nN\n-slower2\n-slower_bsequence\nboolean\nMake lower case\nBoolean value Yes/No\nN\n-supper2\n-supper_bsequence\nboolean\nMake upper case\nBoolean value Yes/No\nN\n-sformat2\n-sformat_bsequence\nstring\nInput sequence format\nAny string\n-sdbname2\n-sdbname_bsequence\nstring\nDatabase name\nAny string\n-sid2\n-sid_bsequence\nstring\nEntryname\nAny string\n-ufo2\n-ufo_bsequence\nstring\nUFO features\nAny string\n-fformat2\n-fformat_bsequence\nstring\nFeatures format\nAny string\n-fopenfile2\n-fopenfile_bsequence\nstring\nFeatures file name\nAny string\n\"-outfile\" associated align qualifiers\n-aformat3\n-aformat_outfile\nstring\nAlignment format\nAny string\nsrspair\n-aextension3\n-aextension_outfile\nstring\nFile name extension\nAny string\n-adirectory3\n-adirectory_outfile\nstring\nOutput directory\nAny string\n-aname3\n-aname_outfile\nstring\nBase file name\nAny string\n-awidth3\n-awidth_outfile\ninteger\nAlignment width\nAny integer value\n0\n-aaccshow3\n-aaccshow_outfile\nboolean\nShow accession number in the header\nBoolean value Yes/No\nN\n-adesshow3\n-adesshow_outfile\nboolean\nShow description in the header\nBoolean value Yes/No\nN\n-ausashow3\n-ausashow_outfile\nboolean\nShow the full USA in the alignment\nBoolean value Yes/No\nN\n-aglobal3\n-aglobal_outfile\nboolean\nShow the full sequence in alignment\nBoolean value Yes/No\nY\nGeneral qualifiers\n-auto\nboolean\nTurn off prompts\nBoolean value Yes/No\nN\n-stdout\nboolean\nWrite first file to standard output\nBoolean value Yes/No\nN\n-filter\nboolean\nRead first file from standard input, write first file to standard output\nBoolean value Yes/No\nN\n-options\nboolean\nPrompt for standard and additional values\nBoolean value Yes/No\nN\n-debug\nboolean\nWrite debug output to program.dbg\nBoolean value Yes/No\nN\n-verbose\nboolean\nReport some/full command line options\nBoolean value Yes/No\nY\n-help\nboolean\nReport command line options and exit. More information on associated and general qualifiers can be found with -help -verbose\nBoolean value Yes/No\nN\n-warning\nboolean\nReport warnings\nBoolean value Yes/No\nY\n-error\nboolean\nReport errors\nBoolean value Yes/No\nY\n-fatal\nboolean\nReport fatal errors\nBoolean value Yes/No\nY\n-die\nboolean\nReport dying program messages\nBoolean value Yes/No\nY\n-version\nboolean\nReport version number and exit\nBoolean value Yes/No\nN\n## Input file format\n**needle**\nreads in two nucleotide or protein sequences. The second\ninput can be more than one sequence to align to the first input\nsequence.\nThe input is a standard EMBOSS sequence query (also known as a 'USA').\nMajor sequence database sources defined as standard in EMBOSS\ninstallations include srs:embl, srs:uniprot and ensembl\nData can also be read from sequence output in any supported format\nwritten by an EMBOSS or third-party application.\nThe input format can be specified by using the\ncommand-line qualifier\n-sformat xxx\n, where 'xxx' is replaced\nby the name of the required format.  The available format names are:\ngff (gff3), gff2, embl (em), genbank (gb, refseq), ddbj, refseqp, pir\n(nbrf), swissprot (swiss, sw), dasgff and debug.\nSee:\n[http://emboss.sf.net/docs/themes/SequenceFormats.html](http://emboss.sf.net/docs/themes/SequenceFormats.html)\nfor further information on sequence formats.\n### Input files for usage example\n'tsw:hba_human' is a sequence entry in the example protein database 'tsw'\n### Database entry: tsw:hba_human\nID   HBA_HUMAN               Reviewed;         142 AA.\nAC   P69905; P01922; Q1HDT5; Q3MIF5; Q53F97; Q96KF1; Q9NYR7; Q9UCM0;\nDT   21-JUL-1986, integrated into UniProtKB/Swiss-Prot.\nDT   23-JAN-2007, sequence version 2.\nDT   15-JUN-2010, entry version 86.\nDE   RecName: Full=Hemoglobin subunit alpha;\nDE   AltName: Full=Hemoglobin alpha chain;\nDE   AltName: Full=Alpha-globin;\nGN   Name=HBA1;\nGN   and\nGN   Name=HBA2;\nOS   Homo sapiens (Human).\nOC   Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;\nOC   Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;\nOC   Catarrhini; Hominidae; Homo.\nOX   NCBI_TaxID=9606;\nRN   [1]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA] (HBA1).\nRX   MEDLINE=81088339; PubMed=7448866; DOI=10.1016/0092-8674(80)90347-5;\nRA   Michelson A.M., Orkin S.H.;\nRT   \"The 3' untranslated regions of the duplicated human alpha-globin\nRT   genes are unexpectedly divergent.\";\nRL   Cell 22:371-377(1980).\nRN   [2]\nRP   NUCLEOTIDE SEQUENCE [MRNA] (HBA2).\nRX   MEDLINE=80137531; PubMed=6244294;\nRA   Wilson J.T., Wilson L.B., Reddy V.B., Cavallesco C., Ghosh P.K.,\nRA   Deriel J.K., Forget B.G., Weissman S.M.;\nRT   \"Nucleotide sequence of the coding portion of human alpha globin\nRT   messenger RNA.\";\nRL   J. Biol. Chem. 255:2807-2815(1980).\nRN   [3]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA] (HBA2).\nRX   MEDLINE=81175088; PubMed=6452630; DOI=10.1073/pnas.77.12.7054;\nRA   Liebhaber S.A., Goossens M.J., Kan Y.W.;\nRT   \"Cloning and complete nucleotide sequence of human 5'-alpha-globin\nRT   gene.\";\nRL   Proc. Natl. Acad. Sci. U.S.A. 77:7054-7058(1980).\nRN   [4]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA].\nRX   PubMed=6946451; DOI=10.1073/pnas.78.8.5041;\nRA   Orkin S.H., Goff S.C., Hechtman R.L.;\nRT   \"Mutation in an intervening sequence splice junction in man.\";\nRL   Proc. Natl. Acad. Sci. U.S.A. 78:5041-5045(1981).\nRN   [5]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA], AND VARIANT LYS-32.\nRX   MEDLINE=21303311; PubMed=11410421;\nRA   Zhao Y., Xu X.;\nRT   \"Alpha2(CD31 AGG-->AAG, Arg-->Lys) causing non-deletional alpha-\nRT   thalassemia in a Chinese family with HbH disease.\";\n[Part of this file has been deleted for brevity]\nFT                                /FTId=VAR_002841.\nFT   VARIANT     132    132       S -> P (in Questembert; highly unstable;\nFT                                causes alpha-thalassemia).\nFT                                /FTId=VAR_002843.\nFT   VARIANT     134    134       S -> R (in Val de Marne; O(2) affinity\nFT                                up).\nFT                                /FTId=VAR_002844.\nFT   VARIANT     136    136       V -> E (in Pavie).\nFT                                /FTId=VAR_002845.\nFT   VARIANT     137    137       L -> M (in Chicago).\nFT                                /FTId=VAR_002846.\nFT   VARIANT     137    137       L -> P (in Bibba; unstable; causes alpha-\nFT                                thalassemia).\nFT                                /FTId=VAR_002847.\nFT   VARIANT     137    137       L -> R (in Toyama).\nFT                                /FTId=VAR_035242.\nFT   VARIANT     139    139       S -> P (in Attleboro; O(2) affinity up).\nFT                                /FTId=VAR_002848.\nFT   VARIANT     140    140       K -> E (in Hanamaki; O(2) affinity up).\nFT                                /FTId=VAR_002849.\nFT   VARIANT     140    140       K -> T (in Tokoname; O(2) affinity up).\nFT                                /FTId=VAR_002850.\nFT   VARIANT     141    141       Y -> H (in Rouen/Ethiopia; O(2) affinity\nFT                                up).\nFT                                /FTId=VAR_002851.\nFT   VARIANT     142    142       R -> C (in Nunobiki; O(2) affinity up).\nFT                                /FTId=VAR_002852.\nFT   VARIANT     142    142       R -> H (in Suresnes; O(2) affinity up).\nFT                                /FTId=VAR_002854.\nFT   VARIANT     142    142       R -> L (in Legnano; O(2) affinity up).\nFT                                /FTId=VAR_002853.\nFT   VARIANT     142    142       R -> P (in Singapore).\nFT                                /FTId=VAR_002855.\nFT   CONFLICT     10     10       N -> H (in Ref. 13; BAD97112).\nFT   HELIX         5     16\nFT   HELIX        17     21\nFT   HELIX        22     36\nFT   HELIX        38     43\nFT   HELIX        54     72\nFT   HELIX        74     76\nFT   HELIX        77     80\nFT   HELIX        82     90\nFT   HELIX        97    113\nFT   TURN        115    117\nFT   HELIX       120    137\nFT   TURN        138    140\nSQ   SEQUENCE   142 AA;  15258 MW;  15E13666573BBBAE CRC64;\n     MVLSPADKTN VKAAWGKVGA HAGEYGAEAL ERMFLSFPTT KTYFPHFDLS HGSAQVKGHG\n     KKVADALTNA VAHVDDMPNA LSALSDLHAH KLRVDPVNFK LLSHCLLVTL AAHLPAEFTP\n     AVHASLDKFL ASVSTVLTSK YR\n//\n### Database entry: tsw:hbb_human\nID   HBB_HUMAN               Reviewed;         147 AA.\nAC   P68871; A4GX73; B2ZUE0; P02023; Q13852; Q14481; Q14510; Q45KT0;\nAC   Q549N7; Q6FI08; Q6R7N2; Q8IZI1; Q9BX96; Q9UCD6; Q9UCP8; Q9UCP9;\nDT   21-JUL-1986, integrated into UniProtKB/Swiss-Prot.\nDT   23-JAN-2007, sequence version 2.\nDT   15-JUN-2010, entry version 88.\nDE   RecName: Full=Hemoglobin subunit beta;\nDE   AltName: Full=Hemoglobin beta chain;\nDE   AltName: Full=Beta-globin;\nDE   Contains:\nDE     RecName: Full=LVV-hemorphin-7;\nGN   Name=HBB;\nOS   Homo sapiens (Human).\nOC   Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;\nOC   Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;\nOC   Catarrhini; Hominidae; Homo.\nOX   NCBI_TaxID=9606;\nRN   [1]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA].\nRX   MEDLINE=77126403; PubMed=1019344;\nRA   Marotta C., Forget B., Cohen-Solal M., Weissman S.M.;\nRT   \"Nucleotide sequence analysis of coding and noncoding regions of human\nRT   beta-globin mRNA.\";\nRL   Prog. Nucleic Acid Res. Mol. Biol. 19:165-175(1976).\nRN   [2]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA].\nRX   MEDLINE=81064667; PubMed=6254664; DOI=10.1016/0092-8674(80)90428-6;\nRA   Lawn R.M., Efstratiadis A., O'Connell C., Maniatis T.;\nRT   \"The nucleotide sequence of the human beta-globin gene.\";\nRL   Cell 21:647-651(1980).\nRN   [3]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA], AND VARIANT LYS-7.\nRX   PubMed=16175509; DOI=10.1086/491748;\nRA   Wood E.T., Stover D.A., Slatkin M., Nachman M.W., Hammer M.F.;\nRT   \"The beta-globin recombinational hotspot reduces the effects of strong\nRT   selection around HbC, a recently arisen mutation providing resistance\nRT   to malaria.\";\nRL   Am. J. Hum. Genet. 77:637-642(2005).\nRN   [4]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA].\nRA   Lu L., Hu Z.H., Du C.S., Fu Y.S.;\nRT   \"DNA sequence of the human beta-globin gene isolated from a healthy\nRT   Chinese.\";\nRL   Submitted (JUN-1997) to the EMBL/GenBank/DDBJ databases.\nRN   [5]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA], AND VARIANT ARG-113.\nRA   Cabeda J.M., Correia C., Estevinho A., Cardoso C., Amorim M.L.,\nRA   Cleto E., Vale L., Coimbra E., Pinho L., Justica B.;\nRT   \"Unexpected patterns of globin mutations in thalassemia patients from\nRT   north of Portugal.\";\n[Part of this file has been deleted for brevity]\nFT   VARIANT     141    141       A -> V (in Puttelange; polycythemia; O(2)\nFT                                affinity up).\nFT                                /FTId=VAR_003082.\nFT   VARIANT     142    142       L -> R (in Olmsted; unstable).\nFT                                /FTId=VAR_003083.\nFT   VARIANT     143    143       A -> D (in Ohio; O(2) affinity up).\nFT                                /FTId=VAR_003084.\nFT   VARIANT     144    144       H -> D (in Rancho Mirage).\nFT                                /FTId=VAR_003085.\nFT   VARIANT     144    144       H -> P (in Syracuse; O(2) affinity up).\nFT                                /FTId=VAR_003087.\nFT   VARIANT     144    144       H -> Q (in Little Rock; O(2) affinity\nFT                                up).\nFT                                /FTId=VAR_003086.\nFT   VARIANT     144    144       H -> R (in Abruzzo; O(2) affinity up).\nFT                                /FTId=VAR_003088.\nFT   VARIANT     145    145       K -> E (in Mito; O(2) affinity up).\nFT                                /FTId=VAR_003089.\nFT   VARIANT     146    146       Y -> C (in Rainier; O(2) affinity up).\nFT                                /FTId=VAR_003090.\nFT   VARIANT     146    146       Y -> H (in Bethesda; O(2) affinity up).\nFT                                /FTId=VAR_003091.\nFT   VARIANT     147    147       H -> D (in Hiroshima; O(2) affinity up).\nFT                                /FTId=VAR_003092.\nFT   VARIANT     147    147       H -> L (in Cowtown; O(2) affinity up).\nFT                                /FTId=VAR_003093.\nFT   VARIANT     147    147       H -> P (in York; O(2) affinity up).\nFT                                /FTId=VAR_003094.\nFT   VARIANT     147    147       H -> Q (in Kodaira; O(2) affinity up).\nFT                                /FTId=VAR_003095.\nFT   CONFLICT     26     26       Missing (in Ref. 15; ACD39349).\nFT   CONFLICT     42     42       F -> L (in Ref. 13; AAR96398).\nFT   HELIX         6     16\nFT   TURN         21     23\nFT   HELIX        24     35\nFT   HELIX        37     42\nFT   HELIX        44     46\nFT   HELIX        52     57\nFT   HELIX        59     77\nFT   TURN         78     80\nFT   HELIX        82     94\nFT   TURN         95     97\nFT   HELIX       102    119\nFT   HELIX       120    122\nFT   HELIX       125    142\nFT   HELIX       144    146\nSQ   SEQUENCE   147 AA;  15998 MW;  A31F6D621C6556A1 CRC64;\n     MVHLTPEEKS AVTALWGKVN VDEVGGEALG RLLVVYPWTQ RFFESFGDLS TPDAVMGNPK\n     VKAHGKKVLG AFSDGLAHLD NLKGTFATLS ELHCDKLHVD PENFRLLGNV LVCVLAHHFG\n     KEFTPPVQAA YQKVVAGVAN ALAHKYH\n//\n## Output file format\nThe output is a standard EMBOSS alignment file.\nThe results can be output in one of several styles by using the\ncommand-line qualifier\n-aformat xxx\n, where 'xxx' is replaced by\nthe name of the required format.  Some of the alignment formats can cope\nwith an unlimited number of sequences, while others are only for pairs\nof sequences.\nThe available multiple alignment format names are: multiple, simple,\nfasta, msf, clustal, mega, meganon, nexus,, nexusnon, phylip,\nphylipnon, selex, treecon, tcoffee, debug, srs.\nThe available pairwise alignment format names are: pair, markx0, markx1,\nmarkx2, markx3, markx10, match, sam, bam, score, srspair\nSee:\n[http://emboss.sf.net/docs/themes/AlignFormats.html](http://emboss.sf.net/docs/themes/AlignFormats.html)\nfor further information on alignment formats.\n### Output files for usage example\n### File: hba_human.needle\n########################################\n# Program: needle\n# Rundate: Fri 15 Jul 2011 12:00:00\n# Commandline: needle\n#    [-asequence] tsw:hba_human\n#    [-bsequence] tsw:hbb_human\n# Align_format: srspair\n# Report_file: hba_human.needle\n########################################\n\n#=======================================\n#\n# Aligned_sequences: 2\n# 1: HBA_HUMAN\n# 2: HBB_HUMAN\n# Matrix: EBLOSUM62\n# Gap_penalty: 10.0\n# Extend_penalty: 0.5\n#\n# Length: 149\n# Identity:      65/149 (43.6%)\n# Similarity:    90/149 (60.4%)\n# Gaps:           9/149 ( 6.0%)\n# Score: 292.5\n# \n#\n#=======================================\n\nHBA_HUMAN          1 MV-LSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHF-D     48\n                     || |:|.:|:.|.|.||||  :..|.|.|||.|:.:.:|.|:.:|..| |\nHBB_HUMAN          1 MVHLTPEEKSAVTALWGKV--NVDEVGGEALGRLLVVYPWTQRFFESFGD     48\n\nHBA_HUMAN         49 LS-----HGSAQVKGHGKKVADALTNAVAHVDDMPNALSALSDLHAHKLR     93\n                     ||     .|:.:||.|||||..|.::.:||:|::....:.||:||..||.\nHBB_HUMAN         49 LSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLH     98\n\nHBA_HUMAN         94 VDPVNFKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTVLTSKYR    142\n                     |||.||:||.:.|:..||.|...||||.|.|:..|.:|.|:..|..||.\nHBB_HUMAN         99 VDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH    147\n\n#---------------------------------------\n#---------------------------------------\nThe\n**Identity:**\nis the percentage of identical matches between the two\nsequences over the reported aligned region (including any gaps in the length).\nThe\n**Similarity:**\nis the percentage of matches between the two\nsequences over the reported aligned region (including any gaps in the length).\n## Data files\nFor protein sequences EBLOSUM62 is used for the substitution\nmatrix. For nucleotide sequence, EDNAFULL is used. Others can be\nspecified.\nEMBOSS data files are distributed with the application and stored\nin the standard EMBOSS data directory, which is defined\nby the EMBOSS environment variable EMBOSS_DATA.\nTo see the available EMBOSS data files, run:\n% embossdata -showall\nTo fetch one of the data files (for example 'Exxx.dat') into your\ncurrent directory for you to inspect or modify, run:\n% embossdata -fetch -file Exxx.dat\nUsers can provide their own data files in their own directories.\nProject specific files can be put in the current directory, or for\ntidier directory listings in a subdirectory called\n\".embossdata\". Files for all EMBOSS runs can be put in the user's home\ndirectory, or again in a subdirectory called \".embossdata\".\nThe directories are searched in the following order:\n* . (your current directory)\n* .embossdata (under your current directory)\n* ~/ (your home directory)\n* ~/.embossdata\n## Notes\n**needle**\nis a true implementation of the Needleman-Wunsch\nalgorithm and so produces a full path matrix. It therefore cannot be\nused with genome sized sequences unless you've a lot of memory and a\nlot of time.\n## References\n* Needleman, S.  B.  and Wunsch, C.  D.  (1970) J.  Mol.  Biol.  48,\n443-453.\n* Kruskal, J.  B.  (1983) An overview of squence comparison In D.  Sankoff\nand J.  B.  Kruskal, (ed.), Time warps, string edits and macromolecules:\nthe theory and practice of sequence comparison, pp.  1-44 Addison\nWesley.\n## Warnings\n**needle**\nis for aligning two sequences over their entire length.  This\nworks best with closely related sequences.  If you use needle to align\nvery distantly-related sequences, it will produce a result but much of\nthe alignment may have little or no biological significance.\nA true Needleman Wunsch implementation like\n**needle**\nneeds memory\nproportional to the product of the sequence lengths.  For two sequences\nof length 10,000,000 and 1,000 it therefore needs memory proportional to\n10,000,000,000 characters.  Two arrays of this size are produced, one of\nints and one of floats so multiply that figure by 8 to get the memory\nusage in bytes.  That doesn't include other overheads.  Therefore only\nuse water and needle for accurate alignment of reasonably short\nsequences.\nIf you run out of memory, try using\n**stretcher**\ninstead.\n## Diagnostic Error Messages\nUncaught exception\n Assertion failed\n raised at ajmem.c:xxx\nProbably means you have run out of memory. Try using\n**stretcher**\nif this happens.\n## Exit status\n0 upon successful completion.\n## Known bugs\nNone.\nProgram name\nDescription\n[est2genome](est2genome.html)\nAlign EST sequences to genomic DNA sequence\n[needleall](needleall.html)\nMany-to-many pairwise alignments of two sequence sets\n[stretcher](stretcher.html)\nNeedleman-Wunsch rapid global alignment of two sequences\nWhen you want an alignment that covers the whole length of both\nsequences, use\n[needle.](needle.html)\nWhen you are trying to find the best region of similarity between two\nsequences, use\n[water.](water.html)\n[stretcher](stretcher.html)\nis a more suitable program to use to\nfind global alignments of very long sequences.\n## Author(s)\nAlan Bleasby\nEuropean Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK\nPlease report all bugs to the EMBOSS bug team (emboss-bug © emboss.open-bio.org) not to the original author.\n## History\nCompleted 8th July 1999.\nModified 26th July 1999 - scoring tweaked.\nModified 22 Oct 2000 - %ID and %Similarity scores added.\n## Target users\nThis program is intended to be used by everyone and everything, from naive users to embedded scripts.\n## Comments\nNone"
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/adm/ch01s01.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:31:23.990961+00:00",
+      "content": "Change directory to the location in which you wish to download the source code. In this example you will download the source to\n/usr/local/src/EMBOSS\n. Then start your FTP client and point it to\nemboss.open-bio.org\n.\n%\n**ftp emboss.open-bio.org**\nConnected to emboss.open-bio.org (207.154.17.70).\n220 (vsFTPd 2.0.1)\nName (emboss.open-bio.org:username):\nThe FTP server uses anonymous FTP so type in the username\nanonymous\n.\nName (emboss.open-bio.org:username):\n_anonymous_\n331 Please specify the password.\nPassword:\nEnter your\n_email address_\nhere as the password for user\nanonymous\n. You could, in fact, type anything but it is a common courtesy to use your email address so the developers can get some idea of which sites have downloaded the software. Your email address will only be used for gathering such statistics. The FTP server will respond with something similar to the following:\n230 Login successful.\nRemote system type is UNIX.\nUsing binary mode to transfer files.\nftp>\nYou should now set your FTP client to use\n_passive mode_\n. How to do so depends on your FTP client. It is usually done by using the command\n**passive**\nor the command\n**pasv**\n; sometimes the FTP client has no such command and will usually already be in passive mode. To find out which, if any, command to type you can use the\n**help**\ncommand to show which commands your FTP client supports.\nftp>\n**help**\nCommands may be abbreviated.  Commands are:\n!               cr              mdir            proxy           send\n$               delete          mget            sendport        site\naccount         debug           mkdir           put             size\nappend          dir             mls             pwd             status\nascii           disconnect      mode            quit            struct\nbell            form            modtime         quote           system\nbinary          get             mput            recv            sunique\nbye             glob            newer           reget           tenex\ncase            hash            nmap            rstatus         trace\nccc             help            nlist           rhelp           type\ncd              idle            ntrans          rename          user\ncdup            image           open            reset           umask\nchmod           lcd             passive         restart         verbose\nclear           ls              private         rmdir           ?\nclose           macdef          prompt          runique\ncprotect        mdelete         protect         safe\nIn this case the command needed is\n**passive**\n.\nftp>\n**passive**\nPassive mode\nIf the server replies with\n_Passive mode off_\nthen you were already in passive mode. In that case type\n**passive**\nagain to make sure passive mode is on.\nNow move to the directory containing the EMBOSS source code files and list the contents of that directory.\nftp>\n**cd /pub/EMBOSS**\n250 Directory successfully changed.\nftp>\n**ls**\n227 Entering Passive Mode (209,59,5,172,27,195)\n150 Here comes the directory listing.\n-rw-rw-r--    1 501      503        343812 Jul 15 19:45 CBSTOOLS-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        420983 Jul 15 19:45 DOMAINATRIX-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        462156 Jul 15 19:45 DOMALIGN-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        470537 Jul 15 19:45 DOMSEARCH-0.1.0.tar.gz\n-rw-rw-r--    1 501      503      20204153 Jul 16 18:48 EMBOSS-6.0.1.tar.gz\nlrwxrwxrwx    1 501      503            19 Jul 16 19:05 EMBOSS-latest.tar.gz -> EMBOSS-6.0.1.tar.gz\n-rw-rw-r--    1 501      503        390229 Jul 15 19:45 EMNU-1.05.tar.gz\n-rw-rw-r--    1 501      503        431898 Jul 15 19:45 ESIM4-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        565686 Jul 15 19:45 HMMER-2.3.2.tar.gz\n-rw-rw-r--    1 501      503        339939 Jul 15 19:45 IPRSCAN-4.3.1.tar.gz\ndrwxrwsr-x    7 501      503          4096 Feb 01  2006 Jemboss\n-rw-rw-r--    1 501      503        450102 Jul 15 19:45 MEMENEW-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        365566 Jul 15 19:45 MIRA-2.8.2.tar.gz\n-rw-rw-r--    1 501      503        445562 Jul 15 19:45 MSE-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        343305 Jul 15 19:45 MYEMBOSS-6.0.0.tar.gz\n-rw-rw-r--    1 501      503        374766 Jul 15 19:45 MYEMBOSSDEMO-6.0.0.tar.gz\n-rw-rw-r--    1 501      503       1624802 Jul 15 19:45 PHYLIPNEW-3.67.tar.gz\n-rw-rw-r--    1 501      503        574940 Jul 15 19:45 SIGNATURE-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        532035 Jul 15 19:45 STRUCTURE-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        379929 Jul 15 19:45 TOPO-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        682200 Jul 15 19:45 VIENNA-1.7.2.tar.gz\ndrwxrwsr-x    3 522      503          4096 Aug 21  2006 contrib\ndrwxrwsr-x    2 501      503          4096 Nov 11  2005 doc\ndrwxrwsr-x    3 501      503          4096 Dec 15 10:41 fixes\ndrwxrwsr-x   10 501      503          4096 Jul 16 19:00 old\ndrwxrwsr-x    2 501      503          4096 Jul 06  2005 tutorials\ndrwxrwsr-x    3 501      503          4096 Jul 16 19:04 windows\n226 Directory send OK.\nftp>\nIt is essential that you transfer these files as binary. The\n**help**\ncommand above shows that the command to achieve this is\n**binary**\n, so type it:\nftp>\n**binary**\n200 Switching to Binary mode.\nftp>\nNow download the source\ngz\nfiles.\nftp>\n**get EMBOSS-latest.tar.gz**\nlocal: EMBOSS-latest.tar.gz remote: EMBOSS-latest.tar.gz\n227 Entering Passive Mode (209,59,5,172,132,86)\n150 Opening BINARY mode data connection for EMBOSS-latest.tar.gz (20204153 bytes).\n226 File send OK.\n20204153 bytes received in 67 seconds (2.4e+02 Kbytes/s)\nftp>\nThe file\nEMBOSS-latest.tar.gz\nis a link on the FTP server which points to the latest version of the EMBOSS source code. The directory listing from the\n**ls**\ncommand shows that, in this example, it points to\nEMBOSS-6.0.1.tar,gz\n. So, what you've really downloaded is the EMBOSS 6.0.1 source code. The remaining\ngz\nfiles shown in the directory listing are the EMBASSY packages; these are EMBOSS-associated packages which you can optionally install once EMBOSS itself has been installed. If you intend installing the EMBASSY packages then now is a good time to get them too.\nIf you wish, you can download all the\ngz\nfiles using a single command as long as you set the server to turn prompting off. To do this use the\n**prompt**\ncommand\nftp>\n**prompt**\nInteractive mode off\nftp>\nIf, instead, the server responded with\n_Interactive mode on_\n, then the server already had prompting turned off; in that case type\n**prompt**\nagain.\nYou can now download all the\ngz\nfiles using\n**mget *gz**\n. Note, however, that this will download both\nEMBOSS-latest.tar.gz\nand\nEMBOSS-6.0.1.tar.gz\nso there will be some unnecessary bandwidth used.\nftp>\n**mget *gz**\nlocal: DOMAINATRIX-0.1.0.tar.gz remote: DOMAINATRIX-0.1.0.tar.gz\n227 Entering Passive Mode (209,59,5,172,250,142)\n150 Opening BINARY mode data connection for DOMAINATRIX-0.1.0.tar.gz \n(349882 bytes).\n226 File send OK.\n349882 bytes received in 1.7 seconds (2e+02 Kbytes/s)\nlocal: DOMALIGN-0.1.0.tar.gz remote: DOMALIGN-0.1.0.tar.gz\n227 Entering Passive Mode (209,59,5,172,180,127)\n150 Opening BINARY mode data connection for DOMALIGN-0.1.0.tar.gz \n(347672 bytes).\n.\n.\n_output truncated for clarity_\n.\nftp>\nYou can now exit from your FTP session with the command\n**quit**\n."
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/use/pr02s04.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:31:25.907322+00:00",
+      "content": "Please cite EMBOSS where appropriate.\nRice P., Bleasby A and Ison J. The EMBOSS Users Guide. Cambridge University Press\nIson J., Rice P. and Bleasby A. The EMBOSS Developers Guide. Cambridge University Press\nBleasby A., Ison J. and Rice P. The EMBOSS Administrators Guide. Cambridge University Press\nRice P., Longden I. and Bleasby A. EMBOSS: The European Molecular Biology Open Software Suite. Trends in Genetics. 2000 16(6):276-277\nThe EMBOSS Website. http://emboss.open-bio.org/"
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/dev/ch01s01.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:31:27.716969+00:00",
+      "content": "EMBOSS is licensed for use by everyone under the GNU Software licences. The AJAX and NUCLEUS libraries are released under the GNU Lesser General Public Licence (LGPL). The applications are released under the GNU General Public Licence (GPL). If you plan to develop proprietary software using the libraries you should read the full licensing conditions:\nThe licences were chosen to provides maximum flexibility and encourage development. They give you freedom in software development, so long as you preserve those freedoms for others.\nThe GPL allows you to freely modify, copy, and distribute the application source code so long as the source code of the derived work is licensed under GPL and made available. This means you can freely extend and improve the EMBOSS applications.\nIt is important to distinguish a \"derived work\" from entirely new code. Typically, a derived work is either a direct modification of the original source code or is linked (statically or dynamically) to the original. For instance, software using a GPL licensed shared library would be a \"derived work\", which is why the LGPL is used for the EMBOSS libraries to avoid this restriction. Parsing of ACD files does\n_not_\nconstitute a \"derived work\" and would not in itself be subject to the licence. Many developers have done this, for example, when writing an interface to EMBOSS.\n### Important\nThe rules of the GPL licence only take effect when you distribute the code. This means you can use and modify the code for your own internal use without obtaining permission or having to notify anyone.\nThe LGPL requires that all changes to the libraries must be published openly (the source code must be made available). It is possible, however, to develop a completely new application that uses the libraries without the requirement of releasing the source. The libraries can be linked with proprietary software whereas had they been licensed under the GPL the libraries could only be used with free programs.\n### 1.1.3. Licensing under EMBASSY\nDevelopers who do not use the GPL or LGPL licence can still contribute. The EMBASSY collection can include packages that use AJAX or NUCLEUS but under their own licensing conditions. They will be bound by the LGPL of the AJAX and NUCLEUS libraries, but not necessarily by the full GPL."
+    }
+  ]
+}

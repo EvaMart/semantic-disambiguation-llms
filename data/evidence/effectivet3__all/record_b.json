@@ -1,0 +1,158 @@
+{
+  "case_id": "effectivet3__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/effectivet3/cmd/0.0.18,biotools/effectivet3/cmd/2.0.1,toolshed/effectivet3/cmd/0.0.18,biotools/effectivet3/web/2.0.1",
+    "data": {
+      "name": "effectivet3",
+      "type": [
+        "cmd",
+        "web"
+      ],
+      "version": [
+        "2.0.1",
+        "0.0.18"
+      ],
+      "label": [
+        "EffectiveT3",
+        "Effective T3"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.effectivedb.org/method/effectivet3"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "http://www.effectivedb.org/method/effectivet3",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Prediction of putative Type-III secreted proteins.",
+        "Find bacterial effectors in protein sequences."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein sequence",
+            "uri": "http://edamontology.org/data_2976"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein report",
+            "uri": "http://edamontology.org/data_0896"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.effectivedb.org/method/effectivet3",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \n**What it does**\n\nThis calls the command line Effective T3 v1.0.1 tool for prediction of bacterial effector proteins.\n\nThe input is a FASTA file of protein sequences, and the output is tabular with four columns (one row per protein):\n\n====== ==============================================================================\nColumn Description\n------ ------------------------------------------------------------------------------\n     1 Sequence identifier\n     2 Sequence description (from the FASTA file)\n     3 Score (between 0 and 1, or negative for an error such as a very short peptide)\n     4 Predicted effector (true/false)\n====== ==============================================================================\n\n\n**References**\n\nIf you use this Galaxy tool in work leading to a scientific publication please\ncite the following papers:\n\nPeter J.A. Cock, Björn A. Grüning, Konrad Paszkiewicz and Leighton Pritchard (2013).\nGalaxy tools and workflows for sequence analysis with applications\nin molecular plant pathology. PeerJ 1:e167\nhttp://dx.doi.org/10.7717/peerj.167\n\nJehl, Arnold and Rattei (2011).\nEffective - a database of predicted secreted bacterial proteins\nNucleic Acids Research, 39(Database issue), D591-5.\nhttp://dx.doi.org/10.1093/nar/gkq1154\n\nArnold, Brandmaier, Kleine, Tischler, Heinz, Behrens, Niinikoski, Mewes, Horn and Rattei (2009).\nSequence-based prediction of type III secreted proteins.\nPLoS Pathog. 5(4):e1000376.\nhttp://dx.doi.org/10.1371/journal.ppat.1000376\n\nSee also http://effectors.org/\n\nThis wrapper is available to install into other Galaxy Instances via the Galaxy\nTool Shed at http://toolshed.g2.bx.psu.edu/view/peterjc/effectivet3\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "AT-CUBE",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "contact.cube@univie.ac.at",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Roland Arnold",
+          "email": "r.arnold.2@bham.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence classification",
+          "uri": "http://edamontology.org/operation_2995"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7abc3d3b8acd1a2f9be94",
+        "67c82b9b10e2f3aa0b3b9662",
+        "67c7ab0bd3b8acd1a2f9bd74"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://www.effectivedb.org/method/effectivet3",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:25:47.349497+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

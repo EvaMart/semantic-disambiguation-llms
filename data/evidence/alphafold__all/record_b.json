@@ -1,0 +1,69 @@
+{
+  "case_id": "alphafold__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/alphafold/cmd/2.1.2+galaxy2,toolshed/alphafold/cmd/2.1.2+galaxy2",
+    "data": {
+      "name": "alphafold",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2.1.2+galaxy2"
+      ],
+      "label": [
+        "Alphafold 2"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "- AI-guided 3D structural prediction of proteins."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n    .. class:: infomark\n\n    **What it does**\n\n    | AlphaFold v2.1: AI-guided 3D structure prediction of proteins\n    |\n\n    *What is AlphaFold?*\n\n    | AlphaFold is a program which uses neural networks to predict the tertiary (3D) structure of proteins. AlphaFold accepts an amino acid sequence (in Fasta format), then will 'fold' that sequence into a 3D model.\n    |\n    | **NOTE: AlphaFold has numerous versions - this tool uses AlphaFold v2.1.2.**\n    |\n\n    *What makes AlphaFold different?*\n\n    | The ability to use computers to predict 3D protein structures with high accuracy is desirable because it removes the time-consuming and costly process of determining structures experimentally.\n    | In-silico protein folding has been an active field of research for decades, but existing tools ran more slowly and with less reliability than AlphaFold.\n    | AlphaFold represents a leap forward by regularly predicting structures to atomic-level accuracy, even when no similar structures are known.\n    |\n\n    *Downstream analysis*\n\n    | Obtaining a protein structure prediction is the first step in many analyses.\n    | The 3D models created by AlphaFold can be used in downstream analysis, including the following:\n    |\n\n    - Inspecting protein features\n        3D viewers (pymol, chimera, ngl, blender) can be used to inspect active sites, regulatory domains, binding sites.\n    - Molecular docking\n        3D structures can be used to predict the binding affinity of different compounds.\n        This is especially useful in screening drug candidates.\n    - Protein-protein interactions\n        Proteins associate in many biological processes, including intracellular signalling pathways and protein complex formation.\n        To predict these interactions, other programs may ingest 3D models predicted by AlphaFold. Proprietary softwares include `GOLD <https://www.ccdc.cam.ac.uk/solutions/csd-discovery/components/gold/>`_ and `SeeSAR <https://www.biosolveit.de/SeeSAR>`_, but many `free and open-source options <https://en.wikipedia.org/wiki/List_of_protein-ligand_docking_software>`_ are available such as `AutoDock <https://autodock.scripps.edu/>`_ and `SwissDock <http://www.swissdock.ch/>`_.\n\n    | Protein complex interactions are also commonly observed with AlphaFold's multimer prediction mode.\n    |\n    |\n\n    **Input**\n\n    *Amino acid sequence*\n\n    | AlphaFold monomer (default) accepts a **single amino acid sequence** in FASTA format.\n    | You can choose to input either a file from your Galaxy history or paste a sequence into a text box.\n    | If you choose the ``multimer`` option, you can supply a FASTA file containing **multiple sequences** to be folded concurrently into a multimer.\n    |\n    |\n\n    **Outputs**\n\n    *Visualization*\n\n    An interactive 3D graphic of the best predicted molecular structures.\n    This output can be opened in Galaxy to give a visual impression of the results, with different structural representations to choose from.\n    Open the \"Visualization\" history output by clicking on the \"view data\" icon:\n\n    .. image:: https://github.com/usegalaxy-au/galaxy-local-tools/blob/1a8d3e8daa7ccc5a345ca377697735ab95ed0666/tools/alphafold/static/img/alphafold-visualization.png?raw=true\n        :height: 520\n        :alt: Result visualization\n\n    |\n\n    *PDB files*\n\n    | Five PDB (Protein Data Bank) files will be created for the best ranking models predicted by AlphaFold.\n    | These files describe the molecular structures and can be used for downstream analysis. e.g. *in silico* molecular docking.\n    |\n\n    *Model confidence scores (optional)*\n\n    | This optional output produces a file which describes the confidence scores for each model (based on `pLDDTs <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3799472/>`_, or the ``iptm+ptm`` score if run in multimer mode) which may be useful for downstream analysis.\n    | Model confidence scores are also included as a column (replacing ``bFactor``) in the default PDB output.\n    |\n    |\n\n    **AlphaFold configuration**\n\n    | We have configured AlphaFold to run with the parameters suggested by default on `AlphaFold's GitHub <https://github.com/deepmind/alphafold>`_.\n    | This means that it runs against the full database with Amber relaxation, with ``max_template_date`` set to today's date. If there are additonal parameters that you would like to interact with, please `send a support request to Galaxy AU <https://site.usegalaxy.org.au/request/support>`_, or open an issue on `our GitHub <https://github.com/usegalaxy-au/tools-au>`_.\n    |\n    |\n\n    **External Resources**\n\n    We HIGHLY recommend checking out the\n    `Alphafold Protein Structure Database <https://alphafold.ebi.ac.uk/>`_,\n    which contains pre-computed structures for over 200 million known proteins.\n    See also:\n\n    - `Google Deepmind's article on AlphaFold <https://deepmind.com/blog/article/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology>`_\n    - `AlphaFold source code on GitHub <https://github.com/deepmind/alphafold>`_\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c8347310e2f3aa0b3bbdba",
+        "67e571b57d85c6cb37dd3190"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

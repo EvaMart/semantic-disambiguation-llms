@@ -1,0 +1,68 @@
+{
+  "case_id": "rnaplex__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/rnaplex/cmd/2.1.6.0,toolshed/rnaplex/cmd/2.1.6.0",
+    "data": {
+      "name": "rnaplex",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2.1.6.0"
+      ],
+      "label": [
+        "RNAplex"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Find targets of a query RNA."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n\n**RNAplex**\n\nComputes optimal and suboptimal secondary structures for their hybridization. The calculation is simplified by allowing only inter-molecular base pairs.\n\n\n-----\n\n**Input format**\n\nRNALplex requires either one Fasta file or two Clustal files as input\n\n------\n\n**Outputs**\n\nThe computed optimal and suboptimal structure are given, one structure per line. Each line consist of: The structure in dot bracket format with a \"&\" separating the two strands. The range of the structure in the two sequences in the format  \"from,to : from,to\"; the energy of duplex structure in kcal/mol.\n\n\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79fb2d3b8acd1a2f9b452"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

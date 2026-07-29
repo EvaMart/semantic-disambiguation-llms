@@ -1,0 +1,112 @@
+{
+  "case_id": "braker__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/braker/cmd/1.9",
+    "created_at": "2025-04-02T11:49:16.040263",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:46:23.821253",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/braker/cmd/1.9",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "braker",
+      "type": "cmd",
+      "version": [
+        "1.9"
+      ],
+      "label": [
+        "braker"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioinf.uni-greifswald.de/augustus/"
+      ],
+      "download": [
+        "http://exon.gatech.edu/genemark/Braker/BRAKER1.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://exon.gatech.edu/genemark/Braker/BRAKER1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "BRAKER1: Unsupervised RNA-Seq-based genome annotation with GeneMark-ET and AUGUSTUS."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "perl-app-cpanminus",
+        "perl-parallel-forkmanager",
+        "perl-pathtools",
+        "perl-scalar-util-numeric"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/braker/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/braker/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic license",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/braker/cmd/1.9"
+  },
+  "evidence": [
+    {
+      "url": "http://bioinf.uni-greifswald.de/augustus/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:54:36.608280+00:00",
+      "content": "</augustus/submission.php>\nAUGUSTUS is a program that predicts genes in eukaryotic genomic sequences. \nIt can be\n[run on this web server](/augustus/submission.php)\n, on a\n[new web server](/webaugustus/)\nfor larger input files or be downloaded and\n[run\nlocally](/augustus/downloads/)\n. It is open source so you can compile it for your computing platform. You can now run AUGUSTUS on the German\n[MediGRID](http://www.medigrid.de/anw_bio.html)\n. This enables you to submit larger sequence files and allows to use protein homology information in the prediction. The MediGRID requires an instant easy registration by email for first-time users.\n#### Features/News:\n* The source code is now hosted at GitHub:[Augustus at GitHub](https://github.com/Gaius-Augustus/Augustus). Please create an issue there for source code related problems (compilation, crash).\n* The download version of AUGUSTUS can incorporate data from RNA-Seq (short cDNA reads, single or paired-end, e.g. from Illumina or SOLiD) as documented on this[wiki page on RNA-Seq integration](/bioinf/wiki/pmwiki.php?n=Augustus.Augustus)(May 15, 2012).\n* Please look into this[forum](/bioinf/wiki/pmwiki.php?n=Forum.Forum)for questions and answers (**Q&A**) to see if your questions have already been asked.\n* We now offer another web service that allows to**upload whole genome data**for[training AUGUSTUS and annotating a genome](/webaugustus/).\n* AUGUSTUS now has a protein profile extension (PPX) which allows to use protein family specific conservation in order to identify members and their exon-intron structure of a protein family given by a block profile. The block profile can be constructed with accompanying scripts from a multiple protein sequence alignment. For more details please refer to the[RUNNING-AUGUSTUS.md](https://github.com/Gaius-Augustus/Augustus/blob/master/docs/RUNNING-AUGUSTUS.md#ppx).\n* We now have a fully automatic annotation pipeline for download with the distribution. For a new genome you can feed the pipeline only with \nyour sequences, a genome and EST or 454 reads, and then you get your genome-wide predictions out. Training is done automatically. (June 26th, 2009)\n* The results can be displayed automatically in the genome browser Gbrowse. You can browse the gene predictions together with \nthe input sequence, the constraints and the cDNA alignments. Gbrowse also enables you to simultaneously display your own annotation \nand to export the image in scalable vector graphics format.\n* You can upload cDNA sequences together with the genomic DNA. Your ESTs or mRNA will be used to improve the gene prediction.</augustus/images/AUG.cDNA.gif>\n* AUGUSTUS ususally belongs to the most accurate programs for the species it is trained\nfor. Often it is the most accurate_ab initio_program. For example, at the independent gene finder\nassessment (EGASP) on the human ENCODE regions AUGUSTUS was the most accurate gene finder among the\ntested_ab initio_programs. At the more recent nGASP (worm), it was among the best in the_ab initio_and transcript-based categories. See[accuracy statistics](/augustus/accuracy)for further statics.\n* AUGUSTUS is retrainable. It comes with a training program that estimates the parameters given a\ntraining set of known genes. It also comes with an optimization script that tries to find values for\nthe meta parameters, like splice window sizes, that optimize the prediction accuracy.\n* AUGUSTUS can be used_ab initio_and has a flexible mechanism for incorporating extrinsic\ninformation, e.g. from EST alignments and protein alignments. Here is an example from the UCSC\nGenome Browser where the AUGUSTUS prediction incorporates mRNA alignments, EST alignments,\nconservation and other sources of information:</augustus/images/hints.gif>\n* AUGUSTUS can predict alternative splicing and alternative transcripts. It can do this for example\nwhen the EST alignments suggest alternative splicing like in this example:</augustus/images/alternative.gif>\n* AUGUSTUS can predict the 5'UTR and 3'UTR including introns. This is in particular helpful when\nusing EST alignments as the majority of ESTs aligns in the untranslated regions ([example](/augustus/images/alternative.gif)).\nThis feature is currently only trained for human, the red algae_Galdieria sulphuraria_,_Caenorhabditis elegans_,_Toxoplasma gondii_,_Chlamydomonas reinhardtii_, pea aphid,_Culex pipens_(3'UTR only), butterfly,_Bombus terrestris/impatiens_, chlorella,\nelephant shark, honeybee,_Leishmania tarentolae_, maize, rhodius, tomato, trichinella.\n* AUGUSTUS can report a large number of alternative genes, including probabilities for the\ntranscripts and each exon and intron. You can make AUGUSTUS predict suboptimal gene structures ([example](/augustus/images/alternative-sampling.png)) and you can adjust command line paramters to regulate\nthe number of reported alternatives.\n#### Species:\nAUGUSTUS has currently been trained on species specific training sets to predict genes in the\nfollowing species. Note that for closely related species usually only one version is necessary. For\nexample, the human version is good for all mammals.\n[Contributions](references.php#contrib)\n.\nanimals:\nalveolata:\nplants and algae:\nfungi:\nbacteria:\narchaea:\n_Acyrthosiphon pisum_\n_Aedes aegypti_\n_Amphimedon queenslandica_\n_Ancylostoma ceylanicum_\n_Apis mellifera_\n_Bombus terrestris_\n_Brugia malayi_\n_Caenorhabditis elegans_\n_Callorhinchus milii_\n_Culex pipiens_\n_Danio rerio_\n_Drosophila melagonaster_\n_Gallus gallus_\n_Heliconius melpomene_\n_Homo sapiens_\n_Nasonia vitripennis_\n_Petromyzon marinus_\n_Rhodnius prolixus_\n_Schistosoma mansoni_\n_Tribolium castaneum_\n_Trichinella spiralis_\n_Xipophorus maculatus_\n_Tetrahymena thermophila_\n_Toxoplasma gondii_\n_Arabidopsis thaliana_\n_Chlamydomonas reinhardtii_\n_Galdieria sulphuraria_\n_Nicotiana attenuata_\n_Oryza brachyantha_\n_Solanum lycopersicum_\n_Theobroma cacao_\n_Triticum aestivum_\n_Zea mays_\n_Aspergillus fumigatus_\n_Aspergillus nidulans_\n_Aspergillus oryzae_\n_Aspergillus terreus_\n_Botrytis cinerea_\n_Candida albicans_\n_Candida guilliermondii_\n_Candida tropicalis_\n_Chaetomium globosum_\n_Coccidioides immitis_\n_Conidiobolus coronatus_\n_Coprinus cinereus_\n_Cryptococcus neoformans_\n_Debaryomyces hansenii_\n_Encephalitozoon cuniculi_\n_Eremothecium gossypii_\n_Fusarium graminearum_\n_Histoplasma capsulatum_\n_Kluyveromyces lactis_\n_Laccaria bicolor_\n_Lodderomyces elongisporus_\n_Magnaporthe grisea_\n_Neurospora crassa_\n_Phanerochaete chrysosporium_\n_Pichia stipitis_\n_Rhizopus oryzae_\n_Pneumocystis jirovecii_\n_Saccharomyces cerevisiae_\n_Schizosaccharomyces pombe_\n_Ustilago maydis_\n_Verticillium longisporum_\n_Yarrowia lipolytica_\n_Escherichia coli_\n_Staphylococcus aureus_\n_Thermoanaerobacter tengcongensis_\n_Sulfolobus solfataricus_\nContact:\n[Mario Stanke](https://math-inf.uni-greifswald.de/institut/ueber-uns/mitarbeitende/stanke/)\n[<mario.stanke@uni-greifswald.de>](mailto:mario.stanke@uni-greifswald.de)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/braker/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:54:38.469440+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbraker\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbraker\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbraker\n:\n<\ntag\n>\n(see\n[braker/tags](https://quay.io/repository/biocontainers/braker?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/braker/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/braker/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "case_id": "jvarkitwgscoverageplotter__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/jvarkit-wgscoverageplotter/cmd/20201223",
+    "created_at": "2025-04-02T11:34:43.005982",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:39:51.292366",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/jvarkit-wgscoverageplotter/cmd/20201223",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "jvarkit-wgscoverageplotter",
+      "type": "cmd",
+      "version": [
+        "20201223"
+      ],
+      "label": [
+        "jvarkit-wgscoverageplotter"
+      ],
+      "links": [],
+      "webpage": [
+        "http://lindenb.github.io/jvarkit/WGSCoveragePlotter.html"
+      ],
+      "download": [
+        "https://github.com/lindenb/jvarkit/archive/1f97a3401f679ffc187281bcf2eaac9399254ed9.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/lindenb/jvarkit",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://github.com/lindenb/jvarkit/archive/1f97a3401f679ffc187281bcf2eaac9399254ed9.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Whole genome BAM coverage plotter."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "openjdk >=11",
+        "python >=2"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/jvarkit-wgscoverageplotter/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/jvarkit-wgscoverageplotter/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/jvarkit-wgscoverageplotter/cmd/20201223"
+  },
+  "evidence": [
+    {
+      "url": "http://lindenb.github.io/jvarkit/WGSCoveragePlotter.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:14:28.669711+00:00",
+      "content": "# WGSCoveragePlotter\nWhole genome coverage plotter\n## Usage<#usage>\nThis program is now part of the main\njvarkit\ntool. See\n[jvarkit](/jvarkit/JvarkitCentral.html)\nfor compiling.\nUsage: java -jar dist/jvarkit.jar wgscoverageplotter  [options] Files\n\nUsage: wgscoverageplotter [options] Files\n  Options:\n    --clip, --cap\n      Don't show coverage to be greater than 'max-depth' in the SVG file.\n      Default: false\n    --dimension\n      Image Dimension. a dimension can be specified as '[integer]x[integer]' \n      or the word 'screen' or it can be the path to an existing \n      png,jpg,xcf,svg file.\n      Default: java.awt.Dimension[width=1000,height=500]\n    --disable-paired-overlap\n      Count overlapping bases with mate for paired-end\n      Default: false\n    -h, --help\n      print help and exit\n    --helpFormat\n      What kind of help. One of [usage,markdown,xml].\n    -I, --include-contig-regex\n      Only keep chromosomes matching this regular expression. Ignore if blank.\n      Default: <empty string>\n    --mapq\n      min mapping quality\n      Default: 1\n    -C, --max-depth\n      Max depth to display. The special value '-1' will first compute the \n      average depth and the set the max depth to 2*average\n      Default: 100\n    --min-contig-length\n      Skip chromosome with length < 'x'. A distance specified as a positive \n      integer.Commas are removed. The following suffixes are interpreted : \n      b,bp,k,kb,m,mb,g,gb \n      Default: 0\n    -o, --output\n      Output file. Optional . Default: stdout\n    --partition\n      When using the option --samples, use this partition Data partitioning \n      using the SAM Read Group (see \n      https://gatkforums.broadinstitute.org/gatk/discussion/6472/ ) . It can \n      be any combination of sample, library....\n      Default: sample\n      Possible Values: [readgroup, sample, library, platform, center, sample_by_platform, sample_by_center, sample_by_platform_by_center, any]\n    --percentile\n      How to we bin the coverage under one pixel.\n      Default: median\n      Possible Values: [median, average, min, max]\n    --points\n      Plot the coverage using points instead of areas.\n      Default: false\n  * -R, --reference\n      Indexed fasta Reference file. This file must be indexed with samtools \n      faidx and with picard/gatk CreateSequenceDictionary or samtools dict\n    --samples\n      Limit to those groups. See also --partition. Multiple separated with \n      commas. \n      Default: <empty string>\n    -X, --skip-contig-regex\n      Skip chromosomes matching this regular expression. Ignore if blank.\n      Default: <empty string>\n    --version\n      print version and exit\n    -D\n      set some css style elements. '-Dkey=value'. Undocumented.\n      Syntax: -Dkey=value\n      Default: {}\n## Keywords<#keywords>\n## See also in Biostars<#see-also-in-biostars>\n## NF-CORE<#nf-core>\nThis program is available in nf-core at\n[https://nf-co.re/modules/jvarkit_wgscoverageplotter.html](https://nf-co.re/modules/jvarkit_wgscoverageplotter.html)\n## Creation Date<#creation-date>\n20201125\n## Source code<#source-code>\n[https://github.com/lindenb/jvarkit/tree/master/src/main/java/com/github/lindenb/jvarkit/tools/bam2graphics/WGSCoveragePlotter.java](https://github.com/lindenb/jvarkit/tree/master/src/main/java/com/github/lindenb/jvarkit/tools/bam2graphics/WGSCoveragePlotter.java)\n### Unit Tests<#unit-tests>\n[https://github.com/lindenb/jvarkit/tree/master/src/test/java/com/github/lindenb/jvarkit/tools/bam2graphics/WGSCoveragePlotterTest.java](https://github.com/lindenb/jvarkit/tree/master/src/test/java/com/github/lindenb/jvarkit/tools/bam2graphics/WGSCoveragePlotterTest.java)\n## Contribute<#contribute>\n## License<#license>\nThe project is licensed under the MIT license.\n## Citing<#citing>\nShould you cite\n**wgscoverageplotter**\n?\n[https://github.com/mr-c/shouldacite/blob/master/should-I-cite-this-software.md](https://github.com/mr-c/shouldacite/blob/master/should-I-cite-this-software.md)\nThe current reference is:\n[http://dx.doi.org/10.6084/m9.figshare.1425030](http://dx.doi.org/10.6084/m9.figshare.1425030)\nLindenbaum, Pierre (2015): JVarkit: java-based utilities for Bioinformatics. figshare.\n[http://dx.doi.org/10.6084/m9.figshare.1425030](http://dx.doi.org/10.6084/m9.figshare.1425030)\n## Files<#files>\nInput is an indexed BAM or CRAM file\nOutput is a SVG file\n## Example<#example>\njava -jar dist/jvarkit.jar wgscoverageplotter --dimension 1500x500 -C -1 --clip -R src/test/resources/rotavirus_rf.fa src/test/resources/S1.bam --include-contig-regex \"RF.*\" --percentile median  > ~/jeter.svg\n## Cited in<#cited-in>\n* Vinicius A.C & al. Comparative analyses of Theobroma cacao and T. grandiflorum mitogenomes reveal conserved gene content embedded within complex and plastic structures”. Gene Volume 849 2023 .https://doi.org/10.1016/j.gene.2022.146904.\n* Varani AM, Silva SR, Lopes S, Barbosa JBF, Oliveira D, Correa MA, Moraes AP, Miranda VFO, Prosdocimi F. 2022. The complete organellar genomes of the entheogenic plant Psychotria viridis (Rubiaceae), a main component of the ayahuasca brew. PeerJ 10:e14114 https://doi.org/10.7717/peerj.14114\n* Cho, C.H., Park, S.I., Huang, TY. et al. Genome-wide signatures of adaptation to extreme environments in red algae. Nat Commun 14, 10 (2023). https://doi.org/10.1038/s41467-022-35566-x\n* Rhys T. White, Martina Jelocnik, Natalie Klukowski, Md. Hakimul Haque, Subir Sarker. The first genomic insight into Chlamydia psittaci sequence type (ST)24 from a healthy captive psittacine host in Australia demonstrates evolutionary proximity with strains from psittacine, human, and equine hosts. Veterinary Microbiology, Volume 280, 2023, 109704, ISSN 0378-1135. https://doi.org/10.1016/j.vetmic.2023.109704.\n* Rhys T. White. A discovery down under: decoding the draft genome sequence of Pantoea stewartii from Australia’s Critically Endangered western ground parrot/kyloring (Pezoporus flaviventris). https://doi.org/10.1099/mgen.0.001101 . Microbial Genomics Vol9 Issue 9\n* genomic and transcriptomic insight into the evolution and breeding of turfgrass species, poa annua and bouteloua dactyloides. Thesis. Christopher W. Benson. https://etda.libraries.psu.edu/files/final_submissions/29057**WGSCoveragePlotter**\n* Jo, J., Park, JS., Won, H. et al. The first Chromosomal-level genome assembly of Sageretia thea using Nanopore long reads and Pore-C technology. Sci Data 11, 959 (2024). https://doi.org/10.1038/s41597-024-03798-9\n* Tim P. Bean, Hannah Farley, Jennifer Nascimento-Schulze, Tim Regan,Scottish oyster mortality event and association with Vibrio aestuarianus, Aquaculture Reports, Volume 39, 2024, 102480, ISSN 2352-5134, https://doi.org/10.1016/j.aqrep.2024.102480.**WGSCoveragePlotter**\n* del Olmo V, Redondo-Rio A, Garcia AB, Limtong S, Saus E, Gabaldon T (2025) Insights into the origin, hybridisation and adaptation of Candida metapsilosis hybrid pathogens. PLoS Pathog 21(1): e1012864. https://doi.org/10.1371/journal.ppat.1012864\n* Survival of the “unfittest”: clinical emergence of hyper-multidrug-resistant Nakaseomyces glabratus with rare nonfunctional Erg3 and Erg11 and severely impaired fitness. Hans Carolus & al. bioRxiv 2025.02.05.636719; doi: https://doi.org/10.1101/2025.02.05.636719\n* Kinnby, A., Robert, C., Havenhand, J.N., Brostrom, G., Bussiere, L. and De Wit, P. (2025), The Roles of Plasticity and Selection in Rapid Phenotypic Changes at the Pacific Oyster Invasion Front in Europe. Mol Ecol e17684. https://doi.org/10.1111/mec.17684\n* Dijkstra, J., A. C. van Westerhoven, L. Gomez-Gil, et al. 2025. “Accessory Chromosome Contributes to Virulence of Banana Infecting Fusarium oxysporum Tropical Race 4.” Molecular Plant Pathology 26, no. 9: e70146. https://doi.org/10.1111/mpp.70146.\n* Wan J, Weldon E, Ganser G, Morris ERA, Hughes EV, Bordin AI, Heine PA, Hust M, Cohen ND, Gill JJ, Liu M. 0. Immunogenic Streptococcus equi cell surface proteins identified by ORFeome phage display. mSphere 0:e00626-25. https://doi.org/10.1128/msphere.00626-25\n## Screenshot<#screenshot>\nhttps://twitter.com/yokofakun/status/1331898068002861056"
+    },
+    {
+      "url": "https://github.com/lindenb/jvarkit",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:14:31.331037+00:00",
+      "repo_metadata": {
+        "id": 9889013,
+        "node_id": "MDEwOlJlcG9zaXRvcnk5ODg5MDEz",
+        "name": "jvarkit",
+        "full_name": "lindenb/jvarkit",
+        "private": false,
+        "owner": {
+          "login": "lindenb",
+          "id": 33838,
+          "node_id": "MDQ6VXNlcjMzODM4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/33838?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/lindenb",
+          "html_url": "https://github.com/lindenb",
+          "followers_url": "https://api.github.com/users/lindenb/followers",
+          "following_url": "https://api.github.com/users/lindenb/following{/other_user}",
+          "gists_url": "https://api.github.com/users/lindenb/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/lindenb/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/lindenb/subscriptions",
+          "organizations_url": "https://api.github.com/users/lindenb/orgs",
+          "repos_url": "https://api.github.com/users/lindenb/repos",
+          "events_url": "https://api.github.com/users/lindenb/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/lindenb/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/lindenb/jvarkit",
+        "description": "Java utilities for Bioinformatics",
+        "fork": false,
+        "url": "https://api.github.com/repos/lindenb/jvarkit",
+        "forks_url": "https://api.github.com/repos/lindenb/jvarkit/forks",
+        "keys_url": "https://api.github.com/repos/lindenb/jvarkit/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/lindenb/jvarkit/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/lindenb/jvarkit/teams",
+        "hooks_url": "https://api.github.com/repos/lindenb/jvarkit/hooks",
+        "issue_events_url": "https://api.github.com/repos/lindenb/jvarkit/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/lindenb/jvarkit/events",
+        "assignees_url": "https://api.github.com/repos/lindenb/jvarkit/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/lindenb/jvarkit/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/lindenb/jvarkit/tags",
+        "blobs_url": "https://api.github.com/repos/lindenb/jvarkit/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/lindenb/jvarkit/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/lindenb/jvarkit/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/lindenb/jvarkit/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/lindenb/jvarkit/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/lindenb/jvarkit/languages",
+        "stargazers_url": "https://api.github.com/repos/lindenb/jvarkit/stargazers",
+        "contributors_url": "https://api.github.com/repos/lindenb/jvarkit/contributors",
+        "subscribers_url": "https://api.github.com/repos/lindenb/jvarkit/subscribers",
+        "subscription_url": "https://api.github.com/repos/lindenb/jvarkit/subscription",
+        "commits_url": "https://api.github.com/repos/lindenb/jvarkit/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/lindenb/jvarkit/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/lindenb/jvarkit/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/lindenb/jvarkit/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/lindenb/jvarkit/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/lindenb/jvarkit/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/lindenb/jvarkit/merges",
+        "archive_url": "https://api.github.com/repos/lindenb/jvarkit/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/lindenb/jvarkit/downloads",
+        "issues_url": "https://api.github.com/repos/lindenb/jvarkit/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/lindenb/jvarkit/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/lindenb/jvarkit/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/lindenb/jvarkit/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/lindenb/jvarkit/labels{/name}",
+        "releases_url": "https://api.github.com/repos/lindenb/jvarkit/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/lindenb/jvarkit/deployments",
+        "created_at": "2013-05-06T14:49:08Z",
+        "updated_at": "2026-05-09T17:22:11Z",
+        "pushed_at": "2026-05-07T15:45:10Z",
+        "git_url": "git://github.com/lindenb/jvarkit.git",
+        "ssh_url": "git@github.com:lindenb/jvarkit.git",
+        "clone_url": "https://github.com/lindenb/jvarkit.git",
+        "svn_url": "https://github.com/lindenb/jvarkit",
+        "homepage": "https://jvarkit.readthedocs.io/",
+        "size": 68034,
+        "stargazers_count": 523,
+        "watchers_count": 523,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 132,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 56,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "biology",
+          "genomics",
+          "java",
+          "next-generation-sequencing",
+          "ngs",
+          "science"
+        ],
+        "visibility": "public",
+        "forks": 132,
+        "open_issues": 56,
+        "watchers": 523,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 132,
+        "subscribers_count": 25
+      },
+      "readme_content": "JVARKIT\n=======\n\nJava utilities for Bioinformatics\n\n\n![Last commit](https://img.shields.io/github/last-commit/lindenb/jvarkit.png)\n\n\n![in conda](https://img.shields.io/badge/in-conda-blue) ![in nf-core](https://img.shields.io/badge/in-nfcore-green)\n\n## Documentation\n\nDocumentation is available at: [https://jvarkit.readthedocs.io/](https://jvarkit.readthedocs.io/)\n\n## Download\n\nA pre-compiled jar is available at [https://uncloud.univ-nantes.fr/index.php/s/4sL77oWR2BFzSBH](https://uncloud.univ-nantes.fr/index.php/s/4sL77oWR2BFzSBH) . \n\n## Compilation\n\nSince 2023, most tools (but not all) are now packaged into one application `jvarkit.jar`. Tools that were executed like `java -jar toolname.jar` are now executed as `java -jar jvarkit.jar toolname`. The documentation is not always up to date on this point.\n\nSee the documentation at [https://jvarkit.readthedocs.io/](https://jvarkit.readthedocs.io/).\n\n## Conda / Bioconda\n\nA conda package created by [DrYak](https://github.com/DrYak)  is available at [https://bioconda.github.io/recipes/jvarkit/README.html](https://bioconda.github.io/recipes/jvarkit/README.html)\n\n## Containers\n\njvarkit is available as a **Singularity** container under [https://depot.galaxyproject.org/singularity/](https://depot.galaxyproject.org/singularity/) .\nGUI/Swing applications might not work. \n\n## Author\n\nPierre Lindenbaum PhD\n\n[@yokofakun](https://genomic.social/@yokofakun)\n\n\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/jvarkit-wgscoverageplotter/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:14:32.943929+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

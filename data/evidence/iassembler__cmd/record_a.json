@@ -1,0 +1,125 @@
+{
+  "case_id": "iassembler__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/iassembler/cmd/1.3.2",
+    "created_at": "2025-04-02T12:55:33.560683",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:58:32.661182",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/iassembler/cmd/1.3.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "iassembler",
+      "type": "cmd",
+      "version": [
+        "1.3.2"
+      ],
+      "label": [
+        "iAssembler"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioinfo.bti.cornell.edu/tool/iAssembler/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Standalone package to assemble ESTs generated using Sanger and/or Roche-454 pyrosequencing technologies into contigs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://bioinfo.bti.cornell.edu/tool/iAssembler/#introduction",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Support",
+          "email": "bioinfo@cornell.edu",
+          "maintainer": false,
+          "url": "http://bioinfo.bti.cornell.edu/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8282a10e2f3aa0b3b79b1"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/iassembler/cmd/1.3.2"
+  },
+  "evidence": [
+    {
+      "url": "http://bioinfo.bti.cornell.edu/tool/iAssembler/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:04:47.563571+00:00",
+      "content": "### iAssembler (current version: v1.3.3 - 04/06/17)\n****\n### Introduction\niAssembler is a standalone package to assemble ESTs generated using Sanger and/or Roche-454 pyrosequencing technologies into contigs. The pipeline gives much higher accuracy in EST assembly than other existing assemblers by employing an iterative assembly strategy and automated error corrections of mis-assemblies. iAssembler first performs iterative assemblies using\n[MIRA](http://www.chevreux.org/projects_mira.html)\nand\n[CAP3](http://seq.cs.iastate.edu/cap3.html)\n(default: four cycles of MIRA assemblies followed by one CAP3 assembly) to correct assembly errors (mostly sequences derived from the same transcript fail to be assembled together) which occur frequently in just one round of assembly. The program then performs post-assembly quality checking by 1) aligning each EST sequence to its corresponding unigene sequence to identify mis-assemblies; and 2) performing all-verus-all pair-wise sequence alignments of unigenes to identify sequences derived from same transcripts that fail to be assembled together. The identified mis-assemblies are then corrected by the program automatically.\nFrom version 1.32, iAssembler (64bit version) can be used to do second assembly of transcriptome produced by a transcriptome assembler (e.g. trinity).\n_**Citation:**_\nZheng Y, Zhao L, Gao J, Fei Z. (2011)\n[iAssembler: a package for \nde novo assembly of Roche-454/Sanger transcriptome sequences.](http://www.biomedcentral.com/1471-2105/12/453)\nBMC Bioinformatics 12:453\n_**Check the[short presentation on iAssembler](iAssembler.pdf)for more information.**_\n### System requirement and dependencies\n### Release notes\n* iAssembler v1.3.3 - 04/06/17. Changes from previous version:\n* Add -c parameter for processing reads from strand-sepcific library\n* iAssembler v1.3.2 - 07/20/12. Changes from previous version:\n* Fixed a small bug in parsing megablast result to get sequence length\n* iAssembler v1.3.1 - 06/04/12. Changes from previous version:\n* Support MIRA v3.4.0. iAssembler stops supporting older versions of MIRA\n* Fixed a bug in parsing megablast result\n* iAssembler v1.3 - 05/04/11. Changes from previous version:\n* Add a function to correct unigene base errors\n* Add headers to the output SAM file\n* iAssembler v1.2.2 - 03/28/11. Changes from previous version:\n* Replaced MIRA with a newer version (V2.9.43 -> V3.2.0).\n* Fixed several other small bugs\n* iAssembler v1.2.1 - 12/02/10. Changes from previous version:\n* Fixed a small bug - [-e can't be less than 6].\n* iAssembler v1.2 - 08/02/10. Changes from previous version:\n* Compatible with MIRA version 3.x\n* iAssembler v1.1 - 06/23/10. Changes from previous version:\n* Fixed the error that caused EST clustering to fail for datasets containing highly redundant sequences\n* Fixed several other small bugs\n* iAssembler v1.0 - 05/21/10. Changes from previous version:\n* Added an output file in[SAM format](http://www.ncbi.nlm.nih.gov/pubmed/19505943). The file contains the alignment information of each sequence read to its corresponding unigene and can be views by several visualization programs such as[Tablet](http://bioinf.scri.ac.uk/tablet/)and[IGV](http://www.broadinstitute.org/igv/).\n* Combined percent identity cutoff for clustering (-x) and assembly (-p) into a single parameter (-p). Parameter -x is disabled\n* Disabled clustering using blastn. Currently only megablast is used for clustering. Parameter -b now has different meaning (see below)\n* Added -b parameter which specifies the number of threads used for MIRA assembly program\n* Added -d parameter to control whether to generate program log files\n* iAssembler v1.0 (beta) - 04/13/10\n### Installation\nInstallation of iAssembler is straightforward. Just\n[download](#download)\nthe appropriate version of iAssembler for your system and uncompress the downloaded file.\nshell$ tar  -xzvf  iAssembler-1.0.x32.tar.gz\nThis will generate a folder named \"iAssembler-1.0.x32\" on a 32-bit machine or \"iAssembler-1.0.x64\" on a 64-bit machine (we call this folder \"iAssember home folder\"). iAssembler home folder includes two subfolders, a \"bin\" folder which contains all executables and a \"doc\" folder which contains the program documentation and the example configure file (see below). The home folder also contains a perl script, iAssembler.pl, which is the core script to run the whole iAssembler pipeline.\n### Run iAssembler\n**Quick Start**\n* Put the EST sequence file in FASTA format (assuming the file name is**input_EST_seq**) into iAssembler home folder\n* Go to iAssembler home folder and run iAssembler with the following command\nshell$ perl iAssembler.pl  -i input_EST_seq\n* The program will generate an output folder named**input_EST_seq_output**which contains all the output files. See[below](#output)for the description of the output files.\n### Input files\niAssembler takes a sequence file in FASTA format, and optionally the corresponding sequence quality file, as its input. The sequences must be processed and cleaned by removing low quality regions and sequences derived from adapters, vectors, rRNAs, tRNAs, as well as sequences from other organelles such as chloroplast and mitochondrion. iAssembler itself does not provide functions to clean and trim raw sequences. Two such programs are\n[lucy](http://lucy.sourceforge.net)\nand\n[seqclean](http://compbio.dfci.harvard.edu/tgi/software)\n.\n### Parameters\n_(**Note:**Based on our experiences, the default settings of iAssembler program can achieve very high quality assemblies for most Sanger and/or 454 ESTs.)_\n**Section 1: Input parameters**\n-i\n[String]\nName of the input sequence file in FASTA format  (\n_required_\n)\n-q\n[String]\nName of the quality file in FASTA format (default: none)\n**Section 2: Assembly parameters**\n-a\n[Integer]\nnumber of CPUs used for megablast clustering (default = 1)\n-b\n[String]\nnumber of CPUs used for MIRA assembly program (default = 1)\n-e\n[Integer]\nmaximum length of end clips (6~100; default = 30)\n-h\n[Integer]\nminimum overlap length (>=30; default = 40)\n-p\n[Integer]\nminimum percent identify for sequence clustering and assembly (95~100; default = 97)\n-m\ndisable cap3 and mira\n-c\nonly for sequences assembled from strand specific RNA-seq\n**Section 3 : Output parameters**\n-u\n[String]\nprefix used for IDs of the assembled unigenes (default = UN)\niAssembler names the resulted unigenes with a prefix and trailing numbers, e.g., UN00001\n-l\n[Integer]\nlength of the trailing numbers in unigene IDs (>= default;  defalut = number characters of the maximum number assigned to unigenes)\nFor example, if the maximum trailing number assigned to the resulted unigenes is 5000, then the default of -l is 4 ('5000' has 4  characters). In this case users can set a number greater than or equal to 4.\n-s\n[Integer]\nstart number of unigene ID trailing number (>= 1; default = 1)\n-o\n[String]\nName of the output directory (default = \"input file name\" + \"_output\")\n-d\nProduce log files. With this parameter will produce log files in the output folder\n### Output files\niAssembler generates five files and a \"log\" folder (if -d is supplied) in the output directory.\n* **unigene_seq.fasta**\nUnigene sequences (FASTA format) gerenated from the EST assembly process.\n* **unigene.sam**\nA\n[SAM format](http://www.ncbi.nlm.nih.gov/pubmed/19505943)\nfile containing the alignment information of each sequence read to its corresponding unigene. The file can be viewed by\n[Tablet](http://bioinf.scri.ac.uk/tablet/)\n,\n[IGV](http://www.broadinstitute.org/igv/)\n, and many others...\n* **contig_member**\nA tab-delimited txt file containing unigenes and their corresponding EST members.\n* **unigene_mp**\nA tab-delimited txt file containing the mapping details of EST members to their corresponding unigenes\nEST ID\nEST Length\nUningene ID\nUnigene length\nQuery Start\nQuery End\nHit Start\nHit End\nStrand\n% Identity\nEST0001\n116\nUN0001\n1195\n11\n108\n650\n747\n1\n100.00\n* **member_position_stat**\nA tab-delimited file containing the summary statistics of aligning ESTs to their corresponding unigenes.\n* **log folder (if parameter -d is supplied)**\nA folder containing all the log files from the program\n### Download\nCurrent version of iAssembler is v1.3.3. It's available for only 64-bit linux systems.\n[Download iAssembler from the ftp server](http://bioinfo.bti.cornell.edu/ftp/program/iAssembler)\nNote: For large dataset, 32-bit CAP3 can run into the \"out of memory\" problem. In this case please use the 64-bit version of iAssembler.\n### Contact\nFor questions and suggestions, please contact us at\n[feibioinfolab@gmail.com](mailto:feibioinfolab@gmail.com)"
+    },
+    {
+      "url": "http://bioinfo.bti.cornell.edu/tool/iAssembler/#introduction",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:04:49.559427+00:00",
+      "content": "### iAssembler (current version: v1.3.3 - 04/06/17)\n****\n### Introduction\niAssembler is a standalone package to assemble ESTs generated using Sanger and/or Roche-454 pyrosequencing technologies into contigs. The pipeline gives much higher accuracy in EST assembly than other existing assemblers by employing an iterative assembly strategy and automated error corrections of mis-assemblies. iAssembler first performs iterative assemblies using\n[MIRA](http://www.chevreux.org/projects_mira.html)\nand\n[CAP3](http://seq.cs.iastate.edu/cap3.html)\n(default: four cycles of MIRA assemblies followed by one CAP3 assembly) to correct assembly errors (mostly sequences derived from the same transcript fail to be assembled together) which occur frequently in just one round of assembly. The program then performs post-assembly quality checking by 1) aligning each EST sequence to its corresponding unigene sequence to identify mis-assemblies; and 2) performing all-verus-all pair-wise sequence alignments of unigenes to identify sequences derived from same transcripts that fail to be assembled together. The identified mis-assemblies are then corrected by the program automatically.\nFrom version 1.32, iAssembler (64bit version) can be used to do second assembly of transcriptome produced by a transcriptome assembler (e.g. trinity).\n_**Citation:**_\nZheng Y, Zhao L, Gao J, Fei Z. (2011)\n[iAssembler: a package for \nde novo assembly of Roche-454/Sanger transcriptome sequences.](http://www.biomedcentral.com/1471-2105/12/453)\nBMC Bioinformatics 12:453\n_**Check the[short presentation on iAssembler](iAssembler.pdf)for more information.**_\n### System requirement and dependencies\n### Release notes\n* iAssembler v1.3.3 - 04/06/17. Changes from previous version:\n* Add -c parameter for processing reads from strand-sepcific library\n* iAssembler v1.3.2 - 07/20/12. Changes from previous version:\n* Fixed a small bug in parsing megablast result to get sequence length\n* iAssembler v1.3.1 - 06/04/12. Changes from previous version:\n* Support MIRA v3.4.0. iAssembler stops supporting older versions of MIRA\n* Fixed a bug in parsing megablast result\n* iAssembler v1.3 - 05/04/11. Changes from previous version:\n* Add a function to correct unigene base errors\n* Add headers to the output SAM file\n* iAssembler v1.2.2 - 03/28/11. Changes from previous version:\n* Replaced MIRA with a newer version (V2.9.43 -> V3.2.0).\n* Fixed several other small bugs\n* iAssembler v1.2.1 - 12/02/10. Changes from previous version:\n* Fixed a small bug - [-e can't be less than 6].\n* iAssembler v1.2 - 08/02/10. Changes from previous version:\n* Compatible with MIRA version 3.x\n* iAssembler v1.1 - 06/23/10. Changes from previous version:\n* Fixed the error that caused EST clustering to fail for datasets containing highly redundant sequences\n* Fixed several other small bugs\n* iAssembler v1.0 - 05/21/10. Changes from previous version:\n* Added an output file in[SAM format](http://www.ncbi.nlm.nih.gov/pubmed/19505943). The file contains the alignment information of each sequence read to its corresponding unigene and can be views by several visualization programs such as[Tablet](http://bioinf.scri.ac.uk/tablet/)and[IGV](http://www.broadinstitute.org/igv/).\n* Combined percent identity cutoff for clustering (-x) and assembly (-p) into a single parameter (-p). Parameter -x is disabled\n* Disabled clustering using blastn. Currently only megablast is used for clustering. Parameter -b now has different meaning (see below)\n* Added -b parameter which specifies the number of threads used for MIRA assembly program\n* Added -d parameter to control whether to generate program log files\n* iAssembler v1.0 (beta) - 04/13/10\n### Installation\nInstallation of iAssembler is straightforward. Just\n[download](#download)\nthe appropriate version of iAssembler for your system and uncompress the downloaded file.\nshell$ tar  -xzvf  iAssembler-1.0.x32.tar.gz\nThis will generate a folder named \"iAssembler-1.0.x32\" on a 32-bit machine or \"iAssembler-1.0.x64\" on a 64-bit machine (we call this folder \"iAssember home folder\"). iAssembler home folder includes two subfolders, a \"bin\" folder which contains all executables and a \"doc\" folder which contains the program documentation and the example configure file (see below). The home folder also contains a perl script, iAssembler.pl, which is the core script to run the whole iAssembler pipeline.\n### Run iAssembler\n**Quick Start**\n* Put the EST sequence file in FASTA format (assuming the file name is**input_EST_seq**) into iAssembler home folder\n* Go to iAssembler home folder and run iAssembler with the following command\nshell$ perl iAssembler.pl  -i input_EST_seq\n* The program will generate an output folder named**input_EST_seq_output**which contains all the output files. See[below](#output)for the description of the output files.\n### Input files\niAssembler takes a sequence file in FASTA format, and optionally the corresponding sequence quality file, as its input. The sequences must be processed and cleaned by removing low quality regions and sequences derived from adapters, vectors, rRNAs, tRNAs, as well as sequences from other organelles such as chloroplast and mitochondrion. iAssembler itself does not provide functions to clean and trim raw sequences. Two such programs are\n[lucy](http://lucy.sourceforge.net)\nand\n[seqclean](http://compbio.dfci.harvard.edu/tgi/software)\n.\n### Parameters\n_(**Note:**Based on our experiences, the default settings of iAssembler program can achieve very high quality assemblies for most Sanger and/or 454 ESTs.)_\n**Section 1: Input parameters**\n-i\n[String]\nName of the input sequence file in FASTA format  (\n_required_\n)\n-q\n[String]\nName of the quality file in FASTA format (default: none)\n**Section 2: Assembly parameters**\n-a\n[Integer]\nnumber of CPUs used for megablast clustering (default = 1)\n-b\n[String]\nnumber of CPUs used for MIRA assembly program (default = 1)\n-e\n[Integer]\nmaximum length of end clips (6~100; default = 30)\n-h\n[Integer]\nminimum overlap length (>=30; default = 40)\n-p\n[Integer]\nminimum percent identify for sequence clustering and assembly (95~100; default = 97)\n-m\ndisable cap3 and mira\n-c\nonly for sequences assembled from strand specific RNA-seq\n**Section 3 : Output parameters**\n-u\n[String]\nprefix used for IDs of the assembled unigenes (default = UN)\niAssembler names the resulted unigenes with a prefix and trailing numbers, e.g., UN00001\n-l\n[Integer]\nlength of the trailing numbers in unigene IDs (>= default;  defalut = number characters of the maximum number assigned to unigenes)\nFor example, if the maximum trailing number assigned to the resulted unigenes is 5000, then the default of -l is 4 ('5000' has 4  characters). In this case users can set a number greater than or equal to 4.\n-s\n[Integer]\nstart number of unigene ID trailing number (>= 1; default = 1)\n-o\n[String]\nName of the output directory (default = \"input file name\" + \"_output\")\n-d\nProduce log files. With this parameter will produce log files in the output folder\n### Output files\niAssembler generates five files and a \"log\" folder (if -d is supplied) in the output directory.\n* **unigene_seq.fasta**\nUnigene sequences (FASTA format) gerenated from the EST assembly process.\n* **unigene.sam**\nA\n[SAM format](http://www.ncbi.nlm.nih.gov/pubmed/19505943)\nfile containing the alignment information of each sequence read to its corresponding unigene. The file can be viewed by\n[Tablet](http://bioinf.scri.ac.uk/tablet/)\n,\n[IGV](http://www.broadinstitute.org/igv/)\n, and many others...\n* **contig_member**\nA tab-delimited txt file containing unigenes and their corresponding EST members.\n* **unigene_mp**\nA tab-delimited txt file containing the mapping details of EST members to their corresponding unigenes\nEST ID\nEST Length\nUningene ID\nUnigene length\nQuery Start\nQuery End\nHit Start\nHit End\nStrand\n% Identity\nEST0001\n116\nUN0001\n1195\n11\n108\n650\n747\n1\n100.00\n* **member_position_stat**\nA tab-delimited file containing the summary statistics of aligning ESTs to their corresponding unigenes.\n* **log folder (if parameter -d is supplied)**\nA folder containing all the log files from the program\n### Download\nCurrent version of iAssembler is v1.3.3. It's available for only 64-bit linux systems.\n[Download iAssembler from the ftp server](http://bioinfo.bti.cornell.edu/ftp/program/iAssembler)\nNote: For large dataset, 32-bit CAP3 can run into the \"out of memory\" problem. In this case please use the 64-bit version of iAssembler.\n### Contact\nFor questions and suggestions, please contact us at\n[feibioinfolab@gmail.com](mailto:feibioinfolab@gmail.com)"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "case_id": "masspix__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/masspix/cmd/None",
+    "created_at": "2025-08-26T15:38:19.165059",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:00:37.875233",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/masspix/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "masspix",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "massPix"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/hallz/massPix"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Processes high resolution mass spectrometry imaging data, performs multivariate statistics (PCA, clustering) and lipid identification."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "imzML metadata file",
+          "uri": "http://edamontology.org/format_3682",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Lipid structure",
+            "uri": "http://edamontology.org/data_2850"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PNG",
+          "uri": "http://edamontology.org/format_3603",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "JPG",
+          "uri": "http://edamontology.org/format_3579",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/hallz/massPix",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Julian L. Griffin",
+          "email": "jlg40@cam.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Imaging",
+          "uri": "http://edamontology.org/topic_3382"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metabolomics",
+          "uri": "http://edamontology.org/topic_3172"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Spectral analysis",
+          "uri": "http://edamontology.org/operation_3214"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Image analysis",
+          "uri": "http://edamontology.org/operation_3443"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Principal component analysis",
+          "uri": "http://edamontology.org/operation_3960"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Clustering",
+          "uri": "http://edamontology.org/operation_3432"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828b110e2f3aa0b3b7e86"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/masspix/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/hallz/massPix",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:09:05.138497+00:00",
+      "repo_metadata": {
+        "id": 87831635,
+        "node_id": "MDEwOlJlcG9zaXRvcnk4NzgzMTYzNQ==",
+        "name": "massPix",
+        "full_name": "hallz/massPix",
+        "private": false,
+        "owner": {
+          "login": "hallz",
+          "id": 7628230,
+          "node_id": "MDQ6VXNlcjc2MjgyMzA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7628230?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/hallz",
+          "html_url": "https://github.com/hallz",
+          "followers_url": "https://api.github.com/users/hallz/followers",
+          "following_url": "https://api.github.com/users/hallz/following{/other_user}",
+          "gists_url": "https://api.github.com/users/hallz/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/hallz/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/hallz/subscriptions",
+          "organizations_url": "https://api.github.com/users/hallz/orgs",
+          "repos_url": "https://api.github.com/users/hallz/repos",
+          "events_url": "https://api.github.com/users/hallz/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/hallz/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/hallz/massPix",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/hallz/massPix",
+        "forks_url": "https://api.github.com/repos/hallz/massPix/forks",
+        "keys_url": "https://api.github.com/repos/hallz/massPix/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/hallz/massPix/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/hallz/massPix/teams",
+        "hooks_url": "https://api.github.com/repos/hallz/massPix/hooks",
+        "issue_events_url": "https://api.github.com/repos/hallz/massPix/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/hallz/massPix/events",
+        "assignees_url": "https://api.github.com/repos/hallz/massPix/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/hallz/massPix/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/hallz/massPix/tags",
+        "blobs_url": "https://api.github.com/repos/hallz/massPix/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/hallz/massPix/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/hallz/massPix/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/hallz/massPix/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/hallz/massPix/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/hallz/massPix/languages",
+        "stargazers_url": "https://api.github.com/repos/hallz/massPix/stargazers",
+        "contributors_url": "https://api.github.com/repos/hallz/massPix/contributors",
+        "subscribers_url": "https://api.github.com/repos/hallz/massPix/subscribers",
+        "subscription_url": "https://api.github.com/repos/hallz/massPix/subscription",
+        "commits_url": "https://api.github.com/repos/hallz/massPix/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/hallz/massPix/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/hallz/massPix/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/hallz/massPix/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/hallz/massPix/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/hallz/massPix/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/hallz/massPix/merges",
+        "archive_url": "https://api.github.com/repos/hallz/massPix/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/hallz/massPix/downloads",
+        "issues_url": "https://api.github.com/repos/hallz/massPix/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/hallz/massPix/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/hallz/massPix/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/hallz/massPix/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/hallz/massPix/labels{/name}",
+        "releases_url": "https://api.github.com/repos/hallz/massPix/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/hallz/massPix/deployments",
+        "created_at": "2017-04-10T16:11:24Z",
+        "updated_at": "2022-04-15T06:25:47Z",
+        "pushed_at": "2022-11-17T15:25:35Z",
+        "git_url": "git://github.com/hallz/massPix.git",
+        "ssh_url": "git@github.com:hallz/massPix.git",
+        "clone_url": "https://github.com/hallz/massPix.git",
+        "svn_url": "https://github.com/hallz/massPix",
+        "homepage": null,
+        "size": 16916,
+        "stargazers_count": 8,
+        "watchers_count": 8,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 5,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 5,
+        "open_issues": 5,
+        "watchers": 8,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 5,
+        "subscribers_count": 2
+      },
+      "readme_content": "massPix\n==========\nThis is the initial README file for the massPix repository. \n\nmassPix processes high resolution mass spectrometry imaging data, performs multivariate statistics (PCA, clustering) and lipid identification.\n\nmassPix is an R package which can be called by a single function using \"processing_script.R\". Currently massPix processes one file at a time. massPix supports .imzML files - if your files are not currently in this format see instructions on on converting raw data files to imzML format (\"raw_to_imzML_quickstart.pptx\").\n\nDetailed step-by-step instructions on get started with using massPix are available in the \"massPix_quickstart.pptx\" file.\n\nAn R script has also been provided which shows the composite functions of massPix being used one by one (\"massPix_step_by_step.R\"). This may be useful for troubleshooting and/or adapting the source code. See \"massPix Step-byStep\" section below.\n\n\nBrief introduction\n-------------------\nmassPix is run from the R scripting interface (function: massPix), however a detailed knowledge of R is not required to install and use the software. Those with advanced knowledge of R programming can adapt the source code. massPix outputs high quality images, a dataframe of the final normalised and annotated image which can be further manipulated in R, and csv files for spectra corresponding to cluster centers, PCA loadings, and lipid annotations. The massPix R package (\"massPix_1.2.tar.gz\"), all R scripts (wrapper, and individual functions), library files (for creating the lipid database for annotations) and the imzML Converter are available here. A more detailed step-by-step presentation on software use (\"massPix_quickstart.pptx\") and instructions on file conversion (\"raw_to_imzML_quickstart.pptx\") are also available here. Test data (.ibd and .imzML files) is available on the MetaboLights repository (accession number MTBLS487; https://www.ebi.ac.uk/metabolights/MTBLS487). \n\nThe overall data processing workflow consists of initial data pre-processing, filtering, image subsetting, deisotoping, annotation, normalisation, scaling, image “slicing” and multivariate statistics. Data in imzML format is parsed to R. Ions with intensities greater than a threshold, from each spectra, are extracted and grouped to user-adjustable mass bins (function: mzextractor). Spectral features are defined by the median m/z value in each bin, and only features detected above a threshold proportion of spectra are retained (function: peakpicker.bin). Average intensities for all features from a random subset of pixels are computed and used to perform deisotoping (function: subsetImage). The deisotoping algorithm identifies the molecular ion (M) and removes isotopes at m/z (M+1) and (M+2) which are within a calculated proportion of the intensity of M (function: filtered and deisotope). \n\nPutative lipid annotation by accurate mass is achieved by searching deisotoped ions against a generated library of lipid m/z ratios computed for all combinations of common fatty acids, lipid head-groups and anticipated adducts in each ionisation mode (functions: makelibrary and annotate). The criteria for a match can be adjusted according to different MS performance capabilities. Lipid classes searched in positive ion mode are diacylglycerides (DAG), triacylglycerides (TAG), phosphatidylcholines (PC), phosphatidylethanolamines (PE), phosphatidylserines (PS), LysoPC, cholesteryl esters (CE), sphingomyelins (SM) and ceramides (Cer). In negative ion mode, lipid classes searched are PC, phosphatidic acid (PA), PE, PS, phosphatidylglycerols (PG), phosphatidylinositols (PI), and free fatty acids (FFA). Whilst this list is not exhaustive, it does cover the most common lipid classes. Possible adducts considered are [M+K]+, [M+H]+, [M+Na]+, [M+NH4]+ in positive ion mode and [M–H]-, [M+Cl]-, [M+OAc]- in negative ion mode. It is important to point out that a database hit based on accurate mass should only be considered the first step in metabolite identification, and confirmation carried out using MS/MS is required, where this appropriate. \n\nmassPix has the further capability to perform difference matching on deisotoped features to search for mass differences associated with measurement-introduced alternation (e.g. loss of headgroup, loss of water) or biological modifications (e.g. oxidation). The final image is constructed, based on all pixels (function: constructImage). Ion intensities are then normalised either to the median or total ion count, or to the average intensity of a set of standard ions (function: normalise). Single ion images can be produced (function: imageSlice) , or normalised intensities used to create multivariate statistical images based on k-means clustering (function: cluster) or PCA following centering and Pareto scaling (function: centreScale and imagePca). The analysis can be readily customised by replacing default parameters for filtering, normalisation and scaling, library composition, lipid assignment and image reporting.\n\n\n\nNotes\n-------------------\nDownload files from Github. \n\nThe latest version of imzMLConverter can also be downloaded from http://www.cs.bham.ac.uk/~ibs/imzMLConverter/# (Race et al, J Proteomics, 2012)  - ensure this is saved in massPix master folder, where the \"data/\" and \"libraries/\" folders are located. Ensure folder name is \"imzMLConverter/\".\n\nTest data is comprised of two files: test_POS.idb and test_POS.imzML file. These are available to download on MetaboLights repository (study ID MTBLS487; https://www.ebi.ac.uk/metabolights/MTBLS487) \n\nKeep both .imzML and .ibd data files together in the \"data/\" folder. \n\n\n\nprocessing\n----------\n\nUse the \"processing_script.R\" to set your working directory and set processing parameters.\n\nSee below for parameter descriptions.\n\n\n ``` \n ######## setting up directories #####\n\n## Set your home directory and ensure this has three folders:\n## 1. \"libraries\" with the library files inside\n## 2. \"data\" with your data file to be processed inside: this should be two files (.imzML and .ibd)\n## 3. \"imzMLConverter\" with the imzML converter subfolders and files inside\n\n\nlibrary(massPix)\n\nhome_dir <- paste(getwd(), \"/\", sep=\"\") \nlib_dir <- paste(home_dir,\"libraries\",sep=\"\") # library files\nspectra_dir <-  paste(home_dir,\"data\",sep=\"\") # spectra files\nimzMLparse <- paste(home_dir,\"imzMLConverter/imzMLConverter.jar\",sep=\"\") # imzML converter\n\n\n# running the main function and setting options\n\nresults <- massPix(# what type of data analysis do you want?\n                      process=T, \n                      pca=T,\n                      slice=T,\n                      cluster.k=T,\n                      \n                      # some important general settings\n                      ionisation_mode = \"positive\",\n                      thres.int = 100000,\n                      thres.low = 200,\n                      thres.high = 1000,\n                      bin.ppm = 10,\n                      thres.filter = 11,\n                      ppm.annotate = 10,\n                      res.spatial = 50,\n                      \n                      # settings for PCA, clustering and  ion slicing on\n                      PCnum = 5,\n                      row = 20,\n                      cluster.type = \"kmeans\",\n                      clusters = 5,\n                      \n                      # settings for deisotoping\n                      ppm = 3,\n                      no_isotopes = 2,\n                      prop.1 = 0.9,\n                      prop.2 = 0.5,\n                                                                  \n                      # some general settings which can probably be left as they are\n                      search.mod = T,\n                      mod = c(NL = T, label = F, oxidised = F, desat = F),\n                      lookup_mod, \n                      adducts,\n                      sel.class,\n                      fixed = F,\n                      fixed_FA,\n                      lookup_lipid_class,\n                      lookup_FA,\n                      lookup_element,\n                      files,\n                      spectra_dir,\n                      imzMLparse, \n                      percentage.deiso = 3,\n                      steps = seq(0, 1, 0.05),\n                      imagedata.in,\n                      norm.type = \"TIC\",\n                      standards = NULL,\n                      scale.type = \"cs\",\n                      transform = F,\n                      scale = 100,\n                      x.cood,\n                      y.cood,\n                      nlevels = 50,\n                      name = \"\",\n                      subname = \"\",\n                      rem.outliers = \"only\",\n                      summary = T,\n                      title = T,\n                      offset=4)\n\n ```\n \n \nProcess - T to process data from imzML file. F to skip processing. To process data for the first time choose process=T. You can use process=F, when re-processing data with different settings for PCA, clustering and/or ion slicing. The final output is image.norm.csv (full normalised image data matrix - lipid annotations, m/z and intensities) and image.norm_short.csv (containing lipid annotations and m/z only).\n\npca - T to conduct PCA image analysis. If you want to perform PCA analysis choose pca=T; output are R plots of PC scores and loadings which can be view or exported as pdf. In addition the PC loadings are stored as loadingsPC.csv files.\n\nslice - T to generate two dimensional image of single ion. The ion to be \"sliced\" is defined in parameter \"row\" (see below). Output is R plot which may be viewed/exported as pdf.\n\ncluster.k - T to perform clustering. Output are R plots of clustered pixels and spectra corresponding to the average of each cluster. In addition spectra are written to Cluster.csv files.\n\nionisation_mode - Choose \"positive\" or \"negative\"; this will determine which lipid classes are used when building database for lipid annotations\n\nthres.int - defines intensity threshold, above which ions are retained. Used when parsing spectral data from imzML to massPix.\n\nthres.low - defines the minimum m/z threshold, above which ions will be retained. Used when parsing spectral data from imzML to massPix.\n\nthres.high - Defines the maximum m/z threshold, below which ions will be retained. Used when parsing spectral data from imzML to massPix.\n\nbin.ppm - Mass accuracy for binning between spectra. Suggest starting with 10 ppm bin width for data acquired with mass resolving power 60,000 at m/z 400; increase/decrease with lower/higher resolving power, respectively. Used to group common ions across all spectra (pixels) where ions are measured with slightly different m/z.\n\nthres.filter - Defines threshold for proportion of missing values - in steps ranging from 1 to 21 where 0 is no ions retained (ion must be present in every pixel)and 21 is all ions retained (ion must be present in at least one pixel); suggest using values between 11 and 15.\n\nppm.annotate - Defines ppm threshold for which |observed m/z - theoretical m/z| must be less than for annotation to be retained. Suggest to use same mass tolerance (ppm.annotate) as bin width (bin.ppm)\n\nres.spatial - spatial resolution of image; units are micrometers\n\nPCnum - number of principal components to calculate during PCA\n\nrow - indices of row which corresponds to spectral data to plot in image slice. The row number of the m/z to slice can be found by viewing the output file \"image.norm_short.csv\".\n\ncluster.type - Currently only supports \"kmeans\" clustering\n\nclusters - defines the number of clusters to use for clustering\n\nppm - Defines tolerance (ppm) for the assignment of 13C isotopes. \n\nno_isotopes - Number of 13C isotopes to consider (1 or 2)\n\nprop.1 - Proportion of monoisotope intensity the 1st isotope intensity must not exceed to assign as a 13C isotope\n\nprop.2 - Proportion of monoisotope intensity the 2nd isotope intensity must not exceed to assign as a 13C isotope\n\nsearch.mod - Search modifications T/F. If T, then modifications selected in parameter(mod) are matched during spectra feature assignment.\n\nmod - modifications type to search eg. c(NL=T, label=F, oxidised=T,desat=T). Selected modification types will be searched during spectral feature annotation. Modification types are defined in library file \"lib_modifiction.csv\" including neutral loss (loss of water, choline, phosphocholine, etc), label (13C palmitate), oxidation and desaturations\n\nlookup_mod - A dataframe defining modifications - this is read from the library file \"lib_modification.csv\" and need not be defined by user\n\nadducts - vector of adducts to be searched in the library of lipid masses. Pre-defined in annotate function. If ionisation mode is positive, adducts <- c(H = T, NH4 = F, Na = T, K = T, dH = F, Cl = F, OAc = F). If ionisation mode is negative, adducts<- c(H = F, NH4 = F, Na = F, K = F, dH = T, Cl = T, OAc = F)\n\nsel.class -  A vector defining classes of lipids to be included in the library. Pre-defined in makelibrary function. If ionisation mode is positive, lipid classes searched are: TG, DG, PC, PE, PS, LysoPC, DG-H20, CE, SM, Cer. If ionisation mode is negative, lipid classes searched are:  PC, PA, PS, PE, PG, PI, PIP, PIP2, PIP3, FFA \n\nfixed - Defines if one of the SN positions for fatty acid chain is fixed, default is F. Used to generate a search library biased towards a particular fatty acid. Fixed fatty acid is defined by fixed_FA\n\nfixed_FA - Defines the name of the fixed fatty acid if fixed is T, e.g. 16, 16.1, 18.2. Defines a specfic fatty acid used to generate a search library biased towards a particular fatty acid. Requires parameter (fixed=T).\n\nlookup_lipid_class - A dataframe defining lipid classes - this is read from the library file \"lib_class.csv\" and need not be defined by user\n\nlookup_FA - A dataframe defining fatty acids - this is read from the library file \"lib_FA.csv\" and need not be defined by user\n\nlookup_element - A dataframe defining elements - this is read from the library file \"lib_element.csv\" and need not be defined by the user\n\nfiles - a vector of file names; currently only supports processing one file at a time. \n\nspectra_dir - file path to the spectral files\n\nimzMLparse - file path to imzMLConverter\n\npercentage.deiso - Defines the proportion of total pixels to select, at random, to produce a subset of the image. This step speeds up the image processing, by performing pre-processing (deisotoping, spectral feature selection, and filtering to remove missing values) on a subset of the image and then applying it to all pixels.   \n\nsteps - Sequence of values between 0 and 1, incrementing in 0.05 that define the proportion of missing values to test\n\nimagedata.in - Dataframe containing image generated by massPix - does not need to be defined by user.\n\nnorm.type - \"TIC\" or \"median\" or \"standards\" or \"none\" are the options. These are different ways to normalise the data, suggest to use \"TIC\". \"standards\" may be used when using an internal standard(s)\n\nstandards - default is NULL. Vector of row indices corresponding to variables that are standards. When wishing to normalise to an internal standard(s), choose norm.type = \"standards\". The row number for the m/z of the standard(s) must be provided, e.g. standards = c(45, 60). Row indices can be found by looking at the image_norm_short.csv output file. \n\nscale.type - options are \"cs\" center and pareto scale, \"c\" center only, \"pareto\" pareto only and \"none\"\n\ntransform - T/F to perform log transform\n\nscale - range of scale that intensity values will be scaled to, typically 100.\n\nx.cood - width of image in pixels - read from data file and no need to be defined by user\n\ny.cood - height of image in pixels - read from data file and no need to be defined by user\n\nnlevels - Graduations of colour scale.\n\nname - main name of image.\n\nsubname - sub name of image\n\nrem.outliers - Choose \"only\" to show only images after removing outliers, T for both with and without outliers\n\nsummary - T/F to show extra information\n\ntitle - show titles, T/F\n\noffset - number of columns of text preceding data\n\n\n#############\n\nmassPix Step-by-Step\n------------------------\n\nFor troubleshooting and/or adapting the source code.\n\n```\n\n############################  massPix step by step ##################################################\n\n\n######## setting up directories #####\n\n## Set your working directory and ensure this has three folders:\n## 1. \"libraries\" with the library files inside\n## 2. \"data\" with your data file to be processed inside: this should be two files (.imzML and .ibd)\n## 3. \"imzMLConverter\" with the imzML converter subfolders and files inside\n## \n\nlibrary(massPix)\n\nhome_dir <- paste(getwd(), \"/\", sep=\"\") \nlib_dir <- paste(home_dir,\"libraries\",sep=\"\") # library files\nspectra_dir <-  paste(home_dir,\"data\",sep=\"\") # spectra files\nimzMLparse <- paste(home_dir,\"imzMLConverter/imzMLConverter.jar\",sep=\"\") # imzML converter\n\n\n##### setting parameters #####\n\n  # some important general settings\n  ionisation_mode = \"positive\"\n  thres.int = 100000\n  thres.low = 200\n  thres.high = 1000\n  bin.ppm = 10\n  thres.filter = 11\n  ppm.annotate = 10\n  res.spatial = 50\n  \n  # settings for PCA, clustering and ion slicing \n  PCnum = 5\n  row = 12\n  cluster.type = \"kmeans\"\n  clusters = 5\n  \n  # settings for deisotoping\n  ppm = 3\n  no_isotopes = 2\n  prop.1 = 0.9\n  prop.2 = 0.5\n  \n  # some general settings which can probably be left as they are\n  search.mod = T\n  mod = c(NL = T, label = F, oxidised = F, desat = F)\n  fixed = F\n  percentage.deiso = 3\n  steps = seq(0, 1, 0.05)\n  norm.type = \"TIC\"\n  standards = NULL\n  scale.type = \"cs\"\n  transform = F\n  scale = 100\n  nlevels = 50\n  name = \"\"\n  subname = \"\"\n  rem.outliers = \"only\"\n  summary = T\n  title = T\n  offset=4\n\n####################################################################################################################\n\n\n########## massPix function broken down into composite functions ################\n\n\n## read and process very large files\n\n  options(java.parameters = \"Xmx4g\")\n\n  library(rJava)\n\n  \n  ## read in library files\n\n  setwd(lib_dir)\n  read <- read.csv('lib_FA.csv', sep=\",\", header=T);lookup_FA <- read[,2:4]; row.names(lookup_FA) <- read[,1]\n  read <- read.csv('lib_class.csv', sep=\",\", header=T);lookup_lipid_class <- read[,2:3]; row.names(lookup_lipid_class) <- read[,1]\n  read <- read.csv('lib_element.csv', sep=\",\", header=T);lookup_element <- read[,2:3]; row.names(lookup_element) <- read[,1]\n  read <- read.csv('lib_modification.csv', sep=\",\", header=T);lookup_mod <- read[,2:ncol(read)]; row.names(lookup_mod ) <- read[,1]\n\n\n  ### parsing the data and getting x and y dimensions\n\n  imzMLparse<-  paste(home_dir,\"imzMLConverter/imzMLConverter.jar\",sep=\"\") # spectra files\n\n  setwd(spectra_dir)\n  files <- list.files(, recursive = TRUE, full.names = TRUE,pattern = \".imzML\")\n\n  setwd(spectra_dir)\n  .jinit()\n  .jaddClassPath(path=imzMLparse)\n  imzML <- J(\"imzMLConverter.ImzMLHandler\")$parseimzML(paste(getwd(),substr(files,2,100),sep=''))\n  x.cood <- J(imzML, 'getWidth')\n  y.cood <- J(imzML, 'getHeight')\n\n\n\n###################################################################################################################################\n\n###  main script ###\n\n  # make library\n\n  dbase <-makelibrary(ionisation_mode, sel.class, fixed, fixed_FA, lookup_lipid_class,lookup_FA, lookup_element) \n  print(paste(\"library containing\", ncol(dbase),\"entries was made\",sep=\" \"))\n\n\n  # extract m/z and pick peaks\n\n  setwd(spectra_dir)\n  extracted<-mzextractor(files, spectra_dir, imzMLparse,thres.int, thres.low, thres.high)\n  peaks <- peakpicker.bin(extracted, bin.ppm) #pick peaks\n\n\n  # perform deisotoping on a subset of the image\n\n  temp.image <-  subsetImage(extracted, peaks, percentage.deiso,thres.int, thres.low, thres.high, files, spectra_dir,imzMLparse)\n  temp.image.filtered <- filter(imagedata.in=temp.image, steps, thres.filter, offset = 1)\n  deisotoped<-deisotope(ppm, no_isotopes, prop.1, prop.2, peaks=list(\"\",temp.image.filtered[,1]), image.sub=temp.image.filtered, search.mod, mod, lookup_mod)\n  \n\n# perform annotation of lipids using library\n\n  annotated<-annotate(ionisation_mode, deisotoped, adducts,ppm.annotate, dbase)\n\n\n  # make full image and add lipid ids\n\n  final.image<-contructImage(extracted, deisotoped, peaks, imzMLparse, spectra_dir, thres.int, thres.low, thres.high, files)\n  ids<-cbind(deisotoped[[2]][,1],annotated,deisotoped[[2]][,3:4])\n  image.ann <- cbind(ids, final.image[,2:ncol(final.image)]) # create annotated image\n\n\n  # normalise image \n\n  image.norm<-normalise(imagedata.in=image.ann, norm.type, standards,offset=4)\n  write.csv(image.norm[,], \"image.norm.csv\")\n  write.csv(image.norm[,1:3], \"image.norm_short.csv\")\n  image.process = image.norm\n\n\n  # perform PCA if requested\n\n  image.scale<-centreScale(imagedata.in = image.process, scale.type,transform, offset = 4)\n  imagedata.in=image.scale\n  imagePca(imagedata.in=image.scale, offset=4,  PCnum, scale, x.cood, y.cood, nlevels, res.spatial, summary,title,rem.outliers)\n  pca <-princomp(t(imagedata.in[,(offset+1):ncol(imagedata.in)]), cor = FALSE, scores = TRUE, covmat = NULL)\n  labs.all<-as.numeric(as.vector(imagedata.in[,1]))\n  for (i in 1:PCnum){\n    loadings <- pca$loadings[,i]\n    loadings <- cbind(loadings, labs.all)\n    write.csv(loadings, paste(\"loadings_PC\",i,\".csv\"))\n  }\n  \n  \n  # make ion slice if requested\n\n  imageSlice(row, imagedata.in=image.process, scale, x.cood, y.cood, nlevels,name=image.process[row,1],subname=image.process[row,2], offset=4, res.spatial, rem.outliers, summary,title)\n  \n  \n  # perform clustering if requested\n\n  cluster(cluster.type, imagedata.in=image.process, offset, width=x.cood, res.spatial, height=y.cood, clusters)\n    \n\n \n```\n\nScripts for all the composite functions above are found in the R directory here.\n"
+    }
+  ]
+}

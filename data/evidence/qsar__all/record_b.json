@@ -1,0 +1,121 @@
+{
+  "case_id": "qsar__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/qsar/undefined/None",
+    "created_at": "2025-04-02T12:27:20.792161",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:56:23.312026",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/qsar/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "qsar",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "QSAR"
+      ],
+      "links": [],
+      "webpage": [
+        "http://data.snu.ac.kr/QSAR/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Comprehensive ensemble in QSAR prediction for drug discovery.\n\nThere exist a new type of QSAR individual classifier that is an end-to-end neural network model based on 1D-CNN and RNN. It extracts sequential features automatically from the SMILES."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Sungroh Yoon",
+          "email": "sryoon@snu.ac.kr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Drug discovery",
+          "uri": "http://edamontology.org/topic_3336"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Drug metabolism",
+          "uri": "http://edamontology.org/topic_3375"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Aggregation",
+          "uri": "http://edamontology.org/operation_3436"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c832c510e2f3aa0b3bb444"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/qsar/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://data.snu.ac.kr/QSAR/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:55:01.302045+00:00",
+      "content": "#### Comprehensive ensemble\n**Comprehensive Ensemble**\nis an multi-subject ensemble.\nInstead of limiting the ensemble diversity to a single subject, it combines multi-subject individual models comprehensively; ensemble for the combinations of bagging, methods, and chemical compound input representations.\nThere exist a new type of QSAR individual classifier that is an end-to-end neural network model based on 1D-CNN and RNN. It extracts sequential features automatically from the SMILES.\nA set of models are combines by using second-level combining learning (meta-learning), and meta-learning provides an interpretation regarding the importance of individual models through learned weights.\n##### Main Algorithm\nOur proposed ensemble learning procedure is divided into two levels: first-level individual learning and second-level combining learning.\nThe first-level learning is a level for individual learning from diversified learning algorithms and chemical compound representations. \nThe prediction probabilities from the first-level learning models are used as inputs for the second-level learning. \nThe second-level combining learning makes the final decision by learning the importance of individual models from the first-level predictions."
+    }
+  ]
+}

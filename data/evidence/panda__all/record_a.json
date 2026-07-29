@@ -1,0 +1,121 @@
+{
+  "case_id": "panda__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/panda/cmd/None",
+    "created_at": "2025-04-02T12:11:53.365794",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:38:08.608605",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/panda/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "panda",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PANDA"
+      ],
+      "links": [],
+      "webpage": [
+        "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/tools/panda"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Message-passing model using multiple sources of information to predict regulatory relationships, and used it to integrate protein-protein interaction, gene expression, and sequence motif data to reconstruct genome-wide, condition-specific regulatory networks in yeast."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/tools/panda",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Guo-Cheng Yuan",
+          "email": "gcyuan@jimmy.harvard.edu",
+          "maintainer": false,
+          "url": "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/home",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Systems biology",
+          "uri": "http://edamontology.org/topic_2259"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network prediction",
+          "uri": "http://edamontology.org/operation_3439"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8298910e2f3aa0b3b8632"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/panda/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/tools/panda",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:44:32.820979+00:00",
+      "content": "[Understanding Tissue-specific Gene Regulation](http://www.cell.com/cell-reports/abstract/S2211-1247%2817%2931418-3)\n[(also on the bioRxiv)](http://biorxiv.org/content/early/2017/02/21/110601)\n(\n[Resources](/a/channing.harvard.edu/kimberlyglass/tools/gtex-networks)\n)\nAlthough all human tissues carry out common processes, tissues are distinguished by gene expression patterns, implying that distinct regulatory programs control tissue-specificity. In this study, we investigate gene expression and regulation across 38 tissues profiled in the Genotype-Tissue Expression project. We find that network edges (transcription factor to target gene connections) have higher tissue-specificity than network nodes (genes) and that regulating nodes (transcription factors) are less likely to be expressed in a tissue-specific manner as compared to their targets (genes). Gene set enrichment analysis of network targeting also indicates that regulation of tissue-specific function is largely independent of transcription factor expression. In addition, tissue-specific genes are not highly targeted in their corresponding tissue-network. However, they assume bottleneck positions due to changes in transcription factor targeting and the influence of non-canonical regulatory interactions. These results suggest that tissue-specificity is driven by the creation of new regulatory paths, providing transcriptional control of tissue-specific processes.\n[Regulatory network changes between cell lines and their tissues of origin](https://www.ncbi.nlm.nih.gov/pubmed/28899340)\n(\n[also on the bioRxiv](http://biorxiv.org/content/early/2016/10/20/082065)\n)\nBACKGROUND:\nCell lines are an indispensable tool in biomedical research and often used as surrogates for tissues. Although there are recognized important cellular and transcriptomic differences between cell lines and tissues, a systematic overview of the differences between the regulatory processes of a cell line and those of its tissue of origin has not been conducted. The RNA-Seq data generated by the GTEx project is the first available data resource in which it is possible to perform a large-scale transcriptional and regulatory network analysis comparing cell lines with their tissues of origin.\nRESULTS:\nWe compared 127 paired Epstein-Barr virus transformed lymphoblastoid cell lines (LCLs) and whole blood samples, and 244 paired primary fibroblast cell lines and skin samples. While gene expression analysis confirms that these cell lines carry the expression signatures of their primary tissues, albeit at reduced levels, network analysis indicates that expression changes are the cumulative result of many previously unreported alterations in transcription factor (TF) regulation. More specifically, cell cycle genes are over-expressed in cell lines compared to primary tissues, and this alteration in expression is a result of less repressive TF targeting. We confirmed these regulatory changes for four TFs, including SMAD5, using independent ChIP-seq data from ENCODE.\nCONCLUSIONS:\nOur results provide novel insights into the regulatory mechanisms controlling the expression differences between cell lines and tissues. The strong changes in TF regulation that we observe suggest that network changes, in addition to transcriptional levels, should be considered when using cell lines as models for tissues.\n[Differential Connectivity of Gene Regulatory Networks Distinguishes Corticosteroid Response in Asthma](https://www.ncbi.nlm.nih.gov/pubmed/28736268)\nBACKGROUND:\nVariations in drug response between individuals have prevented us from achieving high drug efficacy in treating many complex diseases, including asthma. Genetics plays an important role in accounting for such inter-individual variations in drug response. However, systematic approaches for addressing how genetic factors and their regulators determine variations in drug response in asthma treatment are lacking.\nMETHODS:\nWe used PANDA (Passing Attributes between Networks for Data Assimilations) to construct the gene regulatory networks associated with good responders and poor responders to inhaled corticosteroids based on a subset of 145 Caucasian asthmatic children who participated in the Childhood Asthma Management Cohort (CAMP). PANDA utilizes gene expression profiles and published relationships among genes, transcription factors (TFs), and proteins to construct the directed networks of TFs and genes. We assessed the differential connectivity between the gene regulatory network of good responders vs. that of poor responders.\nRESULTS:\nWhen compared to poor responders, the network of good responders has differential connectivity and distinct ontologies (e.g., pro-apoptosis enriched in network of good responders and anti-apoptosis enriched in network of poor responders). Many of the key hubs identified in conjunction with clinical response are also cellular response hubs. Functional validation demonstrated abrogation of differences in corticosteroid treated cell viability following siRNA knockdown of two TFs and differential downstream expression between good-responders and poor-responders.\nCONCLUSIONS:\nWe have identified and validated multiple transcription factors influencing asthma treatment response. Our results show that differential connectivity analysis can provide new insights into the heterogeneity of drug treatment effects.\n[Diet-induced weight loss leads to a switch in gene regulatory network control in the rectal mucosa](https://www.ncbi.nlm.nih.gov/pubmed/27524493)\nBackground:\nWeight loss may decrease risk of colorectal cancer in obese individuals, yet its effect in the colorectum is not well understood. We used integrative network modeling, Passing Attributes between Networks for Data Assimilation, to estimate transcriptional regulatory network models from mRNA expression levels from rectal mucosa biopsies measured pre- and post-weight loss in 10 obese, pre-menopausal women.\nResults:\nWe identified significantly greater regulatory targeting of glucose transport pathways in the post-weight loss regulatory network, including “regulation of glucose transport” (FDR = 0.02), “hexose transport” (FDR = 0.06), “glucose transport” (FDR = 0.06) and “monosaccharide transport” (FDR = 0.08). These findings were not evident by gene expression analysis alone. Network analysis also suggested a regulatory switch from NFΚB1 to MAX control of MYC post-weight loss.\nConclusions:\nThese network-based results expand upon standard gene expression analysis by providing evidence for a potential mechanistic alteration caused by weight loss.\n[A Network Model for Angiogenesis in Ovarian Cancer](http://www.ncbi.nlm.nih.gov/pubmed/25888305)\nWe recently identified two robust ovarian cancer subtypes, defined by the expression of genes involved in angiogenesis, with significant differences in clinical outcome. To identify potential regulatory mechanisms that distinguish the subtypes, we used PANDA, a method that uses an integrative approach to model information flow in gene regulatory networks. We find distinct differences between networks that are active in the angiogenic and non-angiogenic subtypes, largely defined by a set of key transcription factors that, although previously reported to play a role in angiogenesis, are not strongly differentially-expressed between the subtypes. Our network analysis indicates that these factors activate (or repress) different genes in the two subtypes, resulting in differential expression of their network targets. Mechanisms mediating differences between subtypes include a previously unrecognized pro-angiogenic role for increased genome-wide DNA methylation and complex patterns of combinatorial regulation. The models we develop require a shift in our interpretation of the driving factors in biological networks away from the genes themselves and toward their interactions. The observed regulatory changes between subtypes suggest therapeutic interventions that may help in the treatment of ovarian cancer.\n[Sexually-Dimorphic Targeting of Functionally-Related Genes in COPD](http://www.ncbi.nlm.nih.gov/pubmed/25431000)\nThere is growing evidence that many diseases develop, progress, and respond to therapy differently in men and women. This variability may manifest as a result of sex-specific structures in gene regulatory networks that influence how those networks operate. However, there are few methods to identify and characterize differences in network structure, slowing progress in understanding mechanisms driving sexual dimorphism. Here we apply an integrative network inference method, PANDA (Passing Attributes between Networks for Data Assimilation), to model sex-specific networks in blood and sputum samples from subjects with Chronic Obstructive Pulmonary Disease (COPD). We used a jack-knifing approach to build an ensemble of likely networks for each sex. By adapting statistical methods to compare these network ensembles, we were able to identify strong differential-targeting patterns associated with functionally-related sets of genes, including those involved in mitochondrial function and energy metabolism. Network analysis also identified several potential sex- and disease-specific transcriptional regulators of these pathways. Network analysis yielded insight into potential mechanisms driving sexual dimorphism in COPD that were not evident from gene expression analysis alone. We believe our ensemble approach to network analysis provides a principled way to capture sex-specific regulatory relationships and could be applied to identify differences in gene regulatory patterns in a wide variety of diseases and contexts.\n[Haploinsufficiency of Hedgehog interacting protein causes increased emphysema induced by cigarette smoke through network rewiring](http://www.ncbi.nlm.nih.gov/pubmed/25763110)\nThe HHIP gene, encoding Hedgehog interacting protein, has been implicated in chronic obstructive pulmonary disease (COPD) by genome-wide association studies (GWAS), and our subsequent studies identified a functional upstream genetic variant that decreased HHIP transcription. However, little is known about how HHIP contributes to COPD pathogenesis. We exposed Hhip haploinsufficient mice (Hhip (+/-) ) to cigarette smoke (CS) for 6 months to model the biological consequences caused by CS in human COPD risk-allele carriers at the HHIP locus. Gene expression profiling in murine lungs was performed followed by an integrative network inference analysis, PANDA (Passing Attributes between Networks for Data Assimilation) analysis. We detected more severe airspace enlargement in Hhip (+/-) mice vs. wild-type littermates (Hhip (+/+) ) exposed to CS. Gene expression profiling in murine lungs suggested enhanced lymphocyte activation pathways in CS-exposed Hhip (+/-) vs. Hhip (+/+) mice, which was supported by increased numbers of lymphoid aggregates and enhanced activation of CD8+ T cells after CS-exposure in the lungs of Hhip (+/-) mice compared to Hhip (+/+) mice. Mechanistically, results from PANDA network analysis suggested a rewired and dampened Klf4 signaling network in Hhip (+/-) mice after CS exposure. In summary, HHIP haploinsufficiency exaggerated CS-induced airspace enlargement, which models CS-induced emphysema in human smokers carrying COPD risk alleles at the HHIP locus. Network modeling suggested rewired lymphocyte activation signaling circuits in the HHIP haploinsufficiency state."
+    }
+  ]
+}

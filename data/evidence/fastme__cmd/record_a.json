@@ -1,0 +1,188 @@
+{
+  "case_id": "fastme__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/fastme/cmd/2.1.4",
+    "created_at": "2025-04-02T11:58:00.827542",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:18:31.686625",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/fastme/cmd/2.1.4",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "fastme",
+      "type": "cmd",
+      "version": [
+        "2.1.4"
+      ],
+      "label": [
+        "FastME"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.atgc-montpellier.fr/fastme/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Distance algorithms to infer phylogenies. It's based on balanced minimum evolution, which is the very principle of NJ. It includes Nearest Neighbor Interchange (NNI) and also Subtree Pruning and Regrafting (SPR), while remaining as fast as NJ and providing a number of facilities: distance estimation for DNA and proteins with various models and options, bootstrapping, and parallel computations."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "galaxyPasteur",
+        "FastME"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylip distance matrix",
+          "uri": "http://edamontology.org/format_1423",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence",
+            "uri": "http://edamontology.org/data_2044"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PHYLIP format",
+          "uri": "http://edamontology.org/format_1997",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence",
+            "uri": "http://edamontology.org/data_2044"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylip tree distance format",
+          "uri": "http://edamontology.org/format_1445",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Phylogenetic tree",
+            "uri": "http://edamontology.org/data_0872"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "newick",
+          "uri": "http://edamontology.org/format_1910",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Phylogenetic tree",
+            "uri": "http://edamontology.org/data_0872"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.atgc-montpellier.fr/fastme/usersguide.php",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "LIRMM",
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.lirmm.fr/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Vincent Lefort",
+          "email": "vincent.lefort@lirmm.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetics",
+          "uri": "http://edamontology.org/topic_3293"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic inference (from molecular sequences)",
+          "uri": "http://edamontology.org/operation_0540"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic analysis",
+          "uri": "http://edamontology.org/operation_0324"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8278b10e2f3aa0b3b73a5"
+        },
+        {
+          "$oid": "67c8276d10e2f3aa0b3b72a8"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/fastme/cmd/2.1.4"
+  },
+  "evidence": [
+    {
+      "url": "http://www.atgc-montpellier.fr/fastme/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:22:14.613201+00:00",
+      "content": "Une nouvelle version du site de la plateforme de bioinformatics de montpellier va bientôt sera en ligne le 15 juin 2026.\nUn aperçu du nouveau site est d'ores et déjà visible sur\n[https://website.atgc-montpellier.fr](https://website.atgc-montpellier.fr)\nATGC, Montpellier Bioinformatics Platform will migrate to a new plateform on June 15, 2026.\nTry our new website now :\n[https://website.atgc-montpellier.fr](https://website.atgc-montpellier.fr)\n## FastME 2.0: a comprehensive, accurate and fast distance-based phylogeny inference program.\nLefort V., Desper R., Gascuel O.\nFastME provides distance algorithms to infer phylogenies. FastME is based on balanced minimum evolution, which is the very principle of NJ. FastME improves over NJ by performing topological moves using fast, sophisticated algorithms. The first version of FastME only included Nearest Neighbor Interchange (NNI). The new 2.0 version also includes Subtree Pruning and Regrafting (SPR), while remaining as fast as NJ and providing a number of facilities: distance estimation for DNA and proteins with various models and options, bootstrapping, and parallel computations.\n#### FastME is now available on[GitLab](https://gite.lirmm.fr/atgc/FastME/).\n### FastME online execution"
+    },
+    {
+      "url": "http://www.atgc-montpellier.fr/fastme/usersguide.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:22:17.719896+00:00",
+      "content": "## FastME 2.0: a comprehensive, accurate and fast distance-based phylogeny inference program.\nLefort V., Desper R., Gascuel O.\nFastME provides distance algorithms to infer phylogenies. FastME is based on balanced minimum evolution, which is the very principle of NJ. FastME improves over NJ by performing topological moves using fast, sophisticated algorithms. The first version of FastME only included Nearest Neighbor Interchange (NNI). The new 2.0 version also includes Subtree Pruning and Regrafting (SPR), while remaining as fast as NJ and providing a number of facilities: distance estimation for DNA and proteins with various models and options, bootstrapping, and parallel computations.\n#### FastME is now available on[GitLab](https://gite.lirmm.fr/atgc/FastME/).\n### Running FastME\nFastME is a software whose main task is to estimate phylogenies using distance methods from nucleotide or amino acid multiple sequences alignments (MSA).\n    It provides a wide range of options that were designed to ease standard phylogenetic analyses.\n    The main strengths of FastME lies the availability of several distance algorithms and optimization principles (OLS and Balanced Minimum Evolution, iterative taxon addition, NJ, UNJ, BioNJ) for tree estimation coupled with various options to search the space of phylogenetic tree topologies (NNIs, SPRs).\n    It also provides a parallelized implementation of the non-parametric bootstrap method to evaluate branch supports.\nYou can use FastME with PHYLIP-like interface or with the command line.\nMore explanations are given in the\n[FastME manual](http://www.atgc-montpellier.fr/download/papers/fastme-manual.pdf)\n.\n### PHYLIP-like interface options\nThe interface always suggests the more relevant parameters.\n* **I**: Input data type (distance matrix or sequence alignment)Type of data in the input file.\n      It can be either DNA or amino-acid MSA in PHYLIP format, or a distance matrix in PHYLIP format.\n      If the input data type is a MSA, the menu will update to display evolutionary model options required to compute a distance matrix.\n      Type**I**to change settings.\n* **E**: DNA evolutionary modelFastME implements a wide range of substitution models for DNA : p-distance, RY symmetric, RY, JC69, K2P, F81, F84, TN93, LogDet.\n      F84 is the default option and is recommended in most cases.\n      Select the model by typing**E**.\n* **E**: Protein evolutionary modelFastME implements a wide range of substitution models for proteins : p-distance, F81-like, LG, WAG, JTT, Dayhoff, DCMut, CpREV, MtREV, RtREV, HIVb, HIVw and FLU.\n      LG is the default option and is recommended in most cases.\n      Select the model by typing**E**.\n* **G**: Gamma distributed rates across sitesRates of evolution often vary from site to site.\n      This heterogeneity is modelled using a gamma distribution.\n      Type**G**to switch this option on or off.\n      If switched on, this option will add the gamma shape parameter option to the menu.\n* **A**: Gamma rate variation parameter (alpha)The shape of the gamma distribution determines the range of rate variation across sites.\n      Small values, typically in the [0.1, 1.0] range, correspond to large variability.\n      Larger values correspond to moderate to low rate heterogeneity.\n      With distance methods, it is often preferable to use relatively large (biased upward) values of this parameter, and 1.0 is default.\n      Type**A**to set this option.\n* **R**: Remove sites whith gapsBy default, FastME does pairwise deletion of gaps when computing the distance matrix.\n      Every site containing gap can be removed by switching on this option.\n      It must be used with caution, especially if the input MSA contains many gaps, as then very few sites are conserved and used to estimate pairwise distances.\n      In such situation trimming first the input alignment with Gblocks or BMGE is preferable.\n      Type**R**to switch this option on.\n* **O**: Output calculated distance matrixBy default, the distance matrix computed from MSA is not displayed.\n      It can be written into an output file by switching on this option.\n      Type**O**to switch this option on.\n* **D**: Number of datasetsIf the input file contains several data sets, FastME can analyze each of them in a single run of the program.\n      Type**D**to change settings.\n* **M**: Initial tree: build methodAlgorithm used to compute a tree from a distance matrix.\n      It can be iterative taxon addition (optimizing the BalME criterion for 'TaxAdd_BalME' or the OLSME criterion for 'TaxAdd_OLSME'), Neighbor Joining (NJ), the unweighted version of NJ (UNJ) or an improved version of NJ based on a simple model of sequence data (BioNJ).\n      BioNJ is recommended with sequence alignments, and UNJ with non-sequence data (e.g. expression data, to obtain clusters rather than a phylogeny).\n      The user can also input his own tree.\n      This tree should be in Newick format.\n      Type**M**to select among these initial tree methods.\n* **N**: NNI postprocessingBy default, FastME does not improve the initial tree topology.\n      Select this option to use nearest-neighbor interchange (NNI) to explore the topologies space.\n      It optimizes the balanced version of minimum evolution (BalME).\n      Type**N**to set this option.\n* **S**: SPR postprocessingFastME can also perform subtree pruning and regrafting (SPR) with BalME.\n      It generally finds better tree topologies compared to NNI but tends to be slower.\n      Type**S**to switch this option on.\n* **B**: Bootstrap: number of replicatesThe support of the data for each internal branch of the phylogeny can be estimated using non-parametric bootstrap.\n      By default, this option is switched off.\n      Typing**B**switches on the bootstrap analysis.\n      The user is then prompted for a number of bootstrap replicates.\n      The largest this number the more precise the bootstrap supports are.\n      However, for each bootstrap replicate a phylogeny is estimated.\n      Hence, the time needed to analyze_N_bootstrap replicates corresponds to_N_-times the time spent on the analysis of the original data set._N_= 100 is generally considered as a minimum number of replicates; as FastME is fast, we recommend using_N_= 1,000, except for the very large data sets.\n### Command line options\n* **-i**input data file,**--input_data**=input data fileTheinput data filecontains MSA or a distance matrix(ces).\n* **-u**input user tree file,**--user_tree**=input user tree fileFastME may use an existing tree topology available in theinput_user_tree_filewhich corresponds to the input dataset.Multiple input trees ininput_user_tree_filemay be used providing there are as much datasets ininput_data_file(see '-i' option) as input trees.This tree should be in Newick format.\n* **-o**output tree file,**--output_tree**=output tree fileFastME will write the infered tree into theoutput tree file.\n* **-O**output matrix file,**--output_matrix**=output matrix fileUse this option if you want FastME to write the distance matrix computed from the input MSA in theoutput mattrix file.\n* **-I**output_info_file,**--output_info**=output_info_fileUse this option if you want FastME to write information about its execution in theoutput_info_file.\n* **-B**output_boot_file,**--output_boot**=output_boot_fileUse this option if you want FastME to write bootstrap pseudo-trees in theoutput_boot_file.\n* **-a**,**--append**Use this option to append results to existing output files (if any).By default output files will be overwritten.\n* **-D**datasets,**--datasets**=datasetsIf the input file contains several data sets, FastME can analyze each of them in a single run of the program.Default value is 1.\n* **-m**method,**--method**=methodAlgorithm used to compute a tree from a distance matrix.It can be iterative taxon addition (optimizing the BalME criterion for 'TaxAdd_BalME' or the OLSME criterion for 'TaxAdd_OLSME'), Neighbor Joining (NJ), the unweighted version of NJ (UNJ) or an improved version of NJ based on a simple model of sequence data (BioNJ).BioNJ is recommended with sequence alignments, and UNJ with non-sequence data (e.g. expression data, to obtain clusters rather than a phylogeny).\n* **-d**[model],**--dna**=[model]FastME implements a wide range of substitution models for DNA : p-distance, RY symmetric, RY, JC69, K2P, F81, F84, TN93, LogDet.F84 is the default option and is recommended in most cases.\n* **-p**[model],**--protein**=[model]FastME implements a wide range of substitution models for proteins : p-distance, F81-like, LG, WAG, JTT, Dayhoff, DCMut, CpREV, MtREV, RtREV, HIVb, HIVw and FLU.LG is the default option and is recommended in most cases.\n* **-g**[alpha],**--gamma**=[alpha]Rates of evolution often vary from site to site.\n\tThis heterogeneity is modelled using a gamma distribution.The shape of the gamma distribution ([alpha]) determines the range of rate variation across sites.Small values, typically in the [0.1, 1.0] range, correspond to large variability.\n\tLarger values correspond to moderate to low rate heterogeneity.With distance methods, it is often preferable to use relatively large (biased upward) values of [alpha], and 1.0 is default.\n* **-e**,**--equilibrium**The equilibrium frequencies for DNA are always estimated using the nucleotide frequencies in the MSA.For amino-acid sequences, the equilibrium frequencies are estimated using the frequencies defined by the substitution model.Use this option if you whish to estimate the amino-acid equilibrium distribution using their frequencies in the MSA.\n* **-r**,**--remove_gap**By default, FastME does pairwise deletion of gaps when computing the distance matrix.Every site containing gap can be removed by switching on this option.It must be used with caution, especially if the input MSA contains many gaps, as then very few sites are conserved and used to estimate pairwise distances.In such situation trimming first the input alignment with Gblocks or BMGE is preferable.\n* **-n**[NNI],**--nni**=[NNI]By default, FastME does not improve the initial tree topology.Select this option to use nearest-neighbor interchange (NNI) to explore the topologies space.The user can choose to optimize the balanced or ordinary least-square versions of minimum evolution (BalME/OLSME).\n* **-s**,**--spr**FastME can also perform subtree pruning and regrafting (SPR) with BalME.\n\tIt generally finds better tree topologies compared to NNI but tends to be slower.\n* **-w**branch,**--branch_length**=branchThe Minimum Evolution algorithms (balanced and OLS) implemented in FastME compute the tree topology and the branch lengths separately.\n\tThus, it is required to define how FastME will compute the branch lengths.\n\tBy default, FastME will compute the tree topology and the branch lengths within the same framework (i.e. balanced ME for the topology with balanced branch lengths or OLSME with OLS branch lengths).\n\tHowever, even if we recommend not to do so, it is possible for FastME to compute a balanced minimum evolution tree topology and to assign OLS branch lengths to that tree (and conversely).\n\tIf the tree is computed by a NJ-like algorithm (NJ, UNJ or BioNJ), FastME can keep the inferred branch lengths ('none' value of the option) or assign balanced or OLS branch lengths.\n\tNote that this option is only available when not doing any (NNI or SPR) tree swapping improvement.\n\tMoreover, this option can be used to assign branch lengths to any user-defined input tree.\n\tThe user may choose thebranchvalue from: BalLS (default), OLS or none.\n* **-b**replicates,**--bootstrap**=replicatesThe support of the data for each internal branch of the phylogeny can be estimated using non-parametric bootstrap.\n\tThe largest the replicates number the more precise the bootstrap supports are.\n\tHowever, for each bootstrap replicate a phylogeny is estimated.\n\tHence, the time needed to analyze_N_bootstrap replicates corresponds to_N_-times the time spent on the analysis of the original data set._N_= 100 is generally considered as a minimum number of replicates; as FastME is fast, we recommend using_N_= 1,000, except for the very large data sets.\n* **-z**seed,**--seed**=seedUse this option to initialize randomization withseedvalue.Only helpful when bootstrapping.\n* **-c**Use this option if you want FastME to only compute distance matrix.Only helpful when the input data file contains MSA.\n* **-f**number of digitsUse this option to set the number of digits after the dot to use on output..Default precision is 12.\n* **-T**number_of_threads, ­­**nb_threads**=number_of_threadsUse this option to set thenumber_of_threadsto use.This option is only available if FastME was compiled with the parallel flag.Defaultnumber_of_threadsis the number of available CPU cores.\n* **-v**value,**--verbose**=valueSets the verbose level tovalue[0-3].\n\tDefaultvalueis 0.\n* **-V**,**--version**Prints the FastME version.\n* **-h**,**--help**Display this usage.\nFor example, assuming that the matrix datatest file (downloaded from this web page, see above) is within\n_/home/_\ndirectory, the command line :\nfastme –i /home/datatest.txt –d 3\nwill construct three trees and write them (Newick format) into the outputtree file '\n_/home/dataset.txt_fastme_tree.nwk_\n'. A second file '\n_/home/dataset.txt_fastme_stat.txt_\n' is created, containing options selected by the user and some statistics (estimated tree length and number of NNIs performed)."
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "case_id": "crosslink__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/crosslink_nodes/lib/None,github/crosslink/None/None",
+    "data": {
+      "name": "crosslink_nodes",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "crosslink",
+        "Crosslink"
+      ],
+      "links": [],
+      "webpage": [
+        "https://zzwch.github.io/crosslink/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/zzwch/crosslink",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Network Visualization Tailed for Grouped Nodes.",
+        "An R Package for Network Visualization of Grouped Nodes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "api",
+          "url": "https://zzwch.github.io/crosslink/",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/zzwch/crosslink/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "MIT License",
+          "url": "http://choosealicense.com/licenses/mit/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Bing Liu",
+          "email": "bingliu17@yahoo.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Zongcheng Li",
+          "email": "lizc07@vip.qq.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "zzwch",
+          "email": "li.forfuture@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "DiLiu",
+          "email": "ld_bio@163.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hazard",
+          "email": "8686321+zzwch@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "liudi-sin",
+          "email": "52371972+liudi-sin@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Immunoprecipitation experiment",
+          "uri": "http://edamontology.org/topic_3656"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure",
+          "uri": "http://edamontology.org/topic_3542"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecules",
+          "uri": "http://edamontology.org/topic_0154"
+        },
+        {
+          "vocabulary": "",
+          "term": "network-visualization",
+          "uri": "https://github.com/topics/network-visualization"
+        },
+        {
+          "vocabulary": "",
+          "term": "r-package",
+          "uri": "https://github.com/topics/r-package"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Network visualisation",
+          "uri": "http://edamontology.org/operation_3925"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Map drawing",
+          "uri": "http://edamontology.org/operation_0573"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data retrieval",
+          "uri": "http://edamontology.org/operation_2422"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c833e110e2f3aa0b3bbaa4"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "crosslink"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://zzwch.github.io/crosslink/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:33:59.464920+00:00",
+      "content": "a. quick plotting (\ncl_plot\n)\nb. aesthetic settings ( The color, size, type and text of the nodes and lines in the network)\nc. combination of the network diagram with the corresponding node annotation graph in aligning coordinates\n#### <#b-aesthetic-settings>b. aesthetic settings\n# aesthetic settings based on ggplot2 system, some specific examples are shown below.\n\n# show available variables for aesthetic setting\ncl %>% show_aes()\n# set colors, shapes and size of nodes\n# cross:a named list of arguments for crosses. usage same as ggplot2::geom_point(). Set NULL to use default settings, or Set NA to not show.\ncl %>% cl_plot(cross = list(mapping =  aes(color = type, shape= type),\n                            scale   = list(color = scale_color_manual(values = RColorBrewer::brewer.pal(6, \"Dark2\"),\n                                                                      guide = guide_legend(ncol = 2)),\n                                           size  = scale_size_continuous(range = c(1,5), \n                                                                      guide = guide_legend(ncol = 2)),\n                                           shape  = scale_shape_manual(values = c(13:18),\n                                                                      guide = guide_legend(ncol = 2))\n                                          )\n                           ))\n# set colors, linetypes and size of edges\n# link: a named list of arguments for links. usage same as ggplot2::geom_segment(). Set NULL to use default settings, or Set NA to not show.\ncl %>% cl_plot(link = list(mapping =  aes(color = src.cross, linetype =src.cross, size = src.degree),\n                           scale   = list(color = scale_color_manual(values = RColorBrewer::brewer.pal(5, \"Dark2\"),\n                                                                    guide = guide_legend(ncol = 2)),\n                                          size  = scale_size_continuous(range = c(1,3), \n                                                                      guide = guide_legend(ncol = 2)),\n                                          linetype = scale_linetype_manual(values = c(1:6),\n                                                                    guide = guide_legend(ncol = 2))\n                                         )\n                          ),\n               cross = list(show.legend = F) # disable cross's legends\n               )\n# set header styles\n# header:   a named list of arguments for headers. usage same as ggplot2::geom_text(). Set NULL to use default settings, or Set NA to not show.\ncl %>% cl_plot(header = list(mapping = aes(color= cross),\n                               scale = list(color = scale_color_manual(values = RColorBrewer::brewer.pal(8, \"Dark2\"))),\n                                size = 5.5\n                             ))\n# set aesthetics (e.g., color, size, position) of labels\n# label: a named list of arguments for labels of nodes. usage same as ggplot2::geom_text(). Set NULL to use default settings, or Set NA to not show.\ncl %>% cl_plot(label = list(mapping =  aes(color = type),\n                            scale   = list(color = scale_color_manual(values = RColorBrewer::brewer.pal(8, \"Dark2\"),\n                                                                      guide = guide_legend(ncol = 2))\n                                          ),\n                            nudge_y = -0.3, size = 4\n                           ))\n# set figure theme \n# add:  other gg object to be added to final plot, such as theme().\ntheme_use <- theme(legend.position = \"top\", aspect.ratio = 1,\n                   axis.title = element_blank(),\n                   axis.text = element_blank(),\n                   axis.ticks = element_blank(),\n                   panel.grid = element_blank(),\n                   panel.background = element_blank())\n\ncl %>% cl_plot(add = theme_use)\n# combined all aesthetic settings.\ncl %>% cl_plot(cross = list(mapping =  aes(color = type, shape= type),\n                            scale   = list(color = scale_color_manual(values = RColorBrewer::brewer.pal(8, \"Dark2\"),\n                                                                      guide = guide_legend(ncol = 2)),\n                                           size  = scale_size_continuous(range = c(1,5), \n                                                                      guide = guide_legend(ncol = 2)),\n                                           shape  = scale_shape_manual(values = c(13:18),\n                                                                      guide = guide_legend(ncol = 2))\n                                          )\n                           ),\n               link = list(mapping =  aes(x = x + 0.1, xend = xend -0.1,\n                                          color = src.cross,linetype =src.cross, size = src.degree),\n                            scale   = list(color = scale_color_manual(values = RColorBrewer::brewer.pal(8, \"Dark2\"),\n                                                                      guide = guide_legend(ncol = 2)),\n                                           size  = scale_size_continuous(range = c(1,3), \n                                                                      guide = guide_legend(ncol = 2)),\n                                           linetype = scale_linetype_manual(values = c(1:6),\n                                                                      guide = guide_legend(ncol = 2))\n                                           ),\n                            size = 1.5\n                            ),\n               header = list(mapping = aes(color= cross),\n                               scale = list(color = scale_color_manual(values = RColorBrewer::brewer.pal(8, \"Dark2\"),\n                                                                       guide = guide_legend(ncol = 2))),\n                                size = 5.5\n                             ),\n               label = list(nudge_y = -0.3, size = 4\n                           ),\n               add = theme_use\n               )"
+    },
+    {
+      "url": "https://github.com/zzwch/crosslink",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:34:02.180837+00:00",
+      "repo_metadata": {
+        "id": 341769854,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzNDE3Njk4NTQ=",
+        "name": "crosslink",
+        "full_name": "zzwch/crosslink",
+        "private": false,
+        "owner": {
+          "login": "zzwch",
+          "id": 8686321,
+          "node_id": "MDQ6VXNlcjg2ODYzMjE=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/8686321?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/zzwch",
+          "html_url": "https://github.com/zzwch",
+          "followers_url": "https://api.github.com/users/zzwch/followers",
+          "following_url": "https://api.github.com/users/zzwch/following{/other_user}",
+          "gists_url": "https://api.github.com/users/zzwch/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/zzwch/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/zzwch/subscriptions",
+          "organizations_url": "https://api.github.com/users/zzwch/orgs",
+          "repos_url": "https://api.github.com/users/zzwch/repos",
+          "events_url": "https://api.github.com/users/zzwch/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/zzwch/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/zzwch/crosslink",
+        "description": "Network Visualization Tailed for Grouped Nodes",
+        "fork": false,
+        "url": "https://api.github.com/repos/zzwch/crosslink",
+        "forks_url": "https://api.github.com/repos/zzwch/crosslink/forks",
+        "keys_url": "https://api.github.com/repos/zzwch/crosslink/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/zzwch/crosslink/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/zzwch/crosslink/teams",
+        "hooks_url": "https://api.github.com/repos/zzwch/crosslink/hooks",
+        "issue_events_url": "https://api.github.com/repos/zzwch/crosslink/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/zzwch/crosslink/events",
+        "assignees_url": "https://api.github.com/repos/zzwch/crosslink/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/zzwch/crosslink/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/zzwch/crosslink/tags",
+        "blobs_url": "https://api.github.com/repos/zzwch/crosslink/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/zzwch/crosslink/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/zzwch/crosslink/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/zzwch/crosslink/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/zzwch/crosslink/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/zzwch/crosslink/languages",
+        "stargazers_url": "https://api.github.com/repos/zzwch/crosslink/stargazers",
+        "contributors_url": "https://api.github.com/repos/zzwch/crosslink/contributors",
+        "subscribers_url": "https://api.github.com/repos/zzwch/crosslink/subscribers",
+        "subscription_url": "https://api.github.com/repos/zzwch/crosslink/subscription",
+        "commits_url": "https://api.github.com/repos/zzwch/crosslink/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/zzwch/crosslink/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/zzwch/crosslink/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/zzwch/crosslink/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/zzwch/crosslink/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/zzwch/crosslink/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/zzwch/crosslink/merges",
+        "archive_url": "https://api.github.com/repos/zzwch/crosslink/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/zzwch/crosslink/downloads",
+        "issues_url": "https://api.github.com/repos/zzwch/crosslink/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/zzwch/crosslink/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/zzwch/crosslink/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/zzwch/crosslink/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/zzwch/crosslink/labels{/name}",
+        "releases_url": "https://api.github.com/repos/zzwch/crosslink/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/zzwch/crosslink/deployments",
+        "created_at": "2021-02-24T03:41:15Z",
+        "updated_at": "2025-10-19T12:29:54Z",
+        "pushed_at": "2023-08-24T02:39:01Z",
+        "git_url": "git://github.com/zzwch/crosslink.git",
+        "ssh_url": "git@github.com:zzwch/crosslink.git",
+        "clone_url": "https://github.com/zzwch/crosslink.git",
+        "svn_url": "https://github.com/zzwch/crosslink",
+        "homepage": "https://zzwch.github.io/crosslink/",
+        "size": 28717,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "HTML",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "network-visualization",
+          "r-package"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 9,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "# crosslink\nNetwork Visualization Tailed for Grouped Nodes\n\n## Install\n```r\nremotes::install_github(\"zzwch/crosslink\", build_vignettes = TRUE)\n```\n\n## Quick start\n```r\nlibrary(crosslink)\n\n# generate a CrossLink object\ncl <- crosslink(demo$nodes, demo$edges, demo$cross.by, odd.rm = F,spaces = \"flank\")\n\n# set headers if needed\ncl %<>% set_header(header = c(\"A\",\"B\",\"C\",\"D\",\"E\",\"F\"))\n\n# plot the network\n\n# By default, node color is coded and node size is proportional to its degree (calculated internally).\n# And edge color is coded by the cross group of the edge's source node.\ncl %>% cl_plot()\n```\n\n## Vignette\nFor more, see the [Vignette](https://zzwch.github.io/crosslink/articles/vignette.html)\n"
+    },
+    {
+      "url": "https://github.com/zzwch/crosslink/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:34:03.782381+00:00",
+      "repo_metadata": {
+        "id": 341769854,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzNDE3Njk4NTQ=",
+        "name": "crosslink",
+        "full_name": "zzwch/crosslink",
+        "private": false,
+        "owner": {
+          "login": "zzwch",
+          "id": 8686321,
+          "node_id": "MDQ6VXNlcjg2ODYzMjE=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/8686321?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/zzwch",
+          "html_url": "https://github.com/zzwch",
+          "followers_url": "https://api.github.com/users/zzwch/followers",
+          "following_url": "https://api.github.com/users/zzwch/following{/other_user}",
+          "gists_url": "https://api.github.com/users/zzwch/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/zzwch/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/zzwch/subscriptions",
+          "organizations_url": "https://api.github.com/users/zzwch/orgs",
+          "repos_url": "https://api.github.com/users/zzwch/repos",
+          "events_url": "https://api.github.com/users/zzwch/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/zzwch/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/zzwch/crosslink",
+        "description": "Network Visualization Tailed for Grouped Nodes",
+        "fork": false,
+        "url": "https://api.github.com/repos/zzwch/crosslink",
+        "forks_url": "https://api.github.com/repos/zzwch/crosslink/forks",
+        "keys_url": "https://api.github.com/repos/zzwch/crosslink/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/zzwch/crosslink/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/zzwch/crosslink/teams",
+        "hooks_url": "https://api.github.com/repos/zzwch/crosslink/hooks",
+        "issue_events_url": "https://api.github.com/repos/zzwch/crosslink/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/zzwch/crosslink/events",
+        "assignees_url": "https://api.github.com/repos/zzwch/crosslink/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/zzwch/crosslink/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/zzwch/crosslink/tags",
+        "blobs_url": "https://api.github.com/repos/zzwch/crosslink/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/zzwch/crosslink/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/zzwch/crosslink/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/zzwch/crosslink/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/zzwch/crosslink/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/zzwch/crosslink/languages",
+        "stargazers_url": "https://api.github.com/repos/zzwch/crosslink/stargazers",
+        "contributors_url": "https://api.github.com/repos/zzwch/crosslink/contributors",
+        "subscribers_url": "https://api.github.com/repos/zzwch/crosslink/subscribers",
+        "subscription_url": "https://api.github.com/repos/zzwch/crosslink/subscription",
+        "commits_url": "https://api.github.com/repos/zzwch/crosslink/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/zzwch/crosslink/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/zzwch/crosslink/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/zzwch/crosslink/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/zzwch/crosslink/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/zzwch/crosslink/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/zzwch/crosslink/merges",
+        "archive_url": "https://api.github.com/repos/zzwch/crosslink/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/zzwch/crosslink/downloads",
+        "issues_url": "https://api.github.com/repos/zzwch/crosslink/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/zzwch/crosslink/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/zzwch/crosslink/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/zzwch/crosslink/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/zzwch/crosslink/labels{/name}",
+        "releases_url": "https://api.github.com/repos/zzwch/crosslink/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/zzwch/crosslink/deployments",
+        "created_at": "2021-02-24T03:41:15Z",
+        "updated_at": "2025-10-19T12:29:54Z",
+        "pushed_at": "2023-08-24T02:39:01Z",
+        "git_url": "git://github.com/zzwch/crosslink.git",
+        "ssh_url": "git@github.com:zzwch/crosslink.git",
+        "clone_url": "https://github.com/zzwch/crosslink.git",
+        "svn_url": "https://github.com/zzwch/crosslink",
+        "homepage": "https://zzwch.github.io/crosslink/",
+        "size": 28717,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "HTML",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "network-visualization",
+          "r-package"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 9,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 1
+      },
+      "readme_content": "# crosslink\nNetwork Visualization Tailed for Grouped Nodes\n\n## Install\n```r\nremotes::install_github(\"zzwch/crosslink\", build_vignettes = TRUE)\n```\n\n## Quick start\n```r\nlibrary(crosslink)\n\n# generate a CrossLink object\ncl <- crosslink(demo$nodes, demo$edges, demo$cross.by, odd.rm = F,spaces = \"flank\")\n\n# set headers if needed\ncl %<>% set_header(header = c(\"A\",\"B\",\"C\",\"D\",\"E\",\"F\"))\n\n# plot the network\n\n# By default, node color is coded and node size is proportional to its degree (calculated internally).\n# And edge color is coded by the cross group of the edge's source node.\ncl %>% cl_plot()\n```\n\n## Vignette\nFor more, see the [Vignette](https://zzwch.github.io/crosslink/articles/vignette.html)\n"
+    }
+  ]
+}

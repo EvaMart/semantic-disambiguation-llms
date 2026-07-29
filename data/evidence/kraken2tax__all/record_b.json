@@ -1,0 +1,81 @@
+{
+  "case_id": "kraken2tax__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/kraken2tax/cmd/1.2+galaxy0,toolshed/kraken2tax/cmd/1.2+galaxy0,galaxy/kraken2tax/cmd/1.2",
+    "data": {
+      "name": "kraken2tax",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.2",
+        "1.2+galaxy0"
+      ],
+      "label": [
+        "Kraken2Tax",
+        "Convert Kraken"
+      ],
+      "links": [],
+      "webpage": [
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fkraken2tax%2FKraken2Tax%2F1.2"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Data to Galaxy taxonomy representation."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n.. class:: infomark\n\nUse *Filter and Sort->Filter* to restrict output of this tool to desired taxonomic ranks. You can also use *Text Manipulation->Cut* to remove unwanted columns from the output.\n\n------\n\n**What it does**\n\nThis tool is designed to translate results of the Kraken metagenomic classifier (see citations below) to the full representation of NCBI taxonomy. It does so by using Taxonomic ID field provided by Kraken. The output of this tool can be directly visualized by the Krona tool. It is based on `gb_taxonomy_tools` developed by https://github.com/spond.\n\n-------\n\n**Example**\n\nSuppose you have Kraken output that looks like this (here the second field is the name of a sequencing read and the third is the taxonomic ID)::\n\n  C   Read_1   9606  465   Q:1\n\nand you want to obtain the full taxonomic representation for this read. Setting **Read name** and **Taxonomy ID field** parameters to **2** and **3**, respectively, will produce the following output (you may need to scroll sideways to see the entire line)::\n\n  1      2    3    4         5       6 7 8        9        10            11       12 13               14       15         16          17        18  19  20 21  22  23           24\n  Read_1 9606 root Eukaryota Metazoa n n Chordata Craniata Gnathostomata Mammalia n  Euarchontoglires Primates Haplorrhini Hominoidea Hominidae n   n   n  Homo n  Homo sapiens n\n\nIn other words the tool printed *Read name*, *Taxonomy ID field*, and appended 22 columns containing taxonomic ranks from Superkingdom to Subspecies. Below is a formal definition of the output columns::\n\n    Column Definition\n   ------- -------------------------------------------------\n         1 Name (specified by 'Read name' dropdown)\n         2 taxID   (specified by 'Taxonomy ID field' dropdown)\n         3 root\n         4 superkingdom\n         5 kingdom\n         6 subkingdom\n         7 superphylum\n         8 phylum\n         9 subphylum\n        10 superclass\n        11 class\n        12 subclass\n        13 superorder\n        14 order\n        15 suborder\n        16 superfamily\n        17 family\n        18 subfamily\n        19 tribe\n        20 subtribe\n        21 genus\n        22 subgenus\n        23 species\n        24 subspecies\n\n------\n\n.. class:: warningmark\n\n**Why do I have these \"n\" things?** \n\nBe aware that the NCBI taxonomy (ftp://ftp.ncbi.nih.gov/pub/taxonomy/) this tool relies upon is incomplete.  This means that for many species one or more ranks are absent and represented as \"**n**\". In the above example *subkingdom*, *superphylum* etc. are missing.\n\n\n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c7a000d3b8acd1a2f9b476",
+        "67e2bf28b57beba26405d09e"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fkraken2tax%2FKraken2Tax%2F1.2",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:50:09.601703+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    }
+  ]
+}

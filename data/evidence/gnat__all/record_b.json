@@ -1,0 +1,216 @@
+{
+  "case_id": "gnat__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/gnat/cmd/None,sourceforge/gnatmatlab/None/None",
+    "data": {
+      "name": "gnat",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "gnatmatlab",
+        "GNAT"
+      ],
+      "links": [],
+      "webpage": [
+        "http://sourceforge.net/projects/gnatmatlab/",
+        "http://gnatmatlab.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/gnatmatlab"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/gnatmatlab",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "GNAT is an open source, platform-independent MATLAB based toolbox. It is written in MATLAB and Java. It has been tested in Windows (Windows 7), Linux (Ubuntu), and Mac OS (X Lion) platforms.\n\nThe original GNAT package (file GNAT.zip) provides functions for reading, writing, manipulation, visualization and simulation of glycan structures and glycosylation reaction networks (citation [1]).\n\nThe second version of this software (GNATv2beta.zip) upgrades the original GNAT program with additional features that are geared towards incorporating glycan-structure experimental data into the simulation environment. \n\nFor information about GNAT installation and usage, please see the GettingStarted.pdf file enclosed in the package.\n\nTo cite GNAT:\n[1] Gang Liu, Apurv Puri and Sriram Neelamegham, Glycosylation Network Analysis Toolbox (GNAT): a MATLAB based environment for systems glycobiology, Bioinformatics 2013 29: 404-406.",
+        "Open source MATLAB-based toolbox. It provides functions for reading, writing, manipulation, visualization and simulation of glycan structures and glycosylation reaction networks."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://sourceforge.net/projects/gnatmatlab/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "gangliu@buffalo.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Systems biology",
+          "uri": "http://edamontology.org/topic_2259"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network prediction",
+          "uri": "http://edamontology.org/operation_3439"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c8280010e2f3aa0b3b7823"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "gnatmatlab"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://sourceforge.net/projects/gnatmatlab/",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T23:28:58.974144+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://gnatmatlab.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:29:03.021799+00:00",
+      "content": "# GNAT (Glycosylation Network Analysis Toolbox)\n## Contents\n## Introduction\nGNAT is a free open-source MATLAB toolbox. It is:\n* Written using MATLAB and Java.\n* Supported in Windows, Linux and Mac OS platforms.\n* Available from[http://sourceforge.net/projects/gnatmatlab/files/](http://sourceforge.net/projects/gnatmatlab/files/).\n* Individual GNAT commands can be implemented from the MATLAB command prompt.\n* Custom MATLAB .m scripts can be written to integrate GNAT functions and classes into other code.Toolbox Demos and the GettingStarted.pdf file enclosed with the toolbox provide sample scripts.\n## Feature\nGNAT contains a variety of classes to describe glycans and glycosylation reaction networks.  It also provides various methods to manipulate these classes.The most recent release of  GNAT (GNATv2beta.zip) provides a variety of functions that can be categorized in seven groups  as below:\nThese functions enable integration of XML (eXtensible Markup Language) based glycan\n   structures into SBML (Systems Biology Markup Language) format files. These functions\n   also allow reading & writing of individual glycan and reaction network files.\n* Display Glycans, Enzymes and  Networks.\nThese functions enable visualization of individual glycans and glycosylation reaction\n   networks in the MATLAB environment. Updated enzyme classes are now able to handle\n   biochemical data on enzyme specificity including functional\n   group,linkage and substrate specificity. These enzyme classes can\n   also be displayed using GUI.\nThese functions enable linkage between GNAT and primarily two databases\n   called GlycomeDB and the Consortium of Functional Glycomics (CFG).\nThese functions enable single-reaction inference and also automated full network\n   reconstruction. The input for such algorithms include either sets of reactants\n   and/or products along with the list of enzymes present in a system\nThese functions enable a variety of network manipulation methods. These include\n   algorithms to find the path between any two glycans in the network,  to generate\n   the subset network model and to examine the network connectivity.\n* Mass Spectrometry Analysis.\nSeveral functions are provided in order to enable the synthesis of reaction networks\n  from mass spectrometry data.\nThese functions enable dynamic and steady-state simulation of reaction networks.\n## Installation\nA brief instruction for the installation of GNAT is provided as follows.  Detailed  step-by-step instructions are provided in the GettingStarted.pdf document enclosed  in the package.\n* Start MATLAB. MATLAB version 7.13 (R2011b) or higher is recommended.\n* Install libSBML5.6.0 or above in MATLAB environment (if not already installed).\n* Install SBML toolbox 4.1.0 or above (if not already installed).\n* Install GNAT in MATLAB. To do this, download the GNAT package and extract    files into the installation directory (say: C:\\gnat). In the MATLAB command    windows, go to this installation directory, and type \"installGNAT\". This will    install the software along with all necessary paths.\n* Change java class path in MATLAB. To do this, open the 'startup.m' file located in    the toolbox\\startup folder. Edit 'GNATInstallationDIR' (~10th line) to reflect the    absolute directory path (e.g. 'C:\\gnat').Copy the 'startup.m' file into the MATLAB    startup folder.\nNote: If the MATLAB path is set/installed properly the first time, GNAT will be fully functional.\n If a 'file cannot be found' error appears in subsequent MATLAB restarts,then the path set in the\n original installation was not saved when MATLAB was quit. One way to resolve this issue is to\n simply go to the GNAT installation directory and type 'installGNAT' again. For more information\n about other hints, please see the 'FAQ' section of the GettingStarted.pdf file.\n## Usage guide\n* Detailed instructions for usage, examples and demos are provided in GettingStarted.pdf.\n## Support"
+    },
+    {
+      "url": "https://sourceforge.net/projects/gnatmatlab",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T23:29:05.073362+00:00",
+      "project_metadata": {
+        "description": "GNAT is an open source, platform-independent MATLAB based toolbox. It is written in MATLAB and Java. It has been tested in Windows (Windows 7), Linux (Ubuntu), and Mac OS (X Lion) platforms.\nThe original GNAT package (file GNAT.zip) provides functions for reading, writing, manipulation, visualization and simulation of glycan structures and glycosylation reaction networks (citation [1]).\nThe second version of this software (GNATv2beta.zip) upgrades the original GNAT program with additional features that are geared towards incorporating glycan-structure experimental data into the simulation environment.\nFor information about GNAT installation and usage, please see the GettingStarted.pdf file enclosed in the package.\nTo cite GNAT:\n[1] Gang Liu, Apurv Puri and Sriram Neelamegham, Glycosylation Network Analysis Toolbox (GNAT): a MATLAB based environment for systems glycobiology, Bioinformatics 2013 29: 404-406",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/gnatmatlab/activity/",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fgnatmatlab%2F",
+              "/p/gnatmatlab/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nOther License",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow Systems Glycobiology\nSystems Glycobiology Web Site",
+            "hrefs": [
+              "http://gnatmatlab.sourceforge.net/"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof Systems Glycobiology!",
+            "hrefs": [
+              "/projects/gnatmatlab/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nProgramming Language\nJava\n,\nMATLAB\nRelated Categories\nMATLAB Bio-Informatics Software\n,\nJava Bio-Informatics Software\nRegistered\n2012-09-14",
+            "hrefs": [
+              "/directory/matlab/",
+              "/directory/java/",
+              "/directory/bio-informatics/java/",
+              "/directory/bio-informatics/matlab/"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://sourceforge.net/projects/gnatmatlab/",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T23:29:08.018404+00:00",
+      "project_metadata": {
+        "description": "GNAT is an open source, platform-independent MATLAB based toolbox. It is written in MATLAB and Java. It has been tested in Windows (Windows 7), Linux (Ubuntu), and Mac OS (X Lion) platforms.\nThe original GNAT package (file GNAT.zip) provides functions for reading, writing, manipulation, visualization and simulation of glycan structures and glycosylation reaction networks (citation [1]).\nThe second version of this software (GNATv2beta.zip) upgrades the original GNAT program with additional features that are geared towards incorporating glycan-structure experimental data into the simulation environment.\nFor information about GNAT installation and usage, please see the GettingStarted.pdf file enclosed in the package.\nTo cite GNAT:\n[1] Gang Liu, Apurv Puri and Sriram Neelamegham, Glycosylation Network Analysis Toolbox (GNAT): a MATLAB based environment for systems glycobiology, Bioinformatics 2013 29: 404-406",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/gnatmatlab/activity/",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fgnatmatlab%2F",
+              "/p/gnatmatlab/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nOther License",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow Systems Glycobiology\nSystems Glycobiology Web Site",
+            "hrefs": [
+              "http://gnatmatlab.sourceforge.net/"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof Systems Glycobiology!",
+            "hrefs": [
+              "/projects/gnatmatlab/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nProgramming Language\nJava\n,\nMATLAB\nRelated Categories\nMATLAB Bio-Informatics Software\n,\nJava Bio-Informatics Software\nRegistered\n2012-09-14",
+            "hrefs": [
+              "/directory/matlab/",
+              "/directory/java/",
+              "/directory/bio-informatics/java/",
+              "/directory/bio-informatics/matlab/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

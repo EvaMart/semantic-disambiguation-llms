@@ -1,0 +1,173 @@
+{
+  "case_id": "exomiser__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/exomiser/cmd/None",
+    "created_at": "2025-04-02T11:57:26.595069",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:38:20.852493",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/exomiser/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "exomiser",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Exomiser"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.sanger.ac.uk/science/tools/exomiser"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A program that finds potential disease-causing variants from whole-exome or whole-genome sequencing data. Starting from a VCF file and a set of phenotypes encoded using the Human Phenotype Ontology (HPO) it will annotate, filter and prioritise likely causative variants depending on the user-defined criteria."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "RD-connect",
+        "Rare Disease"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://exomiser.github.io/Exomiser/manual/7/exomiser/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Dr Damian Smedley",
+          "email": "ds5@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Dr Jules Jacobsen",
+          "email": "jules.jacobsen@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Medical informatics",
+          "uri": "http://edamontology.org/topic_3063"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data mining",
+          "uri": "http://edamontology.org/topic_3473"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Rare diseases",
+          "uri": "http://edamontology.org/topic_3325"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/operation_2403"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant prioritisation",
+          "uri": "http://edamontology.org/operation_3226"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Aggregation",
+          "uri": "http://edamontology.org/operation_3436"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8279410e2f3aa0b3b73ef"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/exomiser/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.sanger.ac.uk/science/tools/exomiser",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:34:06.891538+00:00",
+      "content": "Published under the\n[GNU Affero General Public License, version 3](http://opensource.org/licenses/AGPL-3.0)\nPlease cite the Exomiser using:\n**Improved exome prioritization of disease genes through cross-species phenotype comparison.**\nRobinson PN, Köhler S, Oellrich A, Sanger Mouse Genetics Project, Wang K, Mungall CJ, Lewis SE, Washington N, Bauer S, Seelow D, Krawitz P, Gilissen C, Haendel M and Smedley D\n_Genome research_\n2014;\n**24**\n;2;340-8\nPUBMED:\n[24162188](http://ukpmc.ac.uk/abstract/MED/24162188)\n; PMC:\n[3912424](http://ukpmc.ac.uk/articles/PMC3912424)\n; DOI:\n[10.1101/gr.160325.113](http://dx.doi.org/10.1101%2Fgr.160325.113)"
+    },
+    {
+      "url": "http://exomiser.github.io/Exomiser/manual/7/exomiser/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:34:09.343429+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

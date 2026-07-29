@@ -1,0 +1,132 @@
+{
+  "case_id": "denim__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/denim/undefined/None",
+    "created_at": "2026-02-23T16:10:28.948942",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:50:31.323114",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/denim/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "denim",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "denim"
+      ],
+      "links": [],
+      "webpage": [
+        "https://drthinhong.com/denim/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://cran.r-project.org/web/packages/denim/index.html",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Denim is an R package for building and simulating deterministic compartmental models with flexible dwell time distributions. It enables users to model systems with non-Markovian properties and offers a user-friendly interface for implementation."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Public health and epidemiology",
+          "uri": "http://edamontology.org/topic_3305"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Infectious disease",
+          "uri": "http://edamontology.org/topic_3324"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Modelling and simulation",
+          "uri": "http://edamontology.org/operation_2426"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6de44393fdfaf890c25c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/denim/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://drthinhong.com/denim/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:42:33.979773+00:00",
+      "content": "An R package for building and simulating deterministic compartmental models with memory.\n## Installation<#installation>\nYou can install denim from CRAN with:\nOr install the development version of denim from\n[GitHub](https://github.com/)\nwith:\n__\n# install.packages(\"devtools\")\ndevtools\n::\n[install_github](https://remotes.r-lib.org/reference/install_github.html)\n(\n\"thinhong/denim\"\n)\n## Example<#example>\nThis is a basic example to illustrate the specification of a simple SIR model, which contains three compartments susceptible (S), infected (I) and recovered (R). The recovery probabilities of infected individuals are gamma distributed in this example:\n__\n[library](https://rdrr.io/r/base/library.html)\n(\n[denim](https://drthinhong.com/denim/)\n)\ntransitions\n<-\n[denim_dsl](reference/denim_dsl.html)\n(\n{\nS\n->\nI\n=\nbeta\n*\nS\n*\nI\n/\nN\nI\n->\nR\n=\n[d_gamma](reference/d_gamma.html)\n(\nrate\n=\n1\n/\n3\n, shape\n=\n2\n)\n}\n)\nparameters\n<-\n[c](https://rdrr.io/r/base/c.html)\n(\nbeta\n=\n1.2\n,\nN\n=\n1000\n)\ninitialValues\n<-\n[c](https://rdrr.io/r/base/c.html)\n(\nS\n=\n999\n,\nI\n=\n1\n,\nR\n=\n0\n)\nsimulationDuration\n<-\n20\ntimeStep\n<-\n0.01\nmod\n<-\n[sim](reference/sim.html)\n(\ntransitions\n=\ntransitions\n, initialValues\n=\ninitialValues\n,\nparameters\n=\nparameters\n, simulationDuration\n=\nsimulationDuration\n,\ntimeStep\n=\ntimeStep\n)\nThe output is a data frame with 4 columns:\nTime\n,\nS\n,\nI\nand\nR\n__\n[head](https://rdrr.io/r/utils/head.html)\n(\nmod\n)\n#>   Time        S        I            R\n#> 1 0.00 999.0000 1.000000 0.000000e+00\n#> 2 0.01 998.9880 1.011982 5.543225e-06\n#> 3 0.02 998.9759 1.024097 2.219016e-05\n#> 4 0.03 998.9636 1.036346 5.000038e-05\n#> 5 0.04 998.9512 1.048730 8.903457e-05\n#> 6 0.05 998.9386 1.061252 1.393545e-04\nWe can plot the output with:\n__\n[plot](https://rdrr.io/r/graphics/plot.default.html)\n(\nmod\n, ylim\n=\n[c](https://rdrr.io/r/base/c.html)\n(\n1\n,\n1000\n)\n)"
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/denim/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:42:36.161539+00:00",
+      "content": "## denim: Generate and Simulate Deterministic Compartmental Models\nR package to build and simulate deterministic compartmental models that can be non-Markovian. Length of stay in each compartment can be defined to follow a parametric distribution (d_exponential(), d_gamma(), d_weibull(), d_lognormal()) or a non-parametric distribution (nonparametric()). Other supported types of transition from one compartment to another includes fixed transition (constant()), multinomial (multinomial()), fixed transition probability (transprob()).\nVersion:\n1.2.3\nDepends:\nR (≥ 4.1.0)\nImports:\n[Rcpp](../Rcpp/index.html)\n(≥ 1.0.6),\n[colorspace](../colorspace/index.html)\n,\n[rlang](../rlang/index.html)\n,\n[glue](../glue/index.html)\nLinkingTo:\n[Rcpp](../Rcpp/index.html)\n,\n[testthat](../testthat/index.html)\nSuggests:\n[covr](../covr/index.html)\n,\n[knitr](../knitr/index.html)\n,\n[rmarkdown](../rmarkdown/index.html)\n,\n[testthat](../testthat/index.html)\n(≥ 3.0.0),\n[waldo](../waldo/index.html)\n,\n[xml2](../xml2/index.html)\n,\n[deSolve](../deSolve/index.html)\n,\n[tidyverse](../tidyverse/index.html)\n,\n[DiagrammeR](../DiagrammeR/index.html)\nPublished:\n2026-01-14\nDOI:\n[10.32614/CRAN.package.denim](https://doi.org/10.32614/CRAN.package.denim)\nAuthor:\nThinh Ong\n<https://orcid.org/0000-0001-6772-9291>\n[aut,\n    cph],\n  Anh Phan\n<https://orcid.org/0009-0000-2129-435X>\n[aut,\n    cre],\n  Marc Choisy\n<https://orcid.org/0000-0002-5187-6390>\n[aut],\n  Niels Lohman [ctb, cph] (Author of the bundled JSON C++ library),\n  Bjoern Hoehrmann [ctb, cph] (Author of UTF-8 validation code in the\n    bundled JSON C++ library),\n  Florian Loitsch [ctb, cph] (Author of the binary to decimal\n    floating-point conversion code in the bundled JSON C++ library),\n  Ingo Berg [ctb, cph] (Author of the bundled MuParser C++ library)\nMaintainer:\nAnh Phan  <anhptq at oucru.org>\nBugReports:\n[https://github.com/thinhong/denim/issues](https://github.com/thinhong/denim/issues)\nLicense:\n[MIT](../../licenses/MIT)\n+ file\n[LICENSE](LICENSE)\nURL:\n[https://drthinhong.com/denim/](https://drthinhong.com/denim/)\n,\n[https://github.com/thinhong/denim](https://github.com/thinhong/denim)\nNeedsCompilation:\nyes\nMaterials:\n[README](readme/README.html)\n,\n[NEWS](news/news.html)\nCRAN checks:\n[denim results](../../checks/check_results_denim.html)\n#### Documentation:\n#### Downloads:\n#### Linking:\nPlease use the canonical form\n[https://CRAN.R-project.org/package=denim](https://CRAN.R-project.org/package=denim)\nto link to this page."
+    }
+  ]
+}

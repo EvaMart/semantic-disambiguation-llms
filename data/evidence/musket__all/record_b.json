@@ -1,0 +1,125 @@
+{
+  "case_id": "musket__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/musket/cmd/1.1",
+    "created_at": "2025-04-02T12:06:13.697363",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:16:29.086311",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/musket/cmd/1.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "musket",
+      "type": "cmd",
+      "version": [
+        "1.1"
+      ],
+      "label": [
+        "Musket"
+      ],
+      "links": [],
+      "webpage": [
+        "http://musket.sourceforge.net/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "It is an efficient multistage k-mer based corrector for Illumina short read data. This corrector employs the k-mer spectrum approach and introduces three correction techniques in a multistage workflow. It is multi-threaded using a master-slave model and demonstrates superior parallel scalability compared to all other evaluated correctors as well as a highly competitive overall execution time."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://musket.sourceforge.net/homepage.htm#installation",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://hpc.informatik.uni-mainz.de/people-parallel/yongchao.liu",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome assembly",
+          "uri": "http://edamontology.org/operation_0525"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8294310e2f3aa0b3b83a8"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/musket/cmd/1.1"
+  },
+  "evidence": [
+    {
+      "url": "http://musket.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:41:38.235678+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://musket.sourceforge.net/homepage.htm#installation",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:41:41.442891+00:00",
+      "content": "**Musket**\nis a well-established leading next-generation sequencing read error correction algorithm targetting Illumina sequencing.\n This corrector employs the\n_k_\n-mer spectrum approach and introduces three correction techniques in a multistage workflow.\n Our performance evaluation results, in terms of correction quality and de novo genome assembly measures, \n reveal that Musket is consistently one of the top performing substitution-error-based correctors. In addition, Musket is multi-threaded using\n a master-slave model and demonstrates superior parallel scalability compared to all other evaluated correctors as well as a highly competitive overall execution time.\n* [Latest source code (release 1.1)](http://sourceforge.net/projects/musket)more details about the changes in this version are availabe at[changelog](#changelog).\n* Other tools[memusage](http://sourceforge.net/projects/musket/files/utils): a program for peak virtual and resident memory calculation on Linux.\n### Other related papers\n### Basic:\n* **-k**<int uint> (specify two paramters: k-mer size and estimated total number of k-mers for this k-mer size)The first value is k-mer size and its default value is set to 21. The second values specifies the (possible) number of distinct k-mers in the input datasets (e.g. estimated number of k-mers: 67108864, 134217728, 268435456 or 536870912) and its default value is set to 536870912. This second value does not affect\n\tthe correctness of the program, but balances the memory consumption between Bloom filters and hash tables, thus affecting the overall memory footprint of the program. Please feel free to specify this value.\n* **-o**<str> (the single output file name)When this option is used, all corrected reads will be output to this file, regardless of how many input files are given. This option is mutually exclusive with optoin \"-omulti\".\n* **-omulti**<str> (prefix of output file names, one input corresponding one output)When this option is used, each input file will have its own output file. For each input file, all corrected reads in the file will be ouput to a file\n\t\twith prefix #str (the value of this option). The first input file has an output file name #str.0, the second #str.1, and so on.\n\t\tFor example, the command \"musket -omutli myout infile_1.fa infile_2 fa infile2_1.fa infile2_2.fa\" will create 4 output files\n\t\twith names \"myout.0\", \"myout.1\", \"myout.2\" and \"myout.3\". File \"myout.0\" corresponds to file \"infile_1.fa\" and \"myout.1\" corresponds to \"infile_2.fa\", and so on\n* **-p**<int> (number of threads [>=2], default 2)\n* **-zlib**<int> (zlib-compressed output, default=0)\n* **-maxtrim**<int> (maximal number of bases that can be trimmed, default 0)\n* **-inorder**(keep sequences outputed in the same order with the input)\n* **-lowercase**(write corrected bases in lowercase, default 0);\n### Advanced:\n* **-maxbuff**< int> (capacity of message buffer for each worker, default 1024)\n* **-multik**< bool> (enable the use of multiple k-mer sizes, default 0)\n* **-maxerr**< int> (maximal number of mutations in any region of length #k, default 4)\n* **-maxiter**< int> (maximal number of correcting iterations per k-mer size, default 2)\n* **-minmulti**< int> (minimum multiplicty for correct k-mers [only applicable when not using multiple k-mer sizes], default=0)\n### Compilation\n* Type \"make\" in the root dirctory of the software to compile it.\n### Paired-end correction\nMusket works with FASTA and FASTQ file formats , including gzip compressed files.\nWe have simplified the paired-end read correction from release 1.0.5, where only two options \"-omulti\" and \"-inorder\" are requred.\n* The option \"-omulti\" enables each input file to have its own output file name with prefix specified by this option.\n* The option \"-inorder\" eanbles all reads in any input file are output in the same order as in the input.\n* For example, the commandmusket -omutli myout -inorder infile_1.fa infile_2 fa infile2_1.fa infile2_2.fawill create 4 output files with names \"myout.0\", \"myout.1\", \"myout.2\" and \"myout.3\". File \"myout.0\" corresponds to file \"infile_1.fa\"\n\t\tand \"myout.1\" corresponds to \"infile_2.fa\", and so on.\nFor old versions (<=1.0.4), click\n[here](musket_old_manual.htm)\nto read the manual for paired-end corrections.\n### Maximum sequence length\n* In the Makefile, we have used the macro \"MAX_SEQ_LENGTH\" to set the maximum sequence length supported. The default value is 200 for the present time. In order to support longer sequences, please change the value of this macro and re-compile the code accordingly.\n### Maximum k-mer size\n* In the Makefile, we have used the macro \"MAX_KMER_SIZE\" to set the maximum k-mer size supported. The default value is 28 for the present time. In order to support larger k-mer sizes, please change the value of this macro and re-compile the code accordingly.\n### Typical Commands\n* musket -k 21 536870912 -p 12 reads.fa reads2.fa -o output.fa\n* musket -p 12 reads.fa reads2.fa -o output.fa\n* musket reads.fa reads2.fa -o output.fa -inorder\n* musket reads_1.fa reads_2.fa reads1_1.fa reads1_2.fa -omulti output -inorder\n* Feburary 22, 2013 (release 1.0.6)Add a new option \"-lowercase\" to allow users to select whether writing all corrected bases in lower case.If specified, all corrected bases will be output in lowercase;\n\t\totherwise, in uppercase.\n* December 23, 2012 (release 1.0.5)Add a new option \"-omulti\" to output the corrected reads to multiple output files with prefix specifed by this option.\n\t\tWhen using this option, an input file has its own outpt file, instead of a single output file.Removed the option \"-paired\", since it is equivalent to option \"-inorder\".\n* November 9, 2012 (release 1.0.4)Fixed a bug in the Bloom filter implementation. This bug causes the program to consume more memory than expected.\nIf any questions or improvements, please feel free to contact\n[Liu, Yongchao](http://yongchao-liu.github.io)\n."
+    }
+  ]
+}

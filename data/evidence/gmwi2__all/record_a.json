@@ -1,0 +1,131 @@
+{
+  "case_id": "gmwi2__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gmwi2/undefined/None",
+    "created_at": "2026-02-23T16:08:19.927398",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:47:06.850452",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gmwi2/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gmwi2",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GMWI2"
+      ],
+      "links": [],
+      "webpage": [
+        "https://anaconda.org/bioconda/GMWI2"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "GMWI2 is a command-line tool that predicts health status from gut microbiome taxonomic profiles using a Lasso-penalized logistic regression model. It incorporates quality control, taxonomic profiling with MetaPhlAn3, and transformation into a binary presence/absence profile, and is freely available as an open-source resource."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Jaeyun Sung",
+          "email": "Sung.Jaeyun@mayo.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbial ecology",
+          "uri": "http://edamontology.org/topic_3697"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biotechnology",
+          "uri": "http://edamontology.org/topic_3297"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Surgery",
+          "uri": "http://edamontology.org/topic_3421"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nutritional science",
+          "uri": "http://edamontology.org/topic_3390"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Essential dynamics",
+          "uri": "http://edamontology.org/operation_3891"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Taxonomic classification",
+          "uri": "http://edamontology.org/operation_3460"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d634393fdfaf890bd6c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gmwi2/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://anaconda.org/bioconda/GMWI2",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:05:54.470872+00:00",
+      "content": "GMWI2 (Gut Microbiome Wellness Index 2) is a robust and biologically interpretable predictor of health status based on gut microbiome taxonomic profiles.\nOn a stool metagenome sample, this command-line tool performs four major steps:\n(1) Quality control;\n(2) Taxonomic profiling using MetaPhlAn3 (v3.0.13) with the mpa_v30_CHOCOPhlAn_201901 marker database;\n(3) Transformation of taxonomic relative abundances into a binary presence/absence profile;\n(4) Computation of the GMWI2 score using a Lasso-penalized logistic regression model trained on a meta-dataset of 8,069 health status labeled stool shotgun metagenomes."
+    }
+  ]
+}

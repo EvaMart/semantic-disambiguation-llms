@@ -1,0 +1,116 @@
+{
+  "case_id": "comparems2__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/comparems2/cmd/1",
+    "created_at": "2025-04-02T11:38:19.481193",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:41:49.332358",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/comparems2/cmd/1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "comparems2",
+      "type": "cmd",
+      "version": [
+        "1"
+      ],
+      "label": [
+        "comparems2"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.ms-utils.org/compareMS2.html"
+      ],
+      "download": [
+        "http://www.ms-utils.org/compareMS2.c"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://www.ms-utils.org/compareMS2.c"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A simple tool developed to compare, globally, all MS/MS spectra between two datasets (in Mascot Generic Format or MGF)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/comparems2/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/comparems2/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c79e9bd3b8acd1a2f9b40e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/comparems2/cmd/1"
+  },
+  "evidence": [
+    {
+      "url": "http://www.ms-utils.org/compareMS2.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:43:25.843542+00:00",
+      "content": "# compareMS2\n## Copyright Notice\ncompareMS2\nis Copyright (C) 2010 Magnus Palmblad\ncompareMS2\nis free software; you can redistribute it and/or \nmodify it under the terms of the\n[GNU General Public License](http://www.gnu.org/licenses/gpl.txt)\nas \npublished by the Free Software Foundation; either version 2 of the License, or \n(at your option) any later version.\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\n[GNU General Public License](http://www.gnu.org/licenses/gpl.txt)\nfor \nmore details.\nYou should have received a copy of the GNU General Public \nLicense along with this program; if not, write to the Free Software Foundation, \nInc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.\n## AboutcompareMS2\ncompareMS2\nis a simple tool developed to compare, globally, all MS/MS spectra between two datasets (in Mascot Generic Format or MGF) acquired under similar conditions. This may be useful for differentiating samples or molecular phylogenetics based on shared peptide sequences quantified by the number or frequency of highly similar tandem mass spectra. The similarity between a pair of tandem mass spectra is calculated essentially as in SpectraST [see Lam et al. Proteomics 2007, 7, 655-667 (2007)].\nThis is a simplified, minimum, version of compareMS2. A more advanced version of\ncompareMS2\nwith several experimental (non-stable) features is available upon request. These features include smoothing (windowing) the spectra before taking the dot product, extraction and use of retention times, working with mzXML/mzML instead of MGF etc.\nDownload\ncompareMS2\n[here](compareMS2.c)\n. (Right-click and choose \"Save Lin\nk\nAs...\".)\n## CompilingcompareMS2\nCompile\ncompareMS2\nwith:\ngcc -o compareMS2 compareMS2.c\nunder GNU/Linux or Microsoft Windows with Cygwin or MinGW.\n## UsingcompareMS2\nUsage:\ncompareMS2 -1\n<\n_first dataset filename_\n>\n-2\n<\n_second dataset filename_\n> [\n-o\n<\n_output filename_\n>\n-p\n<\n_precursor tolerance_\n>]\n[magnus.palmblad@gmail.com](mailto:magnus.palmbad@gmail.com)"
+    },
+    {
+      "url": "http://www.ms-utils.org/compareMS2.c",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:43:27.666405+00:00",
+      "content": "/*                                                                                                                   */                     \n/* compareMS2 - comparison of tandem mass spectra from LC-MS/MS data                                                 */\n/*                                                                                                                   */\n/* Copyright (c) Magnus Palmblad 2010-                                                                               */ \n/*                                                                                                                   */ \n/* This program is free software; you can redistribute it and/or modify it under the terms of the                    */\n/* Creative Commons Attribution-Share Alike 3.0 License (http://creativecommons.org/licenses/by-sa/3.0/)             */\n/*                                                                                                                   */\n/* This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;                         */\n/* without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.                         */\n/*                                                                                                                   */\n/* Contact information: n.m.palmblad@lumc.nl                                                                         */\n/*                                                                                                                   */\n/* compile with gcc -o compareMS2 compareMS2.c                                                                       */\n/*                                                                                                                   */\n\t\t\t\t\t\t\t \n#include <stdio.h>\n#include <stdlib.h>  \n#include <ctype.h>\n#include <string.h>\n#include <math.h>\n\n#define MAX_PEAKS 300\n#define NOISE 0 /* subtract all peaks below this level 5000? */\n#define MIN_MZ 50 /* binned spectra start here */\n#define MAX_MZ 3000 /* binned spectra end here (not used) */\n#define MAX_PRECURSORS 10000 /* can never be higher than the number of scans */\n#define BIN_SIZE 0.3333333333 /* bin size in Th */\n#define N_BINS 8850 /* number of bins */\n\n/* main starts here */\n\nint main(int argc, char *argv[]) \n{\n  FILE *dataset_1, *dataset_2, *output;\n  char dataset_1_filename[8192], dataset_2_filename[8192], output_filename[8192], temp[8192], line[8192], *p; \n  long i, j, k, l, m, size_D1, size_D2, start_scan, end_scan, n_comparisons;\n  double max_precursor_difference;\n  double dot_prod, max_dot_prod, sum_dot_prod, sum, ssum, rssum;\n  long precursor_scan_list[MAX_PRECURSORS], histogram[200], argmax_dot_prod, gt70, gt80, gt90, gt95;\n   \n  typedef struct {\n    // int scan;                 /* scan number (not used) */\n    double *mz;                  /* measured m/z */\n    double *intensity;           /* measured intensities */\n    char charge;                 /* deconvoluted charge (e.g. in MGF file) */\n    double bin[N_BINS];          /* binned spectra */\n    double precursorMz;          /* precursor m/z */\n    int n_peaks;                 /* number of peaks in spectrum */\n    // double basePeakIntensity; /* basepeak intensity (not used) */\n    // double totIonCurrent;     /* total ion current for spectrum (not used) */\n  } dataset_type;\n\n  dataset_type *D1, *D2;\n\n  \n  /* parsing command line parameters */\n  \n  if( (argc==2) && ( (strcmp(argv[1],\"--help\")==0) || (strcmp(argv[1],\"-help\")==0) || (strcmp(argv[1],\"-h\")==0)) ) /* want help? */\n    {\n      printf(\"compareMS2 - (c) Magnus Palmblad 2010-\n\ncompareMS2 is developed to compare, globally, all MS/MS spectra between two datasets (in Mascot Generic Format or MGF) acquired under similar conditions. This may be useful for differentiating samples or molecular phylogenetics based on shared peptide sequences quantified by the number or frequency of highly similar tandem mass spectra. The similarity between a pair of tandem mass spectra is calculated essentially as in SpectraST [see Lam et al. Proteomics 2007, 7, 655-667 (2007)].\n\nusage: compareMS2 -1 <first dataset filename> -2 <second dataset filename> [-o <output filename> -p <maximum difference in precursor mass>]\n\");\n      return 0;\n    }\n  \n\n  /* test for correct number of parameters */\n\n  if (argc<3 || argc>9) \n    {\n      printf(\"usage: compareMS2 -1 <first dataset filename> -2 <second dataset filename> [-o <output filename> -p <maximum difference in precursor mass>] (type compareMS2 --help for more information)\n\");\n      return -1;\n    }\n  \n\n  /* assign default values */\n  \n  strcpy(output_filename,\"output.txt\"); max_precursor_difference=2.5; \n  printf(\"spectrum bin size %1.3f Th -> %i bins in [%i,%i]\n\",BIN_SIZE,N_BINS,MIN_MZ,MAX_MZ); fflush(stdout);\n  \n  \n  /* read and replace parameter values */\n\n  for(i=1;i<argc;i++) {\n    if( (argv[i][0]=='-') && (argv[i][1]=='1') ) strcpy(dataset_1_filename,&argv[strlen(argv[i])>2?i:i+1][strlen(argv[i])>2?2:0]);\n    if( (argv[i][0]=='-') && (argv[i][1]=='2') ) strcpy(dataset_2_filename,&argv[strlen(argv[i])>2?i:i+1][strlen(argv[i])>2?2:0]);\n    if( (argv[i][0]=='-') && (argv[i][1]=='o') ) strcpy(output_filename,&argv[strlen(argv[i])>2?i:i+1][strlen(argv[i])>2?2:0]);\n    if( (argv[i][0]=='-') && (argv[i][1]=='p') ) max_precursor_difference=atof(&argv[strlen(argv[i])>2?i:i+1][strlen(argv[i])>2?2:0]);\n  }\n  \n  \n  /* check MGF datasets for number of MS/MS spectra */\n  \n  if((dataset_1=fopen(dataset_1_filename,\"r\"))==NULL) {printf(\"error opening dataset 1 MGF file %s for reading\",dataset_1_filename); return -1;}\n  printf(\"checking MGF dataset 1 (\\\"%s\\\")...\",dataset_1_filename); fflush(stdout); \n  size_D1=0;\n  while (fgets(line, 8192, dataset_1) != NULL)\n    {\n      if (strcmp(line,\"\n\")==0) continue;\n      p=strtok(line,\" \");\n      if(strcmp(\"TITLE=\",p)==0) size_D1++;\n    }\n  printf(\"done (contains %i MS/MS spectra)\n\",size_D1); fflush(stdout); fclose(dataset_1);\n    \n  if((dataset_2=fopen(dataset_2_filename,\"r\"))==NULL) {printf(\"error opening dataset 2 MGF file %s for reading\",dataset_2_filename); return -1;}\n  printf(\"checking MGF dataset 2 (\\\"%s\\\")...\",dataset_2_filename); fflush(stdout);\n  size_D2=0;\n  while (fgets(line, 8192, dataset_2) != NULL)\n    {\n      if (strcmp(line,\"\n\")==0) continue;\n      p=strtok(line,\" \");\n      if(strcmp(\"TITLE=\",p)==0) size_D2++;\n    }\n  printf(\"done (contains %i MS/MS spectra)\n\",size_D2); fflush(stdout); fclose(dataset_2);\n  \n  \n  /* allocate memory */\n  \n  printf(\"done\nallocating memory...\"); fflush(stdout);\n  D1=(dataset_type*)malloc(size_D1*sizeof(dataset_type));\n  D2=(dataset_type*)malloc(size_D2*sizeof(dataset_type));\n  \n  \n  /* read in tandem mass spectra from MGF files */\n  \n  printf(\"done\nreading %i MS/MS spectra from %s...\",size_D1,dataset_1_filename); fflush(stdout);\n  if((dataset_1=fopen(dataset_1_filename,\"r\"))==NULL) {printf(\"error opening dataset 1 MGF file %s for reading\",dataset_1_filename); return -1;}\n  i=0; j=0;\n  while (fgets(line, 8192, dataset_1) != NULL)\n    {\n      if (strcmp(line,\"\n\")==0) continue;\n      p=strtok(line,\" \\t\");\n      if(strspn(\"PEPMASS\",p)>6) {\n\tD1[i].precursorMz=atof(strpbrk(p,\"0123456789\"));\n\tD1[i].mz=(double*)malloc(MAX_PEAKS*sizeof(double)); \n\tD1[i].intensity=(double*)malloc(MAX_PEAKS*sizeof(double));\n      }\n      if(strspn(\"CHARGE\",p)>5) D1[i].charge=(char)atoi(strpbrk(p,\"0123456789\"));\n      if(isdigit(p[0])) {D1[i].mz[j]=atof(p); p=strtok('\\0',\" \\t\"); D1[i].intensity[j]=atof(p); j++;}\n      \n      // time in DataAnalysis MGF files -> convert to scan = time in seconds */\n      // if(strcmp(\"TITLE=\",p)==0) {p=strtok('\\0',\" \"); p=strtok('\\0',\" \"); p=strtok('\\0',\" \"); p=strtok('\\0',\" \"); D2[i].scan=(int)floor(atof(p)*60+0.5); continue;} // for amaZon ion traps\n      if(strcmp(\"END\",p)==0) {D1[i].n_peaks=j; i++; j=0;}\n    }\n  \n  printf(\"done\nreading %i MS/MS spectra from %s...\",size_D2,dataset_2_filename); fflush(stdout);\n  if((dataset_2=fopen(dataset_2_filename,\"r\"))==NULL) {printf(\"error opening dataset 2 MGF file %s for reading\",dataset_2_filename); return -1;}\n  i=0; j=0;\n  while (fgets(line, 8192, dataset_2) != NULL)\n    {\n      if (strcmp(line,\"\n\")==0) continue;\n      p=strtok(line,\" \\t\");\n      if(strspn(\"PEPMASS\",p)>6) {\n\tD2[i].precursorMz=atof(strpbrk(p,\"0123456789\"));\n\tD2[i].mz=(double*)malloc(MAX_PEAKS*sizeof(double)); \n\tD2[i].intensity=(double*)malloc(MAX_PEAKS*sizeof(double));\n      }\n      if(strspn(\"CHARGE\",p)>5) D2[i].charge=(char)atoi(strpbrk(p,\"0123456789\"));\n      if(isdigit(p[0])) {D2[i].mz[j]=atof(p); p=strtok('\\0',\" \\t\"); D2[i].intensity[j]=atof(p); j++;}\n      \n      // time in DataAnalysis MGF files -> convert to scan = time in seconds */\n      // if(strcmp(\"TITLE=\",p)==0) {p=strtok('\\0',\" \"); p=strtok('\\0',\" \"); p=strtok('\\0',\" \"); p=strtok('\\0',\" \"); D2[i].scan=(int)floor(atof(p)*60+0.5); continue;} // for amaZon ion traps\n      if(strcmp(\"END\",p)==0) {D2[i].n_peaks=j; i++; j=0;}\n    }\n  printf(\"done\n\"); fflush(stdout);\n  \n  \n  for(j=0;j<size_D1;j++)\n    {\n      for(k=0;k<D1[j].n_peaks;k++) D1[j].intensity[k]=D1[j].intensity[k]>NOISE?sqrt(D1[j].intensity[k]):0; /* square root scaling and NOISE removal */\n      ssum=0; for(k=0;k<D1[j].n_peaks;k++) ssum+=D1[j].intensity[k]*D1[j].intensity[k]; rssum=sqrt(ssum); /* normalization against spectral vector magnitude */\n      for(k=0;k<N_BINS;k++) D1[j].bin[k]=0;\n      for(k=0;k<D1[j].n_peaks;k++) {D1[j].intensity[k]=D1[j].intensity[k]/rssum; if((D1[j].mz[k]>=MIN_MZ)&&(D1[j].mz[k]<MAX_MZ)) D1[j].bin[(long)floor(BIN_SIZE*(D1[j].mz[k]-MIN_MZ)+BIN_SIZE/2)]+=D1[j].intensity[k];}\n      sum=0; for(k=0;k<N_BINS;k++) sum+=D1[j].bin[k]; for(k=0;k<N_BINS;k++) D1[j].bin[k]-=sum/N_BINS; /* center */ \n      ssum=0; for(k=0;k<N_BINS;k++) ssum+=D1[j].bin[k]*D1[j].bin[k]; rssum=sqrt(ssum);\n      for(k=0;k<N_BINS;k++) D1[j].bin[k]=D1[j].bin[k]/rssum; /* normalize binned spectra to binned vector magnitude */\n    }\n  \n  for(j=0;j<size_D2;j++)\n    {\n      for(k=0;k<D2[j].n_peaks;k++) D2[j].intensity[k]=D2[j].intensity[k]>NOISE?sqrt(D2[j].intensity[k]):0; /* square root scaling and NOISE removal */\n      ssum=0; for(k=0;k<D2[j].n_peaks;k++) ssum+=D2[j].intensity[k]*D2[j].intensity[k]; rssum=sqrt(ssum); /* normalization against spectral vector magnitude */\n      for(k=0;k<N_BINS;k++) D2[j].bin[k]=0;\n      for(k=0;k<D2[j].n_peaks;k++) {D2[j].intensity[k]=D2[j].intensity[k]/rssum; if((D2[j].mz[k]>=MIN_MZ)&&(D2[j].mz[k]<MAX_MZ)) D2[j].bin[(long)floor(BIN_SIZE*(D2[j].mz[k]-MIN_MZ)+BIN_SIZE/2)]+=D2[j].intensity[k];}\n      sum=0; for(k=0;k<N_BINS;k++) sum+=D2[j].bin[k]; for(k=0;k<N_BINS;k++) D2[j].bin[k]-=sum/N_BINS; /* center */ \n      ssum=0; for(k=0;k<N_BINS;k++) ssum+=D2[j].bin[k]*D2[j].bin[k]; rssum=sqrt(ssum);\n      for(k=0;k<N_BINS;k++) D2[j].bin[k]=D2[j].bin[k]/rssum; /* normalize binned spectra to binned vector magnitude */\n    }\n  \n  \n  /* go through spectra (entries) in MGF file 1 and compare with those in MGF file 2 */\n  \n  sum_dot_prod=0; n_comparisons=0; gt70=0; gt80=0; gt90=0; gt95=0;\n  for(i=0;i<200;i++) histogram[i]=0;\n  \n  for(i=0;i<size_D1;i++)\n    {\n      max_dot_prod=-2; \n      for(j=0;j<size_D2;j++) if(fabs(D2[j].precursorMz-D1[i].precursorMz)<=max_precursor_difference)\n\t\t\t       {\n\t\t\t\t dot_prod=0;\n\t\t\t\t for(k=0;k<N_BINS;k++) dot_prod+=D1[i].bin[k]*D2[j].bin[k];\n\t\t\t\t if(dot_prod>max_dot_prod) max_dot_prod=dot_prod;\n\t\t\t       }\n      if(max_dot_prod>-2) {\n\thistogram[100+(int)floor(max_dot_prod*100-1e-10)]++;  /* add dot product to dot product histogram */\n\tsum_dot_prod=sum_dot_prod+max_dot_prod; n_comparisons++; \n\tif(max_dot_prod>0.95) gt95++; if(max_dot_prod>0.9) gt90++; if(max_dot_prod>0.8) gt80++; if(max_dot_prod>0.7) gt70++;\n      }\n    }\n  \n  \n  /* print dataset filenames, total dot product, number and fraction of spectra with dot product  >0.9 and >0.95, total  number of comparisons and */\n  /* number of comparisons with unique precursors (only best match stored in sum_dot_prod etc. for each unique precursor m/z and scan range)       */\n  \n  printf(\"%s %s %f %i %1.5f %i %1.5f %i %1.5f %i %1.5f %i\n\",dataset_1_filename,dataset_2_filename,sum_dot_prod,gt70,(double)gt70/n_comparisons,gt80,(double)gt80/n_comparisons,gt90,(double)gt90/n_comparisons,gt95,(double)gt95/n_comparisons,n_comparisons);\n  \n  \n  /* print output to file */\n  \n  if((output=fopen(output_filename,\"w\"))==NULL) {printf(\"error opening output file %s for writing\",output_filename); return -1;}\n  fprintf(output,\"dataset_1\\t%s\n\",dataset_1_filename);\n  fprintf(output,\"dataset_2\\t%s\n\",dataset_2_filename);\n  fprintf(output,\"sum_dot_prod\\t%1.5f\n\",sum_dot_prod);\n  fprintf(output,\"gt70\\t%i\n\",gt70);\n  fprintf(output,\"fraction_gt70\\t%1.10f\n\",(double)gt70/n_comparisons);\n  fprintf(output,\"gt80\\t%i\n\",gt80);\n  fprintf(output,\"fraction_gt80\\t%1.10f\n\",(double)gt80/n_comparisons);\n  fprintf(output,\"gt90\\t%i\n\",gt90);\n  fprintf(output,\"fraction_gt90\\t%1.10f\n\",(double)gt90/n_comparisons);\n  fprintf(output,\"gt95\\t%i\n\",gt95);\n  fprintf(output,\"fraction_gt95\\t%1.10f\n\",(double)gt95/n_comparisons);\n  fprintf(output,\"n_compared_spectra\\t%i\n\",n_comparisons);\n  fprintf(output,\"histogram (interval, midpoint, all comparisons, unique precursor best matches)\n\");\n  for(i=0;i<200;i++) fprintf(output,\"histogram\\t%1.3f\\t%1.3f\\t%1.3f\\t%i\n\",(double)(i-100)/100,(double)(i+1-100)/100,(double)(i+0.5-100)/100,histogram[i]);\n  fflush(output);\n    \n  \n  /* close files and free memory */\n  \n  fclose(output);\n  printf(\"freeing memory...\"); fflush(stdout);\n  free(D1); free(D2);\n  printf(\"done\n\"); fflush(stdout);\n  \n  \n  /* return from main */\n  \n  return 0;\n\n}"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:43:29.570342+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\ncomparems2\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ncomparems2\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ncomparems2\n:\n<\ntag\n>\n(see\n[comparems2/tags](https://quay.io/repository/biocontainers/comparems2?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/comparems2/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/comparems2/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "case_id": "medlineranker__web",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/medline_ranker/web/None",
+    "created_at": "2025-04-02T12:05:10.312198",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:20:36.061071",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/medline_ranker/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "medline_ranker",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Medline Ranker"
+      ],
+      "links": [],
+      "webpage": [
+        "http://cbdm.uni-mainz.de/medlineranker"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This web server offers a flexible and fast statistical ranking of PubMed abstracts for topics of interest without expert knowledge."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Keyword",
+            "uri": "http://edamontology.org/data_0968"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Article ID",
+            "uri": "http://edamontology.org/data_1088"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Text mining report",
+            "uri": "http://edamontology.org/data_0972"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Jean Fred Fontaine",
+          "email": "fontaine@uni-mainz.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Natural language processing",
+          "uri": "http://edamontology.org/topic_0218"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Literature search",
+          "uri": "http://edamontology.org/operation_0305"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Text mining",
+          "uri": "http://edamontology.org/operation_0306"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828ae10e2f3aa0b3b7e65"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/medline_ranker/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://cbdm.uni-mainz.de/medlineranker",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:41:15.612152+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

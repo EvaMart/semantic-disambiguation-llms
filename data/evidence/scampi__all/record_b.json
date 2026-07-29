@@ -1,0 +1,152 @@
+{
+  "case_id": "scampi__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/scampi/web/1",
+    "created_at": "2025-04-02T12:37:40.727521",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:00:23.255811",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/scampi/web/1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "scampi",
+      "type": "web",
+      "version": [
+        "1"
+      ],
+      "label": [
+        "SCAMPI"
+      ],
+      "links": [],
+      "webpage": [
+        "http://scampi.cbr.su.se/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Prediction of membrane protein topology from first principles."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein sequence",
+            "uri": "http://edamontology.org/data_2976"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein features",
+            "uri": "http://edamontology.org/data_1277"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://scampi.cbr.su.se/pred/help/",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": "http://scampi.cbr.su.se/pred/help/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "bils.se",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "arne@bioinfo.se",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transmembrane protein analysis",
+          "uri": "http://edamontology.org/operation_0270"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82ad910e2f3aa0b3b90f9"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/scampi/web/1"
+  },
+  "evidence": [
+    {
+      "url": "http://scampi.cbr.su.se/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:57:56.667535+00:00",
+      "content": "## SCAMPI2\nPlease paste your amino acid sequences in\n[FASTA](http://blast.ncbi.nlm.nih.gov/blastcgihelp.shtml)\nformat (max 100000 chars)\nAllowed characters: \"ABCDEFGHIJKLMNOPQRSTUVWXYZ*\", of which \"BUZJO*\" will be converted to 'X'\n* Sequences should be no shorter than 10 amino acids\n* Maximal number of input sequences for SCAMPI-single: 100000\n* Maximal number of input sequences for SCAMPI-msa: 100\n### Reference\n**SCAMPI2:**\n[\nPlease cite this paper if you find SCAMPI2 useful in your research\n]\nImproved topology predictions using the first and last hydrophobic\n         helix rule. Christoph Peters, Konstantinos D. Tsirigos, Nanjiang Shu,\n         Arne Elofsson. Bioinformatics. 2015 Dec 7. pii: btv709. [Epub ahead of print]\n         [\n[PubMed](http://www.ncbi.nlm.nih.gov/pubmed/26644416)\n]\n### Resource provider\nThis work used the\n[EGI infrastructure](https://www.egi.eu/infrastructure/cloud/)\nwith the support of IN2P3-IRES, INFN-CLOUD-BARI and TR-FC1-ULAKBIM."
+    },
+    {
+      "url": "http://scampi.cbr.su.se/pred/help/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:57:59.020542+00:00",
+      "content": "## Help\n### 1. Summary\nGiven the amino acid sequence of a putative alpha-helical membrane\n            protein, SCAMPI predicts the topology of the protein, i.e. a\n            specification of the membrane spanning segments and their IN/OUT\n            orientation relative to the membrane. The prediction is based on an\n            experimentally determined scale of free energy contributions from\n            each amino acid to helix insertion efficiency. See the SCAMPI2 paper\n            for a detailed description of the method.\n\n            Note that the server does not predict cleavable signal peptides,\n            which are easily confused with TM segments. If signal peptides are\n            likely to be present in the input data, please use\n[TOPCONS](http://topcons.net)\n, which\n            predict also the signal peptide.\nThis work used the\n[EGI infrastructure](https://www.egi.eu/infrastructure/cloud/)\nwith the support of IN2P3-IRES, INFN-CLOUD-BARI and TR-FC1-ULAKBIM.\n### 2. Usage\nThis server is appropriate for topology predictions of large\n            protein datasets. Input to the server is amino acid sequences in\n            FASTA format. Using the text window, the maximum number of\n            characters to be pasted is 100,000, or using the file upload option, the\n            maximum number of sequences per query is 100,000 (i.e. enough for\n            all bacterial and even most eukaryotic proteomes). If you only have\n            one or a few sequences, use the\n[TOPCONS](http://topcons.net)\nserver instead.\n_Example input:_\n>sp|O93740|BACR_HALS4 Bacteriorhodopsin Halobacterium sp.\nMCCAALAPPMAATVGPESIWLWIGTIGMTLGTLYFVGRGRGVRDRKMQEFYIITIFITTI\nAAAMYFAMATGFGVTEVMVGDEALTIYWARYADWLFTTPLLLLDLSLLAGANRNTIATLI\nGLDVFMIGTGAIAALSSTPGTRIAWWAISTGALLALLYVLVGTLSENARNRAPEVASLFG\nRLRNLVIALWFLYPVVWILGTEGTFGILPLYWETAAFMVLDLSAKVGFGVILLQSRSVLE\nRVATPTAAPT\n>sp|P69905|HBA_HUMAN Hemoglobin subunit alpha Homo sapiens\nMVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSHGSAQVKGHG\nKKVADALTNAVAHVDDMPNALSALSDLHAHKLRVDPVNFKLLSHCLLVTLAAHLPAEFTP\nAVHASLDKFLASVSTVLTSKYR\n>sp|P47865|AQP1_BOVIN Aquaporin-1 Bos taurus\nMASEFKKKLFWRAVVAEFLAMILFIFISIGSALGFHYPIKSNQTTGAVQDNVKVSLAFGL\nSIATLAQSVGHISGAHLNPAVTLGLLLSCQISVLRAIMYIIAQCVGAIVATAILSGITSS\nLPDNSLGLNALAPGVNSGQGLGIEIIGTLQLVLCVLATTDRRRRDLGGSGPLAIGFSVAL\nGHLLAIDYTGCGINPARSFGSSVITHNFQDHWIFWVGPFIGAALAVLIYDFILAPRSSDL\nTDRVKVWTSGQVEEYDLDADDINSRVEMKPK\n>sp|P62737|ACTA_MOUSE Actin, aortic smooth muscle Mus musculus\nMCEEEDSTALVCDNGSGLCKAGFAGDDAPRAVFPSIVGRPRHQGVMVGMGQKDSYVGDEA\nQSKRGILTLKYPIEHGIITNWDDMEKIWHHSFYNELRVAPEEHPTLLTEAPLNPKANREK\nMTQIMFETFNVPAMYVAIQAVLSLYASGRTTGIVLDSGDGVTHNVPIYEGYALPHAIMRL\nDLAGRDLTDYLMKILTERGYSFVTTAEREIVRDIKEKLCYVALDFENEMATAASSSSLEK\nSYELPDGQVITIGNERFRCPETLFQPSFIGMESAGIHETTYNSIMKCDIDIRKDLYANNV\nLSGGTTMYPGIADRMQKEITALAPSTMKIKIIAPPERKYSVWIGGSILASLSTFQQMWIS\nKQEYDEAGPSIVHRKCF\n>sp|P00803|LEP_ECOLI Signal peptidase I Escherichia coli\nMANMFALILVIATLVTGILWCVDKFFFAPKRRERQAAAQAAAGDSLDKATLKKVAPKPGW\nLETGASVFPVLAIVLIVRSFIYEPFQIPSGSMMPTLLIGDFILVEKFAYGIKDPIYQKTL\nIETGHPKRGDIVVFKYPEDPKLDYIKRAVGLPGDKVTYDPVSKELTIQPGCSSGQACENA\nLPVTYSNVEPSDFVQTFSRRNGGEATSGFFEVPKNETKENGIRLSERKETLGDVTHRILT\nVPIAQDQVGMYYQQPGQQLATWIVPPGQYFMMGDNRDNSADSRYWGFVPEANLVGRATAI\nWMSFDKQEGEWPTGLRLSRIGGIH\n### 3. Output\nThe server outputs prediction results in three text files:\n* Predicted topologies: Text file containing the predicted\n                topologies for all proteins in a FASTA-like format, where\n                i=inside (cytoplasmic side), M=membrane and o=outside\n                (extra-cytoplasmic side).\n* List of predicted TM proteins: A list containing the names of\n                all proteins with at least one predicted TM region.\n* List of predicted non-TM proteins: A list containing the names\n                of all proteins with no predicted TM regions.\n### 4. References\n**SCAMPI2:**\nImproved topology predictions using the first and last hydrophobic\n         helix rule. Christoph Peters, Konstantinos D. Tsirigos, Nanjiang Shu,\n         Arne Elofsson [Submitted]\n**SCAMPI:**\nPrediction of membrane-protein topology from first principles.\nBernsel A, Viklund H, Falk J, Lindahl E, von Heijne G and Elofsson A\n          (2008) Proc. Natl. Acad. Sci. USA. 105, 7177-7181. [\n[Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/18477697)\n]\n### 5. Contact\n**Arne Elofsson group**\n[Department for Biochemistry and Biophysics](http://www.dbb.su.se/)\nThe Arrhenius Laboratories for Natural Sciences\n[Stockholm University](http://www.su.se/)\nSE-106 91 Stockholm, Sweden\n[Science for Life Laboratory](http://www.scilifelab.se)\nBox 1031, 17121 Solna, Sweden"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "case_id": "bbmix__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/bbmix/lib/None",
+    "created_at": "2025-04-02T11:41:00.927557",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:59:27.157139",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/bbmix/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "bbmix",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "BBmix"
+      ],
+      "links": [],
+      "webpage": [
+        "https://gitlab.com/evigorito/bbmix"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://cran.r-project.org/package=bbmix",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://gitlab.com/evigorito/bbmix_pipeline",
+          "kind": "gitlab",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://gitlab.com/evigorito/bbmixpaper_pipeline",
+          "kind": "gitlab",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Bayesian beta-binomial mixture model for accurate genotyping from RNA-sequencing."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Elena Vigorito",
+          "email": "elena.vigorito@mrc-bsu.cam.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SNP detection",
+          "uri": "http://edamontology.org/operation_0484"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PCR primer design",
+          "uri": "http://edamontology.org/operation_0308"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bcc1b57beba26405ccbd"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/bbmix/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://gitlab.com/evigorito/bbmix",
+      "url_type": "gitlab",
+      "retrieved_at": "2026-05-14T20:07:12.504428+00:00",
+      "error": "401 Client Error: Unauthorized for url: https://gitlab.com/api/v4/projects/evigorito%2Fbbmix"
+    },
+    {
+      "url": "https://cran.r-project.org/package=bbmix",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:07:13.658422+00:00",
+      "content": "## bbmix: Bayesian Model for Genotyping using RNA-Seq\nThe method models RNA-seq reads using a mixture of 3 beta-binomial distributions to generate posterior probabilities for genotyping bi-allelic single nucleotide polymorphisms. Elena Vigorito, Anne Barton, Costantino Pitzalis, Myles J. Lewis and Chris Wallace (2023) <\n[doi:10.1093/bioinformatics/btad393](https://doi.org/10.1093%2Fbioinformatics%2Fbtad393)\n> \"BBmix: a Bayesian beta-binomial mixture model for accurate genotyping from RNA-sequencing.\"\nVersion:\n1.0.0\nDepends:\nR (≥ 3.4.0)\nImports:\n[methods](../../../doc/manuals/r-patched/packages/methods/refman/methods.html)\n,\n[Rcpp](../Rcpp/index.html)\n(≥ 0.12.0),\n[rstan](../rstan/index.html)\n(≥ 2.18.1),\n[R.utils](../R.utils/index.html)\n,\n[data.table](../data.table/index.html)\n,\n[rmutil](../rmutil/index.html)\nLinkingTo:\n[BH](../BH/index.html)\n(≥ 1.66.0),\n[Rcpp](../Rcpp/index.html)\n(≥ 0.12.0),\n[RcppEigen](../RcppEigen/index.html)\n(≥ 0.3.3.3.0),\n[rstan](../rstan/index.html)\n(≥ 2.18.1),\n[StanHeaders](../StanHeaders/index.html)\n(≥ 2.18.0)\nSuggests:\n[knitr](../knitr/index.html)\n,\n[rmarkdown](../rmarkdown/index.html)\nPublished:\n2023-07-06\nDOI:\n[10.32614/CRAN.package.bbmix](https://doi.org/10.32614/CRAN.package.bbmix)\nAuthor:\nElena Vigorito [aut, cre],\n  Chris Wallace [aut]\nMaintainer:\nElena Vigorito  <elena.vigorito at mrc-bsu.cam.ac.uk>\nLicense:\n[GPL-2](../../licenses/GPL-2)\nNeedsCompilation:\nyes\nSystemRequirements:\nGNU make\nMaterials:\n[README](readme/README.html)\nCRAN checks:\n[bbmix results](../../checks/check_results_bbmix.html)\n#### Documentation:\n#### Downloads:\n#### Linking:\nPlease use the canonical form\n[https://CRAN.R-project.org/package=bbmix](https://CRAN.R-project.org/package=bbmix)\nto link to this page."
+    },
+    {
+      "url": "https://gitlab.com/evigorito/bbmix_pipeline",
+      "url_type": "gitlab",
+      "retrieved_at": "2026-05-14T20:07:15.914370+00:00",
+      "error": "401 Client Error: Unauthorized for url: https://gitlab.com/api/v4/projects/evigorito%2Fbbmix_pipeline"
+    },
+    {
+      "url": "https://gitlab.com/evigorito/bbmixpaper_pipeline",
+      "url_type": "gitlab",
+      "retrieved_at": "2026-05-14T20:07:17.120997+00:00",
+      "error": "401 Client Error: Unauthorized for url: https://gitlab.com/api/v4/projects/evigorito%2Fbbmixpaper_pipeline"
+    }
+  ]
+}

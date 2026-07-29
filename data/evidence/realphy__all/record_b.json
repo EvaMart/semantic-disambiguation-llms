@@ -1,0 +1,152 @@
+{
+  "case_id": "realphy__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/realphy/cmd/None,biotools/realphy/web/None",
+    "data": {
+      "name": "realphy",
+      "type": [
+        "cmd",
+        "web"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "REALPHY"
+      ],
+      "links": [],
+      "webpage": [
+        "https://realphy.unibas.ch/fcgi/realphy"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The Reference sequence Alignment based Phylogeny builder is a free online pipeline that can infer phylogenetic trees from whole genome sequence data. The user only has to provide genome sequences in FASTA, GenBank or FASTQ formats. From these sequences phylogenetic trees are inferred via PhyML. The alignments, tree files and information on SNPs and deleted sites will be available for download after the analysis is finished."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "NCBI genome accession",
+            "uri": "http://edamontology.org/data_2787"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA search results format",
+          "uri": "http://edamontology.org/format_1332",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence set (nucleic acid)",
+            "uri": "http://edamontology.org/data_1234"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ",
+          "uri": "http://edamontology.org/format_1930",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid report",
+            "uri": "http://edamontology.org/data_2084"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Phylogenetic tree",
+            "uri": "http://edamontology.org/data_0872"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://realphy.unibas.ch/docs/Realphy_manual.pdf",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "pachkov@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Evolutionary biology",
+          "uri": "http://edamontology.org/topic_3299"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic reconstruction",
+          "uri": "http://edamontology.org/operation_3478"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence alignment",
+          "uri": "http://edamontology.org/operation_0292"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82a2b10e2f3aa0b3b8b62"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://realphy.unibas.ch/fcgi/realphy",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:00.117326+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://realphy.unibas.ch/docs/Realphy_manual.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:01.862490+00:00",
+      "content": ""
+    }
+  ]
+}

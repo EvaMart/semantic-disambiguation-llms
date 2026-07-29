@@ -1,0 +1,135 @@
+{
+  "case_id": "trnascanse__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/trnascan-se/web/None",
+    "created_at": "2025-04-02T12:50:54.289013",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:35:40.989017",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/trnascan-se/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "trnascan-se",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Trnascan-SE"
+      ],
+      "links": [],
+      "webpage": [
+        "http://trna.ucsc.edu/tRNAscan-SE/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A program for improved detection of transfer RNA genes in genomic sequence."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://trna.ucsc.edu/tRNAscan-SE/help.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "lowe@soe.ucsc.edu",
+          "maintainer": false,
+          "url": "http://lowelab.ucsc.edu/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "tRNA gene prediction",
+          "uri": "http://edamontology.org/operation_0464"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence feature detection",
+          "uri": "http://edamontology.org/operation_0253"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82acb10e2f3aa0b3b9093"
+        },
+        {
+          "$oid": "67c82acb10e2f3aa0b3b9094"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/trnascan-se/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://trna.ucsc.edu/tRNAscan-SE/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:14:31.691780+00:00",
+      "content": "##### This web server utilizes tRNAscan-SE 2.0\n##### When using this web server, please cite one of the[references](citation.html).\nLowe, T.M. and Chan, P.P. (2016)\n[tRNAscan-SE On-line: Search and Contextual Analysis of Transfer RNA Genes.](https://doi.org/10.1093/nar/gkw413)\n_Nucl. Acids Res._\n**44**\n:W54-57.\nChan, P.P. and Lowe, T. M. (2019)\n[tRNAscan-SE: Searching for tRNA Genes in Genomic Sequences.](https://www.ncbi.nlm.nih.gov/pubmed/31020551)\n_Methods Mol Biol._\n**1962**\n:1-14.\n##### When using the downloadable version of tRNAscan-SE 2.0 (below), please cite\nChan, P.P., Lin, B.Y., Mak, A.J., and Lowe, T.M. (2021)\n[tRNAscan-SE 2.0: Improved Detection and Functional Classification of Transfer RNA Genes.](https://doi.org/10.1093/nar/gkab688)\n_Nucl. Acids Res._\n**49**\n:9077–9096.\n##### Download\nSource code:\n[tRNAscan-SE-2.0.12.tar.gz](http://trna.ucsc.edu/software/trnascan-se-2.0.12.tar.gz)\n[Change Log](change_log.txt)\ntRNAscan-SE covariance model seed alignments (Stockholm format):\n[tRNAscan-SE_CM_alignments.tar.gz](http://trna.ucsc.edu/software/tRNAscan-SE_CM_alignments.tar.gz)"
+    },
+    {
+      "url": "http://trna.ucsc.edu/tRNAscan-SE/help.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:14:36.718518+00:00",
+      "content": "#### User Interface\nThe tRNAscan-SE interface\nconsists of three major components:\n* Search mode selection\n* Query sequence selection\n* Configuration of search-mode and options for displaying results\nThe search mode determines which probabilistic model to use in searches\n– each model is based on tRNA training data from selected species or\nphylogenetic groups (for example, mammals, yeasts, archaea). If no explicit\nmodel for the species of interest is available in the user interface,\nspecifying either a general model or a model from a related species\ngenerally yields good results. Different search modes can offer varying\nspeed and sensitivity.  For tRNAscan-SE, the standard search modes\nare fast and very sensitive in most instances. However, for short\nsequences that contain extremely atypical tRNAs, the “Infernal without HMM filter” mode\noffers slightly improved sensitivity.\nQuery sequence selection is used to specify the sequences to be\nsearched for tRNAs. Raw or formatted sequence data can be pasted\ndirectly into the query sequence box or can be uploaded from a local\nfile. Links to\n[sample query sequence data](ExampleSequences.fa)\nare also available for demonstration purposes.\nThe server also has a set of program-specific search and output-display\noptions such as the tRNA isotype code. In addition, the server has an\nadjustable cutoff score enabling tradeoffs between scan sensitivity and\nspecificity. In most cases, the default parameter choices will be\nsatisfactory and should be selected – especially by new users. However,\nmore experienced users are able to exert some control over the\nprogram’s results by manipulating these parameters.\n#### Results\nThe output for tRNAscan-SE\nincludes overall statistics as well as summary data for\nthe entire search. The summary data includes counts of the total number\nof tRNAs found, the number of tRNA pseudogenes found, number of tRNAs\nwith introns and which anticodons were detected. Finally, the output\nshows the predicted secondary structure for each identified\nsequence.  Clicking on the “View” button of Predicted\ntRNA structure will provide a two-dimensional representation of the familiar tRNA clover-leaf\nstructure. The output also displays the overall length of the\nsequence, the location of the anticodon and the overall tRNAscan-SE\nscore.\nEach predicted tRNA (not using mitochondrial tRNA search mode) is further evaluated with isotype-specific models.\nThese 20+ models consist of the universal 20 amino acids, plus special models to discriminate initiator/formyl-methionine\nfrom elongator methionine, one to identify prokaryotic Ile tRNAs genomically encoded with a CAT anticodon,\nand one to recognize selenocysteine tRNAs. Alongside the predicted isotype based on the anticodon, the highest scoring\nisotype-specific model is also reported; any disagreement between the two functional prediction methods is reported\nfor closer inspection. The scores of all isotype-specific models for each identified tRNA are shown for comparison.\nThe resulting tRNAs identified in the input sequence can be searched against\nthe\n[GtRNAdb](http://gtrnadb.ucsc.edu)\nby clicking on the “View” button of Similar tRNAs in GtRNAdb.\nLinks to identical or highly similar tRNA genes found in the database will be listed. If a UCSC Genome Browser exists for any\nidentical or close tRNA matches, a direct link is provided to those matches, enabling the user to examine\nits genomic context and any additional information available in genome browser tracks.\n#### Further information\nDetails on how to use tRNAscan-SE can be found in the following publication:\nChan, P.P. and Lowe, T. M. (2019)\n[tRNAscan-SE: Searching for tRNA Genes in Genomic Sequences.](https://www.ncbi.nlm.nih.gov/pubmed/31020551)\n_Methods Mol Biol._\n**1962**\n:1-14."
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+  "case_id": "scone__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-scone/lib/1.26.0,biotools/scone_bioconductor/lib/1.4.0,bioconductor/scone/lib/1.31.0,bioconductor/scone/lib/1.35.0,github/scone/None/v1.1.3",
+    "data": {
+      "name": "bioconductor-scone",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.26.0",
+        "v0.0.3",
+        "v0.0.8",
+        "v1.1.3",
+        "v0.0.4",
+        "fix3d",
+        "1.35.0",
+        "v0.99.0",
+        "1.31.0",
+        "1.4.0",
+        "0.0.6"
+      ],
+      "label": [
+        "bioconductor-scone",
+        "scone"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioconductor.org/packages/release/bioc/html/scone.html",
+        "https://bioconductor.org/packages/3.18/bioc/html/scone.html",
+        "https://bioconductor.org/packages/scone"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/scone_1.26.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/scone_1.26.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/scone/scone_1.26.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-scone/bioconductor-scone_1.26.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/scone",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/YosefLab/scone",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/scone_1.26.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-scone/bioconductor-scone_1.26.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/scone/scone_1.26.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/scone_1.26.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A package for comparing and ranking the performance of different normalization schemes for single-cell RNA-seq and other high-throughput analyses.",
+        "SCONE is an R package for comparing and ranking the performance of different normalization schemes for single-cell RNA-seq and other high-throughput analyses."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "compositions",
+        "rARPACK",
+        "BiocParallel",
+        "class",
+        "bioconductor-edger >=4.0.0,<4.1.0",
+        "r-mixtools",
+        "bioconductor-ruvseq >=1.36.0,<1.37.0",
+        "bioconductor-aroma.light >=3.32.0,<3.33.0",
+        "methods",
+        "r-cluster",
+        "r-hexbin",
+        "grDevices",
+        "hexbin",
+        "diptest",
+        "bioconductor-rhdf5 >=2.46.0,<2.47.0",
+        "cluster",
+        "r-class",
+        "DelayedMatrixStats",
+        "boot",
+        "mixtools",
+        "fpc",
+        "gplots",
+        "r-gplots",
+        "r-rcolorbrewer",
+        "aroma.light",
+        "utils",
+        "graphics",
+        "rhdf5",
+        "bioconductor-singlecellexperiment >=1.24.0,<1.25.0",
+        "r-diptest",
+        "r-fpc",
+        "edgeR",
+        "limma",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "r-boot",
+        "MatrixGenerics",
+        "stats",
+        "bioconductor-limma >=3.58.0,<3.59.0",
+        "r-compositions",
+        "R (>= 3.4)",
+        "RColorBrewer",
+        "SparseArray (>= 1.7.6)",
+        "matrixStats",
+        "bioconductor-matrixgenerics >=1.14.0,<1.15.0",
+        "RUVSeq",
+        "SingleCellExperiment",
+        "bioconductor-biocparallel >=1.36.0,<1.37.0",
+        "r-matrixstats",
+        "sparseMatrixStats",
+        "r-base",
+        "SummarizedExperiment",
+        "r-rarpack"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "BioConductor"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-scone/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-scone/README.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/manuals/scone/man/scone.pdf",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/YosefLab/scone/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Michael Cole",
+          "email": "mbeloc@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Davide Risso",
+          "email": "risso.davide@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Matteo Borella",
+          "email": "matteobor94@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Chiara Romualdi",
+          "email": "chiara.romualdi@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hervé Pagès",
+          "email": "hpages.on.github@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "J Wokaty",
+          "email": "jennifer.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "lshep",
+          "email": "lori.shepherd@roswellpark.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Kayla-Morrell",
+          "email": "kayla.morrell@roswellpark.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "vobencha",
+          "email": "vobencha@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "LiNk-NY",
+          "email": "mramos09@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "mbcole",
+          "email": "mbeloc@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "hb",
+          "email": "hb@aroma-project.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Validation",
+          "uri": "http://edamontology.org/operation_2428"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "69dfce546ec017e1a4204fed"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "scone_bioconductor",
+        "scone"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/scone.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:46:51.611260+00:00",
+      "content": "This is the\n**released**\nversion of scone; for the devel version, see\n[scone](/packages/devel/bioc/html/scone.html)\n.\n## Single Cell Overview of Normalized Expression data\n**Bioconductor version:**\nRelease (3.23)\nSCONE is an R package for comparing and ranking the performance of different normalization schemes for single-cell RNA-seq and other high-throughput analyses.\n**Author:**\nMichael Cole [aut, cph], Davide Risso [aut, cre, cph], Matteo Borella [ctb], Chiara Romualdi [ctb]\n**Maintainer:**\nDavide Risso <risso.davide at gmail.com>\n**Citation (from within R, entercitation(\"scone\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"scone\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"scone\")\n### Details\nbiocViews\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Normalization](../../BiocViews.html#___Normalization)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\nVersion\n1.36.0\nIn Bioconductor since\nBioC 3.5 (R-3.4) (9 years)\nLicense\nArtistic-2.0\nDepends\nR (>= 3.4), methods,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\nImports\ngraphics, stats, utils,\n[aroma.light](../../bioc/html/aroma.light.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[class](http://cran.rstudio.com/web/packages/class/index.html)\n,\n[cluster](http://cran.rstudio.com/web/packages/cluster/index.html)\n,\n[compositions](http://cran.rstudio.com/web/packages/compositions/index.html)\n,\n[diptest](http://cran.rstudio.com/web/packages/diptest/index.html)\n,\n[edgeR](../../bioc/html/edgeR.html)\n,\n[fpc](http://cran.rstudio.com/web/packages/fpc/index.html)\n,\n[gplots](http://cran.rstudio.com/web/packages/gplots/index.html)\n, grDevices,\n[hexbin](http://cran.rstudio.com/web/packages/hexbin/index.html)\n,\n[limma](../../bioc/html/limma.html)\n,\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[mixtools](http://cran.rstudio.com/web/packages/mixtools/index.html)\n,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n,\n[boot](http://cran.rstudio.com/web/packages/boot/index.html)\n,\n[rhdf5](../../bioc/html/rhdf5.html)\n,\n[RUVSeq](../../bioc/html/RUVSeq.html)\n,\n[rARPACK](http://cran.rstudio.com/web/packages/rARPACK/index.html)\n,\n[MatrixGenerics](../../bioc/html/MatrixGenerics.html)\n,\n[SingleCellExperiment](../../bioc/html/SingleCellExperiment.html)\n,\n[DelayedMatrixStats](../../bioc/html/DelayedMatrixStats.html)\n,\n[sparseMatrixStats](../../bioc/html/sparseMatrixStats.html)\n,\n[SparseArray](../../bioc/html/SparseArray.html)\n(>= 1.7.6)\nSystem Requirements\nURL\n<>\nBug Reports\n[https://github.com/YosefLab/scone/issues](https://github.com/YosefLab/scone/issues)\nSee More\nSuggests\n[BiocStyle](../../bioc/html/BiocStyle.html)\n,\n[DT](http://cran.rstudio.com/web/packages/DT/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n,\n[miniUI](http://cran.rstudio.com/web/packages/miniUI/index.html)\n,\n[NMF](http://cran.rstudio.com/web/packages/NMF/index.html)\n,\n[plotly](http://cran.rstudio.com/web/packages/plotly/index.html)\n,\n[reshape2](http://cran.rstudio.com/web/packages/reshape2/index.html)\n,\n[rmarkdown](http://cran.rstudio.com/web/packages/rmarkdown/index.html)\n,\n[scran](../../bioc/html/scran.html)\n,\n[scRNAseq](../../data/experiment/html/scRNAseq.html)\n,\n[shiny](http://cran.rstudio.com/web/packages/shiny/index.html)\n,\n[testthat](http://cran.rstudio.com/web/packages/testthat/index.html)\n,\n[DelayedArray](../../bioc/html/DelayedArray.html)\n,\n[visNetwork](http://cran.rstudio.com/web/packages/visNetwork/index.html)\n,\n[doParallel](http://cran.rstudio.com/web/packages/doParallel/index.html)\n,\n[batchtools](http://cran.rstudio.com/web/packages/batchtools/index.html)\n,\n[splatter](../../bioc/html/splatter.html)\n,\n[scater](../../bioc/html/scater.html)\n,\n[kableExtra](http://cran.rstudio.com/web/packages/kableExtra/index.html)\n,\n[mclust](http://cran.rstudio.com/web/packages/mclust/index.html)\n,\n[TENxPBMCData](../../data/experiment/html/TENxPBMCData.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.23/bioc-LATEST/scone/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/scone.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:46:53.784745+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[scone](/packages/scone/)\n.\n## Single Cell Overview of Normalized Expression data\n**Bioconductor version:**\n3.18\nSCONE is an R package for comparing and ranking the performance of different normalization schemes for single-cell RNA-seq and other high-throughput analyses.\n**Author:**\nMichael Cole [aut, cph], Davide Risso [aut, cre, cph], Matteo Borella [ctb], Chiara Romualdi [ctb]\n**Maintainer:**\nDavide Risso <risso.davide at gmail.com>\n**Citation (from within R, entercitation(\"scone\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"scone\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"scone\")\n### Details\nbiocViews\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Normalization](../../BiocViews.html#___Normalization)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\nVersion\n1.26.0\nIn Bioconductor since\nBioC 3.5 (R-3.4) (7 years)\nLicense\nArtistic-2.0\nDepends\nR (>= 3.4), methods,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\nImports\ngraphics, stats, utils,\n[aroma.light](../../bioc/html/aroma.light.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n, class, cluster, compositions, diptest,\n[edgeR](../../bioc/html/edgeR.html)\n, fpc, gplots, grDevices, hexbin,\n[limma](../../bioc/html/limma.html)\n, matrixStats, mixtools, RColorBrewer, boot,\n[rhdf5](../../bioc/html/rhdf5.html)\n,\n[RUVSeq](../../bioc/html/RUVSeq.html)\n, rARPACK,\n[MatrixGenerics](../../bioc/html/MatrixGenerics.html)\n,\n[SingleCellExperiment](../../bioc/html/SingleCellExperiment.html)\nSystem Requirements\nURL\n<>\nBug Reports\n[https://github.com/YosefLab/scone/issues](https://github.com/YosefLab/scone/issues)\nSee More\nSuggests\n[BiocStyle](../../bioc/html/BiocStyle.html)\n, DT, ggplot2, knitr, miniUI, NMF, plotly, reshape2, rmarkdown,\n[scran](../../bioc/html/scran.html)\n,\n[scRNAseq](../../data/experiment/html/scRNAseq.html)\n, shiny, testthat, visNetwork, doParallel, batchtools,\n[splatter](../../bioc/html/splatter.html)\n,\n[scater](../../bioc/html/scater.html)\n, kableExtra, mclust,\n[TENxPBMCData](../../data/experiment/html/TENxPBMCData.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/scone/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/scone",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:46:56.111423+00:00",
+      "content": "This is the\n**released**\nversion of scone; for the devel version, see\n[scone](/packages/devel/bioc/html/scone.html)\n.\n## Single Cell Overview of Normalized Expression data\n**Bioconductor version:**\nRelease (3.23)\nSCONE is an R package for comparing and ranking the performance of different normalization schemes for single-cell RNA-seq and other high-throughput analyses.\n**Author:**\nMichael Cole [aut, cph], Davide Risso [aut, cre, cph], Matteo Borella [ctb], Chiara Romualdi [ctb]\n**Maintainer:**\nDavide Risso <risso.davide at gmail.com>\n**Citation (from within R, entercitation(\"scone\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"scone\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"scone\")\n### Details\nbiocViews\n[Coverage](../../BiocViews.html#___Coverage)\n,\n[GeneExpression](../../BiocViews.html#___GeneExpression)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Normalization](../../BiocViews.html#___Normalization)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[RNASeq](../../BiocViews.html#___RNASeq)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[Transcriptomics](../../BiocViews.html#___Transcriptomics)\nVersion\n1.36.0\nIn Bioconductor since\nBioC 3.5 (R-3.4) (9 years)\nLicense\nArtistic-2.0\nDepends\nR (>= 3.4), methods,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\nImports\ngraphics, stats, utils,\n[aroma.light](../../bioc/html/aroma.light.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[class](http://cran.rstudio.com/web/packages/class/index.html)\n,\n[cluster](http://cran.rstudio.com/web/packages/cluster/index.html)\n,\n[compositions](http://cran.rstudio.com/web/packages/compositions/index.html)\n,\n[diptest](http://cran.rstudio.com/web/packages/diptest/index.html)\n,\n[edgeR](../../bioc/html/edgeR.html)\n,\n[fpc](http://cran.rstudio.com/web/packages/fpc/index.html)\n,\n[gplots](http://cran.rstudio.com/web/packages/gplots/index.html)\n, grDevices,\n[hexbin](http://cran.rstudio.com/web/packages/hexbin/index.html)\n,\n[limma](../../bioc/html/limma.html)\n,\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[mixtools](http://cran.rstudio.com/web/packages/mixtools/index.html)\n,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n,\n[boot](http://cran.rstudio.com/web/packages/boot/index.html)\n,\n[rhdf5](../../bioc/html/rhdf5.html)\n,\n[RUVSeq](../../bioc/html/RUVSeq.html)\n,\n[rARPACK](http://cran.rstudio.com/web/packages/rARPACK/index.html)\n,\n[MatrixGenerics](../../bioc/html/MatrixGenerics.html)\n,\n[SingleCellExperiment](../../bioc/html/SingleCellExperiment.html)\n,\n[DelayedMatrixStats](../../bioc/html/DelayedMatrixStats.html)\n,\n[sparseMatrixStats](../../bioc/html/sparseMatrixStats.html)\n,\n[SparseArray](../../bioc/html/SparseArray.html)\n(>= 1.7.6)\nSystem Requirements\nURL\n<>\nBug Reports\n[https://github.com/YosefLab/scone/issues](https://github.com/YosefLab/scone/issues)\nSee More\nSuggests\n[BiocStyle](../../bioc/html/BiocStyle.html)\n,\n[DT](http://cran.rstudio.com/web/packages/DT/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n,\n[miniUI](http://cran.rstudio.com/web/packages/miniUI/index.html)\n,\n[NMF](http://cran.rstudio.com/web/packages/NMF/index.html)\n,\n[plotly](http://cran.rstudio.com/web/packages/plotly/index.html)\n,\n[reshape2](http://cran.rstudio.com/web/packages/reshape2/index.html)\n,\n[rmarkdown](http://cran.rstudio.com/web/packages/rmarkdown/index.html)\n,\n[scran](../../bioc/html/scran.html)\n,\n[scRNAseq](../../data/experiment/html/scRNAseq.html)\n,\n[shiny](http://cran.rstudio.com/web/packages/shiny/index.html)\n,\n[testthat](http://cran.rstudio.com/web/packages/testthat/index.html)\n,\n[DelayedArray](../../bioc/html/DelayedArray.html)\n,\n[visNetwork](http://cran.rstudio.com/web/packages/visNetwork/index.html)\n,\n[doParallel](http://cran.rstudio.com/web/packages/doParallel/index.html)\n,\n[batchtools](http://cran.rstudio.com/web/packages/batchtools/index.html)\n,\n[splatter](../../bioc/html/splatter.html)\n,\n[scater](../../bioc/html/scater.html)\n,\n[kableExtra](http://cran.rstudio.com/web/packages/kableExtra/index.html)\n,\n[mclust](http://cran.rstudio.com/web/packages/mclust/index.html)\n,\n[TENxPBMCData](../../data/experiment/html/TENxPBMCData.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.23/bioc-LATEST/scone/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/scone",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T19:46:58.673841+00:00"
+    },
+    {
+      "url": "https://github.com/YosefLab/scone",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:47:00.030450+00:00",
+      "repo_metadata": {
+        "id": 50956473,
+        "node_id": "MDEwOlJlcG9zaXRvcnk1MDk1NjQ3Mw==",
+        "name": "scone",
+        "full_name": "YosefLab/scone",
+        "private": false,
+        "owner": {
+          "login": "YosefLab",
+          "id": 13837262,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzODM3MjYy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13837262?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/YosefLab",
+          "html_url": "https://github.com/YosefLab",
+          "followers_url": "https://api.github.com/users/YosefLab/followers",
+          "following_url": "https://api.github.com/users/YosefLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/YosefLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/YosefLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/YosefLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/YosefLab/orgs",
+          "repos_url": "https://api.github.com/users/YosefLab/repos",
+          "events_url": "https://api.github.com/users/YosefLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/YosefLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/YosefLab/scone",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/YosefLab/scone",
+        "forks_url": "https://api.github.com/repos/YosefLab/scone/forks",
+        "keys_url": "https://api.github.com/repos/YosefLab/scone/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/YosefLab/scone/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/YosefLab/scone/teams",
+        "hooks_url": "https://api.github.com/repos/YosefLab/scone/hooks",
+        "issue_events_url": "https://api.github.com/repos/YosefLab/scone/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/YosefLab/scone/events",
+        "assignees_url": "https://api.github.com/repos/YosefLab/scone/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/YosefLab/scone/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/YosefLab/scone/tags",
+        "blobs_url": "https://api.github.com/repos/YosefLab/scone/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/YosefLab/scone/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/YosefLab/scone/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/YosefLab/scone/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/YosefLab/scone/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/YosefLab/scone/languages",
+        "stargazers_url": "https://api.github.com/repos/YosefLab/scone/stargazers",
+        "contributors_url": "https://api.github.com/repos/YosefLab/scone/contributors",
+        "subscribers_url": "https://api.github.com/repos/YosefLab/scone/subscribers",
+        "subscription_url": "https://api.github.com/repos/YosefLab/scone/subscription",
+        "commits_url": "https://api.github.com/repos/YosefLab/scone/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/YosefLab/scone/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/YosefLab/scone/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/YosefLab/scone/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/YosefLab/scone/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/YosefLab/scone/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/YosefLab/scone/merges",
+        "archive_url": "https://api.github.com/repos/YosefLab/scone/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/YosefLab/scone/downloads",
+        "issues_url": "https://api.github.com/repos/YosefLab/scone/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/YosefLab/scone/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/YosefLab/scone/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/YosefLab/scone/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/YosefLab/scone/labels{/name}",
+        "releases_url": "https://api.github.com/repos/YosefLab/scone/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/YosefLab/scone/deployments",
+        "created_at": "2016-02-02T22:26:33Z",
+        "updated_at": "2025-06-17T02:55:21Z",
+        "pushed_at": "2025-02-19T12:49:11Z",
+        "git_url": "git://github.com/YosefLab/scone.git",
+        "ssh_url": "git@github.com:YosefLab/scone.git",
+        "clone_url": "https://github.com/YosefLab/scone.git",
+        "svn_url": "https://github.com/YosefLab/scone",
+        "homepage": null,
+        "size": 37719,
+        "stargazers_count": 55,
+        "watchers_count": 55,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 11,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 32,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 11,
+        "open_issues": 32,
+        "watchers": 55,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "YosefLab",
+          "id": 13837262,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzODM3MjYy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13837262?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/YosefLab",
+          "html_url": "https://github.com/YosefLab",
+          "followers_url": "https://api.github.com/users/YosefLab/followers",
+          "following_url": "https://api.github.com/users/YosefLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/YosefLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/YosefLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/YosefLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/YosefLab/orgs",
+          "repos_url": "https://api.github.com/users/YosefLab/repos",
+          "events_url": "https://api.github.com/users/YosefLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/YosefLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 11,
+        "subscribers_count": 34
+      },
+      "readme_content": "## SCONE ##\n\n<!-- badges: start -->\n[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)\n[![BioC status](http://www.bioconductor.org/shields/build/release/bioc/scone.svg)](https://bioconductor.org/checkResults/release/bioc-LATEST/scone)\n[![R-CMD-check](https://github.com/YosefLab/scone/workflows/R-CMD-check-bioc/badge.svg)](https://github.com/YosefLab/scone/actions)\n<!-- badges: end -->\n\n### Single-Cell Overview of Normalized Expression data ###\n\nSCONE (Single-Cell Overview of Normalized Expression), a package for single-cell RNA-seq data quality control (QC) and normalization. This data-driven framework uses summaries of expression data to assess the efficacy of normalization workflows.\n\n### Install from Bioconductor ###\n\nWe recommend installation of the package via bioconductor.\n\n```{r}\nif (!requireNamespace(\"BiocManager\", quietly=TRUE))\n    install.packages(\"BiocManager\")\nBiocManager::install(\"scone\")\n```\n\n### Install from Github ###\n\nUsually not recommended. To download the development version of the package, use\n\n```{r}\nBiocManager::install(\"YosefLab/scone\")\n```\n\n### Install for R 3.3 ###\n\nYou can download the latest release of SCONE for R 3.3 [here](https://github.com/YosefLab/scone/releases/tag/v0.99.0).\nThis is useful only for reproducing old results.\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-scone/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:47:01.575189+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nscone\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nscone\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nscone\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nscone\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nscone\n:\n<\ntag\n>\n(see\n[bioconductor-scone/tags](https://quay.io/repository/biocontainers/bioconductor-scone?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-scone/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-scone/README.html)"
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/manuals/scone/man/scone.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:47:03.503711+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://github.com/YosefLab/scone/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:47:05.972064+00:00",
+      "repo_metadata": {
+        "id": 50956473,
+        "node_id": "MDEwOlJlcG9zaXRvcnk1MDk1NjQ3Mw==",
+        "name": "scone",
+        "full_name": "YosefLab/scone",
+        "private": false,
+        "owner": {
+          "login": "YosefLab",
+          "id": 13837262,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzODM3MjYy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13837262?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/YosefLab",
+          "html_url": "https://github.com/YosefLab",
+          "followers_url": "https://api.github.com/users/YosefLab/followers",
+          "following_url": "https://api.github.com/users/YosefLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/YosefLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/YosefLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/YosefLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/YosefLab/orgs",
+          "repos_url": "https://api.github.com/users/YosefLab/repos",
+          "events_url": "https://api.github.com/users/YosefLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/YosefLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/YosefLab/scone",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/YosefLab/scone",
+        "forks_url": "https://api.github.com/repos/YosefLab/scone/forks",
+        "keys_url": "https://api.github.com/repos/YosefLab/scone/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/YosefLab/scone/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/YosefLab/scone/teams",
+        "hooks_url": "https://api.github.com/repos/YosefLab/scone/hooks",
+        "issue_events_url": "https://api.github.com/repos/YosefLab/scone/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/YosefLab/scone/events",
+        "assignees_url": "https://api.github.com/repos/YosefLab/scone/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/YosefLab/scone/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/YosefLab/scone/tags",
+        "blobs_url": "https://api.github.com/repos/YosefLab/scone/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/YosefLab/scone/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/YosefLab/scone/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/YosefLab/scone/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/YosefLab/scone/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/YosefLab/scone/languages",
+        "stargazers_url": "https://api.github.com/repos/YosefLab/scone/stargazers",
+        "contributors_url": "https://api.github.com/repos/YosefLab/scone/contributors",
+        "subscribers_url": "https://api.github.com/repos/YosefLab/scone/subscribers",
+        "subscription_url": "https://api.github.com/repos/YosefLab/scone/subscription",
+        "commits_url": "https://api.github.com/repos/YosefLab/scone/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/YosefLab/scone/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/YosefLab/scone/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/YosefLab/scone/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/YosefLab/scone/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/YosefLab/scone/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/YosefLab/scone/merges",
+        "archive_url": "https://api.github.com/repos/YosefLab/scone/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/YosefLab/scone/downloads",
+        "issues_url": "https://api.github.com/repos/YosefLab/scone/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/YosefLab/scone/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/YosefLab/scone/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/YosefLab/scone/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/YosefLab/scone/labels{/name}",
+        "releases_url": "https://api.github.com/repos/YosefLab/scone/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/YosefLab/scone/deployments",
+        "created_at": "2016-02-02T22:26:33Z",
+        "updated_at": "2025-06-17T02:55:21Z",
+        "pushed_at": "2025-02-19T12:49:11Z",
+        "git_url": "git://github.com/YosefLab/scone.git",
+        "ssh_url": "git@github.com:YosefLab/scone.git",
+        "clone_url": "https://github.com/YosefLab/scone.git",
+        "svn_url": "https://github.com/YosefLab/scone",
+        "homepage": null,
+        "size": 37719,
+        "stargazers_count": 55,
+        "watchers_count": 55,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 11,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 32,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 11,
+        "open_issues": 32,
+        "watchers": 55,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "YosefLab",
+          "id": 13837262,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzODM3MjYy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13837262?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/YosefLab",
+          "html_url": "https://github.com/YosefLab",
+          "followers_url": "https://api.github.com/users/YosefLab/followers",
+          "following_url": "https://api.github.com/users/YosefLab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/YosefLab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/YosefLab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/YosefLab/subscriptions",
+          "organizations_url": "https://api.github.com/users/YosefLab/orgs",
+          "repos_url": "https://api.github.com/users/YosefLab/repos",
+          "events_url": "https://api.github.com/users/YosefLab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/YosefLab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 11,
+        "subscribers_count": 34
+      },
+      "readme_content": "## SCONE ##\n\n<!-- badges: start -->\n[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)\n[![BioC status](http://www.bioconductor.org/shields/build/release/bioc/scone.svg)](https://bioconductor.org/checkResults/release/bioc-LATEST/scone)\n[![R-CMD-check](https://github.com/YosefLab/scone/workflows/R-CMD-check-bioc/badge.svg)](https://github.com/YosefLab/scone/actions)\n<!-- badges: end -->\n\n### Single-Cell Overview of Normalized Expression data ###\n\nSCONE (Single-Cell Overview of Normalized Expression), a package for single-cell RNA-seq data quality control (QC) and normalization. This data-driven framework uses summaries of expression data to assess the efficacy of normalization workflows.\n\n### Install from Bioconductor ###\n\nWe recommend installation of the package via bioconductor.\n\n```{r}\nif (!requireNamespace(\"BiocManager\", quietly=TRUE))\n    install.packages(\"BiocManager\")\nBiocManager::install(\"scone\")\n```\n\n### Install from Github ###\n\nUsually not recommended. To download the development version of the package, use\n\n```{r}\nBiocManager::install(\"YosefLab/scone\")\n```\n\n### Install for R 3.3 ###\n\nYou can download the latest release of SCONE for R 3.3 [here](https://github.com/YosefLab/scone/releases/tag/v0.99.0).\nThis is useful only for reproducing old results.\n"
+    }
+  ]
+}

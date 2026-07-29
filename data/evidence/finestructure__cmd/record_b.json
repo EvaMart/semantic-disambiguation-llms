@@ -1,0 +1,115 @@
+{
+  "case_id": "finestructure__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/finestructure/cmd/4.1.1",
+    "created_at": "2025-04-02T11:54:56.794421",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:52:13.232215",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/finestructure/cmd/4.1.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "finestructure",
+      "type": "cmd",
+      "version": [
+        "4.1.1"
+      ],
+      "label": [
+        "finestructure"
+      ],
+      "links": [],
+      "webpage": [
+        "https://people.maths.bris.ac.uk/~madjl/finestructure/finestructure.html"
+      ],
+      "download": [
+        "https://people.maths.bris.ac.uk/~madjl/finestructure/fs_4.1.1.zip"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://people.maths.bris.ac.uk/~madjl/finestructure/fs_4.1.1.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "FineSTRUCTURE is a fast and powerful algorithm for identifying population structure using dense sequencing data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "clang",
+        "r-xml",
+        "r-ape"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/finestructure/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/finestructure/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "OTHER",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c79f5cd3b8acd1a2f9b439"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/finestructure/cmd/4.1.1"
+  },
+  "evidence": [
+    {
+      "url": "https://people.maths.bris.ac.uk/~madjl/finestructure/finestructure.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:53:38.704783+00:00",
+      "content": "**Important Note:**\nfs4 includes ChromoPainter, which have different\nlicences and authors. Both are free for Academic use only, and explicitly exclude commercial applications. See the file COPYING in the download for details.\nPlease consider\n[Registering](https://forms.office.com/Pages/ResponsePage.aspx?id=MH_ksn3NTkql2rGM8aQVGwBpDrkt7zVLlSvbqowMvq1UQzNXV1hMQkE1QzBNTDJPS0JEWFE4TDFaVi4u)\n, if you have not\nalready done so.\nNB Installation instructions are below: Linux and Mac OS X should work\nfully.\n# What you need\n* **FineSTRUCTURE v4**command line tools for your processing machine.\n* The[R library](finestructureR.html)for\n  visualisation, on your local machine.\n* **GLOBETROTTER**for performing admixture dating. You will also\n  need a separate**ChromoPainter v2**for this analysis. (NB\n  FineSTRUCTURE comes with a simplified version of ChromoPainter).\n# FineSTRUCTURE v4\n[Current binary download](fs_4.1.1.zip)\n. This includes the binary (mac/linux) for the command-line version of fineSTRUCTURE version 4 and all\n  the important scripts.\n**IMPORTANT NOTE**\n: If you experience problems getting the binary to work, get in touch and we'll try to compile it differently to work in all environments.\nSee the\n[manual](manual.html)\nfor usage -\n it is now really very easy for small datasets!\n**Dependencies**\nfor the command line version are (from version 4.1.0) nearly non-existent!\n* **Linux**:GCC c++ compiler (packagebuild-essentialin ubuntu)\n* **Mac OS**:GCC c++ compiler (packagegccin brew)\n**Installation**\nfs4 comes with an installation script fs_install.sh. This is optional but will help novices get the correct version for their computer as well as adding it to their PATH variable.\n# FineSTRUCTURE v2\n[Old source code download](fs-2.1.3.tar.gz)\n. This is functionally very similar to the current v4 binary release but may during the transition period, try this if you experience problems with the binary.\n# FineSTRUCTURE GUI\nIMPORTANT NOTE: The GUI is depricated and provided 'as-is' with no expectation that it still works. You\nMUST USE the command line version above for the analysis! You can still access it\n[here](finestructureGUI.html)\n# PERL ISSUES\nYou may get a weird error when you use these perl scripts, starting with the\nline:\nCan't locate Switch.pm in @INC (you may need to install the Switch module)\nThe solution is to install it! For Mac and linux, this is as easy as:\nsudo cpan -f Switch\nYou get asked a lot of questions, which I answered with the defaults. I then\nhad to run this line *again* and do\nsource ~/.bashrc # which I symlinked to .bash_profile\n# GLOBETROTTER\nSee the\n[GLOBETROTTER](globetrotter.html)\npage for details.\n# Further information\nWe will do our best to support\nyou if you are having installation problems.\nPlease report all problems, however minor. The fineSTRUCTURE software\nwas written by\n[Dan\nLawson](http://www.maths.bris.ac.uk/%7Emadjl/)\n. It s published under a Non-free licence; note that\nthis is a change from the previous version!\nFor any queries regarding the\nsoftware, please contact DL at:\n[dan.lawson@bristol.ac.uk](mailto:dan.lawson@bristol.ac.uk)\n.\nPlease consider\n[Registering](https://forms.office.com/Pages/ResponsePage.aspx?id=MH_ksn3NTkql2rGM8aQVGwBpDrkt7zVLlSvbqowMvq1UQzNXV1hMQkE1QzBNTDJPS0JEWFE4TDFaVi4u)\n, if you have not already done so; the mailing list is a good place to get help."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/finestructure/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:53:40.403230+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nfinestructure\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nfinestructure\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nfinestructure\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nfinestructure\n:\n<\ntag\n>\n(see\n[finestructure/tags](https://quay.io/repository/biocontainers/finestructure?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/finestructure/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/finestructure/README.html)"
+    }
+  ]
+}

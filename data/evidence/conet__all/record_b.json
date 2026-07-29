@@ -1,0 +1,212 @@
+{
+  "case_id": "conet__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/conet_app/undefined/None,sourceforge/conet/None/None",
+    "data": {
+      "name": "conet_app",
+      "type": [
+        "undefined"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "CoNet app",
+        "conet"
+      ],
+      "links": [],
+      "webpage": [
+        "http://apps.cytoscape.org/apps/conet",
+        "http://systemsbiology.vub.ac.be/conet"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/conet"
+      ],
+      "repository": [
+        {
+          "url": "http://sourceforge.net/projects/conet/",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://sourceforge.net/projects/conet",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Inference of biological association networks using Cytoscape.\n\nCoNet is a Cytoscape plugin that detects significant associations in presence/absence and abundance matrices.\n\nFind relationships between repeatedly observed items.\n\nCoNet is a Cytoscape plugin that detects significant non-random patterns of co-occurrence (copresence and mutual exclusion) in incidence and abundance data. It has been designed with (microbial) ecological data in mind, but can be applied in general to infer relationships between objects observed in different samples (for example between genes present or absent across organisms).\n\nCoNet - Co-occurrence Network inference.\n\nCoNet detects significant non-random patterns of co-occurrence (copresence and mutual exclusion) in incidence and abundance data.\n\n12th January 2018: Thanks to Lisa Röttjers, there is now an R implementation of CoNet.",
+        "CoNet is a Cytoscape plugin that detects significant non-random patterns of co-occurrence (copresence and mutual exclusion) in incidence and abundance data. It has been designed with (microbial) ecological data in mind, but can be applied in general to infer relationships between objects observed in different samples (for example between genes present or absent across organisms)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "VIB",
+        "UGent",
+        "BIG N2N"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Karoline Faust",
+          "email": "karoline.faust@vib-kuleuven.be",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbial ecology",
+          "uri": "http://edamontology.org/topic_3697"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metatranscriptomics",
+          "uri": "http://edamontology.org/topic_3941"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metabolomics",
+          "uri": "http://edamontology.org/topic_3172"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Relation extraction",
+          "uri": "http://edamontology.org/operation_3625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression correlation analysis",
+          "uri": "http://edamontology.org/operation_3463"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Parsing",
+          "uri": "http://edamontology.org/operation_1812"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c8333f10e2f3aa0b3bb87d"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "conet"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://apps.cytoscape.org/apps/conet",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:14:06.012562+00:00",
+      "content": "## 1.0b1.1 (14th September 2013)\n* No Blast hit entry supported in QIIME OTU tables\n* execution of R batch scripts in given directory\n## 1.0b1 (10th September 2013)\nCoNet beta release.\nThis release features the re-implementation of the CoNet core by Jean-Sebastien Lerat.\nThe re-implementation included the renormalization and the measures:\n* Pearson\n* Spearman\n* Kendall\n* Hellinger\n* Euclid\n* Steinhaus\n* Bray Curtis\n* Kullback-Leibler\n* Variance of Log-ratios\n* Hilbert-Schmidt independence criterion\nAll measures were tested to give the same networks from test data as the previous implementations.\nThis release also adds the following features:\n* support of QIIME OTU tables with and without taxonomy\n* versioning via CoNet property file, valid for both Cytoscape plugin and command line version\n* added the possibility to filter rows with less than the given number of non-double-zero pairs\n* directory of R batch scripts can be specified on command line\n## 0.9 (30th May 2012)\nCoNet alpha release."
+    },
+    {
+      "url": "http://systemsbiology.vub.ac.be/conet",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:14:11.758054+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://sourceforge.net/projects/conet/",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T22:14:13.801335+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sourceforge.net/projects/conet",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T22:14:15.391406+00:00",
+      "project_metadata": {
+        "description": "CoNet is a Cytoscape plugin that detects significant non-random patterns of co-occurrence (copresence and mutual exclusion) in incidence and abundance data. It has been designed with (microbial) ecological data in mind, but can be applied in general to infer relationships between objects observed in different samples (for example between genes present or absent across organisms).",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fconet%2F",
+              "/p/conet/activity/",
+              "/p/conet/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 2.0 (GPLv2)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow CoNet\nCoNet Web Site",
+            "hrefs": [
+              "http://systemsbiology.vub.ac.be/conet"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof CoNet!",
+            "hrefs": [
+              "/projects/conet/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nScience/Research\nUser Interface\nJava Swing\nProgramming Language\nJava\nRelated Categories\nJava Bio-Informatics Software\nRegistered\n2012-09-11",
+            "hrefs": [
+              "/directory/java/",
+              "/directory/bio-informatics/java/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

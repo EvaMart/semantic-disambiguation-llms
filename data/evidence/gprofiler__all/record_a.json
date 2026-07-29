@@ -1,0 +1,264 @@
+{
+  "case_id": "gprofiler__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gprofiler/suite/None",
+    "created_at": "2025-04-02T12:55:05.065655",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:53:26.581440",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gprofiler/suite/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gprofiler",
+      "type": "suite",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "g:Profiler"
+      ],
+      "links": [],
+      "webpage": [
+        "https://biit.cs.ut.ee/gprofiler/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Public web server with several tools to perform functional enrichment analyses and mine additional information about gene functions. The used data is synchronized with Ensembl database in quarterly updates."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "GO Tools",
+        "Elixir-EE",
+        "ELIXIR RIR"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "ID list",
+            "uri": "http://edamontology.org/data_2872"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PNG",
+          "uri": "http://edamontology.org/format_3603",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Over-representation data",
+            "uri": "http://edamontology.org/data_3753"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Over-representation data",
+            "uri": "http://edamontology.org/data_3753"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "xls",
+          "uri": "http://edamontology.org/format_3468",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Over-representation data",
+            "uri": "http://edamontology.org/data_3753"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "ID list",
+            "uri": "http://edamontology.org/data_2872"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "api",
+          "url": "https://biit.cs.ut.ee/gprofiler/page/apis",
+          "content": null
+        },
+        {
+          "type": "citation_instructions",
+          "url": "https://biit.cs.ut.ee/gprofiler/page/citing",
+          "content": null
+        },
+        {
+          "type": "faq",
+          "url": "https://biit.cs.ut.ee/gprofiler/page/faq",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://biit.cs.ut.ee/gprofiler/page.cgi?faq",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://biit.cs.ut.ee/gprofiler/page/r",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Freeware",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "Institute of Computer Science, University of Tartu",
+          "email": "biit.support@ut.ee",
+          "maintainer": false,
+          "url": "https://biit.cs.ut.ee/gprofiler/page/contact",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ontology and terminology",
+          "uri": "http://edamontology.org/topic_0089"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Function analysis",
+          "uri": "http://edamontology.org/topic_1775"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data retrieval",
+          "uri": "http://edamontology.org/operation_2422"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Enrichment analysis",
+          "uri": "http://edamontology.org/operation_3501"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network analysis",
+          "uri": "http://edamontology.org/operation_2497"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene functional annotation",
+          "uri": "http://edamontology.org/operation_3672"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8280510e2f3aa0b3b7855"
+        },
+        {
+          "$oid": "67c8280510e2f3aa0b3b7853"
+        },
+        {
+          "$oid": "67c827c910e2f3aa0b3b75df"
+        },
+        {
+          "$oid": "67c8280510e2f3aa0b3b7854"
+        },
+        {
+          "$oid": "67c827cd10e2f3aa0b3b7605"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gprofiler/suite/None"
+  },
+  "evidence": [
+    {
+      "url": "https://biit.cs.ut.ee/gprofiler/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:10.897873+00:00",
+      "content": "**g:GOSt**\nperforms functional enrichment analysis, also known as over-representation\n                    analysis (ORA) or gene set enrichment analysis,\n                    on input gene list. It maps genes to known functional information sources and detects statistically\n                    significantly enriched terms. We regularly retrieve data from\n[Ensembl\n                    database](https://www.ensembl.org)\nand fungi, plants or metazoa\n                    specific versions of\n[Ensembl Genomes](http://ensemblgenomes.org/)\n, and parasite specific\n                    data from\n[WormBase ParaSite](https://parasite.wormbase.org)\n. In addition\n                    to\n[Gene Ontology](http://geneontology.org/)\n, we include pathways from\n[KEGG](https://www.genome.jp/kegg/)\n[Reactome](https://reactome.org/)\nand\n[WikiPathways](https://www.wikipathways.org)\n; miRNA targets from\n[miRTarBase](http://mirtarbase.mbc.nctu.edu.tw)\nand regulatory motif matches from\n[TRANSFAC](http://genexplain.com/transfac/)\n; tissue specificity from\n[Human Protein Atlas](https://www.proteinatlas.org/)\n;\n                    protein complexes from\n[CORUM](http://mips.helmholtz-muenchen.de/corum/)\nand human\n                    disease phenotypes from\n[Human Phenotype Ontology](https://hpo.jax.org/)\n. g:GOSt\n                    supports close to 500 organisms and accepts hundreds of identifier types."
+    },
+    {
+      "url": "https://biit.cs.ut.ee/gprofiler/page/apis",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:13.364870+00:00",
+      "content": "query\nList of genes to be queried.\n                                Can be a list of strings or a dictionary of lists if multiple queries are submitted\n                                simultaneously.\nquery:[\"CASQ2\", \"CASQ1\", \"GSTO1\", \"DMD\", \"GSTM2\"]\nquery:{\n                first_query:[\"CASQ2\", \"CASQ1\", \"GSTO1\", \"DMD\", \"GSTM2\"],\n                second_query:[\"MLXIPL\",\"SMARCB1\",\"PIH1D1\",\"SMARCA4\",\"AGER\"]\n                }\n#### g:GOSt query result fields\nThese are the result fields for most simple queries.\ndescription\nTerm description if available. If not available, repeats the term\n                                name.\nnative\nTerm ID in its native namespace. For non-GO terms, the ID is\n                                prefixed with the datasource abbreviation.\nparents\nList of native IDs that are hierarchically above the term. For\n                                non-hierarchical datasources, points to artificial root node if applicable.\np_value\nHypergeometric p-value after correction for multiple testing.\ngoshv\nInternal g:Profiler numeric ID. Unique for the term. Not consistent\n                                across data updates.\nsignificant\nIndicator for statistically significant results.\neffective_domain_size\nThe total number of genes \"in the universe \" which is used as one\n                                of the four parameters for the hypergeometric probability function of statistical\n                                significance.\nintersection_size\nThe number of genes in the query that are annotated to the\n                                corresponding term.\nterm_size\nThe number of genes that are annotated to the term.\nquery_size\nThe number of genes that were included in the query. This might be\n                                different from the size of the original query list if:\n* any terms in the original query list were mapped to\n                                        multiple Ensembl gene-IDs;\n* any terms in the original query list failed to be mapped to\n                                        any Ensembl gene-ID;\n* an ordered query was performed and the optimal cutoff point\n                                        for the term was found before the end of the query;\n* the query was made with \"domain_scope\" set to \"annotated\"\n                                        or \"custom\" - then the original query gets intersected with either the gene set\n                                        annotated to the current datasource or the custom background provided.\nprecision\nThe proportion of genes in the input list that are annotated to the\n                                function.\nDefined as intersection_size/query_size.\nrecall\nThe proportion of functionally annotated genes that the query\n                                recovers.\nDefined as intersection_size/term_size.\nintersections\nList of lists of strings. The elements in this list correspond to\n                                query genes and are in the same order as the genes in \"genes_metadata\" -> \"query\" ->\n                                `query_name` -> \"ensgs\". (note that the query_name is variable)\nThe gene ID-s in the \"ensgs\" list are in the same order as in the\n                                \"intersections\" structure. Empty lists mean \"no intersection\", lists with elements mean\n                                \"this gene is part of the intersection between the term and query\" and `null` values\n                                mean that the gene wasn't looked at for the response (possible if making ordered\n                                queries).\nsource\nThe abbreviation of the datasource for the term. Currently, the\n                                possible datasources are\n* GO:MF - Gene Ontology Molecular Function branch\n* GO:BP - Gene Ontology Biological Process branch\n* GO:CC - Gene Ontology Cellular Component branch\n* KEGG - KEGG pathways\n* REAC - Reactome pathways\n* WP - WikiPathways\n* TF - Transfac transcription factor binding site predictions\n* MIRNA - mirTarBase miRNA targets\n* HPA - Human Protein Atlas expression data\n* CORUM - Manually annotated protein complexes from mammalian organisms.\n* HP - Human Phenotype Ontology, a standardized vocabulary of phenotypic abnormalities\n                                    encountered in human disease.\nquery\nThe name of the input query which by default is the order of query\n                                with the prefix \"query_\" (e.g query_1, query_2). If set by the user, then the value is\n                                the user-defined name for the query.\nsource_order\nThe numeric order for the term within its datasource. Important for\n                                drawing reproducible manhattan plots across different platforms.\ngroup_id\nThe identifier that defines the group of terms that are connected\n                                by some previously known relations. For example, this as an identifier for different\n                                Gene Ontology subgraphs that can be formed from the results based on the connections\n                                defined in GO.\n#### Simple python example\nimport requests\nr = requests.post(\n    url='/gprofiler/api/gost/profile/',\n    json={\n        'organism':'hsapiens',\n        'query':[\"CASQ2\", \"CASQ1\", \"GSTO1\", \"DMD\", \"GSTM2\"],\n    }\n    )\nr.json()['result']\n#### Python example with more parameters set to non-default values\nimport requests\nr = requests.post(\n    url='/gprofiler/api/gost/profile/',\n    json={\n    'organism':'hsapiens',\n    'query':[\"CASQ2\", \"CASQ1\", \"GSTO1\", \"DMD\", \"GSTM2\"],\n    'sources' :['GO'], #only look into Gene Ontology terms.\n    'user_threshold':1e-8, #reduce the significance threshold,\n    'significance_threshold_method':'bonferroni', #use bonferroni correction instrad of the default 'g_SCS'.\n    'no_evidences':True, #skip lookup for evidence codes. Speeds up queries, if there is no interest in evidence codes.\n    'no_iea':True, #Ignore electonically annotated GO annotations\n\n    'domain_scope':'custom',#use the genes in the probe as the statistical background.\n    'background':'AFFY_HG_U133A'\n    },\n    headers={\n    'User-Agent':'FullPythonRequest'\n    }\n)\nr.json()['result']"
+    },
+    {
+      "url": "https://biit.cs.ut.ee/gprofiler/page/citing",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:15.712962+00:00",
+      "content": "If you have benefitted from any methods or results inspired by g:Profiler since we launched the new\n                version then please cite the 2023 paper.\n* Liis Kolberg, Uku Raudvere, Ivan Kuzmin, Priit Adler, Jaak Vilo, Hedi Peterson:**g:Profiler—interoperable\n                    web service for functional enrichment analysis and gene identifier mapping (2023 update)**Nucleic\n                    Acids Research, May 2023;[doi:10.1093/nar/gkad347](https://doi.org/10.1093/nar/gkad347)[[PDF](/gprofiler/assets/gprofiler_nar_2023-CPK8ppQg.pdf)].\nIf you have been using the previous versions or keep using the old archives then please cite the\n                original\n                2007 paper (Reimand et al, 2007).\n* Jüri Reimand, Meelis Kull, Hedi Peterson, Jaanus Hansen, Jaak Vilo:**g:Profiler — a web-based\n                    toolset for functional profiling of gene lists from large-scale experiments.**(2007)_Nucleic\n                    Acids Research 35 Web Server issue_[doi.org/10.1093/nar/gkm226](https://doi.org/10.1093/nar/gkm226)[[PDF](/gprofiler/assets/Reimand_Vilo_gProfiler_NARws2007-B46XCqzR.pdf)].\nOther update papers:\n* Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo:**g:Profiler:\n                    a web server for functional enrichment analysis and conversions of gene lists (2019 update)**Nucleic Acids Research\n                    2019;[doi:10.1093/nar/gkz369](https://doi.org/10.1093/nar/gkz369)[[PDF](/gprofiler/assets/gprofiler_nar_2019-BcXKZsL_.pdf)].\n* Jüri Reimand, Tambet Arak, Priit Adler, Liis Kolberg, Sulev Reisberg, Hedi Peterson, Jaak Vilo:**g:Profiler\n                        -- a web server for functional interpretation of gene lists (2016 update)**Nucleic Acids\n                    Research\n                    2016;[doi:10.1093/nar/gkw199](https://doi.org/10.1093/nar/gkw199)[[PDF](/gprofiler/assets/gprofiler_nar_2016-s0ptf3XW.pdf)].\n* Jüri Reimand, Tambet Arak, Jaak Vilo:**g:Profiler -- a web server for functional\n                    interpretation of\n                    gene lists (2011 update)**Nucleic Acids Research 2011;[doi:10.1093/nar/gkr378](https://doi.org/10.1093/nar/gkr378)[[PDF](/gprofiler/assets/gprofiler_nar_2011-diKSPRBR.pdf)].\nWe encourage users to also cite the version of the database they used. This information is available on\n                the\n                resulting Manhattan plot and Query info tab.\nAn example for citation: \"The functional enrichment analysis was performed using g:Profiler (version\n                e114_eg62_p19_27110d83) with g:SCS multiple testing correction method applying significance\n                threshold\n                of 0.05 (Kolberg, Raudvere et al 2023)\"."
+    },
+    {
+      "url": "https://biit.cs.ut.ee/gprofiler/page/faq",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:18.072545+00:00",
+      "content": "### Frequently Asked Questions\n#### Would you add this species that is currently missing or update one that is already in\n                g:Profiler\nWe currently include data and annotations for organisms that are included in any of these BioMarts:\nTo ensure quality and trustworthiness of our data, we have a policy of not including single species on a\n                case-by-case basis.\n                If you wish g:Profiler included a specific new species or update an existing one, please contact the\n                appropriate BioMart. It's also possible to create custom organisms from external data.\n#### How to bring my own annotations to g:Profiler\nIt is possible to generate a custom annotation set for any organism if you have a set of annotations for\n                it. We support uploading annotations as GMT files.\nThere are step-by-step instructions and a helper tool for all steps of the process available at\n[https://biit.cs.ut.ee/gmt-helper/](https://biit.cs.ut.ee/gmt-helper/)\n.\nFor example, you might be able to download the GO annotations for your species from\n[https://www.ebi.ac.uk/QuickGO](https://www.ebi.ac.uk/QuickGO)\n(it\n                might take around 10 minutes or more to export the data) and the GO ontology file \"go-basic.obo\" from\n[http://geneontology.org/docs/download-ontology/](http://geneontology.org/docs/download-ontology/)\nThen use the \"Convert tabular file to GMT\" tool, followed by the \"Reannotate GMT using OBO\" tool. We\n                recommend propagating the relations \"is_a\", \"negatively_regulates\", \"part_of\", \"positively_regulates\"\n                and \"regulates\" as that is the set that g:Profiler uses.\n#### What should I do if I would like to see some alternative data source available in g:Profiler?\nThe easiest solution in this case is to start using the dataset as custom GMT file. If you think that\n                many other users would benefit from being able to make queries against this file, then contact us\n                using the\n[contact form](/gprofiler/page/contact)\nor send us an email to biit.support@ut.ee. We would be happy to incorporate novel highly relevant\n                datasets for a wider audience whenever the licenses would allow us to.\n#### Why are the KEGG and TRANSFAC GMT files missing when you download g:Profiler data sources as ZIP\n                file?\nUnfortunately, we are restricted by data source licenses that do not allow us to share these two data\n                sources with our users.\n#### Where can I find pathways.GMT file?\nIn g:Profiler we provide each data source as a separate GMT file and do not provide subset\n                combinations as separate GMT files anymore. The easiest solution to compose a pathways.gmt file\n                would be to concatenate the two files together into a single pathways file. In Mac/Linux the\n                following command line example\ncat hsapiens.GO\\:BP.name.gmt hsapiens.REAC.name.gmt > hsapiens.pathways.name.gmt\nwould do the trick. When using Windows, using a text editor and copy-pasting all the rows from REAC\n                file together with all the rows in GO:BP file would give the same result.\n#### How to find the cause when my query does not return any results?\nMost often you need to check whether the selected organism matches your gene list. This can be done by\n                checking information at the ‘Query info’ tab. There you can also find list of gene IDs that were\n                recognised by g:Profiler and included in the query and a list of genes that were not recognised and not\n                included into the query. It can be useful to understand whether none of your genes were recognised or\n                just some of them.\nAlso, if your query list involves versioned gene identifiers then it might be better to remove the\n                version information.\nFor a small query of not directly related genes, no terms might show up as significant. If you still want\n                to explore to which of the terms the input genes belong, then please pick the All results option from\n                advanced options section. In this way you can explore all the terms where at least one input gene\n                belongs to.\nSometimes when using gene identifiers, then some of the gene names might be related to several gene IDs\n                and just one alias could be related in Ensembl. Well known example is the Oct4 gene that is not\n                recognized but its alias of Pou5f1 gives results.\nIt is important to remember that if you use custom GMT file as the data source then you can only query\n                the same IDs as in the data file as g:Profiler is not capable of guessing what is the correct organism\n                for your data. If you do not know the required gene identifiers by heart then use first\n[g:Convert](/gprofiler/convert)\nto get the identifiers at hand to the desired format used in the GMT file.\n#### How do you associate the genomic coordinates from the query input to genes\nWe get gene coordinates from Ensembl and use the minimum transcript start coordinate and maximum\n                transcript end coordinate to define gene location. We match a gene if the input coordinate provided by\n                the user overlaps with gene coordinates.\nThe genome version can be seen from “Show data versions” link under the “Data sources” option.\n#### How can I see which genes from my query belong to the enriched term?\nIn order to see which genes belong to a particular term, you need to select “>>” above the p-value\n                column from the “Detailed Results” tab. This opens additional information about the query and term\n                overlap. The columns will give an overview of the term size (T), query size (Q), overlap (T∩Q), size of\n                the gene universe (U). Clicking on the value in the overlap column (T∩Q) opens a new tab in g:Convert\n                with all the gene IDs belonging to that particular term.\nThe same functionality is available\n* in the Python package where setting the parameter no_evidences=False would add the column\n                    \"intersections\" (a\n                    list of genes that are annotated to the term and are present in the query ) and the column\n                    \"evidences\" (a\n                    list of lists of GO evidence codes for the intersecting genes).\n* in the gprofiler2 R package where you need to set the parameter \"evcodes = TRUE” to see the list of\n                    intersecting genes from your query.\n#### Where can I find the hierarchical clustering of GO annotations function in the new version?\nWe omitted the hierarchical sorting on purpose from the g:Profiler as the function was only really\n                    applicable for Gene Ontology. And even for Gene Ontology the hierarchy is not really comparable\n                    between the subgraphs (CC, BP, MF). Instead to highlight the closely related terms in the results,\n                    we introduced a Manhattan plot. On the plot the hierarchically related terms are close to each other\n                    on y-axis and therefore should be more easily noticeable for the users.\n#### How often is g:Profiler updated?\nMost of the data comes from Ensembl database and thus we follow ENSEMBL quarterly update cycle with a\n                    few weeks to months time lag (to verify that all the data works in g:Profiler). Other data sources\n                    (KEGG, TRANSFAC etc) are updated during the same update routine straight from the data sources. The\n                    current data versions can be seen from “Show data versions” link under the “Data sources”\n                    option.\n#### I can’t reproduce the results that I got some time ago using g:Profiler\nWe aim to keep g:Profiler up to date, and this applies also to all of our data sources. Over the\n                    time, the data sources we base our service on, inevitably changes. However, all previous data and\n                    accompanying user interface versions are preserved and archived. You can find previous g:Profiler\n                    releases from\n[https://biit.cs.ut.ee/gprofiler/archives/](https://biit.cs.ut.ee/gprofiler/archives/)\n.\n                    This allows users to reproduce their own or others' results in the context of previous releases. It\n                    is our aim to provide a service that is transparent and allows to conduct reproducible science.\n#### Can g:Profiler be downloaded and ran as a separate instance, for example Docker image?\nCurrently we do not provide separate instances, such as Docker images of g:Profiler service. If you\n                    would like to run thousands of queries or build your own service on g:Profiler then please do\n                    contact us via\n[contact form](/gprofiler/page/contact)\nor by email to biit.support@ut.ee and we try to find an optimal solution to allow heavy usage of\n                    our service for you.\n#### How can I add g:Profiler into my pipeline? Are there APIs?\nYes, we provide multiple APIs for programmatic access. Documentation is available from\n[apis page](/gprofiler/page/apis)\n. We encourage users to include g:Profiler into their pipelines using APIs that we provide. We would\n                    appreciate if you let us know if you are building an external service on ours by contacting us at\n                    biit.support@ut.ee. Also signing up for the announcements mailinglist at\n[https://lists.ut.ee/wws/subscribe/gprofiler.announcements](https://lists.ut.ee/wws/subscribe/gprofiler.announcements)\nmight be good as we announce the data releases and changes in our services there.\n                    All the services using g:Profiler that we are aware of are listed on a\n[dedicated page](/gprofiler/page/relying-services)\n.\n#### Can I sign up for a mailing list to get service updates?\nYes, you can. Please sign up for our announcements mailing list at\n[https://lists.ut.ee/wws/subscribe/gprofiler.announcements](https://lists.ut.ee/wws/subscribe/gprofiler.announcements)\nto receive information about new data releases and changes in our services.\n#### I like the new web service, especially the Manhattan plots, but I would like to use the same\n                    functions\n                    in R. Is it possible?\nOur new\n[R package is in CRAN](https://cran.r-project.org/package=gprofiler2)\nand the same\n                    functionality as the web server offers is available also for our R users.\n#### Are my queries and accompanying parameters monitored and preserved by the g:Profiler team?\nWe value user confidentiality and believe that it is up to the users to choose with whom and where to\n                    share their research findings. Therefore we do not store user \"Query\" nor \"Background\" gene lists by\n                    default. Once the results are displayed to the user, we remove the query from memory. The only\n                    exception is when the user chooses to share the results via short link or query url then we need to\n                    store the query to reproduce the results in the future.\nHowever, in order to offer better service for our customers and impress our funders with high-level\n                    statistics, we save the parameters used by our users. This means that we keep data sources (GO,\n                    REACTOME etc) along with the options used (ordered list, significance threshold method etc) to\n                    monitor what are the popular and not so popular options and data sources that our customers use.\n#### Licence information\ng:Profiler is open for all users, both academic and non-academic free of charge. We appreciate if you\n                    share your excitement about our service with your colleagues and cite us when you have found our\n                    service useful."
+    },
+    {
+      "url": "https://biit.cs.ut.ee/gprofiler/page.cgi?faq",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:20.548083+00:00",
+      "content": ""
+    },
+    {
+      "url": "https://biit.cs.ut.ee/gprofiler/page/r",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:23.179290+00:00",
+      "content": "### How to use\n#### g:GOSt\nTo use g:GOSt with the default parameters, only an organism name and a genelist are required as\n                parameters. For a list of available organisms and their corresponding ID-s, please see the\n[list of organisms](/gprofiler/page/organism-list)\n.\nlibrary(gprofiler2)\ngostres <- gost(query = c(\"X:1000:1000000\", \"rs17396340\", \"GO:0005005\", \"ENSG00000156103\", \"NLRP1\"),\norganism = \"hsapiens\")\n\n# The result is a named list where “result” is a data.frame with the enrichment analysis results\n# and “meta” containing a named list with all the metadata for the query.\nhead(gostres$result)\nThe package can be used to plot the enrichment results.\np <- gostplot(gostres, capped = FALSE, interactive = FALSE)\np\n#### g:Convert\ngconvert enables to map between genes, proteins, microarray probes, common names, various database\n                identifiers, etc, from numerous databases and for many species.\ngconvert(query = c(\"REAC:R-HSA-3928664\", \"rs17396340\", \"NLRP1\"), organism = \"hsapiens\",\ntarget=\"ENSG\", mthreshold = Inf, filter_na = TRUE)\nDefault target = ENSG database is Ensembl ENSG, but gconvert also supports other major naming\n                conventions like Uniprot, RefSeq, Entrez, HUGO, HGNC and many more. In addition, a large variety of\n                microarray platforms like Affymetrix, Illumina and Celera are available.\nFor a full list of available namespaces, please see\n[the namespaces list](/gprofiler/page/namespaces-list)\n#### g:Orth\ngorth translates gene identifiers between organisms.\n\n                For example, to convert gene list between mouse (source_organism = mmusculus) and human (target_organism\n                = hsapiens):\ngorth(query = c(\"Klf4\", \"Sox2\", \"71950\"), source_organism = \"mmusculus\",\ntarget_organism = \"hsapiens\", numeric_ns = \"ENTREZGENE_ACC\")\n#### g:SNPense\ngsnpense converts a list of SNP rs-codes (e.g. rs11734132) to chromosomal coordinates, gene names and\n                predicted variant effects. Mapping is only available for variants that overlap with at least one protein\n                coding Ensembl gene.\ngsnpense(query = c(\"rs11734132\", \"rs4305276\", \"rs17396340\", \"rs3184504\"))"
+    }
+  ]
+}

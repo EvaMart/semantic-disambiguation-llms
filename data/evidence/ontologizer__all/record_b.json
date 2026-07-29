@@ -1,0 +1,108 @@
+{
+  "case_id": "ontologizer__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/ontologizer/web/None,biotools/ontologizer/app/None,biotools/ontologizer/cmd/None",
+    "data": {
+      "name": "ontologizer",
+      "type": [
+        "cmd",
+        "app",
+        "web"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Ontologizer"
+      ],
+      "links": [],
+      "webpage": [
+        "http://ontologizer.de/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Tool for Statistical Analysis and Visualization of High-Throughput Biological Data Using Gene Ontology."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "GO Tools"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://ontologizer.de/howto/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://ontologizer.de/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ontology and terminology",
+          "uri": "http://edamontology.org/topic_0089"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c8295010e2f3aa0b3b841b"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://ontologizer.de/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:42:58.063237+00:00",
+      "content": "Ontologizer is a tool for the statistical analysis and visualization of high-throughput biological\ndata using Gene Ontology. Most conveniently, it can be started via the Java Webstart facility:\n<./webstart/ontologizer.jnlp>\nNote however that the Webstart facility will no longer work by default with recent versions of\nthe Java runtime due to increased security settings. See the\n[Webstart](./webstart/)\nsection for details.\nA preliminary Web version that does not rely on Webstart but uses modern Web standards can be\naccessed via the\n[Web Ontologizer](./webontologizer/)\nsection.\n## Other Downloads\nCommand line:\n[Ontologizer.jar](./cmdline/Ontologizer.jar)\nGUI (without SWT):\n[OntologizerGui.jar](./gui/OntologizerGui.jar)"
+    },
+    {
+      "url": "http://ontologizer.de/howto/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:43:00.017506+00:00",
+      "content": "The following sections show some solutions to some common problems revolving around the lack of uniformity of gene name nomenclature, and show examples of Ontologizer output for C. elegans, mouse, yeast and Drosophila.\n## Preparing Data for the Ontologizer\nThe Ontologizer uses the gene or gene-product nomeclature as found in the various gene_association files. The Ontologizer recognizes names entered as DB_Object, DB_Object_Name, or Synonym in these files. However, in many cases, gene names will be listed in other form, such as for instance EST accession numbers or Affymetrix ids. Further details on the gene_association files can be found on the Gene Ontology website. In these cases, it will be necessary to transform your data by mapping non-standard gene ids to a form that will be recognized by the Ontologizer.\nAlthough there are many ways of doing this, we recommend using scripts to transform the files into new files where the first word is the standard gene or gene-product name, and everything after the first tab-stop is an optional description consisting of at least the original name or accession number (so that the user can refer back to the original data if desired). The Ontologizer will automatically output the description underneath the standard name in the “detail” page for each cluster.\nThe following sections present sample output from the Ontologizer for several different species. In many cases, we were able to use the output files directly without further processing (For C. elegans for instance). In other cases, it was necessary to create a mapping for the names of the original files such that they would conform to those used in the gene_association files. We present some “cookbook” Perl scripts that demonstrate how to perform such transformations.\n### C. elegans\nThe\n[recommended nomeclature for C. elegans](http://www.wormbase.org/wiki/index.php/UserGuide:Nomenclature_nematode)\nforsees that genes are given names consisting of three italicized letters, a hyphen, and an italicized Arabic number, e.g., dpy-5. However, it is still not uncommon to see cosmid names: Sequences that are predicted to be genes from sequence data alone were initially named on the basis of the sequenced cosmid, plus a number. For example, the genes predicted for the cosmid K07F5 are called K07F5.1, K07F5.2, and so on. As more becomes known, it is expected that these names will be replaced by standard three-letter names.\nIn this example, we used the Ontologizer to analyze a set of genes identified by\n[Liu et al. (2004)](http://www.ncbi.nlm.nih.gov/pubmed/15380030?dopt=Abstract)\nas being regulated by TGFbeta during entry into dauer diapause in C. elegans.\nWhen resources are scant, C. elegans larvae arrest as long-lived dauers under the control of insulin/IGF- and TGFbeta-related signaling pathways. The authors identified genes that show different levels of expression in a comparison of wild-type L2 or L3 larvae (non-dauer) to TGFbeta mutants at similar developmental stages undergoing dauer formation. The data shown here represent the strongly regulated (>2.1 fold) genes in this experiment and were taken from table 2. The population set was taken to be all C. elegans genes for which annotations were provided by Wormbase. Among other things, GO analysis revealed that a number of terms related to ribosomes were highly significantly overrepresented. The gene names in these clusters represent a mix of cosmid and standard names. The\n**gene_association.wb**\nfile provided by Wormbase and the cluster files with gene names were used as is.\n[Example data](https://github.com/charite/charite.github.io/blob/master/media/ontologizer/examples/yeastSampleFiles.zip?raw=true)\n.\n### Mus musculus\nMouse Genome Informatics (MGI) (Jackson Laboratories) supplies a gene_association file for M. musculus. They also provide\n[guidelines for mouse gene nomeclature](http://www.informatics.jax.org/mgihome/nomen/gene.shtml)\n. The gene_association.mgi file provided by MGI contain annotations based primarily on MGI accession numbers. Therefore, one way of using the Ontologizer to analyze mouse datasets that are based on NCBI accession numbers is to transform the accession numbers into the corresponding MGI accession numbers. We present a way of doing this with perl scripts using files from NCBI’s Entrez Gene (gene_info and gene2accession).\nThe perl script NCBI2MG.pl maps NCBI accession numbers via Entrez Gene ids to MGI accession numbers. The output file, NCBI2MGI.txt, can be used as a mapping file for the Ontologizer. The original accession numbers are visible (together with the full gene name, locusID, and UniGene cluster) directly after the MGI accession number. For accession numbers for which no MGI id could be identified (mainly some ESTs), just the original accession number is displayed. The corresponding original files can be\n[downloaded here](https://github.com/charite/charite.github.io/blob/master/media/ontologizer/examples/mouseSampleFiles.tar.gz?raw=true)\n.\n### Results\nThe results window contains a table with one line for each gene in the population. Clicking on a line causes more information about a term to be displayed in the lower panel. A list of annotated genes/proteins is shown, and links to parent and child terms are available. By clicking on the symbol for “graph”, a graph is generated and shown in the right hand panel. Buttons for zooming in and out are provided. The table of results can be saved and the graph can be saved as a PNG file or a dot file (this is the GraphViz definition file). Note that the graphics function requires that\n[GraphViz](http://www.graphviz.org/)\nis installed on your computer.\n## Datasets\n### Datasets for GO Analysis\nA typical dataset for statistical analysis using the Ontologizer or many other GO tools will consist of a list of gene/protein names making up a study set (for instance, all differentially expressed genes in an experiment) and a longer list of gene/protein names making up the population (for instance, all genes represented on a microarray that was used to perform the experiment). It has been our experience that is is difficult to find such datasets on the web, which is a stumbling block for testing new algorithms or tools for GO analysis.\nOn this page we present an R/Bioconductor script that makes it easy to create study sets/population sets using publically available microarray datasets from NCBI’s Gene Expression Omnibus (GEO) database. It should be easy to adapt this script to analyze in house datasets derived from Affymetrix microarray hybridizations. Currently there are thousands of datasets in the GEO database, so extensive testing and comparisons of different algorithms should be possible. On this page, we explain the R script and present several datasets obtained using it.\n### Software Prerequisites and Data Sources\n_R and Bioconductor_\nR is an extremely powerful open-source language for statistical computing and graphics that runs on all standard computer plattforms. Bioconductor is a set of packages for the R environment that provide a larege number of useful tools for the analysis of microarray and other forms of genomic data.\n_Bioconductor packages_\nOur script makes use of two Bioconductor packages to perform the analysis. The package GEOquery automatically retrieves microarray from the GEO website, and the package limma performs a number of statistical analyses including the identification of differentially expressed genes. Depending on your setup, you may need to install these packages. There are several ways of doing this, but the easiest is probably\nsource\n(\n\"http://www.bioconductor.org/biocLite.R\"\n)\nbiocLite\n(\n\"GEOquery\"\n)\n_GEO_\nNCBI’s Gene Expression Omnibus (GEO) database is a repository of thousands of microarray datasets. GEO DataSets (GDS) are curated sets of GEO Sample data. A GDS record represents a collection of biologically and statistically comparable GEO Samples and forms the basis of GEO’s suite of data display and analysis tools.\n### R/Bioconductor Code for Creating Study and Population Datasets\nThe following code demonstrates how to use R/Bioconductor to download and analyze datasets from the NCBI GEO database and to create study and population sets from them.\n# A script for fetching data and creating study/population datasets\n# for the Ontologizer\nlibrary\n(\nBiobase\n)\nlibrary\n(\nGEOquery\n)\nlibrary\n(\nlimma\n)\ndataset.name\n<-\n\"GDS2821\"\ngds\n<-\ngetGEO\n(\ndataset.name\n,\ndestdir\n=\n\".\"\n)\n#gds <- getGEO(filename = system.file(\"GDS2860.soft.gz\",package = \"GEOquery\"))\neset\n<-\nGDS2eSet\n(\ngds\n,\ndo.log2\n=\nTRUE\n)\n## extract affymetrix IDs\nids\n<-\nrownames\n(\nexprs\n(\neset\n))\n## Extract phenotypic information\n## Use gsub to simplify the names (makes it easier to define factors)\nstate\n<-\nColumns\n(\ngds\n)\n$\ndisease.state\nstate\n<-\ngsub\n(\n\"Parkinson's disease\"\n,\n\"parkinson\"\n,\nstate\n)\n## Define the factors for the statistical analysis\nf\n<-\nfactor\n(\nstate\n)\ndesign\n<-\nmodel.matrix\n(\n~\n0\n+\nf\n)\ncontrast.matrix\n<-\nmakeContrasts\n(\nfparkinson\n-\nfcontrol\n,\nlevels\n=\ndesign\n)\n## Get the platform name and check that we got data\nplatform\n<-\nas.character\n(\nMeta\n(\ngds\n)\n$\nplatform\n)\nprint\n(\npaste\n(\n\"Platform\"\n,\nplatform\n,\n\"contains \"\n,\nlength\n(\nids\n),\n\"spots\"\n))\n## Retrieve the platform information.\ngpl.name\n<-\npaste\n(\nplatform\n,\n\".soft\"\n,\nsep\n=\n\"\"\n)\nif\n(\nfile.exists\n(\ngpl.name\n))\n{\ngpl\n<-\ngetGEO\n(\nfilename\n=\ngpl.name\n,\ndestdir\n=\n\".\"\n)\n}\nelse\n{\ngpl\n<-\ngetGEO\n(\nplatform\n,\ndestdir\n=\n\".\"\n)\n}\n## Correspondence between the affymetrix IDs and the gene symbol\nmapping\n<-\nTable\n(\ngpl\n)[,\nc\n(\n\"ID\"\n,\n\"Gene.Symbol\"\n)]\n## t-test\nfit\n<-\nlmFit\n(\neset\n,\ndesign\n)\nfit2\n<-\ncontrasts.fit\n(\nfit\n,\ncontrast.matrix\n)\nfit2\n<-\neBayes\n(\nfit2\n)\n## Adjust for multiple testing\np.values\n<-\nfit2\n$\np.value\np.BH\n<-\np.adjust\n(\np.values\n,\nmethod\n=\n\"BH\"\n)\n## get the indices of all significant p values\nord\n<-\norder\n(\np.val\n)\nord.sign\n<-\nsubset\n(\nord\n,\np.val\n[\nord\n]\n<\n0.1\n)\n## check results\nmapping\n[\nord.sign\n,]\n## Write study set\nstudyset.name\n=\npaste\n(\n\"study\"\n,\ndataset.name\n,\n\".txt\"\n,\nsep\n=\n\"\"\n)\nwrite.table\n(\nmapping\n[\nord.sign\n,\n2\n],\nfile\n=\nstudyset.name\n,\ncol.names\n=\nF,\nrow.names\n=\nF,\nquote\n=\nF)\npop.name\n=\npaste\n(\n\"population\"\n,\nplatform\n,\n\"txt\"\n,\nsep\n=\n\"\"\n)\nwrite.table\n(\nmapping\n[,\n2\n],\ncol.names\n=\nF,\nrow.names\n=\nF,\nquote\n=\nF,\nfile\n=\npop.name\n)"
+    }
+  ]
+}

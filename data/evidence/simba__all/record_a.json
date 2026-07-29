@@ -1,0 +1,122 @@
+{
+  "case_id": "simba__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/simba/web/None",
+    "created_at": "2025-04-02T12:39:55.887479",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:10:53.636173",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/simba/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "simba",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SIMBA"
+      ],
+      "links": [],
+      "webpage": [
+        "http://ufmg-simba.sourceforge.net/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Web interface for managing assembly projects of bacterial genomes. It was created to assist bioinformaticians to assemble bacterial genomes sequenced with NextGeneration Sequencing (NGS) platforms quickly, easily and effectively."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://ufmg-simba.sourceforge.net/documentation.pdf",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Vasco A. C. Azevedo",
+          "email": "vasco@icb.ufmg.br",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid sequence analysis",
+          "uri": "http://edamontology.org/operation_2478"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82afa10e2f3aa0b3b91f2"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/simba/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://ufmg-simba.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:55:21.325775+00:00",
+      "content": "# Download SIMBAdocs!\n### Oficial documentation (english)\n[Download now!](documentation.pdf)\n### **SIMBA BASIC REQUIREMENTS**\nThe basic requirements for SIMBA installation are: \n(i) Linux Operational System 64 bit (we recommend Ubuntu 14.04 or CentOS 6.4); \n(ii) Apache Server; \n(iii) PHP 5.3 or superior with libraries Mcrypt, Imagick and PHP-SQLite; \n(iv) Python with library Biopython; and \n(v) NCBI-BLAST+.\n**Installing basic requirements in O. S. Ubuntu 14.04**\nApache server  Web server required to manage SIMBA pages which will be accessed by a browser. In the Linux terminal type the following command line: \n•\tsudo apt-get install apache2 \n\nSIMBA also requires Apache mod_rewrite capability. It can be enabled by editing the Apache list of mods-enabled.\n•\tsudo gedit /etc/apache2/sites-available/default\n\nEdit the file based on the information provided in Table 1.\nTable 1. Configuration to enable mod-rewrite in Apache Server.\n\nWhere you see:\nOptions Indexes FollowSymLinks MultiViews\nAllowOverride None\nOrder allow,deny\nAllow from all\nChange to:\nOptions Indexes FollowSymLinks MultiViews\nAllowOverride All\nOrder allow,deny\nAllow from all\nNow, run the command below and restart the Apache server.\n•\tsudo a2enmod rewrite\n•\tsudo service apache2 restart\n\nPHP5 and libraries  These are required to interpret the source code of SIMBA back-end. Mcrypt is a security library used to encrypt data, and SQLite is the database management system (DBMS) used by SIMBA.\n•\tsudo apt-get install php5 php5-mcrypt php5-sqlite php5-imagick\nPython and Biopython library  These are required to run sequence analysis by SIMBA. Python is installed by default in Linux. To install the Biopython library it is necessary to download the installation package at http://biopython.org/wiki/Download. Uncompressing the Biopython package, open the folder with Biopython in the Linux terminal and type the following on the command line to build and install: \n\n•\tpython setup.py build\n•\tpython setup.py test\n•\tsudo python setup.py install\nNCBI-BLAST+  This is required to run local alignments between sequences using BLAST. In the Linux terminal, type the following command: \n•\tsudo apt-get install ncbi-blast+ \n3\tINSTALLING SIMBA\n\nTo install SIMBA, first download the source code at http://ufmg-simba.sourceforge.net. Extract the file downloaded in the directory /var/www. Give permission to apache user through the command lines:\n•\tchown –R www-data:www-data /var/www/simba\n•\tchmod –R 755 /var/www/simba\n\nConfiguring SIMBA\nSIMBA requires two simple configurations: (i) the URL of your application; and (ii) a security random key of 32 bit. Open the file /var/www/samba/app/config/app.php with a text editor. Edit the lines 29 (if you don’t have a personal URL use http://localhost/simba/public for only local access) and 68 (type 32 random characters).\n\nAccessing SIMBA by a browser\nNow, SIMBA can be accessed by a browser, as Google Chrome, Firefox, Opera or Safari, using the address configured in the “app.php” file. We point out that SIMBA can run on Internet Explorer, however some pages can present layout problems. We recommend the Google Chrome browser.\n### **SIMBA VM requirements:**\nTo run SIMBA VM is necessary a virtualization software, e.g.:\n\nWINDOWS: \nVirtualBox \nVMware Player \nVMware vCenter Converter \nVMware Workstation \n\nMAC OS:\nVM VirtualBox \nVMware OVF Tool \n\nLINUX:\nVMware OVF Tool \nVMware Workstation"
+    },
+    {
+      "url": "http://ufmg-simba.sourceforge.net/documentation.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:55:23.398465+00:00",
+      "content": ""
+    }
+  ]
+}

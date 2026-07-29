@@ -1,0 +1,160 @@
+{
+  "case_id": "flowcut__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-flowcut/lib/1.12.0,bioconductor/flowcut/lib/1.17.0,bioconductor/flowcut/lib/1.21.0",
+    "data": {
+      "name": "bioconductor-flowcut",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.21.0",
+        "1.17.0",
+        "1.12.0"
+      ],
+      "label": [
+        "bioconductor-flowcut",
+        "flowCut"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/flowCut",
+        "https://bioconductor.org/packages/3.18/bioc/html/flowCut.html"
+      ],
+      "download": [
+        "https://depot.galaxyproject.org/software/bioconductor-flowcut/bioconductor-flowcut_1.12.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/flowCut/flowCut_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/flowCut_1.12.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/flowCut_1.12.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/flowCut",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://depot.galaxyproject.org/software/bioconductor-flowcut/bioconductor-flowcut_1.12.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/flowCut/flowCut_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/flowCut_1.12.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/flowCut_1.12.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Common techinical complications such as clogging can result in spurious events and fluorescence intensity shifting, flowCut is designed to detect and remove technical artifacts from your data by removing segments that show statistical differences from other segments."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "Cairo",
+        "bioconductor-flowcore >=2.14.0,<2.15.0",
+        "flowCore",
+        "graphics",
+        "bioconductor-flowdensity >=1.36.0,<1.37.0",
+        "e1071",
+        "r-cairo",
+        "grDevices",
+        "r-e1071",
+        "flowDensity (>= 1.13.1)",
+        "methods",
+        "r-base",
+        "stats",
+        "R (>= 3.4)"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-flowcut/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-flowcut/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Justin Meskas",
+          "email": "justinmeskas@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Sherrie Wang",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "flowcut"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/flowCut",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:36:19.517586+00:00",
+      "content": "This is the\n**released**\nversion of flowCut; for the devel version, see\n[flowCut](/packages/devel/bioc/html/flowCut.html)\n.\n## Automated Removal of Outlier Events and Flagging of Files Based on Time Versus Fluorescence Analysis\n**Bioconductor version:**\nRelease (3.23)\nCommon techinical complications such as clogging can result in spurious events and fluorescence intensity shifting, flowCut is designed to detect and remove technical artifacts from your data by removing segments that show statistical differences from other segments.\n**Author:**\nJustin Meskas [cre, aut], Sherrie Wang [aut]\n**Maintainer:**\nJustin Meskas <justinmeskas at gmail.com>\n**Citation (from within R, entercitation(\"flowCut\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"flowCut\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"flowCut\")\n_**flowCut**_: Precise and Accurate Automated Removal of Outlier Events and Flagging of Files Based on Time Versus Fluorescence Analysis\n[HTML](../vignettes/flowCut/inst/doc/flowCut.html)\n[R Script](../vignettes/flowCut/inst/doc/flowCut.R)\nReference Manual\n[PDF](../manuals/flowCut/man/flowCut.pdf)\nNEWS\n[Text](../news/flowCut/NEWS)\n### Details\nbiocViews\n[CellBasedAssays](../../BiocViews.html#___CellBasedAssays)\n,\n[FlowCytometry](../../BiocViews.html#___FlowCytometry)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.22.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (5.5 years)\nLicense\nArtistic-2.0\nDepends\nR (>= 3.4),\n[flowCore](../../bioc/html/flowCore.html)\nImports\n[flowDensity](../../bioc/html/flowDensity.html)\n(>= 1.13.1),\n[Cairo](http://cran.rstudio.com/web/packages/Cairo/index.html)\n,\n[e1071](http://cran.rstudio.com/web/packages/e1071/index.html)\n, grDevices, graphics, stats, methods\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/flowCut.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:36:21.959550+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[flowCut](/packages/flowCut/)\n.\n## Automated Removal of Outlier Events and Flagging of Files Based on Time Versus Fluorescence Analysis\n**Bioconductor version:**\n3.18\nCommon techinical complications such as clogging can result in spurious events and fluorescence intensity shifting, flowCut is designed to detect and remove technical artifacts from your data by removing segments that show statistical differences from other segments.\n**Author:**\nJustin Meskas [cre, aut], Sherrie Wang [aut]\n**Maintainer:**\nJustin Meskas <justinmeskas at gmail.com>\n**Citation (from within R, entercitation(\"flowCut\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"flowCut\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"flowCut\")\n_**flowCut**_: Precise and Accurate Automated Removal of Outlier Events and Flagging of Files Based on Time Versus Fluorescence Analysis\n[HTML](../vignettes/flowCut/inst/doc/flowCut.html)\n[R Script](../vignettes/flowCut/inst/doc/flowCut.R)\nReference Manual\n[PDF](../manuals/flowCut/man/flowCut.pdf)\nNEWS\n[Text](../news/flowCut/NEWS)\n### Details\nbiocViews\n[CellBasedAssays](../../BiocViews.html#___CellBasedAssays)\n,\n[FlowCytometry](../../BiocViews.html#___FlowCytometry)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.12.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (3.5 years)\nLicense\nArtistic-2.0\nDepends\nR (>= 3.4),\n[flowCore](../../bioc/html/flowCore.html)\nImports\n[flowDensity](../../bioc/html/flowDensity.html)\n(>= 1.13.1), Cairo, e1071, grDevices, graphics, stats, methods\nSystem Requirements\nURL\n<>\nSee More\nSuggests\nRUnit,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n, knitr, markdown, rmarkdown\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/flowCut/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/flowCut",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T18:36:24.508917+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-flowcut/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:36:25.024030+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nflowcut\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nflowcut\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nflowcut\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nflowcut\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nflowcut\n:\n<\ntag\n>\n(see\n[bioconductor-flowcut/tags](https://quay.io/repository/biocontainers/bioconductor-flowcut?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-flowcut/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-flowcut/README.html)"
+    }
+  ]
+}

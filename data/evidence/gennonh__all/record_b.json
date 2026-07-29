@@ -1,0 +1,136 @@
+{
+  "case_id": "gennonh__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/gennon-h/cmd/1",
+    "created_at": "2025-04-02T11:59:38.215255",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:33:32.580863",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gennon-h/cmd/1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gennon-h",
+      "type": "cmd",
+      "version": [
+        "1"
+      ],
+      "label": [
+        "GenNon-h"
+      ],
+      "links": [],
+      "webpage": [
+        "http://genome.crg.es/cgi-bin/phylo_mod_sel/AlgGenNonH.pl"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Software designed to generate multiple sequence alignments of DNA evolving on any phylogenetic tree."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "newick",
+          "uri": "http://edamontology.org/format_1910",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Phylogenetic tree",
+            "uri": "http://edamontology.org/data_0872"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Alignment format",
+          "uri": "http://edamontology.org/format_1921",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "crg.eu",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Anna  Kedzierska",
+          "email": "malapoczta@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Evolutionary biology",
+          "uri": "http://edamontology.org/topic_3299"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Modelling and simulation",
+          "uri": "http://edamontology.org/operation_2426"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8282a10e2f3aa0b3b79b3"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gennon-h/cmd/1"
+  },
+  "evidence": [
+    {
+      "url": "http://genome.crg.es/cgi-bin/phylo_mod_sel/AlgGenNonH.pl",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:25:38.362187+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

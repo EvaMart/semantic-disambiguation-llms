@@ -1,0 +1,128 @@
+{
+  "case_id": "bamstats__all__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/bamstats/None/None",
+    "created_at": "2025-04-02T15:43:13.763254",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:37:34.033877",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/bamstats//",
+        "source_url": "https://sourceforge.net/projects/bamstats"
+      }
+    ],
+    "data": {
+      "name": "bamstats",
+      "type": null,
+      "version": [],
+      "label": [
+        "bamstats"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bamstats.sourceforge.io/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/bamstats"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/bamstats",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "BAMStats is a GUI desktop tool for calculating and displaying metrics to assess the success of Next Generation Sequencing mapping tools.  BAMstats is written in Java and based around the Picard API."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/bamstats/None/None"
+  },
+  "evidence": [
+    {
+      "url": "https://bamstats.sourceforge.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:23:47.513538+00:00",
+      "content": "# BAMStats: an interactive desktop GUI tool for summarising Next Generation Sequencing alignments\n## Downloads\nPrecompiled executables and source code can be downloaded from the\n[SourceForge download page](https://sourceforge.net/projects/bamstats/files/)\n.\nThe latest source code can be downloaded with:\nsvn checkout http://svn.code.sf.net/p/bamstats/code/trunk bamstats\n## Introduction\nMapping is a prerequisite for most next generation sequencing\nworkflows and the SAM/BAM file format (1) is the de facto standard for\nstoring such large sequence alignments. BAMStats, is a\nsimple software tool built on the Picard Java API (2), which  can\ncalculate and graphically display various metrics derived from SAM/BAM\nfiles of value in QC assessments.\n## Implementation & availability\nBAMStats is written in the Java programming language (Java 1.6) and\nis available, both as pre-compiled executables, and as source code, from from the\n[SourceForge download page](https://sourceforge.net/projects/bamstats/files/)\n. BAMstats is released as open source\nsoftware under the terms of the GNU General Public License.\n## Usage and system requirements\nTwo BAMstats jar executables providing command line (CLI) and graphic\nuser (GUI) interfaces. For example, running the GUI with 6 GB of memory\nallocated:\njava -Xmx6g -jar BAMStats-GUI-1.25.jar\nRunning the equivalent command line tool:\njava -Xmx4g -jar BAMStats-1.25.jar -i <bam file>\nBetween 2 and 8 GB of memory, depending on reference size, is typically required (specified with the -Xmx flag).\nFigure 1.\nBAMstats screenshot.  In this example, a BAM file\nencapsulating the mapping of AB SOLiD reads to a reference composed of\n26 separate scaffolds is presented. The panel on the right summarises\nthe descriptive statistics of the selected scaffold 7.\n## Input\nBAMStats accepts sorted SAM or BAM files. A bed or gtf formatted\nfeature file, providing information on specific regions of interest\n(e.g. exons, bait regions, etc.) can also be loaded alongside the\nSAM/BAM file if required (Fig. 2).\n## Output\nBAMStats provides descriptive statistics for coverage, start\npositions, MAPQ values, mapped read lengths and edit distances. Metrics\nare given per reference sequence as described in the SAM/BAM file.\nMetrics can also be generated for individual features such as exon or\nbait region, if a suitable bed or gtf file is provided.\nGUI output is as illustrated in Fig. 1 and 2. Spreadsheets can be exported in Excel format.\nCLI output can either be as text to command line standard output, or in html format for display as a web page.\nFigure 2\n.\n BAMstats screenshot. In this example, an exome capture experiment is \nsummarised, as described by a BAM file and associated gtf file.\n## References\n* SAM/BAM format:[http://samtools.sourceforge.net/](http://samtools.sourceforge.net/)\n* Picard API:[http://picard.sourceforge.net/](http://picard.sourceforge.net/)\nContact:\nnestornotabilis@users.sourceforge.net"
+    },
+    {
+      "url": "https://sourceforge.net/projects/bamstats",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T21:23:50.389313+00:00",
+      "project_metadata": {
+        "description": "BAMStats is a GUI desktop tool for calculating and displaying metrics to assess the success of Next Generation Sequencing mapping tools.  BAMstats is written in Java and based around the Picard API.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fbamstats%2F",
+              "/p/bamstats/activity/",
+              "/p/bamstats/activity/feed"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 2.0 (GPLv2)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow BAMStats\nBAMStats Web Site",
+            "hrefs": [
+              "https://bamstats.sourceforge.io/"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof BAMStats!",
+            "hrefs": [
+              "/projects/bamstats/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nScience/Research\nUser Interface\nJava Swing\nProgramming Language\nJava\nRelated Categories\nJava Bio-Informatics Software\nRegistered\n2011-08-15",
+            "hrefs": [
+              "/directory/java/",
+              "/directory/bio-informatics/java/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

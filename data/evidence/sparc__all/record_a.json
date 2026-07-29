@@ -1,0 +1,395 @@
+{
+  "case_id": "sparc__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/sparc/cmd/None",
+    "created_at": "2025-04-02T12:48:24.430558",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:23:29.550830",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/sparc/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "sparc",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SpaRC"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bitbucket.org/berkeleylab/jgi-sparc/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Apache Spark based Read Clustering tool to cluster a large number of DNA/RNA sequences generated from next-generation sequence technologies, including Illumina and PacBio."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://bitbucket.org/berkeleylab/jgi-sparc/src/master/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Unlicense",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Zhong Wang",
+          "email": "zhongwang@lbl.gov",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomic sequencing",
+          "uri": "http://edamontology.org/topic_3837"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Clustering",
+          "uri": "http://edamontology.org/operation_3432"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Deisotoping",
+          "uri": "http://edamontology.org/operation_3629"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2c217b57beba26405d430"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/sparc/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://bitbucket.org/berkeleylab/jgi-sparc/",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T19:54:37.875097+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "berkeleylab/jgi-sparc",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc"
+          },
+          "html": {
+            "href": "https://bitbucket.org/berkeleylab/jgi-sparc"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7B555e087c-b3e2-44e8-8ada-00cc6081bb2c%7D?ts=scala"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/berkeleylab/jgi-sparc.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:berkeleylab/jgi-sparc.git"
+            }
+          ],
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/hooks"
+          }
+        },
+        "name": "JGI-SpaRC",
+        "slug": "jgi-sparc",
+        "description": "SpaRC is an Apache Spark based Read Clustering tool to cluster a large number of DNA/RNA sequences generated from next-generation sequence technologies, including Illumina and PacBio.",
+        "scm": "git",
+        "website": "https://www.biorxiv.org/content/early/2018/01/11/246496",
+        "owner": {
+          "display_name": "Berkeley Lab",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/%7Bf08f8f55-1e91-4390-95b8-ba87d31036ab%7D"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/account/berkeleylab/avatar/"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bf08f8f55-1e91-4390-95b8-ba87d31036ab%7D/"
+            }
+          },
+          "type": "team",
+          "uuid": "{f08f8f55-1e91-4390-95b8-ba87d31036ab}",
+          "username": "berkeleylab"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{f08f8f55-1e91-4390-95b8-ba87d31036ab}",
+          "name": "Berkeley Lab",
+          "slug": "berkeleylab",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/berkeleylab/avatar/?ts=1668816749"
+            },
+            "html": {
+              "href": "https://bitbucket.org/berkeleylab/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/berkeleylab"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "UNTITLED",
+          "uuid": "{6bae1973-bdeb-4206-a30e-c1efdbd4143f}",
+          "name": "Untitled",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/berkeleylab/projects/UNTITLED"
+            },
+            "html": {
+              "href": "https://bitbucket.org/berkeleylab/workspace/projects/UNTITLED"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/berkeleylab/workspace/projects/UNTITLED/avatar/32?ts=1483476071"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2018-01-19T23:07:10.603817+00:00",
+        "updated_on": "2021-10-06T23:23:39.715200+00:00",
+        "size": 266103301,
+        "language": "scala",
+        "uuid": "{555e087c-b3e2-44e8-8ada-00cc6081bb2c}",
+        "mainbranch": {
+          "name": "master",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": false,
+        "has_wiki": true
+      },
+      "readme_content": "# SparkReadClust (SpaRC): a scalable tool for read clustering using Apache Spark\n\nSpaRC supports two use cases, local clustering and global clustering. Local clustering exploits read overlap to cluster them (we recommend using it only for long reads), while global clustering further exploits statistics of multiple samples from the same (metagenome) community. We will demonstrate local clustering using a corrected PacBio genome sequencing dataset for identifying potential contaminants (s3://jgi-ga-public/public_datasets/cleaned.fa.gz). We will demonstrate global clustering using a small 10-sample metagenome dataset compiled from [CAMI2](https://openstack.cebitec.uni-bielefeld.de:8080/swift/v1/CAMISIM_MOUSEGUT/)).\n\n## Requirements:\n\nThe development environment uses the following settings.\n\n1. ``>=``Spark 2.0.1\n2. ``>=``Scala 2.11.8\n3. ``>=``Hadoop 2.7.3\n4. ``>=``JAVA 1.8\n\nPlease edit/use a specific version of build.sbt according to your version of Spark and related software.    \n\n## Prerequisites\n\nSpaRC can be run from a single machine, or from a managed cloud environment. Here we demonstrate how to run it on AWS EMR (assuming aws-cli installed and configured). \n\nLaunching SpaRC on AWS EMR requires a script (aws-launch-sparc.bash) from the repo, so first we need to clone [SpaRC](git clone https://bitbucket.org/berkeleylab/jgi-sparc.git/) into your local computer \n\n```shell\n$ git clone https://bitbucket.org/berkeleylab/jgi-sparc.git/\n$ cd ./jgi-sparc\n$ ./scripts_run_sparc/aws-launch-sparc.bash --help\n<Launch an EMR cluster on AWS --help>\n        --key           Your private EC2 key name (without the .pem), required\n        --notebook_dir  The S3 path to mount on the master node, required.\n        --logs          The S3 path to keep EMR bootstrap, required.\n        --master        EMR master node instance type. Default: r5.xlarge\n        --node          EMR slave node instance type. Default: r4.2xlarge\n        --size          The number of slave nodes. Default: 2\n        --volume        Disk capacity(GB) for every node. Default: 100\n        --price         The max price you\\'d like to provide for slave node on spot node. Default: 0.6\n        --release       EMR version. Default: emr-5.17.0\n        --jupyter       Whether or not you want to use Jupyter environment<shell|notebook> to run SpaRC. true or false, default: true\nExample: ./scripts_run_sparc/aws-launch-sparc.bash --master r5.xlarge --node r4.2xlarge --size 2 --volume 100  --price 0.6 --release emr-5.17.0 --key KEYNAME --jupyter true  --logs s3://SPARCLOGS --notebook_dir s3://SPARCNOTEBOOKS\n```\n\nThe above example launches a cluster and if successful, print out the cluster-id. Wait a few minutes until the cluster is up, then get the master node IP using \"aws emr list-instances --cluster-id XXXX\". Now let's hop on the master node and run SpaRC!\n\n```shell\n$ ssh -i \"EC2 key with .pem\" -L 8888:localhost:8888 hadoop@XXXX (master node IP)\n$ If you have jupyter enabled, it is available at localhost:8888 (in client browser)\n```\n\n## Preparing INPUT\n\n### Use case #1, local clustering on a PacBio genome sequencing dataset. \n\ns3://SPARCNOTEBOOKS is mounted to /mnt/SPARCNOTEBOOKS on the master node. Now let's copy the raw input data <.fasta|.fastq|.seq> there. \n\n```shell\n$ aws s3 cp s3://jgi-ga-public/public_datasets/cleaned.fa.gz /mnt/SPARCNOTEBOOKS\n$ gzip -d /mnt/SPARCNOTEBOOKS/cleaned.fa.gz \n```\n\nFor .fa.gz with sequences spanning muiltple lines, re-format them into single lines:\n\n```shell\n$ awk '/^>/&&NR>1{print \"\";}{ printf \"%s\",/^>/ ? $0\"\\t\":$0 }'  /mnt/SPARCNOTEBOOKS/cleaned.fa > /mnt/SPARCNOTEBOOKS/cleaned1line.fa\n```\n\n### Use case #2. Global clusterng with 10 metagenome samples\n\n```shell\n$ aws s3 cp s3://jgi-ga-public/public_datasets/CAMI210samples /mnt/SPARCNOTEBOOKS/ \n```\n\n## Run SpaRC in batch mode\n\nEdit the config_local.txt file before running the following pipeline:\n\n```shell\n$ cd /mnt\n$ git clone https://bitbucket.org/berkeleylab/jgi-sparc.git/\n$ cd ./jgi-sparc\n$ ./scripts_run_sparc/run-sparc.sh --mode cluster --input /mnt/SPARCNOTEBOOKS/INPUTFILE --config config_local.txt --module All\n```\n\n**Note:**\n\n1. **--mode:** Deployment mode<single|cluster> is required, for AWS EMR set it to cluster mode.\n2. **--input:**  Input file path in master node is required, SpaRC supports <.fasta|.fastq|.seq>.\n3. **--config** We provide two examples for CONFIG.txt: config_local.txt and config_global.txt.\n3. **--module** Module should be run <All|Preprocess|KmerMapReads|MinimizerMapReads|GraphGen|GraphLPA|CCAddSeq>,All means run all modules in turn, Required.\n\n## Logs and results\n\nSame as the input path there will be 2 files: logs and result.\n\n**logs** important logs are prefixed with \"AAAA\":\n\n```shell\n    $  grep  \"AAAA\" ....\n    the result is like below:\n    $ AAAA number of reads: \n    $ AAAA number of cluster:\n    $ AAAA ......\n```\n\n**result** is a tsv text file: readsID \\t clusterID\n\n## Terminate SpaRC EMR cluster\n\nIf everything goes well, the cluster can be terminated, all files should have been automatically saved to s3://SPARCNOTEBOOKS/result\n\n# License\n\nSpaRC  Copyright (c) 2018, The Regents of the University of California, through Lawrence Berkeley National Laboratory (subject to receipt of any required approvals from the U.S. Dept. of Energy).  All rights reserved.\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n (1) Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.\n (2) Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.\n (3) Neither the name of the University of California, Lawrence Berkeley National Laboratory, U.S. Dept. of Energy nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\nYou are under no obligation whatsoever to provide any bug fixes, patches, or upgrades to the features, functionality or performance of the source code (\"Enhancements\") to anyone; however, if you choose to make your Enhancements available either publicly, or directly to Lawrence Berkeley National Laboratory, without imposing a separate written license agreement for such Enhancements, then you hereby grant the following license: a  non-exclusive, royalty-free perpetual license to install, use, modify, prepare derivative works, incorporate into other computer software, distribute, and sublicense such enhancements or derivative works thereof, in binary and source code form."
+    },
+    {
+      "url": "https://bitbucket.org/berkeleylab/jgi-sparc/src/master/README.md",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T19:54:39.618212+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "berkeleylab/jgi-sparc",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc"
+          },
+          "html": {
+            "href": "https://bitbucket.org/berkeleylab/jgi-sparc"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7B555e087c-b3e2-44e8-8ada-00cc6081bb2c%7D?ts=scala"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/berkeleylab/jgi-sparc.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:berkeleylab/jgi-sparc.git"
+            }
+          ],
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/berkeleylab/jgi-sparc/hooks"
+          }
+        },
+        "name": "JGI-SpaRC",
+        "slug": "jgi-sparc",
+        "description": "SpaRC is an Apache Spark based Read Clustering tool to cluster a large number of DNA/RNA sequences generated from next-generation sequence technologies, including Illumina and PacBio.",
+        "scm": "git",
+        "website": "https://www.biorxiv.org/content/early/2018/01/11/246496",
+        "owner": {
+          "display_name": "Berkeley Lab",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/%7Bf08f8f55-1e91-4390-95b8-ba87d31036ab%7D"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/account/berkeleylab/avatar/"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bf08f8f55-1e91-4390-95b8-ba87d31036ab%7D/"
+            }
+          },
+          "type": "team",
+          "uuid": "{f08f8f55-1e91-4390-95b8-ba87d31036ab}",
+          "username": "berkeleylab"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{f08f8f55-1e91-4390-95b8-ba87d31036ab}",
+          "name": "Berkeley Lab",
+          "slug": "berkeleylab",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/berkeleylab/avatar/?ts=1668816749"
+            },
+            "html": {
+              "href": "https://bitbucket.org/berkeleylab/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/berkeleylab"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "UNTITLED",
+          "uuid": "{6bae1973-bdeb-4206-a30e-c1efdbd4143f}",
+          "name": "Untitled",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/berkeleylab/projects/UNTITLED"
+            },
+            "html": {
+              "href": "https://bitbucket.org/berkeleylab/workspace/projects/UNTITLED"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/berkeleylab/workspace/projects/UNTITLED/avatar/32?ts=1483476071"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2018-01-19T23:07:10.603817+00:00",
+        "updated_on": "2021-10-06T23:23:39.715200+00:00",
+        "size": 266103301,
+        "language": "scala",
+        "uuid": "{555e087c-b3e2-44e8-8ada-00cc6081bb2c}",
+        "mainbranch": {
+          "name": "master",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": false,
+        "has_wiki": true
+      },
+      "readme_content": "# SparkReadClust (SpaRC): a scalable tool for read clustering using Apache Spark\n\nSpaRC supports two use cases, local clustering and global clustering. Local clustering exploits read overlap to cluster them (we recommend using it only for long reads), while global clustering further exploits statistics of multiple samples from the same (metagenome) community. We will demonstrate local clustering using a corrected PacBio genome sequencing dataset for identifying potential contaminants (s3://jgi-ga-public/public_datasets/cleaned.fa.gz). We will demonstrate global clustering using a small 10-sample metagenome dataset compiled from [CAMI2](https://openstack.cebitec.uni-bielefeld.de:8080/swift/v1/CAMISIM_MOUSEGUT/)).\n\n## Requirements:\n\nThe development environment uses the following settings.\n\n1. ``>=``Spark 2.0.1\n2. ``>=``Scala 2.11.8\n3. ``>=``Hadoop 2.7.3\n4. ``>=``JAVA 1.8\n\nPlease edit/use a specific version of build.sbt according to your version of Spark and related software.    \n\n## Prerequisites\n\nSpaRC can be run from a single machine, or from a managed cloud environment. Here we demonstrate how to run it on AWS EMR (assuming aws-cli installed and configured). \n\nLaunching SpaRC on AWS EMR requires a script (aws-launch-sparc.bash) from the repo, so first we need to clone [SpaRC](git clone https://bitbucket.org/berkeleylab/jgi-sparc.git/) into your local computer \n\n```shell\n$ git clone https://bitbucket.org/berkeleylab/jgi-sparc.git/\n$ cd ./jgi-sparc\n$ ./scripts_run_sparc/aws-launch-sparc.bash --help\n<Launch an EMR cluster on AWS --help>\n        --key           Your private EC2 key name (without the .pem), required\n        --notebook_dir  The S3 path to mount on the master node, required.\n        --logs          The S3 path to keep EMR bootstrap, required.\n        --master        EMR master node instance type. Default: r5.xlarge\n        --node          EMR slave node instance type. Default: r4.2xlarge\n        --size          The number of slave nodes. Default: 2\n        --volume        Disk capacity(GB) for every node. Default: 100\n        --price         The max price you\\'d like to provide for slave node on spot node. Default: 0.6\n        --release       EMR version. Default: emr-5.17.0\n        --jupyter       Whether or not you want to use Jupyter environment<shell|notebook> to run SpaRC. true or false, default: true\nExample: ./scripts_run_sparc/aws-launch-sparc.bash --master r5.xlarge --node r4.2xlarge --size 2 --volume 100  --price 0.6 --release emr-5.17.0 --key KEYNAME --jupyter true  --logs s3://SPARCLOGS --notebook_dir s3://SPARCNOTEBOOKS\n```\n\nThe above example launches a cluster and if successful, print out the cluster-id. Wait a few minutes until the cluster is up, then get the master node IP using \"aws emr list-instances --cluster-id XXXX\". Now let's hop on the master node and run SpaRC!\n\n```shell\n$ ssh -i \"EC2 key with .pem\" -L 8888:localhost:8888 hadoop@XXXX (master node IP)\n$ If you have jupyter enabled, it is available at localhost:8888 (in client browser)\n```\n\n## Preparing INPUT\n\n### Use case #1, local clustering on a PacBio genome sequencing dataset. \n\ns3://SPARCNOTEBOOKS is mounted to /mnt/SPARCNOTEBOOKS on the master node. Now let's copy the raw input data <.fasta|.fastq|.seq> there. \n\n```shell\n$ aws s3 cp s3://jgi-ga-public/public_datasets/cleaned.fa.gz /mnt/SPARCNOTEBOOKS\n$ gzip -d /mnt/SPARCNOTEBOOKS/cleaned.fa.gz \n```\n\nFor .fa.gz with sequences spanning muiltple lines, re-format them into single lines:\n\n```shell\n$ awk '/^>/&&NR>1{print \"\";}{ printf \"%s\",/^>/ ? $0\"\\t\":$0 }'  /mnt/SPARCNOTEBOOKS/cleaned.fa > /mnt/SPARCNOTEBOOKS/cleaned1line.fa\n```\n\n### Use case #2. Global clusterng with 10 metagenome samples\n\n```shell\n$ aws s3 cp s3://jgi-ga-public/public_datasets/CAMI210samples /mnt/SPARCNOTEBOOKS/ \n```\n\n## Run SpaRC in batch mode\n\nEdit the config_local.txt file before running the following pipeline:\n\n```shell\n$ cd /mnt\n$ git clone https://bitbucket.org/berkeleylab/jgi-sparc.git/\n$ cd ./jgi-sparc\n$ ./scripts_run_sparc/run-sparc.sh --mode cluster --input /mnt/SPARCNOTEBOOKS/INPUTFILE --config config_local.txt --module All\n```\n\n**Note:**\n\n1. **--mode:** Deployment mode<single|cluster> is required, for AWS EMR set it to cluster mode.\n2. **--input:**  Input file path in master node is required, SpaRC supports <.fasta|.fastq|.seq>.\n3. **--config** We provide two examples for CONFIG.txt: config_local.txt and config_global.txt.\n3. **--module** Module should be run <All|Preprocess|KmerMapReads|MinimizerMapReads|GraphGen|GraphLPA|CCAddSeq>,All means run all modules in turn, Required.\n\n## Logs and results\n\nSame as the input path there will be 2 files: logs and result.\n\n**logs** important logs are prefixed with \"AAAA\":\n\n```shell\n    $  grep  \"AAAA\" ....\n    the result is like below:\n    $ AAAA number of reads: \n    $ AAAA number of cluster:\n    $ AAAA ......\n```\n\n**result** is a tsv text file: readsID \\t clusterID\n\n## Terminate SpaRC EMR cluster\n\nIf everything goes well, the cluster can be terminated, all files should have been automatically saved to s3://SPARCNOTEBOOKS/result\n\n# License\n\nSpaRC  Copyright (c) 2018, The Regents of the University of California, through Lawrence Berkeley National Laboratory (subject to receipt of any required approvals from the U.S. Dept. of Energy).  All rights reserved.\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n (1) Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.\n (2) Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.\n (3) Neither the name of the University of California, Lawrence Berkeley National Laboratory, U.S. Dept. of Energy nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\nYou are under no obligation whatsoever to provide any bug fixes, patches, or upgrades to the features, functionality or performance of the source code (\"Enhancements\") to anyone; however, if you choose to make your Enhancements available either publicly, or directly to Lawrence Berkeley National Laboratory, without imposing a separate written license agreement for such Enhancements, then you hereby grant the following license: a  non-exclusive, royalty-free perpetual license to install, use, modify, prepare derivative works, incorporate into other computer software, distribute, and sublicense such enhancements or derivative works thereof, in binary and source code form."
+    }
+  ]
+}

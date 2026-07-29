@@ -1,0 +1,106 @@
+{
+  "case_id": "homer__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/homer/cmd/4.11",
+    "created_at": "2025-04-02T11:47:06.395577",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:44:55.340634",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/homer/cmd/4.11",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "homer",
+      "type": "cmd",
+      "version": [
+        "4.11"
+      ],
+      "label": [
+        "homer"
+      ],
+      "links": [],
+      "webpage": [
+        "http://homer.ucsd.edu/homer/index.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Software for motif discovery and next generation sequencing analysis."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "wget",
+        "unzip"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/homer/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/homer/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU General Public v3 (GPLv3)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/homer/cmd/4.11"
+  },
+  "evidence": [
+    {
+      "url": "http://homer.ucsd.edu/homer/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:52:39.396293+00:00",
+      "content": "HOMER (Hypergeometric Optimization of Motif EnRichment) is\n            a suite of tools for motif discovery and next-gen sequencing\n            analysis.  It is a collection of command line programs\n            for UNIX-style operating systems written mostly in Perl and\n            C++, although some functionality requires additional tools\n            to be installed as well (e.g. samtools, R, etc.). HOMER was\n            primarily written as a\nde\n              novo\nmotif discovery algorithm and is well suited\n            for finding 8-20 bp motifs in large scale genomics\n            data.  HOMER contains many useful tools for analyzing\n            ChIP-Seq, GRO-Seq, RNA-Seq, DNase-Seq, Hi-C and numerous\n            other types of functional genomics sequencing data sets.\n## News\n(07-16-2024)\n\n                                                          HOMER2 - new\n                                                          version\n                                                          (v5.1).\n                                                          Improvements\n                                                          to some\n                                                          command\n                                                          structure,\n                                                          documentation,\n                                                          data/annotation\n                                                          updates.\n(04-25-2024)\n                                                          HOMER2 - new\n                                                          version (v5).\n                                                          Added\n                                                          additional\n                                                          support for\n                                                          positional\n                                                          sequence\n                                                          analysis,\n                                                          including\n                                                          expanded\n                                                          options for\n                                                          background\n                                                          sequence\n                                                          selection and\n                                                          modeling and\n                                                          variant\n                                                          analysis. For\n                                                          more\n                                                          information on\n                                                          these updates,\n                                                          see the\n[HOMER2](homer2.html)\npage.\n(10-24-2019)\n                                                          New version\n                                                          (v4.11) Added\n                                                          routines for\n                                                          csRNA-seq\n                                                          (TSS)\n                                                          analysis.\n                                                          Documentation\n                                                          is\n[here](ngs/csRNAseq/index.html)\n,\n                                                          paper\n[here](https://genome.cshlp.org/content/early/2019/10/24/gr.253492.119.abstract)\n.\n(10-24-2019)\n                                                          Updated\n                                                          genome-wide\n                                                          motif\n                                                          prediction\n                                                          tracks (see\n                                                          below)\n(04-01-2019)\n                                                          Check out\n[Metascape](http://metascape.org/gp/index.html#/main/step1)\nfor\n                                                          gene\n                                                          enrichment and\n                                                          functional\n                                                          analysis (\n[paper](https://www.nature.com/articles/s41467-019-09234-6)\n).\n[Old News](oldNews.html)\n## Program Download\n[Download\n\n                Page](download.html)\n- Get the latest version of HOMER\n                      (Distributed under\n[GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html)\n)\nSupported\n\n                        Organisms:\nMost HOMER tools will work\n                      with any FASTA or GTF file, however, additional\n                      annotation support is included/available for Human\n                      (hg18, hg19, hg38), Mouse (mm8, mm9, mm10), Rat\n                      (rn4, rn5, rn6), Frog (xenTro2, xenTro3),\n                      Zebrafish (danRer7), Drosophila (dm3), C elegans\n                      (ce6, ce10), S. cerevisiae (sacCer2, sacCer3),\n                      pombe (ASM294v1), Arabidopsis (tair10), Rice\n                      (msu6).\n## Using HOMER\nIntroduction to\n                  HOMER\n_Duff_\n-sponsored Tutorials\n## Primary Motif Data\n#### HOMER Known Motifs - Genome-wide predictions and UCSC\n                Track\n####\n#### Data included in HOMER that may be useful for other\n                purposes\n## Credits\nHOMER was developed\n              primarily by Chris Benner, with significant contributions\n              and suggestions by Sven Heinz, Max Chang, Kasey Hutt, Yin\n              Lin, Gene Hsiao, Fernando Alcalde, Josh Stender, Amy\n              Sullivan, Nathan Spann, Ivan Garcia-Bassets, Michael Lam,\n              Michael Rehli, Sascha Duttke, and many others. \n              Initial supervision for the project was provided by\n              Professors Christopher K. Glass and Shankar Subramaniam.\nDevelopment of HOMER is carried out in the\n[Benner Lab at UCSD](http://homer.ucsd.edu/BennerLab/)\n, and has\n              been previously been developed in the\n[Integrative Genomics and\n                Bioinformatics Core](https://www.salk.edu/science/core-facilities/integrative-genomics-and-bioinformatics-core/)\nat the\n[Salk Institute](http://www.salk.edu/)\nand the\n[Glass\n\n                Lab at UCSD](http://glasslab.ucsd.edu/)\n.\nIf you use HOMER in your research, generally it is\n              appropriate to cite the following paper:\nHeinz\n\n                  S, Benner C, Spann N, Bertolino E et al.\nSimple Combinations of\n                  Lineage-Determining Transcription Factors Prime\n                  cis-Regulatory Elements Required for Macrophage and B\n                  Cell Identities.\nMol Cell\n2010 May 28;38(4):576-589. PMID:\n[20513432](http://www.ncbi.nlm.nih.gov/sites/entrez?Db=Pubmed&term=20513432[UID])\nFor certain specialized analysis, it may be\n              more appropriate to cite one of the following papers:\ncsRNA-seq/TSS analysis: PMID:\n[31649059](https://pubmed.ncbi.nlm.nih.gov/31649059/)\n,\n                Hi-C: PMID:\n[30146161](https://www.ncbi.nlm.nih.gov/pubmed/30146161)\n, PMID:\n[26417104](https://www.ncbi.nlm.nih.gov/pubmed/26417104)\n,\n                PMID:\n[23064439](https://www.ncbi.nlm.nih.gov/pubmed/23064439)\n,\n                GRO-seq: PMID:\n[21572438](https://www.ncbi.nlm.nih.gov/pubmed/21572438)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/homer/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:52:41.568795+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nhomer\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nhomer\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nhomer\n:\n<\ntag\n>\n(see\n[homer/tags](https://quay.io/repository/biocontainers/homer?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/homer/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/homer/README.html)"
+    }
+  ]
+}

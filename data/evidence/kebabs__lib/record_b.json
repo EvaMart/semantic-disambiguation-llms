@@ -1,0 +1,306 @@
+{
+  "case_id": "kebabs__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-kebabs/lib/1.36.0,bioconda_recipes/bioconductor-kebabs/lib/1.40.0,bioconductor/kebabs/lib/1.41.0,bioconductor/kebabs/lib/1.45.0",
+    "data": {
+      "name": "bioconductor-kebabs",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.40.0",
+        "1.36.0",
+        "1.41.0",
+        "1.45.0"
+      ],
+      "label": [
+        "kebabs",
+        "bioconductor-kebabs"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/UBod/kebabs",
+        "https://bioconductor.org/packages/3.18/bioc/html/kebabs.html",
+        "https://bioconductor.org/packages/3.20/bioc/html/kebabs.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/kebabs_1.40.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-kebabs/bioconductor-kebabs_1.36.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-kebabs/bioconductor-kebabs_1.40.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/kebabs_1.36.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/kebabs_1.40.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/kebabs/kebabs_1.40.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/kebabs/kebabs_1.36.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/kebabs_1.36.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/kebabs",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/kebabs_1.40.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-kebabs/bioconductor-kebabs_1.36.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-kebabs/bioconductor-kebabs_1.40.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/kebabs_1.40.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/kebabs_1.36.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/kebabs/kebabs_1.40.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/kebabs/kebabs_1.36.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/kebabs_1.36.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The package provides functionality for kernel-based analysis of DNA, RNA, and amino acid sequences via SVM-based methods. As core functionality, kebabs implements following sequence kernels: spectrum kernel, mismatch kernel, gappy pair kernel, and motif kernel. Apart from an efficient implementation of standard position-independent functionality, the kernels are extended in a novel way to take the position of patterns into account for the similarity measure. Because of the flexibility of the kernel formulation, other kernels like the weighted degree kernel or the shifted weighted degree kernel with constant weighting of positions are included as special cases. An annotation-specific variant of the kernels uses annotation information placed along the sequence together with the patterns in the sequence.  The package allows for the generation of a kernel matrix or an explicit feature representation in dense or sparse format for all available kernels which can be used with methods implemented in other R packages. With focus on SVM-based methods, kebabs provides a framework which simplifies the usage of existing SVM implementations in kernlab, e1071, and LiblineaR. Binary and multi-class classification as well as regression tasks can be used in a unified way without having to deal with the different functions, parameters, and formats of the selected SVM. As support for choosing hyperparameters, the package provides cross validation - including grouped cross validation, grid search and model selection functions. For easier biological interpretation of the results, the package computes feature weights for all SVMs and prediction profiles which show the contribution of individual sequence positions to the prediction result and indicate the relevance of sequence sections for the learning result and the underlying biological functions.",
+        "The package provides functionality for kernel-based analysis of DNA, RNA, and amino acid sequences via SVM-based methods. As core functionality, kebabs implements following sequence kernels: spectrum kernel, mismatch kernel, gappy pair kernel, and motif kernel. Apart from an efficient implementation of standard position-independent functionality, the kernels are extended in a novel way to take the position of patterns into account for the similarity measure. Because of the flexibility of the kernel formulation, other kernels like the weighted degree kernel or the shifted weighted degree kernel with constant weighting of positions are included as special cases. An annotation-specific variant of the kernels uses annotation information placed along the sequence together with the patterns in the sequence. The package allows for the generation of a kernel matrix or an explicit feature representation in dense or sparse format for all available kernels which can be used with methods implemented in other R packages. With focus on SVM-based methods, kebabs provides a framework which simplifies the usage of existing SVM implementations in kernlab, e1071, and LiblineaR. Binary and multi-class classification as well as regression tasks can be used in a unified way without having to deal with the different functions, parameters, and formats of the selected SVM. As support for choosing hyperparameters, the package provides cross validation - including grouped cross validation, grid search and model selection functions. For easier biological interpretation of the results, the package computes feature weights for all SVMs and prediction profiles which show the contribution of individual sequence positions to the prediction result and indicate the relevance of sequence sections for the learning result and the underlying biological functions."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "LiblineaR",
+        "kernlab",
+        "r-apcluster",
+        "grDevices",
+        "r-e1071",
+        "methods",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "Matrix (>= 1.5-0)",
+        "e1071",
+        "apcluster",
+        "bioconductor-iranges >=2.40.0,<2.41.0",
+        "utils",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "bioconductor-biostrings >=2.74.0,<2.75.0",
+        "XVector (>= 0.7.3)",
+        "bioconductor-xvector >=0.42.0,<0.43.0",
+        "graphics",
+        "bioconductor-biostrings >=2.70.0,<2.71.0",
+        "r-kernlab",
+        "r-liblinear",
+        "stats",
+        "Biostrings (>= 2.35.5)",
+        "bioconductor-xvector >=0.46.0,<0.47.0",
+        "R (>= 3.3.0)",
+        "S4Vectors (>= 0.27.3)",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "r-rcpp >=0.11.2",
+        "r-base",
+        "r-matrix >=1.5-0",
+        "Rcpp (>= 0.11.2)"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-kebabs/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-kebabs/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL (>= 2.1)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Ulrich Bodenhofer",
+          "email": "ulrich@bodenhofer.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Johannes Palme",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "kebabs"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/UBod/kebabs",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:35:41.950017+00:00",
+      "repo_metadata": {
+        "id": 133505139,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMzM1MDUxMzk=",
+        "name": "kebabs",
+        "full_name": "UBod/kebabs",
+        "private": false,
+        "owner": {
+          "login": "UBod",
+          "id": 7002430,
+          "node_id": "MDQ6VXNlcjcwMDI0MzA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7002430?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/UBod",
+          "html_url": "https://github.com/UBod",
+          "followers_url": "https://api.github.com/users/UBod/followers",
+          "following_url": "https://api.github.com/users/UBod/following{/other_user}",
+          "gists_url": "https://api.github.com/users/UBod/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/UBod/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/UBod/subscriptions",
+          "organizations_url": "https://api.github.com/users/UBod/orgs",
+          "repos_url": "https://api.github.com/users/UBod/repos",
+          "events_url": "https://api.github.com/users/UBod/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/UBod/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/UBod/kebabs",
+        "description": "R package for kernel-based analysis of biological sequences",
+        "fork": false,
+        "url": "https://api.github.com/repos/UBod/kebabs",
+        "forks_url": "https://api.github.com/repos/UBod/kebabs/forks",
+        "keys_url": "https://api.github.com/repos/UBod/kebabs/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/UBod/kebabs/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/UBod/kebabs/teams",
+        "hooks_url": "https://api.github.com/repos/UBod/kebabs/hooks",
+        "issue_events_url": "https://api.github.com/repos/UBod/kebabs/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/UBod/kebabs/events",
+        "assignees_url": "https://api.github.com/repos/UBod/kebabs/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/UBod/kebabs/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/UBod/kebabs/tags",
+        "blobs_url": "https://api.github.com/repos/UBod/kebabs/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/UBod/kebabs/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/UBod/kebabs/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/UBod/kebabs/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/UBod/kebabs/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/UBod/kebabs/languages",
+        "stargazers_url": "https://api.github.com/repos/UBod/kebabs/stargazers",
+        "contributors_url": "https://api.github.com/repos/UBod/kebabs/contributors",
+        "subscribers_url": "https://api.github.com/repos/UBod/kebabs/subscribers",
+        "subscription_url": "https://api.github.com/repos/UBod/kebabs/subscription",
+        "commits_url": "https://api.github.com/repos/UBod/kebabs/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/UBod/kebabs/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/UBod/kebabs/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/UBod/kebabs/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/UBod/kebabs/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/UBod/kebabs/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/UBod/kebabs/merges",
+        "archive_url": "https://api.github.com/repos/UBod/kebabs/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/UBod/kebabs/downloads",
+        "issues_url": "https://api.github.com/repos/UBod/kebabs/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/UBod/kebabs/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/UBod/kebabs/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/UBod/kebabs/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/UBod/kebabs/labels{/name}",
+        "releases_url": "https://api.github.com/repos/UBod/kebabs/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/UBod/kebabs/deployments",
+        "created_at": "2018-05-15T11:18:47Z",
+        "updated_at": "2026-05-13T13:13:57Z",
+        "pushed_at": "2026-05-13T13:08:31Z",
+        "git_url": "git://github.com/UBod/kebabs.git",
+        "ssh_url": "git@github.com:UBod/kebabs.git",
+        "clone_url": "https://github.com/UBod/kebabs.git",
+        "svn_url": "https://github.com/UBod/kebabs",
+        "homepage": "http://www.bioinf.jku.at/software/kebabs/",
+        "size": 2367,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 1
+      },
+      "readme_content": "# KeBABS - An R Package for Kernel-Based Analysis of Biological Sequences\nThe 'kebabs' package provides functionality for kernel based analysis of biological sequences via Support Vector Machine (SVM) based methods. Biological sequences include DNA, RNA, and amino acid (AA) sequences. Sequence kernels define similarity measures between sequences. The package implements some of the most important kernels for sequence analysis in a very flexible and efficient way and extends the standard position-independent functionality of these kernels in a novel way to take the position of patterns in the sequences into account for the similarity measure.\n\nAlthough the package is maintained by Ulrich Bodenhofer, the package itself\nhas been implemented by Johannes Palme.\n\n## Installation\n\nThe package can be installed from\n[Bioconductor](https://bioconductor.org/). Therefore, the the simplest way to install the package is to enter\n```\nif (!require(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\n\nBiocManager::install(\"kebabs\")\n```\ninto your R session. If, for what reason ever, you prefer to install the package manually, follow the instructions in the [user manual](https://bioconductor.org/packages/release/bioc/vignettes/kebabs/inst/doc/kebabs.pdf).\n\n## User support\n\nIf you encounter any issues or if you have any question that might be of interest also for other users, before writing a private message to the package developers/maintainers, please create an issue in this repository and also consider posting on [Bioconductor Support](https://support.bioconductor.org/) or on [StackOverflow](https://stackoverflow.com/). For other matters regarding the package, please contact the package author(s).\n\n## Citing this package\n\nIf you use this package for research that is published later, you are kindly asked to cite it as follows:\n\n- J. Palme, S. Hochreiter, and U. Bodenhofer (2015). KeBABS: an R package for kernel-based analysis of biological sequences. *Bioinformatics* **31**:2574-2576. DOI: [10.1093/bioinformatics/btv176](http://doi.org/10.1093/bioinformatics/btv176)"
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/kebabs.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:43.418884+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[kebabs](/packages/kebabs/)\n.\n## Kernel-Based Analysis Of Biological Sequences\n**Bioconductor version:**\n3.18\nThe package provides functionality for kernel-based analysis of DNA, RNA, and amino acid sequences via SVM-based methods. As core functionality, kebabs implements following sequence kernels: spectrum kernel, mismatch kernel, gappy pair kernel, and motif kernel. Apart from an efficient implementation of standard position-independent functionality, the kernels are extended in a novel way to take the position of patterns into account for the similarity measure. Because of the flexibility of the kernel formulation, other kernels like the weighted degree kernel or the shifted weighted degree kernel with constant weighting of positions are included as special cases. An annotation-specific variant of the kernels uses annotation information placed along the sequence together with the patterns in the sequence. The package allows for the generation of a kernel matrix or an explicit feature representation in dense or sparse format for all available kernels which can be used with methods implemented in other R packages. With focus on SVM-based methods, kebabs provides a framework which simplifies the usage of existing SVM implementations in kernlab, e1071, and LiblineaR. Binary and multi-class classification as well as regression tasks can be used in a unified way without having to deal with the different functions, parameters, and formats of the selected SVM. As support for choosing hyperparameters, the package provides cross validation - including grouped cross validation, grid search and model selection functions. For easier biological interpretation of the results, the package computes feature weights for all SVMs and prediction profiles which show the contribution of individual sequence positions to the prediction result and indicate the relevance of sequence sections for the learning result and the underlying biological functions.\n**Author:**\nJohannes Palme\n**Maintainer:**\nUlrich Bodenhofer <bodenhofer at bioinf.jku.at>\n**Citation (from within R, entercitation(\"kebabs\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"kebabs\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"kebabs\")\nKeBABS - An R Package for Kernel Based Analysis of Biological Sequences\n[PDF](../vignettes/kebabs/inst/doc/kebabs.pdf)\n[R Script](../vignettes/kebabs/inst/doc/kebabs.R)\nReference Manual\n[PDF](../manuals/kebabs/man/kebabs.pdf)\nNEWS\n[Text](../news/kebabs/NEWS)\n### Details\nbiocViews\n[Classification](../../BiocViews.html#___Classification)\n,\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[Regression](../../BiocViews.html#___Regression)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[SupportVectorMachine](../../BiocViews.html#___SupportVectorMachine)\nVersion\n1.36.0\nIn Bioconductor since\nBioC 3.0 (R-3.1) (9.5 years)\nLicense\nGPL (>= 2.1)\nDepends\nR (>= 3.3.0),\n[Biostrings](../../bioc/html/Biostrings.html)\n(>= 2.35.5), kernlab\nImports\nmethods, stats, Rcpp (>= 0.11.2), Matrix (>= 1.5-0),\n[XVector](../../bioc/html/XVector.html)\n(>= 0.7.3),\n[S4Vectors](../../bioc/html/S4Vectors.html)\n(>= 0.27.3), e1071, LiblineaR, graphics, grDevices, utils, apcluster\nSystem Requirements\nURL\n[http://www.bioinf.jku.at/software/kebabs/](http://www.bioinf.jku.at/software/kebabs/)\n[https://github.com/UBod/kebabs](https://github.com/UBod/kebabs)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/kebabs.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:45.372016+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[kebabs](/packages/kebabs/)\n.\n## Kernel-Based Analysis of Biological Sequences\n**Bioconductor version:**\n3.20\nThe package provides functionality for kernel-based analysis of DNA, RNA, and amino acid sequences via SVM-based methods. As core functionality, kebabs implements following sequence kernels: spectrum kernel, mismatch kernel, gappy pair kernel, and motif kernel. Apart from an efficient implementation of standard position-independent functionality, the kernels are extended in a novel way to take the position of patterns into account for the similarity measure. Because of the flexibility of the kernel formulation, other kernels like the weighted degree kernel or the shifted weighted degree kernel with constant weighting of positions are included as special cases. An annotation-specific variant of the kernels uses annotation information placed along the sequence together with the patterns in the sequence. The package allows for the generation of a kernel matrix or an explicit feature representation in dense or sparse format for all available kernels which can be used with methods implemented in other R packages. With focus on SVM-based methods, kebabs provides a framework which simplifies the usage of existing SVM implementations in kernlab, e1071, and LiblineaR. Binary and multi-class classification as well as regression tasks can be used in a unified way without having to deal with the different functions, parameters, and formats of the selected SVM. As support for choosing hyperparameters, the package provides cross validation - including grouped cross validation, grid search and model selection functions. For easier biological interpretation of the results, the package computes feature weights for all SVMs and prediction profiles which show the contribution of individual sequence positions to the prediction result and indicate the relevance of sequence sections for the learning result and the underlying biological functions.\n**Author:**\nJohannes Palme [aut], Ulrich Bodenhofer [aut,cre]\n**Maintainer:**\nUlrich Bodenhofer <ulrich at bodenhofer.com>\n**Citation (from within R, entercitation(\"kebabs\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"kebabs\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"kebabs\")\nKeBABS - An R Package for Kernel Based Analysis of Biological Sequences\n[PDF](../vignettes/kebabs/inst/doc/kebabs.pdf)\n[R Script](../vignettes/kebabs/inst/doc/kebabs.R)\nReference Manual\n[PDF](../manuals/kebabs/man/kebabs.pdf)\nNEWS\n[Text](../news/kebabs/NEWS)\n### Details\nbiocViews\n[Classification](../../BiocViews.html#___Classification)\n,\n[Clustering](../../BiocViews.html#___Clustering)\n,\n[Regression](../../BiocViews.html#___Regression)\n,\n[Software](../../BiocViews.html#___Software)\n,\n[SupportVectorMachine](../../BiocViews.html#___SupportVectorMachine)\nVersion\n1.40.0\nIn Bioconductor since\nBioC 3.0 (R-3.1) (10.5 years)\nLicense\nGPL (>= 2.1)\nDepends\nR (>= 3.3.0),\n[Biostrings](../../bioc/html/Biostrings.html)\n(>= 2.35.5),\n[kernlab](http://cran.rstudio.com/web/packages/kernlab/index.html)\nImports\nmethods, stats,\n[Rcpp](http://cran.rstudio.com/web/packages/Rcpp/index.html)\n(>= 0.11.2),\n[Matrix](http://cran.rstudio.com/web/packages/Matrix/index.html)\n(>= 1.5-0),\n[XVector](../../bioc/html/XVector.html)\n(>= 0.7.3),\n[S4Vectors](../../bioc/html/S4Vectors.html)\n(>= 0.27.3),\n[e1071](http://cran.rstudio.com/web/packages/e1071/index.html)\n,\n[LiblineaR](http://cran.rstudio.com/web/packages/LiblineaR/index.html)\n, graphics, grDevices, utils,\n[apcluster](http://cran.rstudio.com/web/packages/apcluster/index.html)\nSystem Requirements\nURL\n[https://github.com/UBod/kebabs](https://github.com/UBod/kebabs)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/kebabs",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T19:35:47.796224+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-kebabs/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:48.313971+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nkebabs\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nkebabs\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nkebabs\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nkebabs\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nkebabs\n:\n<\ntag\n>\n(see\n[bioconductor-kebabs/tags](https://quay.io/repository/biocontainers/bioconductor-kebabs?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-kebabs/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-kebabs/README.html)"
+    }
+  ]
+}

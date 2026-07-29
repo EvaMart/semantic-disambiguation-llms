@@ -1,0 +1,121 @@
+{
+  "case_id": "sbw__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/sbw/app/None",
+    "created_at": "2025-04-02T12:37:35.264679",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:06:38.247037",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/sbw/app/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "sbw",
+      "type": "app",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SBW"
+      ],
+      "links": [],
+      "webpage": [
+        "http://sbw.sourceforge.net/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "An open source framework connecting heterogeneous software application components-written in diverse programming languages and running on different platforms-to communicate and use each others' capabilities via a fast binary encoded-message system."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://sbw.sourceforge.net/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "hsauro@u.washington.edu",
+          "maintainer": false,
+          "url": "https://kkimlab.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Biology",
+          "uri": "http://edamontology.org/topic_3070"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Systems biology",
+          "uri": "http://edamontology.org/topic_2259"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Network simulation",
+          "uri": "http://edamontology.org/operation_3562"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a8110e2f3aa0b3b8e2b"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/sbw/app/None"
+  },
+  "evidence": [
+    {
+      "url": "http://sbw.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:58:54.417256+00:00",
+      "content": "SBW messages come in four flavours:\n* Send Messages\n* Call Messages - blocking messages\n* Reply Messages\n* Error Messages\nCall/Send Message Format\nReply Message Format\nError Message Format\nData Types\nSBW supports seven basic data types:\nbyte, boolean, integer (32-bit), double (64 bit), string, array and list\nEach data type is proceeded by a type type to indicate the type of data that follows. For example the data type\n_byte,_\nactually comprises of two bytes, one byte to indicate that the following type is a byte and the data byte itself. Boolean types are represented in exactly the same way as a byte type, the value of the byte when set to zero represents\n_false_\nand a value of one\n_true_\n.\nInteger and double data types have the following structures.\nThe string data type has the following structure. The string itself is made up of an unsigned 32-bit integer denoting the number of bytes in the string. The remainder of the data consists of the sequence of characters that make up the string which is also null terminated.\nArrays are multi-dimensional objects of arbitrary size containing homogeneous data. Arrays start with a header made up of one byte indicating the data type stored in the array, and an integer indicating the number of dimensions, followed by a sequence of integers, one for each dimension, denoting the number of elements in each dimension. The header is therefore (2 + 4 + 4d) bytes long, where d equals the number of dimensions of the array. Array access can be optimized at the module if it is known that the data type has a fixed size. This is especially the case for simple types such as integers and doubles. In these cases, the application can carry out block copies of the data in order to greatly improve performance. The array type has the following structure:\nLists are recursively defined structures for storing heterogeneous data. This means that lists can be used to store other lists which allows complex relationships to be represented. A list is a much simpler structure that an array. A list starts with a list type byte, followed by a 32-bit integer indicating the number of items in the list. Each items in the list can be any of the data types previously described, including a list. The list type has the following structure.\nThis simple binary protocoll has been implemented in language bindings available for every major programming language."
+    }
+  ]
+}

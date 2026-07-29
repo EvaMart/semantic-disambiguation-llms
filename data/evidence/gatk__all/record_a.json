@@ -1,0 +1,145 @@
+{
+  "case_id": "gatk__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/gatk/suite/4.x",
+    "created_at": "2025-04-02T11:58:39.599083",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:28:52.564586",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/gatk/suite/4.x",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "gatk",
+      "type": "suite",
+      "version": [
+        "4.x"
+      ],
+      "label": [
+        "GATK"
+      ],
+      "links": [],
+      "webpage": [
+        "https://software.broadinstitute.org/gatk/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The Genome Analysis Toolkit (GATK) is a set of bioinformatic tools for analyzing high-throughput sequencing (HTS) and variant call format (VCF) data. The toolkit is well established for germline short variant discovery from whole genome and exome sequencing data. GATK4 expands functionality into copy number and somatic analyses and offers pipeline scripts for workflows.  \n\nVersion 4 (GATK4) is open-source at https://github.com/broadinstitute/gatk."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "gatk",
+        "Sequencing",
+        "Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://software.broadinstitute.org/gatk/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Support Forum",
+          "email": null,
+          "maintainer": false,
+          "url": "https://gatkforums.broadinstitute.org/gatk",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Polymorphism detection",
+          "uri": "http://edamontology.org/operation_3202"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/operation_2403"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8282710e2f3aa0b3b7996"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/gatk/suite/4.x"
+  },
+  "evidence": [
+    {
+      "url": "https://software.broadinstitute.org/gatk/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:37:07.646922+00:00",
+      "content": "### A genomic analysis toolkit focused on variant discovery.\nThe GATK is the industry standard for identifying SNPs and indels in germline DNA and RNAseq data. Its scope is now expanding to include somatic short variant calling, and to tackle copy number (CNV) and structural variation (SV). In addition to the variant callers themselves, the GATK also includes many utilities to perform related tasks such as processing and quality control of high-throughput sequencing data, and bundles the popular Picard toolkit.\nThese tools were primarily designed to process exomes and whole genomes generated with Illumina sequencing technology, but they can be adapted to handle a variety of other technologies and experimental designs. And although it was originally developed for human genetics, the GATK has since evolved to handle genome data from any organism, with any level of ploidy.\n### The industry-standard GATK Best Practices\nWhen you're isolating DNA in the lab, you don't treat the work like isolated, disconnected tasks. Every task is a step in a well-documented protocol, carefully developed to optimize yield, purity and to ensure reproducibility as well as consistency across all samples and experiments. We believe working with the sequencing data should be treated in the same thorough manner.\nThat's why GATK comes with complete reads-to-results\n[Best Practices](/hc/articles/360035894751)\nworkflow recommendations, battle-tested in production at the Broad Institute and optimized to produce the most accurate results with the most computational efficiency.\nGATK4 includes Best Practices workflows for all major classes of variants for genomic analysis in gene panels, exomes and whole genomes. In addition to the industry standard GATK Best Practices workflow for germline short variant discovery, GATK4 offers Best Practices workflows for somatic short variants, somatic and germline copy number variants, and structural variation discovery tools are in active development.\n### Platform and requirements\nThe GATK is designed to run on Linux and other POSIX-compatible platforms, which includes MacOS X. Windows systems are not supported. The major system requirement is Java 1.8; some tools have additional R or Python dependencies. We recommend using Docker containers for ease of deployment; an official docker container is available on Dockerhub. If you prefer to run the software directly, see the\n[Download](https://github.com/broadinstitute/gatk/releases)\nsection for download and installation instructions.\nIn addition to supporting traditional compute environments such as local clusters, the next generation of GATK tools has been engineered to also play well with cloud environments and to leverage Spark architectures wherever possible. See the\n[Pipelining Options documentation](/hc/articles/360035889771)\nfor more information on supported platforms and available optimizations.\n### So what's in the can?\nAt the heart of the GATK is an industrial-strength infrastructure and engine that handle data access, conversion and traversal, as well as high-performance computing features. This includes parallelization using Apache Spark and optimized usage of cloud infrastructure. On top of that lives a rich ecosystem of specialized tools that you can use out of the box, individually or chained into scripted workflows, to perform anything from simple data diagnostics to complex reads-to-variants analyses. See the\n[Tool Docs](/hc/categories/360002369672)\nfor a complete list of tools and their capabilities.\nStarting in GATK4, the GATK executable also bundles the popular Picard toolkit for manipulation and quality control of high-throughput sequencing data. All Picard tools are now available directly from the GATK command-line, with a harmonized command syntax and consolidated user guide.\n### GATK4 is open-source under a BSD 3-clause \"New\" or \"Revised\" license\n#### **Overview**\n[As described on Github](https://github.com/broadinstitute/gatk/)\n, it is a permissive license similar to the BSD 2-Clause License, but with a 3rd clause that prohibits others from using the name of the project or its contributors to promote derived products without written consent.\nThe full text of the license can be viewed\n[here](https://github.com/broadinstitute/gatk/blob/master/LICENSE.TXT)\n.\n* ### Permissions\n* __Commercial use\n* __Modification\n* __Distribution\n* __Private use\n* ### Limitations\n* __Liability\n* __Warranty\n* ### Conditions\n* __License and copyright notice\n### Don't panic! Help is at hand\nThe GATK has a reputation for being wicked complicated, and it's not entirely undeserved. With great power\n      comes great responsibility complexity... But we're here to help.\nThe toolkit comes with extensive\n[documentation](https://gatk.zendesk.com/hc/en-us/categories/360002302312)\nabout\n[the tools\n        themselves](https://gatk.zendesk.com/hc/en-us/categories/360002369672)\n, the underlying\n[algorithms](https://gatk.zendesk.com/hc/en-us/sections/360007226771)\n, and a lot of information about how to apply them to your data for\n      best results. For the major use cases, we provide\n[best-practice workflow\n        recommendations](https://gatk.zendesk.com/hc/en-us/sections/360007226651)\nthat describe how to chain the tools together into processing and analysis\n      pipelines. This documentation is further enriched by a regularly updated collection of\n[frequently asked questions](https://gatk.zendesk.com/hc/en-us/sections/360007226611)\nand\n[troubleshooting recommendations](https://gatk.zendesk.com/hc/en-us/sections/360007226791)\n, a\n[glossary](https://gatk.zendesk.com/hc/en-us/sections/360007134392)\nof technical terms, and\n[tutorials](https://gatk.zendesk.com/hc/en-us/sections/360007226631)\nthat explain step by step\n      how to run the tools and apply our workflow recommendations.\n### Need more? We have more\nBe sure to check out the\n[presentations](https://gatk.zendesk.com/hc/en-us/sections/360007134472)\nfrom our recurring workshop series. In addition to the slide decks, we provide recordings of the workshops\n      that we hold at the Broad; you can view them on the Broad website or on the Broad education channels on\n      YouTube and iTunesU.\nFinally, if you've exhausted all these avenues and still haven't found the answer to your question, check out\n      the\n[forum](https://gatk.zendesk.com/hc/en-us/community/topics)\n! You may find that others have\n      run into the same problem and that the solution has already been posted. If not, let us know and we'll do\n      our best to address your problems quickly and accurately. If something's not clearly documented, we'll\n      answer your question and improve the docs accordingly. If you think you found a bug, we'll track it down and\n      fix it. Just ask the team."
+    }
+  ]
+}

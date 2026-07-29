@@ -1,0 +1,383 @@
+{
+  "case_id": "spark__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/spar-k/cmd/None",
+    "created_at": "2025-04-02T12:42:41.644944",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:14:40.958713",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/spar-k/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "spar-k",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SPar-K"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/romaingroux/SPar-K"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "SPar-K (Signal Partitioning using K-means) is a modified version of a standard K-means algorithm designed to cluster vectors containing a sequence of signal (that is, the order in which the elements appear in the vectors is meaningful). In order to detect a possible phase shift or orientation inversion between two vectors, this program allows computing distances between two vectors by shifting and flipping them."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "https://github.com/romaingroux/SPar-K/blob/release/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Romain Groux",
+          "email": "romain.groux@epfl.ch",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Philipp Bucher",
+          "email": "philipp.bucher@epfl.ch",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Literature and language",
+          "uri": "http://edamontology.org/topic_3068"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Enrichment analysis",
+          "uri": "http://edamontology.org/operation_3501"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Read binning",
+          "uri": "http://edamontology.org/operation_3798"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82aeb10e2f3aa0b3b9173"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/spar-k/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/romaingroux/SPar-K",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:02:22.881434+00:00",
+      "repo_metadata": {
+        "id": 159362718,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNTkzNjI3MTg=",
+        "name": "SPar-K",
+        "full_name": "romaingroux/SPar-K",
+        "private": false,
+        "owner": {
+          "login": "romaingroux",
+          "id": 20772827,
+          "node_id": "MDQ6VXNlcjIwNzcyODI3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20772827?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/romaingroux",
+          "html_url": "https://github.com/romaingroux",
+          "followers_url": "https://api.github.com/users/romaingroux/followers",
+          "following_url": "https://api.github.com/users/romaingroux/following{/other_user}",
+          "gists_url": "https://api.github.com/users/romaingroux/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/romaingroux/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/romaingroux/subscriptions",
+          "organizations_url": "https://api.github.com/users/romaingroux/orgs",
+          "repos_url": "https://api.github.com/users/romaingroux/repos",
+          "events_url": "https://api.github.com/users/romaingroux/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/romaingroux/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/romaingroux/SPar-K",
+        "description": "A software to partition NGS signal data",
+        "fork": false,
+        "url": "https://api.github.com/repos/romaingroux/SPar-K",
+        "forks_url": "https://api.github.com/repos/romaingroux/SPar-K/forks",
+        "keys_url": "https://api.github.com/repos/romaingroux/SPar-K/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/romaingroux/SPar-K/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/romaingroux/SPar-K/teams",
+        "hooks_url": "https://api.github.com/repos/romaingroux/SPar-K/hooks",
+        "issue_events_url": "https://api.github.com/repos/romaingroux/SPar-K/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/romaingroux/SPar-K/events",
+        "assignees_url": "https://api.github.com/repos/romaingroux/SPar-K/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/romaingroux/SPar-K/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/romaingroux/SPar-K/tags",
+        "blobs_url": "https://api.github.com/repos/romaingroux/SPar-K/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/romaingroux/SPar-K/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/romaingroux/SPar-K/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/romaingroux/SPar-K/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/romaingroux/SPar-K/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/romaingroux/SPar-K/languages",
+        "stargazers_url": "https://api.github.com/repos/romaingroux/SPar-K/stargazers",
+        "contributors_url": "https://api.github.com/repos/romaingroux/SPar-K/contributors",
+        "subscribers_url": "https://api.github.com/repos/romaingroux/SPar-K/subscribers",
+        "subscription_url": "https://api.github.com/repos/romaingroux/SPar-K/subscription",
+        "commits_url": "https://api.github.com/repos/romaingroux/SPar-K/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/romaingroux/SPar-K/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/romaingroux/SPar-K/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/romaingroux/SPar-K/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/romaingroux/SPar-K/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/romaingroux/SPar-K/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/romaingroux/SPar-K/merges",
+        "archive_url": "https://api.github.com/repos/romaingroux/SPar-K/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/romaingroux/SPar-K/downloads",
+        "issues_url": "https://api.github.com/repos/romaingroux/SPar-K/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/romaingroux/SPar-K/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/romaingroux/SPar-K/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/romaingroux/SPar-K/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/romaingroux/SPar-K/labels{/name}",
+        "releases_url": "https://api.github.com/repos/romaingroux/SPar-K/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/romaingroux/SPar-K/deployments",
+        "created_at": "2018-11-27T16:06:47Z",
+        "updated_at": "2023-06-01T02:11:39Z",
+        "pushed_at": "2019-03-28T12:25:23Z",
+        "git_url": "git://github.com/romaingroux/SPar-K.git",
+        "ssh_url": "git@github.com:romaingroux/SPar-K.git",
+        "clone_url": "https://github.com/romaingroux/SPar-K.git",
+        "svn_url": "https://github.com/romaingroux/SPar-K",
+        "homepage": null,
+        "size": 1298,
+        "stargazers_count": 3,
+        "watchers_count": 3,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 3,
+        "default_branch": "release",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 0
+      },
+      "readme_content": "# SPar-K\n\nSPar-K (Signal Partitioning using K-means) is a modified version of a standard K-means algorithm designed to cluster vectors containing a sequence of signal (that is, the order in which the elements appear in the vectors is meaningful). In order to detect a possible phase shift or orientation inversion between two vectors, this program allows computing distances between two vectors by shifting and flipping them (see below).\n\n\n## SPar-K partitioning procedure\nSPar-K implements a modified version of the K-means algorithm. In brief, it iteratively partitions a set of genomic regions based on their signal profiles by optimizing K gap-free alignments of the signal in the regions.\n\n## Input\n\nThe data should be stored as a numerical matrix in a simple text file. Each row of the matrix represents a region and each element of a row represents a position along the region. A given element in the matrix represents the amount of signal present at a given position, in a given region. Each row should be stored within the file as a single line. Each row element should be separated from the others by a blank character (space or tab). Finally, each row should have the same length and the matrix should only contains numerical values. No row nor column name are allowed! Here is an example of a valid input (you can find another one in data.txt) :\n\n```\n0 0 0 1 1 2 3 2 1 1 0 0 0\n0 1 1 2 3 2 1 1 0 0 0 0 0\n0 0 4 4 3 2 2 1 1 0 0 0 0\n0 0 0 1 1 2 2 3 3 4 4 0 0\n```\n\nThis matrix can contain the results of a spatial correlation between two sets of genomic features, for instance ChIP-seq reads (the targets) around +/- 1kb of a set of 1000 TSSs (the references). In that case, the matrix is expected to have 1000 rows (one per TSS) and one column per possible position around these references (here 2001 : 1000 downstream of each TSS, 1 where the TSSs are, 1000 upstream of each TSS). Then, each value of the matrix represents the number of targets (ChIP-seq reads) at a given position (the column) relative to a given reference (TSS). It is also possible to use bins, that is, to summarize several positions within each column, for instance to count the target every 10bp instead of every bp. In this case, each column would represent a bin of 10bp.\n\n### Partitioning procedure\n\nFirst, an optional data pre-processing step, to smooth out outliers, row-wise, is available. It allows to minimize the impact of extreme values on the correlation computations and to limit their driving force on the data alignment process.\nThe partition is initialized using a random seeding strategy or using the K-means++ strategy. Each cluster is composed of an alignment of regions (rows) assigned to this cluster and is summarized by the aggregation of the data alignment. The aggregation is a vector having a length equal to the number of columns of the input matrix. It represents the average signal profile over the regions assigned in this cluster. The aggregations are obtained by taking the mean signal at each position (column) in the alignment.\nThen, the partition, is iteratively optimized. At each iteration, each region is compared to each cluster aggregation, using a modified correlation distance allowing shifting and flipping. Both parameters are defined by the user. In brief, the aim is to detect a possible signal shift of inversion between the two vectors. With a shifting freedom S, each region and cluster aggregation, both of lengths L, are broken down into S sub-parts of length L − S + 1.  To compare a region to a cluster, each sub-part of a given region is compared to each sub- part of the given cluster aggregation. The comparison with the lowest correlation distance is stored as well as the offsets at which the region and the cluster aggregation sub-parts started. Flipping is handled by allowing an additional set of comparisons with the reversed (flipped) region sub-part. The region is then assigned to the least dissimilar cluster. Eventually, the K alignments have been updated and allow to recompute the cluster aggregations.\nThis procedure is repeated, optimizing the partition until convergence or until reaching the maximum number of iterations.\n\n\n### Output\nSPar-K returns a table through the stdout. It contains a header row and as many rows as the input had. Each row contains several parameters for the corresponding reference. It contains 1) the cluster assignment, 2) the shift and flip values describing how the row and the corresponding cluster reference were aligned - that is the coordinate of the 1st element of the cluster reference and of the matrix row used in the comparison leading to assigning this row to the given cluster, whether one of the slice was flipped or not - and 3) the distance computed between these two slices. If flipping is not allowed, then no flipping information is returned.\n\n\n## Getting Started\n\nThese instructions will get you a copy of the project up and running on your local machine for development and testing purposes. To run SPar-K, you have three options. You can either choose to download a release source code, to download a Docker image or a Singularity image. All procedures are detailed below.\n\n### From the release source code\n#### Prerequisites\n\nTo compile and run SPar-K, the following programs and libraries need to be installed on your computer for a proper compilation :\n\n\t1) Scons v2.3.0 or higher to compile all the program listed above(https://scons.org/pages/download.html) \n\t2) boost v1.4.1 or higher (https://www.boost.org/)\n\t3) UnitTest++ v2 (https://github.com/unittest-cpp/unittest-cpp)\n\nThe Scons configuration files SConstruct and SConscript are configured such that they will look for :\n\n\t1) boost static libaries in /usr/local/lib/boost and boost header files in /usr/local/include/boost\n\t2) UnitTest++ static libaries in /usr/local/lib/UnitTest++ and UnitTest++ header files in /usr/local/include/UnitTest++\n\nso it is highly recommanded to install these libraries here. Another solution is to modify the SConscript file (located in src/)\nto adapt the library paths (modify the lib_unittest_path and lib_boost_path variable values).\n\nThe following softwares and libraries are required to run the auxiliary scripts spark_correct_sga.R and spark_plot_heatmap.R :\n\n\t1) R version 3.X and Rscript to run these scripts in batch mode\n\t2) the R libraries optparse and RColorBrewer\n\n\n#### Compiling\n\nOnce all the libraries are installed, download the source, unzip the archive, cd at the root of the repository (where the SConstruct file is located) and compile using Scons:\n\n```\nunzip SPar-K-release.zip\ncd SPar-K-release\nscons\n```\n\nThe SPar-K exectuable should be located in bin/. To get SPar-K help, run :\n\n```\nbin/spark --help\n```\nTo run SPar-K, run :\n```\nbin/spark <options>\n```\n\n#### Running the tests\n\nAt compilation, a test suite is also compiled and placed in bin/. To run it and test the different components of the code, use :\n\n```\nbin/unittests\n```\n\n\n### From the Singularity image\nThe Singularity image is build using [the latest release](https://github.com/romaingroux/SPar-K/releases) source code.\n\n#### Prerequisites\nYou need to have Singularity installed on your machine. Check [this link](https://singularity.lbl.gov/install-linux) for more informations.\n\n#### Pulling the image\nOnce you have a working version of Singularity, you can pull the image from Singularity Hub using this command\n```\nsingularity pull --name spar-k.simg shub://romaingroux/SPar-K:latest\n```\n\n#### Running SPar-K from the image\nUsing SPar-K from Singularity is just as the same as using the compiled executable, excepted that the commands require to contain a call to Singularity. For instance, to get SPar-K help, use :\n```\nsingularity exec spar-k.simg spark --help\n```\nTo run SPar-K, use :\n```\nsingularity exec spar-k.simg spark <options>\n```\n\n\n### From the Docker image\nThe Docker image is build using [the latest release](https://github.com/romaingroux/SPar-K/releases) source code.\n\n#### Prerequisites\nYou need to have Docker installed on your machine. Check [this link](https://www.docker.com/get-started) for more informations. Depending on your installation, you may need root privileges.\n\n#### Pulling the image\nOnce you have a working version of Docker, you can pull the image from Docker Hub using this command\n```\ndocker pull rgroux/spar-k:latest\n```\n\n#### Running SPar-K from the image\nUsing SPar-K from Docker only requires to deploy a container and call SPar-K. For simplicity, let's tag the image as 'spar-k' (this will be assumed in all the following Docker related documentation). For instance, to get SPar-K help, use :\n```\ndocker tag  rgroux/spar-k:latest spar-k\n\ndocker run -i spar-k spark --help\n```\nYou noticed that we called the image by its tag name (spar-k), inside which we ran SPar-K executable (spark).\n\n\n## Programs\nThe following programs are distributed :\n\n### spark\nThis is the main program. spark is the partitioning software.\n\n#### options\n  | short | long&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | description |\n  |:------|:--------------------|:---------------------------|\n  | -h    | \\-\\-help            | Produces the help message |\n  | -v    | \\-\\-version         | Prints the version number  |\n  | -p    | \\-\\-parallel  arg   | The number of threads dedicated to the computations, by default 1. |\n  | -d    | \\-\\-data  arg       | The data file address. |\n  | -r    | \\-\\-references  arg | The cluster reference pattern file address. |\n  | -i    | \\-\\-iter  arg       | The maximum number of iterations. |\n  | -c    | \\-\\-cluster  arg    | The number of cluster to find. |\n  | -s    | \\-\\-shift  arg      | Enables this number of column of shifting freedom. By default, shifting is disabled (equivalent to --shift 1). This option and --width are mutually exclusive |\n  | -w    | \\-\\-width           | Enables shifting by searching signal profiles of the given width. Setting --width L' is equivalent to set --shift L-L'+1 where L is the length of each region (the number of columns in the input matrix). By default, the profile width is equal to region width (L). This option and --shift are mutually exclusive.\n  |       | \\-\\-flip            | Enables flipping. |\n  |       | \\-\\-nooutlier       | Pre-pcocess the data to smooth out outliers from the data in a row-wise manner. Each row is searched for outliers which are defined as any value bigger/smaller than the row mean +/- 3*row standard deviation. If a value is an outlier it is replaced by the mean of its left and right neighbours. If a has only a left/right neighbour, then the two left/right neighbours are averaged. If several outliers follow each other the above process is applied to the values in a left to right order and at the end the new averaged values may still be outliers. |\n  |       | \\-\\-dist arg        | Specify which distance should be used during the clustering. It should be 'corr' (by default) or 'normcorr'. |\n  |       | \\-\\-seeding arg     | Specify which method should be used to initialise the cluster references. It should be 'random' or 'kmean++'. 'random' will sample k datum as the initial references, with uniform probabilities (by default).'kmean++' selects k datum using the kmean++ algorithm. It select a first center at random and iteratively select a new center with a probability proportional to the distance of each point to their nearest already choosen center, until k centers have been selected. |\n  |       | \\-\\-seed arg        | A value to seed the random number generator. |\n  |       | \\-\\-debug           | Enables debuggin verbosity. |\n\n\n### Running an example\n\nThe file data.txt contains the number reads, from a H3K4me3 ChIP-seq experiment performed in CD4+ cells, that are mapped +/- 1kb around 23360 human TSSs within bins of 100bp (to reproduce this matrix, run [ChIP-Extract](https://ccg.vital-it.ch/chipseq/chip_extract.php) example by clicking the \"Example\" button and \"Submit\". Then, remove the first line and column of the resulting matrix which are headers). There are 99 bins per row (49 bins of 100bp upstream the TSS + the central bins containing the TSS + 49 bins upstream of the TSS). Here are the 4 first lines :\n\n```\n4 2 1 2 6 2 3 6 3 0 0 0 1 1 1 0 1 3 1 4 0 0 0 1 0 1 2 1 1 0 0 1 0 0 1 1 0 1 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 1 1 1 1 1 0 1 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 2 0 0 1 1 0 1 0 0 0 0 1 0 0 1\n0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 3\n0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 1 1 0 0 0 0 1 1 2 2 6 0 1 0 0 1 1 3 8 4 1 0 0 1 0 0 1 0 0 0 0 0 0 3 4 1 18 25 13 4 2 3 0 1 2 7 12 3 5 4 2 2 9 10 8 8 9 1 1 1 0 5 5 7 3 2 0 3 0 1 0 0 0 0 0 0 0 0 0 0 0 0\n1 0 0 1 3 5 2 1 1 0 0 0 0 1 1 1 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1 2 2 0 0 0 0 2 0 1 1 2 0 12 5 5 0 1 1 0 1 0 1 0 1 1 0 2 0 3 2 1 1 1 1 1 0 0 2 0 0 1 1 0 0 0 1 0 1 0 0 6 1 0 0 0 0 0 0\n\n```\nThe data were organized such that all the TSS are oriented in the same direction. The first bin downstream each TSS is located in column 51. To partition these data into 3 clusters, based on the ChIP-seq profile in these regions, set a reasonable shifting freedom (7 bins, meaning +/-3*20bp) but no flipping (the TSSs are already oriented in the same direction), run :\n\n```\nbin/spark --data data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234\n```\n\nWith the Singularity image (note that data.txt is inside /SPar-K in the image but results.txt is on the host) :\n```\nsingularity exec spar-k.simg spark --data /SPar-K/data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 > results.txt\n```\nWith the Docker image (note that data.txt is inside the image but results.txt is on the host) :\n```\ndocker run -i spar-k spark --data data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 > results.txt\n```\nThe data 'data.txt' are contained within the image and the results are retrieved by a stream redirection so there is no need to create a mount point between the host file system and the image file system yet. However, for cases where the data are in a file outside the image (on the host file system) or when a process inside the image has to write in a file outside the image (to the host file system), this will be required. It can be done as follows :\n\n```\ndocker run -i -v <current dir>:/mount spar-k spark --data /mount/data_from_host.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 > results.txt\n```\nwhere \\<current dir\\> is the absolute path to the current directory. On linux plateforms, you can use '$(pwd)'. Examples with a mount points can be found below.\n\nAs SPar-K implementation is fully multi-threaded, you can speed up the partitioning processes by dispatching the computations on several CPU cores. To do so, you need to use the -p option. For instance, to use 4 concurrent threads :\n```\nbin/spark --data data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 -p 4 > results.txt\n```\n\nWith the Singularity image (note that data.txt is inside /SPar-K in the image but results.txt is on the host) : \n```\nsingularity exec spar-k.simg spark --data /SPar-K/data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 -p 4 > results.txt\n```\n\nWith the Docker image (note that data.txt is inside the image but results.txt is on the host) :\n```\ndocker run -i spar-k spark --data data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 -p 4 > results.txt\n```\n\n### spark_plot_heatmap.R\nThis program is an R script. Once a dataset has been partitioned using SPar-K, this script produces a heatmap of the results. \n\nLet's follow again the previous example. Now that you have your partition, you would like to display a nice heatmap. You would like to have the regions grouped by cluster and realigned as SPar-K aligned them. You can produce a plot of the data, realigned and ordered by cluster using :\n\n```\nRscript bin/spark_plot_heatmap.R --data data.txt --partition results.txt --shift 7 --from -1000 --to 1000 --title \"TSS with H3K4me3\" --output myplot.png\n```\n\nWith the Singularity image (note that data.txt is inside /SPar-K in the image but myplot.png is on the host) :\n```\nsingularity exec spar-k.simg spark_plot_heatmap.R --data /SPar-K/data.txt --partition results.txt --shift 7 --from -1000 --to 1000 --title \"TSS with H3K4me3\" --output myplot.png\n```\n\nWith the Docker image (note that data.txt is inside the image but myplot.png is on the host) :\n```\ndocker run -i -v <current dir>:/mount spar-k spark_plot_heatmap.R --data data.txt --partition /mount/results.txt --shift 7 --from -1000 --to 1000 --title \"TSS with H3K4me3\" --output /mount/myplot.png\n```\nYou can notice here the use of a mount point to read data from the host file system and to write a file on the host file system.\n\nTo get the help, run :\n\n```\nRscript bin/spark_plot_heatmap.R --help\n```\n\nWith the Singularity image :\n```\nsingularity exec spar-k.simg spark_plot_heatmap.R --help\n```\n\nWith the Docker image :\n```\ndocker run -i spar-k spark_plot_heatmap.R --help\n```\n\n### spark_correct_sga.R\nThis program is an R script. Once a dataset has been partitioned using SPar-K, this scripts allows to update the corresponding SGA file according to the shift and flip values reported by SPar-K. \n\nLet's use the previous partitioning example (again). You have partitioned a dataset containing 23360 rows of length 99 with a shifting freedom of 7 and without flipping, the results are stored in results.txt and the TSS positions in a SGA file named references.sga ([about the SGA file format](https://ccg.vital-it.ch/chipseq/sga_specs.php)). Here are the first 4 lines :\n```\nNC_000001.10\tTSS\t   861123\t+\t1\tSAMD11_1\t2\nNC_000001.10\tTSS\t   874653\t+\t1\tSAMD11_2\t2\nNC_000001.10\tTSS\t   894631\t-\t1\tNOC2L_1\t2\nNC_000001.10\tTSS\t   895964\t+\t1\tKLHL17_1\t2\n```\n\nThen, you can update the positions according to what SPar-K found to be the optimal alignment using :\n\n```\nRscript bin/spark_correct_sga.R --sga references.sga --partition results.txt --shift 7 --ncol 99 --binSize 20 > references_aligned.sga\n```\n\nWith the Singularity image (note that references.sga is inside /SPar-K in the image but results.sga is on the host) :\n```\nsingularity exec spar-k.simg spark_correct_sga.R --sga /SPar-K/references.sga --partition results.txt --shift 7 --ncol 99 --binSize 20 > results.sga\n```\nWith the Docker image (note that references.sga is inside the image but results.sga is on the host) :\n```\ndocker run -i -v <current dir>:/mount spar-k spark_correct_sga.R --sga references.sga --partition /mount/results.txt --shift 7 --ncol 99 --binSize 20 > results.sga\n```\n\nIf you want to correct only the reference positions of regions which were assigned to a given cluster - let's say cluster 2 - then you can run :\n\n```\nRscript bin/spark_correct_sga.R --sga references.sga --partition results.txt --shift 7 --ncol 99 --binSize 20 --cluster 2 > references_c2_aligned.sga\n```\n\nWith the Singularity image (note that references.sga is inside /SPar-K in the image but results.sga is on the host):\n```\nsingularity exec spar-k.simg spark_correct_sga.R --sga /SPar-K/references.sga --partition results.txt --shift 7 --ncol 99 --binSize 20 --cluster 2 > results.sga\n```\n\nWith the Docker image (note that references.sga is inside the image but results.sga is on the host) :\n```\ndocker run -i -v <current dir>:/mount spar-k spark_correct_sga.R --sga references.sga --partition /mount/results.txt --shift 7 --ncol 99 --binSize 20 --cluster 2 > results.sga\n```\n\nFor help, run :\n\n```\nRscript bin/spark_correct_sga.R --help\n```\n\nWith the Singularity image :\n```\nsingularity exec spar-k.simg spark_correct_sga.R --help\n```\n\nWith the Docker image :\n```\ndocker run -i spar-k spark_correct_sga.R --help\n```\n\n### spark_realign_data.R\nThis program is an R script. It is able to realign the data matrix given a SPar-K partition. That is, the orignal data are shifted and flipped as SPar-K did during the partitioning process. The row order between the input and the output is preservered. However, the row content will be modified as only one sub-part of each original row is present in each output row. Additionally, the sub-part may be flipped (if it was flipped by SPar-K). This script can be useful to realign the data in order to do a figure.\n\n\nLet's use the previous partitioning example (ad nauseam). You have partitioned a dataset containing 23360 rows of length 99 with a shifting freedom of 7 and without flipping, the results are stored in results.txt. If you are interested in accessing the realigned data (to plot a heatmap for instance), you can get it by invoking:\n\n```\nRscript bin/spark_realign_data.R --data data.txt --partition results.txt --shift 7 > data_aligned.txt\n```\n\nWith the Singularity image (note that data.txt is inside /SPar-K in the image but data_aligned.txt is on the host) :\n```\nsingularity exec spar-k.simg spark_realign_data.R --data /SPar-K/data.txt --partition results.txt --shift 7 > data_aligned.txt\n```\n\nWith the Docker image (note that data.txt is inside the image but data_aligned.txt is on the host) :\n```\ndocker run -i -v <current dir>:/mount spar-k spark_realign_data.R --data data.txt --partition /mount/results.txt --shift 7 > data_aligned.txt\n```\n\nFor help, run :\n\n```\nRscript bin/spark_realign_data.R --help\n```\n\nWith the Singularity image :\n```\nsingularity exec spar-k.simg spark_realign_data.R --help\n```\n\nWith the Docker image :\n```\ndocker run -i spar-k spark_realign_data.R --help\n```\n\n\n## Authors\n\n* **Romain Groux**\n\n\n## License\n\nThis project is licensed under the GNU General Public License v3 - see the [LICENSE.md](LICENSE.md) file for details\n\n\n## Acknowledgments\n\n* Philipp Bucher\n* René Dreos\n* Giovanna Ambosini\n\n\n"
+    },
+    {
+      "url": "https://github.com/romaingroux/SPar-K/blob/release/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:02:24.868591+00:00",
+      "repo_metadata": {
+        "id": 159362718,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxNTkzNjI3MTg=",
+        "name": "SPar-K",
+        "full_name": "romaingroux/SPar-K",
+        "private": false,
+        "owner": {
+          "login": "romaingroux",
+          "id": 20772827,
+          "node_id": "MDQ6VXNlcjIwNzcyODI3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20772827?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/romaingroux",
+          "html_url": "https://github.com/romaingroux",
+          "followers_url": "https://api.github.com/users/romaingroux/followers",
+          "following_url": "https://api.github.com/users/romaingroux/following{/other_user}",
+          "gists_url": "https://api.github.com/users/romaingroux/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/romaingroux/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/romaingroux/subscriptions",
+          "organizations_url": "https://api.github.com/users/romaingroux/orgs",
+          "repos_url": "https://api.github.com/users/romaingroux/repos",
+          "events_url": "https://api.github.com/users/romaingroux/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/romaingroux/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/romaingroux/SPar-K",
+        "description": "A software to partition NGS signal data",
+        "fork": false,
+        "url": "https://api.github.com/repos/romaingroux/SPar-K",
+        "forks_url": "https://api.github.com/repos/romaingroux/SPar-K/forks",
+        "keys_url": "https://api.github.com/repos/romaingroux/SPar-K/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/romaingroux/SPar-K/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/romaingroux/SPar-K/teams",
+        "hooks_url": "https://api.github.com/repos/romaingroux/SPar-K/hooks",
+        "issue_events_url": "https://api.github.com/repos/romaingroux/SPar-K/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/romaingroux/SPar-K/events",
+        "assignees_url": "https://api.github.com/repos/romaingroux/SPar-K/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/romaingroux/SPar-K/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/romaingroux/SPar-K/tags",
+        "blobs_url": "https://api.github.com/repos/romaingroux/SPar-K/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/romaingroux/SPar-K/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/romaingroux/SPar-K/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/romaingroux/SPar-K/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/romaingroux/SPar-K/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/romaingroux/SPar-K/languages",
+        "stargazers_url": "https://api.github.com/repos/romaingroux/SPar-K/stargazers",
+        "contributors_url": "https://api.github.com/repos/romaingroux/SPar-K/contributors",
+        "subscribers_url": "https://api.github.com/repos/romaingroux/SPar-K/subscribers",
+        "subscription_url": "https://api.github.com/repos/romaingroux/SPar-K/subscription",
+        "commits_url": "https://api.github.com/repos/romaingroux/SPar-K/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/romaingroux/SPar-K/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/romaingroux/SPar-K/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/romaingroux/SPar-K/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/romaingroux/SPar-K/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/romaingroux/SPar-K/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/romaingroux/SPar-K/merges",
+        "archive_url": "https://api.github.com/repos/romaingroux/SPar-K/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/romaingroux/SPar-K/downloads",
+        "issues_url": "https://api.github.com/repos/romaingroux/SPar-K/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/romaingroux/SPar-K/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/romaingroux/SPar-K/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/romaingroux/SPar-K/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/romaingroux/SPar-K/labels{/name}",
+        "releases_url": "https://api.github.com/repos/romaingroux/SPar-K/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/romaingroux/SPar-K/deployments",
+        "created_at": "2018-11-27T16:06:47Z",
+        "updated_at": "2023-06-01T02:11:39Z",
+        "pushed_at": "2019-03-28T12:25:23Z",
+        "git_url": "git://github.com/romaingroux/SPar-K.git",
+        "ssh_url": "git@github.com:romaingroux/SPar-K.git",
+        "clone_url": "https://github.com/romaingroux/SPar-K.git",
+        "svn_url": "https://github.com/romaingroux/SPar-K",
+        "homepage": null,
+        "size": 1298,
+        "stargazers_count": 3,
+        "watchers_count": 3,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 0,
+        "watchers": 3,
+        "default_branch": "release",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 1,
+        "subscribers_count": 0
+      },
+      "readme_content": "# SPar-K\n\nSPar-K (Signal Partitioning using K-means) is a modified version of a standard K-means algorithm designed to cluster vectors containing a sequence of signal (that is, the order in which the elements appear in the vectors is meaningful). In order to detect a possible phase shift or orientation inversion between two vectors, this program allows computing distances between two vectors by shifting and flipping them (see below).\n\n\n## SPar-K partitioning procedure\nSPar-K implements a modified version of the K-means algorithm. In brief, it iteratively partitions a set of genomic regions based on their signal profiles by optimizing K gap-free alignments of the signal in the regions.\n\n## Input\n\nThe data should be stored as a numerical matrix in a simple text file. Each row of the matrix represents a region and each element of a row represents a position along the region. A given element in the matrix represents the amount of signal present at a given position, in a given region. Each row should be stored within the file as a single line. Each row element should be separated from the others by a blank character (space or tab). Finally, each row should have the same length and the matrix should only contains numerical values. No row nor column name are allowed! Here is an example of a valid input (you can find another one in data.txt) :\n\n```\n0 0 0 1 1 2 3 2 1 1 0 0 0\n0 1 1 2 3 2 1 1 0 0 0 0 0\n0 0 4 4 3 2 2 1 1 0 0 0 0\n0 0 0 1 1 2 2 3 3 4 4 0 0\n```\n\nThis matrix can contain the results of a spatial correlation between two sets of genomic features, for instance ChIP-seq reads (the targets) around +/- 1kb of a set of 1000 TSSs (the references). In that case, the matrix is expected to have 1000 rows (one per TSS) and one column per possible position around these references (here 2001 : 1000 downstream of each TSS, 1 where the TSSs are, 1000 upstream of each TSS). Then, each value of the matrix represents the number of targets (ChIP-seq reads) at a given position (the column) relative to a given reference (TSS). It is also possible to use bins, that is, to summarize several positions within each column, for instance to count the target every 10bp instead of every bp. In this case, each column would represent a bin of 10bp.\n\n### Partitioning procedure\n\nFirst, an optional data pre-processing step, to smooth out outliers, row-wise, is available. It allows to minimize the impact of extreme values on the correlation computations and to limit their driving force on the data alignment process.\nThe partition is initialized using a random seeding strategy or using the K-means++ strategy. Each cluster is composed of an alignment of regions (rows) assigned to this cluster and is summarized by the aggregation of the data alignment. The aggregation is a vector having a length equal to the number of columns of the input matrix. It represents the average signal profile over the regions assigned in this cluster. The aggregations are obtained by taking the mean signal at each position (column) in the alignment.\nThen, the partition, is iteratively optimized. At each iteration, each region is compared to each cluster aggregation, using a modified correlation distance allowing shifting and flipping. Both parameters are defined by the user. In brief, the aim is to detect a possible signal shift of inversion between the two vectors. With a shifting freedom S, each region and cluster aggregation, both of lengths L, are broken down into S sub-parts of length L − S + 1.  To compare a region to a cluster, each sub-part of a given region is compared to each sub- part of the given cluster aggregation. The comparison with the lowest correlation distance is stored as well as the offsets at which the region and the cluster aggregation sub-parts started. Flipping is handled by allowing an additional set of comparisons with the reversed (flipped) region sub-part. The region is then assigned to the least dissimilar cluster. Eventually, the K alignments have been updated and allow to recompute the cluster aggregations.\nThis procedure is repeated, optimizing the partition until convergence or until reaching the maximum number of iterations.\n\n\n### Output\nSPar-K returns a table through the stdout. It contains a header row and as many rows as the input had. Each row contains several parameters for the corresponding reference. It contains 1) the cluster assignment, 2) the shift and flip values describing how the row and the corresponding cluster reference were aligned - that is the coordinate of the 1st element of the cluster reference and of the matrix row used in the comparison leading to assigning this row to the given cluster, whether one of the slice was flipped or not - and 3) the distance computed between these two slices. If flipping is not allowed, then no flipping information is returned.\n\n\n## Getting Started\n\nThese instructions will get you a copy of the project up and running on your local machine for development and testing purposes. To run SPar-K, you have three options. You can either choose to download a release source code, to download a Docker image or a Singularity image. All procedures are detailed below.\n\n### From the release source code\n#### Prerequisites\n\nTo compile and run SPar-K, the following programs and libraries need to be installed on your computer for a proper compilation :\n\n\t1) Scons v2.3.0 or higher to compile all the program listed above(https://scons.org/pages/download.html) \n\t2) boost v1.4.1 or higher (https://www.boost.org/)\n\t3) UnitTest++ v2 (https://github.com/unittest-cpp/unittest-cpp)\n\nThe Scons configuration files SConstruct and SConscript are configured such that they will look for :\n\n\t1) boost static libaries in /usr/local/lib/boost and boost header files in /usr/local/include/boost\n\t2) UnitTest++ static libaries in /usr/local/lib/UnitTest++ and UnitTest++ header files in /usr/local/include/UnitTest++\n\nso it is highly recommanded to install these libraries here. Another solution is to modify the SConscript file (located in src/)\nto adapt the library paths (modify the lib_unittest_path and lib_boost_path variable values).\n\nThe following softwares and libraries are required to run the auxiliary scripts spark_correct_sga.R and spark_plot_heatmap.R :\n\n\t1) R version 3.X and Rscript to run these scripts in batch mode\n\t2) the R libraries optparse and RColorBrewer\n\n\n#### Compiling\n\nOnce all the libraries are installed, download the source, unzip the archive, cd at the root of the repository (where the SConstruct file is located) and compile using Scons:\n\n```\nunzip SPar-K-release.zip\ncd SPar-K-release\nscons\n```\n\nThe SPar-K exectuable should be located in bin/. To get SPar-K help, run :\n\n```\nbin/spark --help\n```\nTo run SPar-K, run :\n```\nbin/spark <options>\n```\n\n#### Running the tests\n\nAt compilation, a test suite is also compiled and placed in bin/. To run it and test the different components of the code, use :\n\n```\nbin/unittests\n```\n\n\n### From the Singularity image\nThe Singularity image is build using [the latest release](https://github.com/romaingroux/SPar-K/releases) source code.\n\n#### Prerequisites\nYou need to have Singularity installed on your machine. Check [this link](https://singularity.lbl.gov/install-linux) for more informations.\n\n#### Pulling the image\nOnce you have a working version of Singularity, you can pull the image from Singularity Hub using this command\n```\nsingularity pull --name spar-k.simg shub://romaingroux/SPar-K:latest\n```\n\n#### Running SPar-K from the image\nUsing SPar-K from Singularity is just as the same as using the compiled executable, excepted that the commands require to contain a call to Singularity. For instance, to get SPar-K help, use :\n```\nsingularity exec spar-k.simg spark --help\n```\nTo run SPar-K, use :\n```\nsingularity exec spar-k.simg spark <options>\n```\n\n\n### From the Docker image\nThe Docker image is build using [the latest release](https://github.com/romaingroux/SPar-K/releases) source code.\n\n#### Prerequisites\nYou need to have Docker installed on your machine. Check [this link](https://www.docker.com/get-started) for more informations. Depending on your installation, you may need root privileges.\n\n#### Pulling the image\nOnce you have a working version of Docker, you can pull the image from Docker Hub using this command\n```\ndocker pull rgroux/spar-k:latest\n```\n\n#### Running SPar-K from the image\nUsing SPar-K from Docker only requires to deploy a container and call SPar-K. For simplicity, let's tag the image as 'spar-k' (this will be assumed in all the following Docker related documentation). For instance, to get SPar-K help, use :\n```\ndocker tag  rgroux/spar-k:latest spar-k\n\ndocker run -i spar-k spark --help\n```\nYou noticed that we called the image by its tag name (spar-k), inside which we ran SPar-K executable (spark).\n\n\n## Programs\nThe following programs are distributed :\n\n### spark\nThis is the main program. spark is the partitioning software.\n\n#### options\n  | short | long&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | description |\n  |:------|:--------------------|:---------------------------|\n  | -h    | \\-\\-help            | Produces the help message |\n  | -v    | \\-\\-version         | Prints the version number  |\n  | -p    | \\-\\-parallel  arg   | The number of threads dedicated to the computations, by default 1. |\n  | -d    | \\-\\-data  arg       | The data file address. |\n  | -r    | \\-\\-references  arg | The cluster reference pattern file address. |\n  | -i    | \\-\\-iter  arg       | The maximum number of iterations. |\n  | -c    | \\-\\-cluster  arg    | The number of cluster to find. |\n  | -s    | \\-\\-shift  arg      | Enables this number of column of shifting freedom. By default, shifting is disabled (equivalent to --shift 1). This option and --width are mutually exclusive |\n  | -w    | \\-\\-width           | Enables shifting by searching signal profiles of the given width. Setting --width L' is equivalent to set --shift L-L'+1 where L is the length of each region (the number of columns in the input matrix). By default, the profile width is equal to region width (L). This option and --shift are mutually exclusive.\n  |       | \\-\\-flip            | Enables flipping. |\n  |       | \\-\\-nooutlier       | Pre-pcocess the data to smooth out outliers from the data in a row-wise manner. Each row is searched for outliers which are defined as any value bigger/smaller than the row mean +/- 3*row standard deviation. If a value is an outlier it is replaced by the mean of its left and right neighbours. If a has only a left/right neighbour, then the two left/right neighbours are averaged. If several outliers follow each other the above process is applied to the values in a left to right order and at the end the new averaged values may still be outliers. |\n  |       | \\-\\-dist arg        | Specify which distance should be used during the clustering. It should be 'corr' (by default) or 'normcorr'. |\n  |       | \\-\\-seeding arg     | Specify which method should be used to initialise the cluster references. It should be 'random' or 'kmean++'. 'random' will sample k datum as the initial references, with uniform probabilities (by default).'kmean++' selects k datum using the kmean++ algorithm. It select a first center at random and iteratively select a new center with a probability proportional to the distance of each point to their nearest already choosen center, until k centers have been selected. |\n  |       | \\-\\-seed arg        | A value to seed the random number generator. |\n  |       | \\-\\-debug           | Enables debuggin verbosity. |\n\n\n### Running an example\n\nThe file data.txt contains the number reads, from a H3K4me3 ChIP-seq experiment performed in CD4+ cells, that are mapped +/- 1kb around 23360 human TSSs within bins of 100bp (to reproduce this matrix, run [ChIP-Extract](https://ccg.vital-it.ch/chipseq/chip_extract.php) example by clicking the \"Example\" button and \"Submit\". Then, remove the first line and column of the resulting matrix which are headers). There are 99 bins per row (49 bins of 100bp upstream the TSS + the central bins containing the TSS + 49 bins upstream of the TSS). Here are the 4 first lines :\n\n```\n4 2 1 2 6 2 3 6 3 0 0 0 1 1 1 0 1 3 1 4 0 0 0 1 0 1 2 1 1 0 0 1 0 0 1 1 0 1 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 1 1 1 1 1 0 1 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 2 0 0 1 1 0 1 0 0 0 0 1 0 0 1\n0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 3\n0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 1 1 0 0 0 0 1 1 2 2 6 0 1 0 0 1 1 3 8 4 1 0 0 1 0 0 1 0 0 0 0 0 0 3 4 1 18 25 13 4 2 3 0 1 2 7 12 3 5 4 2 2 9 10 8 8 9 1 1 1 0 5 5 7 3 2 0 3 0 1 0 0 0 0 0 0 0 0 0 0 0 0\n1 0 0 1 3 5 2 1 1 0 0 0 0 1 1 1 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1 2 2 0 0 0 0 2 0 1 1 2 0 12 5 5 0 1 1 0 1 0 1 0 1 1 0 2 0 3 2 1 1 1 1 1 0 0 2 0 0 1 1 0 0 0 1 0 1 0 0 6 1 0 0 0 0 0 0\n\n```\nThe data were organized such that all the TSS are oriented in the same direction. The first bin downstream each TSS is located in column 51. To partition these data into 3 clusters, based on the ChIP-seq profile in these regions, set a reasonable shifting freedom (7 bins, meaning +/-3*20bp) but no flipping (the TSSs are already oriented in the same direction), run :\n\n```\nbin/spark --data data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234\n```\n\nWith the Singularity image (note that data.txt is inside /SPar-K in the image but results.txt is on the host) :\n```\nsingularity exec spar-k.simg spark --data /SPar-K/data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 > results.txt\n```\nWith the Docker image (note that data.txt is inside the image but results.txt is on the host) :\n```\ndocker run -i spar-k spark --data data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 > results.txt\n```\nThe data 'data.txt' are contained within the image and the results are retrieved by a stream redirection so there is no need to create a mount point between the host file system and the image file system yet. However, for cases where the data are in a file outside the image (on the host file system) or when a process inside the image has to write in a file outside the image (to the host file system), this will be required. It can be done as follows :\n\n```\ndocker run -i -v <current dir>:/mount spar-k spark --data /mount/data_from_host.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 > results.txt\n```\nwhere \\<current dir\\> is the absolute path to the current directory. On linux plateforms, you can use '$(pwd)'. Examples with a mount points can be found below.\n\nAs SPar-K implementation is fully multi-threaded, you can speed up the partitioning processes by dispatching the computations on several CPU cores. To do so, you need to use the -p option. For instance, to use 4 concurrent threads :\n```\nbin/spark --data data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 -p 4 > results.txt\n```\n\nWith the Singularity image (note that data.txt is inside /SPar-K in the image but results.txt is on the host) : \n```\nsingularity exec spar-k.simg spark --data /SPar-K/data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 -p 4 > results.txt\n```\n\nWith the Docker image (note that data.txt is inside the image but results.txt is on the host) :\n```\ndocker run -i spar-k spark --data data.txt --cluster 4 --shift 7 --iter 30 --seeding kmean++ --seed 1234 -p 4 > results.txt\n```\n\n### spark_plot_heatmap.R\nThis program is an R script. Once a dataset has been partitioned using SPar-K, this script produces a heatmap of the results. \n\nLet's follow again the previous example. Now that you have your partition, you would like to display a nice heatmap. You would like to have the regions grouped by cluster and realigned as SPar-K aligned them. You can produce a plot of the data, realigned and ordered by cluster using :\n\n```\nRscript bin/spark_plot_heatmap.R --data data.txt --partition results.txt --shift 7 --from -1000 --to 1000 --title \"TSS with H3K4me3\" --output myplot.png\n```\n\nWith the Singularity image (note that data.txt is inside /SPar-K in the image but myplot.png is on the host) :\n```\nsingularity exec spar-k.simg spark_plot_heatmap.R --data /SPar-K/data.txt --partition results.txt --shift 7 --from -1000 --to 1000 --title \"TSS with H3K4me3\" --output myplot.png\n```\n\nWith the Docker image (note that data.txt is inside the image but myplot.png is on the host) :\n```\ndocker run -i -v <current dir>:/mount spar-k spark_plot_heatmap.R --data data.txt --partition /mount/results.txt --shift 7 --from -1000 --to 1000 --title \"TSS with H3K4me3\" --output /mount/myplot.png\n```\nYou can notice here the use of a mount point to read data from the host file system and to write a file on the host file system.\n\nTo get the help, run :\n\n```\nRscript bin/spark_plot_heatmap.R --help\n```\n\nWith the Singularity image :\n```\nsingularity exec spar-k.simg spark_plot_heatmap.R --help\n```\n\nWith the Docker image :\n```\ndocker run -i spar-k spark_plot_heatmap.R --help\n```\n\n### spark_correct_sga.R\nThis program is an R script. Once a dataset has been partitioned using SPar-K, this scripts allows to update the corresponding SGA file according to the shift and flip values reported by SPar-K. \n\nLet's use the previous partitioning example (again). You have partitioned a dataset containing 23360 rows of length 99 with a shifting freedom of 7 and without flipping, the results are stored in results.txt and the TSS positions in a SGA file named references.sga ([about the SGA file format](https://ccg.vital-it.ch/chipseq/sga_specs.php)). Here are the first 4 lines :\n```\nNC_000001.10\tTSS\t   861123\t+\t1\tSAMD11_1\t2\nNC_000001.10\tTSS\t   874653\t+\t1\tSAMD11_2\t2\nNC_000001.10\tTSS\t   894631\t-\t1\tNOC2L_1\t2\nNC_000001.10\tTSS\t   895964\t+\t1\tKLHL17_1\t2\n```\n\nThen, you can update the positions according to what SPar-K found to be the optimal alignment using :\n\n```\nRscript bin/spark_correct_sga.R --sga references.sga --partition results.txt --shift 7 --ncol 99 --binSize 20 > references_aligned.sga\n```\n\nWith the Singularity image (note that references.sga is inside /SPar-K in the image but results.sga is on the host) :\n```\nsingularity exec spar-k.simg spark_correct_sga.R --sga /SPar-K/references.sga --partition results.txt --shift 7 --ncol 99 --binSize 20 > results.sga\n```\nWith the Docker image (note that references.sga is inside the image but results.sga is on the host) :\n```\ndocker run -i -v <current dir>:/mount spar-k spark_correct_sga.R --sga references.sga --partition /mount/results.txt --shift 7 --ncol 99 --binSize 20 > results.sga\n```\n\nIf you want to correct only the reference positions of regions which were assigned to a given cluster - let's say cluster 2 - then you can run :\n\n```\nRscript bin/spark_correct_sga.R --sga references.sga --partition results.txt --shift 7 --ncol 99 --binSize 20 --cluster 2 > references_c2_aligned.sga\n```\n\nWith the Singularity image (note that references.sga is inside /SPar-K in the image but results.sga is on the host):\n```\nsingularity exec spar-k.simg spark_correct_sga.R --sga /SPar-K/references.sga --partition results.txt --shift 7 --ncol 99 --binSize 20 --cluster 2 > results.sga\n```\n\nWith the Docker image (note that references.sga is inside the image but results.sga is on the host) :\n```\ndocker run -i -v <current dir>:/mount spar-k spark_correct_sga.R --sga references.sga --partition /mount/results.txt --shift 7 --ncol 99 --binSize 20 --cluster 2 > results.sga\n```\n\nFor help, run :\n\n```\nRscript bin/spark_correct_sga.R --help\n```\n\nWith the Singularity image :\n```\nsingularity exec spar-k.simg spark_correct_sga.R --help\n```\n\nWith the Docker image :\n```\ndocker run -i spar-k spark_correct_sga.R --help\n```\n\n### spark_realign_data.R\nThis program is an R script. It is able to realign the data matrix given a SPar-K partition. That is, the orignal data are shifted and flipped as SPar-K did during the partitioning process. The row order between the input and the output is preservered. However, the row content will be modified as only one sub-part of each original row is present in each output row. Additionally, the sub-part may be flipped (if it was flipped by SPar-K). This script can be useful to realign the data in order to do a figure.\n\n\nLet's use the previous partitioning example (ad nauseam). You have partitioned a dataset containing 23360 rows of length 99 with a shifting freedom of 7 and without flipping, the results are stored in results.txt. If you are interested in accessing the realigned data (to plot a heatmap for instance), you can get it by invoking:\n\n```\nRscript bin/spark_realign_data.R --data data.txt --partition results.txt --shift 7 > data_aligned.txt\n```\n\nWith the Singularity image (note that data.txt is inside /SPar-K in the image but data_aligned.txt is on the host) :\n```\nsingularity exec spar-k.simg spark_realign_data.R --data /SPar-K/data.txt --partition results.txt --shift 7 > data_aligned.txt\n```\n\nWith the Docker image (note that data.txt is inside the image but data_aligned.txt is on the host) :\n```\ndocker run -i -v <current dir>:/mount spar-k spark_realign_data.R --data data.txt --partition /mount/results.txt --shift 7 > data_aligned.txt\n```\n\nFor help, run :\n\n```\nRscript bin/spark_realign_data.R --help\n```\n\nWith the Singularity image :\n```\nsingularity exec spar-k.simg spark_realign_data.R --help\n```\n\nWith the Docker image :\n```\ndocker run -i spar-k spark_realign_data.R --help\n```\n\n\n## Authors\n\n* **Romain Groux**\n\n\n## License\n\nThis project is licensed under the GNU General Public License v3 - see the [LICENSE.md](LICENSE.md) file for details\n\n\n## Acknowledgments\n\n* Philipp Bucher\n* René Dreos\n* Giovanna Ambosini\n\n\n"
+    }
+  ]
+}

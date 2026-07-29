@@ -1,0 +1,109 @@
+{
+  "case_id": "fqtrim__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/fqtrim/cmd/0.9.7",
+    "created_at": "2025-04-02T11:54:48.976056",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:54:48.455273",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/fqtrim/cmd/0.9.7",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "fqtrim",
+      "type": "cmd",
+      "version": [
+        "0.9.7"
+      ],
+      "label": [
+        "fqtrim"
+      ],
+      "links": [],
+      "webpage": [
+        "https://ccb.jhu.edu/software/fqtrim/"
+      ],
+      "download": [
+        "http://ccb.jhu.edu/software/fqtrim/dl/fqtrim-0.9.7.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://ccb.jhu.edu/software/fqtrim/dl/fqtrim-0.9.7.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fqtrim is a versatile stand-alone utility that can be used to trim adapters, poly-A tails, terminal unknown bases (Ns) and low quality 3' regions in reads from high-throughput next-generation sequencing machines."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "zlib",
+        "gclib"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/fqtrim/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/fqtrim/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic License 2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/fqtrim/cmd/0.9.7"
+  },
+  "evidence": [
+    {
+      "url": "https://ccb.jhu.edu/software/fqtrim/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:43:46.513607+00:00",
+      "content": "### Overview\n**fqtrim**\nis a versatile stand-alone \nutility that can be used to \n  trim adapters, poly-A tails, terminal unknown bases (Ns) and low \nquality 3' regions in reads from high-throughput next-generation \n  sequencing machines. The program allows for inexact matching of \nadapters and poly-A sequences (thus accounting for mismatches and indels due to sequencing \nerrors). This utility can also apply a low-complexity (\"dust\") filter to the reads, or count and \ncollapse duplicate reads which can be particularly useful for micro-RNA analysis pipelines.\n**fqtrim**\ncan be used as a pre-processing or filtering step for next-generation \n  sequence analysis pipelines (e.g. mapping, assembly) or as a \npost-processing utility for the analysis and potential recovery of\n  unmapped reads or singletons resulting from such a pipeline.\n### Obtaining and installing fqtrim\nThe source archive can be downloaded here:\n[fqtrim-0.9.7.tar.gz](http://ccb.jhu.edu/software/fqtrim/dl/fqtrim-0.9.7.tar.gz)\nIn order to build the fqtrim program from the source package, just unpack and run the 'make release' command:\ntar xvfz fqtrim-N.NN.tar.gz\ncd fqtrim-N.NN\nmake release\nA pre-built Linux x86_64 binary package:\n[fqtrim-0.9.7.Linux_x86_64.tar.gz](http://ccb.jhu.edu/software/fqtrim/dl/fqtrim-0.9.7.Linux_x86_64.tar.gz)\nSimply unpack this archive and copy the\nfqtrim\nexecutable in a directory of your choice.\n### Licensing and contact Information\nfqtrim is free, open source software released under an\n[Artistic License](http://opensource.org/licenses/artistic-license-2.0)\n.\tYou can contact us about fqtrim at:\n[gperteajhuedu](mailto:this_person)\n**DOI**\n<http://dx.doi.org/10.5281/zenodo.593893>\n### Usage\nThe program can take as input read sequence data in FASTA or FASTQ format \n(compressed or streamed at stdin) and can process paired-end reads in a \nconsistent manner (i.e. not breaking the pairs and producing two \ndistinct output files with the paired reads, optionally compressed). The basic usage template is:\nfqtrim [<options>] <input_file(s)>..\nInput files can also be compressed FASTA or FASTQ files - but only \nthe basic Linux compression extensions are recognized: gz and bz2. \nOptions and input files can be provided in mixed order (options always \nstart with the dash ('\n-\n') character followed by an \nalphanumeric character). When paired-reads should be provided as input \n(two separate files) and kept together, the two file names should be \nonly separated by a comma or a colon character (no spaces, so the two \nfile names appear as one argument to the program).\nUnless the\n**-**\n**o**\noption is provided (see below), the trimmed/processed reads are printed at\n**stdout**\n.\nThe special input file name '\n**-**\n' (single dash, without quotes) will direct fqtrim to process a stream of FASTA \nor FASTQ formatted records from\n**stdin**\n. The main options are explained below.\n-o <outsuffix>\nwrite the trimmed/filtered reads to file(s) \nnamed <input>.<outsuffix>  which will be created in the\n current (working) directory; this suffix  should include the file \nextension and if this extension is .gz, .gzip or .bz2 then the output \nwill be compressed accordingly.\n**Note**\n: if the input file is '\n**-**\n' (meaning, reads are streamed from\n**stdin**\n) then this option provides the\n**full**\nname of the  output file instead of just the suffix.\n--outdir <outdir>\nfor\n-o\noption, write the output file(s) to\n_<outdir>_\npath instead of the current directory.\n-l <minlen>\nminimum read length after trimming; if the read\n sequence is shorter than this, before or after the requested trimming \nfilters, the read is discarded (trashed). Default: 16.\n-5 <DNAseq>\nlook for and trim the given adapter/primer sequence at the 5' end of \neach read  (e.g.: -5 CGACAGGTTCAGAGTTCTACAGTCCGACGATC). Note that only \none 5' adapter sequence can be specified this way (multiple -5 options \nare not recognized).\n-3 <DNAseq>\nlook for and trim the given adapter/primer \nsequence at the 3' end of each read  (e.g.:-3 TCGTATGCCGTCTTCTGCTTG). Note that only one 3' adapter sequence \ncan be specified this way.\n-f <filename>\nthis is an alternative to the basic -5 and -3 \noptions, allowing for multiple adapter sequences to be given in a text \nfile, with each line having this format:\n[<5'-adapter-sequence>][<delimiter><3'-adapter-sequence>]\nThis file has a loose 2-column format, where columns are delimited by \ntab, space, comma, colon or semicolon characters ('\\t', ' ', ';', ':' or\n ','). Adapter sequences to be trimmed from the 5' end should be given \nin the first column, while the 3' end adapters are in the 2nd column. If\n only the 3' adapters are to be trimmed, the corresponding line should \nstart with one of delimiter characters mentioned above.\nExample: if we want to trim the adapter sequence \nCGACAGGTTCAGAGTTCTACAGTCCGACGATC from the left (5') end of the reads and\n the sequence TCGTATGCCGTCTTCTGCTTG from the 3' end, the file would have\n a line like this:\nCGACAGGTTCAGAGTTCTACAGTCCGACGATC,TCGTATGCCGTCTTCTGCTTG\nThere is no relationship assumed between 5' and 3' adapter sequences if \nthey are provided on the same line. The line above is equivalent to \nusing 2 lines, one for each adapter sequence:\nCGACAGGTTCAGAGTTCTACAGTCCGACGATC,\nTCGTATGCCGTCTTCTGCTTG\nNote the space at the beginning of the line providing the 3' end adapter\n and the comma at the end of the first line. If, on the other hand, \nthere were no delimiter at the end of the line, e.g.:\nCGACAGGTTCAGAGTTCTACAGTCCGACGATC\n,TCGTATGCCGTCTTCTGCTTG\n..then the sequence on that line would be searched for at *both* ends of\n a read (both 5' and 3'), while the sequence on the 2nd line in this \ncase would only be searched at the 3' end, like before.\nExample 2: If only 3' adapter should be trimmed (e.g. the one from \nExample 1), the adapter file should have a line like this, starting with\n a delimiter character:\n,TCGTATGCCGTCTTCTGCTTG\n-a <minmatch>\nminimum length of the suffix-prefix overlap \nbetween read and adapter sequence that can be trimmed at read end \n(default: 6). The default is very permissive, allowing a perfect match \nof a hexamer at the very end of the read to be trimmed if that hexamer \nis at the appropriate end of\n the adapter. This may lead to false positives and therefore \nover-trimming of the reads but it can be useful for post-processing of \nreads that were otherwise rejected by the analysis pipeline (e.g. \nunmapped or singleton reads).\n-A\ndisable automatic polyA/T trimming at read ends.\n**Note: by default fqtrim \nlooks for and trims poly-A stretches at the 3'-end and poly-T at 5'-end of each read**\n, so the -A option should be used when such automatic poly-A/T trimming is\n**not**\ndesired\n(e.g. for genomic reads). This default behavior is a legacy of the fact that fqtrim was originally written for cleaning up transcriptome reads (especially ESTs) with poly-A tails. \nIn the case of RNA-Seq reads, disabling this behavior (i.e. using fqtrim with the -A option) may be recommended in order to avoid any read data loss due to false positives.\n-y <minpolyLen>\nminimum length of poly-A/T run to remove \n(default: 6); by default, a perfect stretch of 6 As (or more) at the \nvery end of the sequence  (or 6Ts at the beginning of the sequence)\n will be trimmed. This value can be increased to avoid false positives.\n-q <minqv>\n[-w <winsize>]\n[-t <maxtrim>]\nthis option activates \"quality trimming\" at the\n 3' end of reads (which by default is disabled); a sliding window scans \nthe quality values from the 5' to the 3' end and trims the 3' end of the\n read when the average quality value drops below <minqv> (which is\n a numeric  value between 2 and some max quality value, so this \ndoes not depend on whether the input represents quality values in \nPhred-33 or Phred-64 format).\nThe sliding window size can be controlled by the -w option (default: 6),\n while the -t option can limit the extent of the trimming triggered by \nthis option (that is, no more than <maxtrim> bases will be trimmed\n off the 3' end even though the quality values may go below \n<minqv> beyond that position in the read)\n-m <maxpercN>\nmaximum percentage of Ns (undetermined bases) \nallowed in a read after trimming (default 5); by default fqtrim trims \nthe end of the reads if they have Ns at that end, and if after this \nautomatic N-based trimming the percent of Ns in the read is above this \nvalue, the read is discarded (trashed)\n-n <prefix>\nrename the reads using the <prefix> \nfollowed by a read counter;  if -C option was also provided, the \nsuffix \"_x<N>\" is appended  (where <N> is the read \nduplication count)\n-r <report.txt>\nwrite a \"trimming report\" file listing the affected reads with a list\n    of trimming operations and a \"trash code\" if the read was discarded.\nThis report has 3 columns: 1st column is the read name, 2nd is a comma delimited \n    list of trimming operations and the 3rd one contains a one letter \"trash code\"\n    if the read did not pass the fqtrim processing (e.g.\n's'\nmeans too short, other letter codes\n    match the last trim operation which caused the read to be rejected, i.e. to become shorter \n    than minimum required length).\nThe trim operations are encoded as such:\n* 1 digit number (5 or 3) representing the 5' or 3' end where the trimming was performed\n* a one letter code for the trimming operation type:Q : trimming due to low quality valuesN : trimming due to high density of undetermined bases (Ns) in the DNA sequenceA : poly-A trimmingT : poly-T trimmingV (or lowercase letters a, b, c etc.) : vector/adapter trimming. Lower case letters are used instead of 'V' \n          when multiple vector/adapter sequences were provided with option-fand \n          the--aidxoption was provided, in which case \n          the alphabetical order of the code matches the order of the vector/adapter sequences.\n* the number of bases that were trimmed\n-s1\n_or_\n-s2\nfor paired reads, either\n-s1\nor\n-s2\ncan be used to disable processing of a specific\n    read in each pair (read1 or read2), but discarding the whole pair if the other read does not pass the trimming process.\nThis option is meant for single cell data when one read in a pair is just a barcode read which shouldn't be trimmed.\n-T\nwrite the number of bases trimmed at 5' and 3' ends after the read names\n    in the header of each FASTA/FASTQ output record\n-D\napply a low-complexity (dust) filter and discard any read that has over  50% of its length detected as low complexity\n-C\ncollapse duplicate reads and append a\n_x<N>\ncount suffix to the read  name (where <N> is the \nmultiplicity count for the read). This option keeps the read sequence in\n memory so it should only be used for smaller data sets, like micro-RNA \nexperiments\n-p  <numcpus>\nuse <numcpus> CPUs (threads) on the local\n machine to speed up the read processing for large datasets. This is \nespecially useful when (multiple) adapters are provided. Note that this \noption is currently incompatible with the -C option, which does not \nsupport multi-threading.\n-Q\nconvert quality values to the other Phred\n quality value representation; fqtrim usually autodetects the range of \nquality values (Phred-33 or Phred-64) and this option makes the output to be converted from one range to the other.\n-M\ndisable name consistency checking for paired \nreads; normally fqtrim checks the insert names for paired-end reads, but\n some data sets may not follow the expected naming convention for the \nreads.\n### Common usage example\nCleaning up noisy exome data (paired reads) with Ns in the read sequence, allowing a minimum length of 25 bases for trimmed reads \n and maintaining the pairing of the reads:\nfqtrim -A -l25 -o trimmed.fq.gz exome_reads_1.fastq.gz,exome_reads_2.fastq.gz\nNote that for non-transcriptomic reads the\n-A\noption is advised. In this example, the output of fqtrim will be \n written in two compressed files with the suffix\n_\".trimmed.fq.gz\"_\n."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fqtrim/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:43:48.463921+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

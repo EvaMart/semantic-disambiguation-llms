@@ -1,0 +1,149 @@
+{
+  "case_id": "chemfp__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/chemfp/undefined/None",
+    "created_at": "2025-04-02T12:54:00.245699",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:48:06.809201",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/chemfp/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "chemfp",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "chemfp"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.chemfp.com/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://bitbucket.org/dalke/chemfp_benchmark",
+          "kind": "bitbucket",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://bitbucket.org/dalke/chemfp_paper_reproducibles/",
+          "kind": "bitbucket",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast cheminformatics fingerprint search, at your fingertips.\n\nChemfp is a set of command-line tools and a Python library for fingerprint generation and high-performance similarity search.\n\nThere are two ways to try out chemfp. From the download page page you can request an evaluation copy of the most recent version of chemfp, or you can download an earlier version for no cost under the MIT license."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Cheminformatics",
+          "uri": "http://edamontology.org/topic_2258"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Chemistry",
+          "uri": "http://edamontology.org/topic_3314"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Literature and language",
+          "uri": "http://edamontology.org/topic_3068"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Formatting",
+          "uri": "http://edamontology.org/operation_0335"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2c356b57beba26405d5dd"
+        },
+        {
+          "$oid": "67c82c7d10e2f3aa0b3b9774"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/chemfp/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.chemfp.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:59:30.891069+00:00",
+      "content": "## A fast and comprehensive Python package for cheminformatics fingerprints.\nchemfp is the package you’ve been looking for, if you work with binary\ncheminformatics fingerprints in Python.\n**NEW!**\nChemfp 5.1 was released on 2 April 2026.  See\n[the\ndocumentation](/docs/whats_new_in_51.html)\nfor the full list of\nnotable changes or go to the\n[download\npage](/download/)\n. To install the latest version for for Linux:\npython -m pip install chemfp -i https://chemfp.com/packages/\nChemfp is perhaps best known for its high-performance\n[fingerprint similarity search](/docs/tools.html#simsearch-knearest-search)\n.\nIts\n[Taylor/Butina clustering](/docs/tools.html#chemfp-butina-intro)\n,\n[MaxMin diversity selection](/docs/tools.html#chemfp-maxmin-intro)\n, and\n[sphere exclusion](/docs/tools.html#chemfp-spherex-intro)\n, (including\n[directed sphere exclusion](/docs/tools.html#chemfp-spherex-dise-intro)\n)\nare equally world-class, and in some cases more than an order of\nmagnitude faster than its competitors. Or, if you simply need a 100K\nby 100K distance array to pass into scikit-learn, chemfp’s\n[simarray](docs/tools.html#chemfp-simarray-intro)\ncan generate that in less than a minute.\nAll of that functionality is available using\n[command-line tools](/docs/tool_help.html#tool-help)\nor,\nfor those who need more customization, through a\n[comprehensive Python API](/docs/chemfp_toplevel.html)\n.\nResearch scientists and IT developers will both enjoy chemfp’s\nextensive integration with NumPy, SciPy, and Pandas.\nDo you want to evaluate the effectiveness of different fingerprint\ntypes? No other system has built-in support for\n[RDKit](/docs/tools.html#chemfp-rdkit2fps-intro)\n,\n[OEChem/OEGraphSim](/docs/tools.html#chemfp-oe2fps-intro)\n[CDK](/docs/tools.html#chemfp-cdk2fps-intro)\n,\n[Open Babel](/docs/tools.html#chemfp-ob2fps-intro)\n, and\n[jCompoundMapper](/docs/whats_new_in_42.html#whats-new-jcompoundmapper)\nfingerprints,\nor you can import your own fingerprints using the text-based\n[FPS format](/fps_format/)\n.\nChemfp even includes tools to extract fingerprints from\n[SDF tag data](/docs/tools.html#pubchem-fingerprints)\nextract or process fields from\n[CSV columns](/docs/tools.html#chemfp-csv2fps-intro)\n,\nand generate\n[LINGO fingerprints](/docs/tools.html#generating-lingo-byte-fingerprints)\n.\nIf you have sparse count fingerprints in\n[FPC\nformat](/fpc_format/)\nand convert them to binary fingerprints using\none of\n[several methods](/docs/count_tools.html#chemfp-fpc2fps-intro)\n,\nor you can\n[use RDKit to generate sparse\nfingerprints](/docs/rdkit2fps_command.html)\n.\nDo you want to develop your own analysis methods? Let chemfp handle\nfingerprint generation and\n[file I/O](/docs/getting_started_api.html#load-fingerprints-intro)\nand give you a\n[NumPy view of the fingerprint\ndata](/docs/chemfp_arena.html#chemfp.arena.FingerprintArena.to_numpy_array)\n.\nYou can also build on chemfp’s own components,\nincluding its\n[cross-toolkit wrapper API](/docs/toolkit.html)\nfor molecule I/O and its\n[text toolkit](docs/text_toolkit.html#text-toolkit-chapter)\nfor processing SDF and SMILES files directly as text records. There\nare also functions for\n[sampling](/docs/chemfp_arena.html#chemfp.arena.FingerprintArena.sample)\n,\n[histogram generation](/docs/getting_started_api.html#direct-histogram-generation)\n,\nand more.\nAt its heart, chemfp is a Python library, designed to be a component\nin a larger system. Do you need to add similarity search to a Django\ncomponent? Create a Jupyter widget? Write a desktop application GUI\nwith PyQt? If you can “import chemfp” then all those are possible.\nIts market-leading performance and comprehensive API make it easy for\nyou to add fast similarity search and fingerprint analysis components\nanywhere you use Python.\n### Licensed for long-term integration\nThe chemfp source license gives you the assurance that you can embed\nchemfp in your systems and workflows while minimizing long-term risk.\nWe all know stories about how a license key expired unexpectedly\ncausing the software to stop working, or about vendors changing their\npricing model to extract more revenue, because they know that changing\nvendors would be more expensive.\nWith chemfp, if you purchase the unlimited source code license, you\nget the full source code (except for the license manager) plus a year\nof support, which includes no-cost updates for any new releases during\nthat time. Most customers opt to renew support, but even if you do\nnot, you may continue to use chemfp, and even modify and maintain it\non your own.\nTime-limited and binary-only licensing are also available, which may\nbe a better fit for a small research group or for short-term\nprojects.\n### If that sounds interesting\nYou can get started by downloading the pre-compiled Linux version of\nchemfp using the following:\npython -m pip install chemfp -i https://chemfp.com/packages/\nA few features are either limited or disabled. Visit the\n[licensing](/license/)\npage to see the licensing terms, to\nrequest an evaluation key to unlock those features, and learn about\nsome of the available licensing options.\nYou do not need to request a license key for Tanimoto searches of the\nlicensed FPB files available from the\n[datasets](/datasets/)\npage, so\nlong as you follow the terms of the\n[Chemfp Base License Agreement](/BaseLicense.txt)\n.\n### More information\nChemfp includes\n[extensive documentation](/docs/)\n. \nFor a more scholarly description, see: Dalke,\nA.\n[The chemfp project](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-019-0398-8)\n. J.\nCheminformatics 11, 76 (2019).\n[doi: 10.1186/s13321-019-0398-8](https://doi.org/10.1186/s13321-019-0398-8)\n### Open source reference baseline for benchmarking\nChemfp 1.6.1 is the latest version of the no-cost/open source chemfp\ndevelopment track. It only supports Python 2.7. It is being maintained\nin order to provide a good reference baseline to evaluate similarity\nsearch performance, and to support the dwindling number of legacy\nusers who haven't moved to Python 3. See the\n[download page](/download/#chemfp-1x)\nfor download details."
+    },
+    {
+      "url": "https://bitbucket.org/dalke/chemfp_benchmark",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T18:59:33.388932+00:00",
+      "error": "404 Client Error: Not Found for url: https://api.bitbucket.org/2.0/repositories/dalke/chemfp_benchmark"
+    },
+    {
+      "url": "https://bitbucket.org/dalke/chemfp_paper_reproducibles/",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T18:59:34.408326+00:00",
+      "error": "404 Client Error: Not Found for url: https://api.bitbucket.org/2.0/repositories/dalke/chemfp_paper_reproducibles"
+    }
+  ]
+}

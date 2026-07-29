@@ -1,0 +1,423 @@
+{
+  "case_id": "whokaryote__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/whokaryote/cmd/1.1.2,github/whokaryote/None/v1.1.2",
+    "data": {
+      "name": "whokaryote",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "v1.1.0",
+        "v1.0.1",
+        "v1.1.1",
+        "1.1.2",
+        "v1.0.0",
+        "v1.1.2"
+      ],
+      "label": [
+        "whokaryote"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/LottePronk/whokaryote"
+      ],
+      "download": [
+        "https://github.com/LottePronk/whokaryote/archive/refs/tags/v1.1.2.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/LottePronk/whokaryote",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/LottePronk/whokaryote/archive/refs/tags/v1.1.2.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Classify metagenomic contigs as eukaryotic or prokaryotic.",
+        "Whokaryote uses a random forest classifier that uses gene-structure based\nfeatures and optionally Tiara predictions to predict whether a contig is\nfrom a eukaryote or from a prokaryote. You can use Whokaryote to determine\nwhich contigs need eukaryotic gene prediction and which need prokaryotic\ngene prediction."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "tiara",
+        "biopython",
+        "python =3.8",
+        "pathlib",
+        "pandas",
+        "prodigal",
+        "scikit-learn =1.0.2",
+        "joblib",
+        "numpy =1.19.4"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/whokaryote/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/whokaryote/README.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/LottePronk/whokaryote/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "AGPL-3.0",
+          "url": null
+        },
+        {
+          "name": "GNU Affero General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/agpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "lotte.pronk",
+          "email": "74367992+LottePronk@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "worku005",
+          "email": "dirk-jan.vanworkum@wur.nl",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Brandon Seah",
+          "email": "brandon.seah@thuenen.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "bioinformatics",
+          "uri": "https://github.com/topics/bioinformatics"
+        },
+        {
+          "vocabulary": "",
+          "term": "metagenomics",
+          "uri": "https://github.com/topics/metagenomics"
+        },
+        {
+          "vocabulary": "",
+          "term": "taxonomy",
+          "uri": "https://github.com/topics/taxonomy"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/LottePronk/whokaryote",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:29:56.122747+00:00",
+      "repo_metadata": {
+        "id": 431482806,
+        "node_id": "R_kgDOGbfntg",
+        "name": "whokaryote",
+        "full_name": "LottePronk/whokaryote",
+        "private": false,
+        "owner": {
+          "login": "LottePronk",
+          "id": 74367992,
+          "node_id": "MDQ6VXNlcjc0MzY3OTky",
+          "avatar_url": "https://avatars.githubusercontent.com/u/74367992?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/LottePronk",
+          "html_url": "https://github.com/LottePronk",
+          "followers_url": "https://api.github.com/users/LottePronk/followers",
+          "following_url": "https://api.github.com/users/LottePronk/following{/other_user}",
+          "gists_url": "https://api.github.com/users/LottePronk/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/LottePronk/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/LottePronk/subscriptions",
+          "organizations_url": "https://api.github.com/users/LottePronk/orgs",
+          "repos_url": "https://api.github.com/users/LottePronk/repos",
+          "events_url": "https://api.github.com/users/LottePronk/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/LottePronk/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/LottePronk/whokaryote",
+        "description": "Classify metagenomic contigs as eukaryotic or prokaryotic",
+        "fork": false,
+        "url": "https://api.github.com/repos/LottePronk/whokaryote",
+        "forks_url": "https://api.github.com/repos/LottePronk/whokaryote/forks",
+        "keys_url": "https://api.github.com/repos/LottePronk/whokaryote/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/LottePronk/whokaryote/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/LottePronk/whokaryote/teams",
+        "hooks_url": "https://api.github.com/repos/LottePronk/whokaryote/hooks",
+        "issue_events_url": "https://api.github.com/repos/LottePronk/whokaryote/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/LottePronk/whokaryote/events",
+        "assignees_url": "https://api.github.com/repos/LottePronk/whokaryote/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/LottePronk/whokaryote/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/LottePronk/whokaryote/tags",
+        "blobs_url": "https://api.github.com/repos/LottePronk/whokaryote/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/LottePronk/whokaryote/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/LottePronk/whokaryote/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/LottePronk/whokaryote/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/LottePronk/whokaryote/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/LottePronk/whokaryote/languages",
+        "stargazers_url": "https://api.github.com/repos/LottePronk/whokaryote/stargazers",
+        "contributors_url": "https://api.github.com/repos/LottePronk/whokaryote/contributors",
+        "subscribers_url": "https://api.github.com/repos/LottePronk/whokaryote/subscribers",
+        "subscription_url": "https://api.github.com/repos/LottePronk/whokaryote/subscription",
+        "commits_url": "https://api.github.com/repos/LottePronk/whokaryote/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/LottePronk/whokaryote/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/LottePronk/whokaryote/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/LottePronk/whokaryote/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/LottePronk/whokaryote/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/LottePronk/whokaryote/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/LottePronk/whokaryote/merges",
+        "archive_url": "https://api.github.com/repos/LottePronk/whokaryote/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/LottePronk/whokaryote/downloads",
+        "issues_url": "https://api.github.com/repos/LottePronk/whokaryote/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/LottePronk/whokaryote/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/LottePronk/whokaryote/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/LottePronk/whokaryote/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/LottePronk/whokaryote/labels{/name}",
+        "releases_url": "https://api.github.com/repos/LottePronk/whokaryote/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/LottePronk/whokaryote/deployments",
+        "created_at": "2021-11-24T12:50:52Z",
+        "updated_at": "2026-04-14T20:35:02Z",
+        "pushed_at": "2023-02-17T13:49:23Z",
+        "git_url": "git://github.com/LottePronk/whokaryote.git",
+        "ssh_url": "git@github.com:LottePronk/whokaryote.git",
+        "clone_url": "https://github.com/LottePronk/whokaryote.git",
+        "svn_url": "https://github.com/LottePronk/whokaryote",
+        "homepage": "",
+        "size": 8688,
+        "stargazers_count": 45,
+        "watchers_count": 45,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 9,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "metagenomics",
+          "taxonomy"
+        ],
+        "visibility": "public",
+        "forks": 9,
+        "open_issues": 5,
+        "watchers": 45,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 9,
+        "subscribers_count": 1
+      },
+      "readme_content": "# Whokaryote\n\nWhokaryote uses a random forest classifier that uses gene-structure based features and optionally Tiara\n(https://github.com/ibe-uw/tiara) predictions to predict whether a contig is from a eukaryote or from a prokaryote.\n\nYou can use Whokaryote to determine which contigs need eukaryotic gene prediction and which need prokaryotic gene prediction.\n\nIssues can be created via GitHub: https://github.com/LottePronk/whokaryote\n\n## Publication\nIf you have used Whokaryote in your work, please cite our paper:\n\nPronk, Lotte J U, and Marnix H Medema. “Whokaryote: distinguishing eukaryotic and prokaryotic contigs in metagenomes based on gene structure.” _Microbial genomics_ vol. 8,5 (2022): https://doi.org/10.1099/mgen.0.000823\n\n---\n\n## Installation\n\nWhokaryote was developed to run from the commandline on a UNIX-based system such as Ubuntu or MacOS. \nIf you want to use Whokaryote on your Windows PC, we recommend you install Windows Subsystem for Linux (WSL). See\nhttps://docs.microsoft.com/en-us/windows/wsl/about\n\n### Recommended installation (Linux/Mac):\n\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/whokaryote/README.html)\n\nYou can now easily install Whokaryote via conda (or mamba).\nSimply use the following command to install Whokaryote in a (dedicated) conda environment:\n\n`conda create -c bioconda -n whokaryote whokaryote`\n\nAre you new to using conda?\nYou can download miniconda here: https://docs.conda.io/en/latest/miniconda.html\n\n\n### Alternative installation for Windows:\nAlternatively, you can install Whokaryote and its dependencies in a conda environment in Windows, see the instructions.\nYou can download miniconda here: https://docs.conda.io/en/latest/miniconda.html\n\n1. Make a new and empty conda environment, and activate it:\n   - `conda create -n whokaryote python==3.8`\n   - `conda activate whokaryote`\n\n2. Install dependencies with these commands:\n   - `python -m pip install tiara` (see: https://github.com/ibe-uw/tiara)\n   - download the windows binary of prodigal from the following link:\nhttps://github.com/hyattpd/Prodigal/releases/tag/v2.6.3\n   - change the file name: `move prodigal.windows.exe prodigal.exe`\n   - move the file to the directory from where you run Whokaryote.\n\n3. Install Whokaryote:\n   - Navigate to a directory you want to install Whokaryote in.\n   - Clone Whokaryote with this command: `git clone https://git.wur.nl/lotte.pronk/whokaryote.git`\n   (or `git clone https://github.com/LottePronk/whokaryote.git`)\n   - Go to the Whokaryote directory: `cd whokaryote`\n   - Install Whokaryote in your (conda) environment with `python setup.py install`\n\n---\n\n## Using Whokaryote\n\nUse `whokaryote.py --help` to see all the options:\n```\n-h, --help            show this help message and exit\n--contigs CONTIGS     The path to your contigs file. It should be one (multi)fasta (DNA).\n--outdir OUTDIR       Specify the path to your preferred output directory. No / at the end.\n--gff GFF             If you already have gene predictions, specify path to the .gff file\"\n--f                   If you want new multifastas with only eukaryotes and only prokaryotes. This can take a long time.\n--minsize MINSIZE     Select a minimum contig size in bp, default = 5000. Accuracy on contigs below 5000 is lower.\n--model MODEL         Choose the stand-alone model or the tiara-integrated model: S or T. Option 'T' only works with argument --contigs\n```\n\nNote: When using Windows, you may need to run Whokaryote from the commandline as follows:\n`python whokaryote\\bin\\whokaryote.py [options]` \n### Example:\n\n```\nwhokaryote.py --contigs contigs.fasta --outdir whokaryote_output --prodigal_file contigs_genes.gff\n```\nThis is the standard way to run Whokaryote. If you don't specify --model, it will run the model that integrates \nTiara predictions. This is recommended. \n\nIf you already have gene annotation files (.gff or gene coordinates file from prodigal), \nuse the --prodigal_file option. \n\nIf you don't have an annotation file yet, you can use only\n--contigs and --outdir. Prodigal will then be run on your contigs file, which may take a while.\n\nWith the example command, you will get the following output files:\n\n- A file with all contig headers that were classified as eukaryotic (eukaryote_contig_headers.txt),\nand a similar file for prokaryotic contig headers (prokaryote_contig_headers.txt)\n- A fasta file with only contigs that were longer than 5000 bp, called contigs5000.fasta\n- A gene coordinates file generated by prodigal called contigs_genes.genes\n- A .csv file with all the calculated features called featuretable.csv\n- A file with the tiara predictions called tiara_pred.txt\n- A .csv file with the calculated features and the predictions called **featuretable_predictions_[model].tsv**\n- A .tsv file with only the contig ID and the predictions called **whokaryote_predictions_[model].tsv**\n\nNote that contigs with less than 2 genes or shorter than the minimum size are not classified and do not appear in the output.\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/whokaryote/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:29:57.346891+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nwhokaryote\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nwhokaryote\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nwhokaryote\n:\n<\ntag\n>\n(see\n[whokaryote/tags](https://quay.io/repository/biocontainers/whokaryote?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/whokaryote/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/whokaryote/README.html)"
+    },
+    {
+      "url": "https://github.com/LottePronk/whokaryote/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:30:00.216488+00:00",
+      "repo_metadata": {
+        "id": 431482806,
+        "node_id": "R_kgDOGbfntg",
+        "name": "whokaryote",
+        "full_name": "LottePronk/whokaryote",
+        "private": false,
+        "owner": {
+          "login": "LottePronk",
+          "id": 74367992,
+          "node_id": "MDQ6VXNlcjc0MzY3OTky",
+          "avatar_url": "https://avatars.githubusercontent.com/u/74367992?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/LottePronk",
+          "html_url": "https://github.com/LottePronk",
+          "followers_url": "https://api.github.com/users/LottePronk/followers",
+          "following_url": "https://api.github.com/users/LottePronk/following{/other_user}",
+          "gists_url": "https://api.github.com/users/LottePronk/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/LottePronk/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/LottePronk/subscriptions",
+          "organizations_url": "https://api.github.com/users/LottePronk/orgs",
+          "repos_url": "https://api.github.com/users/LottePronk/repos",
+          "events_url": "https://api.github.com/users/LottePronk/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/LottePronk/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/LottePronk/whokaryote",
+        "description": "Classify metagenomic contigs as eukaryotic or prokaryotic",
+        "fork": false,
+        "url": "https://api.github.com/repos/LottePronk/whokaryote",
+        "forks_url": "https://api.github.com/repos/LottePronk/whokaryote/forks",
+        "keys_url": "https://api.github.com/repos/LottePronk/whokaryote/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/LottePronk/whokaryote/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/LottePronk/whokaryote/teams",
+        "hooks_url": "https://api.github.com/repos/LottePronk/whokaryote/hooks",
+        "issue_events_url": "https://api.github.com/repos/LottePronk/whokaryote/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/LottePronk/whokaryote/events",
+        "assignees_url": "https://api.github.com/repos/LottePronk/whokaryote/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/LottePronk/whokaryote/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/LottePronk/whokaryote/tags",
+        "blobs_url": "https://api.github.com/repos/LottePronk/whokaryote/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/LottePronk/whokaryote/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/LottePronk/whokaryote/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/LottePronk/whokaryote/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/LottePronk/whokaryote/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/LottePronk/whokaryote/languages",
+        "stargazers_url": "https://api.github.com/repos/LottePronk/whokaryote/stargazers",
+        "contributors_url": "https://api.github.com/repos/LottePronk/whokaryote/contributors",
+        "subscribers_url": "https://api.github.com/repos/LottePronk/whokaryote/subscribers",
+        "subscription_url": "https://api.github.com/repos/LottePronk/whokaryote/subscription",
+        "commits_url": "https://api.github.com/repos/LottePronk/whokaryote/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/LottePronk/whokaryote/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/LottePronk/whokaryote/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/LottePronk/whokaryote/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/LottePronk/whokaryote/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/LottePronk/whokaryote/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/LottePronk/whokaryote/merges",
+        "archive_url": "https://api.github.com/repos/LottePronk/whokaryote/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/LottePronk/whokaryote/downloads",
+        "issues_url": "https://api.github.com/repos/LottePronk/whokaryote/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/LottePronk/whokaryote/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/LottePronk/whokaryote/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/LottePronk/whokaryote/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/LottePronk/whokaryote/labels{/name}",
+        "releases_url": "https://api.github.com/repos/LottePronk/whokaryote/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/LottePronk/whokaryote/deployments",
+        "created_at": "2021-11-24T12:50:52Z",
+        "updated_at": "2026-04-14T20:35:02Z",
+        "pushed_at": "2023-02-17T13:49:23Z",
+        "git_url": "git://github.com/LottePronk/whokaryote.git",
+        "ssh_url": "git@github.com:LottePronk/whokaryote.git",
+        "clone_url": "https://github.com/LottePronk/whokaryote.git",
+        "svn_url": "https://github.com/LottePronk/whokaryote",
+        "homepage": "",
+        "size": 8688,
+        "stargazers_count": 45,
+        "watchers_count": 45,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 9,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "metagenomics",
+          "taxonomy"
+        ],
+        "visibility": "public",
+        "forks": 9,
+        "open_issues": 5,
+        "watchers": 45,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 9,
+        "subscribers_count": 1
+      },
+      "readme_content": "# Whokaryote\n\nWhokaryote uses a random forest classifier that uses gene-structure based features and optionally Tiara\n(https://github.com/ibe-uw/tiara) predictions to predict whether a contig is from a eukaryote or from a prokaryote.\n\nYou can use Whokaryote to determine which contigs need eukaryotic gene prediction and which need prokaryotic gene prediction.\n\nIssues can be created via GitHub: https://github.com/LottePronk/whokaryote\n\n## Publication\nIf you have used Whokaryote in your work, please cite our paper:\n\nPronk, Lotte J U, and Marnix H Medema. “Whokaryote: distinguishing eukaryotic and prokaryotic contigs in metagenomes based on gene structure.” _Microbial genomics_ vol. 8,5 (2022): https://doi.org/10.1099/mgen.0.000823\n\n---\n\n## Installation\n\nWhokaryote was developed to run from the commandline on a UNIX-based system such as Ubuntu or MacOS. \nIf you want to use Whokaryote on your Windows PC, we recommend you install Windows Subsystem for Linux (WSL). See\nhttps://docs.microsoft.com/en-us/windows/wsl/about\n\n### Recommended installation (Linux/Mac):\n\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/whokaryote/README.html)\n\nYou can now easily install Whokaryote via conda (or mamba).\nSimply use the following command to install Whokaryote in a (dedicated) conda environment:\n\n`conda create -c bioconda -n whokaryote whokaryote`\n\nAre you new to using conda?\nYou can download miniconda here: https://docs.conda.io/en/latest/miniconda.html\n\n\n### Alternative installation for Windows:\nAlternatively, you can install Whokaryote and its dependencies in a conda environment in Windows, see the instructions.\nYou can download miniconda here: https://docs.conda.io/en/latest/miniconda.html\n\n1. Make a new and empty conda environment, and activate it:\n   - `conda create -n whokaryote python==3.8`\n   - `conda activate whokaryote`\n\n2. Install dependencies with these commands:\n   - `python -m pip install tiara` (see: https://github.com/ibe-uw/tiara)\n   - download the windows binary of prodigal from the following link:\nhttps://github.com/hyattpd/Prodigal/releases/tag/v2.6.3\n   - change the file name: `move prodigal.windows.exe prodigal.exe`\n   - move the file to the directory from where you run Whokaryote.\n\n3. Install Whokaryote:\n   - Navigate to a directory you want to install Whokaryote in.\n   - Clone Whokaryote with this command: `git clone https://git.wur.nl/lotte.pronk/whokaryote.git`\n   (or `git clone https://github.com/LottePronk/whokaryote.git`)\n   - Go to the Whokaryote directory: `cd whokaryote`\n   - Install Whokaryote in your (conda) environment with `python setup.py install`\n\n---\n\n## Using Whokaryote\n\nUse `whokaryote.py --help` to see all the options:\n```\n-h, --help            show this help message and exit\n--contigs CONTIGS     The path to your contigs file. It should be one (multi)fasta (DNA).\n--outdir OUTDIR       Specify the path to your preferred output directory. No / at the end.\n--gff GFF             If you already have gene predictions, specify path to the .gff file\"\n--f                   If you want new multifastas with only eukaryotes and only prokaryotes. This can take a long time.\n--minsize MINSIZE     Select a minimum contig size in bp, default = 5000. Accuracy on contigs below 5000 is lower.\n--model MODEL         Choose the stand-alone model or the tiara-integrated model: S or T. Option 'T' only works with argument --contigs\n```\n\nNote: When using Windows, you may need to run Whokaryote from the commandline as follows:\n`python whokaryote\\bin\\whokaryote.py [options]` \n### Example:\n\n```\nwhokaryote.py --contigs contigs.fasta --outdir whokaryote_output --prodigal_file contigs_genes.gff\n```\nThis is the standard way to run Whokaryote. If you don't specify --model, it will run the model that integrates \nTiara predictions. This is recommended. \n\nIf you already have gene annotation files (.gff or gene coordinates file from prodigal), \nuse the --prodigal_file option. \n\nIf you don't have an annotation file yet, you can use only\n--contigs and --outdir. Prodigal will then be run on your contigs file, which may take a while.\n\nWith the example command, you will get the following output files:\n\n- A file with all contig headers that were classified as eukaryotic (eukaryote_contig_headers.txt),\nand a similar file for prokaryotic contig headers (prokaryote_contig_headers.txt)\n- A fasta file with only contigs that were longer than 5000 bp, called contigs5000.fasta\n- A gene coordinates file generated by prodigal called contigs_genes.genes\n- A .csv file with all the calculated features called featuretable.csv\n- A file with the tiara predictions called tiara_pred.txt\n- A .csv file with the calculated features and the predictions called **featuretable_predictions_[model].tsv**\n- A .tsv file with only the contig ID and the predictions called **whokaryote_predictions_[model].tsv**\n\nNote that contigs with less than 2 genes or shorter than the minimum size are not classified and do not appear in the output.\n"
+    }
+  ]
+}

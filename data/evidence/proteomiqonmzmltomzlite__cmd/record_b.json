@@ -1,0 +1,66 @@
+{
+  "case_id": "proteomiqonmzmltomzlite__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/proteomiqon_mzmltomzlite/cmd/0.0.8,toolshed/proteomiqon_mzmltomzlite/cmd/0.0.8",
+    "data": {
+      "name": "proteomiqon_mzmltomzlite",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.0.8"
+      ],
+      "label": [
+        "ProteomIQon MzMLToMzLite"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Converts mzML files to mzLite files."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \nIntroduction\n------------\nThe success of modern proteomics was made possible by constant progression in the field of mass spectrometry. \nOver the course of the past years quite a few manufacturers of mass spectrometers have managed to establish themselfes in the field of biological research. \nSince aquisition and accession of mass spectra are performance critical processes, various performance optimized, but vendor specific and closed source formats have been developed to store raw MS data. \nThis comes to the disadvantage for toolchain developers which want to provide tools for every scientist regardless of the format of their raw data.\n\nIn a effort to provide an open format for the storage of MS data the format mzML was developed. While this XML based format is straight forward to implement it falls behind in performance critical scenarios. \nTo be competitive in performance and to comply to the FAIR principles we chose to use mzLite, an open and SQLite based implementation of mzML, within our toolchain.\n\nWhat It Does\n------------\nThe tool mzMLToMzLite allows to convert mzML files to mzLite files. Additionally, it allows the user to perform peak picking or filtering of mass spectra.\nWe recommend the use of `_msconvert <https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/galaxyp/msconvert/msconvert/3.0.20287.2>`_ to convert your raw data into .mzML. \n\nFurther Reading\n---------------\nAdditional information about the tool can be found in the `_documentation <https://csbiology.github.io/ProteomIQon/tools/MzMLToMzLite.html>`_.\n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

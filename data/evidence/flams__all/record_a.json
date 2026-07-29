@@ -1,0 +1,126 @@
+{
+  "case_id": "flams__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/flams/undefined/None",
+    "created_at": "2026-02-23T16:08:11.820110",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:40:11.062334",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/flams/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "flams",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "FLAMS"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "FLAMS is a bioinformatics tool for analyzing the conservation of post-translational modifications by searching against the CPLM and dbPTM databases. It allows researchers to verify modifications, assess species translation, and systematically evaluate novelty and conservation of modification sites."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Vera van Noort",
+          "email": "vera.vannoort@kuleuven.be",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein modifications",
+          "uri": "http://edamontology.org/topic_0601"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acids",
+          "uri": "http://edamontology.org/topic_0077"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecules",
+          "uri": "http://edamontology.org/topic_0154"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PTM site prediction",
+          "uri": "http://edamontology.org/operation_0417"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PTM localisation",
+          "uri": "http://edamontology.org/operation_3755"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d5b4393fdfaf890bd1c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/flams/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:32:56.017195+00:00",
+      "content": "Find Lysine Acylations & other Modification Sites\nFLAMS is a bioinformatics tool to analyze the conservation of post-translational modifications, \n    by means of a position-based search against\n[CPLM](https://doi.org/10.1093/nar/gkab849)\n,\n[dbPTM](https://doi.org/10.1093/nar/gkae1005)\n[*](#footnote-window)\nand\n[SCOP3P](https://doi.org/10.1021/acs.jproteome.0c00306)\n[*](#footnote-window)\n. \n    FLAMS can be used (i) to quickly verify whether modifications in a specific protein have been reported before, \n    (ii) to assess whether findings in one species might translate to other species, \n    and (iii) to systematically assess the novelty and conservation of reported modification sites.\nTo find out if your modification has been previously reported, just fill out the form below (providing information\n    on the protein, modification type and modification site) and press the ‘Submit’ button. For more information, you can visit our\n[help page](./help)\n. You can also try out an example by clicking the ‘Example’ button.\n    More information on the example and the expected results can be found\n[here](./help#example)\n.\nExample\nThis web application runs FLAMS v1.1.7 with FLAMS databases v1.5. When using FLAMS, please cite\n[Longin, H. et al. (2024) FLAMS: Find Lysine Acylations and other Modification Sites. Bioinformatics, 40(1):btae005.](https://doi.org/10.1093/bioinformatics/btae005)\nas well as any database relevant to your query (\n[CPLM](https://doi.org/10.1093/nar/gkab849)\n,\n[dbPTM](https://doi.org/10.1093/nar/gkae1005)\n[*](#footnote-window)\n, and/or\n[SCOP3P](https://doi.org/10.1021/acs.jproteome.0c00306)\n[*](#footnote-window)\n)."
+    }
+  ]
+}

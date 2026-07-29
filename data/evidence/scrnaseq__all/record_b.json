@@ -1,0 +1,274 @@
+{
+  "case_id": "scrnaseq__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-scrnaseq/lib/2.16.0,bioconda_recipes/bioconductor-scrnaseq/lib/2.20.0,bioconductor/scrnaseq/lib/2.21.1,bioconductor/scrnaseq/lib/2.25.0",
+    "data": {
+      "name": "bioconductor-scrnaseq",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "2.20.0",
+        "2.16.0",
+        "2.21.1",
+        "2.25.0"
+      ],
+      "label": [
+        "scRNAseq",
+        "bioconductor-scrnaseq"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/data/experiment/html/scRNAseq.html",
+        "https://bioconductor.org/packages/3.20/data/experiment/html/scRNAseq.html",
+        "https://bioconductor.org/packages/scRNAseq"
+      ],
+      "download": [
+        "https://bioarchive.galaxyproject.org/scRNAseq_2.20.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/data/experiment/src/contrib/scRNAseq_2.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/scRNAseq/scRNAseq_2.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/data/experiment/src/contrib/scRNAseq_2.20.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-scrnaseq/bioconductor-scrnaseq_2.20.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-scrnaseq/bioconductor-scrnaseq_2.16.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/scRNAseq_2.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/scRNAseq/scRNAseq_2.20.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/scRNAseq",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioarchive.galaxyproject.org/scRNAseq_2.20.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/data/experiment/src/contrib/scRNAseq_2.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/scRNAseq/scRNAseq_2.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/data/experiment/src/contrib/scRNAseq_2.20.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-scrnaseq/bioconductor-scrnaseq_2.20.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-scrnaseq/bioconductor-scrnaseq_2.16.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/scRNAseq_2.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/scRNAseq/scRNAseq_2.20.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Gene-level counts for a collection of public scRNA-seq datasets, provided as SingleCellExperiment objects with cell- and gene-level metadata."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bioconductor-data-packages >=20241103",
+        "gypsum",
+        "bioconductor-ensembldb >=2.30.0,<2.31.0",
+        "alabaster.sce",
+        "AnnotationHub (>= 3.3.6)",
+        "bioconductor-data-packages >=20231203",
+        "AnnotationDbi",
+        "jsonlite",
+        "methods",
+        "alabaster.matrix",
+        "BiocGenerics",
+        "bioconductor-annotationhub >=3.14.0,<3.15.0",
+        "Matrix",
+        "curl",
+        "r-dbi",
+        "bioconductor-annotationdbi >=1.64.0,<1.65.0",
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "bioconductor-singlecellexperiment >=1.28.0,<1.29.0",
+        "bioconductor-genomicranges >=1.58.0,<1.59.0",
+        "bioconductor-experimenthub >=2.14.0,<2.15.0",
+        "utils",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "r-rsqlite",
+        "r-jsonlite",
+        "bioconductor-annotationdbi >=1.68.0,<1.69.0",
+        "bioconductor-gypsum >=1.2.0,<1.3.0",
+        "ensembldb",
+        "bioconductor-singlecellexperiment >=1.24.0,<1.25.0",
+        "bioconductor-annotationhub >=3.10.0,<3.11.0",
+        "bioconductor-biocgenerics >=0.52.0,<0.53.0",
+        "alabaster.base",
+        "SparseArray",
+        "DBI",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "bioconductor-sparsearray >=1.6.0,<1.7.0",
+        "bioconductor-delayedarray >=0.32.0,<0.33.0",
+        "GenomicRanges",
+        "bioconductor-ensembldb >=2.26.0,<2.27.0",
+        "bioconductor-alabaster.sce >=1.6.0,<1.7.0",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "bioconductor-genomicfeatures >=1.54.0,<1.55.0",
+        "bioconductor-alabaster.matrix >=1.6.0,<1.7.0",
+        "r-matrix",
+        "RSQLite",
+        "ExperimentHub (>= 2.3.4)",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "bioconductor-summarizedexperiment >=1.36.0,<1.37.0",
+        "GenomicFeatures",
+        "SingleCellExperiment",
+        "bioconductor-genomicfeatures >=1.58.0,<1.59.0",
+        "bioconductor-experimenthub >=2.10.0,<2.11.0",
+        "r-base",
+        "DelayedArray",
+        "bioconductor-alabaster.base >=1.6.0,<1.7.0",
+        "S4Vectors",
+        "SummarizedExperiment"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-scrnaseq/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-scrnaseq/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "CC0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Davide Risso",
+          "email": "risso.davide@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Michael Cole",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Aaron Lun",
+          "email": "infinite.monkeys.with.keyboards@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Alan O'Callaghan",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Jens Preussner",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Charlotte Soneson",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Stephany Orjuela",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Daniel Bunis",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Milan Malfait",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "scrnaseq"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/data/experiment/html/scRNAseq.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:44:07.954860+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[scRNAseq](/packages/scRNAseq/)\n.\n## Collection of Public Single-Cell RNA-Seq Datasets\n**Bioconductor version:**\n3.18\nGene-level counts for a collection of public scRNA-seq datasets, provided as SingleCellExperiment objects with cell- and gene-level metadata.\n**Author:**\nDavide Risso [aut, cph], Michael Cole [aut], Aaron Lun [ctb, cre], Alan O'Callaghan [ctb], Jens Preussner [ctb], Charlotte Soneson [ctb], Stephany Orjuela [ctb], Daniel Bunis [ctb], Milan Malfait [ctb]\n**Maintainer:**\nAaron Lun <infinite.monkeys.with.keyboards at gmail.com>\n**Citation (from within R, entercitation(\"scRNAseq\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"scRNAseq\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"scRNAseq\")\n### Details\nbiocViews\n[ExperimentData](../../../BiocViews.html#___ExperimentData)\n,\n[ExperimentHub](../../../BiocViews.html#___ExperimentHub)\n,\n[ExpressionData](../../../BiocViews.html#___ExpressionData)\n,\n[RNASeqData](../../../BiocViews.html#___RNASeqData)\n,\n[SequencingData](../../../BiocViews.html#___SequencingData)\n,\n[SingleCellData](../../../BiocViews.html#___SingleCellData)\nVersion\n2.16.0\nLicense\nCC0\nDepends\n[SingleCellExperiment](../../../bioc/html/SingleCellExperiment.html)\nImports\nutils, methods,\n[BiocGenerics](../../../bioc/html/BiocGenerics.html)\n,\n[S4Vectors](../../../bioc/html/S4Vectors.html)\n,\n[GenomicRanges](../../../bioc/html/GenomicRanges.html)\n,\n[SummarizedExperiment](../../../bioc/html/SummarizedExperiment.html)\n,\n[ExperimentHub](../../../bioc/html/ExperimentHub.html)\n(>= 2.3.4),\n[AnnotationHub](../../../bioc/html/AnnotationHub.html)\n(>= 3.3.6),\n[AnnotationDbi](../../../bioc/html/AnnotationDbi.html)\n,\n[ensembldb](../../../bioc/html/ensembldb.html)\n,\n[GenomicFeatures](../../../bioc/html/GenomicFeatures.html)\nSystem Requirements\nURL\n<>\nSee More\nSuggests\n[BiocStyle](../../../bioc/html/BiocStyle.html)\n, knitr, rmarkdown,\n[BiocFileCache](../../../bioc/html/BiocFileCache.html)\n, testthat, rappdirs, tools\nLinking To\nEnhances\nDepends On Me\nOSCA.advanced, OSCA.basic, OSCA.intro, OSCA.workflows, SingleRBook\nImports Me\n[singleCellTK](../../../bioc/html/singleCellTK.html)\nSuggests Me\n[APL](../../../bioc/html/APL.html)\n,\n[BASiCS](../../../bioc/html/BASiCS.html)\n,\n[batchelor](../../../bioc/html/batchelor.html)\n,\n[bluster](../../../bioc/html/bluster.html)\n,\n[ccImpute](../../../bioc/html/ccImpute.html)\n,\n[destiny](../../../bioc/html/destiny.html)\n,\n[dittoSeq](../../../bioc/html/dittoSeq.html)\n,\n[Glimma](../../../bioc/html/Glimma.html)\n,\n[iSEE](../../../bioc/html/iSEE.html)\n,\n[iSEEhex](../../../bioc/html/iSEEhex.html)\n,\n[iSEEu](../../../bioc/html/iSEEu.html)\n,\n[miQC](../../../bioc/html/miQC.html)\n,\n[mumosa](../../../bioc/html/mumosa.html)\n,\n[scAnnotatR](../../../bioc/html/scAnnotatR.html)\n,\n[scater](../../../bioc/html/scater.html)\n,\n[scDblFinder](../../../bioc/html/scDblFinder.html)\n,\n[scFeatureFilter](../../../bioc/html/scFeatureFilter.html)\n,\n[scone](../../../bioc/html/scone.html)\n,\n[scran](../../../bioc/html/scran.html)\n,\n[scTreeViz](../../../bioc/html/scTreeViz.html)\n,\n[scuttle](../../../bioc/html/scuttle.html)\n,\n[SingleCellExperiment](../../../bioc/html/SingleCellExperiment.html)\n,\n[SingleR](../../../bioc/html/SingleR.html)\n,\n[SummarizedBenchmark](../../../bioc/html/SummarizedBenchmark.html)\n,\n[UCell](../../../bioc/html/UCell.html)\n,\n[velociraptor](../../../bioc/html/velociraptor.html)\n,\n[zellkonverter](../../../bioc/html/zellkonverter.html)\n,\n[zinbwave](../../../bioc/html/zinbwave.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/data-experiment-LATEST/scRNAseq/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/data/experiment/html/scRNAseq.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:44:10.049378+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[scRNAseq](/packages/scRNAseq/)\n.\n## Collection of Public Single-Cell RNA-Seq Datasets\n**Bioconductor version:**\n3.20\nGene-level counts for a collection of public scRNA-seq datasets, provided as SingleCellExperiment objects with cell- and gene-level metadata.\n**Author:**\nDavide Risso [aut, cph], Michael Cole [aut], Aaron Lun [ctb, cre], Alan O'Callaghan [ctb], Jens Preussner [ctb], Charlotte Soneson [ctb], Stephany Orjuela [ctb], Daniel Bunis [ctb], Milan Malfait [ctb]\n**Maintainer:**\nAaron Lun <infinite.monkeys.with.keyboards at gmail.com>\n**Citation (from within R, entercitation(\"scRNAseq\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"scRNAseq\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"scRNAseq\")\n### Details\nbiocViews\n[ExperimentData](../../../BiocViews.html#___ExperimentData)\n,\n[ExperimentHub](../../../BiocViews.html#___ExperimentHub)\n,\n[ExpressionData](../../../BiocViews.html#___ExpressionData)\n,\n[RNASeqData](../../../BiocViews.html#___RNASeqData)\n,\n[SequencingData](../../../BiocViews.html#___SequencingData)\n,\n[SingleCellData](../../../BiocViews.html#___SingleCellData)\nVersion\n2.20.0\nLicense\nCC0\nDepends\n[SingleCellExperiment](../../../bioc/html/SingleCellExperiment.html)\nImports\nutils, methods,\n[Matrix](http://cran.rstudio.com/web/packages/Matrix/index.html)\n,\n[BiocGenerics](../../../bioc/html/BiocGenerics.html)\n,\n[S4Vectors](../../../bioc/html/S4Vectors.html)\n,\n[SparseArray](../../../bioc/html/SparseArray.html)\n,\n[DelayedArray](../../../bioc/html/DelayedArray.html)\n,\n[GenomicRanges](../../../bioc/html/GenomicRanges.html)\n,\n[SummarizedExperiment](../../../bioc/html/SummarizedExperiment.html)\n,\n[ExperimentHub](../../../bioc/html/ExperimentHub.html)\n(>= 2.3.4),\n[AnnotationHub](../../../bioc/html/AnnotationHub.html)\n(>= 3.3.6),\n[AnnotationDbi](../../../bioc/html/AnnotationDbi.html)\n,\n[ensembldb](../../../bioc/html/ensembldb.html)\n,\n[GenomicFeatures](../../../bioc/html/GenomicFeatures.html)\n,\n[alabaster.base](../../../bioc/html/alabaster.base.html)\n,\n[alabaster.matrix](../../../bioc/html/alabaster.matrix.html)\n,\n[alabaster.sce](../../../bioc/html/alabaster.sce.html)\n,\n[gypsum](../../../bioc/html/gypsum.html)\n,\n[jsonlite](http://cran.rstudio.com/web/packages/jsonlite/index.html)\n,\n[DBI](http://cran.rstudio.com/web/packages/DBI/index.html)\n,\n[RSQLite](http://cran.rstudio.com/web/packages/RSQLite/index.html)\nSystem Requirements\nURL\n<>\nSee More\nSuggests\n[BiocStyle](../../../bioc/html/BiocStyle.html)\n,\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n,\n[rmarkdown](http://cran.rstudio.com/web/packages/rmarkdown/index.html)\n,\n[testthat](http://cran.rstudio.com/web/packages/testthat/index.html)\n,\n[jsonvalidate](http://cran.rstudio.com/web/packages/jsonvalidate/index.html)\n,\n[BiocManager](http://cran.rstudio.com/web/packages/BiocManager/index.html)\nLinking To\nEnhances\nDepends On Me\nOSCA.advanced, OSCA.basic, OSCA.intro, OSCA.workflows, SingleRBook\nImports Me\n[singleCellTK](../../../bioc/html/singleCellTK.html)\nSuggests Me\n[APL](../../../bioc/html/APL.html)\n,\n[BASiCS](../../../bioc/html/BASiCS.html)\n,\n[batchelor](../../../bioc/html/batchelor.html)\n,\n[bluster](../../../bioc/html/bluster.html)\n,\n[ccImpute](../../../bioc/html/ccImpute.html)\n,\n[ClusterFoldSimilarity](../../../bioc/html/ClusterFoldSimilarity.html)\n,\n[destiny](../../../bioc/html/destiny.html)\n,\n[dittoSeq](../../../bioc/html/dittoSeq.html)\n,\n[Glimma](../../../bioc/html/Glimma.html)\n,\n[iSEE](../../../bioc/html/iSEE.html)\n,\n[iSEEfier](../../../bioc/html/iSEEfier.html)\n,\n[iSEEhex](../../../bioc/html/iSEEhex.html)\n,\n[iSEEindex](../../../bioc/html/iSEEindex.html)\n,\n[iSEEu](../../../bioc/html/iSEEu.html)\n,\n[miloR](../../../bioc/html/miloR.html)\n,\n[miQC](../../../bioc/html/miQC.html)\n,\n[mumosa](../../../bioc/html/mumosa.html)\n,\n[scAnnotatR](../../../bioc/html/scAnnotatR.html)\n,\n[scater](../../../bioc/html/scater.html)\n,\n[scDblFinder](../../../bioc/html/scDblFinder.html)\n,\n[scDiagnostics](../../../bioc/html/scDiagnostics.html)\n,\n[scDotPlot](../../../bioc/html/scDotPlot.html)\n,\n[scFeatureFilter](../../../bioc/html/scFeatureFilter.html)\n,\n[scone](../../../bioc/html/scone.html)\n,\n[scran](../../../bioc/html/scran.html)\n,\n[scrapper](../../../bioc/html/scrapper.html)\n,\n[scTreeViz](../../../bioc/html/scTreeViz.html)\n,\n[scuttle](../../../bioc/html/scuttle.html)\n,\n[SingleCellExperiment](../../../bioc/html/SingleCellExperiment.html)\n,\n[SingleR](../../../bioc/html/SingleR.html)\n,\n[UCell](../../../bioc/html/UCell.html)\n,\n[velociraptor](../../../bioc/html/velociraptor.html)\n,\n[zellkonverter](../../../bioc/html/zellkonverter.html)\n,\n[zinbwave](../../../bioc/html/zinbwave.html)\n,\n[speakeasyR](http://cran.rstudio.com/web/packages/speakeasyR/index.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.20/data-experiment-LATEST/scRNAseq/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/scRNAseq",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:44:12.274954+00:00",
+      "content": "**Bioconductor version:**\nRelease (3.23)\nGene-level counts for a collection of public scRNA-seq datasets, provided as SingleCellExperiment objects with cell- and gene-level metadata.\n**Author:**\nDavide Risso [aut, cph], Michael Cole [aut], Aaron Lun [ctb, cre], Alan O'Callaghan [ctb], Jens Preussner [ctb], Charlotte Soneson [ctb], Stephany Orjuela [ctb], Daniel Bunis [ctb], Milan Malfait [ctb]\n**Maintainer:**\nAaron Lun <infinite.monkeys.with.keyboards at gmail.com>\n**Citation (from within R, entercitation(\"scRNAseq\")):**\nTo view documentation for the version of this package installed in your system, start R and enter:"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/scRNAseq",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T20:44:14.897091+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-scrnaseq/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:44:15.423387+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nscrnaseq\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nscrnaseq\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nscrnaseq\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nscrnaseq\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nscrnaseq\n:\n<\ntag\n>\n(see\n[bioconductor-scrnaseq/tags](https://quay.io/repository/biocontainers/bioconductor-scrnaseq?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-scrnaseq/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-scrnaseq/README.html)"
+    }
+  ]
+}

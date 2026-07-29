@@ -1,0 +1,162 @@
+{
+  "case_id": "dsk__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/dsk/cmd/1.6906",
+    "created_at": "2025-04-02T11:55:14.466663",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:04:20.632851",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/dsk/cmd/1.6906",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "dsk",
+      "type": "cmd",
+      "version": [
+        "1.6906"
+      ],
+      "label": [
+        "DSK"
+      ],
+      "links": [],
+      "webpage": [
+        "http://minia.genouest.org/dsk/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "K-mer counting software, similar to Jellyfish. Jellyfish is very fast but limited to large-memory servers and k 32. This software supports large values of k, and runs with (almost-)arbitrarily low memory usage and reasonably low temporary disk usage. It can count k-mers of large Illumina datasets on laptops and desktop computers."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "GATB"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ-like format (text)",
+          "uri": "http://edamontology.org/format_2182",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence (raw)",
+            "uri": "http://edamontology.org/data_2975"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence composition report",
+            "uri": "http://edamontology.org/data_1261"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://minia.genouest.org/dsk/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "CECILL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "GenOuest",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rayan Chikhi",
+          "email": "chikhi@psu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Guillaume Rizk",
+          "email": "guillaume.rizk@irisa.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Dominique Lavenier",
+          "email": "lavenier@irisa.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence composition calculation",
+          "uri": "http://edamontology.org/operation_0236"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c79f8ed3b8acd1a2f9b447"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/dsk/cmd/1.6906"
+  },
+  "evidence": [
+    {
+      "url": "http://minia.genouest.org/dsk/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:54:55.847176+00:00",
+      "content": "## Software: DSK\nDSK is a k-mer counting software, similar to\n[Jellyfish](http://www.genome.umd.edu/jellyfish.html)\n. DSK can be executed on any machine (only 1 GB memory required for a mammalian dataset) with reasonably low temporary disk usage, and supports any value of k. DSK can count k-mers of large Illumina datasets on laptops and desktop computers.\n### Download\n[DSK 2.1.0 Linux 64 bits binaries](http://gatb-tools.gforge.inria.fr/versions/bin/dsk-2.1.0-Linux.tar.gz)\n(\n[Source code)](http://gatb-tools.gforge.inria.fr/versions/src/dsk-2.1.0-Source.tar.gz)\nFor the\n[Cosmo](https://github.com/alexbowe/cosmo)\nassembler, it is required to use DSK version\n[1.6906](dsk-1.6906.tar.gz)\n(old codebase).\nLatest release notes (18 February 2016): 2.0.7->2.1.0 is just a bugfix release\nRelease notes (5 February 2015): Transitioned to a new codebase (using the GATB library), version 2.0.1.\nRelease notes (July 8 2014): Fixed critical bug affecting all prior DSK versions when k was set to a multiple of 32, say X, and DSK was compiled with \"make k=X\". I.e. k=32 with \"make k=32\" is affected, but k=32 with \"make k=64\" is unaffected. K-mers were incorrectly counted in all affected cases. Versions: < 1.6706.\nRelease notes (December 24 2013): Fixed critical bug when all the k-mers in several consecutive reads contained N's. DSK was ignoring the rest of the file. Versions affected: {1.5280, ...,  1.5925}.\nRelease notes (May 31 2013): k-mers with N are now ignored. Fixed critical bug of corrupt solid_kmers_binary file when DSK was compiled with omp=1.\nRelease notes (March 26 2013): Between versions < 1.5030 and versions >= 1.5030, the file format of .solid_kmers_binary files has changed. Do not use an old version of parse_results.py on new data and vice-versa.\n### Support\nPlease use\n[Biostars](https://www.biostars.org/t/dsk/)\n(dynamic FAQ system, click \"New Post\", top right corner) to report bugs or ask any question. (An archive of posts between 2012 and 2014 can be found\n[here](http://biostar.genouest.org/)\n.)\n### PDF and Citation\nRizk, G., Lavenier, D. and Chikhi, R.\n_DSK: k-mer counting with very low memory usage_\n, Bioinformatics, 2013.\n[[journal PDF]](http://bioinformatics.oxfordjournals.org/content/29/5/652.full.pdf+html)\n[[pre-print PDF]](../files/dsk_preprint.pdf)\n@article{dsk,\n    author = {Rizk, Guillaume and Lavenier, Dominique and Chikhi, Rayan}, \n    title = {DSK: k-mer counting with very low memory usage},\n    year = {2013}, \n    doi = {10.1093/bioinformatics/btt020}, \n    journal = {Bioinformatics} \n}\n### Steps to reproduce the human genome k-mer counting from the article\nDownload these raw human genome reads:\n[SRX016231](ftp://ftp.ddbj.nig.ac.jp/ddbj_database/dra/fastq/SRA010/SRA010896/SRX016231/)\n, convert them to FASTA and concatenate them into a single file (HG_reads_all_untrimed.fa).\nLaunch DSK as follows:\n./dsk -file HG_reads_all_untrimed.fa -kmer-size 27 -abundance-min 3"
+    }
+  ]
+}

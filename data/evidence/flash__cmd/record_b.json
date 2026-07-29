@@ -1,0 +1,80 @@
+{
+  "case_id": "flash__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/flash/cmd/1.2.11.4,toolshed/flash/cmd/1.2.11.4,galaxy/flash/cmd/1.2.11.3",
+    "data": {
+      "name": "flash",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.2.11.4",
+        "1.2.11.3"
+      ],
+      "label": [
+        "FLASH",
+        "flash"
+      ],
+      "links": [],
+      "webpage": [
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fflash%2Fflash%2F1.2.11.3"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Adjust length of short reads."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\nFLASH (Fast Length Adjustment of SHort reads) is an accurate and fast tool\nto merge paired-end reads that were generated from DNA fragments whose\nlengths are shorter than twice the length of reads.  Merged read pairs result\nin unpaired longer reads, which are generally more desired in genome\nassembly and genome analysis processes.\n\nBriefly, the FLASH algorithm considers all possible overlaps at or above a\nminimum length between the reads in a pair and chooses the overlap that\nresults in the lowest mismatch density (proportion of mismatched bases in\nthe overlapped region).  Ties between multiple overlaps are broken by\nconsidering quality scores at mismatch sites.  When building the merged\nsequence, FLASH computes a consensus sequence in the overlapped region.\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c7ac28d3b8acd1a2f9bf42"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fflash%2Fflash%2F1.2.11.3",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:27:35.978707+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    }
+  ]
+}

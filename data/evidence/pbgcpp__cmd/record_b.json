@@ -1,0 +1,66 @@
+{
+  "case_id": "pbgcpp__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/pbgcpp/cmd/2.0.2+galaxy0,toolshed/pbgcpp/cmd/2.0.2+galaxy0",
+    "data": {
+      "name": "pbgcpp",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2.0.2+galaxy0"
+      ],
+      "label": [
+        "pbgcpp"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Compute genomic consensus and call variants using PacBio reads mapped to a reference."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does**\n\nCompute genomic consensus and call variants relative to the reference.\n\nThis tool requires a PacBio BAM file.\n\nYou can create one by mapping PacBio reads to the reference genome with\nthe `pbmm2 <root?tool_id=pbmm2>`__ tool. When doing this, you have to\ninput CLR reads to pbmm2 in [unaligned] BAM format, not fastq or fasta. This is\nbecause the pbgcpp algorithm uses additional information stored in the\nunaligned BAM format that PacBio uses.\n\n**NOTE**: The pbgcpp tool used to be called GenomicConsensus.  It works for PacBio Sequel data and RS data with the P6-C4 chemistry.\n\n--------------\n\npbgcpp is Pacific Biosciences’ tool to generate accurate reference\ncontigs. It takes an alignment in the form of a BAM file and polishes\nthe references with the provided subreads from the alignment. It uses\nthe Arrow algorithm in multi-molecule consensus setting and can reach up\nto QV60 at coverage 100. pbgcpp is the successor of the venerable\nGenomicConsensus suite which has reached EOL.\n\nSee the `Pacific Biosciences GitHub\npage <https://github.com/PacificBiosciences/pbbioconda>`__ for more\ninformation.\n\n**Input**: Aligned subreads in PacBio BAM format (.bam). Compatible with PacBio Sequel data and RS data with the P6-C4 chemistry.\n\n**Output**: Polished contigs in .fasta format.\n\n**Why am I getting “Missing valid chemistry from input file, is this a\nproper PBBAM input file?”**\n\npbgcpp expects metadata in the bamfile that most aligners (like\nminimap2) don’t include by default. Align the PacBio reads file using\npbmm2.\n\n        "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

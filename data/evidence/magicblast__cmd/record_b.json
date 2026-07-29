@@ -1,0 +1,68 @@
+{
+  "case_id": "magicblast__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/magicblast/cmd/1.7.0+galaxy2,toolshed/magicblast/cmd/1.7.0+galaxy2",
+    "data": {
+      "name": "magicblast",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.7.0+galaxy2"
+      ],
+      "label": [
+        "Magic-BLAST: map large RNA or DNA sequences"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Against a whole genome or transcriptome."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does**\n\n.. class:: warningmark\n\nIn addition to a BLAST database, you can also search against a fasta file of subject (target) sequences. However, this is not\nadvised because it is slower (only one CPU is used), but more importantly gives e-values for pairwise searches (very small\ne-values which will look overly signficiant).  In most cases you should convert the fasta file into a blast database using\n*makeblastdb* and search against that.\n\nMagic-BLAST is a tool for mapping large next-generation RNA or DNA sequencing runs against a whole genome or transcriptome.\nEach alignment optimizes a composite score, taking into account simultaneously the two reads of a pair, and in case of RNA-seq,\nlocating the candidate introns and adding up the score of all exons. This is very different from other versions of BLAST, where\neach exon is scored as a separate hit and read-pairing is ignored.\n\nMagic-BLAST incorporates within the NCBI BLAST code framework ideas developed in the NCBI Magic pipeline, in particular hit\nextensions by local walk and jump, and recursive clipping of mismatches near the edges of the reads, which avoids accumulating\nartefactual mismatches near splice sites and is needed to distinguish short indels from substitutions near the edges.\n\nThe tool accepts a single or paired set of reads in fasta or fastqsanger format and produces bam or tabular output.\n\nMore information about Magic-BLAST is available in the\n`online documentation <https://ncbi.github.io/magicblast/>`_.\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c82c2010e2f3aa0b3b9710"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

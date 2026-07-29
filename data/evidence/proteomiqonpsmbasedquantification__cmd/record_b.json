@@ -1,0 +1,66 @@
+{
+  "case_id": "proteomiqonpsmbasedquantification__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/proteomiqon_psmbasedquantification/cmd/0.0.8,toolshed/proteomiqon_psmbasedquantification/cmd/0.0.8",
+    "data": {
+      "name": "proteomiqon_psmbasedquantification",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.0.8"
+      ],
+      "label": [
+        "Proteomiqon PSMBasedQuantification"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Allows label-free quantification as well as quantification of full metabolic labeled samples."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \nWhat It Does\n------------\n**Disclaimer** Disclaimer this tool needs a `peptide database <https://csbiology.github.io/ProteomIQon/tools/PeptideDB.html>`_ and `peptide spectrum matches <https://csbiology.github.io/ProteomIQon/tools/PeptideSpectrumMatching.html>`_ which `passed fdr thresholds <https://csbiology.github.io/ProteomIQon/tools/PSMStatistics.html>`_.\n\nOnce a MS/MS spectrum is mapped to a peptide sequence the quantity of the fragmented peptide ion comes into view.\n\nGiven an MS run in the mzLite or mzml format and a list of fdr controlled peptide spectrum matches, this tool iterates accross all identified MS/MS scans and groups them by the assigned peptide ion. \nThe scan times of each MS/MS spectrum are then weighted according to the quality of each match to build an reliable estimator for the scan time of the peptide ion in question. \nThis scan time estimator, combined with the monoisotopic m/z, is then used to extract an ion chromatogram. \nUsing wavelet based peak detection techniques we identify all peaks present in the XIC and select the most probable peak our target for quantification. \nUsing parameter estimation techniques we subsequently use peak fitting to fit a set of two gaussian models to the detected peak, from whom the one with the better fit is selected. \nThis allows us not only to report how well the signal fitted to the theoretical expected peak shape but also to obtain accurate estimates for the peak area, our estimator for peptide ion abundance.\n\n.. image:: LabeledQuant.png\n            :width: 768pt\n            :height: 228pt\n\nThe quantification tool was designed to allow label-free quantification as well as quantification of full metabolic labeled samples. \nFor this we use the known identity of one of the the peptide ions and calculate the m/z of the unobserved differentially labeled counterpart to extract and quantify the corresponding XIC.\n\nFurther Reading\n---------------\nAdditional information about the tool can be found in the `documentation <https://csbiology.github.io/ProteomIQon/tools/PSMBasedQuantification.html>`_.  \n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "fpocket__all__pair_2",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/fpocket/cmd/4.0.0+galaxy0,toolshed/fpocket/cmd/4.0.0+galaxy0",
+    "data": {
+      "name": "fpocket",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "4.0.0+galaxy0"
+      ],
+      "label": [
+        "fpocket"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "- find potential binding sites in protein structures."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\nDetect 'pockets' in a protein structure using the fpocket software. A potential use \nof this tool is locating potential binding sites in a protein prior to performing \nprotein-ligand docking.\n\nTo use, upload a protein structure in PDB format and select the type of pocket to \ndetect. 'Custom options' can also be selected - this exposes all internal fpocket \nparameters. Using this option requires some knowledge of the fpocket prediction \nalgorithm. Please consult the cited publications for more details.\n\n\n-----\n\n.. class:: infomark\n\n**Input**\n\nA protein structure in PDB format.\n\n-----\n\n.. class:: infomark\n\n**Output**\n\nSome or all of the following files:\n\n- A collection of PDB files, one for each pocket, each containing the atoms bordering the pocket.\n- A collection of PQR files, one for each pocket, each containing Voronoi vertices of the pocket.\n- A single PQR file containing all Voronoi vertices for all pockets.\n- A text file listing properties of all pockets detected.\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c82c0a10e2f3aa0b3b96f5",
+        "67c827c410e2f3aa0b3b75a5"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

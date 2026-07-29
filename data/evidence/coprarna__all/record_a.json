@@ -1,0 +1,294 @@
+{
+  "case_id": "coprarna__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/coprarna/web/2.0.3.2",
+    "created_at": "2025-04-02T11:54:03.585971",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:01:14.221945",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/coprarna/web/2.0.3.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "coprarna",
+      "type": "web",
+      "version": [
+        "2.0.3.2"
+      ],
+      "label": [
+        "CopraRNA web server"
+      ],
+      "links": [],
+      "webpage": [
+        "http://rna.informatik.uni-freiburg.de/CopraRNA/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "SRNA target prediction boosted by comparative information."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "RNA sequence",
+            "uri": "http://edamontology.org/data_3495"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Image format",
+          "uri": "http://edamontology.org/format_3547",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "EPS",
+          "uri": "http://edamontology.org/format_3466",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Image format",
+          "uri": "http://edamontology.org/format_3547",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "EPS",
+          "uri": "http://edamontology.org/format_3466",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Image",
+            "uri": "http://edamontology.org/data_2968"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "HTML",
+          "uri": "http://edamontology.org/format_2331",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Feature table",
+            "uri": "http://edamontology.org/data_1270"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Image format",
+          "uri": "http://edamontology.org/format_3547",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Phylogenetic tree",
+            "uri": "http://edamontology.org/data_0872"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "newick",
+          "uri": "http://edamontology.org/format_1910",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Phylogenetic tree",
+            "uri": "http://edamontology.org/data_0872"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://rna.informatik.uni-freiburg.de/Help.jsp",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": "http://rna.informatik.uni-freiburg.de/CopraRNA/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "University Freiburg",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "rnateam",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rolf Backofen",
+          "email": "rna@rna.informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Patrick Wright",
+          "email": "wrightp@informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rolf Backofen",
+          "email": "rna@rna.informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Patrick Wright",
+          "email": "wrightp@informatik.uni-freiburg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0278"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7aa61d3b8acd1a2f9bc58"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/coprarna/web/2.0.3.2"
+  },
+  "evidence": [
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/CopraRNA/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:21:24.126163+00:00",
+      "content": "CopraRNA is a tool for sRNA target prediction. It computes \n\t\t\twhole genome predictions by combination of distinct whole genome IntaRNA \n\t\t\tpredictions. As input, CopraRNA requires at least 3 homologous sRNA \n\t\t\tsequences from 3 distinct organisms in FASTA format. Furthermore each \n\t\t\torganisms' genome has to be part of the NCBI Reference Sequence (RefSeq)\n\t\t\tdatabase (i.e. it should have exactly this NZ_* or this NC_XXXXXX \n\t\t\tformat where * stands for any character and X \n\t\t\tstands for a digit between 0 and 9). Depending on sequence length (target \n\t\t\tand sRNA), amount of input organisms and genome sizes, CopraRNA can take \n\t\t\tup to 24h or longer to compute (in most cases it is significantly faster). It is \n\t\t\tsuggested you supply your email and return when the job has finished. \n\t\t\tAs output, CopraRNA produces a CopraRNA p-value sorted list of putative \n\t\t\ttargets. Results can be viewed in the browser, but closer examination \n\t\t\tof the downloadable data is suggested.\nPrecomputed results for\n_Enterobacteria:_\n[ArcZ](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=ArcZ)\n,\n[ChiX](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=ChiX)\n,\n[CyaR](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=CyaR)\n,\n[DsrA](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=DsrA)\n,\n[FnrS](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=FnrS)\n,\n[GcvB](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=GcvB)\n,\n[MicA](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=MicA)\n,\n[MicC](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=MicC)\n,\n[MicF](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=MicF)\n,\n[OxyS](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=OxyS)\n,\n[RprA](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=RprA)\n,\n[RybB](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=RybB)\n,\n[RyhB](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=RyhB)\n,\n[SgrS](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=SgrS)\n,\n[Spot42](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=Spot42)\n,\n\t\t\tand for\n_Non-enteric bacteria:_\n[FsrA](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=FsrA)\n,\n[LhrA2](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=LhrA2)\n,\n[PrrF1](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=PrrF1)\n,\n[SR1](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=SR1)\n,\n[IhtA](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=IhtA)\n.\nNote, in contrast to this server, the stand-alone CopraRNA software\n\t\t\tdoes\n_not limit the problem size, provides enhanced functionality, and\n\t\t\toffers a batch processing-friendly command line interface_\n. For this reasons,\n\t\t\tyou might consider to\n[install CopraRNA locally](https://github.com/PatrickRWright/CopraRNA#install)\nFor articles describing the tool and webserver refer to the reference section below. Please\n[cite us](/Publications.jsp)\nwhen using our tools.\nFor more information check the\n[help page](/Help.jsp?toolName=CopraRNA)\n.\nTry CopraRNA with this\n**example**\n: 5 ChiX sequences (~2h) (\n[input](/CopraRNA/Input.jsp?example=ChiX)\n|\n[result](/CopraRNA/Result.jsp?toolName=CopraRNA&jobID=1765463)\n)\n</Help.jsp?toolName=CopraRNA#ChiX>"
+    },
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/Help.jsp",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:21:26.429420+00:00",
+      "content": "For help with a particular tool, please select a link below.\nFor general information and answers to frequently asked questions, please go to\n\t\t\t\tthe\n[FAQ](/Faq.jsp)\npage.\nIf you want to contact us please visit the\n[email](/EmailNotification.jsp)\nor\n[contact](About.jsp)\npage.\nPlease select one of the following links to get tool-specific help information:"
+    }
+  ]
+}

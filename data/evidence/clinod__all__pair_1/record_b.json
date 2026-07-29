@@ -1,0 +1,71 @@
+{
+  "case_id": "clinod__all__pair_1",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/clinod/cmd/0.1.0,toolshed/clinod/cmd/0.1.0,galaxy_metadata/clinod/cmd/0.1.1",
+    "data": {
+      "name": "clinod",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.1.1",
+        "0.1.0"
+      ],
+      "label": [
+        "Nucleolar localization sequence Detector (NoD)"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Find nucleolar localization signals (NoLSs) in protein sequences."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does**\n\nThis calls the command line version of the NoD tool from the Barton Group for\nprediction of nucleolar localization sequences (NoLSs). The NoD tool uses an\nartificial neural network trained on a set of human NoLSs.\n\nThe nucleolus is a sub-compartmentof the nucleus, thus an NoLS can be regarded\nas a special nuclear localization sequence (NLS).\n\nThe input is a FASTA file of protein sequences, and the output is tabular with\nfour columns (multiple rows per protein):\n\n====== ===================\nColumn Description\n------ -------------------\n     1 Sequence identifier\n     2 Start of NoLS\n     3 End of NoLS\n     4 NoLS sequence\n====== ===================\n\nIf a sequence has no predicted NoLS, then there is no line in the output file\nfor it.\n\n-----\n\n**References**\n\nIf you use this Galaxy tool in work leading to a scientific publication please\ncite the following papers:\n\nPeter J.A. Cock, Björn A. Grüning, Konrad Paszkiewicz and Leighton Pritchard (2013).\nGalaxy tools and workflows for sequence analysis with applications\nin molecular plant pathology. PeerJ 1:e167\nhttps://doi.org/10.7717/peerj.167\n\nM. S. Scott, F. M. Boisvert, M. D. McDowall, A. I. Lamond and G. J. Barton (2010).\nCharacterization and prediction of protein nucleolar localization sequences.\nNucleic Acids Research 38(21), 7388-7399.\nhttps://doi.org/10.1093/nar/gkq653\n\nM. S. Scott, P. V. Troshin and G. J. Barton (2011).\nNoD: a Nucleolar localization sequence detector for eukaryotic and viral proteins.\nBMC Bioinformatics, 12:317.\nhttps://doi.org/10.1186/1471-2105-12-317\n\nSee also http://www.compbio.dundee.ac.uk/www-nod/\n\nThis wrapper is available to install into other Galaxy Instances via the Galaxy\nTool Shed at http://toolshed.g2.bx.psu.edu/view/peterjc/clinod\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c8295f10e2f3aa0b3b849e",
+        "67c82b9b10e2f3aa0b3b9662",
+        "67e571e57d85c6cb37dd31ea"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

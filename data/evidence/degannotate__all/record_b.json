@@ -1,0 +1,67 @@
+{
+  "case_id": "degannotate__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/deg_annotate/cmd/1.1.0,toolshed/deg_annotate/cmd/1.1.0,galaxy_metadata/deg_annotate/cmd/1.1.0+galaxy1",
+    "data": {
+      "name": "deg_annotate",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.1.0",
+        "1.1.0+galaxy1"
+      ],
+      "label": [
+        "Annotate DESeq2/DEXSeq output tables"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Append annotation from GTF to differential expression tool outputs."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n       \n\n**What it does**\n\n    This tool appends the output table of DESeq2/edgeR/limma/DEXSeq with gene symbols, biotypes, positions etc. The information\n    you want to add is configurable. This information should present in the input GTF/GFF file as attributes of feature\n    you choose.\n    DEXSeq-Count tool is used to prepare the DEXSeq compatible annotation (flattened GTF file) from input GTF/GFF. In\n    this  process, the exons that appear multiple times, once for each transcript are collapsed to so called\n    *exon counting bins*. Counting bins for parts of exons arise when an exonic region appears with different\n    boundaries in different transcripts. The resulting flattened GTF file contains pseudo exon ids per gene instead\n    of per transcript. This tool maps the DEXSeq couting bins back to the original exon ids. This mapping is only\n    possible if the input GTF/GFF file contains transcript identifier attribute for the chosen features type.\n\n**Inputs**\n\n**Differential gene expression tables**\n    At the moment, this tool supports DESeq2 and DEXSeq tool outputs.\n\n**Annotation**\n    Annotation file ne GTF or GFF3 format that was used for counting.\n\n**Outputs**\n    Input tabular file and with chosen attributes appended as additional columns.\n\n        \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

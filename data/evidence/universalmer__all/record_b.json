@@ -1,0 +1,147 @@
+{
+  "case_id": "universalmer__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/universal-mer/cmd/1.0.0,biotools/universalmer/cmd/2.0.0",
+    "data": {
+      "name": "universal-mer",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.0",
+        "2.0.0"
+      ],
+      "label": [
+        "Universal-mer",
+        "UniversalMer"
+      ],
+      "links": [],
+      "webpage": [
+        "https://ugrammer.github.io/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "UniversalMer is a k-mer counting tool for multiple size of k at once. It is available for DNA, RNA, and protein sequences. The program counts and summarizes the exact frequency of all k-mers from 1-mer to a user-defined maximum length (kmax). Analyzing the k-mer spectrum across multiple values of k can be done in seconds. This program is designed for bioinformatics researchers and scientists.",
+        "Universal-mer is the k-mer counting tool for all possible size of k at once. More than typical k-mer counting tool, the program can summarize the exact counting result of  1-mers to  l-mers at once where l = the length of longest repeated substring in the input sequence which now is set the maximum length to 100000-mers.  The program can  report exactly the number of all repeat (freq>1) and unique(freq = 1) mers , and the number of all possible substrings of the sequence without cutting off any low frequency mers."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "DNA sequence",
+            "uri": "http://edamontology.org/data_3494"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA-like",
+          "uri": "http://edamontology.org/format_2546",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "DNA sequence",
+            "uri": "http://edamontology.org/data_3494"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Text",
+            "uri": "http://edamontology.org/data_3671"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [
+        {
+          "name": "Freeware",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data mining",
+          "uri": "http://edamontology.org/topic_3473"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Repeat sequence detection",
+          "uri": "http://edamontology.org/operation_0379"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "k-mer counting",
+          "uri": "http://edamontology.org/operation_3472"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "universalmer"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://ugrammer.github.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:24:08.802967+00:00",
+      "content": "# UPDATE version 2.0.0\n* Improve the algorithm and command-line flag.\n# UniversalMer\nA CLI k-mer counting tool for multiple sizes of k at once.\n# OVERVIEW\nUniversalMer is a k-mer counting tool for multiple size of k at once.The program counts and summarizes the exact frequency of all k-mers from 1-mer to a user-defined maximum length (kmax). This kmax can be specified as any length or can be automatically determined by the longest repeated patterns found in the input sequence.\nThe available sequence alphabets support are DNA, RNA, and protein. The Input file must be fasta format with .txt or .fasta or .fna.\n## The program offers several output options:<#the-program-offers-several-output-options>\n* Dumping all k-mers: Outputs a complete list of every k-mer for k = 1 to maxk found.\n* Dumping chosen k-mer patterns: Provides lists of repeated or singleton k-mers for multiple k’s.\n* Dumping the k-mer spectrum: Generates a summary of k-mer frequencies for multiple k’s.\n* Note: The program does not support canonical k-mer counting. You can use the output files with other programs to find canonical patterns.\n## The efficiency of the program depends on the sequence length (in base pairs) and the number of unique patterns.<#the-efficiency-of-the-program-depends-on-the-sequence-length-in-base-pairs-and-the-number-of-unique-patterns>\n## Memory Usage:<#memory-usage>\n* For an input sequence of 6 million base pairs, generating 1 billion patterns with a maximum k-mer length of 20,000, the memory usage is approximately 70-80 GB.\n* For shorter input lengths ranging from 20,000 to 1 million base pairs, the memory usage is much lower, from 8 MB to 150 MB, for 20 thousand to 1.5 million patterns with a maximum k-mer length of 30 to 300.\n## Running Time:<#running-time>\n* Based on our experiments with Macbook M1, RAM 16 GB, for an input length of 6 million base pairs, which yields 1 billion patterns with a maximum k-mer size of 20,000, the running time is approximately 4500-5000 seconds.\n* For smaller inputs (20,000 to 1 million base pairs) generating 20 thousand to 1.5 million patterns with the maximum k-mer sizes of 30 to 300, the running time ranges from 100 milliseconds to 6 seconds.\n# REQUIREMENT\n**OS:**\nWindows10, MacOS_ARM64, MacOS_X64\n**RAM:**\n8-64 GB, depend on the large size of the input sequence and output patterns. We recommend RAM 32 GB for 200 million bp up.\n# NAME :\nUniversalMer -The k-mer counting tool for multiple sizes of k at once.\n# SYNOPSIS:\nuniversalmer [OPTIONS][FILE][DUMP][K-SIZE]\n# DESCRIPTION:\n[OPTIONS]: For specifying maximum k and alphabet\n    -k<maximum lenght> : Example: -k100 for maximum k length = 100 (counting 1-mers to 100-mers)\n    -a<alphabet> : -ad for DNA alphabet = {A,C,G,T}\n                   -ar for RNA alphabet = {A,C,G,U}\n                   -ap for protein alphabet =  {A,C,D,E,F,G,H,I,K,L,M,N,P,Q,R,S,T,V,W,Y}\n    -n : For not saving output file \n    -t : For count and saving spectrum file\n    -m<minimum frequency>: Example: -m100 for minimum frequency = 100\n\n[FILE]: To specify an input path, use a file with  .fasta, .fna, or .txt extension that is in FASTA format.\n\n[DUMP]: For specifying whether or not to dump singleton patterns.\n        -d<type>:   \n              -d  :  Dump repeats and singleton k-mers\n              -dx :  Dump only repeats k-mer, excluding singleton k-mers\n\n[K-SIZE]:Here is how to specify the size of k for dumping:\n      Range of k's: Use a hyphen to define a range (e.g., 10-100).\n      Multiple k's: Separate each size with a space (e.g., 28 38 55 65).\n      Single k: Simply enter one value (e.g., 55).\n## EXAMPLE:<#example>\n* universalmer -k250 -ad dna1.fasta -dx 28-100\n* universalmer -k250 -ap protein1.fasta -d 28 55 100 230\n* universalmer -k150 -ar rna1.fasta -dx 55\n* universalmer -k100 -n dna2.fasta -d 55\n* universalmer -k55 dna3.fasta\n* universalmer -k55 -m20 dna3.fasta\n## NOTE:<#note>\n* Output Location: All output files will be created in the current directory.\n* Alphabet: The default alphabet is DNA. To specify a different one, use the -a flag (e.g., -ap).\n* Spectrum Dumping: By default, the program will dump the spectrum for all k-mer sizes up to the maximum. This is equivalent to using the -dx 1-maximumk command.\n* Minimum Frequency: The default minimum frequency is 2. If you set this to a higher value, singleton patterns will not be included in the output.\n* Saving Spectrum Files: To save a spectrum file, you must use the -t flag in conjunction with the -d flag to select the k-mer spectrum.\n* Help: For more information and a full list of commands, use -h or -help.\n# HOW TO USE THE PROGRAM\n* Go to the directory of the executable file at  /bin/MacOs/UniversalMer\n* Assume that the input file is in directory /input/xxx.fasta\n* run command% ./UniversalMer -k1000 -n /input/xxx.fastaThe program will count k-mers of k = 1 to 1000 from xxx.fasta without save patterns file.CAUTION: Please be mindful of the number of singleton patterns before proceeding with the dump. For some chosen values of k, the output file size could exceed 10 GB.\n# OUTPUT\nYour program will save the output files in the current directory.  The output files are:\n* Allrepeatspattern.csv: Contains all patterns of 1-mers to the maximum k-mer size (kmax).\n* repeatsPatterns.csv: Contains repeat patterns for the user-specified range of m-mers to n-mers.\n* singletonPatterns.csv: Contains singleton patterns for the user-specified range of m-mers to n-mers.\n* kmersspectrum.csv: Contains spectrum information for the user-specified range of m-mers to n-mers.\n* Note: If you use the -m flag to define a minimum frequency greater than 2, the singleton pattern dumping will not be active.\n# EXAMPLE\n* The running program pics place in the folder /Output/\n* The list of DNA input sequence used in the experiment of our work place in the folder /Example/input/\n# BASIC OF UNIVERSALMER CODING\nIf you want to study the basic of Universal mer please visit at..\n..coming soon..\n# LICENSE\n! YOU may install and use an unlimited number of copies for personal and education use.\n! YOU may not sell, decompile, disassemble, reverse engineer or modify this program.\n# AUTHOR\n**Jittakorn Pullpothong**\nDepartment of computer engineering, Faculty of engineering, Ramkhamhaeng University, Thailand.\nEmail:\n[jittakorn.p@rumail.ru.ac.th](mailto:jittakorn.p@rumail.ru.ac.th)"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "case_id": "freec__all__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/freec/cmd/None",
+    "created_at": "2025-04-02T11:57:52.544521",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:40:52.094186",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/freec/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "freec",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "FREEC"
+      ],
+      "links": [],
+      "webpage": [
+        "http://boevalab.com/FREEC/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A tool for control-free copy number alteration (CNA) and allelic imbalances (LOH) detection using deep-sequencing data, particularly useful for cancer studies."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://boevalab.com/FREEC/index.html#documentation",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://bowtie-bio.sourceforge.net/crossbow/manual.shtml",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Valentina Boeva",
+          "email": "valentina.boeva@inserm.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Carino Gurjao",
+          "email": "carinogurjao@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Structural variation",
+          "uri": "http://edamontology.org/topic_3175"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Human genetics",
+          "uri": "http://edamontology.org/topic_3574"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data mining",
+          "uri": "http://edamontology.org/topic_3473"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Copy number estimation",
+          "uri": "http://edamontology.org/operation_3233"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome alignment",
+          "uri": "http://edamontology.org/operation_3182"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c827eb10e2f3aa0b3b7748"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/freec/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://boevalab.com/FREEC/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:00:36.208561+00:00",
+      "content": "## Introduction\n**Control-FREEC**\nis a tool for detection of copy-number changes and allelic imbalances (including LOH) using deep-sequencing data\n\t\t\t\t   originally developed by the\n[Bioinformatics Laboratory of Institut Curie (Paris)](http://bioinfo-out.curie.fr)\n. Nowdays, Control-FREEC is supported by the team of\n[Valentina Boeva](http://boevalab.com/tools.html)\nat Institut Cochin, Inserm(Paris).\nControl-FREEC automatically computes, normalizes, segments copy number and beta allele frequency (BAF) profiles, then calls copy number alterations and LOH.\n\t\t\tThe control (matched normal) sample is optional for whole genome sequencing data but mandatory for whole exome or targeted sequencing data.\n\t\t\tFor whole genome sequencing data analysis, the program can also use\n**mappability**\ndata (files created by\n[GEM](http://sourceforge.net/apps/mediawiki/gemlibrary)\n).\nStarting from version v8.0, we provide a possibility to detect subclonal gains and losses and evaluate the likeliest average ploidy of the sample.\n\t\t\tAlso, the procedure for evaluation of tumor purity has been improved.\n**Input for CNA detection**\n: aligned single-end, paired-end or mate-pair data in\n[SAM](http://samtools.sourceforge.net/SAM1.pdf)\n, BAM, SAMtools pileup.\nControl-FREEC accepts .GZ files. Support of Eland, BED, SOAP, arachne, psl (BLAT) and Bowtie formats has been discontinued starting from version v8.0.\n**Input for CNA+LOH detection**\n: There are two options: (a) provide aligned reads in SAMtools pileup format. Files can be GZipped; (b) provide BAM files together with options \"makePileup\" and \"fastaFile\" (see\n[How to create a config file?](tutorial.html#CONFIG)\n)\n**Output**\n: Regions of gain, loss and LOH, normalized copy number and BAF profiles.\nStarting from Control-FREEC v5.0, the program can be used on\n[exome-sequencing](tutorial.html/#EXOME)\ndata. Starting from version v8.0, read counts are calculated by exon and not per window (set \"window=0\").\nStarting from Control-FREEC v6.0, the user can use\n**multiple threads**\nto run Control-FREEC. 30x coverage WGS data with a control (i.e., two pileup.gz files) will be fully processed (CNA and LOH info) in one hour using 6 threads.\n## Control-FREEC publications\n## Downloads\nStarting from Control-FREEC v5.7 Windows is no longer supported. However, you can still download Control-FREEC v5.6\n\t             for Windows 32-bit (\n[archive with a binary version (Win32)](http://bioinfo-out.curie.fr/projects/freec/src/FREEC_WIN32.tar.gz)\n)\n\t             or\n[contact me for support](mailto:Valentina%20Boeva%20<valentina.boeva@inserm.fr>?subject=Support%20for%20Windows)\n.\n**Download the latest release of Control-FREEC for Linux from its GitHub page:**\n**Download a test datasets:**\n* Data for HCC1143 and HCC1143-BL (from Chiang et al., 2009) to test CNA predictions:[test.zip](http://xfer.curie.fr/get/l4nQtrIsGmo/test.zip)(143M)\n* Dataset (cancer, unpublished) to test LOH predictions:[testChr19.zip](http://bioinfo-out.curie.fr/projects/freec/data/testChr19.zip)(1334 M)\n**Download mappability tracks if you want to include mappability information:**\n* [hg38, up to 2 mismatches, read length 100bp](http://xfer.curie.fr/get/vyIi4w8EONl/out100m2_hg38.zip)\n* [hg19, up to 2 mismatches, read length 35-76bp](http://xfer.curie.fr/get/fdwcA3QfU5a/GEM_mapp_hg19.tar.gz)\n* [hg19, up to 2 mismatches, read length 100bp](http://xfer.curie.fr/get/7hZIk1C63h0/hg19_len100bp.tar.gz)\n* [hg17, up to 2 mismatches](http://xfer.curie.fr/get/6Eh2uMBlHdl/GEM_mapp_hg17.tar.gz)\n* [hg18, up to 2 mismatches](http://xfer.curie.fr/get/TGT7dAsQOTc/GEM_mapp_hg18.tar.gz)\n* [mm9, up to 2 mismatches, mm9](http://xfer.curie.fr/get/axAL0Kuq0OR/GEM_mapp_mm9.tar.gz)\n* [mm10, up to 4 mismatches, read length 100bp](http://xfer.curie.fr/get/dSz7ECE9rCt/GEM_mapp_GRCm38_68_mm10.gem.gz)(created by Kim Wong)\nDo not forget to extract files from the\n**archive**\n!\tYou can also generate a mappability track for other genomes using\n[GEM](http://sourceforge.net/apps/mediawiki/gemlibrary)\n.\n**Download files with SNPs (only if you have high coverage data and you want to detect allelic status; then, you must transform read files into pileup format)**\nStarting from Control-FREEC v9.3, .txt.gz, .vcf and\n**.vcf.gz**\nfiles are also accepted!\tFor the .txt files with SNPs, please refer to\n[FREEC FAQ](http://bioinfo-out.curie.fr/projects/freec/FAQ.html)\nQ19 to understand how these files are generated.\n## Links to Documentation\n## People who contributed to the Control-FREEC idea and code:\n## Contacts\nI will be pleased to address any question or   concern about the Control-FREEC software:\n**IMPORTANT:**\nIn case of a Control-FREEC error, please share your config file and the output of the program into the command line (log file).\n## Acknowledgements\nThis work was supported by grants from the Institut National de la Sante et de la Recherche Medicale, the Institut Curie, the Ligue Nationale contre le Cancer (Equipe labellisee and CIT program)."
+    },
+    {
+      "url": "http://boevalab.com/FREEC/index.html#documentation",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:00:38.153141+00:00",
+      "content": "## Introduction\n**Control-FREEC**\nis a tool for detection of copy-number changes and allelic imbalances (including LOH) using deep-sequencing data\n\t\t\t\t   originally developed by the\n[Bioinformatics Laboratory of Institut Curie (Paris)](http://bioinfo-out.curie.fr)\n. Nowdays, Control-FREEC is supported by the team of\n[Valentina Boeva](http://boevalab.com/tools.html)\nat Institut Cochin, Inserm(Paris).\nControl-FREEC automatically computes, normalizes, segments copy number and beta allele frequency (BAF) profiles, then calls copy number alterations and LOH.\n\t\t\tThe control (matched normal) sample is optional for whole genome sequencing data but mandatory for whole exome or targeted sequencing data.\n\t\t\tFor whole genome sequencing data analysis, the program can also use\n**mappability**\ndata (files created by\n[GEM](http://sourceforge.net/apps/mediawiki/gemlibrary)\n).\nStarting from version v8.0, we provide a possibility to detect subclonal gains and losses and evaluate the likeliest average ploidy of the sample.\n\t\t\tAlso, the procedure for evaluation of tumor purity has been improved.\n**Input for CNA detection**\n: aligned single-end, paired-end or mate-pair data in\n[SAM](http://samtools.sourceforge.net/SAM1.pdf)\n, BAM, SAMtools pileup.\nControl-FREEC accepts .GZ files. Support of Eland, BED, SOAP, arachne, psl (BLAT) and Bowtie formats has been discontinued starting from version v8.0.\n**Input for CNA+LOH detection**\n: There are two options: (a) provide aligned reads in SAMtools pileup format. Files can be GZipped; (b) provide BAM files together with options \"makePileup\" and \"fastaFile\" (see\n[How to create a config file?](tutorial.html#CONFIG)\n)\n**Output**\n: Regions of gain, loss and LOH, normalized copy number and BAF profiles.\nStarting from Control-FREEC v5.0, the program can be used on\n[exome-sequencing](tutorial.html/#EXOME)\ndata. Starting from version v8.0, read counts are calculated by exon and not per window (set \"window=0\").\nStarting from Control-FREEC v6.0, the user can use\n**multiple threads**\nto run Control-FREEC. 30x coverage WGS data with a control (i.e., two pileup.gz files) will be fully processed (CNA and LOH info) in one hour using 6 threads.\n## Control-FREEC publications\n## Downloads\nStarting from Control-FREEC v5.7 Windows is no longer supported. However, you can still download Control-FREEC v5.6\n\t             for Windows 32-bit (\n[archive with a binary version (Win32)](http://bioinfo-out.curie.fr/projects/freec/src/FREEC_WIN32.tar.gz)\n)\n\t             or\n[contact me for support](mailto:Valentina%20Boeva%20<valentina.boeva@inserm.fr>?subject=Support%20for%20Windows)\n.\n**Download the latest release of Control-FREEC for Linux from its GitHub page:**\n**Download a test datasets:**\n* Data for HCC1143 and HCC1143-BL (from Chiang et al., 2009) to test CNA predictions:[test.zip](http://xfer.curie.fr/get/l4nQtrIsGmo/test.zip)(143M)\n* Dataset (cancer, unpublished) to test LOH predictions:[testChr19.zip](http://bioinfo-out.curie.fr/projects/freec/data/testChr19.zip)(1334 M)\n**Download mappability tracks if you want to include mappability information:**\n* [hg38, up to 2 mismatches, read length 100bp](http://xfer.curie.fr/get/vyIi4w8EONl/out100m2_hg38.zip)\n* [hg19, up to 2 mismatches, read length 35-76bp](http://xfer.curie.fr/get/fdwcA3QfU5a/GEM_mapp_hg19.tar.gz)\n* [hg19, up to 2 mismatches, read length 100bp](http://xfer.curie.fr/get/7hZIk1C63h0/hg19_len100bp.tar.gz)\n* [hg17, up to 2 mismatches](http://xfer.curie.fr/get/6Eh2uMBlHdl/GEM_mapp_hg17.tar.gz)\n* [hg18, up to 2 mismatches](http://xfer.curie.fr/get/TGT7dAsQOTc/GEM_mapp_hg18.tar.gz)\n* [mm9, up to 2 mismatches, mm9](http://xfer.curie.fr/get/axAL0Kuq0OR/GEM_mapp_mm9.tar.gz)\n* [mm10, up to 4 mismatches, read length 100bp](http://xfer.curie.fr/get/dSz7ECE9rCt/GEM_mapp_GRCm38_68_mm10.gem.gz)(created by Kim Wong)\nDo not forget to extract files from the\n**archive**\n!\tYou can also generate a mappability track for other genomes using\n[GEM](http://sourceforge.net/apps/mediawiki/gemlibrary)\n.\n**Download files with SNPs (only if you have high coverage data and you want to detect allelic status; then, you must transform read files into pileup format)**\nStarting from Control-FREEC v9.3, .txt.gz, .vcf and\n**.vcf.gz**\nfiles are also accepted!\tFor the .txt files with SNPs, please refer to\n[FREEC FAQ](http://bioinfo-out.curie.fr/projects/freec/FAQ.html)\nQ19 to understand how these files are generated.\n## Links to Documentation\n## People who contributed to the Control-FREEC idea and code:\n## Contacts\nI will be pleased to address any question or   concern about the Control-FREEC software:\n**IMPORTANT:**\nIn case of a Control-FREEC error, please share your config file and the output of the program into the command line (log file).\n## Acknowledgements\nThis work was supported by grants from the Institut National de la Sante et de la Recherche Medicale, the Institut Curie, the Ligue Nationale contre le Cancer (Equipe labellisee and CIT program)."
+    },
+    {
+      "url": "http://bowtie-bio.sourceforge.net/crossbow/manual.shtml",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:00:41.987696+00:00",
+      "content": "First we build a reference jar for a human assembly and annotations using scripts included with Crossbow. The script searches for a\nbowtie-build\nexecutable with the same rules Crossbow uses to search for\nbowtie\n. See\n[Installing Crossbow](#installing-crossbow)\nfor details. Because one of the steps executed by the script builds an index of the human genome, it should be run on a computer with plenty of memory (at least 4 gigabytes, preferably 6 or more).\nThe first command will yield a warning if the directory already exists; ignore this. In this example, we deposit the jars in the\n/crossbow-refs\ndirectory, but any\n[HDFS](http://hadoop.apache.org/common/docs/current/hdfs_design.html)\ndirectory is fine.\nYou may wish to remove the locally-generated reference jar files to save space. E.g.:\nFirst we build a reference jar for a human assembly and annotations using scripts included with Crossbow. The script searches for a\nbowtie-build\nexecutable with the same rules Crossbow uses to search for\nbowtie\n. See\n[Installing Crossbow](#installing-crossbow)\nfor details. Because one of the steps executed by the script builds an index of the human genome, it should be run on a computer with plenty of memory (at least 4 gigabytes, preferably 6 or more).\nRun the following commands:\ncd $CROSSBOW_HOME/reftools\n./mm9_chr17_jar\nThe\nmm9_chr17_jar\nscript will automatically:\n* Download the FASTA sequence for mouse (build[mm9](http://hgdownload.cse.ucsc.edu/downloads.html#mouse)) chromome 17 from[UCSC](http://hgdownload.cse.ucsc.edu/downloads.html).\n* Build an index from that FASTA sequence.\n* Download the known SNPs and SNP frequencies for mouse chromosome 17 from[dbSNP](http://www.ncbi.nlm.nih.gov/projects/SNP/).\n* Arrange this information in the directory structure expected by Crossbow.\n* Package the information in a[jar file](http://en.wikipedia.org/wiki/JAR_(file_format))namedmm9_chr17.jar.\nMove the directory containing the new reference jar into the\n$CROSSBOW_REFS\ndirectory:\nmv $CROSSBOW_HOME/reftools/mm9_chr17 $CROSSBOW_REFS/\nNow change to the\n$CROSSBOW_HOME/example/mouse17\ndirectory and run Crossbow (substitute the number of CPUs you'd like to use for\n<CPUS>\n):\ncd $CROSSBOW_HOME/example/mouse17\n$CROSSBOW_HOME/cb_local \\\n    --input=$CROSSBOW_HOME/example/mouse17/full.manifest \\\n    --preprocess \\\n    --reference=$CROSSBOW_REFS/mm9_chr17 \\\n    --output=output_full \\\n    --cpus=<CPUS>\nA manifest file describes a set of\n[FASTQ](http://en.wikipedia.org/wiki/FASTQ_format)\nor\n[.sra](http://www.ncbi.nlm.nih.gov/books/NBK47540/)\nformatted input files that might be located:\n* On the local computer\n* In[HDFS](http://hadoop.apache.org/common/docs/current/hdfs_design.html)\n* In[S3](http://aws.amazon.com/s3/)\n* On an FTP or web server\nA manifest file can contain any combination of URLs and local paths from these various types of sources.\n[FASTQ](http://en.wikipedia.org/wiki/FASTQ_format)\nfiles can be gzip or bzip2-compressed (i.e. with\n.gz\nor\n.bz2\nfile extensions). If\n[.sra](http://www.ncbi.nlm.nih.gov/books/NBK47540/)\nfiles are specified in the manifest and Crossbow is being run in single-computer or\n[Hadoop](http://hadoop.apache.org/)\nmodes, then the\nfastq-dump\ntool must be installed and Myrna must be able to locate it. See the\n[--fastq-dump](#cb-local-fastq-dump)\noption and the\n[SRA Toolkit section of the manual](#the-fastq-dump)\n.\nEach line in the manifest file represents either one file, for unpaired input reads, or a pair of files, for paired input reads. For a set of unpaired input reads, the line is formatted:\nURL(tab)Optional-MD5\nSpecifying an MD5 for the input file is optional. If it is specified, Crossbow will attempt to check the integrity of the file after downloading by comparing the observed MD5 to the user-provided MD5. To disable this checking, specify\n0\nin this field.\nFor a set of paired input reads, the line is formatted:\nURL-1(tab)Optional-MD5-1(tab)URL-2(tab)Optional-MD5-2\nWhere\nURL-1\nand\nURL-2\npoint to input files with all the #1 mates in\nURL-1\nand all the #2 mates in\nURL-2\n. The entries in the files must be arranged so that pairs \"line up\" in parallel. This is commonly the way public paired-end FASTQ datasets, such as those produced by the\n[1000 Genomes Project](http://www.1000genomes.org/page.php)\n, are formatted. Typically these file pairs end in suffixes\n_1.fastq.gz\nand\n_2.fastq.gz\n.\nManifest files may have comment lines, which must start with the hash (\n#\n) symbol, and blank lines. Such lines are ignored by Crossbow.\nFor examples of manifest files, see the files ending in\n.manifest\nin the\n$CROSSBOW_HOME/example/e_coli\nand\n$CROSSBOW_HOME/example/mouse17\ndirectories.\nAll information about a reference sequence needed by Crossbow is encapsulated in a \"reference jar\" file. A reference jar includes a set of FASTA files encoding the reference sequences, a\n[Bowtie](http://bowtie-bio.sf.net)\nindex of the reference sequence, and a set of files encoding information about known SNPs for the species.\nA Crossbow reference jar is organized as:\n* Asequencessubdirectory containing one FASTA file per reference sequence.\n* Anindexsubdirectory containing the[Bowtie](http://bowtie-bio.sf.net)index files for the reference sequences.\n* Asnpssubdirectory containing all of the SNP description files.\nThe FASTA files in the\nsequences\nsubdirectory must each be named\nchrX.fa\n, where\nX\nis the 0-based numeric id of the chromosome or sequence in the file. For example, for a human reference, chromosome 1's FASTA file could be named\nchr0.fa\n, chromosome 2 named\nchr1.fa\n, etc, all the way up to chromosomes 22, X and Y, named\nchr21.fa\n,\nchr22.fa\nand\nchr23.fa\n. Also, the names of the sequences within the FASTA files must match the number in the file name. I.e., the first line of the FASTA file\nchr0.fa\nmust be\n>0\n.\nThe index files in the\nindex\nsubdirectory must have the basename\nindex\n. I.e., the index subdirectory must contain these files:\nindex.1.ebwt\nindex.2.ebwt\nindex.3.ebwt\nindex.4.ebwt\nindex.rev.1.ebwt\nindex.rev.2.ebwt\nThe index must be built using the\n[bowtie-build](http://bowtie-bio.sourceforge.net/manual.shtml#indx)\ntool distributed with\n[Bowtie](http://bowtie-bio.sf.net)\n. When\nbowtie-build\nis executed, the FASTA files specified on the command line must be listed in ascending order of numeric id. For instance, for a set of FASTA files encoding human chromosomes 1,2,...,22,X,Y as\nchr0.fa\n,\nchr1.fa\n,...,\nchr21.fa\n,\nchr22.fa\n,\nchr23.fa\n, the command for\nbowtie-build\nmust list the FASTA files in that order:\nbowtie-build chr0.fa,chr1.fa,...,chr23.fa index\nThe SNP description files in the\nsnps\nsubdirectory must also have names that match the corresponding FASTA files in the\nsequences\nsubdirectory, but with extension\n.snps\n. E.g. if the sequence file for human Chromosome 1 is named\nchr0.fa\n, then the SNP description file for Chromosome 1 must be named\nchr0.snps\n. SNP description files may be omitted for some or all chromosomes.\nThe format of the SNP description files must match the format expected by\n[SOAPsnp](http://soap.genomics.org.cn/soapsnp.html)\n's\n-s\noption. The format consists of 1 SNP per line, with the following tab-separated fields per SNP:\n* Chromosome ID\n* 1-based offset into chromosome\n* Whether SNP has allele frequency information (1 = yes, 0 = no)\n* Whether SNP is validated by experiment (1 = yes, 0 = no)\n* Whether SNP is actually an indel (1 = yes, 0 = no)\n* Frequency of A allele, as a decimal number\n* Frequency of C allele, as a decimal number\n* Frequency of T allele, as a decimal number\n* Frequency of G allele, as a decimal number\n* SNP id (e.g. a[dbSNP](http://www.ncbi.nlm.nih.gov/projects/SNP/)id such asrs9976767)\nOnce these three subdirectories have been created and populated, they can be combined into a single\n[jar file](http://en.wikipedia.org/wiki/JAR_(file_format))\nwith a command like this:\njar cf ref-XXX.jar sequences snps index\nTo use\nref-XXX.jar\nwith Crossbow, you must copy it to a location where it can be downloaded over the internet via HTTP, FTP, or S3. Once it is placed in such a location, make a note if its URL.\nThe\nreftools\nsubdirectory of the Crossbow package contains scripts that assist in building reference jars, including scripts that handle the entire process of building reference jars for\n[hg18](http://hgdownload.cse.ucsc.edu/downloads.html#human)\n(UCSC human genome build 18) and\n[mm9](http://hgdownload.cse.ucsc.edu/downloads.html#mouse)\n(UCSC mouse genome build 9). The\ndb2ssnp\nscript combines SNP and allele frequency information from\n[dbSNP](http://www.ncbi.nlm.nih.gov/projects/SNP/)\nto create a\nchrX.snps\nfile for the\nsnps\nsubdirectory of the reference jar. The\ndb2ssnp_*\nscripts drive the\ndb2ssnp\nscript for each chromosome in the\n[hg18](http://hgdownload.cse.ucsc.edu/downloads.html#human)\nand\n[mm9](http://hgdownload.cse.ucsc.edu/downloads.html#mouse)\ngenomes. The\n*_jar\nscripts drive the entire reference-jar building process, including downloading reference FASTA files, building a Bowtie index, and using\ndb2ssnp\nto generate the\n.snp\nfiles for\n[hg18](http://hgdownload.cse.ucsc.edu/downloads.html#human)\nand\n[mm9](http://hgdownload.cse.ucsc.edu/downloads.html#mouse)\n.\nSingle-computer runs of Crossbow are relatively easy to monitor and debug. Progress messages are printed to the console as the job runs. When there is a fatal error, Crossbow usually indicates exactly which log file on the local filesystem contains the relevant error message. Additional debugging is possible when intermediate and temporary files are kept rather than discarded; see\n[--keep-intermediates](#cb-local-keep-intermediates)\nand\n[--keep-all](#cb-local-keep-all)\n. All output and logs are stored on the local filesystem; see\n[--intermediate](#cb-local-intermediate)\nand\n[--output](#cb-local-output)\noptions.\nThe simplest way to monitor Crossbow\n[Hadoop](http://hadoop.apache.org/)\njobs is via the Hadoop JobTracker. The JobTracker is a web server that provides a point-and-click interface for monitoring jobs and reading output and other log files generated by those jobs, including after they've finished.\nWhen a job fails, you can often find the relevant error message by \"drilling down\" from the \"step\" level through the \"job\" level and \"task\" levels, and finally to the \"attempt\" level. To diagnose why an attempt failed, click through to the \"stderr\" (\"standard error\") log and scan for the relevant error message.\nSee your version of Hadoop's documentation for details on how to use the web interface. Amazon has a brief document describing\n[How to Use the Hadoop User Interface](http://docs.amazonwebservices.com/ElasticMapReduce/latest/DeveloperGuide/index.html?UsingtheHadoopUserInterface.html)\n, though some of the instructions are specific to clusters rented from Amazon.\n[Hadoop, the Definitive Guide](http://oreilly.com/catalog/9780596521981)\nis also an excellent reference.\nThe recommended way to monitor EMR\n[Hadoop](http://hadoop.apache.org/)\njobs is via the\n[AWS Console](https://console.aws.amazon.com)\n. The\n[AWS Console](https://console.aws.amazon.com)\nallows you to see:\n* The status for job (e.g. \"COMPLETED\", \"RUNNING\" or \"FAILED\")\n* The status for each step of each job\n* How long a job has been running for and how many \"compute units\" have been utilized so far.\n* The exact Hadoop commands used to initiate each job step.\n* The button for[Debugging Job Flows](http://docs.amazonwebservices.com/ElasticMapReduce/latest/DeveloperGuide/index.html?DebuggingJobFlows.html)\n_Screen shot of[AWS Console](https://console.aws.amazon.com)interface with some relevant interface elements labeled_\nThe\n[AWS Console](https://console.aws.amazon.com)\nalso has a useful facility for\n[Debugging Job Flows](http://docs.amazonwebservices.com/ElasticMapReduce/latest/DeveloperGuide/index.html?DebuggingJobFlows.html)\n, which is accessible via the \"Debug\" button on the \"Elastic MapReduce\" tab of the Console (labeled \"5\"). You must (a) have a\n[SimpleDB](http://aws.amazon.com/simpledb/)\naccount (b) not have specified\n[--no-emr-debug](#cb-no-emr-debug)\nin order to use all of the\n[EMR Debug](http://docs.amazonwebservices.com/ElasticMapReduce/latest/DeveloperGuide/index.html?DebuggingJobFlows.html)\ninterface's features:\nThe debug interface is similar to Hadoop's JobTracker interface. When a job fails, you can often find the relevant error message by \"drilling down\" from the \"job\" level, through the \"task\" level, and finally to the \"attempt\" level. To diagnose why an attempt failed, click through to the \"stderr\" (\"standard error\") log and scan for the relevant error message.\nFor more information, see Amazon's document on\n[Debugging Job Flows](http://docs.amazonwebservices.com/ElasticMapReduce/latest/DeveloperGuide/index.html?DebuggingJobFlows.html)\n.\nA simple way to monitor your EMR activity is via the\n[AWS Console](https://console.aws.amazon.com)\n. The\n[AWS Console](https://console.aws.amazon.com)\nsummarizes current information regarding all your running\n[EC2](http://aws.amazon.com/ec2)\nnodes and\n[EMR](http://aws.amazon.com/elasticmapreduce)\njobs. Each job is listed in the \"Amazon Elastic MapReduce\" tab of the console, whereas individual\n[EC2](http://aws.amazon.com/ec2)\nnodes are listed in the \"Amazon EC2\" tab.\n_Screen shot of[AWS console](https://console.aws.amazon.com); note tabs for \"Amazon Elastic MapReduce\" and \"Amazon EC2\"_\nOnce a Crossbow job completes successfully, the output is deposited in a\ncrossbow_results\nsubdirectory of the specified\n--output\ndirectory or URL. Within the\ncrossbow_results\nsubdirectory, results are organized as one gzipped result file per chromosome. E.g. if your run was against the\n[hg18](http://hgdownload.cse.ucsc.edu/downloads.html#human)\nbuild of the human genome, the output files from your experiment will named:\n<output_url>/crossbow_results/chr1.gz\n<output_url>/crossbow_results/chr2.gz\n<output_url>/crossbow_results/chr3.gz\n...\n<output_url>/crossbow_results/chr21.gz\n<output_url>/crossbow_results/chr22.gz\n<output_url>/crossbow_results/chrX.gz\n<output_url>/crossbow_results/chrY.gz\n<output_url>/crossbow_results/chrM.gz\nEach individual record is in the\n[SOAPsnp](http://soap.genomics.org.cn/soapsnp.html)\noutput format. SOAPsnp's format consists of 1 SNP per line with several tab-separated fields per SNP. The fields are:\n* Chromosome ID\n* 1-based offset into chromosome\n* Reference genotype\n* Subject genotype\n* Quality score of subject genotype\n* Best base\n* Average quality score of best base\n* Count of uniquely aligned reads corroborating the best base\n* Count of all aligned reads corroborating the best base\n* Second best base\n* Average quality score of second best base\n* Count of uniquely aligned reads corroborating second best base\n* Count of all aligned reads corroborating second best base\n* Overall sequencing depth at the site\n* Sequencing depth of just the paired alignments at the site\n* Rank sum test P-value\n* Average copy number of nearby region\n* Whether the site is a known SNP from the file specified with-s\nNote that field 15 was added in Crossbow and is not output by unmodified SOAPsnp.\nFor further details, see the\n[SOAPsnp](http://soap.genomics.org.cn/soapsnp.html)\nmanual.\nThe\n[Crossbow paper](http://genomebiology.com/2009/10/11/R134)\ndiscusses the broad design philosophy of both\n[Crossbow](http://bowtie-bio.sf.net/crossbow)\nand\n[Myrna](http://bowtie-bio.sf.net/myrna)\nand why cloud computing can be considered a useful trend for comparative genomics applications. The\n[Bowtie paper](http://genomebiology.com/2009/10/3/R25)\ndiscusses the alignment algorithm underlying\n[Bowtie](http://bowtie-bio.sf.net)\n.\nFor additional information regarding Amazon EC2, S3, EMR, and related services, see Amazon's\n[AWS Documentation](http://aws.amazon.com/documentation/)\n. Some helpful screencasts are posted on the\n[AWS Console](https://console.aws.amazon.com)\nhome page.\nFor additional information regarding Hadoop, see the\n[Hadoop web site](http://hadoop.apache.org/)\nand\n[Cloudera's Getting Started with Hadoop](http://www.cloudera.com/resource/getting_started_with_hadoop)\ndocument.\n[Cloudera's training virtual machine](http://www.cloudera.com/developers/downloads/virtual-machine/)\nfor\n[VMWare](http://www.vmware.com/)\nis an excellent way to get acquainted with Hadoop without having to install it on a production cluster.\n[Crossbow](http://bowtie-bio.sf.net/crossbow)\nsoftware is by\n[Ben Langmead](http://faculty.jhsph.edu/default.cfm?faculty_id=2209&grouped=false&searchText=&department_id=3&departmentName=Biostatistics)\nand\n[Michael C. Schatz](http://www.cbcb.umd.edu/~mschatz/)\n.\n[Bowtie](http://bowtie-bio.sf.net)\nsoftware is by\n[Ben Langmead](http://faculty.jhsph.edu/default.cfm?faculty_id=2209&grouped=false&searchText=&department_id=3&departmentName=Biostatistics)\nand\n[Cole Trapnell](http://www.cs.umd.edu/~cole/)\n.\n[SOAPsnp](http://soap.genomics.org.cn/soapsnp.html)\nis by Ruiqiang Li, Yingrui Li, Xiaodong Fang, Huanming Yang, Jian Wang, Karsten Kristiansen, and Jun Wang."
+    }
+  ]
+}

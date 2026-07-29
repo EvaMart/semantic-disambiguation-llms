@@ -1,0 +1,228 @@
+{
+  "case_id": "myrimatch__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/myrimatch/cmd/None",
+    "created_at": "2025-04-02T12:06:19.173848",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:27:09.789183",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/myrimatch/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "myrimatch",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MyriMatch"
+      ],
+      "links": [],
+      "webpage": [
+        "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Another free MS/MS search engine."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Thermo RAW",
+          "uri": "http://edamontology.org/format_3712",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzXML",
+          "uri": "http://edamontology.org/format_3654",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "WIFF format",
+          "uri": "http://edamontology.org/format_3710",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzData",
+          "uri": "http://edamontology.org/format_3834",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "MGF",
+          "uri": "http://edamontology.org/format_3651",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzML",
+          "uri": "http://edamontology.org/format_3244",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence set (protein)",
+            "uri": "http://edamontology.org/data_1233"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "pepXML",
+          "uri": "http://edamontology.org/format_3655",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Maureen Casey",
+          "email": "maureen.casey@vanderbilt.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Blind peptide database search",
+          "uri": "http://edamontology.org/operation_3647"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peak detection",
+          "uri": "http://edamontology.org/operation_3215"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide identification",
+          "uri": "http://edamontology.org/operation_3631"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide database search",
+          "uri": "http://edamontology.org/operation_3646"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Target-Decoy",
+          "uri": "http://edamontology.org/operation_3649"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828f410e2f3aa0b3b80dc"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/myrimatch/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:44:38.950287+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

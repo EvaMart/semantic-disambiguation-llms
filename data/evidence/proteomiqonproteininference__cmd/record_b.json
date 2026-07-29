@@ -1,0 +1,66 @@
+{
+  "case_id": "proteomiqonproteininference__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/proteomiqon_proteininference/cmd/0.0.7,toolshed/proteomiqon_proteininference/cmd/0.0.7",
+    "data": {
+      "name": "proteomiqon_proteininference",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.0.7"
+      ],
+      "label": [
+        "ProteomIQon ProteinInference"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Uses identified peptides to infere proteins explaining their presence in the sample."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \nWhat It Does\n------------\n**Disclaimer** Disclaimer this tool needs a `peptide database <https://csbiology.github.io/ProteomIQon/tools/PeptideDB.html>`_ and `peptide spectrum matches <https://csbiology.github.io/ProteomIQon/tools/PeptideSpectrumMatching.html>`_ which `passed fdr thresholds <https://csbiology.github.io/ProteomIQon/tools/PSMStatistics.html>`_.\n\nMS-based shotgun proteomics estimates protein abundances using a proxy: peptides. The process of 'Protein Inference' is concerned with the mapping of identified peptides to the proteins they putatively originated from. This process is not as straightforward as one might think at a first glance on the subject, since the peptide-to-protein mapping is not necessarily a one-to-one relationship but in many cases a one-to-many relationship. This is due to the fact that many proteins share peptides with an identical sequence, e.g. two proteins originating from two different splice variants of the same gene.\n\nOne way to cope with this problem is to introduce the concept of protein groups, which allow us to report the aggregation of all peptides which map to all isoforms of a gene independently from the peptides mapping uniquely to a single isoform. \nWhile this approach has its merits it leaves room for fine tuning when implemented. \nLets say we have two proteins pA and pB which were both discovered by one peptide uniquely mapping to each of them and additionally by a third peptide, which maps to both of them: How do we report our findings? \nWe could report both proteins seperately and as a protein group, we could only report the protein group, or we could report both proteins but not the protein group. \nA problem of comparable complexity occurs when we think about peptides when calculating the abundances for the proteingroup pA;pB. \nDo we use the peptides only once, or do we also use the peptides mapping uniquely to protein pA and pB? \nFortunately, the tool ProteinInference gives you the possibility to choose any of the described scenarios by tuning the parameters described below. \nThe following scheme gives an overview how parameter settings influence inferred protein groups:\n\n.. image:: $PATH_TO_IMAGES/ProteinInference.png\n            :width: 1048pt\n            :height: 358pt\n\nMoreover, we report each protein group with a so called 'Peptide evidence class'. This metric gives an indication how pure the peptide composition of a protein group is and lets us differentiate between protein groups that consist of isoforms of a splice variant or contain a rather arbitrary mix of proteins. \nIn order to determine these inter-protein relationships the user can optionally supply a gff3 file.\n\nFurther Reading\n---------------\nAdditional information about the tool can be found in the `documentation <https://csbiology.github.io/ProteomIQon/tools/ProteinInference.html>`_.  \n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

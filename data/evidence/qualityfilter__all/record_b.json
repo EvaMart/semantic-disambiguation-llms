@@ -1,0 +1,66 @@
+{
+  "case_id": "qualityfilter__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/qualityfilter/cmd/1.0.1,toolshed/qualityfilter/cmd/1.0.1",
+    "data": {
+      "name": "qualityfilter",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.1"
+      ],
+      "label": [
+        "Filter nucleotides"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Based on quality scores."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": " \n\n.. class:: infomark\n\n**What it does**\n\nThis tool takes a MAF file as input and filters nucleotides in every alignment block of the MAF file based on their quality/PHRED scores. \n\n-----\n\n.. class:: warningmark\n\n**Note**\n\nAny block/s not containing the primary species (species whose quality scores is to be used), will be omitted. \nAlso, any primary species whose quality scores are not available in Galaxy will be considered as a non-primary species. This info will appear as a message in the job history panel. \n\n-----\n\n**Example**\n\n- For the following alignment block::\n\n   a score=4050.0\n   s hg18.chrX    3719221 48 - 154913754 tattttacatttaaaataaatatgtaaatatatattttatatttaaaa \n   s panTro2.chrX 3560945 48 - 155361357 tattttatatttaaaataaagatgtaaatatatattttatatttaaaa \n\n- running this tool with **Primary species as panTro2**, **Mask species as hg18, panTro2**, **Quality cutoff as 20**, **Mask character as #** and **Mask region as only the corresponding position** will return::\n\n   a score=4050.0\n   s hg18.chrX    3719221 48 - 154913754 ###tttac#####a###a#atatgtaaat###tattt#####ttaaaa \n   s panTro2.chrX 3560945 48 - 155361357 ###tttat#####a###a#agatgtaaat###tattt#####ttaaaa \n   \n   where, the positions containing # represent panTro2 nucleotides having quality scores less than 20.\n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

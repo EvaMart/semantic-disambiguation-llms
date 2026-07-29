@@ -1,0 +1,66 @@
+{
+  "case_id": "viga__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/viga/cmd/0.10.3,toolshed/viga/cmd/0.10.3",
+    "data": {
+      "name": "viga",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.10.3"
+      ],
+      "label": [
+        "viga"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "De novo VIral Genome Annotator."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**About VIGA**\n\nVIGA_ is a script written in Python 2.7 that annotates viral\ngenomes automatically (using a de novo algorithm) and predict the\nfunction of their proteins using BLAST and HMMER.\n\n----\n\n**About this Galaxy wrapper**\n\n**Requirements**\n\n`Docker <https://www.docker.com>`_ should first be installed and working on the\nserver where this Galaxy instance is setup. The user running Galaxy should be\npart of the **docker** user group.\n\n#. Download or clone the VIGA_ Github repository (as a submodule)\n   in to the ``tools`` directory.\n\n**Configuration**\n\n**Update database paths in .loc files**\n\nEdit the following files in the **tool-data** directory and add paths to\ncorresponding databases:\n\n* viga_blastdb.loc\n* viga_diamonddb.loc\n* viga_rfamdb.loc\n* viga_hmmdb.loc\n\n**Create or update the Galaxy job configuration file**\n\nIf the file **config/job_conf.xml** does not exist, create it by copying the\ntemplate **config/job_conf.xml.sample_basic** in the Galaxy directory. Then\nadd a Docker destination for viga. Change ``/data/databases`` under\n``docker_volumes`` to the location where your databases are stored. Here is\nan example::\n\n\t<?xml version=\"1.0\"?>\n\t<!-- A sample job config that explicitly configures job running the way it is configured by default (if there is no explicit config). -->\n\t<job_conf>\n\t    <plugins>\n\t\t<plugin id=\"local\" type=\"runner\" load=\"galaxy.jobs.runners.local:LocalJobRunner\" workers=\"4\"/>\n\t    </plugins>\n\t    <handlers>\n\t\t<handler id=\"main\"/>\n\t    </handlers>\n\t    <destinations default=\"local\">\n\t\t<destination id=\"local\" runner=\"local\"/>\n\t\t<destination id=\"docker\" runner=\"local\">\n\t\t\t<param id=\"docker_enabled\">true</param>\n\t\t\t<param id=\"docker_sudo\">false</param>\n\t\t\t<param id=\"docker_auto_rm\">true</param>\n\t\t\t<param id=\"docker_volumes\">$defaults,/data/databases:ro</param>\n\t\t</destination>\n\t    </destinations>\n\t    <tools>\n\t      <tool id=\"viga\" destination=\"docker\"/>\n\t    </tools>\n\t</job_conf>\n\n\n**Restart Galaxy**. The tool will now be ready to use.\n   \n----\n\n**Output files**\n\nVIGA creates the following output files:\n\n* tbl - Table file with all protein information.\n* gbk - GenBank format file with annotations.\n* fasta - FASTA format file for GenBank submission\n* csv - Table file for GenBank submission.\n* gff - GFF3 format file (if option is selected)\n\n----\n\n**License and citation**\n\nVIGA_ and this Galaxy wrapper - `GPLv3 <https://www.gnu.org/copyleft/gpl.html>`_.\n\n\nGalaxy\n\n- Goecks, J, Nekrutenko, A, Taylor, J and The Galaxy Team. \"Galaxy: a\n  comprehensive approach for supporting accessible, reproducible, and\n  transparent computational research in the life sciences.\" \n  Genome Biol. 2010 Aug 25;11(8):R86.\n\n- Blankenberg D, Von Kuster G, Coraor N, Ananda G, Lazarus R, Mangan M,\n  Nekrutenko A, Taylor J. \"Galaxy: a web-based genome analysis tool for\n  experimentalists\". Current Protocols in Molecular Biology. \n  2010 Jan; Chapter 19:Unit 19.10.1-21.\n\n- Giardine B, Riemer C, Hardison RC, Burhans R, Elnitski L, Shah P, Zhang Y,\n  Blankenberg D, Albert I, Taylor J, Miller W, Kent WJ, Nekrutenko A. \"Galaxy:\n  a platform for interactive large-scale genome analysis.\" \n  Genome Research. 2005 Oct; 15(10):1451-5.\n\nYou can use this tool only if you agree to the license terms of: `VIGA`_.\n\n.. _VIGA: https://github.com/EGTortuero/viga\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,103 @@
+{
+  "case_id": "b2btools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/b2btools/undefined/None",
+    "created_at": "2025-04-02T12:52:37.304678",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:45:28.523959",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/b2btools/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "b2btools",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "b2bTools"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.bio2byte.be/b2btools/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The bio2byte tools server (b2btools) offers the following single protein sequence based predictions:\n- Backbone and sidechain dynamics (DynaMine)\n- Helix, sheet, coil and polyproline-II propensity\n- Early folding propensity (EFoldMine)\n- Disorder (DisoMine)\n- Beta-sheet aggregation (Agmata)\n\nIn addition, multiple sequence alignments (MSAs) can be uploaded to scan the 'biophysical limits' of a protein family as defined in the MSA."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein sequence record",
+            "uri": "http://edamontology.org/data_2886"
+          }
+        }
+      ],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein disorder prediction",
+          "uri": "http://edamontology.org/operation_3904"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein secondary structure prediction",
+          "uri": "http://edamontology.org/operation_0267"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein feature detection",
+          "uri": "http://edamontology.org/operation_3092"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/b2btools/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://www.bio2byte.be/b2btools/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:01:22.018974+00:00",
+      "content": "How to use\nHere you select your input file, then press 'Next step' to proceed to the selection of predictor(s).\n                    Currently, the system takes FASTA files, a range of multiple sequence alignment (MSA) formats, and the\n                    NEF and NMR-STAR formats for NMR chemical shift data.\nClick on 'Test examples' below to run predictions using an existing example file.\nClick on 'Download test examples' below to download example files for upload.\nTest examples\nSequence 1\nSequence 2\nMSA\nDownload test files\nNMR shifts 1\nNMR shifts 2\n# Bio2Byte tools web interface\nWe are pleased to announce that our infrastructure has migrated to the\n[Tier-1 Cloud](https://vscentrum.be/en/cloud-computing)\nprovided by the Flemish Supercomputer Center (\n[VSC](https://vscentrum.be/)\n), \n                offering faster response and prediction times, and increased capacity. \n                Although we backed up all data from the previous system, some entries may have been lost during the transition. \n                If your entry is missing, we apologise for the inconvenience and kindly ask you to resubmit your prediction.\nFor any issues, please contact us at\n[bio2byte@vub.be](mailto:bio2byte@vub.be)\n.\n#### About this page\nOur web interface gives integrated access to individual predictors, and includes a novel feature to explore prediction-based 'biophysical variation' of proteins from a multiple sequence alignment\n                (the complete list of the our software tools is available\n[here](/tool)\n).\nThis website is free and open to all users (including commercial users). \n                No login is needed, your prediction submission is related to a token saved in your browser session. \n                You can manage your token from the navigation bar. Read our\n[terms and conditions](/termsOfUse)\nfor further information.\n#### Online available tools\nDepending on the format of your input data, in the second step of this web interface, you will be able to select predictors from these list:\n#### Alternative methods\n#### Google Colab integration:\nWe are pleased to announce that we have recently published a collection of Jupyter Notebooks. These documents provide the opportunity for users to replicate and run the same predictions as found on our website, but utilizing the platform of Google Colab.\nThe list of notebooks is located at the following link:\n[Bio2Byte public notebooks](https://github.com/Bio2Byte/public_notebooks)\n.\nThis tools are also available directly through an REST API, find the guidelines and examples on the\n[API documentation](/b2btools/documentation/dynamine/)\nsection.\n            In addition, we provide a Python Package with all our tools (Single Sequence, MSA, and general tools such as parsing and plotting) to enable you to integrate these predictors in your pipelines.\n            For more information, please visit our site on the Python Package Index:\n[b2BTools package](https://pypi.org/project/b2bTools/)\n.\n#### Further information\nPlease read the usage guidelines provided on the\n[tutorial section](/b2btools/tutorial/singleseq/)\n.\n                If you have any feedback or found an issue, please contact us using the\n[feedback from](/b2btools/feedback/)\n.\n                Read our\n[Terms of use](/termsOfUse)\nif you are concerned with your privacy and how we handle personal information."
+    }
+  ]
+}

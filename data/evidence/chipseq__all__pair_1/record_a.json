@@ -1,0 +1,145 @@
+{
+  "case_id": "chipseq__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/chip-seq/soap/None",
+    "created_at": "2025-04-02T11:53:08.664716",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:16:21.555180",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/chip-seq/soap/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "chip-seq",
+      "type": "soap",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "ChIP-Seq"
+      ],
+      "links": [],
+      "webpage": [
+        "https://epd.expasy.org/chipseq/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The ChIP-seq web server provides access to a set of useful tools performing common ChIP-seq data analysis tasks, including positional correlation analysis, peak detection, and genome partitioning into signal-rich and signal-poor regions. It is an open system designed to allow interoperability with other resources, in particular the motif discovery programs from the Signal Search Analysis (SSA) server."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://epd.expasy.org/chipseq/general_doc.php",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://epd.expasy.org/chipseq/tutorials.php",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "SIB Swiss Institute of Bioinformatics",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "EPD",
+          "email": "epd@sib.swiss",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Peak calling",
+          "uri": "http://edamontology.org/operation_3222"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Read mapping",
+          "uri": "http://edamontology.org/operation_3198"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bd5fb57beba26405cdce"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/chip-seq/soap/None"
+  },
+  "evidence": [
+    {
+      "url": "https://epd.expasy.org/chipseq/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:34:51.327940+00:00",
+      "content": "[See all news](/news.php)\n2018-10-08\n**New Software release (1.5.4)**\n[\nshow\nhide\n]\nThe new software release includes the following updates:\n* Replace format conversion Perl scripts_sga2bed.pl_,_sga2wig.pl_, and_bed2sga.pl_with corresponding C programs (_sga2bed, sga2wig, bed2sga_);\n* Add format conversion program_bed2bed_display_to convert BED to BED track suitable for visualizing signal peak regions;\n* _chippeak_: add check on chromosome boundaries after peak refinement;\n* _chipcenter_: add check on chromosome boundaries after read shifting;\n* Update User's Guide.\nThe ChIP-Seq Web Server provides access to a set of useful tools performing common ChIP-seq data analysis tasks, including positional correlation analysis, peak detection, and genome partitioning into signal-rich and signal-poor regions.\nUsers can analyse their own data by uploading mapped sequence tags in various formats, including BED and BAM.\nThe server also provides access to hundreds of publicly available data sets such as ChIP-seq data, RNA-seq data (i.e. CAGE), DNA-methylation data, sequence annotations (promoters, polyA-sites, etc.), and sequence-derived features (CpG, phastCons scores).\n**The source code is available on**\n<https://sourceforge.net/projects/chip-seq/>\nThe ChIP-Seq Tools\n* [ChIP-Cor](/chipseq/chip_cor.php):\n            Generation of an aggregation plot (feature correlation plot) for specific genomic features.\n* [ChIP-Extract](/chipseq/chip_extract.php):\n            Extraction of specific genome annotation features around reference genomic anchor points.\n            The output is a table with rows representing each reference anchor point and columns the feature\n            tag occurrence at specific distances. This table can be used to generate heatmaps.\n* [ChIP-Center](/chipseq/chip_center.php):\n            Read tag shifting to estimated center-positions of DNA fragments.\n* [ChIP-Peak](/chipseq/chip_peak.php):\n            Narrow peak caller that uses a fixed width peak size.\n* [ChIP-Part](/chipseq/chip_part.php):\n            Broad peak caller algorithm used for broad regions of enrichment\n            found in ChIP-seq experiments targeted at histone marks.\n* [ChIP-Track](/chipseq/chip_track.php):\n            Generation of UCSC Genome Browser annotation tracks for data visualization.\n* [ChIP-Convert](/chipseq/chip_convert.php):\n            Format conversion tool for BED, BAM, SGA, and other data formats.\n            Data export from our local data repository, the Mass Genome Annotation (MGA) database,\n            is also available.\nAccess to the Mass Genome Annotation (MGA) database\n* [MGA-Search](/mga/searchMga.php):\n            Fast full-text search of our local collection of publicly available datasets.\nYou find our\n**on-line Tutorial Series**\n[here](/chipseq/tutorials.php)\n.\nPlease cite us using the following reference:\n* Ambrosini, G., Dreos, R., Kumar, S., and Bucher, P.[BMC Genomics (2016)17: 938.](https://doi.org/10.1186/s12864-016-3288-8)_The ChIP-Seq tools and web server: a resource for analyzing ChIP-seq and other types of genomic data_"
+    },
+    {
+      "url": "https://epd.expasy.org/chipseq/general_doc.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:34:53.211897+00:00",
+      "content": "# **General Documentation**\n* **Ambrosini, G., et al.,**[BMC Genomics 2016](https://doi.org/10.1186/s12864-016-3288-8)_The ChIP-Seq tools and web server: a resource for analyzing ChIP-seq and other types of genomic data_\n* **Ambrosini, G., et al.,**[GCB 2015](https://doi.org/10.13140/2.1.4608.4807)_Principles of ChIP-seq Data Analysis Illustrated with Examples_\n* **ChIP-Seq Technical Document**([HTML](doc/chipseq_tech.php))\n# **Documentation for using the tools on a local computer**\n* **User's Guide to ChIP-Seq Tools**([PDF](doc/ChIP-Seq_Tools-UsersGuide.pdf))\nLast update September 2021"
+    },
+    {
+      "url": "https://epd.expasy.org/chipseq/tutorials.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:34:55.572069+00:00",
+      "content": "Last update September 2021"
+    }
+  ]
+}

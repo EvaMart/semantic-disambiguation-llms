@@ -1,0 +1,69 @@
+{
+  "case_id": "siriuscsifingerid__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/sirius_csifingerid/cmd/4.9.8+galaxy4,toolshed/sirius_csifingerid/cmd/4.9.8+galaxy4",
+    "data": {
+      "name": "sirius_csifingerid",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "4.9.8+galaxy4"
+      ],
+      "label": [
+        "SIRIUS-CSI:FingerID"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Is used to identify metabolites using single and\n        tandem mass spectrometry."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n----------------\nSIRIUS-FingerID\n----------------\n\nDescription\n-----------\n\nSIRIUS is a java-based software framework for discovering a landscape of\nde-novo identification of metabolites using single and tandem mass\nspectrometry. SIRIUS uses isotope pattern analysis for detecting the\nmolecular formula and further analyses the fragmentation pattern of a\ncompound using fragmentation trees. Website:\nhttps://bio.informatik.uni-jena.de/software/sirius/\n\n\nParameters\n----------\n\n**\\1. MSP file**\n\nMSP file created using *Create MSP* tool\n\n**\\2. Select SIRIUS-CSI:FingerID Databases**\n\nThe following databases are available:\n\n* PubChem\n\n* HMDB\n\n* KEGG\n\n* KNApSAcK\n\n* BioCyc\n\n* Bio (default in CLI)\n\n* All\n\n**\\3. Mass deviation of the fragment peaks in ppm**\n\nAllowed mass deviation of the fragment peaks.\n\n**\\4. The maximum number of candidates in the output**\n\nSet the top X candidates to return.\n\n**\\5. Ion mode**\n\n* Positive\n\n* Negative\n\n**\\6. Analysis used**\n\n* Orbitrap\n\n* qTOF\n\n* FT-ICR\n\nIf you want to analyze spectra measured with Orbitrap or FT-ICR, you should\nspecify the appropriate analysis profile. A profile is a set of configuration\noptions and scoring functions SIRIUS 3 will use for its analysis. For example,\nthe Orbitrap and FT-ICR profiles have tighter constraints for the allowed mass\ndeviation but do not rely so much on the intensity of isotope peaks.\n\n\nDevelopers and contributors\n---------------------------\n\n- **Jordi Capellades (j.capellades.to@gmail.com) - Universitat Rovira i Virgili (SP)**\n- **Thomas N Lawson (t.n.lawson@bham.ac.uk) - University of Birmingham (UK)**\n- **Simon Bray (sbray@informatik.uni-freiburg.de) - University of Freiburg (Germany)**\n- **Ralf Weber (r.j.weber@bham.ac.uk) - University of Birmingham (UK)**\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e6c2cf4737f097793371eb",
+        "67e6c2cf4737f097793371ec"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

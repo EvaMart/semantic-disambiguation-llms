@@ -1,0 +1,347 @@
+{
+  "case_id": "shaman__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/shaman/web/None",
+    "created_at": "2025-04-02T12:39:30.570855",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:10:23.671112",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/shaman/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "shaman",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SHAMAN"
+      ],
+      "links": [],
+      "webpage": [
+        "http://shaman.c3bi.pasteur.fr/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/aghozlane/shaman",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "SHiny application for Metagenomic ANalysis including the normalization, the differential analysis and mutiple visualization. It is based on DESeq2 R package [Anders and Huber 2010] for the analysis of metagenomic data, as suggested in [McMurdie and Holmes 2014, Jonsson2016]. It robustly identifies the differential abundant genera with the Generalized Linear Model implemented in DESeq2 [Love 2014]."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Plot",
+            "uri": "http://edamontology.org/data_2884"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://shaman.c3bi.pasteur.fr/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Stevenn Volant",
+          "email": null,
+          "maintainer": false,
+          "url": "https://research.pasteur.fr/en/member/stevenn-volant/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hugo Varet",
+          "email": null,
+          "maintainer": false,
+          "url": "https://research.pasteur.fr/en/member/hugo-varet/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Pierre Lechat",
+          "email": null,
+          "maintainer": false,
+          "url": "https://research.pasteur.fr/en/member/pierre-lechat/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Amine Ghozlane",
+          "email": null,
+          "maintainer": false,
+          "url": "https://research.pasteur.fr/en/member/amine-ghozlane/",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "Institut Pasteur",
+          "email": null,
+          "maintainer": false,
+          "url": "https://research.pasteur.fr/",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "C3BI",
+          "email": null,
+          "maintainer": false,
+          "url": "https://research.pasteur.fr/en/center/c3bi/",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "Bioinformatics and Biostatistics Hub",
+          "email": null,
+          "maintainer": false,
+          "url": "https://research.pasteur.fr/en/team/bioinformatics-and-biostatistics-hub/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "SHAMAN team",
+          "email": "shaman@pasteur.fr",
+          "maintainer": false,
+          "url": "https://research.pasteur.fr/en/software/shaman-shiny-application-for-metagenomic-analysis/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Differential gene expression profiling",
+          "uri": "http://edamontology.org/operation_3223"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Species frequency estimation",
+          "uri": "http://edamontology.org/operation_3221"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a9f10e2f3aa0b3b8f2c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/shaman/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://shaman.c3bi.pasteur.fr/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:40:38.962997+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/aghozlane/shaman",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:40:41.059395+00:00",
+      "repo_metadata": {
+        "id": 56307444,
+        "node_id": "MDEwOlJlcG9zaXRvcnk1NjMwNzQ0NA==",
+        "name": "shaman",
+        "full_name": "aghozlane/shaman",
+        "private": false,
+        "owner": {
+          "login": "aghozlane",
+          "id": 1582715,
+          "node_id": "MDQ6VXNlcjE1ODI3MTU=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1582715?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/aghozlane",
+          "html_url": "https://github.com/aghozlane",
+          "followers_url": "https://api.github.com/users/aghozlane/followers",
+          "following_url": "https://api.github.com/users/aghozlane/following{/other_user}",
+          "gists_url": "https://api.github.com/users/aghozlane/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/aghozlane/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/aghozlane/subscriptions",
+          "organizations_url": "https://api.github.com/users/aghozlane/orgs",
+          "repos_url": "https://api.github.com/users/aghozlane/repos",
+          "events_url": "https://api.github.com/users/aghozlane/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/aghozlane/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/aghozlane/shaman",
+        "description": "SHAMAN is a SHiny application for Metagenomic ANalysis including a bioinformatic workflow, the statistical analysis and multiple visualization.",
+        "fork": false,
+        "url": "https://api.github.com/repos/aghozlane/shaman",
+        "forks_url": "https://api.github.com/repos/aghozlane/shaman/forks",
+        "keys_url": "https://api.github.com/repos/aghozlane/shaman/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/aghozlane/shaman/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/aghozlane/shaman/teams",
+        "hooks_url": "https://api.github.com/repos/aghozlane/shaman/hooks",
+        "issue_events_url": "https://api.github.com/repos/aghozlane/shaman/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/aghozlane/shaman/events",
+        "assignees_url": "https://api.github.com/repos/aghozlane/shaman/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/aghozlane/shaman/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/aghozlane/shaman/tags",
+        "blobs_url": "https://api.github.com/repos/aghozlane/shaman/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/aghozlane/shaman/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/aghozlane/shaman/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/aghozlane/shaman/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/aghozlane/shaman/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/aghozlane/shaman/languages",
+        "stargazers_url": "https://api.github.com/repos/aghozlane/shaman/stargazers",
+        "contributors_url": "https://api.github.com/repos/aghozlane/shaman/contributors",
+        "subscribers_url": "https://api.github.com/repos/aghozlane/shaman/subscribers",
+        "subscription_url": "https://api.github.com/repos/aghozlane/shaman/subscription",
+        "commits_url": "https://api.github.com/repos/aghozlane/shaman/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/aghozlane/shaman/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/aghozlane/shaman/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/aghozlane/shaman/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/aghozlane/shaman/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/aghozlane/shaman/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/aghozlane/shaman/merges",
+        "archive_url": "https://api.github.com/repos/aghozlane/shaman/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/aghozlane/shaman/downloads",
+        "issues_url": "https://api.github.com/repos/aghozlane/shaman/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/aghozlane/shaman/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/aghozlane/shaman/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/aghozlane/shaman/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/aghozlane/shaman/labels{/name}",
+        "releases_url": "https://api.github.com/repos/aghozlane/shaman/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/aghozlane/shaman/deployments",
+        "created_at": "2016-04-15T09:16:13Z",
+        "updated_at": "2025-02-05T16:44:48Z",
+        "pushed_at": "2025-02-05T16:44:10Z",
+        "git_url": "git://github.com/aghozlane/shaman.git",
+        "ssh_url": "git@github.com:aghozlane/shaman.git",
+        "clone_url": "https://github.com/aghozlane/shaman.git",
+        "svn_url": "https://github.com/aghozlane/shaman",
+        "homepage": "http://shaman.pasteur.fr/",
+        "size": 33957,
+        "stargazers_count": 13,
+        "watchers_count": 13,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 8,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "differential-analysis",
+          "metagenomics",
+          "visualization"
+        ],
+        "visibility": "public",
+        "forks": 8,
+        "open_issues": 0,
+        "watchers": 13,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 8,
+        "subscribers_count": 2
+      },
+      "readme_content": "# SHAMAN: a SHiny Application for Metagenomics ANalysis\n[Amine Ghozlane](https://research.pasteur.fr/fr/member/amine-ghozlane/) (amine.ghozlane@pasteur.fr) (@xealf8)\n[Stevenn Volant](https://research.pasteur.fr/fr/member/stevenn-volant/) (stevenn.volant@pasteur.fr)  \n\n\n## Contents\n\n- [Introduction](#introduction)\n- [Installation](#installation)\n- [Citation](#citation)\n- [Contact](#contact)\n- [Acknowledgements](#acknowledgements)\n\n## Introduction\n\nSHAMAN is a shiny application for differential analysis of metagenomic data (16S, 18S, 23S, 28S, ITS and WGS) including bioinformatics treatment of raw reads for targeted metagenomics, statistical analysis and results visualization with a large variety of plots (barplot, boxplot, heatmap, …).  \nThe bioinformatics treatment is based on Vsearch [[Rognes 2016](http://www.ncbi.nlm.nih.gov/pubmed/27781170)] which showed to be both accurate and fast [[Wescott 2015](http://www.ncbi.nlm.nih.gov/pubmed/26664811)].The statistical analysis is based on DESeq2 R package [[Anders and Huber 2010](http://www.ncbi.nlm.nih.gov/pubmed/20979621)] which robustly identifies the differential abundant features as suggested in  [[McMurdie and Holmes 2014](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3974642/)] and [[Jonsson2016](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4727335/)].\nSHAMAN robustly identifies the differential abundant genera with the Generalized Linear Model implemented in DESeq2 [[Love 2014](http://www.ncbi.nlm.nih.gov/pubmed/25516281)].  \nSHAMAN is compatible with standard formats for metagenomic analysis (.csv, .tsv, .biom) and figures can be downloaded in several formats.\nA presentation about SHAMAN is available [here](www/shaman_presentation.pdf) and a poster [here](www/shaman_poster.pdf).\nHereafter is the global workflow of the SHAMAN application:  \n<img src=\"www/Workflow.png\" align=\"center\" />\n\n## Installation\n\nSHAMAN is available for R 3.6.2. Here are different ways to install the application:\n\n### Docker install\n\nDocker install is the easiest way to use SHAMAN locally. First, install docker:\n- Install docker on ubuntu (Linux): https://docs.docker.com/engine/installation/linux/ubuntulinux/\n- Install docker on Windows and Mac: https://www.docker.com/\n\nNow in your terminal:\n```\ndocker pull aghozlane/shaman && docker run --rm -p 80:80 -p 5438:5438 aghozlane/shaman\n```\nThen connect to http://localhost/ or http://0.0.0.0/ with your favorite web navigator.\nFailed: port is already allocated ?\n```\ndocker run --rm -p 3838:80 -p 5438:5438 aghozlane/shaman\n```\nThen connect to http://localhost:3838/ or http://0.0.0.0:3838/.\nDocker update after an update of SHAMAN:\n```\ndocker pull aghozlane/shaman\n```\n\n### R install with packrat (linux only)\n\nSHAMAN is available for R=3.6.2. Packrat framework allows an easy installation of all the dependencies. Of note, raw data submission is not possible with this version.\n```\n# Download packrat package\nwget https://zenodo.org/record/7418309/files/shaman_package_202204.tar.gz\nmkdir packrat/\n```\nNow you can run R:\n```\ninstall.packages(\"renv\")\nrenv::restore(project=\"./\")\nsystem(\"Rscript -e 'shiny::runGitHub(\"pierreLec/KronaRShy\",port=5438)'\",wait=FALSE),\nshiny::runGitHub('aghozlane/shaman')\n```\n\n### R install (deprecated)\n\nR install will require Gfortran on mac (https://cran.r-project.org/bin/macosx/tools/) and Rtools on windows (https://cran.r-project.org/bin/windows/Rtools/index.html). \nOf note, raw data submission is not possible with this version.The installation, download and execution can all be performed with a small R script :\n```\n# Load shiny packages\nif(!require('shiny')){\n install.packages('shiny')\n library(shiny)\n}\n\n# Install dependencies, download last version of SHAMAN from github and run shaman in one command :\nrunGitHub('aghozlane/shaman')\n```\nThis script can also be executed as following : \n```\nchmod +x ./shaman/www/shaman.R && Rscript ./shaman/www/shaman.R\n```\n\n### CONDA (deprecated)\n\nConda installation of SHAMAN is available for linux and mac. It can be performed as follow:\n```\n# Download and install SHAMAN\nconda install -c aghozlane shaman\n# Now run shaman\nshaman_conda.R\n```\nThen connect to http://localhost/ or http://0.0.0.0/.\n\n## Citation\n\nIf you use SHAMAN for your project, please cite the following publication:  \nSHAMAN: a user-friendly website for metataxonomic analysis from raw reads to statistical analysis Volant S, Lechat P, Woringer P, Motreff L, Campagne P, Malabat C, Kennedy S, Ghozlane A; BMC Bioinformatics 2020 Aug 10;21(1):345. [PUBMED](https://pubmed.ncbi.nlm.nih.gov/32778056/)  \nPublication using SHAMAN :  \n- Prediction of the intestinal resistome by a three-dimensional structure-based method, Ruppé E, Ghozlane A, Tap J, et al.;Nature microbiology 2018 [PUBMED](https://www.ncbi.nlm.nih.gov/pubmed/30478291)\n- Combined bacterial and fungal intestinal microbiota analyses: Impact of storage conditions and DNA extraction protocols, Angebault C, Ghozlane A, Volant S, Botterel F, d’Enfert C, Bougnoux ME, PloS one 2018 [PUBMED](https://www.ncbi.nlm.nih.gov/pubmed/30074988)\n - Clinical Efficacy and Microbiome Changes Following Fecal Microbiota Transplantation in Children With Recurrent Clostridium Difficile Infection, Li X, Gao X, Hu H, Xiao Y, Li D, Yu G, Yu D, Zhang T, Wang Y, Frontiers in Microbiology [PUBMED](https://www.ncbi.nlm.nih.gov/pubmed/26566371)                                                                                       \n- Diverse laboratory colonies of Aedes aegypti harbor the same adult midgut bacterial microbiome. Dickson LB, Ghozlane A, Volant S, Bouchier C, Ma L, Vega-Rúa A, Dusfour I, Jiolle D, Paupy C, Mayanja MN, Kohl A, Lutwama JJ, Duong V, Lambrechts L; Parasit Vectors 2018 [PUBMED](https://www.ncbi.nlm.nih.gov/pubmed/29587819\").\n- Characteristics of Fecal Microbiota in Pediatric Crohn’s Disease and Their Dynamic Changes During Infliximab Therapy., Wang Y, Gao X, Ghozlane A, Hu H, Li X, Xiao Y, Li D, Yu G, Zhang T; Journal of Crohn's & colitis  2017 [PUBMED](https://www.ncbi.nlm.nih.gov/pubmed/29194468)\n- Carryover effects of larval exposure to different environmental bacteria drive adult trait variation in a mosquito vector, Dickson LB, Jiolle D, Minard G, Moltini-Conclois I, Volant S, Ghozlane A, Bouchier C, Ayala D, Paupy C, Moro CV, Lambrechts L; Science Advances 2017 [PUBMED](https://www.ncbi.nlm.nih.gov/pubmed/28835919) \n- A bacteriocin from epidemic Listeria strains alters the host intestinal microbiota to favor infection. Quereda JJ, Dussurget O, Nahori MA, Ghozlane A, Volant S, Dillies MA, Regnault B, Kennedy S, Mondot S, Villoing B, Cossart P, Pizarro-Cerda J.; PNAS 2016 [PUBMED](http://www.ncbi.nlm.nih.gov/pubmed/27140611).\n\nIf you have any comments, questions or suggestions, or need help to use SHAMAN, contact us at [shaman@pasteur.fr](mailto:shaman@pasteur.fr), and provide us with enough information that we can recreate the problem. Useful things to include are:\n- Input data\n- Error message from SHAMAN\n- Key number\n\n\n## Contact\n\nIf you have any comments, questions or suggestions, or need help to use SHAMAN, please contact authors [here](shaman@pasteur.fr).\n\n## Acknowledgements\n\nThe main contributors to SHAMAN:\nAmine Ghozlane (Maintainer, coding, testing, documentation, evaluation, packaging),\nStevenn Volant (Initiator, coding, testing, documentation, evaluation),\nPerrine Woringer (Coding, testing, documentation, feature suggestions),\nZakary Azmani (Coding, testing, documentation, feature suggestions),\nPierre Lechat (Coding, testing, feature suggestions)  \n\nThanks to the following people for patches and other suggestions for improvements:  \nCarine Rey, Valentin Marcon, Hugo Varet, Julien Tap, Anna Zhukova\n\n"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "case_id": "rappas__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/rappas/cmd/1.2",
+    "created_at": "2025-04-02T12:28:46.748313",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:53:27.767656",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/rappas/cmd/1.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "rappas",
+      "type": "cmd",
+      "version": [
+        "1.2"
+      ],
+      "label": [
+        "RAPPAS"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.atgc-montpellier.fr/RAPPAS/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "RAPPAS stands for Rapid Alignment-free Phylogenetic Placement via Ancestral Sequences. It uses an alignment-free approach for phylogenetic placement, thus removing the hurdle of query sequence alignment."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Species tree",
+            "uri": "http://edamontology.org/data_3272"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "DNA sequence",
+            "uri": "http://edamontology.org/data_3494"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein sequence",
+            "uri": "http://edamontology.org/data_2976"
+          }
+        }
+      ],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/blinard-BIOINFO/RAPPAS",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Benjamin Linard",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Taxonomy",
+          "uri": "http://edamontology.org/topic_0637"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetics",
+          "uri": "http://edamontology.org/topic_3293"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Taxonomic classification",
+          "uri": "http://edamontology.org/operation_3460"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82c0e10e2f3aa0b3b9704"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/rappas/cmd/1.2"
+  },
+  "evidence": [
+    {
+      "url": "http://www.atgc-montpellier.fr/RAPPAS/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:37:37.440283+00:00",
+      "content": "Une nouvelle version du site de la plateforme de bioinformatics de montpellier va bientôt sera en ligne le 15 juin 2026.\nUn aperçu du nouveau site est d'ores et déjà visible sur\n[https://website.atgc-montpellier.fr](https://website.atgc-montpellier.fr)\nATGC, Montpellier Bioinformatics Platform will migrate to a new plateform on June 15, 2026.\nTry our new website now :\n[https://website.atgc-montpellier.fr](https://website.atgc-montpellier.fr)\n## RAPPAS: Rapid alignment-free phylogenetic identification of metagenomic sequences\nBenjamin Linard, Krister Swenson, Fabio Pardi\n### Motivation\nTaxonomic classification is at the core of environmental DNA analysis.\nWhen a phylogenetic tree can be built as a prior hypothesis to such classification, phylogenetic placement (PP) provides the most informative type of classification because each query sequence is assigned to its putative origin in the tree.\nThis is useful whenever precision is sought (e.g. in diagnostics). However, likelihood-based PP algorithms struggle to scale with the ever-increasing throughput of DNA sequencing.\n### Alignment-free phylogenetic placement\nRAPPAS uses an alignment-free approach, removing the hurdle of query sequence alignment as a preliminary step to PP.\nIts approach relies on the precomputation of a database of k-mers that may be present with non-negligible probability in relatives of the reference sequences.\nThe placement is performed by inspecting the stored phylogenetic origins of the k-mers in the query, and their probabilities.\nThe database can be reused for the analysis of several different metagenomes.\nExperiments show that the first implementation of RAPPAS is already faster than competing likelihood-based PP algorithms, while keeping similar accuracy for short reads. RAPPAS scales PP for the era of routine metagenomic diagnostics.\n**Figure 1: Comparison between previous phylogenetic placement software and RAPPAS.**\n_The  pipelines  from  query  sequence  datasets  to  placement  results  (jplace  files)  are  depicted.**A.**Likelihood-based software requires, for each new query dataset, the step of aligning the query sequences to the reference alignment via an external tool (red box). The resulting extended alignment is the input for the phylogenetic placement itself (blue box).**B.**RAPPAS builds a database of k-mers (the pkDB) once  for  a  given  reference  tree  and  alignment.  Many  query  datasets  can  then  be  placed  without alignment, matching their k-mer content to this database. Each operation is run with a seperate call to RAPPAS (blue boxes)._\n### Downloads\nIntructions to download and build RAPPAS are available on its\n[GitHub](https://github.com/blinard-BIOINFO/RAPPAS)\npage.\nThere is also a\n[Wiki](https://github.com/blinard-BIOINFO/RAPPAS/wiki)\nwith tutorials, test datasets, discussion about phylogenetic placement ..."
+    },
+    {
+      "url": "https://github.com/blinard-BIOINFO/RAPPAS",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:37:40.781778+00:00",
+      "repo_metadata": {
+        "id": 121766480,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMjE3NjY0ODA=",
+        "name": "RAPPAS",
+        "full_name": "phylo42/RAPPAS",
+        "private": false,
+        "owner": {
+          "login": "phylo42",
+          "id": 61278577,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjYxMjc4NTc3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/61278577?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/phylo42",
+          "html_url": "https://github.com/phylo42",
+          "followers_url": "https://api.github.com/users/phylo42/followers",
+          "following_url": "https://api.github.com/users/phylo42/following{/other_user}",
+          "gists_url": "https://api.github.com/users/phylo42/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/phylo42/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/phylo42/subscriptions",
+          "organizations_url": "https://api.github.com/users/phylo42/orgs",
+          "repos_url": "https://api.github.com/users/phylo42/repos",
+          "events_url": "https://api.github.com/users/phylo42/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/phylo42/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/phylo42/RAPPAS",
+        "description": "Rapid, Alignment-free, Phylogenetic Placement  via Ancestral Sequences",
+        "fork": false,
+        "url": "https://api.github.com/repos/phylo42/RAPPAS",
+        "forks_url": "https://api.github.com/repos/phylo42/RAPPAS/forks",
+        "keys_url": "https://api.github.com/repos/phylo42/RAPPAS/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/phylo42/RAPPAS/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/phylo42/RAPPAS/teams",
+        "hooks_url": "https://api.github.com/repos/phylo42/RAPPAS/hooks",
+        "issue_events_url": "https://api.github.com/repos/phylo42/RAPPAS/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/phylo42/RAPPAS/events",
+        "assignees_url": "https://api.github.com/repos/phylo42/RAPPAS/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/phylo42/RAPPAS/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/phylo42/RAPPAS/tags",
+        "blobs_url": "https://api.github.com/repos/phylo42/RAPPAS/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/phylo42/RAPPAS/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/phylo42/RAPPAS/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/phylo42/RAPPAS/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/phylo42/RAPPAS/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/phylo42/RAPPAS/languages",
+        "stargazers_url": "https://api.github.com/repos/phylo42/RAPPAS/stargazers",
+        "contributors_url": "https://api.github.com/repos/phylo42/RAPPAS/contributors",
+        "subscribers_url": "https://api.github.com/repos/phylo42/RAPPAS/subscribers",
+        "subscription_url": "https://api.github.com/repos/phylo42/RAPPAS/subscription",
+        "commits_url": "https://api.github.com/repos/phylo42/RAPPAS/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/phylo42/RAPPAS/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/phylo42/RAPPAS/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/phylo42/RAPPAS/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/phylo42/RAPPAS/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/phylo42/RAPPAS/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/phylo42/RAPPAS/merges",
+        "archive_url": "https://api.github.com/repos/phylo42/RAPPAS/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/phylo42/RAPPAS/downloads",
+        "issues_url": "https://api.github.com/repos/phylo42/RAPPAS/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/phylo42/RAPPAS/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/phylo42/RAPPAS/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/phylo42/RAPPAS/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/phylo42/RAPPAS/labels{/name}",
+        "releases_url": "https://api.github.com/repos/phylo42/RAPPAS/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/phylo42/RAPPAS/deployments",
+        "created_at": "2018-02-16T15:29:31Z",
+        "updated_at": "2024-02-19T14:44:26Z",
+        "pushed_at": "2023-12-20T13:04:50Z",
+        "git_url": "git://github.com/phylo42/RAPPAS.git",
+        "ssh_url": "git@github.com:phylo42/RAPPAS.git",
+        "clone_url": "https://github.com/phylo42/RAPPAS.git",
+        "svn_url": "https://github.com/phylo42/RAPPAS",
+        "homepage": "",
+        "size": 49758,
+        "stargazers_count": 9,
+        "watchers_count": 9,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 9,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "genetic-markers",
+          "kmers",
+          "metabarcoding",
+          "metagenomics",
+          "phylo-kmers",
+          "phylogenetic-placement",
+          "phylogenetics",
+          "placement",
+          "taxonomic-classification"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 9,
+        "watchers": 9,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "phylo42",
+          "id": 61278577,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjYxMjc4NTc3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/61278577?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/phylo42",
+          "html_url": "https://github.com/phylo42",
+          "followers_url": "https://api.github.com/users/phylo42/followers",
+          "following_url": "https://api.github.com/users/phylo42/following{/other_user}",
+          "gists_url": "https://api.github.com/users/phylo42/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/phylo42/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/phylo42/subscriptions",
+          "organizations_url": "https://api.github.com/users/phylo42/orgs",
+          "repos_url": "https://api.github.com/users/phylo42/repos",
+          "events_url": "https://api.github.com/users/phylo42/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/phylo42/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 3,
+        "subscribers_count": 3
+      },
+      "readme_content": "## NOT MAINTAINED ANYMORE, PLEASE SWITCH TO ITS SUCCESSOR, \"EPIK\" !\n\n[EPIK repository](https://github.com/phylo42/EPIK)\n\n**RAPPAS can be considered deprecated.**\n**Please switch to its successor, EPIK**\n\n * This repository is hardly maintained anymore.\n * Devolpments moved to C++.\n * The second iteration of the approach is renamed **EPIK**.\n * It is order(s) of magnitude faster, and requires order(s) of magnitude less RAM.\n\n**Repository:** [EPIK repository](https://github.com/phylo42/EPIK)\n\n**Improvements compared to RAPPAS :**\n[https://doi.org/10.1093/bioinformatics/btad692](https://doi.org/10.1093/bioinformatics/btad692)\n\n__________________________________________________\n__________________________________________________\n__________________________________________________\n__________________________________________________\n__________________________________________________\n__________________________________________________\n__________________________________________________\n__________________________________________________\n\n\n# RAPPAS\n[![license](https://img.shields.io/github/license/shenwei356/seqkit.svg?maxAge=2592000)](https://github.com/phylo42/RAPPAS/LICENSE) [![Cross-platform](https://img.shields.io/badge/platform-any-ec2eb4.svg?style=flat)](https://github.com/phylo42/RAPPAS)\n- **Documents:** [**Usage**](https://github.com/phylo42/RAPPAS/wiki),\n[**Tutorial**](https://github.com/phylo42/RAPPAS/wiki)\nand \n[**Benchmarking**](https://github.com/phylo42/PEWO) \n\n- **Please cite:** [![doi](https://img.shields.io/static/v1?label=doi&message=10.1093/bioinformatics/btz0682&color=blue)](https://doi.org/10.1093/bioinformatics/btz068)\n\n\n\n<img align=\"left\" src=\"https://github.com/blinard-BIOINFO/RAPPAS/wiki/images/rappas_logo_small.jpg\" > \n\n**Rapid Alignment-free Phylogenetic Placement via Ancestral Sequences**\n\n*Benjamin Linard, Krister Swenson, Fabio Pardi.*\n\n*Bioinformatics, Volume 35, Issue 18, 15 September 2019, Pages 3303–3312*\n\n*doi.org/10.1093/bioinformatics/btz068*\n\n<br />\n\nRAPPAS is a program dedicated to \"Phylogenetic Placement\" (PP) of metagenomic or metabarcoding reads on a reference tree. As apposed to previous PP programs, RAPPAS is based on the phylo-kmers idea, detailed in tis manuscript and uses a 2 step approach divided into a) the database build, and b) the placement itself.\n\nThis README contains short instructions to build and launch RAPPAS. \n\nYou will find __more detailed instructions, test datasets, pre-built databases and tutorials__ and discussions related to phylogenetic placement on the [wiki page](https://github.com/blinard-BIOINFO/RAPPAS/wiki).\n\n\n## Important notices\n\n```diff\n\n01/2020\n\nRAxML-ng support added in RAPPAS v1.20.\nphyml (>=3.3.20190909), paml (>=4.9) or raxml-ng (>=0.9.0) ancestral reconstructions (AR)\nare now compatible with RAPPAS. As they produce similar results, AR software selection\ndepends mostly on the time/RAM balance you can handle.\n(see \"Note on PhyML, PAML and RAxML binaries\" below).\nIn your productions, please think to cite both RAPPAS and the selected AR software.\n\n09/2019\n\nDue to an output format change in PhyML, RAPPAS may fail with PhyML version <3.3.20190909.\nWe STRONGLY recommand to use PhyML >=3.3.20190909 and RAPPAS >=1.12 !\nYou can download this version of PhyML from its GIT repository.\n\n**If you install RAPPAS with conda, the correct version will be automatically selected.**\n\n06/2019\n\nWhen placing on large trees, remember that the default limits of PhyML are quite low.\n(<4000 taxa, sequence labels <1000 characters)\nYou can work with larger trees and longer sequence labels after the following changes:\n\n1) Modify the following lines in the src/utilities.h source file of PhyML :\n#define  T_MAX_FILE          2000\n#define  T_MAX_NAME          5000\n#define  N_MAX_OTU         262144\n2) Recompile phyml after these changes.\n3) Launch RAPPAS.\n\n``` \n\n\n## Description\n\nRAPPAS (Rapid Alignment-free Phylogenetic PLacement via Ancestral Sequences) is a program dedicated to \"Phylogenetic Placement\" (PP) of metagenomic reads on a reference tree. As apposed to previous PP programs, RAPPAS is based on the phylo-kmers idea, detailed in tis manuscript and uses a 2 step approach divided into a) the database build, and b) the placement itself.\n\nThe main advantage of RAPPAS is that it is alignment free, which means that after step (a) (the DB build) is performed, metagenomic reads can be directly placed on a referene tree _WITHOUT_ aligning them to the reference alignment on which the tree was built (as required by other approaches).\n\nThe second advantage of RAPPAS is its algorithm based on phylo-kmers matches, making its execution time linear with respect to the length of the placed sequences.\n\n![EU_flag](http://52.43.194.9/images/fc3849b.jpg) ![virogenesis_logo](http://52.43.194.9/images/32a5f46.png)\nRAPPAS was funded from  the European Union’s Horizon 2020 research and innovation programme under grant agreement No 634650. (Virogenesis.eu)\n\n## Installation\n\n### Bioconda installation\n\nIf you use bioconda, you can install RAPPAS with the following commands:\n```\nconda config --add channels bioconda\nconda config --add channels conda-forge\nconda install rappas\n```\nThen you can run RAPPAS with the command:\n\n```\nrappas [options]\n```\n\nIf you need to customize Java JVM parameters (for instance when requesting more memory with options -Xmx/-Xms), use the following bash command:\n\n```\njava -Xmx16G -jar $(which RAPPAS.jar) [options]\n```\n\n### From sources: prerequisites\n\n- RAPPAS compilation requires a clean javac compiler installation. Java >=1.8 is compulsory as some operations are based on Lambda expressions.\n- Apache Ant is used to facilitate the compilation.\n\nWe provide instructions for Debian-based Linux distributions. For compiling Java sources with Apache Ant on other operating systems, please perform analogous operations on your system.\n\nUsing OpenJDK 1.8 (more recent versions also compatible):\n```\n#install packages\nsudo apt-get update\nsudo apt-get install openjdk-8-jdk\n#update relevant symlinks to make v1.8 default\nsudo update-java-alternatives --set java-1.8.0-openjdk-amd64\n\n```\nUsing the proprietary Oracle JDK 1.8  (more recent versions also compatible):\n```\n#install packages\nsudo add-apt-repository ppa:webupd8team/java\nsudo apt-get update\nsudo apt-get install oracle-java8-installer\n#update relevant symlinks to make v1.8 default\nsudo apt-get install oracle-java8-set-default\n```\n\nInstallation of Apache Ant:\n```\nsudo apt-get install ant\n```\n\n### From sources: download and compilation\n\n```\n#download git repository\ngit clone -b master https://github.com/blinard-BIOINFO/RAPPAS.git\n#compile\ncd RAPPAS && ant -f build-cli.xml\n```\nThe executable RAPPAS.jar can then be found in the ./dist directory.\n\nYou can create also create a standalone executable using a stub. If you use this approach, be aware you will need to setup the java virtual machine options manually by modify the stub.sh file and that they cannot be modified later.\n```\ncd ..\ncat stub.sh dist/RAPPAS.jar > rappas && chmod +x rappas\n```\nWhen using the standalone binary and not the jar file, in all instructions and tutorials just remember to replace 'java [jvm_options] -jar RAPPAS.jar' by 'rappas' in the instructions and tutorials detailed below. \n\n\n\n## Usage\n\n### Reference Dataset\nFirst, one has to prepare a reference dataset designed to answer a biological question. Typically, in the context of metagenomics and taxonomic identifications, a marker gene (16S rRNA, cox1, rbcl...) is used to build a reference species tree. This species tree is the basis for phylogenetic placement of marker gene(s).\nFor RAPPAS, the reference dataset is composed of:\n1. A reference alignment of all sequences of this marker gene\n2. A phylogenetic tree inferred from this reference alignment\n\nSuch reference marker gene datasets can be found, for instance from:\n- \"The All-Species Living Tree\" Project (LTP, eukaryote rRNAs) :  <https://www.arb-silva.de/projects/living-tree/>,\n- Greengenes (bacterial 16S) : <http://greengenes.secondgenome.com/>,\n- Any marker database from EukRef: <http://eukref.org/databases/>,\n- The curated database of Eukref : <http://eukref.org/databases/>,\n- Or built internally in the lab.\n\n### Sharing pre-built RAPPAS databases\n\nWhile our goal is to allow stable databases that can be broadly shared, RAPPAS is still in active development. Some major changes may induce that a recent version (ex: v1.05) becomes incompatible with a DB built using an older version (ex: v1.01). Such incompatibilities are clearly stated in the \"release\" page and the changelog. Also be aware that, because uses internal Java serialization, you may run to troubles when sharing databases between users using different Java versions or Oracle JDK VS OpenJDK.\n\n### RAPPAS database build \n\n__Basic command__\n\n```\njava -Xmx8G -jar RAPPAS.jar -p b -s [nucl|prot] -b ARbinary -w workdir -r reference_alignment.fasta -t reference_tree.newick\n```\n\nwhere\n\noption | expected value | description\n--- | --- | ---\n**-p <br/>(--phase)** | \"b\" | Invokes the \"database build\" process.\n**-s <br/>(--states)** | \"nucl\" or \"prot\" | Set if we use a nucleotide or protein analysis.\n**-b <br/>(--arbinary)** | binary of PhyML (>=3.3.20190909),PAML (>=4.9) or RAxML-ng (>=0.9.0) | Set the path to the binary used for ancestral sequence reconstruction (see note below).\n**-w <br/>(--workdir)** | directory | Set the directory to save the database in.\n**-r <br/>(--refalign)** | file | The reference alignment, in fasta format.\n**-t <br/>(--reftree)̀** | file | The reference tree, in newick format.\n\n__Note on PhyML, PAML and RAxML binaries__:\nCurrently, the following programs are fully supported by RAPPAS for generating ancestral sequence posterior probabilities:\n- RAxML-ng :  Fastest & recommended but may require lots of RAM (you have to use phyml-v3.3.20180214).\n- PhyML    :  ~10x slower, requires slightly less memory.\n- PAML     :  ~100x slower, but very low memory footprint.\n\n__Note on -Xm[x]G option__:\nThe process of database build can be memory intensive for values of k>=10.\nTo make RAPPAS run smoothly, allocate more memory (more heap) to the java process using the option -Xm[x]G where [x] is replaced by an integer value.\nFor instance, -Xm8G will extend the java heap to a maximum of 8Gb of memory, -Xmx16G will extend it to a maximum of 16Gb ... \n\nYou can use the latest versions provided on the authors' websites. PhyML requires at least version 3.3 (see [PhyML GIT](https://github.com/stephaneguindon/phyml) ), but we recommand the _HACKED VERSIONS_ available in this git repository in the /depbin directory.\n\nThese are based on slightly modified sources of PhyML and PAML: no change in ML computations, but useless outputs are skipped, making the ancestral reconstruction process faster (in particular for PAML).\n\nThe reconstruction will result in the production of a directory structure and a database file in the given \"workdir\":\n\nfile or directory | description\n--- | --- \n**[DBname].union** | The RAPPAS database itself.\n**[workdir]/extended_tree** | Temporary files used at DB construction, allowing the exploration of ghost nodes.\n**[workdir]/AR** | Temporary files used at DB construction, the raw output of PhyML or PAML.\n**[workdir]/logs** | As the name says.\n\n\n### Query placement\n\nAfter building the RAPPAS DB, placement commands can be called numerous times on different query sequence datasets.\nv1.00 of RAPPAS places 1,000,000 metagenomic of 150bp in ~30-40 minutes, using only a single core of a normal desktop PC.\n\n```\njava -Xmx8G -jar RAPPAS.jar -p p -d database.union -q queries.fasta \n```\n\nwhere\n\noption | expected value | description\n--- | --- | ---\n**-p <br/>(--phase)** | \"p\" | Invokes the \"placement\" process.\n**-d <br/>(--database)** | file | the *.union file created at previous DB build step.\n**-q <br/>(--queries)** | file | The query reads, in fasta format.\n\n__Note on -Xm[x]G option__:\nReuse the value used in the database build phase, as loading the database will basically require the same amount of memory.\n\nThe *.jplace describing the placements of all queries will be written in the ./workdir/logs directory.\n\n__To know more about :__\n- the [jplace format](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0031009).\n- the [exploitation of phylogenetic placement results](https://matsen.github.io/pplacer/generated_rst/guppy.html#introduction) (OTU alpha diversity, Unifrac-like measures...).\n\n### Other options\n\n__Outputs  options:__\nOptions are related to the Jplace file outputs which resumes the placement results.\nThey are analogs to PPlacer options. \n\noption | expected value {default} | description\n--- | --- | ---\n**--keep-at-most** | integer>=1  {7} | Maximum number of placements reported per query in the jplace output. (p phase)\n**--keep-factor** | float in ]0;1]  {0.01} | Report placement with likelihood_ratio higher than (factor x best_likelihood_ratio). (p phase)\n**--write-reduction** | file | Write reduced alignment to a file (see --ratio-reduction). (b phase)\n\n__Algorithm  options:__\nOptions are related to the Jplace file outputs which resumes the placement results.\nThey are analogs to PPlacer options. \n\noption | expected value {default} | description\n--- | --- | ---\n**-a <br/>(--alpha)** | float in ]0,Inf] {1.0} | Shape parameter used in AR. (b phase)\n**-c <br/>(--categories)** | int in [1,Inf] {4} | # categories used in AR. (b phase)\n**-k** | integer>=3 {8} | The k-mer length used at DB build.\n**-m <br/>(--model)** | string {GTR\\|LG} | Model used in AR, one of the following: (for nucl) JC69, HKY85, K80, F81, TN93, GTR ; (for amino) LG, WAG, JTT, Dayhoff, DCMut, CpREV, mMtREV, MtMam, MtArt (b phase)\n**--arparameters** | string | Parameters passed to the software used for anc. seq. reconstuct. Overrides -a,-c,-m options. Value must be quoted by ' or \". Do not set options -i,-u,--ancestral (managed by RAPPAS). PhyML example: \"-m HIVw -c 10 -f m -v 0.0 --r_seed 1\" (b phase)\n**--convertUO** | none | U,O amino acids are converted to C,L to allow correct ancestral reconstruction (b phase)\n**--force-root**  | none | Root input tree if non rooted. (b phase)\n**--ratio-reduction** | float in ]0,1] {0.99} |Ratio for alignment reduction, i.e. sites holding >99% gaps are ignored. (b phase)\n**--no-reduction** |  none  | Do not operate alignment reduction. This will keep all sites of input reference alignment but may produce erroneous ancestral k-mers. (b phase)\n**--gap-jump-thresh** | float in ]0,1] {0.3}| Gap ratio above which gap jumps are activated, for instance if the reference alignment holds more than 30% of gaps. (b phase)\n**--omega** | float in ]0,#states] {1.5} | Ratio levelling the probability threshold used in phylo-kmer filtering. (b phase)\n**--use_unrooted** | none | Confirms you accept to use an unrooted reference tree (option -t). The trifurcation described in the newick file will be considered as root. Be aware that meaningless roots may impact accuracy. (b phase)\n\n__Debug options:__\nAvoid using debug options if you are not involved in RAPPAS development.\n\noption | expected value {default} | description\n--- | --- | ---\n**--ambwithmax** | none | Treat ambiguities with max, not mean. (p phase)\n**--aronly** | none | Launches ancestral reconstruction, but do not build phylo-kmers DB. (b phase)\n**--ardir** | directory | Skips ancestral sequence reconstruction, and uses outputs of PhyML or PAML present in the specified directory. (b phase)\n**--dbinram** | none | Operate \"b\" phase followed by \"p\" phase in one run, without saving DB to a file and placing directly queries given via -q .\n**--do-n-jumps** | none |   Shifts to n jumps. (b phase) \n**--no-gap-jumps** | none |  Deactivate k-mer gap jumps, even if reference alignment has a proportion of gaps higher than \"--gap-jump-thresh\". (b phase) \n**--noamb** | none | Do not treat ambiguous states, corresponding k-mers are skipped. (p phase)\n**--threads** | integer | #core to use with RAxML-ng to accelerate ancestral reconstruction. (b phase)\n\n\n\n## License\n\nRAPPAS is available under the GPLv3 license.\n\n\n"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "case_id": "sailfish__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/sailfish/cmd/None",
+    "created_at": "2025-04-02T12:44:43.873820",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:17:31.347452",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/sailfish/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "sailfish",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Sailfish"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.cs.cmu.edu/~ckingsf/software/sailfish/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A software tool that implements a novel, is an alignment-free algorithm for the estimation of isoform abundances directly from a set of reference sequences and RNA-seq reads."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://sailfish.readthedocs.io/en/master/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "rob.patro@cs.stonybrook.edu",
+          "maintainer": false,
+          "url": "http://www.robpatro.com/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA",
+          "uri": "http://edamontology.org/topic_0099"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq analysis",
+          "uri": "http://edamontology.org/operation_3680"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a5610e2f3aa0b3b8cd8"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/sailfish/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:28:38.547058+00:00",
+      "content": "# Overview\nRNA-seq expression estimates need not take longer than a cup of coffee\nThe quantification of gene or isoform abundance is a fundamental step in many\ntranscriptome analysis tasks, such as determining differential expression between\nbiological samples.  Yet, estimating isoform abundance from a large set of RNA-seq reads remains a computationally intensive task, owing in large part to the necessity of read mapping.  To address this problem directly, we developed Sailfish, a software tool that implements a novel, alignment-free algorithm for the estimation of isoform abundances directly from a set of reference sequences and RNA-seq reads.  Rather than working at the read level, the fundamental unit of transcript coverage in Sailfish is the k-mer.  Implementing this alternative, lightweight, approach allows Sailfish to dispense with many of the complexities of read mapping while remaining robust to sequencing errors. By replacing read mapping with intelligent k-mer indexing and counting, Sailfish is able to quantify isoform abundance orders of magnitude faster than existing tools.  For example, it takes about 15 minutes for a set of 150 million reads where existing tools take over 6 hours.\nThis increase in speed is obtained without sacrificing accuracy. Sailfish implements an efficient, accelerated expectation-maximization algorithm for quantifying isoform abundance that produces high-quality results, and is capable of correcting numerous types of systematic bias that are known to occur in RNA-seq experiments. In the paper, we demonstrate that, on both real and synthetic data, Sailfish is as accurate as existing read mapping-based tools such as eXpress and Cufflinks.\nThe Sailfish software is developed by\n[Rob Patro](http://www.robpatro.com)\n, and\n[Carl Kingsford](http://www.cs.cmu.edu/~ckingsf/)\nat the\n[Lane Center for Computational Biology](http://lane.compbio.cmu.edu/)\nat\n[Carnegie Mellon University](http://www.cmu.edu)\nin collaboration with\n[Steve Mount](http://www.clfs.umd.edu/labs/mount/)\nat the\n[Center for Bioinformatics and Computational Biology](http://www.cbcb.umd.edu)\nat the\n[University of Maryland, College Park](http://www.umd.edu)\n.\nWe are interested in hearing about other's experience using Sailfish on different data types, the primary variables being the quality of the transcriptome annotation, and the extent (and range) of divergence between the reference transcriptome and the sample.  To this end we have set up a user's group - sailfish-users on googlegroups.com (short URL\n[http://ongen.us/SForum](http://ongen.us/SForum)\n).\nPlease submit any bug reports through our\n[GitHub Issue Tracker](https://github.com/kingsfordgroup/sailfish/issues)\n_Note_\n: Sailfish is currently in beta (hence the name and version of the above links).  If you encounter\nany bugs when using Sailfish, please report them on the\n[issues](https://github.com/kingsfordgroup/sailfish/issues)\npage\nof the Sailfish GitHub repository.  If you have other questions or wish to discuss Sailfish more generally, you can post them\nto the\n[Sailfish Users Group](https://groups.google.com/forum/#!forum/sailfish-users)\n.\n# Citation\nIf you make use of Sailfish, please cite:\nRob Patro, Stephen M. Mount, and Carl Kingsford (2014)\n**Sailfish enables alignment-free isoform quantification from RNA-seq reads using lightweight algorithms**\n.\n_Nature Biotechnology_\n[(doi:10.1038/nbt.2862)](http://www.nature.com/nbt/journal/vaop/ncurrent/full/nbt.2862.html)\n# Funding\n**NSF**\nCCF-1256087, CCF-1053918, EF-0849899\n**NNIH**\n1R21HG006913, 1R21AI085376\n**Alfred P. Sloan Foundation**\nSloan Research Fellowship to Carl Kingsford\nThis material is based upon work supported by the National Science\nFoundation under Grant Numbers EF-0849899, IIS-0812111, CCF-1053918. Any\nopinions, findings, and conclusions or recommendations expressed in this\nmaterial are those of the author(s) and do not necessarily reflect the views of\nthe National Science Foundation."
+    },
+    {
+      "url": "http://sailfish.readthedocs.io/en/master/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:28:41.056660+00:00",
+      "content": "© Copyright 2014/2015, Rob Patro, Carl Kingsford and Steve Mount.\nRevision\n2a7aabc1\n.\nBuilt with"
+    }
+  ]
+}

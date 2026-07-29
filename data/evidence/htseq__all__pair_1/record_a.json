@@ -1,0 +1,124 @@
+{
+  "case_id": "htseq__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/htseq/lib/None",
+    "created_at": "2025-04-02T12:00:44.308093",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:56:32.611817",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/htseq/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "htseq",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "HTSeq"
+      ],
+      "links": [],
+      "webpage": [
+        "http://htseq.readthedocs.io/en/release_0.9.1/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Python framework to process and analyse high-throughput sequencing (HTS) data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "htseq"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://htseq.readthedocs.io/en/release_0.9.1/overview.html#documentation-overview",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Simon Anders",
+          "email": "anders@embl.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Nucleic acid sequence analysis",
+          "uri": "http://edamontology.org/operation_2478"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c792cad3b8acd1a2f9b2c6"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/htseq/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "http://htseq.readthedocs.io/en/release_0.9.1/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:42:15.902206+00:00",
+      "content": "# HTSeq: Analysing high-throughput sequencing data with Python[¶](#htseq-analysing-high-throughput-sequencing-data-with-python)"
+    },
+    {
+      "url": "http://htseq.readthedocs.io/en/release_0.9.1/overview.html#documentation-overview",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:42:20.020757+00:00",
+      "content": "# HTSeq: Analysing high-throughput sequencing data with Python\nHTSeq is a Python package that provides infrastructure to process data\nfrom high-throughput sequencing assays.\n* Please see the chapter[A tour through HTSeq](tour.html#tour)first for an overview on the kind of analysis\nyou can do with HTSeq and the design of the package, and then look at the reference\ndocumentation.\n* While the main purpose of HTSeq is to allow you to write your own analysis scripts,\ncustomized to your needs, there are also a couple of stand-alone scripts for\ncommon tasks that can be used without any Python knowledge. See the_Scripts_section in the overview below for what is available.\n## Paper\nHTSeq is described in the following publication:\nSimon Anders, Paul Theodor Pyl, Wolfgang Huber\n_HTSeq — A Python framework to work with high-throughput sequencing data_\nIf you use HTSeq in research, please cite this paper in your publication.\n## Documentation overview\n* [Prequisites and installation](install.html#install)Download links and installation instructions can be found here\n* [A tour through HTSeq](tour.html#tour)The Tour shows you how to get started. It explains how to install HTSeq, and then\ndemonstrates typical analysis steps with explicit examples. Read this first, and\nthen see the Reference for details.\n* [A detailed use case: TSS plots](tss.html#tss)This chapter explains typical usage patterns for HTSeq by explaining in detail\nthree different solutions to the same programming task.\n* [Counting reads](counting.html#counting)This chapter explorer in detail the use case of counting the overlap of reads\nwith annotation features and explains how to implement custom logic by\nwriting on’s own customized counting scripts\n* Reference documentationThe various classes ofHTSeqare described here.[Reference overview](refoverview.html#refoverview)A brief overview over all classes.[Sequences and FASTA/FASTQ files](sequences.html#sequences)In order to represent sequences and reads (i.e., sequences with base-call quality\ninformation), the classes[Sequence](sequences.html#HTSeq.Sequence)and[SequenceWithQualities](sequences.html#HTSeq.SequenceWithQualities)are used.\nThe classes[FastaReader](sequences.html#HTSeq.FastaReader)and[FastqReader](sequences.html#HTSeq.FastqReader)allow to parse FASTA and FASTQ\nfiles.[Genomic intervals and genomic arrays](genomic.html#genomic)The classes[GenomicInterval](genomic.html#HTSeq.GenomicInterval)and[GenomicPosition](genomic.html#HTSeq.GenomicPosition)represent intervals and\npositions in a genome. The class[GenomicArray](genomic.html#HTSeq.GenomicArray)is an all-purpose container\nwith easy access via a genomic interval or position, and[GenomicArrayOfSets](genomic.html#HTSeq.GenomicArrayOfSets)is a special case useful to deal with genomic features (such as genes, exons,\netc.)[Read alignments](alignments.html#alignments)To process the output from short read aligners in various formats (e.g., SAM),\nthe classes described here are used, to represent output files and alignments,\ni.e., reads with their alignment information.[Features](features.html#features)The classes[GenomicFeature](features.html#HTSeq.GenomicFeature)and[GFF_Reader](features.html#HTSeq.GFF_Reader)help to deal with genomic\nannotation data.[Other parsers](otherparsers.html#otherparsers)This page describes classes to parse VCF, Wiggle and BED files.[Miscellaneous](misc.html#misc)\n* ScriptsThe following scripts can be used without any Python knowledge.[Quality Assessment with htseq-qa](qa.html#qa)Given a FASTQ or SAM file, this script produces a PDF file with plots depicting\nthe base calls and base-call qualities by position in the read. This is useful to\nassess the technical quality of a sequencing run.[Counting reads in features with htseq-count](count.html#count)Given a SAM file with alignments and a GFF file with genomic features, this script\ncounts how many reads map to each feature.\n* Appendices\n## License\nHTSeq is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\nThe full text of the GNU General Public License, version 3, can be found\nhere:\n[http://www.gnu.org/licenses/gpl-3.0-standalone.html](http://www.gnu.org/licenses/gpl-3.0-standalone.html)"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "case_id": "planttribesgenefamilyclassifier__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/plant_tribes_gene_family_classifier/cmd/1.0.2,toolshed/plant_tribes_gene_family_classifier/cmd/1.0.2",
+    "data": {
+      "name": "plant_tribes_gene_family_classifier",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.2"
+      ],
+      "label": [
+        "GeneFamilyClassifier"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Classifies gene sequences into pre-computed orthologous gene family clusters."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nThis tool is one of the PlantTribes collection of automated modular analysis pipelines for comparative and evolutionary\nanalyses of genome-scale gene families and transcriptomes. This tool classifies gene coding sequences either produced by\nthe AssemblyPostProcessor tool or from an external source into pre-computed orthologous gene family clusters (orthogroups)\nof a PlantTribes scaffold.  Classified sequences are then assigned with the corresponding orthogroups’ metadata that includes\ngene counts of backbone taxa, super clusters (super orthogoups) at multiple stringencies, and functional annotations from\nsources such as Gene Ontology (GO), InterPro protein domains, TAIR, UniProtKB/TrEMBL, and UniProtKB/Swiss-Prot.  Additionally,\nsequences belonging to single/low-copy gene families that are mainly utilized in species tree inference can be determined.\n\n-----\n\n**Required options**\n\n * **Proteins fasta file** - proteins fasta file either produced by the AssemblyPostProcessor tool or an external source selected from your history.\n * **Gene family scaffold** - one of the PlantTribes gene family scaffolds [2-4] installed into Galaxy by the PlantTribes Scaffold Data Manager tool.\n * **Protein clustering method** - gene family scaffold protein clustering method as described in the AssemblyPostProcessor tool.\n * **Protein classifier** - classifier to assign protein sequences into a specified scaffold orthogroups. PlantTribes implements three classification approaches; blastp (faster)[5], hmmscan (slower but more sensitive assignment of divergent homologs)[6], and both blastp and hmmscan (disagreements resolved in favor of hmmscan; more exhaustive).\n\n**Other options**\n\n * **Super orthogroups configuration** - select ‘Yes’ to enable super orthogroups configuration options.  Super orthogroups[7] are constructed through a second iteration of MCL clustering to connect distant, but potentially related orthogroup clusters.\n\n   * **Clustering distance measure** - distance measure used in merging orthogroup clusters into super orthogroup clusters.  PlantTribes pre-computed super orthogroups are based on the minimum and average blastp e-value between all pairs of scaffold orthogroups used as the input matrix for MCL clustering algorithm[8].\n\n * **Single copy orthogroups configuration** - select ‘Yes’ to enable single/low-copy orthogroups selection configuration options.\n\n   * **Selection criterion** - single/low-copy orthogroups selection criterion. PlantTribes provides custom and global selection criteria for selecting user-defined single/low-copy scaffold orthogoups.\n\n     * **Global selection configuration** - the upper limit values of the following two parameters vary depending on the selected gene family scaffold, and the tool will produce an error if the value exceeds the number of species in the circumscribed scaffold.\n\n       * **Minimum single copy taxa** - minimum number of taxa with single copy genes in the orthogroup.\n       * **Minimum taxa present** - minimum number of taxa present in the orthogroup.\n\n     * **Custom selection configuration** - select ‘Yes’ to enable selection of a single copy configuration file.  Scaffold configuration templates (.singleCopy.config) of how to customize single/low-copy orthogroups selection can be found in the scaffold data installed into Galaxy via the PlantTribes Scaffolds Download Data Manager tool, and also available at the PlantTribes GitHub `repository`_.  Single/low-copy settings shown in these templates are used as defaults if ‘No’ is selected.\n\n       * **Custom selection file** - select a single/low-copy customized configuration file from your history.\n\n * **Orthogroups fasta configuration** - select ‘Yes’ to create proteins orthogroups fasta files for the classified sequences.\n\n   * **Orthogroups coding sequences** - select ‘Yes’ to create corresponding coding sequences orthogroup fasta files for the classified protein sequences. Requires coding sequences fasta file corresponding to the proteins fasta file to be selected from your history.\n\n     * **Coding sequences fasta file** - select coding sequences fasta file corresponding to the proteins fasta file from your history.\n\n.. _repository: https://github.com/dePamphilis/PlantTribes/tree/master/config\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79631d3b8acd1a2f9b342",
+        "67c7962fd3b8acd1a2f9b339",
+        "67c79630d3b8acd1a2f9b33e",
+        "67c7962fd3b8acd1a2f9b33b"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,130 @@
+{
+  "case_id": "metaxa__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/metaxa/cmd/None",
+    "created_at": "2025-04-02T12:05:34.295155",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:22:45.110010",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/metaxa/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "metaxa",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Metaxa"
+      ],
+      "links": [],
+      "webpage": [
+        "http://microbiology.se/software/metaxa/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Metaxa uses Hidden Markov Models to identify, extract and classify small-subunit (SSU) rRNA sequences (12S/16S/18S) of bacterial, archaeal, eukaryotic, chloroplast and mitochondrial origin in metagenomes and other large sequence sets."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://microbiology.se/software/metaxa/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Johan Bengtsson",
+          "email": "Johan.Bengtsson@microbiology.se",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetics",
+          "uri": "http://edamontology.org/topic_3293"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Microbial ecology",
+          "uri": "http://edamontology.org/topic_3697"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/operation_2403"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828cf10e2f3aa0b3b7f90"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/metaxa/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://microbiology.se/software/metaxa/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:15:40.570615+00:00",
+      "content": "**Metaxa: A software tool for automated detection and discrimination among ribosomal small subunit (12S/16S/18S) sequences of archaea, bacteria, eukaryotes, mitochondria, and chloroplasts in metagenomes and environmental sequencing datasets**\nJohan Bengtsson, K. Martin Eriksson, Martin Hartmann, Zheng Wang, Belle D. Shenoy, Gwen-Aelle Grelet, Kessy Abarenkov, Anna Petri, Magnus Alm Rosenblad, R. Henrik Nilsson\n_[Antonie van Leeuwenhoek Journal of Microbiology](http://www.springerlink.com/content/n56h854713187159/), 2011_\n_(DOI: 10.1007/s10482-011-9598-6)_\n**Important notice:Please note that this version of Metaxa has been superseded by[Metaxa2, which can be found here](https://microbiology.se/software/metaxa2)**\n[Download the Metaxa package](https://microbiology.se/sw/Metaxa_1.1.2.tar.gz)\n(version 1.1.2)\n[Read the manual](https://microbiology.se/publ/metaxa_users_guide_1.1.2.pdf)\n(updated for version 1.1.2!)\n[Read the FAQ](https://microbiology.se/software/metaxa/metaxa-faq/)\n**Please e-mail me if you encounter bugs or have questions, but first check out the FAQ!**\nIf you do not find your answer there, then feel free to e-mail me. My e-mail address is firstname.lastname[a]microbiology.se (and my name is Johan Bengtsson).\nHow to guide:\n[Using Metaxa to automatically classify SSUs to the species level](https://microbiology.se/2011/07/06/using-metaxa-to-automatically-classify-ssus-to-the-species-level/)\nIf you for some reason would like to use the old version of Metaxa, you can download that here:\n[Download the Metaxa package](https://microbiology.se/sw/Metaxa_1.0.2.tar.gz)\n(version 1.0.2)\n**Version history**\n* 9th January 2013 – 1.1.2 – fixed BLAST table output bug, updated manual\n* 29th June 2012 – 1.1.1 – tweaked HMM scoring system, making searches even faster, and fixed a bug causing the –heuristics T option to be ignored in certain circumstances\n* 16th December 2011 – 1.1 – new scoring system, more than 2.5x faster on large data sets, slightly better accuracy on short sequences\n* 22nd June 2011 – 1.0.2 – better Windows file handling, bug fixes.\n* 10th June 2011 – 1.0.1 – enabled options for using HMMER’s heuristic filtering, fixed a rarely occurring bug.\n* 11th May 2011 – 1.0 – public release.\n* 11th April 2011 – 1.0 rc3 – release candidate 3 (improved OS compatibility of installer).\n* 23rd March 2011 – 1.0 rc2 – release candidate 2.\n* 21st March 2011 – 1.0 rc1 – release candidate 1.\n* 19th March 2011 – 1.0 public beta – first public release.\nIf you for any reason would be interested in an older version of Metaxa, please e-mail me at the address below.\n**Contact information**\nJohan Bengtsson (firstname.lastname [at] microbiology.se)\nUniversity of Gothenburg\nDepartment of Neuroscience and Physiology\nMedicinaregatan 11\nBox 434\n405 30 Gothenburg"
+    }
+  ]
+}

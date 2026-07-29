@@ -1,0 +1,152 @@
+{
+  "case_id": "spliceai__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/spliceai/undefined/None",
+    "created_at": "2026-02-23T16:10:03.942060",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:24:22.288572",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/spliceai/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "spliceai",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SpliceAI Pangolin"
+      ],
+      "links": [],
+      "webpage": [
+        "https://spliceailookup.broadinstitute.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "SpliceAI Pangolin is a web service that predicts the impact of genetic variants on RNA splicing using SpliceAI and Pangolin models. It helps diagnose variants affecting splicing in diseases like Alagille syndrome."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Melissa A. Gilbert",
+          "email": "gilbertma@chop.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Mary-Claire King",
+          "email": "mcking@uw.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA splicing",
+          "uri": "http://edamontology.org/topic_3320"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Alternative splicing prediction",
+          "uri": "http://edamontology.org/operation_0264"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant classification",
+          "uri": "http://edamontology.org/operation_3225"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Splice site prediction",
+          "uri": "http://edamontology.org/operation_0433"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6dcb4393fdfaf890c170"
+        },
+        {
+          "$oid": "699c6dcb4393fdfaf890c16f"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/spliceai/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://spliceailookup.broadinstitute.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:03:00.771192+00:00",
+      "content": ": issues or feature requests for this website\n- Updated list of Related web tools\n**December 14, 2025**\n- In the 'Other scores' section, only populate the 'Points' column for missense variants since the calibration was only done for missense\n**September 22, 2025**\n- updated to Gencode v49 (was previously on v47)\n- added a new optional visualization track called\n**\"genes used for precomputed scores\"**\n. It shows the Gencode v24 transcript models originally used by the SpliceAI authors to generate the precomputed SpliceAI score tables available from Illumina. This track can help explain some of the differences in scores between SpliceAI-lookup and these precomputed tables.\n**June 27, 2025**\n- added PromoterAI scores for promoters of all protein-coding transcripts in Gencode v39 (not just the canonical transcripts)\n- added PromoterAI scores for hg19\n**December 5, 2024**\n- added\n[PrimateAI-3D](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187174/)\n,\n[PromoterAI](https://www.science.org/doi/10.1126/science.ads7373)\n,\n[AlphaMissense](https://www.science.org/doi/10.1126/science.adg7492)\nand other scores\n- provided a table with detailed SpliceAI scores for insertion variants whenever donor or acceptor gain is predicted to occurs within the inserted sequence itself. This addresses\n[issue #84](https://github.com/broadinstitute/SpliceAI-lookup/issues/84)\n.\n**MAJOR BUG FIX:**\nBetween April and November of 2024,\n**Pangolin**\nscores were incorrectly computed for ~28% of hg38 variants and ~5% of hg19 variants due to a bug related to multiple requests being processed in parallel. This issue has now been fixed.\nSpliceAI scores were fine and were not affected by this bug.\n**November 3, 2024**\n- added choice of Gencode\n[basic or comprehensive](https://genome.ucsc.edu/FAQ/FAQgenes.html#gencode)\ntranscripts\n- updated to Gencode v47\n**June 20, 2024**\n- fixed SpliceAI visualizations to clarify positions of predicted splicing changes. See\n[issue #70](https://github.com/broadinstitute/SpliceAI-lookup/issues/70)\nfor details.\n**June 3, 2024**\n- show the input variant's\n[VEP](https://useast.ensembl.org/info/docs/tools/vep/index.html)\nconsequence in the results table\n- the Gencode gene track is now optional in the visualizations\n- updated everything to\n[Gencode v46](https://www.gencodegenes.org/human/releases.html)\n**March 7, 2024**\n- added warning for insertion variants with delta scores ≥ 0.2 and position = 0bp saying that they may be difficult to interpret due to\n[issue #67](https://github.com/broadinstitute/SpliceAI-lookup/issues/69)\n. Thanks to @SophieCandille for the issue report and example variant:\n[2:47790924 C>CAGTTG](https://spliceailookup.broadinstitute.org/#variant=NM_000179.3%3Ac.261-3_261-2insAGTTG&hg=38&distance=500&mask=0&ra=1)\n- moved server to Google Cloud Run to better support higher usage\n**November 30, 2023**\n- changed default search settings to \"not masked\" due to\n[confusion](https://github.com/broadinstitute/SpliceAI-lookup/issues/59#issuecomment-1815667021)\nand\n[issues](https://github.com/Illumina/SpliceAI/issues/27#issuecomment-547089167)\nwith how masked scores are computed.\n- when looking at hg19 variants, the visualization checkboxes now make it clear which IGV.js tracks are or aren't available on hg19.\n**October 5, 2023**\n- fixed Pangolin bug identified by\n[@kazmiekr](https://github.com/invitae/pangolin/pull/5)\nwhere variants that overlap more than one gene showed incorrect masked scores\n-\n[@pj-sullivan](https://github.com/pj-sullivan)\nadded controls to show/hide transcripts\n- added MANE Select transcript labels\n- updated to gencode v44 \"basic\" annotations (instead of comprehensive). These have fewer transcripts per gene.\n- added igv.js visualizations\n**May 22, 2023**\n- changed defaults to 'masked' and max distance to 500bp\n- retired\n**Illumina precomputed scores**\nsince they were created using Gencode v24\n                        and max distance = 50bp and so can differ from computed scores which are based on the latest Gencode.\n**May 12, 2023**\n- added REF & ALT score columns to show SpliceAI's underlying predictions for each haplotype\n                        (using\n[SpliceAI PR by @h-joshi](https://github.com/Illumina/SpliceAI/pull/92)\n).\n                        The Δ  score column is the difference between these two scores.\n- added support for MNPs (see\n[issue #1](https://github.com/broadinstitute/SpliceAI-lookup/issues/1)\n&\n[SpliceAI PR by @kdahlo](https://github.com/Illumina/SpliceAI/pull/119)\n)\n- updated to\n[Gencode v43](https://www.gencodegenes.org/human/releases.html)\n(was previously on v42)\n**May 10, 2023**\n- fixed bug where \"raw\" Pangolin scores were shown regardless of whether the user selected \"raw\" or \"masked\".\n**Feb 5, 2023**\n- show\n[Pangolin scores](https://github.com/tkzeng/Pangolin)\nin addition to SpliceAI scores.\n**June 2, 2021**\n- show RefSeq ids for the subset of Ensembl ENST ids (~30%) that have one or more matching\n                        RefSeq NM ids according to Ensembl. See\n[issue #8](https://github.com/broadinstitute/SpliceAI-lookup/issues/8)\nfor details.\n**April 11, 2021**\n- show gray background for non-coding transcripts\n- switch to showing all non-coding transcripts. (Previously, transcripts with Gencode biotypes\n                        like\n_lncRNA_\n,\n_processed_pseudogene_\n,\n_processed_transcript_\n,\n_retained_intron_\n, and\n_nonsense_mediated_decay_\nwere filtered out if they overlapped\n_protein_coding_\ntranscripts).\n                        See\n[issue #6](https://github.com/broadinstitute/SpliceAI-lookup/issues/6#issuecomment-816942824)\nfor details.\n[[hide older updates]](#)"
+    }
+  ]
+}

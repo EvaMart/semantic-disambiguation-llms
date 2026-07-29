@@ -1,0 +1,109 @@
+{
+  "case_id": "realphy__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/realphy/cmd/1.13",
+    "created_at": "2025-04-02T11:54:50.448395",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:54:38.944457",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/realphy/cmd/1.13",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "realphy",
+      "type": "cmd",
+      "version": [
+        "1.13"
+      ],
+      "label": [
+        "realphy"
+      ],
+      "links": [],
+      "webpage": [
+        "https://realphy.unibas.ch/realphy"
+      ],
+      "download": [
+        "https://realphy.unibas.ch/downloads/REALPHY_v113_exec.zip"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://realphy.unibas.ch/downloads/REALPHY_v113_exec.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The Reference sequence Alignment based Phylogeny."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "openjdk >8.0.121",
+        "zlib"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/realphy/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/realphy/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "No commercial use",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/realphy/cmd/1.13"
+  },
+  "evidence": [
+    {
+      "url": "https://realphy.unibas.ch/realphy",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:56.110808+00:00",
+      "content": "**REALPHY**\n- The Reference sequence Alignment based Phylogeny\n              builder is a free online pipeline that can infer phylogenetic\n              trees from whole genome sequence data. The user only has to\n              provide a small number of reference genomes in either FASTA or\n              Genbank format (contigs or fully sequenced genomes) as well as\n              a number of other query genomes which can be in FASTQ (short\n              reads), FASTA or Genbank format.  All provided sequences\n              (references and queries) will then be mapped to each of the\n              references via bowtie2. From these alignments multiple sequence\n              alignments will be reconstructed from which phylogenetic trees\n              are inferred via PhyML. The alignments, tree files and\n              information on SNPs and deleted sites will be available for\n              download after the program has finished. Furthermore the user\n              has the option to combine individual reference alignments by\n              ticking the merge box. This will combine different reference\n              genome alignments and hence increase the quality of the\n              inferred phylogeny. However, this option is very time and RAM\n              intensive.\nCitation:\nFrederic Bertels, Olin K. Silander, Mikhail Pachkov, Paul B. Rainey, and Erik van Nimwegen.\n[Automated reconstruction of whole genome phylogenies from short sequence reads.](http://mbe.oxfordjournals.org/content/early/2014/03/04/molbev.msu088.short?rss=1)\nMolecular Biology and Evolution; Published online 5 March 2014\n### Terms of use\nThe developers of the REALPHY give permission to you and your institution to\n              use the REALPHY webserver for internal, research purposes, on the following\n              conditions:\n* The REALPHY webserver will be used by you and/or your institution solely\n                for non-commercial purposes, except with express permission from the\n                authors.\n* You may provide us with feedback on the use of the REALPHY webserver in\n                your research, and we are permitted to use any information you provide in\n                making changes to REALPHY.\n* Any risk associated with using the REALPHY webserver is with you and\n                your institution.\n* Any results produced with REALPHY are licenced under[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).\n* The REALPHY webserver should be cited in any publication(s) reporting on\n                data obtained by using it as:Frederic Bertels, Olin K. Silander, Mikhail Pachkov, Paul B. Rainey, and Erik van Nimwegen.[Automated reconstruction of whole genome phylogenies from short sequence reads.](http://mbe.oxfordjournals.org/content/early/2014/03/04/molbev.msu088.short?rss=1)Molecular Biology and Evolution; Published online 5 March 2014\nCommercial users should contact us for licensing arrangements.\n#### Privacy and cookies\n* This website uses[Matomo](https://matomo.org/), an\n                open-source software tool, to compile\n                access statistics and to analyse\n                general usage behaviour on the\n                website. This information is used to\n                compile aggregated and anonymous\n                statistics in order to improve our\n                services and to enhance user’s\n                experience. Matomo runs exclusively\n                on the SIB’s servers of our websites\n                and no personal data is transmitted\n                to Matomo or any other third party.\n* By default, Matomo is configured in\n                such a way so that no personal data\n                is collected. For example, when you\n                visit our website, we may collect\n                some data on your browsing experience\n                such as your masked IP address\n                (anonymized by removing the last two\n                bytes), the web page you visited,\n                when you visited and the website page\n                you were redirected from.\n* The analytical reports generated by\n                Matomo are only accessible by\n                authorized SIB employees or members,\n                or by duly authorized external\n                consultants, who may be required to\n                analyse, develop and/or regularly\n                maintain certain sites."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/realphy/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:58.435194+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nrealphy\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nrealphy\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nrealphy\n:\n<\ntag\n>\n(see\n[realphy/tags](https://quay.io/repository/biocontainers/realphy?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/realphy/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/realphy/README.html)"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "case_id": "cohcap__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-cohcap/lib/1.48.0,biotools/cohcap/lib/1.16.0,bioconductor/cohcap/lib/1.49.0,biotools/cohcap/cmd/1.16.0",
+    "data": {
+      "name": "bioconductor-cohcap",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.48.0",
+        "1.49.0",
+        "1.16.0"
+      ],
+      "label": [
+        "COHCAP",
+        "bioconductor-cohcap"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/COHCAP",
+        "http://bioconductor.org/packages/release/bioc/html/COHCAP.html",
+        "https://bioconductor.org/packages/3.18/bioc/html/COHCAP.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/COHCAP/COHCAP_1.48.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/COHCAP_1.48.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/COHCAP_1.48.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-cohcap/bioconductor-cohcap_1.48.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/COHCAP",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/COHCAP/COHCAP_1.48.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/COHCAP_1.48.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/COHCAP_1.48.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-cohcap/bioconductor-cohcap_1.48.0_src_all.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This package provides a pipeline to analyze single-nucleotide resolution methylation data (Illumina 450k/EPIC methylation array, targeted BS-Seq, etc.). It provides differential methylation for CpG Sites, differential methylation for CpG Islands, integration with gene expression data, with visualizaton options.",
+        "COHCAP (pronounced \"co-cap\") provides a pipeline to analyze single-nucleotide resolution methylation data (Illumina 450k/EPIC methylation array, targeted BS-Seq, etc.). It provides differential methylation for CpG Sites, differential methylation for CpG Islands, integration with gene expression data, with visualizaton options. Discussion Group: https://sourceforge.net/p/cohcap/discussion/bioconductor/."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-bh",
+        "RColorBrewer",
+        "COHCAPanno",
+        "RcppArmadillo",
+        "r-base",
+        "r-rcpparmadillo",
+        "perl >=5.6.0",
+        "gplots",
+        "r-gplots",
+        "Rcpp",
+        "BH",
+        "r-rcolorbrewer",
+        "WriteXLS",
+        "bioconductor-cohcapanno >=1.38.0,<1.39.0",
+        "r-writexls",
+        "r-rcpp"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "BioConductor"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-cohcap/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-cohcap/README.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/html/COHCAP.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0-only",
+          "url": null
+        },
+        {
+          "name": "GPL-3.0",
+          "url": null
+        },
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Charles Warden",
+          "email": "cwarden45@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Microarray experiment",
+          "uri": "http://edamontology.org/topic_3518"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence visualisation",
+          "uri": "http://edamontology.org/operation_0564"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Methylation analysis",
+          "uri": "http://edamontology.org/operation_3204"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7aaa7d3b8acd1a2f9bcd0"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "cohcap"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/COHCAP",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:19.893377+00:00",
+      "content": "# Removed Packages\nA list of packages removed from Bioconductor along\nwith their last-available landing pages.\n## Packages deprecated in Bioconductor 3.23 (to be removed in 3.24)\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.23\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\n## Packages removed with Bioconductor 3.22 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\nWorkflow Packages:\n## Packages removed with Bioconductor 3.21 release\nSoftware Packages:\nNote:\n[zlibbioc](/packages/3.19/bioc/html/zlibbioc.html)\nis deprecated but will be given an extra 6 months\n(removed in 3.22) to allow multiple dependencies to adapt.\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.20 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.19 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.18 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.17 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.16 release\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.15 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.14 release\nSoftware Packages:\nExperiment Data Packages:\nWorkflow Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.13 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.12 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.11 release\nSoftware Packages:\nExperiment Data Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.10 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.9 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.8 release\nSoftware Packages:\nExperiment Data Packages:\n## Packages removed with Bioconductor 3.7 release\nSoftware Packages:\nAnnotation Data Packages:\n## Packages removed with Bioconductor 3.6 release\nSoftware Packages:\nExperimental Data Packages:\n## Packages removed with Bioconductor 3.5 release\nSoftware Packages:\nExperimental Data Packages:\nAnnotation Packages:\n## Packages removed with Bioconductor 3.4 release\nSoftware Packages:\nExperimental Data Packages:\n## Packages removed with Bioconductor 3.3 release\nNo packages were removed with this release.\n17 packages were marked as deprecated, to be removed in the next release.\n## Packages removed with Bioconductor 3.2 release\nNo packages were removed with this release.\n## Packages removed with Bioconductor 3.1 release\n## Packages removed with Bioconductor 3.0 release\n## Packages removed with Bioconductor 2.14 release\n## Packages removed with Bioconductor 2.13 release\n## Packages removed with Bioconductor 2.12 release\n## Packages removed with Bioconductor 2.11 release\n## Packages removed with Bioconductor 2.10 release\n## Packages removed with Bioconductor 2.9 release\n## Packages removed with Bioconductor 2.8 release\n## Packages removed with Bioconductor 2.7 release\n## Packages removed with Bioconductor 2.6 release\n## Packages removed with Bioconductor 2.5 release\n## Packages removed with Bioconductor 2.4 release\n## Packages removed with Bioconductor 2.3 release\n## Packages removed with Bioconductor 2.2 release\n## Packages removed with Bioconductor 2.1 release\n## Packages removed with Bioconductor 2.0 release\n## Packages removed with Bioconductor 1.9 release\n## Packages removed with Bioconductor 1.8 release\n## Packages removed with Bioconductor 1.7 release"
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/COHCAP.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:22.551393+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/COHCAP.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:24.823684+00:00",
+      "content": "This package is for version 3.18 of Bioconductor.\nThis package has been removed from Bioconductor.\nFor the last stable, up-to-date release version, see .\n## CpG Island Analysis Pipeline for Illumina Methylation Array and Targeted BS-Seq Data\n**Bioconductor version:**\n3.18\nCOHCAP (pronounced \"co-cap\") provides a pipeline to analyze single-nucleotide resolution methylation data (Illumina 450k/EPIC methylation array, targeted BS-Seq, etc.). It provides differential methylation for CpG Sites, differential methylation for CpG Islands, integration with gene expression data, with visualizaton options. Discussion Group: https://sourceforge.net/p/cohcap/discussion/bioconductor/\n**Author:**\nCharles Warden <cwarden at coh.org>, Yate-Ching Yuan <yyuan at coh.org>, Xiwei Wu <xwu at coh.org>\n**Maintainer:**\nCharles Warden <cwarden at coh.org>\n**Citation (from within R, entercitation(\"COHCAP\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"COHCAP\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"COHCAP\")\n### Details\nbiocViews\n[DNAMethylation](../../BiocViews.html#___DNAMethylation)\n,\n[DifferentialMethylation](../../BiocViews.html#___DifferentialMethylation)\n,\n[Epigenetics](../../BiocViews.html#___Epigenetics)\n,\n[MethylSeq](../../BiocViews.html#___MethylSeq)\n,\n[Microarray](../../BiocViews.html#___Microarray)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.48.0\nIn Bioconductor since\nBioC 2.14 (R-3.1) (10 years)\nLicense\nGPL-3\nDepends\nWriteXLS,\n[COHCAPanno](../../data/experiment/html/COHCAPanno.html)\n, RColorBrewer, gplots\nImports\nRcpp, RcppArmadillo, BH\nSystem Requirements\nPerl\nURL\n<>\nSee More\nSuggests\nLinking To\nRcpp, BH\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/COHCAP/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/COHCAP",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:28:27.453044+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-cohcap/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:28:27.970065+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\ncohcap\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\ncohcap\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\ncohcap\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\ncohcap\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\ncohcap\n:\n<\ntag\n>\n(see\n[bioconductor-cohcap/tags](https://quay.io/repository/biocontainers/bioconductor-cohcap?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-cohcap/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-cohcap/README.html)"
+    }
+  ]
+}

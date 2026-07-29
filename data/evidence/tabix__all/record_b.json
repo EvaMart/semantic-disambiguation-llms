@@ -1,0 +1,1036 @@
+{
+  "case_id": "tabix__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/tabix/cmd/1.11,galaxy_metadata/tabix/cmd/0.0.1,toolshed/tabix/cmd/0.0.1,bioconda_recipes/htslib/cmd/1.19.1,bioconda_recipes/htslib/cmd/1.1,bioconda_recipes/htslib/cmd/1.3.1,bioconda_recipes/htslib/cmd/1.10,bioconda_recipes/htslib/cmd/1.23,biotools/htslib/lib/1.11,biotools/htslib/lib/1.0,biotools/htslib/lib/1.1,biotools/htslib/lib/1.2,biotools/htslib/lib/1.2.1,biotools/htslib/lib/1.3,biotools/htslib/lib/1.3.1,biotools/htslib/lib/1.3.2,biotools/htslib/lib/1.4,biotools/htslib/lib/1.4.1,biotools/htslib/lib/1.5,biotools/htslib/lib/1.6,biotools/htslib/lib/1.7,biotools/htslib/lib/1.8,biotools/htslib/lib/1.9,biotools/htslib/lib/1.10,biotools/htslib/lib/1.10.1,biotools/htslib/lib/1.10.2,biotools/htslib/lib/1.12,biotools/htslib/lib/1.13,biotools/htslib/lib/1.14,biotools/htslib/lib/1.15,biotools/htslib/lib/1.15.1,biotools/htslib/lib/1.16,biotools/htslib/lib/1.17,biotools/htslib/lib/1.18,biotools/htslib/lib/1.19,biotools/htslib/lib/1.20,biotools/htslib/lib/1.21,biotools/htslib/lib/1.22,biotools/htslib/lib/1.22.1,biotools/htslib/lib/1.23,biotools/htslib/lib/1.21.1,biotools/htslib/lib/1.22.2,biotools/htslib/lib/1.23.1,github/htslib/None/1.21,github/htslib/None/1.23.1",
+    "data": {
+      "name": "tabix",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.4.1",
+        "1.11",
+        "1.19.1",
+        "1.12",
+        "1.2",
+        "1.20",
+        "1.0",
+        "1.10.2",
+        "1.18",
+        "1.14",
+        "0.0.1",
+        "1.15",
+        "1.22.1",
+        "1.19",
+        "1.21.1",
+        "1.7",
+        "1.23",
+        "1.1",
+        "1.15.1",
+        "1.5",
+        "1.3.1",
+        "1.13",
+        "1.23.1",
+        "1.6",
+        "1.10",
+        "1.21",
+        "1.4",
+        "1.10.1",
+        "1.16",
+        "1.2.1",
+        "1.17",
+        "1.22",
+        "1.9",
+        "1.3.2",
+        "1.22.2",
+        "1.8",
+        "1.3"
+      ],
+      "label": [
+        "htslib",
+        "tabix",
+        "HTSlib"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.htslib.org/",
+        "https://github.com/samtools/htslib"
+      ],
+      "download": [
+        "https://github.com/samtools/htslib/releases/download/1.10/htslib-1.10.tar.bz2",
+        "https://github.com/samtools/htslib/releases/download/1.3.1/htslib-1.3.1.tar.bz2",
+        "https://github.com/samtools/htslib/archive/1.1.tar.gz",
+        "https://github.com/samtools/htslib/releases/download/1.19.1/htslib-1.19.1.tar.bz2",
+        "https://github.com/samtools/htslib/releases/download/1.23/htslib-1.23.tar.bz2"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/samtools/htslib",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/samtools/htslib/releases/download/1.10/htslib-1.10.tar.bz2",
+        "https://github.com/samtools/htslib/releases/download/1.3.1/htslib-1.3.1.tar.bz2",
+        "https://github.com/samtools/htslib/archive/1.1.tar.gz",
+        "https://github.com/samtools/htslib/releases/download/1.19.1/htslib-1.19.1.tar.bz2",
+        "https://github.com/samtools/htslib/releases/download/1.23/htslib-1.23.tar.bz2"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed",
+        "github",
+        "biotools",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "The main purpose of HTSlib is to provide access to genomic information files, both alignment data (SAM, BAM, and CRAM formats) and variant data (VCF and BCF formats). The library also provides interfaces to access and index genome reference data in FASTA format and tab-delimited files with genomic coordinates. It is utilized and incorporated into both SAMtools and BCFtools.",
+        "Generic indexer for TAB-delimited genome position files.",
+        "C library for high-throughput sequencing data formats.",
+        "C library and command line tools for high-throughput sequencing data formats."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "curl",
+        "zlib",
+        "htslib >=1.9",
+        "openssl"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "CRAM",
+          "uri": "http://edamontology.org/format_3462",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SAM",
+          "uri": "http://edamontology.org/format_2573",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BAM",
+          "uri": "http://edamontology.org/format_2572",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ",
+          "uri": "http://edamontology.org/format_1930",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BCF",
+          "uri": "http://edamontology.org/format_3020",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence variations",
+            "uri": "http://edamontology.org/data_3498"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "VCF",
+          "uri": "http://edamontology.org/format_3016",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence variations",
+            "uri": "http://edamontology.org/data_3498"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "CRAM",
+          "uri": "http://edamontology.org/format_3462",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SAM",
+          "uri": "http://edamontology.org/format_2573",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BAM",
+          "uri": "http://edamontology.org/format_2572",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ",
+          "uri": "http://edamontology.org/format_1930",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence trace",
+            "uri": "http://edamontology.org/data_0924"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BCF",
+          "uri": "http://edamontology.org/format_3020",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence variations",
+            "uri": "http://edamontology.org/data_3498"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "VCF",
+          "uri": "http://edamontology.org/format_3016",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence variations",
+            "uri": "http://edamontology.org/data_3498"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/tabix/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/tabix/README.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does:** \n\nTabix indexes a TAB-delimited genome position file in.tab.bgz and creates an index file in.tab.bgz.tbi when region is absent from the command-line. The input data file must be position sorted and compressed by bgzip which has a gzip(1) like interface. After indexing, tabix is able to quickly retrieve data lines overlapping regions specified in the format \"chr:beginPos-endPos\". Fast data retrieval also works over network if URI is given as a file name and in this case the index file will be downloaded if it is not present locally.\n\n**Citation:**\n\nTabix was written by Heng Li. The BGZF library was originally implemented by Bob Handsaker and modified by Heng Li for remote file access and in-memory caching.\n\nhttp://samtools.sourceforge.net/tabix.shtml\n\n**Example:**\n\n(grep ^\"#\" in.gff; grep -v ^\"#\" in.gff | sort -k1,1 -k4,4n) | bgzip > sorted.gff.gz;\n\ntabix -p gff sorted.gff.gz;\n\ntabix sorted.gff.gz chr1:10,000,000-20,000,000;\n\n    "
+        },
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/htslib/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/htslib/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://github.com/samtools/htslib",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://www.htslib.org/doc/#manual-pages",
+          "content": null
+        },
+        {
+          "type": "root",
+          "url": "https://github.com/samtools/htslib/blob/main/README.large_positions.md",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/samtools/htslib/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "Other",
+          "url": "http://choosealicense.com/licenses/other/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "Wellcome Sanger Institute",
+          "email": "samtools@sanger.ac.uk",
+          "maintainer": false,
+          "url": "https://www.sanger.ac.uk/",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "Samtools Help mailing list",
+          "email": null,
+          "maintainer": false,
+          "url": "https://lists.sourceforge.net/lists/listinfo/samtools-help",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Yu Wang",
+          "email": "ywang@mcw.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "vasudeva8",
+          "email": "vasudeva.sarma@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "James Bonfield",
+          "email": "jkb@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "pd3",
+          "email": "pd3@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Julian Regalado",
+          "email": "julian.perez@sund.ku.dk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Theodore Tsirpanis",
+          "email": "teo@tsirpanis.gr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "daviesrob",
+          "email": "rmd+git@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Brad Smith",
+          "email": "brad@comstyle.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "John Marshall",
+          "email": "jmarshall@hey.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Andrew Whitwham",
+          "email": "whitwham@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Ruben Vorderman",
+          "email": "r.h.p.vorderman@lumc.nl",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Martin Pollard",
+          "email": "mp15@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Rob Davies",
+          "email": "rmd+git@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Giles Hall",
+          "email": "giles@broadinstitute.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Jack Turpitt",
+          "email": "jackturpitt@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Robert Davies",
+          "email": "rmd@sanger.ac.uk",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Chris Wright",
+          "email": "chris.wright@nanoporetech.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Biological databases",
+          "uri": "http://edamontology.org/topic_3071"
+        },
+        {
+          "vocabulary": "",
+          "term": "htslib",
+          "uri": "https://github.com/topics/htslib"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioinformatics",
+          "uri": "https://github.com/topics/bioinformatics"
+        },
+        {
+          "vocabulary": "",
+          "term": "sam",
+          "uri": "https://github.com/topics/sam"
+        },
+        {
+          "vocabulary": "",
+          "term": "bam",
+          "uri": "https://github.com/topics/bam"
+        },
+        {
+          "vocabulary": "",
+          "term": "cram",
+          "uri": "https://github.com/topics/cram"
+        },
+        {
+          "vocabulary": "",
+          "term": "vcf",
+          "uri": "https://github.com/topics/vcf"
+        },
+        {
+          "vocabulary": "",
+          "term": "bcf",
+          "uri": "https://github.com/topics/bcf"
+        },
+        {
+          "vocabulary": "",
+          "term": "ngs",
+          "uri": "https://github.com/topics/ngs"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data handling",
+          "uri": "http://edamontology.org/operation_2409"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82d7910e2f3aa0b3b9dd9"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "htslib"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://www.htslib.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:25:51.375931+00:00",
+      "content": "# Samtools\nSamtools is a suite of programs for interacting with high-throughput sequencing data. It consists of three separate repositories:\nSamtools\nReading/writing/editing/indexing/viewing SAM/BAM/CRAM format\nBCFtools\nReading/writing BCF2/VCF/gVCF files and calling/filtering/summarising SNP and short indel sequence variants\nHTSlib\nA C library for reading/writing high-throughput sequencing data\nSamtools and BCFtools both use HTSlib internally, but these source packages contain their own copies of htslib so they can be built independently."
+    },
+    {
+      "url": "https://github.com/samtools/htslib",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:25:54.722988+00:00",
+      "repo_metadata": {
+        "id": 4339773,
+        "node_id": "MDEwOlJlcG9zaXRvcnk0MzM5Nzcz",
+        "name": "htslib",
+        "full_name": "samtools/htslib",
+        "private": false,
+        "owner": {
+          "login": "samtools",
+          "id": 1518450,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE1MTg0NTA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1518450?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/samtools",
+          "html_url": "https://github.com/samtools",
+          "followers_url": "https://api.github.com/users/samtools/followers",
+          "following_url": "https://api.github.com/users/samtools/following{/other_user}",
+          "gists_url": "https://api.github.com/users/samtools/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/samtools/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/samtools/subscriptions",
+          "organizations_url": "https://api.github.com/users/samtools/orgs",
+          "repos_url": "https://api.github.com/users/samtools/repos",
+          "events_url": "https://api.github.com/users/samtools/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/samtools/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/samtools/htslib",
+        "description": "C library for high-throughput sequencing data formats",
+        "fork": false,
+        "url": "https://api.github.com/repos/samtools/htslib",
+        "forks_url": "https://api.github.com/repos/samtools/htslib/forks",
+        "keys_url": "https://api.github.com/repos/samtools/htslib/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/samtools/htslib/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/samtools/htslib/teams",
+        "hooks_url": "https://api.github.com/repos/samtools/htslib/hooks",
+        "issue_events_url": "https://api.github.com/repos/samtools/htslib/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/samtools/htslib/events",
+        "assignees_url": "https://api.github.com/repos/samtools/htslib/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/samtools/htslib/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/samtools/htslib/tags",
+        "blobs_url": "https://api.github.com/repos/samtools/htslib/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/samtools/htslib/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/samtools/htslib/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/samtools/htslib/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/samtools/htslib/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/samtools/htslib/languages",
+        "stargazers_url": "https://api.github.com/repos/samtools/htslib/stargazers",
+        "contributors_url": "https://api.github.com/repos/samtools/htslib/contributors",
+        "subscribers_url": "https://api.github.com/repos/samtools/htslib/subscribers",
+        "subscription_url": "https://api.github.com/repos/samtools/htslib/subscription",
+        "commits_url": "https://api.github.com/repos/samtools/htslib/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/samtools/htslib/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/samtools/htslib/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/samtools/htslib/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/samtools/htslib/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/samtools/htslib/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/samtools/htslib/merges",
+        "archive_url": "https://api.github.com/repos/samtools/htslib/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/samtools/htslib/downloads",
+        "issues_url": "https://api.github.com/repos/samtools/htslib/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/samtools/htslib/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/samtools/htslib/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/samtools/htslib/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/samtools/htslib/labels{/name}",
+        "releases_url": "https://api.github.com/repos/samtools/htslib/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/samtools/htslib/deployments",
+        "created_at": "2012-05-15T19:34:48Z",
+        "updated_at": "2026-05-13T10:23:23Z",
+        "pushed_at": "2026-05-13T10:23:03Z",
+        "git_url": "git://github.com/samtools/htslib.git",
+        "ssh_url": "git@github.com:samtools/htslib.git",
+        "clone_url": "https://github.com/samtools/htslib.git",
+        "svn_url": "https://github.com/samtools/htslib",
+        "homepage": "",
+        "size": 13192,
+        "stargazers_count": 920,
+        "watchers_count": 920,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 465,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 168,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bam",
+          "bcf",
+          "bioinformatics",
+          "cram",
+          "htslib",
+          "ngs",
+          "sam",
+          "vcf"
+        ],
+        "visibility": "public",
+        "forks": 465,
+        "open_issues": 168,
+        "watchers": 920,
+        "default_branch": "develop",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "samtools",
+          "id": 1518450,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE1MTg0NTA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1518450?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/samtools",
+          "html_url": "https://github.com/samtools",
+          "followers_url": "https://api.github.com/users/samtools/followers",
+          "following_url": "https://api.github.com/users/samtools/following{/other_user}",
+          "gists_url": "https://api.github.com/users/samtools/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/samtools/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/samtools/subscriptions",
+          "organizations_url": "https://api.github.com/users/samtools/orgs",
+          "repos_url": "https://api.github.com/users/samtools/repos",
+          "events_url": "https://api.github.com/users/samtools/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/samtools/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 465,
+        "subscribers_count": 62
+      },
+      "readme_content": "[![Build Status](https://api.cirrus-ci.com/github/samtools/htslib.svg?branch=develop)](https://cirrus-ci.com/github/samtools/htslib)\n[![Build status](https://github.com/samtools/htslib/actions/workflows/windows-build.yml/badge.svg)](https://github.com/samtools/htslib/actions/workflows/windows-build.yml?query=branch%3Adevelop)\n[![Github All Releases](https://img.shields.io/github/downloads/samtools/htslib/total.svg)](https://github.com/samtools/htslib)\n\nHTSlib is an implementation of a unified C library for accessing common file\nformats, such as [SAM, CRAM and VCF][1], used for high-throughput sequencing\ndata, and is the core library used by [samtools][2] and [bcftools][3].\nHTSlib only depends on [zlib][4].\nIt is known to be compatible with gcc, g++ and clang.\n\nHTSlib implements a generalized BAM index, with file extension `.csi`\n(coordinate-sorted index). The HTSlib file reader first looks for the new index\nand then for the old if the new index is absent.\n\nThis project also includes the popular tabix indexer, which creates both `.tbi`\nand `.csi` formats, and the bgzip compression utility.\n\n[1]: http://samtools.github.io/hts-specs/\n[2]: http://github.com/samtools/samtools\n[3]: http://samtools.github.io/bcftools/\n[4]: http://zlib.net/\n\n### Building HTSlib\n\nSee [INSTALL](INSTALL) for complete details.\n[Release tarballs][download] contain generated files that have not been\ncommitted to this repository, so building the code from a Git repository\nrequires extra steps:\n\n```sh\nautoreconf -i  # Build the configure script and install files it uses\n./configure    # Optional but recommended, for choosing extra functionality\nmake\nmake install\n```\n\n[download]: http://www.htslib.org/download/\n\n### Citing\n\nPlease cite this paper when using HTSlib for your publications.\n\n> HTSlib: C library for reading/writing high-throughput sequencing data </br>\n> James K Bonfield, John Marshall, Petr Danecek, Heng Li, Valeriu Ohan, Andrew Whitwham, Thomas Keane, Robert M Davies </br>\n> _GigaScience_, Volume 10, Issue 2, February 2021, giab007, https://doi.org/10.1093/gigascience/giab007\n\n```\n@article{10.1093/gigascience/giab007,\n    author = {Bonfield, James K and Marshall, John and Danecek, Petr and Li, Heng and Ohan, Valeriu and Whitwham, Andrew and Keane, Thomas and Davies, Robert M},\n    title = \"{HTSlib: C library for reading/writing high-throughput sequencing data}\",\n    journal = {GigaScience},\n    volume = {10},\n    number = {2},\n    year = {2021},\n    month = {02},\n    abstract = \"{Since the original publication of the VCF and SAM formats, an explosion of software tools have been created to process these data files. To facilitate this a library was produced out of the original SAMtools implementation, with a focus on performance and robustness. The file formats themselves have become international standards under the jurisdiction of the Global Alliance for Genomics and Health.We present a software library for providing programmatic access to sequencing alignment and variant formats. It was born out of the widely used SAMtools and BCFtools applications. Considerable improvements have been made to the original code plus many new features including newer access protocols, the addition of the CRAM file format, better indexing and iterators, and better use of threading.Since the original Samtools release, performance has been considerably improved, with a BAM read-write loop running 5 times faster and BAM to SAM conversion 13 times faster (both using 16 threads, compared to Samtools 0.1.19). Widespread adoption has seen HTSlib downloaded \\\\&gt;1 million times from GitHub and conda. The C library has been used directly by an estimated 900 GitHub projects and has been incorporated into Perl, Python, Rust, and R, significantly expanding the number of uses via other languages. HTSlib is open source and is freely available from htslib.org under MIT/BSD license.}\",\n    issn = {2047-217X},\n    doi = {10.1093/gigascience/giab007},\n    url = {https://doi.org/10.1093/gigascience/giab007},\n    note = {giab007},\n    eprint = {https://academic.oup.com/gigascience/article-pdf/10/2/giab007/36332285/giab007.pdf},\n}\n```\n\n### Support\n\nIf you have found a bug or would like a new feature, please report the same in the GitHub [HTSlib](https://github.com/samtools/htslib/issues) issue tracker.\n\nFor any security related issue, please send a mail to [samtools@sanger.ac.uk](mailto:samtools@sanger.ac.uk) instead of reporting in the GitHub issue tracker. \n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/tabix/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:25:56.108432+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\ntabix\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ntabix\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ntabix\n:\n<\ntag\n>\n(see\n[tabix/tags](https://quay.io/repository/biocontainers/tabix?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/tabix/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/tabix/README.html)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/htslib/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:25:58.194689+00:00",
+      "content": "1.23.1-0\n,\n1.23-0\n,\n1.22.1-0\n,\n1.22-0\n,\n1.21-1\n,\n1.21-0\n,\n1.20-2\n,\n1.20-1\n,\n1.20-0\n,\n1.23.1-0\n,\n1.23-0\n,\n1.22.1-0\n,\n1.22-0\n,\n1.21-1\n,\n1.21-0\n,\n1.20-2\n,\n1.20-1\n,\n1.20-0\n,\n1.19.1-2\n,\n1.19.1-1\n,\n1.19.1-0\n,\n1.19-0\n,\n1.18-0\n,\n1.17-2\n,\n1.17-1\n,\n1.17-0\n,\n1.16-0\n,\n1.15.1-1\n,\n1.15.1-0\n,\n1.15-0\n,\n1.14-2\n,\n1.14-1\n,\n1.14-0\n,\n1.13-0\n,\n1.12-1\n,\n1.12-0\n,\n1.11-2\n,\n1.11-1\n,\n1.11-0\n,\n1.10.2-1\n,\n1.10.2-0\n,\n1.10.1-0\n,\n1.10-2\n,\n1.10-1\n,\n1.10-0\n,\n1.9-9\n,\n1.9-8\n,\n1.9-7\n,\n1.9-6\n,\n1.9-5\n,\n1.9-4\n,\n1.9-3\n,\n1.9-2\n,\n1.9-1\n,\n1.9-0\n,\n1.8-2\n,\n1.8-1\n,\n1.8-0\n,\n1.7-0\n,\n1.6-0\n,\n1.5-0\n,\n1.4.1-0\n,\n1.4-0\n,\n1.3.2-0\n,\n1.3.1-8\n,\n1.3.1-7\n,\n1.3.1-6\n,\n1.3.1-5\n,\n1.3.1-4\n,\n1.3.1-3\n,\n1.3.1-2\n,\n1.3.1-1\n,\n1.3.1-0\n,\n1.3-1\n,\n1.3-0\n,\n1.2.1-0\n,\n1.1-6\n,\n1.1-5\n,\n1.1-4\n,\n1.1-3\n,\n1.1-2\n,\n1.1-1\n,\n1.1-0"
+    },
+    {
+      "url": "http://www.htslib.org/doc/#manual-pages",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:26:00.305607+00:00",
+      "content": "## Manual pages\nDocumentation for BCFtools, SAMtools, and HTSlib’s utilities is available\nby using\nman\n_command_\non the command line.\nThe manual pages for several releases are also included below — be sure\nto consult the documentation for the release you are using.\nOlder manual pages are available for releases:\n[0.1.19](0.1.19)\n,\n[1.0](1.0)\n,\n[1.1](1.1)\n,\n[1.2](1.2)\n,\n[1.3](1.3)\n,\n[1.3.1](1.3.1)\n,\n[1.4](1.4)\n,\n[1.4.1](1.4.1)\n,\n[1.5](1.5)\n,\n[1.6](1.6)\n,\n[1.7](1.7)\n,\n[1.8](1.8)\n,\n[1.9](1.9)\n,\n[1.10](1.10)\n,\n[1.11](1.11)\n,\n[1.12](1.12)\n,\n[1.13](1.13)\n,\n[1.14](1.14)\n,\n[1.15](1.15)\n,\n[1.16](1.16)\n,\n[1.17](1.17)\n,\n[1.18](1.18)\n,\n[1.19](1.19)\n,\n[1.20](1.20)\n,\n[1.21](1.21)\n,\n[1.22](1.22)\n## HowTos\n* Installation\n* Calling\n* Tips and Tricks\n## File formats\nSAMtools conforms to the specifications produced by the GA4GH File Formats working group. Details of the current specifications are available on the\n[hts-specs page](http://samtools.github.io/hts-specs)\n.\nHTSlib also includes brief manual pages outlining aspects of several of\nthe more important file formats.\nThese are available via\nman\n_format_\non the command line\nor here on the web site:\n* [faidx](faidx.html)describes_.fai_FASTA index files\n* [sam](sam.html)lists the mandatory SAM fields and meanings of flag values\n* [vcf](vcf.html)lists the mandatory VCF fields and common INFO tags\n* [htslib-s3-plugin](htslib-s3-plugin.html)describes the S3 plugin\n## Algorithms\n## Benchmarks\n## Publications\n### Software Packages\nA joint publication of SAMtools and BCFtools improvements over the last 12\nyears was published in 2021.\n* Danecek P, Bonfield JK, Liddle J, Marshall J, Ohan V, Pollard MO, Whitwham A, Keane T, McCarthy SA, Davies RM, Li H,**Twelve years of SAMtools and BCFtools**,_GigaScience_(2021) 10(2) giab008 [[33590861](https://pubmed.ncbi.nlm.nih.gov/33590861)]\nThe same journal issue also saw the HTSlib paper, describing the C library.\n* Bonfield JK, Marshall J, Danecek P, Li H, Ohan V, Whitwham A, Keane T, Davies RM,**HTSlib: C library for reading/writing high-throughput sequencing data**,_GigaScience_(2021) 10(2) giab007 [[33594436](https://pubmed.ncbi.nlm.nih.gov/33594436)]\n### File formats\nThe introduction of the\n**SAM/BAM format**\nand the\nsamtools\ncommand line tool:\n* Li H, Handsaker B, Wysoker A, Fennell T, Ruan J, Homer N, Marth G, Abecasis G, Durbin R, and 1000 Genome Project Data Processing Subgroup,**The Sequence alignment/map (SAM) format and SAMtools**,_Bioinformatics_(2009) 25(16) 2078-9 [[19505943](http://www.ncbi.nlm.nih.gov/pubmed/19505943)]\nExtension of the SAM/BAM format to support\n_de novo_\nassemblies:\n* Cock PJA, Bonfield JK, Chevreux B, Li H,**SAM/BAM format v1.5 extensions forde novoassemblies**,_bioRxiv_(2015) 020024 [[doi:10.1101/020024](http://dx.doi.org/10.1101/020024)]\nThe introduction of the\n**CRAM format**\n:\n* Hsi-Yang Fritz M, Leinonen R, Cochrane G, and Birney E,**Efficient storage of high throughput DNA sequencing data using reference-based compression**,_Genome Research_(2011) 21(5) 734-740. [[21245279](http://www.ncbi.nlm.nih.gov/pubmed/21245279)]\nImprovements in the CRAM 3.1 format:\n* Bonfield JK,**CRAM 3.1: advances in the CRAM file format**,_Bioinformatics_(2022) 38(6) 1497-1503. [[34999766](https://pubmed.ncbi.nlm.nih.gov/34999766)]\nThe introduction of the\n**VCF format**\n:\n* Danecek P, Auton A, Abecasis G, Albers CA, Banks E, DePristo MA, Handsaker RE, Lunter G, Marth GT, Sherry ST, McVean G, Durbin R, 1000 Genomes Project Analysis Group,**The variant call format and VCFtools**,_Bioinformatics_(2011) 27(15) 2156-8 [[21653522](http://www.ncbi.nlm.nih.gov/pubmed/21653522)]\n### Calling and analysis\nThe original mpileup calling algorithm plus mathematical notes (\nmpileup/bcftools call -c\n):\n* Li H,**A statistical framework for SNP calling, mutation discovery, association mapping and population genetical parameter estimation from sequencing data**,_Bioinformatics_(2011) 27(21) 2987-93. [[21903627](http://www.ncbi.nlm.nih.gov/pubmed/21903627)]\n* Li H,**Mathematical Notes on SAMtools Algorithms**(2010) [[link](http://www.broadinstitute.org/gatk/media/docs/Samtools.pdf)]\nMathematical notes for the updated multiallelic calling model (\nmpileup/bcftools call -m\n):\n* Danecek P, Schiffels S, and Durbin R,**Multiallelic calling model in bcftools (-m)**(2014) [[link](http://samtools.github.io/bcftools/call-m.pdf)]\nHidden Markov model for detecting runs of homozygosity (\nbcftools roh\n):\n* Narasimhan V, Danecek P, Scally A, Xue Y, Tyler-Smith C, and Durbin R,**BCFtools/RoH: a hidden Markov model approach for detecting autozygosity from next-generation sequencing data**,_Bioinformatics_(2016) 32(11) 1749-51 [[26826718](http://www.ncbi.nlm.nih.gov/pubmed/26826718)]\nCopy number variation/aneuploidy calling from microarray data (\nbcftools cnv/bcftools polysomy\n):\n* Danecek P, McCarthy SA, HipSci Consortium, and Durbin R,**A Method for Checking Genomic Integrity in Cultured Cell Lines from SNP Genotyping Data**,_PLoS One_(2016) 11(5) e0155014 [[27176002](http://www.ncbi.nlm.nih.gov/pubmed/27176002)]\nHaplotype-aware calling of variant consequences (\nbcftools csq\n):\n* Danecek P, McCarthy SA,**BCFtools/csq: Haplotype-aware variant consequences**,_Bioinformatics_(2017) 33(13) 2037-39 [[28205675](http://www.ncbi.nlm.nih.gov/pubmed/28205675)]\n### Reference Sequences\n* [Reference Sequences](reference_seqs.html): information on efficient usage of external reference sequences for CRAM and other tools.\n### Other\nBase alignment quality (BAQ) method improve SNP calling around INDELs:\n* Li H,**Improving SNP discovery by base alignment quality**,_Bioinformatics_(2011) 27(8) 1157-8 [[21320865](http://www.ncbi.nlm.nih.gov/pubmed/21320865)]\nSegregation based QC metric originally implemented in\n[SGA](https://github.com/jts/sga)\n:\n* Durbin R,**Segregation based metric for variant call QC**(2014) [[link](http://samtools.github.io/bcftools/rd-SegBias.pdf)]"
+    },
+    {
+      "url": "https://github.com/samtools/htslib/blob/main/README.large_positions.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:26:02.750362+00:00",
+      "repo_metadata": {
+        "id": 4339773,
+        "node_id": "MDEwOlJlcG9zaXRvcnk0MzM5Nzcz",
+        "name": "htslib",
+        "full_name": "samtools/htslib",
+        "private": false,
+        "owner": {
+          "login": "samtools",
+          "id": 1518450,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE1MTg0NTA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1518450?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/samtools",
+          "html_url": "https://github.com/samtools",
+          "followers_url": "https://api.github.com/users/samtools/followers",
+          "following_url": "https://api.github.com/users/samtools/following{/other_user}",
+          "gists_url": "https://api.github.com/users/samtools/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/samtools/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/samtools/subscriptions",
+          "organizations_url": "https://api.github.com/users/samtools/orgs",
+          "repos_url": "https://api.github.com/users/samtools/repos",
+          "events_url": "https://api.github.com/users/samtools/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/samtools/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/samtools/htslib",
+        "description": "C library for high-throughput sequencing data formats",
+        "fork": false,
+        "url": "https://api.github.com/repos/samtools/htslib",
+        "forks_url": "https://api.github.com/repos/samtools/htslib/forks",
+        "keys_url": "https://api.github.com/repos/samtools/htslib/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/samtools/htslib/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/samtools/htslib/teams",
+        "hooks_url": "https://api.github.com/repos/samtools/htslib/hooks",
+        "issue_events_url": "https://api.github.com/repos/samtools/htslib/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/samtools/htslib/events",
+        "assignees_url": "https://api.github.com/repos/samtools/htslib/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/samtools/htslib/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/samtools/htslib/tags",
+        "blobs_url": "https://api.github.com/repos/samtools/htslib/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/samtools/htslib/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/samtools/htslib/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/samtools/htslib/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/samtools/htslib/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/samtools/htslib/languages",
+        "stargazers_url": "https://api.github.com/repos/samtools/htslib/stargazers",
+        "contributors_url": "https://api.github.com/repos/samtools/htslib/contributors",
+        "subscribers_url": "https://api.github.com/repos/samtools/htslib/subscribers",
+        "subscription_url": "https://api.github.com/repos/samtools/htslib/subscription",
+        "commits_url": "https://api.github.com/repos/samtools/htslib/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/samtools/htslib/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/samtools/htslib/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/samtools/htslib/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/samtools/htslib/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/samtools/htslib/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/samtools/htslib/merges",
+        "archive_url": "https://api.github.com/repos/samtools/htslib/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/samtools/htslib/downloads",
+        "issues_url": "https://api.github.com/repos/samtools/htslib/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/samtools/htslib/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/samtools/htslib/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/samtools/htslib/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/samtools/htslib/labels{/name}",
+        "releases_url": "https://api.github.com/repos/samtools/htslib/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/samtools/htslib/deployments",
+        "created_at": "2012-05-15T19:34:48Z",
+        "updated_at": "2026-05-13T10:23:23Z",
+        "pushed_at": "2026-05-13T10:23:03Z",
+        "git_url": "git://github.com/samtools/htslib.git",
+        "ssh_url": "git@github.com:samtools/htslib.git",
+        "clone_url": "https://github.com/samtools/htslib.git",
+        "svn_url": "https://github.com/samtools/htslib",
+        "homepage": "",
+        "size": 13192,
+        "stargazers_count": 920,
+        "watchers_count": 920,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 465,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 168,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bam",
+          "bcf",
+          "bioinformatics",
+          "cram",
+          "htslib",
+          "ngs",
+          "sam",
+          "vcf"
+        ],
+        "visibility": "public",
+        "forks": 465,
+        "open_issues": 168,
+        "watchers": 920,
+        "default_branch": "develop",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "samtools",
+          "id": 1518450,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE1MTg0NTA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1518450?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/samtools",
+          "html_url": "https://github.com/samtools",
+          "followers_url": "https://api.github.com/users/samtools/followers",
+          "following_url": "https://api.github.com/users/samtools/following{/other_user}",
+          "gists_url": "https://api.github.com/users/samtools/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/samtools/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/samtools/subscriptions",
+          "organizations_url": "https://api.github.com/users/samtools/orgs",
+          "repos_url": "https://api.github.com/users/samtools/repos",
+          "events_url": "https://api.github.com/users/samtools/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/samtools/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 465,
+        "subscribers_count": 62
+      },
+      "readme_content": "[![Build Status](https://api.cirrus-ci.com/github/samtools/htslib.svg?branch=develop)](https://cirrus-ci.com/github/samtools/htslib)\n[![Build status](https://github.com/samtools/htslib/actions/workflows/windows-build.yml/badge.svg)](https://github.com/samtools/htslib/actions/workflows/windows-build.yml?query=branch%3Adevelop)\n[![Github All Releases](https://img.shields.io/github/downloads/samtools/htslib/total.svg)](https://github.com/samtools/htslib)\n\nHTSlib is an implementation of a unified C library for accessing common file\nformats, such as [SAM, CRAM and VCF][1], used for high-throughput sequencing\ndata, and is the core library used by [samtools][2] and [bcftools][3].\nHTSlib only depends on [zlib][4].\nIt is known to be compatible with gcc, g++ and clang.\n\nHTSlib implements a generalized BAM index, with file extension `.csi`\n(coordinate-sorted index). The HTSlib file reader first looks for the new index\nand then for the old if the new index is absent.\n\nThis project also includes the popular tabix indexer, which creates both `.tbi`\nand `.csi` formats, and the bgzip compression utility.\n\n[1]: http://samtools.github.io/hts-specs/\n[2]: http://github.com/samtools/samtools\n[3]: http://samtools.github.io/bcftools/\n[4]: http://zlib.net/\n\n### Building HTSlib\n\nSee [INSTALL](INSTALL) for complete details.\n[Release tarballs][download] contain generated files that have not been\ncommitted to this repository, so building the code from a Git repository\nrequires extra steps:\n\n```sh\nautoreconf -i  # Build the configure script and install files it uses\n./configure    # Optional but recommended, for choosing extra functionality\nmake\nmake install\n```\n\n[download]: http://www.htslib.org/download/\n\n### Citing\n\nPlease cite this paper when using HTSlib for your publications.\n\n> HTSlib: C library for reading/writing high-throughput sequencing data </br>\n> James K Bonfield, John Marshall, Petr Danecek, Heng Li, Valeriu Ohan, Andrew Whitwham, Thomas Keane, Robert M Davies </br>\n> _GigaScience_, Volume 10, Issue 2, February 2021, giab007, https://doi.org/10.1093/gigascience/giab007\n\n```\n@article{10.1093/gigascience/giab007,\n    author = {Bonfield, James K and Marshall, John and Danecek, Petr and Li, Heng and Ohan, Valeriu and Whitwham, Andrew and Keane, Thomas and Davies, Robert M},\n    title = \"{HTSlib: C library for reading/writing high-throughput sequencing data}\",\n    journal = {GigaScience},\n    volume = {10},\n    number = {2},\n    year = {2021},\n    month = {02},\n    abstract = \"{Since the original publication of the VCF and SAM formats, an explosion of software tools have been created to process these data files. To facilitate this a library was produced out of the original SAMtools implementation, with a focus on performance and robustness. The file formats themselves have become international standards under the jurisdiction of the Global Alliance for Genomics and Health.We present a software library for providing programmatic access to sequencing alignment and variant formats. It was born out of the widely used SAMtools and BCFtools applications. Considerable improvements have been made to the original code plus many new features including newer access protocols, the addition of the CRAM file format, better indexing and iterators, and better use of threading.Since the original Samtools release, performance has been considerably improved, with a BAM read-write loop running 5 times faster and BAM to SAM conversion 13 times faster (both using 16 threads, compared to Samtools 0.1.19). Widespread adoption has seen HTSlib downloaded \\\\&gt;1 million times from GitHub and conda. The C library has been used directly by an estimated 900 GitHub projects and has been incorporated into Perl, Python, Rust, and R, significantly expanding the number of uses via other languages. HTSlib is open source and is freely available from htslib.org under MIT/BSD license.}\",\n    issn = {2047-217X},\n    doi = {10.1093/gigascience/giab007},\n    url = {https://doi.org/10.1093/gigascience/giab007},\n    note = {giab007},\n    eprint = {https://academic.oup.com/gigascience/article-pdf/10/2/giab007/36332285/giab007.pdf},\n}\n```\n\n### Support\n\nIf you have found a bug or would like a new feature, please report the same in the GitHub [HTSlib](https://github.com/samtools/htslib/issues) issue tracker.\n\nFor any security related issue, please send a mail to [samtools@sanger.ac.uk](mailto:samtools@sanger.ac.uk) instead of reporting in the GitHub issue tracker. \n"
+    },
+    {
+      "url": "https://github.com/samtools/htslib/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:26:05.134360+00:00",
+      "repo_metadata": {
+        "id": 4339773,
+        "node_id": "MDEwOlJlcG9zaXRvcnk0MzM5Nzcz",
+        "name": "htslib",
+        "full_name": "samtools/htslib",
+        "private": false,
+        "owner": {
+          "login": "samtools",
+          "id": 1518450,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE1MTg0NTA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1518450?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/samtools",
+          "html_url": "https://github.com/samtools",
+          "followers_url": "https://api.github.com/users/samtools/followers",
+          "following_url": "https://api.github.com/users/samtools/following{/other_user}",
+          "gists_url": "https://api.github.com/users/samtools/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/samtools/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/samtools/subscriptions",
+          "organizations_url": "https://api.github.com/users/samtools/orgs",
+          "repos_url": "https://api.github.com/users/samtools/repos",
+          "events_url": "https://api.github.com/users/samtools/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/samtools/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/samtools/htslib",
+        "description": "C library for high-throughput sequencing data formats",
+        "fork": false,
+        "url": "https://api.github.com/repos/samtools/htslib",
+        "forks_url": "https://api.github.com/repos/samtools/htslib/forks",
+        "keys_url": "https://api.github.com/repos/samtools/htslib/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/samtools/htslib/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/samtools/htslib/teams",
+        "hooks_url": "https://api.github.com/repos/samtools/htslib/hooks",
+        "issue_events_url": "https://api.github.com/repos/samtools/htslib/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/samtools/htslib/events",
+        "assignees_url": "https://api.github.com/repos/samtools/htslib/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/samtools/htslib/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/samtools/htslib/tags",
+        "blobs_url": "https://api.github.com/repos/samtools/htslib/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/samtools/htslib/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/samtools/htslib/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/samtools/htslib/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/samtools/htslib/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/samtools/htslib/languages",
+        "stargazers_url": "https://api.github.com/repos/samtools/htslib/stargazers",
+        "contributors_url": "https://api.github.com/repos/samtools/htslib/contributors",
+        "subscribers_url": "https://api.github.com/repos/samtools/htslib/subscribers",
+        "subscription_url": "https://api.github.com/repos/samtools/htslib/subscription",
+        "commits_url": "https://api.github.com/repos/samtools/htslib/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/samtools/htslib/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/samtools/htslib/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/samtools/htslib/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/samtools/htslib/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/samtools/htslib/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/samtools/htslib/merges",
+        "archive_url": "https://api.github.com/repos/samtools/htslib/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/samtools/htslib/downloads",
+        "issues_url": "https://api.github.com/repos/samtools/htslib/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/samtools/htslib/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/samtools/htslib/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/samtools/htslib/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/samtools/htslib/labels{/name}",
+        "releases_url": "https://api.github.com/repos/samtools/htslib/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/samtools/htslib/deployments",
+        "created_at": "2012-05-15T19:34:48Z",
+        "updated_at": "2026-05-13T10:23:23Z",
+        "pushed_at": "2026-05-13T10:23:03Z",
+        "git_url": "git://github.com/samtools/htslib.git",
+        "ssh_url": "git@github.com:samtools/htslib.git",
+        "clone_url": "https://github.com/samtools/htslib.git",
+        "svn_url": "https://github.com/samtools/htslib",
+        "homepage": "",
+        "size": 13192,
+        "stargazers_count": 920,
+        "watchers_count": 920,
+        "language": "C",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 465,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 168,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bam",
+          "bcf",
+          "bioinformatics",
+          "cram",
+          "htslib",
+          "ngs",
+          "sam",
+          "vcf"
+        ],
+        "visibility": "public",
+        "forks": 465,
+        "open_issues": 168,
+        "watchers": 920,
+        "default_branch": "develop",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "samtools",
+          "id": 1518450,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjE1MTg0NTA=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1518450?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/samtools",
+          "html_url": "https://github.com/samtools",
+          "followers_url": "https://api.github.com/users/samtools/followers",
+          "following_url": "https://api.github.com/users/samtools/following{/other_user}",
+          "gists_url": "https://api.github.com/users/samtools/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/samtools/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/samtools/subscriptions",
+          "organizations_url": "https://api.github.com/users/samtools/orgs",
+          "repos_url": "https://api.github.com/users/samtools/repos",
+          "events_url": "https://api.github.com/users/samtools/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/samtools/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 465,
+        "subscribers_count": 62
+      },
+      "readme_content": "[![Build Status](https://api.cirrus-ci.com/github/samtools/htslib.svg?branch=develop)](https://cirrus-ci.com/github/samtools/htslib)\n[![Build status](https://github.com/samtools/htslib/actions/workflows/windows-build.yml/badge.svg)](https://github.com/samtools/htslib/actions/workflows/windows-build.yml?query=branch%3Adevelop)\n[![Github All Releases](https://img.shields.io/github/downloads/samtools/htslib/total.svg)](https://github.com/samtools/htslib)\n\nHTSlib is an implementation of a unified C library for accessing common file\nformats, such as [SAM, CRAM and VCF][1], used for high-throughput sequencing\ndata, and is the core library used by [samtools][2] and [bcftools][3].\nHTSlib only depends on [zlib][4].\nIt is known to be compatible with gcc, g++ and clang.\n\nHTSlib implements a generalized BAM index, with file extension `.csi`\n(coordinate-sorted index). The HTSlib file reader first looks for the new index\nand then for the old if the new index is absent.\n\nThis project also includes the popular tabix indexer, which creates both `.tbi`\nand `.csi` formats, and the bgzip compression utility.\n\n[1]: http://samtools.github.io/hts-specs/\n[2]: http://github.com/samtools/samtools\n[3]: http://samtools.github.io/bcftools/\n[4]: http://zlib.net/\n\n### Building HTSlib\n\nSee [INSTALL](INSTALL) for complete details.\n[Release tarballs][download] contain generated files that have not been\ncommitted to this repository, so building the code from a Git repository\nrequires extra steps:\n\n```sh\nautoreconf -i  # Build the configure script and install files it uses\n./configure    # Optional but recommended, for choosing extra functionality\nmake\nmake install\n```\n\n[download]: http://www.htslib.org/download/\n\n### Citing\n\nPlease cite this paper when using HTSlib for your publications.\n\n> HTSlib: C library for reading/writing high-throughput sequencing data </br>\n> James K Bonfield, John Marshall, Petr Danecek, Heng Li, Valeriu Ohan, Andrew Whitwham, Thomas Keane, Robert M Davies </br>\n> _GigaScience_, Volume 10, Issue 2, February 2021, giab007, https://doi.org/10.1093/gigascience/giab007\n\n```\n@article{10.1093/gigascience/giab007,\n    author = {Bonfield, James K and Marshall, John and Danecek, Petr and Li, Heng and Ohan, Valeriu and Whitwham, Andrew and Keane, Thomas and Davies, Robert M},\n    title = \"{HTSlib: C library for reading/writing high-throughput sequencing data}\",\n    journal = {GigaScience},\n    volume = {10},\n    number = {2},\n    year = {2021},\n    month = {02},\n    abstract = \"{Since the original publication of the VCF and SAM formats, an explosion of software tools have been created to process these data files. To facilitate this a library was produced out of the original SAMtools implementation, with a focus on performance and robustness. The file formats themselves have become international standards under the jurisdiction of the Global Alliance for Genomics and Health.We present a software library for providing programmatic access to sequencing alignment and variant formats. It was born out of the widely used SAMtools and BCFtools applications. Considerable improvements have been made to the original code plus many new features including newer access protocols, the addition of the CRAM file format, better indexing and iterators, and better use of threading.Since the original Samtools release, performance has been considerably improved, with a BAM read-write loop running 5 times faster and BAM to SAM conversion 13 times faster (both using 16 threads, compared to Samtools 0.1.19). Widespread adoption has seen HTSlib downloaded \\\\&gt;1 million times from GitHub and conda. The C library has been used directly by an estimated 900 GitHub projects and has been incorporated into Perl, Python, Rust, and R, significantly expanding the number of uses via other languages. HTSlib is open source and is freely available from htslib.org under MIT/BSD license.}\",\n    issn = {2047-217X},\n    doi = {10.1093/gigascience/giab007},\n    url = {https://doi.org/10.1093/gigascience/giab007},\n    note = {giab007},\n    eprint = {https://academic.oup.com/gigascience/article-pdf/10/2/giab007/36332285/giab007.pdf},\n}\n```\n\n### Support\n\nIf you have found a bug or would like a new feature, please report the same in the GitHub [HTSlib](https://github.com/samtools/htslib/issues) issue tracker.\n\nFor any security related issue, please send a mail to [samtools@sanger.ac.uk](mailto:samtools@sanger.ac.uk) instead of reporting in the GitHub issue tracker. \n"
+    }
+  ]
+}

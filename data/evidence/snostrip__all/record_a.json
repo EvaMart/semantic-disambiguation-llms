@@ -1,0 +1,141 @@
+{
+  "case_id": "snostrip__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/snostrip/soap/None",
+    "created_at": "2025-04-02T12:59:11.645262",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:13:38.361616",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/snostrip/soap/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "snostrip",
+      "type": "soap",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "snoStrip"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A free web server for the analysis of small nucleolar RNAs (snoRNAs) in fungi genomes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence set (nucleic acid)",
+            "uri": "http://edamontology.org/data_1234"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence feature annotation format",
+          "uri": "http://edamontology.org/format_1920",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "RNA family report",
+            "uri": "http://edamontology.org/data_2354"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA-like (text)",
+          "uri": "http://edamontology.org/format_2200",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "RNA family report",
+            "uri": "http://edamontology.org/data_2354"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://snostrip.bioinf.uni-leipzig.de/documentation.py",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "snostrip@bioinf.uni-leipzig.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome annotation",
+          "uri": "http://edamontology.org/operation_0362"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a9310e2f3aa0b3b8ecc"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/snostrip/soap/None"
+  },
+  "evidence": [
+    {
+      "url": "http://snostrip.bioinf.uni-leipzig.de/documentation.py",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:20:07.828998+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "case_id": "pingpongpro__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/pingpongpro/cmd/None",
+    "created_at": "2025-04-02T12:21:58.684055",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:49:11.572568",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pingpongpro/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pingpongpro",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PingPongPro"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/suhrig/pingpongpro"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tool for the detection of piRNA-mediated transposon-silencing in small RNA-Seq data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/suhrig/pingpongpro/blob/master/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Sebastian Uhrig",
+          "email": "s.uhrig@dkfz.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mobile genetic elements",
+          "uri": "http://edamontology.org/topic_0798"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Transposon prediction",
+          "uri": "http://edamontology.org/operation_0427"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829c210e2f3aa0b3b8809"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pingpongpro/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/suhrig/pingpongpro",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:51:04.000009+00:00",
+      "repo_metadata": {
+        "id": 133235579,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMzMyMzU1Nzk=",
+        "name": "pingpongpro",
+        "full_name": "suhrig/pingpongpro",
+        "private": false,
+        "owner": {
+          "login": "suhrig",
+          "id": 10560654,
+          "node_id": "MDQ6VXNlcjEwNTYwNjU0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/10560654?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/suhrig",
+          "html_url": "https://github.com/suhrig",
+          "followers_url": "https://api.github.com/users/suhrig/followers",
+          "following_url": "https://api.github.com/users/suhrig/following{/other_user}",
+          "gists_url": "https://api.github.com/users/suhrig/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/suhrig/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/suhrig/subscriptions",
+          "organizations_url": "https://api.github.com/users/suhrig/orgs",
+          "repos_url": "https://api.github.com/users/suhrig/repos",
+          "events_url": "https://api.github.com/users/suhrig/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/suhrig/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/suhrig/pingpongpro",
+        "description": "Find ping-pong signatures in piRNA-Seq data like a pro",
+        "fork": false,
+        "url": "https://api.github.com/repos/suhrig/pingpongpro",
+        "forks_url": "https://api.github.com/repos/suhrig/pingpongpro/forks",
+        "keys_url": "https://api.github.com/repos/suhrig/pingpongpro/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/suhrig/pingpongpro/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/suhrig/pingpongpro/teams",
+        "hooks_url": "https://api.github.com/repos/suhrig/pingpongpro/hooks",
+        "issue_events_url": "https://api.github.com/repos/suhrig/pingpongpro/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/suhrig/pingpongpro/events",
+        "assignees_url": "https://api.github.com/repos/suhrig/pingpongpro/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/suhrig/pingpongpro/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/suhrig/pingpongpro/tags",
+        "blobs_url": "https://api.github.com/repos/suhrig/pingpongpro/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/suhrig/pingpongpro/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/suhrig/pingpongpro/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/suhrig/pingpongpro/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/suhrig/pingpongpro/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/suhrig/pingpongpro/languages",
+        "stargazers_url": "https://api.github.com/repos/suhrig/pingpongpro/stargazers",
+        "contributors_url": "https://api.github.com/repos/suhrig/pingpongpro/contributors",
+        "subscribers_url": "https://api.github.com/repos/suhrig/pingpongpro/subscribers",
+        "subscription_url": "https://api.github.com/repos/suhrig/pingpongpro/subscription",
+        "commits_url": "https://api.github.com/repos/suhrig/pingpongpro/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/suhrig/pingpongpro/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/suhrig/pingpongpro/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/suhrig/pingpongpro/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/suhrig/pingpongpro/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/suhrig/pingpongpro/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/suhrig/pingpongpro/merges",
+        "archive_url": "https://api.github.com/repos/suhrig/pingpongpro/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/suhrig/pingpongpro/downloads",
+        "issues_url": "https://api.github.com/repos/suhrig/pingpongpro/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/suhrig/pingpongpro/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/suhrig/pingpongpro/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/suhrig/pingpongpro/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/suhrig/pingpongpro/labels{/name}",
+        "releases_url": "https://api.github.com/repos/suhrig/pingpongpro/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/suhrig/pingpongpro/deployments",
+        "created_at": "2018-05-13T12:36:31Z",
+        "updated_at": "2024-07-30T11:13:51Z",
+        "pushed_at": "2018-05-13T17:24:33Z",
+        "git_url": "git://github.com/suhrig/pingpongpro.git",
+        "ssh_url": "git@github.com:suhrig/pingpongpro.git",
+        "clone_url": "https://github.com/suhrig/pingpongpro.git",
+        "svn_url": "https://github.com/suhrig/pingpongpro",
+        "homepage": null,
+        "size": 780,
+        "stargazers_count": 5,
+        "watchers_count": 5,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 1,
+        "watchers": 5,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 2,
+        "subscribers_count": 2
+      },
+      "readme_content": "About\n=====\n\nPiwi-interacting RNAs (piRNAs) are a class of small non-coding RNAs, predominantly active in the germ line. There, they limit the detrimental effect of transposons on the genome. They do so by forming a complex with Piwi proteins. The complex binds and then cleaves mRNA molecules of active transposons. The resulting mRNA fragments induce the production of more piRNAs, thus reinforcing the anti-trans-poson response in a feed-forward loop called the \"ping-pong cycle\".\n\nA key question in ping-pong cycle research is identification of piRNAs which are amplified through the cycle. PingPongPro is a command-line tool for detecting ping-pong cycle activity in piRNA-Seq data.\n\nPingPongPro was developed at the Institute of Molecular Biology gGmbH in Mainz.\n\nInstallation & Usage\n====================\n\nPlease download the latest release from the [releases page](https://github.com/suhrig/pingpongpro/releases) to obtain pre-compiled binaries and the user manual, which includes detailed documentation of the installation routine, usage and the algorithm.\n\n"
+    },
+    {
+      "url": "https://github.com/suhrig/pingpongpro/blob/master/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:51:05.647054+00:00",
+      "repo_metadata": {
+        "id": 133235579,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMzMyMzU1Nzk=",
+        "name": "pingpongpro",
+        "full_name": "suhrig/pingpongpro",
+        "private": false,
+        "owner": {
+          "login": "suhrig",
+          "id": 10560654,
+          "node_id": "MDQ6VXNlcjEwNTYwNjU0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/10560654?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/suhrig",
+          "html_url": "https://github.com/suhrig",
+          "followers_url": "https://api.github.com/users/suhrig/followers",
+          "following_url": "https://api.github.com/users/suhrig/following{/other_user}",
+          "gists_url": "https://api.github.com/users/suhrig/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/suhrig/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/suhrig/subscriptions",
+          "organizations_url": "https://api.github.com/users/suhrig/orgs",
+          "repos_url": "https://api.github.com/users/suhrig/repos",
+          "events_url": "https://api.github.com/users/suhrig/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/suhrig/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/suhrig/pingpongpro",
+        "description": "Find ping-pong signatures in piRNA-Seq data like a pro",
+        "fork": false,
+        "url": "https://api.github.com/repos/suhrig/pingpongpro",
+        "forks_url": "https://api.github.com/repos/suhrig/pingpongpro/forks",
+        "keys_url": "https://api.github.com/repos/suhrig/pingpongpro/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/suhrig/pingpongpro/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/suhrig/pingpongpro/teams",
+        "hooks_url": "https://api.github.com/repos/suhrig/pingpongpro/hooks",
+        "issue_events_url": "https://api.github.com/repos/suhrig/pingpongpro/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/suhrig/pingpongpro/events",
+        "assignees_url": "https://api.github.com/repos/suhrig/pingpongpro/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/suhrig/pingpongpro/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/suhrig/pingpongpro/tags",
+        "blobs_url": "https://api.github.com/repos/suhrig/pingpongpro/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/suhrig/pingpongpro/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/suhrig/pingpongpro/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/suhrig/pingpongpro/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/suhrig/pingpongpro/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/suhrig/pingpongpro/languages",
+        "stargazers_url": "https://api.github.com/repos/suhrig/pingpongpro/stargazers",
+        "contributors_url": "https://api.github.com/repos/suhrig/pingpongpro/contributors",
+        "subscribers_url": "https://api.github.com/repos/suhrig/pingpongpro/subscribers",
+        "subscription_url": "https://api.github.com/repos/suhrig/pingpongpro/subscription",
+        "commits_url": "https://api.github.com/repos/suhrig/pingpongpro/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/suhrig/pingpongpro/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/suhrig/pingpongpro/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/suhrig/pingpongpro/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/suhrig/pingpongpro/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/suhrig/pingpongpro/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/suhrig/pingpongpro/merges",
+        "archive_url": "https://api.github.com/repos/suhrig/pingpongpro/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/suhrig/pingpongpro/downloads",
+        "issues_url": "https://api.github.com/repos/suhrig/pingpongpro/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/suhrig/pingpongpro/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/suhrig/pingpongpro/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/suhrig/pingpongpro/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/suhrig/pingpongpro/labels{/name}",
+        "releases_url": "https://api.github.com/repos/suhrig/pingpongpro/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/suhrig/pingpongpro/deployments",
+        "created_at": "2018-05-13T12:36:31Z",
+        "updated_at": "2024-07-30T11:13:51Z",
+        "pushed_at": "2018-05-13T17:24:33Z",
+        "git_url": "git://github.com/suhrig/pingpongpro.git",
+        "ssh_url": "git@github.com:suhrig/pingpongpro.git",
+        "clone_url": "https://github.com/suhrig/pingpongpro.git",
+        "svn_url": "https://github.com/suhrig/pingpongpro",
+        "homepage": null,
+        "size": 780,
+        "stargazers_count": 5,
+        "watchers_count": 5,
+        "language": "C++",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 1,
+        "watchers": 5,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 2,
+        "subscribers_count": 2
+      },
+      "readme_content": "About\n=====\n\nPiwi-interacting RNAs (piRNAs) are a class of small non-coding RNAs, predominantly active in the germ line. There, they limit the detrimental effect of transposons on the genome. They do so by forming a complex with Piwi proteins. The complex binds and then cleaves mRNA molecules of active transposons. The resulting mRNA fragments induce the production of more piRNAs, thus reinforcing the anti-trans-poson response in a feed-forward loop called the \"ping-pong cycle\".\n\nA key question in ping-pong cycle research is identification of piRNAs which are amplified through the cycle. PingPongPro is a command-line tool for detecting ping-pong cycle activity in piRNA-Seq data.\n\nPingPongPro was developed at the Institute of Molecular Biology gGmbH in Mainz.\n\nInstallation & Usage\n====================\n\nPlease download the latest release from the [releases page](https://github.com/suhrig/pingpongpro/releases) to obtain pre-compiled binaries and the user manual, which includes detailed documentation of the installation routine, usage and the algorithm.\n\n"
+    }
+  ]
+}

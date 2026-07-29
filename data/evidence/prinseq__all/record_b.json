@@ -1,0 +1,172 @@
+{
+  "case_id": "prinseq__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/prinseq/cmd/0.20.4,galaxy_metadata/prinseq/cmd/0.20.4+galaxy2,toolshed/prinseq/cmd/0.20.4+galaxy2,sourceforge/prinseq/None/None,galaxy/prinseq/cmd/0.20.4",
+    "data": {
+      "name": "prinseq",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.20.4+galaxy2",
+        "0.20.4"
+      ],
+      "label": [
+        "prinseq",
+        "PRINSEQ"
+      ],
+      "links": [],
+      "webpage": [
+        "http://prinseq.sourceforge.net/",
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fprinseq%2Fprinseq%2F0.20.4"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/prinseq",
+        "http://iweb.dl.sourceforge.net/project/prinseq/standalone/prinseq-lite-0.20.4.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/prinseq",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "http://iweb.dl.sourceforge.net/project/prinseq/standalone/prinseq-lite-0.20.4.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge",
+        "galaxy_metadata",
+        "toolshed",
+        "galaxy",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A bioinformatics tool to PRe-process and show INformation of SEQuence data. The tool is written in Perl and can be helpful if you want to filter, reformat, or trim your sequence data. It also generates basic statistics for your sequences.",
+        "PRINSEQ can be used to filter, reformat, or trim your genomic and metagenomic sequence data.",
+        "To process quality of sequences."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "perl"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/prinseq/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/prinseq/README.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does**\n\nPRINSEQ is a tool for easy and rapid quality control and data processing of metagenomic and metatranscriptomic datasets.\nThis tool allow to process the sequences with filtering and trimming.\nMore information on `PRINSEQ manual <http://prinseq.sourceforge.net/manual.html>`_.\n\n-----\n\n**Input**\n\nThe input file is sequence file in fastq format (sequences and quality)::\n\n    @HWI-M00234:263:000000000-ADM55:1:1101:7508:4067 1:N:0:ATCACG\n    GGTGCACTAGGATCGTAGTTGGCTACTTTCCCGTTTTCAATGTATACGCAAGGTACACGGTCAGCGGT\n    +\n    CCCCCGFGED8DDCAFDAEE9DFGGGG9CFAFFCC@@CFGFGGCGFGG>GGGFFGDGEFFEFG8>4GF\n\n-----\n\n**Parameters**\n\nThe parameters are numerous in PRINSEQ given the wanted treatments.\n\nSeveral filter treatments are proposed:\n\n  - Filters based on sequence length\n  - Filters based on quality score\n  - Filters based on base content\n\nAnd several trimming treatments eliminate sequence parts:\n\n  - Trim of ends\n  - Trim of tails\n  - Trim based quality score\n\nAll these treaments can be customed using proposed parameters.\n\n-----\n\n**Output**\n\nThe output file is a sequence file with sequences and quality from input file\nwhich have undergone filter and trimming.\n    \n    "
+        }
+      ],
+      "license": [
+        {
+          "name": "GPLv3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c829d010e2f3aa0b3b887d"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://prinseq.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:27:15.307202+00:00",
+      "content": "PRINSEQ.\n**PR**\neprocessing and\n**IN**\nformation of\n**SEQ**\nuence data.\n### 11 / 2013\n**Release of lite version 0.20.4:**\nFixed error caused by empty lines at the end of paired-end datasets. Restricted sequences in graph data complexity statistics output to 1000bp to keep the .gd files small for inputs with very long sequences (e.g. whole genomes).\n### 03 / 2013\n**Release of lite version 0.20.3:**\nFixed issue of incorrect duplicate counts when a sequence is both an exact duplicate and reverse complement exact duplicate of another sequence.\n### 01 / 2013\n**Release of lite version 0.20.2:**\nAdded support for STDOUT output to paired-end processing.\n**Release of lite version 0.20.1:**\nFixed issue with FASTA inputs that caused the program to exit.\n**Release of web version 0.20.1:**\nRelease of web version files to run the web version on a local machine.\n### 12 / 2012\n**Release of lite version 0.20:**\nFixed depricated use of 'defined' on aggregates. Added options \"trim_left_p\" and \"trim_right_p\" to trim reads by a percentage value in addition to options that trim by number of nucleotides. Added option \"stats_assembly\" to report N50, N90, etc contig size in the standalone version's summary statistics output. Added support for paired-end data (new options \"fasta2\" and \"fastq2\").\n**Release of graphs version 0.6:**\nAdded support for paired-end data.\n### 11 / 2012\n**There was an attack on our servers this week**\nand we had to switch to the backup server. Data on the backup server is about 2 weeks out of date, which means that data you uploaded is most likely not available. There is not much we can do until Sunday (the servers need to be examined by the IT guys).\n### 09 / 2012\n**Release of lite version 0.19.5:**\nFixed issue of incorrect quality trimming with arguments \"min\" and \"max\" for option -trim_qual_type.\n**Release of lite version 0.19.4 and graphs version 0.5.1:**\nFixed issues related to the use of qw() in loops for Perl version 5.14+ (thanks to Evan Staton for pointing out the issue and providing the link with details:\n[http://search.cpan.org/~jesse/perl-5.14.0/pod/perldelta.pod#Use_of_qw(...)_as_parentheses](http://search.cpan.org/~jesse/perl-5.14.0/pod/perldelta.pod#Use_of_qw%28...%29_as_parentheses)\n). Fixed issue with 5'/3' duplicate removal that forced option -exact_only (thanks to Stephanie Pierson for reporting the issue). Fixed issue with missing duplicate statistics in graph data output if -derep or -graph_stats was not specified. Suppressed output of PCA module when generating PCA plots.\n### 06 / 2012\n**Release of lite version 0.19.3:**\nAdded new output file option to keep track of sequence identifier renaming (option -seq_id_mappings). Fixed trim_qual_rule parameter listed twice in the log file. Fixed issue with sequences of length 3bp when calculating DUST scores. Fixed issue with exact_only parameter check.\n### 05 / 2012\n**Release of lite version 0.19.2:**\nIncreased memory efficiency for graph data calculation on big input files.\n**Release of lite version 0.19.1:**\nFixed rounding issue in sequence complexity calculation.\n**Release of lite version 0.19 and graphs version 0.5:**\nAdded check for counts of filtered sequence to report when no sequences were filtered. Optimized dinucleotide calculation (~400% faster), sequence complexity calculation (~80% faster) and quality filtering and trimming (~90% faster when both filtering and trimming). Added option (-graph_stats) to select what statistics should be calculated and included in the graph_data file (useful if you e.g. do not need sequence complexity information, which requires a lot of computation). Added binned base quality data to graph data output (as generated in web version up to 0.17.4). Removed annotations from length distribution graph if standard deviation is zero.\n**Release of lite version 0.18.3:**\nFixed phred64 scaling issue for graph data outputs (thanks to Komal Jain for pointing out the issue).\n### 04 / 2012\n**Release of lite version 0.18.2:**\nFixed typo in selection of graph data elements that resulted in missing quality data (since version 0.18).\n**Release of lite version 0.18.1 and graphs version 0.4.1:**\nFixed missing zero count for Ns when generating graphs data file. Fixed duplication count table output for HTML report.\n**Release of lite version 0.18 and graphs version 0.4:**\nAdded options for web version processing (lite+graphs).Added custom parameter processing (same as already available in web version). Added option to input parameters saved in a file (lite). Fixed issue with output to STDOUT for \"-out_format 4\" option. Added counts by type for filtered sequences to verbose output (lite). Updated layout of HTML report to match web version and to use less colors to reduce printing costs and increase readability (graphs).\n**Release of web version 0.18:**\nFixed issue with spaces and parenthesis in filename when compressing files. Switched from Sencha to JQuery for front-end javascript. New web frontend fully\nrelying on lite and graphs Perl scripts (all further lite and graphs updates will automatically apply to the web version). For feedback on the new front-end, please send an email or use the feedback option (click button on the right).\n### 02 / 2012\n**Release of lite version 0.17.4:**\nFixed issue with MID tag output when using the -graph_data option.\n### 01 / 2012\n**Release of lite version 0.17.3:**\nFixed issue with non-exact duplicate removal that caused incorrect out_bad files (filtered out outputs) introduced in last version.\n**Release of lite version 0.17.2:**\nFixed issue with non-exact duplicate removal when graph data and data processing is performed at the same time.\n### 12 / 2011\n**Release of lite version 0.17.1 and graphs version 0.3:**\nAdded support for tag sequence check to the HTML output.\n### 11 / 2011\n**Release of lite version 0.17 and graphs version 0.2:**\nAdded error message if statistics and graph data are generated at the same time. Prevented generation of graphs for missing data that might otherwise generate errors. Prevent the use of -stats outputs when generating graphs data. Added example data for prinseq-graphs. Fixed issue with filenames containing a non-alphanuerical sign after the period sign (thanks to Marmaduke for pointing out the issue). New option -no_qual_header allows to reduce the file size of FASTQ files by preventing any header information output for the quality data. New option -derep_min to specify the duplication threshold (e.g. only filter sequences that occur more than 5 times).\n### 09 / 2011\n**Release of web version 0.16.1:**\nFixed issue with mean and max quality score rule for trimming and changed trim \"until\" to \"while\" (web only, lite version is not affected).\n**Release of version 0.16:**\nCheck if sequence qualities are in Phred+64 format, if specified. Added the reporting of errors during processing of data. Multiple output formats are now supported (prinseq-lite). Extended the input format from ACGTN to full nucleic acid ambiguity code (ACGTURYKMSWBDHVNX-). Allow processing of amino acid sequences (prinseq-lite). Replace option -si13 with -phred64 to specify input files in Phred+64 format. New options to generate graphs in standalone lite version (using prinseq-graphs.pl or online form).\n**Release of version 0.15.1:**\nFixed problem with dots in directory names (prinseq-lite). Fixed problem with trimming from left of reads that are shorter than the specified trim length. Fixed error in calculation of Phred quality scores for Solexa/Illumina 1.3+ data.\n### 06 / 2011\n**Release of version 0.15:**\nNew file input by URL (web version). Corrected typo in regex (missing \\ before s*) and sequence id hash value (was seqi_d instead of seq_id). Added quality score scaling for Solexa/Illumina 1.3+ data. New option to trim poly-N tails. New option to read from STDIN and write to STDOUT (lite version). Adjusted graph labels for datasets with more than 1 million reads (web version).\n### 05 / 2011\n**Release of version 0.14.4:**\nFixed warnings in tag sequence function. Corrected line break possition in output format for QUAL files. Fixed warnings for quality trimming from the 3'-ends (lite version).\n### 04 / 2011\n**Release of version 0.14.2:**\nFixed issue of file format check with non-Unix line breaks causing misidentification of FASTQ files. Fixed warning when trimming and dereplicating.\n### 03 / 2011\n**Release of version 0.14:**\nAdded status report for writing data after duplicate removal and added number of bases and mean length to output summary statistics in verbose and log mode (lite version). Modified data processing to allow larger files and higher compressed input files that previously caused callback timeout (web version). Fixed warning when out_good or out_bad is set to null and of renaming sequence identifiers when additionally removing read duplicates.\n### 02 / 2011\n**Release of version 0.13:**\nFixed issue with leading spaces in first quality score. Added length check that ensures that the number of bases matches the number of quality scores. (This also ensures that each sequence has quality scores, if a QUAL file is provided as input.)\n**Release of version 0.12:**\nFixed issue when sequences are 3bp or shorter that caused a division by zero and incorrect DUST complexity scores. Added -log option to generate a log file with the used command and basic input/output statistics (lite version). Fixed renaming issue for duplicate removal (lite version). Fixed issue for sequences with a single base and a quality score of 0.\n### 01 / 2011\n**Release of version 0.11:**\nImproved tag sequence probability estimation with additional check for MID tags (454 GSMIDs and RLMIDs) and report of MID sequence if found. Visualization for odds ratios to easily identify over- and under-represented dinucleotides (web version only). Added table with minimum and maximum complexity values and the respective sequece to the web version.\n**Release of version 0.10:**\nCorrected typos in option description and user interface. Fixed bug when both output options out_good and out_bad are set to \"null\" in standalone version. Added summary statistics calculation for basic infos (stats_info), length (stats_len), dinucleotide odds ratios (stats_dinuc), tag probabilities (stats_tag), sequence duplicates (stats_dupl), ambiguous base N (stats_ns) and all together (stats_all) to the standalone version. See \"Manual\" for details on the new options.\n### 12 / 2010\n**Release of version 0.9:**\nFixed parameter loading for JSON data. Fixed ID type in sequence complexity method. Changed order of tail trimming and quality trimming. Fixed 3'-end tail trimming bug. Extended documentation and verbose print output of lite-version. Added option to prevent output generation of certain files to lite-version. Fixed issue of maximum number of sequences in combination with duplicate removal. Fixed missing quality trimming in trimming of sequence to fixed length. Fixed GC content range filtering. Changed integer to float for percentage value filtering. Removed debugging output. Forced single line output for FASTQ format.\n### 11 / 2010\n**Release of version 0.8:**\nUse JSON to manage parameters on server and user site. Added mean and standard deviations to length and GC content plot to guide choice of minimum and maximum values. Added example data.\n### 10 / 2010\n**Release of version 0.7:**\nAdded dinucleotide odds ratio calculation and PCA plots including several viral and microbial metagenomes. Add sequence complexity plots and filters using DUST and entropy methods. Reorganize input counts and input info to merge into single table. Add tables with counts to most plots. Add percentage for sequence numbers.\n**Release of version 0.6:**\nUse Cairo graphics library to generate graphics. Added parameter management functionality and pre-defined parameter sets. Separate duplication plot into separate plot and add reverse complement counts. Add two plots to show duplication level and number of duplicate counts. Use box-plots for quality scores.\n**Release of version 0.5:**\nSwitched to ExtJS for web-interface. Change progress bars and other functionality to JS. Use bi-histograms for duplicate identification in GC content and length distribution plots. Only show graphs when there are values to plot to reduce load on user site. Added sequence quality scores plot and filter functionality.\n### 09 / 2010\n**PRINSEQ release 0.4:**\nRemoved rarely used information shown in \"Input stats\". Added base frequencies at sequence ends and tag sequence probability for tag sequence check. Added line width formatting option for FASTA (and QUAL) output. Use binning for datasets with long sequences.\n**PRINSEQ release 0.3**\nincluding more information to \"Reformat Options\" field for renaming sequence ids, automatic removal of spaces, \">\", and quotes from sequence ids before renaming. Fixed issue with saving \"0\" values instead of default values into parameters file and \"division by 0\" when calculating 1/length for sequence fractions. PRINSEQ now automatically removes space and dash from sequences when parsing the input data. Added function to convert base U to T for RNA input and DNA output files."
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fprinseq%2Fprinseq%2F0.20.4",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:27:17.561770+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    },
+    {
+      "url": "https://sourceforge.net/projects/prinseq",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T18:27:21.170951+00:00",
+      "project_metadata": {
+        "description": "A bioinformatics tool to PRe-process and show INformation of SEQuence data. The tool is written in Perl and can be helpful if you want to filter, reformat, or trim your sequence data. It also generates basic statistics for your sequences.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/prinseq/activity/",
+              "/p/prinseq/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fprinseq%2F"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 3.0 (GPLv3)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow PRINSEQ\nPRINSEQ Web Site",
+            "hrefs": [
+              "http://prinseq.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof PRINSEQ!",
+            "hrefs": [
+              "/projects/prinseq/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nLanguages\nEnglish\nIntended Audience\nEnd Users/Desktop, Healthcare Industry, Science/Research\nUser Interface\nCommand-line, Console/Terminal, Web-based\nProgramming Language\nPerl\nRelated Categories\nPerl Bio-Informatics Software\nRegistered\n2010-04-08",
+            "hrefs": [
+              "/directory/perl/",
+              "/directory/bio-informatics/perl/"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/prinseq/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:27:23.716439+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nprinseq\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nprinseq\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nprinseq\n:\n<\ntag\n>\n(see\n[prinseq/tags](https://quay.io/repository/biocontainers/prinseq?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/prinseq/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/prinseq/README.html)"
+    }
+  ]
+}

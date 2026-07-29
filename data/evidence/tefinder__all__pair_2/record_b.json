@@ -1,0 +1,68 @@
+{
+  "case_id": "tefinder__all__pair_2",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/te_finder/cmd/1.0.1+galaxy1,toolshed/te_finder/cmd/1.0.1+galaxy1",
+    "data": {
+      "name": "te_finder",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.1+galaxy1"
+      ],
+      "label": [
+        "TEfinder"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Transposable element insertions finder."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n        \r\n        A bioinformatics tool for detecting novel transposable element insertions\r\n\r\n        Authors: Vista Sohrab & Dilay Hazal Ayhan\r\n\r\n        TEfinder uses discordant reads to detect novel transposable element insertion events in paired-end sample sequencing data.\r\n\r\n        **Output files**::\r\n\r\n            TE_insertions.bed contains identified TE insertion events in sample (in the final column, FILTER attribute with \"PASS\" refers to high confidence insertion events while instances labeled as \"in_repeat\", \"weak_evidence\", \"strand bias\" or a combination of these three labels indicate less confident insertion events)\r\n            \r\n            TE_insertions.gtf is provided with the same information as the BED file if using -out GTF\r\n            \r\n            DiscordantReads.bam contains all discordant reads that have been identified based on the TEs of interest that have been submitted to TEfinder\r\n\r\n        **Note**::\r\n\r\n            Modifying the maximum TSD length (-k) could be useful if there is an unexpected number of insertion events identified with the default parameter. The optimal maximum TSD length can vary across datasets.\r\n            Modifying the fragment insert size (-fis) based on the sequencing library preparation can be useful.\r\n\r\n        \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e6c2e34737f09779337206"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

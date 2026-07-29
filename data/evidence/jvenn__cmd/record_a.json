@@ -1,0 +1,133 @@
+{
+  "case_id": "jvenn__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/jvenn/cmd/None",
+    "created_at": "2025-04-02T12:56:04.649233",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:58:53.905724",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/jvenn/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "jvenn",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "jvenn"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioinfo.genotoul.fr/jvenn/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Plug-in for the jQuery Javascript library. It is an integrative tool for comparing lists with Venn Diagrams."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://jvenn.toulouse.inra.fr/app/index.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://jvenn.toulouse.inra.fr/app/usermanual.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "support.genopole@toulouse.inra.fr",
+          "maintainer": false,
+          "url": "http://bioinfo.genotoul.fr/jvenn/index.html",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data visualisation",
+          "uri": "http://edamontology.org/topic_0092"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8286c10e2f3aa0b3b7c29"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/jvenn/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://bioinfo.genotoul.fr/jvenn/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:22.198021+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://jvenn.toulouse.inra.fr/app/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:24.727388+00:00",
+      "content": "# jvenn\n**jvenn**\nis a plug-in for the\n[jQuery](http://www.jquery.com/)\nJavascript \n\t\t\t\tlibrary. It is a flexible tool, based upon the venny tool first developed by J.C Oliveros (Oliveros, J.C (2007)\n[VENNY](http://bioinfogp.cnb.csic.es/tools/venny/index.html)\n, An integrative tool for \n\t\t\t\tcomparing lists with Venn Diagrams). Key features:\n* handles up to 6 classes venn diagram,\n* allows to display Edwards-Venn diagram,\n* is easily integrable within your own web site,\n* allows to provide the data from 3 different ways (lists/intersection counts/count lists),\n* control the click callback function,\n* provides statistic charts based on input data,\n* search for elements,\n* exports the venn diagram to PNG and SVG,\n* exports lists to CSV.\nHow to cite\n###### Philippe Bardou, Jérôme Mariette, Frédéric Escudié, Christophe Djemiel and Christophe Klopp. jvenn: an interactive Venn diagram viewer.\n\t\t\t  \t    BMC Bioinformatics 2014, 15:293 doi:10.1186/1471-2105-15-293    -[Abstract/FREE Full Text](http://www.biomedcentral.com/1471-2105/15/293)"
+    },
+    {
+      "url": "http://jvenn.toulouse.inra.fr/app/usermanual.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:26.686244+00:00",
+      "content": "#### How to provide list(s) of element(s)\nOn the right side of the example page, two tabs are available:\n* **\"Paste lists\":**fill textareas with your own data (**warning:**one element per \n\t\t\t\t    \t\t\tline!).\n\t\t\t\t    \t\t\tIf the same item is given multiple times, this one will be considered only once.You can also customize the list labels using the text field on the top of each textarea.\n\t\t\t\t    \t\t\tThe length of the name is limited at 11 characters.\n* **\"Upload lists\":**define upload parameters, such as field separator, header line,\n\t\t\t\t    \t\t\tand browse files on your computer to select one text delimited file (**warning:**each line\n\t\t\t\t    \t\t\tmust have the same number of fields!).\n\t\t\t\t    \t\t\tIf the same item is given multiple times in a specific column, this one will be considered\n\t\t\t\t    \t\t\tonly once.\n#### Two display modes: classic and Edwards\nThe default value is 'classic' to output a classical venn diagram. If you want an Edwards-Venn\n\t\t\t\t    diagram representation, just select 'edwards' using the drop-down list. Available values are: 'classic' and 'edwards'.\n#### Highlighting intersections\nWhen you point an intersection count, all list(s) sharing it are highlighted.\n#### Question mark\nFor all diagrams, when the intersection count size exceeds the allowed space, the value is substituted by a question mark.\n\t\t\t\t  \tThe real value pops-up on mouseover.\n#### Click function\nTo display the specific or shared element(s) click on the intersection numbers. The linked elements are listed in the\n\t\t\t\t  \ttextarea below the jvenn diagram.\nBy clicking on the top right icon you can export:\n* the venn diagram as a PNG file\n* the venn diagram as a SVG file\n* the intersection table as a CSV file\nFill the input field on the top of the page to search for an element (case sensitive). Three different status are possible:\n* **found**only one element matched, the corresponding intersection is then highlighted\n* **not found**no element matched, all intersections are faded out\n* **ambiguous**two or more elements matched, keep on searching...\nIf you provide more than 3 lists a switch button panel is available. Use it to focus on the intersection of interest.\n\t\t\t\t  \tMoreover, to enhance the figure’s readability on the classical six lists Venn graphic, it was decided\n\t\t\t\t\tnot to present all the values and to link some areas to their figures using lines. This\n\t\t\t\t\tstill did not permit to show all figures, use the switch button panel to display it.\n**Warning:**\nhaving one switch botton on disable all other interaction with the diagram."
+    }
+  ]
+}

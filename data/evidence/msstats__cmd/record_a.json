@@ -1,0 +1,259 @@
+{
+  "case_id": "msstats__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/msstats/cmd/None",
+    "created_at": "2025-04-02T12:04:42.622083",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:18:08.722598",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/msstats/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "msstats",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MSstats"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.msstats.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Statistical tool for quantitative mass spectrometry-based proteomics."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Expression data",
+            "uri": "http://edamontology.org/data_2603"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "MaxQuant APL peaklist format",
+          "uri": "http://edamontology.org/format_3714",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Expression data",
+            "uri": "http://edamontology.org/data_2603"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Expression data",
+            "uri": "http://edamontology.org/data_2603"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Statistical estimate score",
+            "uri": "http://edamontology.org/data_0951"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Expression data",
+            "uri": "http://edamontology.org/data_2603"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Plot",
+            "uri": "http://edamontology.org/data_2884"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PDF",
+          "uri": "http://edamontology.org/format_3508",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Heat map",
+            "uri": "http://edamontology.org/data_1636"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://msstats.org/msstats-2/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ovitek",
+          "email": "ovitek@purdue.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "webmaster@ms-utils.org",
+          "maintainer": false,
+          "url": "http://ms-utils.org/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein quantification",
+          "uri": "http://edamontology.org/operation_3630"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical modelling",
+          "uri": "http://edamontology.org/operation_3664"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data handling",
+          "uri": "http://edamontology.org/operation_2409"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Differential protein expression profiling",
+          "uri": "http://edamontology.org/operation_3741"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical inference",
+          "uri": "http://edamontology.org/operation_3658"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Formatting",
+          "uri": "http://edamontology.org/operation_0335"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plotting",
+          "uri": "http://edamontology.org/operation_3441"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Heat map generation",
+          "uri": "http://edamontology.org/operation_0531"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828e810e2f3aa0b3b8070"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/msstats/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.msstats.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:37:09.934624+00:00",
+      "content": "## Contributor Code of Conduct\nAs contributors and maintainers of MSstats project, we pledge to follow\n[the Carpentry Code of Conduct](https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html)\n.\nInstances of abusive, harassing, or other unacceptable behavior may be reported by following our\n[reporting guidelines](https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html#reporting-guidelines)\n."
+    },
+    {
+      "url": "http://msstats.org/msstats-2/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:37:14.515549+00:00",
+      "content": "# Tools for protein significance analysis in DDA,SRM and DIA proteomic experiments for label-free workflows or workflows with stable isotope labeled reference\nMSstats, an R package in Bioconductor, supports protein significance analysis for statistical relative quantification of proteins and peptides in global, targeted and data-independent proteomics. It handles shotgun, label-free and label-based (universal synthetic peptide-based) SRM (selected reaction monitoring), and SWATH/DIA (data independent acquisition) experiments. It can be used for experiments with complex designs (e.g. comparing more than two experimental conditions, or a time course). MSstats provides functionalities for three types of analysis: 1) Data processing and visualization 2) Model-based statistical analysis, in particular testing for differential protein abundance between condition and estimation of protein abundance in individual biological samples or conditions on a relative scale 3) Model-based calculation of a sample size for a future experiment, while using the current dataset as a pilot study for variance estimation. The statistical analysis is based on a family of linear mixed-effects models.\n## Documentation\n[MSstats_v4.6.3_manual](https://msstats.org/msstats-2/msstats_v4-6-3_manual-1/)\n(A new option for feature selection is updated in the manual)\n[Information about the most recent MSstats in Bioconductor](https://bioconductor.org/packages/release/bioc/html/MSstats.html)\n[Tutorial for MSstats as external tool in Skyline](https://msstats.org/?smd_process_download=1&download_id=947)\n[R script for example data in MSstats](https://msstats.org/?smd_process_download=1&download_id=121)\n_[Known issues and proposed solutions](https://msstats.org/?smd_process_download=1&download_id=107)_\n## Installation\n##### From Bioconductor: MSstats\nMSstats 4.2.0 (Bioconductor version : Release 3.14, R version >= 4.1)\nType the following in R console window\nif (!requireNamespace(\"BiocManager\", quietly = TRUE))\n    install.packages(\"BiocManager\")\n\nBiocManager::install(\"MSstats\")\nlibrary(MSstats)\n##### From GitHub: MSstats\nMSstats Bioconductor development version :\n[link](https://github.com/Vitek-Lab/MSstats)\nThe development version of the package MSstats is the most recent and is available here. The versioning of the main package is updated twice a year, to synchronize with the Bioconductor release.\n##### For use via Skyline external tool\nTo use MSstats via a graphical user interface, as an external tool in Skyline, please see the info\n[here](https://skyline.gs.washington.edu/labkey/skyts/home/software/Skyline/tools/toolDetails.view?name=MSstats)\n. (\n_[known issues and proposed solutions](https://msstats.org/?smd_process_download=1&download_id=129)_\n)\nMore datasets including data, R script and output are available in\n[MSstats material github](https://github.com/MeenaChoi/MSstats_material/tree/master/example%20dataset)\n.\n## Maintainers\n* Meena Choi,  Genentech\n* Mateusz Staniak,  University of Wrocław\n### Citing MSstats\n### List of citations\nMSstats has been cited the the following manuscripts.\n[Link](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12842196201728191120)"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "case_id": "alexaseq__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/alexa-seq/script/None",
+    "created_at": "2025-04-02T11:34:20.517095",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:51:56.682446",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/alexa-seq/script/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "alexa-seq",
+      "type": "script",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "ALEXA-Seq"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.alexaplatform.org/alexa_seq/downloads.htm"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Alternative Expression Analysis by massively parallel RNA sequencing."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://www.alexaplatform.org/alexa_seq/source_code/ALEXA-Seq_Manual_v.1.17.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Malachi Griffith",
+          "email": "malachig@bcgsc.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Marco A. Marra",
+          "email": "mmarra@bcgsc.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA splicing",
+          "uri": "http://edamontology.org/topic_3320"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq quantification",
+          "uri": "http://edamontology.org/operation_3800"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a8f2d3b8acd1a2f9b9d1"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/alexa-seq/script/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.alexaplatform.org/alexa_seq/downloads.htm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:00:12.907703+00:00",
+      "content": "Source code\nCurrent version: 1.17\nUser Manual:\n[ALEXA-Seq_Manual_v.1.17.pdf](source_code/ALEXA-Seq_Manual_v.1.17.pdf)\nLinux Installation Manual:\n[ALEXA-Seq_LinuxInstall_v.1.17.pdf](source_code/ALEXA-Seq_LinuxInstall_v.1.17.pdf)\nChange Log:\n[CHANGELOG.txt](source_code/CHANGELOG.txt)\nTarball\nDownload directly from here:\n[ALEXA_Seq_v.1.17.tar.gz](source_code/ALEXA_Seq_v.1.17.tar.gz)\nSourceForge\nYou can also obtain the current version (as well as old versions) from SourceForge.net:\n[ALEXA-Seq at SourceForge](http://sourceforge.net/projects/alexa-seq/)\nSubversion\nIf you have svn installed, you can checkout the code directly from our subversion repository.  For example:\ncd /home/user/\nsvn checkout https://svn.bcgsc.ca/public/ALEXA_Seq/tags/ALEXA_Seq_v.1.17/ alexa_seq\nVirtual Machines\nFinally, you can download the code installed into a VMware Virtual Machine (VM).  These VMs include the source code and all dependencies and tools needed for the analysis.\n\t\t\t\t\t\t\t\tThe VM can be booted from a Mac, Windows or Linux desktop.  It will run as a self-contained 'guest' operating system within a window \n\t\t\t\t\t\t\t\ton your 'host' system.  To use the VM you will need to download and install a VMware player.  \n\t\t\t\t\t\t\t\tThere are several free options, or you can buy VMWare workstation (for Windows/Linux) or VMware Fusion (for Mac).\n\t\t\t\t\t\t\t\tUsing the player, you can configure the number of CPUs and amount of memory used by the Virtual Machine.\n\t\t\t\t\t\t\t\tIn addition to the player, the VM will run on the following VMware platforms: ACE, ESX, Fusion, Server, and Workstation.\n\t\t\t\t\t\t\t\tFurthermore, these VMs are compatible with public and private 'Cloud' computing services:\n[vCloud](http://www.vmware.com/products/vcloud/)\n,\n[vSphere](http://www.vmware.com/products/vsphere/)\n,\n[vCenter](http://www.vmware.com/products/vcenter/)\n. \n\t\t\t\t\t\t\t\tOur VMs were created and tested with VMware Workstation 7.1 on a Windows XP system with 2 CPUs and 4 Gb of memory (2.5 Gb available to the VM).  \n\t\t\t\t\t\t\t\tThey can be configured to use up to 8 CPUs/Cores, 32 Gb of memory, and 2 Tb of disk space from the host system.\nVirtual Machine Players (links to external websites open in a new window or tab):\nVMware Player (free):\n[For Windows](http://downloads.vmware.com/d/info/desktop_downloads/vmware_player/3_0)\n|\n[For Linux](http://downloads.vmware.com/d/info/desktop_downloads/vmware_player/2_5)\nVMware Fusion (free 30 day trial):\n[For Mac](http://vmware.com/download/fusion/)\nVMware Workstation (free 30 day trial):\n[For Windows or Linux](http://downloads.vmware.com/d/info/desktop_downloads/vmware_workstation/7_0)\nALEXA-Seq Virtual Machine Downloads:\nFor 32-bit Host:\n[ALEXA-Seq 32-bit v.1.12b.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/ALEXA-Seq_32-bit_v.1.12b.tar.gz)\n(1.8 Gb) |\n[ALEXA-Seq 32-bit v.1.12b.zip](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/ALEXA-Seq_32-bit_v.1.12b.zip)\n(1.8 Gb)\nFor 64-bit Host:\n[ALEXA-Seq 64-bit v.1.12b.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/ALEXA-Seq_64-bit_v.1.12b.tar.gz)\n(1.9 Gb) |\n[ALEXA-Seq 64-bit v.1.12b.zip](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/ALEXA-Seq_64-bit_v.1.12b.zip)\n(1.9 Gb)\nNote: This latest version of the VM (v.1.12) incorporates many performance improvements and a more simplified \n\t\t\t\t\t\t\t\tprocess for running the demonstration analysis.  It has been tested successfully from start to finish on a Windows XP machine with 2Gb of memory allocated to the VM.\nNote: You must select the version that matches your CPU(s).  Unless your computer is more than 2-3 years old it is very likely to be 64-bit.  If you select\n\t\t\t\t\t\t\t\tthe wrong version it may fail to boot properly.\nFor a brief visual introduction to the VM, check out some\n[screenshots](http://www.flickr.com/photos/d4rkst4r7/sets/72157624596260852/)\nor the\n[slideshow](http://www.flickr.com/photos/d4rkst4r7/sets/72157624596260852/show/)\nStep by step instructions:\n1.) Download and install one of the player options described above (the following assumes VMware player)\n2.) Download the ALEXA-Seq virtual machine.  Pick the 32-bit or 64-bit to match your system\n3.) Unpack the archive.  Use 'tar -zxvf ArchiveName.tar.gz' for Linux or Mac and\n[7-Zip](http://www.7-zip.org/)\nfor Windows.\n4.) Start VMware player and select 'Open Virtual Machine' from the 'File' menu.\n5.) Browse to where you unpacked the ALEXA-Seq VM, select 'ALEXA-Seq XX-bit.vmx', and select 'Open'.\n6.) Select 'Edit virtual machine settings' to modify the number of CPUs and amount of memory used.\n7.) When ready, select 'Play virtual machine'.  The system will now boot inside a window.\n8.) To toggle full screen mode press: 'Ctrl+Alt+Enter'.\n9.) See the user manual for username and password:\n[ALEXA-Seq_Manual_v.1.17.pdf](source_code/ALEXA-Seq_Manual_v.1.17.pdf)\n10.) If the screen resolution does not seem correct, adjust it: System -> Preferences -> Screen Resolution\n11.) Open the file 'DEMO.txt' on the desktop for a demonstration.\nVirtual Machine Demonstration and System Requirements:\nThe demonstration described in DEMO.txt involves analyzing a test dataset of several million paired reads (~4 million 2x42-mers) corresponding to MIP101 and MIP/5FU\n\t\t\t\t\t\t\t\thuman colorectal cancer cell lines.  The purpose of this demostration is to illustrate the analysis steps on a small dataset that can be analyzed quickly on a\n\t\t\t\t\t\t\t\tmodest system.  The analysis requires alignment to human reference genome sequences and involves the creation of large temporary files.\n\t\t\t\t\t\t\t\tYour system should have 20-30 Gb of free disk space.  Since the VM is self-contained, when you are done testing, simply delete the directory containing the VM to\n\t\t\t\t\t\t\t\tfree this disk space.  We tested the VM demonstration on several Windows and Mac computers. Using 2 CPUs and 2 Gb of memory the demonstration analysis should complete \n\t\t\t\t\t\t\t\tis less than 24 hours.\nDatabase Schema\nTo assist in the identification of alternative expression events by massively parallel RNA sequence data, we developed the 'ALEXA-Seq' annotation database.\n\t\t\t\t\t\t\t\tBriefly, this database defines expression �features� that can be informative of alternative expression events such as exon skipping, alternative exon boundary usage, \n\t\t\t\t\t\t\t\tinclusion of cryptic exons, intron retention, etc.  For the human genome (build 36 / hg18), \n\t\t\t\t\t\t\t\ta total of ~3.8 million such features were defined.  Each feature was annotated with information describing its size, repeat content, protein coding content, \n\t\t\t\t\t\t\t\tmRNA/EST sequence support, cross-species conservation (by examining EST/mRNA alignments from other species), etc. and assigned a descriptive feature name.  A detailed description of the values defined for each feature \n\t\t\t\t\t\t\t\tcan be downloaded:\n[ALEXA Seq Schema Description](data/ALEXA_Seq_Schema_Description.htm)\n.  For further details refer to\n[Griffith et al.](../acknowledge.htm)\n.\n\t\t\t\t\t\t\t\tDownload a database for your species of interest or request a custom database below.\nALEXA-Seq annotation databases available for download\nALEXA_dm_54_54b (Fly)\n<http://may2009.archive.ensembl.org/Drosophila_melanogaster/Info/Index>\nSpecies:\n_Drosophila melanogaster_\nCommon name: Fruit Fly\nSource EnsEMBL Database:\n[drosophila_melanogaster_core_54_54b](http://may2009.archive.ensembl.org/Drosophila_melanogaster/Info/Index)\nTotal features: 534,061 (23% known, 77% predicted, 20% EST/mRNA supported, 1% conserved)\nTotal sequence bases: 134 million (80% unmasked, 17% coding)\nFeature statistics:\n[Stats_dm_54_54b.xls](data/Stats_dm_54_54b.xls)\nDownload annotation database (146 Mb):\n[dm_54_54b.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/dm_54_54b.tar.gz)\nALEXA_dr_57_8c (ZebraFish)\n<http://mar2010.archive.ensembl.org/Danio_rerio/Info/Index>\nSpecies:\n_Danio rerio_\nCommon name: Zebrafish\nSource EnsEMBL Database:\n[danio_rerio_core_57_8c](http://mar2010.archive.ensembl.org/Danio_rerio/Info/Index)\nTotal features: 2,827,336 (14% known, 84% predicted, 10% EST/mRNA supported, 5% conserved)\nTotal sequence bases: 1.4 billion (47% unmasked, 2.5% coding)\nFeature statistics:\n[Stats_dr_57_8c.xls](data/Stats_dr_57_8c.xls)\nDownload annotation database (1.1 Gb):\n[dr_57_8c.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/dr_57_8c.tar.gz)\nALEXA_gg_54_2l (Chicken)\n<http://may2009.archive.ensembl.org/Gallus_gallus/Info/Index>\nSpecies:\n_Gallus gallus_\nCommon name: Chicken\nSource EnsEMBL Database:\n[gallus_gallus_core_54_2l](http://may2009.archive.ensembl.org/Gallus_gallus/Info/Index)\nTotal features: 2,392,504 (14% known, 86% predicted, 9% EST/mRNA supported, 6% conserved)\nTotal sequence bases: 1.1 billion (84% unmasked, 2.3% coding)\nFeature statistics:\n[Stats_gg_54_2l.xls](data/Stats_gg_54_2l.xls)\nDownload ALEXA-Seq annotation database (871 Mb):\n[gg_54_2l.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/gg_54_2l.tar.gz)\nALEXA_hs_53_36o (Human - build36/hg18)\n<http://mar2009.archive.ensembl.org/Homo_sapiens/Info/Index>\nSpecies:\n_Homo sapiens_\nCommon name: Human\nSource EnsEMBL Database:\n[homo_sapiens_core_53_36o](http://mar2009.archive.ensembl.org/Homo_sapiens/Info/Index)\nTotal features: 3,814,043 (14% known, 86% predicted, 16% EST/mRNA supported, 9% conserved)\nTotal sequence bases: 3.0 billion (47% unmasked, 1.2% coding)\nFeature statistics:\n[Stats_hs_53_36o.xls](data/Stats_hs_53_36o.xls)\nDownload annotation database (2.1 Gb):\n[hs_53_36o.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_53_36o.tar.gz)\nDownload additional junction DBs (60mer-150mer):\n[exonJunctions](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_53_36o/exonJunctions/)\n|\n[exonBoundaries](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_53_36o/exonBoundaries/)\nALEXA_hs_55_37 (Human - build37/hg19)\n<http://jul2009.archive.ensembl.org/Homo_sapiens/Info/Index>\nSpecies:\n_Homo sapiens_\nCommon name: Human\nSource EnsEMBL Database:\n[homo_sapiens_core_55_37](http://jul2009.archive.ensembl.org/Homo_sapiens/Info/Index)\nTotal features: 4,639,589 (15% known, 85% predicted, 16% EST/mRNA supported, 8% conserved)\nTotal sequence bases: 4.3 billion (47% unmasked, 0.9% coding)\nFeature statistics:\n[Stats_hs_55_37.xls](data/Stats_hs_55_37.xls)\nDownload annotation database (2.8 Gb):\n[hs_55_37.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_55_37.tar.gz)\nALEXA_hs_57_37b (Human - build37/hg19)\n<http://Mar2010.archive.ensembl.org/Homo_sapiens/Info/Index>\nSpecies:\n_Homo sapiens_\nCommon name: Human\nSource EnsEMBL Database:\n[homo_sapiens_core_57_37b](http://Mar2010.archive.ensembl.org/Homo_sapiens/Info/Index)\nTotal features: 5,270,148 (14% known, 86% predicted, 16% EST/mRNA supported, 9% conserved)\nTotal sequence bases: 3.0 billion (46% unmasked, 1.2% coding)\nFeature statistics:\n[Stats_hs_57_37b.xls](data/Stats_hs_57_37b.xls)\nDownload annotation database (2.3 Gb):\n[hs_57_37b.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_57_37b.tar.gz)\nDownload additional junction DBs (60mer-150mer):\n[exonJunctions](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_57_37b/exonJunctions/)\n|\n[exonBoundaries](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_57_37b/exonBoundaries/)\nALEXA_hs_60_37e (Human - build37/hg19)\n<http://Nov2010.archive.ensembl.org/Homo_sapiens/Info/Index>\nSpecies:\n_Homo sapiens_\nCommon name: Human\nSource EnsEMBL Database:\n[homo_sapiens_core_60_37e](http://Nov2010.archive.ensembl.org/Homo_sapiens/Info/Index)\nTotal features: 5,692,563 (14% known, 86% predicted, 15% EST/mRNA supported, 8% conserved)\nTotal sequence bases: 3.0 billion (46% unmasked, 1.2% coding)\nFeature statistics:\n[Stats_hs_60_37e.xls](data/Stats_hs_60_37e.xls)\nDownload annotation database (2.3 Gb):\n[hs_60_37e.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_60_37e.tar.gz)\nDownload additional junction DBs (60mer-150mer):\n[exonJunctions](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_60_37e/exonJunctions/)\n|\n[exonBoundaries](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_60_37e/exonBoundaries/)\nALEXA_hs_65_37j (Human - build37/hg19)\n<http://Dec2011.archive.ensembl.org/Homo_sapiens/Info/Index>\nSpecies:\n_Homo sapiens_\nCommon name: Human\nSource EnsEMBL Database:\n[homo_sapiens_core_65_37j](http://Dec2011.archive.ensembl.org/Homo_sapiens/Info/Index)\nTotal features: 6,320,728 (14% known, 86% predicted, 15% EST/mRNA supported, 9% conserved)\nTotal sequence bases: 3.1 billion (46% unmasked, 1.2% coding)\nFeature statistics:\n[Stats_hs_65_37j.xls](data/Stats_hs_65_37j.xls)\nDownload annotation database (6.9 Gb):\n[hs_65_37j.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_65_37j.tar.gz)\nDownload additional junction DBs (60mer-150mer):\n[exonJunctions](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_65_37j/exonJunctions/)\n|\n[exonBoundaries](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/hs_65_37j/exonBoundaries/)\nALEXA_mm_54_37g (Mouse)\n<http://may2009.archive.ensembl.org/Mus_musculus/Info/Index>\nSpecies:\n_Mus musculus_\nCommon name: Mouse\nSource EnsEMBL Database:\n[mus_musculus_core_54_37g](http://may2009.archive.ensembl.org/Mus_musculus/Info/Index)\nTotal features: 3,313,018 (14% known, 86% predicted, 17% EST/mRNA supported, 7.6% conserved)\nTotal sequence bases: 2.6 billion (55% unmasked, 1.4% coding)\nFeature statistics:\n[Stats_mm_54_37g.xls](data/Stats_mm_54_37g.xls)\nDownload annotation database (1.9 Gb):\n[mm_54_37g.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/mm_54_37g.tar.gz)\nALEXA_mm_60_37m (Mouse)\n<http://Nov2010.archive.ensembl.org/Mus_musculus/Info/Index>\nSpecies:\n_Mus musculus_\nCommon name: Mouse\nSource EnsEMBL Database:\n[mus_musculus_core_60_37m](http://Nov2010.archive.ensembl.org/Mus_musculus/Info/Index)\nTotal features: 4,076,317 (14% known, 86% predicted, 16% EST/mRNA supported, 7.5% conserved)\nTotal sequence bases: 2.6 billion (55% unmasked, 1.4% coding)\nFeature statistics:\n[Stats_mm_60_37m.xls](data/Stats_mm_60_37m.xls)\nDownload annotation database (1.9 Gb):\n[mm_60_37m.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/mm_60_37m.tar.gz)\nDownload additional junction DBs (60mer-150mer):\n[exonJunctions](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/mm_60_37m/exonJunctions/)\n|\n[exonBoundaries](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/mm_60_37m/exonBoundaries/)\nALEXA_mm_65_37r (Mouse)\n<http://Dec2011.archive.ensembl.org/Mus_musculus/Info/Index>\nSpecies:\n_Mus musculus_\nCommon name: Mouse\nSource EnsEMBL Database:\n[mus_musculus_core_65_37r](http://Dec2011.archive.ensembl.org/Mus_musculus/Info/Index)\nTotal features: 4,076,317 (14% known, 86% predicted, 16% EST/mRNA supported, 7.5% conserved)\nTotal sequence bases: 2.6 billion (55% unmasked, 1.4% coding)\nFeature statistics:\n[Stats_mm_65_37r.xls](data/Stats_mm_65_37r.xls)\nDownload annotation database (1.9 Gb):\n[mm_65_37r.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/mm_65_37r.tar.gz)\nDownload additional junction DBs (60mer-150mer):\n[exonJunctions](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/mm_65_37r/exonJunctions/)\n|\n[exonBoundaries](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/mm_65_37r/exonBoundaries/)\nALEXA_pt_54_21k (Chimp)\n<http://may2009.archive.ensembl.org/Pan_troglodytes/Info/Index>\nSpecies:\n_Pan troglodytes_\nCommon name: Chimp\nSource EnsEMBL Database:\n[pan_troglodytes_core_54_21k](http://may2009.archive.ensembl.org/Pan_troglodytes/Info/Index)\nTotal features: 3,141,903 (14% known, 86% predicted, 15% EST/mRNA supported, 8% conserved)\nTotal sequence bases:  3.1 billion (46% unmasked, 1.0% coding)\nStatistics:\n[Stats_pt_54_21k.xls](data/Stats_pt_54_21k.xls)\nDownload annotation database (2.0 Gb):\n[pt_54_21k.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/pt_54_21k.tar.gz)\nALEXA_rn_54_34v (Rat)\n<http://may2009.archive.ensembl.org/Rattus_norvegicus/Info/Index>\nSpecies:\n_Rattus norvegicus_\nCommon name: Rat\nSource EnsEMBL Database:\n[rattus_norvegicus_core_54_34v](http://may2009.archive.ensembl.org/Rattus_norvegicus/Info/Index)\nTotal features: 3,203,902 (14% known, 86% predicted, 10% EST/mRNA supported, 10% conserved)\nTotal sequence bases: 2.7 billion (51% unmasked, 1.3% coding)\nFeature statistics:\n[Stats_rn_54_34v.xls](data/Stats_rn_54_34v.xls)\nDownload annotation database (1.8 Gb):\n[rn_54_34v.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/rn_54_34v.tar.gz)\nALEXA_sc_54_li (Yeast)\n<http://may2009.archive.ensembl.org/Saccharomyces_cerevisiae/Info/Index>\nSpecies:\n_Saccharomyces cerevisiae_\nCommon name: Baker's yeast\nSource EnsEMBL Database:\n[saccharomyces_cerevisiae_core_54_li](http://may2009.archive.ensembl.org/Saccharomyces_cerevisiae/Info/Index)\nTotal features: 29,361 (26% known, 74% predicted, 0% EST/mRNA supported, 0% conserved)\nTotal sequence bases: 12.3 million (97% unmasked, 73% coding)\nFeature statistics:\n[Stats_sc_54_li.xls](data/Stats_sc_54_li.xls)\nDownload annotation database (15 Mb):\n[sc_54_li.tar.gz](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/sc_54_li.tar.gz)\nDownload additional junction DBs (60mer-150mer):\n[exonJunctions](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/sc_54_1i/exonJunctions/)\n|\n[exonBoundaries](ftp://ftp03.bcgsc.ca/public/ALEXA/alexa_seq/sc_54_1i/exonBoundaries/)\nRequest an additional species or other custom annotation database\nIf you are interested in a particular species that is not included in the list above, you can download the source code and create it yourself. Or you can request the we generate it for your\n\t\t\t\t\t\t\t\tby\n[contacting us](../contact.htm)\n.  By default we create the exon-exon junction sequences with a length of 62 bases (suitable for 36 mer or greater reads). Before making a request, please\n\t\t\t\t\t\t\t\tfirst read the database schema description above to determine if the database would be useful for your analysis.  Also, we are limited to species annotated by EnsEMBL \n\t\t\t\t\t\t\t\t(current list of EnsEMBL species:\n[here](http://www.ensembl.org/info/about/species.html)\n).\nAcknowledgements\nEach species image above links directly to EnsEMBL.  These images were obtained from\n[www.ensembl.org](http://www.ensembl.org)"
+    },
+    {
+      "url": "http://www.alexaplatform.org/alexa_seq/source_code/ALEXA-Seq_Manual_v.1.17.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:00:16.029782+00:00",
+      "content": ""
+    }
+  ]
+}

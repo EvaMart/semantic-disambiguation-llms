@@ -1,0 +1,268 @@
+{
+  "case_id": "augur__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/augur/undefined/None",
+    "created_at": "2025-04-02T11:39:55.839815",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:58:12.039018",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/augur/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "augur",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Augur"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/neurorestore/Augur"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Cell type prioritization in single-cell data.\n\nAugur is an R package to prioritize cell types involved in the response to an experimental perturbation within high-dimensional single-cell data. The intuition underlying Augur is that cells undergoing a profound response to a given experimental stimulus become more separable, in the space of molecular measurements, than cells that remain unaffected by the stimulus. Augur quantifies this separability by asking how readily the experimental sample labels associated with each cell (e.g., treatment vs. control) can be predicted from molecular measurements alone. This is achieved by training a machine-learning model specific to each cell type, to predict the experimental condition from which each individual cell originated. The accuracy of each cell type-specific classifier is evaluated in cross-validation, providing a quantitative basis for cell type prioritization."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Cell biology",
+          "uri": "http://edamontology.org/topic_2229"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Validation",
+          "uri": "http://edamontology.org/operation_2428"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Neurite measurement",
+          "uri": "http://edamontology.org/operation_3450"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8333010e2f3aa0b3bb80d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/augur/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/neurorestore/Augur",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:51:32.943927+00:00",
+      "repo_metadata": {
+        "id": 229303836,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMjkzMDM4MzY=",
+        "name": "Augur",
+        "full_name": "neurorestore/Augur",
+        "private": false,
+        "owner": {
+          "login": "neurorestore",
+          "id": 58669058,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjU4NjY5MDU4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/58669058?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/neurorestore",
+          "html_url": "https://github.com/neurorestore",
+          "followers_url": "https://api.github.com/users/neurorestore/followers",
+          "following_url": "https://api.github.com/users/neurorestore/following{/other_user}",
+          "gists_url": "https://api.github.com/users/neurorestore/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/neurorestore/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/neurorestore/subscriptions",
+          "organizations_url": "https://api.github.com/users/neurorestore/orgs",
+          "repos_url": "https://api.github.com/users/neurorestore/repos",
+          "events_url": "https://api.github.com/users/neurorestore/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/neurorestore/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/neurorestore/Augur",
+        "description": "Cell type prioritization in single-cell data",
+        "fork": false,
+        "url": "https://api.github.com/repos/neurorestore/Augur",
+        "forks_url": "https://api.github.com/repos/neurorestore/Augur/forks",
+        "keys_url": "https://api.github.com/repos/neurorestore/Augur/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/neurorestore/Augur/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/neurorestore/Augur/teams",
+        "hooks_url": "https://api.github.com/repos/neurorestore/Augur/hooks",
+        "issue_events_url": "https://api.github.com/repos/neurorestore/Augur/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/neurorestore/Augur/events",
+        "assignees_url": "https://api.github.com/repos/neurorestore/Augur/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/neurorestore/Augur/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/neurorestore/Augur/tags",
+        "blobs_url": "https://api.github.com/repos/neurorestore/Augur/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/neurorestore/Augur/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/neurorestore/Augur/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/neurorestore/Augur/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/neurorestore/Augur/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/neurorestore/Augur/languages",
+        "stargazers_url": "https://api.github.com/repos/neurorestore/Augur/stargazers",
+        "contributors_url": "https://api.github.com/repos/neurorestore/Augur/contributors",
+        "subscribers_url": "https://api.github.com/repos/neurorestore/Augur/subscribers",
+        "subscription_url": "https://api.github.com/repos/neurorestore/Augur/subscription",
+        "commits_url": "https://api.github.com/repos/neurorestore/Augur/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/neurorestore/Augur/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/neurorestore/Augur/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/neurorestore/Augur/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/neurorestore/Augur/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/neurorestore/Augur/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/neurorestore/Augur/merges",
+        "archive_url": "https://api.github.com/repos/neurorestore/Augur/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/neurorestore/Augur/downloads",
+        "issues_url": "https://api.github.com/repos/neurorestore/Augur/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/neurorestore/Augur/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/neurorestore/Augur/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/neurorestore/Augur/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/neurorestore/Augur/labels{/name}",
+        "releases_url": "https://api.github.com/repos/neurorestore/Augur/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/neurorestore/Augur/deployments",
+        "created_at": "2019-12-20T16:57:00Z",
+        "updated_at": "2026-05-11T07:06:07Z",
+        "pushed_at": "2026-03-26T13:56:45Z",
+        "git_url": "git://github.com/neurorestore/Augur.git",
+        "ssh_url": "git@github.com:neurorestore/Augur.git",
+        "clone_url": "https://github.com/neurorestore/Augur.git",
+        "svn_url": "https://github.com/neurorestore/Augur",
+        "homepage": null,
+        "size": 689,
+        "stargazers_count": 141,
+        "watchers_count": 141,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 13,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 30,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 13,
+        "open_issues": 30,
+        "watchers": 141,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "neurorestore",
+          "id": 58669058,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjU4NjY5MDU4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/58669058?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/neurorestore",
+          "html_url": "https://github.com/neurorestore",
+          "followers_url": "https://api.github.com/users/neurorestore/followers",
+          "following_url": "https://api.github.com/users/neurorestore/following{/other_user}",
+          "gists_url": "https://api.github.com/users/neurorestore/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/neurorestore/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/neurorestore/subscriptions",
+          "organizations_url": "https://api.github.com/users/neurorestore/orgs",
+          "repos_url": "https://api.github.com/users/neurorestore/repos",
+          "events_url": "https://api.github.com/users/neurorestore/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/neurorestore/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 13,
+        "subscribers_count": 2
+      },
+      "readme_content": "# README\n\nAugur is an R package to prioritize cell types involved in the response to an experimental perturbation within high-dimensional single-cell data. \nThe intuition underlying Augur is that cells undergoing a profound response to a given experimental stimulus become more separable, in the space of molecular measurements, than cells that remain unaffected by the stimulus. \nAugur quantifies this separability by asking how readily the experimental sample labels associated with each cell (e.g., treatment vs. control) can be predicted from molecular measurements alone. \nThis is achieved by training a machine-learning model specific to each cell type, to predict the experimental condition from which each individual cell originated.\nThe accuracy of each cell type-specific classifier is evaluated in cross-validation, providing a quantitative basis for cell type prioritization.\nAugur is publised in https://www.nature.com/articles/s41587-020-0605-1.\n\n## System requirements\n\nAugur relies on functions from the following R packages:\n\n```\n\tdplyr (>= 0.8.0),\n\tpurrr (>= 0.3.2),\n\ttibble (>= 2.1.3),\n\tmagrittr (>= 1.5),\n\ttester (>= 0.1.7),\n\tMatrix (>= 1.2-14),\n\tsparseMatrixStats (>= 0.1.0),\n\tparsnip (>= 0.0.2),\n\trecipes (>= 0.1.4),\n\trsample (>= 0.0.4),\n\tyardstick (>= 0.0.3),\n\tpbmcapply (>= 1.5.0),\n\tlmtest (>= 0.9-37),\n\trlang (>= 0.4.0),\n\tglmnet (>= 2.0),\n\trandomForest (>= 4.6-14)\n```\n\nIn addition, the [Seurat](https://satijalab.org/seurat/), [monocle3](https://cole-trapnell-lab.github.io/monocle3/), or [SingleCellExperiment](http://bioconductor.org/packages/release/bioc/html/SingleCellExperiment.html) packages must be installed for Augur to take Seurat/monocle/SingleCellExperiment objects as input, respectively.\n\nAugur has been tested with R version 3.5.0 and higher.\n\n## Installation\n\nTo install Augur, first install the devtools package, if it is not already installed: \n\n```r\n> install.packages(\"devtools\") \n```\n\nThen, install the MatrixGenerics and sparseMatrixStats packages from GitHub using devtools:\n\n```r\n> devtools::install_github(\"Bioconductor/MatrixGenerics\")\n> devtools::install_github(\"const-ae/sparseMatrixStats\")\n```\n\nFinally, install Augur from GitHub: \n\n```r\n> devtools::install_github(\"neurorestore/Augur\")\n```\n\nThis should take no more than a few minutes. \n\nAlternatively, a Python implementation of Augur is available through [pertpy](https://pertpy.readthedocs.io/en/latest/tutorials/notebooks/augurpy.html). Please see the pertpy [documentation](https://pertpy.readthedocs.io/en/latest) for installation and usage instructions. Please note that this implementation is not maintained by the maintainers of this repository, and requests for support should be submitted to the pertpy [issues tracker](https://github.com/theislab/pertpy).\n\n## Usage\n\nThe main function of Augur, `calculate_auc`, takes as input a preprocessed features-by-cells (e.g., genes-by-cells for scRNA-seq) matrix, and a data frame containing metadata associated with each cell, minimally including the cell type annotations and sample labels to be predicted.\nThis means that in order to use Augur, you should have pre-processed your data (e.g., by read alignment and cell type assignment for scRNA-seq) across all experimental conditions. \nIf batch effects are present in the data, these should be accounted for, e.g., using [Seurat](https://www.sciencedirect.com/science/article/pii/S0092867419305598) or [Harmony](https://www.nature.com/articles/s41592-019-0619-0), to avoid biasing cell type prioritization by technical differences or batch effects. \n\nTo run Augur with default parameters on a genes-by-cells scRNA-seq matrix `expr`, and an accompanying data frame `meta`, with `cell_type` and `label` columns containing cell types and experimental conditions, respectively, use the `calculate_auc` function:\n\n```r\n> augur = calculate_auc(expr, meta)\n```\n\nIf your columns have different names, you can specify these using the `cell_type_col` and `label_col` arguments:\n\n```r\n> augur = calculate_auc(expr, meta, cell_type_col = \"cell.type\", label_col = \"condition\")\n```\n\nCell type prioritizations are stored in the `AUC` data frame - for example:\n\n```r\n> head(augur$AUC, 5)\n\n# A tibble: 20 x 2\n  cell_type   auc\n  <chr>       <dbl>\n1 cell type 1 0.752\n2 cell type 2 0.729\n3 cell type 3 0.674\n  ...         ...\n```\n\nAugur can also run directly on a Seurat object. For a Seurat object `sc`, with the `sc@meta.data` data frame containing `cell_type` and `label` columns, simply do:\n\n```r\n> augur = calculate_auc(sc)\n```\n\nThe same code can be used if `sc` is a monocle3 or SingleCellExperiment object instead.\n\n## Demonstration\n\nTo see Augur in action, load the simulated single-cell RNA-seq dataset that is bundled with the Augur package:\n\n```r\n> data(\"sc_sim\")\n```\n\nThis dataset consists of 600 cells, distributed evenly between three populations (cell types A, B, and C). Each of these cell types has approximately half of its cells in one of two conditions, treatment and control. The cell types also have different numbers of genes differentially expressed in response to the treatment. Cell type A has approximately 5% of genes DE in response to the treatment, while cell type B has 25% of its genes DE and cell type C has 50% of genes DE. \n\nThe `sc_sim` object is a Seurat object with columns named `cell_type` and `label` in the `meta.data` slot, meaning we can provide it directly as input to Augur: \n\n```r\n> head(sc_sim@meta.data)\n\n      label cell_type\n1   control CellTypeA\n2 treatment CellTypeA\n3 treatment CellTypeA\n4   control CellTypeA\n5   control CellTypeA\n6 treatment CellTypeA\n```\n\nWe run `calculate_auc`, and inspect the cell type prioritizations in the `AUC` item:\n\n```r\n> library(Augur)\n> augur = calculate_auc(sc_sim)\n> augur$AUC\n\n# A tibble: 3 x 2\n  cell_type   auc\n  <chr>     <dbl>\n1 CellTypeC 0.866\n2 CellTypeB 0.763\n3 CellTypeA 0.594\n```\n\nAugur has correctly recovered the simulated perturbation intensities. \n\nRunning this example on a MacBook takes about 3-4 minutes. \nHowever, analyzing >20 real single-cell RNA-seq datasets, we found Augur takes a median of ~45 minutes.\nIn general, runtime scales close to linearly with the number of cell _types_.\nBy default, Augur runs on four cores, with each cell type analyzed on a different core.\nTo change the number of cores, use the `n_threads` argument.\nFor example, running Augur on eight threads: \n\n```r\n> augur = calculate_auc(sc_sim, n_threads = 8)\n```\n\n... will run about twice as fast. \n"
+    }
+  ]
+}

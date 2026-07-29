@@ -1,0 +1,68 @@
+{
+  "case_id": "multigps__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/multigps/cmd/0.74.0,toolshed/multigps/cmd/0.74.0",
+    "data": {
+      "name": "multigps",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.74.0"
+      ],
+      "label": [
+        "MultiGPS"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Analyzes collections of multi-condition ChIP-seq data."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nMultiGPS is a framework for analyzing collections of multi-condition ChIP-seq datasets and characterizing\ndifferential binding events between conditions.  MultiGPS encourages consistency in the reported binding\nevent locations across conditions and provides accurate estimation of ChIP enrichment levels at each event.\nMultiGPS performs significant EM optimization of binding events along the genome and across experimental\nconditions, and it integrates motif-finding via MEME.  The tool loads all data into memory, so the potential\nexists for time and memory intensive analyses if running over many conditions or large datasets.\n\n-----\n\n**Options**\n\n* **Loading data:**\n\n - **Optional file containing reads from a control experiment** - file containing reads from a control experiment\n - **Fixed per-base limit** - Fixed per-base limit (default: estimated from background model).\n - **Poisson threshold for filtering per base** - Look at neighboring positions to decide what the per-base limit should be.\n - **Use non-unique reads** - Use non-unique reads.\n - **Fraction of the genome that is mappable for these experiments** - Fraction of the genome that is mappable for these experiments\n - **Turn off caching of the entire set of experiments?** - Flag to turn off caching of the entire set of experiments (i.e. run slower with less memory).\n\n* **Scaling control vs signal counts:**\n\n - **Use signal vs control scaling?** - Flag to turn off auto estimation of signal vs control scaling factor\n - **Use the median signal/control ratio as the scaling factor?** - Flag to use scaling by median ratio (default = scaling by NCIS).\n - **Use scaling by regression on binned tag counts?** - Flag to use scaling by regression (default = scaling by NCIS).\n - **Estimate scaling factor by SES?** - Specify whether to estimate scaling factor by SES.\n - **Multiply control counts by total tag count ratio and then by this factor** - Multiply control counts by total tag count ratio and then by this factor (default: NCIS).\n - **Window size for estimating scaling ratios** - Window size in base pairs for estimating scaling ratios\n - **Plot diagnostic information for the chosen scaling method?** - Flag to plot diagnostic information for the chosen scaling method.\n\n* **Running MultiGPS:**\n\n - **Optional binding event read distribution file** - Binding event read distribution file for initializing models. The true distribution of reads around binding events is estimated during MultiGPS training. A default initial distribution appropriate for ChIP-seq data is used if this option is not specified.\n - **Maximum number of training rounds for updating binding event read distributions** - Maximum number of training rounds for updating binding event read distributions.\n - **Perform binding model updates?** - Perform binding model updates?\n - **Minimum number of events to support an update of the read distribution** - Minimum number of events to support an update of the read distribution\n - **Perform binding model smoothing?** - Smooth with a cubic spline using a specified smoothing factor.\n - **Spline smoothing parameter** - Smoothing parameter for smoothing cubic spline.\n - **Perform Gaussian model smoothing?** - Select \"Yes\" to use Gaussian model smoothing using a specified smoothing factor if binding model smoothing is not performed.\n - **Allow joint events in model updates?** - Specify whether to allow joint events in model updates.\n - **Keep binding model range fixed to inital size?** - Flag to keep binding model range fixed to inital size (default: vary automatically)\n - **Poisson log threshold for potential region scanning** - Poisson log threshold for potential region scanning.\n - **Alpha scaling factor** - Alpha scaling factor. Increasing this parameter results in stricter binding event calls. \n - **Impose this alpha** - The alpha parameter is a sparse prior on binding events in the MultiGPS model. It can be interpreted as a minimum number of reads that each binding event must be responsible for in the model. Default: estimate alpha automatically.\n - **Share component configs in the ML step?** - Flag to not share component configs in the ML step\n - **Optional file containing a set of regions to ignore during MultiGPS training** - File containing a set of regions to ignore during MultiGPS training. It’s a good idea to exclude the mitochondrial genome and other ‘blacklisted’ regions that contain artifactual accumulations of reads in both ChIP-seq and control experiments. MultiGPS will waste time trying to model binding events in these regions, even though they will not typically appear significantly enriched over the control (and thus will not be reported to the user).\n\n* **MultiGPS priors:**\n\n - **Perform inter-experiment positional prior?** - Flag to turn off inter-experiment positional prior (default=on).\n - **Probability that events are shared across conditions** - Probability that events are shared across conditions.\n - **Perform both motif-finding and motif priors?** - Flag to turn off motif-finding and motif priors.\n - **Perform motif-finding only?** - Flag to turn off motif priors only.\n - **Number of motifs MEME should find for each condition** - Number of motifs MEME should find for each condition.\n - **Minimum motif width for MEME** - minw arg for MEME.\n - **Maximum motif width for MEME** - maxw arg for MEME.\n\n* **Reporting binding events:**\n\n - **Minimum Q-value (corrected p-value) of reported binding events** - Minimum Q-value (corrected p-value) of reported binding events.\n - **Minimum event fold-change vs scaled control** - Minimum event fold-change vs scaled control.\n - **Run differential enrichment tests?** - Choose whether to run differential enrichment tests.\n - **EdgeR over-dispersion parameter value** - EdgeR over-dispersion parameter value.\n - **Minimum p-value for reporting differential enrichment** - Minimum p-value for reporting differential enrichment.\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e6c2614737f09779337137"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

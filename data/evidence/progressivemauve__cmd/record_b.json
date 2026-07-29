@@ -1,0 +1,71 @@
+{
+  "case_id": "progressivemauve__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/progressivemauve/cmd/19.1.0.0,galaxy_metadata/progressivemauve/cmd/2015_02_13.1,toolshed/progressivemauve/cmd/19.1.0.0,toolshed/progressivemauve/cmd/2015_02_13.1",
+    "data": {
+      "name": "progressivemauve",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "19.1.0.0",
+        "2015_02_13.1"
+      ],
+      "label": [
+        "progressiveMauve"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Constructs multiple genome alignments."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nWhat it does\n============\n\nMauve is a system for efficiently constructing multiple genome alignments in\nthe presence of large-scale evolutionary events such as rearrangement and\ninversion. Multiple genome alignment provides a basis for research into\ncomparative genomics and the study of evolutionary dynamics. Aligning whole\ngenomes is a fundamentally different problem than aligning short sequences.\n\nMauve has been developed with the idea that a multiple genome aligner should\nrequire only modest computational resources. It employs algorithmic techniques\nthat scale well in the amount of sequence being aligned. For example, a pair of\nY. pestis genomes can be aligned in under a minute, while a group of 9\ndivergent Enterobacterial genomes can be aligned in a few hours.\n\nprogressiveMauve XMFA alignment visualized with the Mauve tool:\n\n.. image:: $PATH_TO_IMAGES/hemolysin.jpg\n\nExample Usage\n=============\n\n+-----------------------------------+-------------+\n| Usage                             | Notes       |\n+===================================+=============+\n| Align genomes                     |Simply       |\n|                                   |select as    |\n|                                   |many fasta   |\n|                                   |files with   |\n|                                   |one or more  |\n|                                   |sequences as |\n|                                   |necessary    |\n+-----------------------------------+-------------+\n| Align genomes but also save       |Use the      |\n| the guide tree and produce a      |**Output     |\n| backbone file                     |Guide Tree** |\n|                                   |and **Output |\n|                                   |Backbone**   |\n|                                   |options      |\n+-----------------------------------+-------------+\n| Align genomes, but do not         |Use the      |\n| detect forced alignment of        |**Disable    |\n| unrelated sequences               |backbone**   |\n|                                   |option       |\n+-----------------------------------+-------------+\n| Detect forced alignment of        |Use the      |\n| unrelated sequence in the         |**Apply      |\n| alignment produced                |Backbone**   |\n| in previous example, use          |option and   |\n| custom Homology HMM transition    |specify the  |\n| parameters.                       |XMFA file    |\n|                                   |produced     |\n|                                   |in the       |\n|                                   |previous     |\n|                                   |example      |\n+-----------------------------------+-------------+\n| Compute ungapped                  |Use the      |\n| local-multiple alignments among   |**MUMs**     |\n| the input sequences               |option       |\n+-----------------------------------+-------------+\n| Compute an alignment of the       |Set the      |\n| same genomes, using previously    |**Match      |\n| computed local-multiple           |Input** to   |\n| alignments                        |the tabular  |\n|                                   |MUMs file    |\n|                                   |produced in  |\n|                                   |the previous |\n|                                   |example      |\n+-----------------------------------+-------------+\n| Set a minimum scaled              |Use the      |\n| breakpoint penalty to cope with   |**Min Scaled |\n| the case where most genomes       |Penalty** and|\n| are aligned correctly, but manual |set to a     |\n| inspection reveals that           |value like   |\n| a divergent genome has too        |5000         |\n| many predicted rearrangements.    |             |\n+-----------------------------------+-------------+\n| Globally align a set of           |Use the      |\n| collinear virus                   |**Colinear**,|\n| genomes, using seed families      |**Seed       |\n| to improve anchoring sensitivity  |Family**     |\n| in regions below 70% sequence     |options      |\n| identity.                         |             |\n+-----------------------------------+-------------+\n\n\nThe progressiveMauve algorithm: addressing limitations of the original algorithm\n================================================================================\n\nComparative genomics has revealed that closely-related bacteria often have\nhighly divergent gene content. While the original Mauve algorithm could align\nregions conserved among all organisms, the portion of the genome conserved\namong all taxa (the core genome) shrinks as more taxa are added to the\nanalysis. As such, the original Mauve algorithm did not scale well to large\nnumbers of taxa because it could not align regions conserved among subsets of\nthe genomes under study. progressiveMauve employs a different algorithmic\napproach to scoring alignments that allows alignment of segments conserved\namong subsets of taxa. The progressiveMauve algorithm has been described in\nAaron Darling's Ph.D. Thesis, and is also the subject of a manuscript published\nin PLoS ONE. A brief overview is given here.\n\nFinding initial local multiple alignments\n-----------------------------------------\n\nprogressiveMauve elaborates on the original algorithm for finding local\nmultiple alignments. Instead of using a single seed pattern for match\nfiltration, progressiveMauve uses a combination of three seed patterns for\nimproved sensitivity. The palindromic seed patterns have been described in\nDarling et al. 2006 \"Procrastination leads to efficient filtration for local\nmultiple alignment\"\n\nSeed matches which represent a unique subsequence shared by two or more input\ngenomes are subjected to ungapped extension until the seed pattern no longer\nmatches. The result is an ungapped local multiple alignment with at most one\ncomponent from each of the input genome sequences.\n\nComputing a pairwise genome content distance matrix and guide tree\n------------------------------------------------------------------\n\nprogressiveMauve builds up genome alignments progressively according to a guide\ntree. The guide tree is computed based on an estimate of the shared gene\ncontent among each pair of input genomes. For a pair of input genomes, g.x and\ng.y, shared gene content is estimated by counting the number of nucleotides in\ngx and gy aligned to each other in the initial set of local multiple\nalignments. The count is normalized to a similarity value between 0 and 1 by\ndividing by the average size of gx and gy. The similarity value is subtracted\nfrom 1 to arrive at a distance estimate. Neighbor joining is then applied to\nthe matrix of distance estimates to yield a guide tree topology. Note that the\nguide tree is not intended to be a phylogeny indicative of the genealogy of\ninput genomes. It is merely a computational crutch for progressive genome\nalignment. Also note that alignments are later refined independently of a\nsingle guide tree toplogy to avoid biasing later phylogenetic inference.\n\nComputing a pairwise breakpoint distance matrix\n-----------------------------------------------\n\nPrior to alignment, progressiveMauve attempts to compute a conservative\nestimate of the number of rearrangement breakpoints among any pair of genomes.\nFor each pair of genomes, pairwise alignments are created from the\nlocal-multiple alignments and the pairwise alignments are subjected to greedy\nbreakpoint elimination. The breakpoint penalty used for greedy breakpoint\nelimination is set high for closely related genomes and scaled downward\naccording to the estimate of genomic content distance. Because the breakpoint\npenalty is high, the resulting set of locally collinear blocks represent\nrobustly supported segmental homology, and a conservative estimate of the\nbreakpoint distance can be made on this basis. The conservative estimate of\nbreakpoint distance is used later during progressive alignment to scale\nbreakpoint penalties.\n\nProgressive genome alignment\n----------------------------\n\nA genome alignment is progressively built up according to the guide tree. At\neach step of the progressive genome alignment, alignment anchors are selected\nfrom the initial set of local multiple alignments. Anchors are selected so that\nthey maximize a Sum-of-pairs scoring scheme which applies a penalty for\npredicting breakpoints among any pair of genomes. Because rates of genomic\nrearrangement are highly variable, especially in some bacterial pathogens, some\ngenomes may be expected to exhibit greater rearrangement than others. As such,\na single choice of scoring penalty is unlikely to yield accurate alignments for\nall genomes. To cope with this phenomenon, progressiveMauve scales the\nbreakpoint penalty according to the expected level of sequence divergence and\nthe number of well-supported genomic rearrangements among the pair of input\ngenomes. These scaling values are taken from the distance matrices computed\nearlier in the algorithm.\n\nAnchored alignment\n------------------\n\nOnce anchors have been computed at a node in the guide tree, a global alignment\nis computed on the basis of the anchors. Given a set of anchors among two\ngenomes, a genome and an alignment, or a pair of alignments, a modified MUSCLE\nglobal alignment algorithm is applied to compute an anchored profile-profile\nalignment. MUSCLE is then used to perform tree-independent iterative refinement\non the global genome alignment.\n\nRejecting alignment of unrelated sequence\n-----------------------------------------\n\nAlthough we compute a global alignment among sequences, genomes often contain\nlineage-specific sequence and are thus not globally related. The global\nalignment will often contain forced alignment of unrelated sequence. A simple\nhidden Markov model structure is used to detect forced alignment of unrelated\nsequence, which are then removed from the alignment.\n\nStrengths of the progressiveMauve algorithm\n-------------------------------------------\n\n-  It can be applied to a much larger number of genomes than the original Mauve\n   algorithm\n-  It can align more divergent genomes than the original algorithm. Genomes\n   with as little as 50% nucleotide identity can be alignable\n-  Manual adjustment of the alignment scoring parameters is usually not\n   necessary\n-  It aligns the pan-genome, e.g. regions conserved among subsets of the input\n   genomes\n-  It is more accurate than the previous Mauve algorithm\n\nNotes on Reproducibility\n------------------------\n\nThe command line programme progressiveMauve seems to behave differently when::\n\n    --max-breakpoint-distance-scale=0.5 --conservation-distance-scale=0.5\n\nare passed to the tool, compared to when those options are not passed. This\nmeans that if you wish to precisely replicate the results you see in Galaxy at\nthe command line, you'll need to pass these flags with their \"default\" values.\n\n@ATTRIBUTION@\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79380d3b8acd1a2f9b2e4",
+        "67e571ee7d85c6cb37dd31f3",
+        "67e6c28e4737f09779337169"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

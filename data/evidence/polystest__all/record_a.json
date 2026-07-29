@@ -1,0 +1,404 @@
+{
+  "case_id": "polystest__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/polystest/cmd/1.3.4",
+    "created_at": "2025-04-02T11:53:39.991826",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:56:13.128605",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/polystest/cmd/1.3.4",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "polystest",
+      "type": "cmd",
+      "version": [
+        "1.3.4"
+      ],
+      "label": [
+        "polystest"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bitbucket.org/veitveit/polystest/src/master/"
+      ],
+      "download": [
+        "https://bitbucket.org/veitveit/polystest/get/release-1.3.4.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://bitbucket.org/veitveit/polystest",
+          "kind": "bitbucket",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://bitbucket.org/veitveit/polystest/get/release-1.3.4.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PolySTest is a web service (shiny app) and command-line tool for statistical testing, data browsing and interactive visualization of quantitative omics data. It contains multiple statistical tests and a new method to incorporate missing values."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-base",
+        "r-matrixstats",
+        "r-fdrtool",
+        "bioconductor-qvalue",
+        "r-circlize",
+        "r-dt",
+        "r-readxl",
+        "r-upsetr",
+        "r-heatmaply",
+        "r-gplots",
+        "r-shiny",
+        "r-shinybs",
+        "r-yaml",
+        "r-knitr",
+        "r-shinydashboard",
+        "bioconductor-limma"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/polystest/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/polystest/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL (>=2)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2dcbbac7ee6cb57891329"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/polystest/cmd/1.3.4"
+  },
+  "evidence": [
+    {
+      "url": "https://bitbucket.org/veitveit/polystest/src/master/",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T22:11:11.207410+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "veitveit/polystest",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest"
+          },
+          "html": {
+            "href": "https://bitbucket.org/veitveit/polystest"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7B44ce604d-a496-4b51-8495-92892877c781%7D?ts=default"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/veitveit/polystest.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:veitveit/polystest.git"
+            }
+          ],
+          "issues": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/issues"
+          },
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/hooks"
+          }
+        },
+        "name": "PolySTest",
+        "slug": "polystest",
+        "description": "PolySTest is a web service (shiny app) for statistical testing, data browsing and interactive visualization. It contains multiple statistical tests and a new method to incorporate missing values.\r\nThe online version is accessible through computproteomics.bmb.sdu.dk/Apps/PolySTest",
+        "scm": "git",
+        "website": "",
+        "owner": {
+          "display_name": "Veit Schwämmle",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7B506f1401-31e8-4704-8255-3b6f188fb39d%7D"
+            },
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/557058:5b2f0e23-1429-4248-9877-519f6213d94b/4e6b3c9c-9191-4074-8468-ded63ea0c63a/128"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7B506f1401-31e8-4704-8255-3b6f188fb39d%7D/"
+            }
+          },
+          "type": "user",
+          "uuid": "{506f1401-31e8-4704-8255-3b6f188fb39d}",
+          "account_id": "557058:5b2f0e23-1429-4248-9877-519f6213d94b",
+          "nickname": "veitveit"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{506f1401-31e8-4704-8255-3b6f188fb39d}",
+          "name": "Veit Schwämmle",
+          "slug": "veitveit",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/veitveit/avatar/?ts=1675774912"
+            },
+            "html": {
+              "href": "https://bitbucket.org/veitveit/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/veitveit"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "SA",
+          "uuid": "{d4fe877a-786f-4bdb-901f-45e07be7c024}",
+          "name": "Shiny Apps",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/veitveit/projects/SA"
+            },
+            "html": {
+              "href": "https://bitbucket.org/veitveit/workspace/projects/SA"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/veitveit/workspace/projects/SA/avatar/32?ts=1608542205"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2017-06-09T07:01:39.483167+00:00",
+        "updated_on": "2024-03-08T15:37:09.538037+00:00",
+        "size": 4318800,
+        "language": "",
+        "uuid": "{44ce604d-a496-4b51-8495-92892877c781}",
+        "mainbranch": {
+          "name": "master",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": true,
+        "has_wiki": false
+      },
+      "readme_content": "# We moved!\n\nFor seeing updates and the current code of PolySTest, please go to\nhttps://github.com/computproteomics/PolySTest\n\n\n---------------------------------------\n\n**Welcome to the repository of PolySTest**\ndeveloped at the [Protein Research Group](http://www.sdu.dk/en/Om_SDU/Institutter_centre/Bmb_biokemi_og_molekylaer_biologi/Forskning/Forskningsgrupper/Protein.aspx)  \nDepartment of Biochemistry and Molecular Biology  \n[University of Southern Denmark](http://www.sdu.dk)  \n\n## Citation\nWhen using PolySTest, please cite our paper:  \nVeit Schwämmle, Christina E Hagensen, Adelina Rogowska-Wrzesinska, and Ole N. Jensen, doi: https://doi.org/10.1074/mcp.RA119.001777\n\nPolySTest can be run as shiny app on our server or using the docker version of the tool to avoid installation issues and computational bottlenecks.\n\nA command-line version is available to run PolySTest as workflow component (see below).\n\n## Shiny app\n\n### Web service\n\nYou can use our web server http://computproteomics.bmb.sdu.dk:\n\nhttp://computproteomics.bmb.sdu.dk/Apps/PolySTest\n\nBe aware that the tool does allow only one user to run the background R calculations at a time. Therefore the app might become temporarily irresponsive. However, multiple sessions are separated and your data won't be shared between sessions or overwritten. \n\n### Implementation on own computer\n\nThe easiest option is to use the docker image or as bioconda package.\n\n#### Docker\n\n`docker pull veitveit/polystest`\n\n`docker run -t -i -p 3838:3838 veitveit/polystest`\n\nand access the shiny app through http://localhost:3838\n\n#### Bioconda\n\nInstall the package\n\n`conda install -c bioconda polystest`\n\n`run_app.sh`\n\nand access the shiny app through http://localhost:3838\n\n\n### Installation\nDownload the files from this repository\n\nInstall the following R libraries in R:\n`library(BiocManager)\n BiocManager::install(c('matrixStats','fdrtool','parallel','qvalue','circlize','DT','UpSetR','heatmaply','gplots','shinyBS','shinydashboard','limma'),ask=F)`\n\nYou can run the shiny app from the server.R or ui.R files using [Rstudio](http://rstudio.com) or run the app on a [shiny-server](https://www.rstudio.com/products/shiny/shiny-server/)\n\nAlternatively, just (in Linux) call the script `run_app.sh` and access the app through  http://localhost:3838\n\n*Be aware that you need to have all files and all necessary R libraries described in the Installation*\n\n\n### Build and use Docker image\nA Dockerfile has been created on the basis of an OpenSuse distribution. Copy the repository to a folder and carry out the following command to build the images (takes a while)\n\n`docker build -t veitveit/polystest .`\n\nYou can run the image by\n\n`docker run -t -i -p 3838:3838 veitveit/polystest`\n\nand access the server through http://localhost:3838\n\n## Command-line version\nYou can run PolySTest via the file _runPolySTestCLI.R_. You need to specify a parameter file (yaml) to set parameters and the input file. See _polystest.yml_ for an example and extensive description of the parameters\n\n### Installation\nThe command-line version comes with all version of PolySTest.\n\n\n## Contact\nFor software issues and general questions, please submit an issue.\n\n## License\nGPL-2 or higher\n"
+    },
+    {
+      "url": "https://bitbucket.org/veitveit/polystest",
+      "url_type": "bitbucket",
+      "retrieved_at": "2026-05-14T22:11:13.128219+00:00",
+      "repo_metadata": {
+        "type": "repository",
+        "full_name": "veitveit/polystest",
+        "links": {
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest"
+          },
+          "html": {
+            "href": "https://bitbucket.org/veitveit/polystest"
+          },
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7B44ce604d-a496-4b51-8495-92892877c781%7D?ts=default"
+          },
+          "pullrequests": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/pullrequests"
+          },
+          "commits": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/commits"
+          },
+          "forks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/forks"
+          },
+          "watchers": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/watchers"
+          },
+          "branches": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/refs/branches"
+          },
+          "tags": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/refs/tags"
+          },
+          "downloads": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/downloads"
+          },
+          "source": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/src"
+          },
+          "clone": [
+            {
+              "name": "https",
+              "href": "https://bitbucket.org/veitveit/polystest.git"
+            },
+            {
+              "name": "ssh",
+              "href": "git@bitbucket.org:veitveit/polystest.git"
+            }
+          ],
+          "issues": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/issues"
+          },
+          "hooks": {
+            "href": "https://api.bitbucket.org/2.0/repositories/veitveit/polystest/hooks"
+          }
+        },
+        "name": "PolySTest",
+        "slug": "polystest",
+        "description": "PolySTest is a web service (shiny app) for statistical testing, data browsing and interactive visualization. It contains multiple statistical tests and a new method to incorporate missing values.\r\nThe online version is accessible through computproteomics.bmb.sdu.dk/Apps/PolySTest",
+        "scm": "git",
+        "website": "",
+        "owner": {
+          "display_name": "Veit Schwämmle",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7B506f1401-31e8-4704-8255-3b6f188fb39d%7D"
+            },
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/557058:5b2f0e23-1429-4248-9877-519f6213d94b/4e6b3c9c-9191-4074-8468-ded63ea0c63a/128"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7B506f1401-31e8-4704-8255-3b6f188fb39d%7D/"
+            }
+          },
+          "type": "user",
+          "uuid": "{506f1401-31e8-4704-8255-3b6f188fb39d}",
+          "account_id": "557058:5b2f0e23-1429-4248-9877-519f6213d94b",
+          "nickname": "veitveit"
+        },
+        "workspace": {
+          "type": "workspace",
+          "uuid": "{506f1401-31e8-4704-8255-3b6f188fb39d}",
+          "name": "Veit Schwämmle",
+          "slug": "veitveit",
+          "links": {
+            "avatar": {
+              "href": "https://bitbucket.org/workspaces/veitveit/avatar/?ts=1675774912"
+            },
+            "html": {
+              "href": "https://bitbucket.org/veitveit/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/veitveit"
+            }
+          }
+        },
+        "is_private": false,
+        "project": {
+          "type": "project",
+          "key": "SA",
+          "uuid": "{d4fe877a-786f-4bdb-901f-45e07be7c024}",
+          "name": "Shiny Apps",
+          "links": {
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/workspaces/veitveit/projects/SA"
+            },
+            "html": {
+              "href": "https://bitbucket.org/veitveit/workspace/projects/SA"
+            },
+            "avatar": {
+              "href": "https://bitbucket.org/veitveit/workspace/projects/SA/avatar/32?ts=1608542205"
+            }
+          }
+        },
+        "fork_policy": "allow_forks",
+        "created_on": "2017-06-09T07:01:39.483167+00:00",
+        "updated_on": "2024-03-08T15:37:09.538037+00:00",
+        "size": 4318800,
+        "language": "",
+        "uuid": "{44ce604d-a496-4b51-8495-92892877c781}",
+        "mainbranch": {
+          "name": "master",
+          "type": "branch"
+        },
+        "override_settings": {
+          "default_merge_strategy": false,
+          "branching_model": false
+        },
+        "parent": null,
+        "enforced_signed_commits": null,
+        "has_issues": true,
+        "has_wiki": false
+      },
+      "readme_content": "# We moved!\n\nFor seeing updates and the current code of PolySTest, please go to\nhttps://github.com/computproteomics/PolySTest\n\n\n---------------------------------------\n\n**Welcome to the repository of PolySTest**\ndeveloped at the [Protein Research Group](http://www.sdu.dk/en/Om_SDU/Institutter_centre/Bmb_biokemi_og_molekylaer_biologi/Forskning/Forskningsgrupper/Protein.aspx)  \nDepartment of Biochemistry and Molecular Biology  \n[University of Southern Denmark](http://www.sdu.dk)  \n\n## Citation\nWhen using PolySTest, please cite our paper:  \nVeit Schwämmle, Christina E Hagensen, Adelina Rogowska-Wrzesinska, and Ole N. Jensen, doi: https://doi.org/10.1074/mcp.RA119.001777\n\nPolySTest can be run as shiny app on our server or using the docker version of the tool to avoid installation issues and computational bottlenecks.\n\nA command-line version is available to run PolySTest as workflow component (see below).\n\n## Shiny app\n\n### Web service\n\nYou can use our web server http://computproteomics.bmb.sdu.dk:\n\nhttp://computproteomics.bmb.sdu.dk/Apps/PolySTest\n\nBe aware that the tool does allow only one user to run the background R calculations at a time. Therefore the app might become temporarily irresponsive. However, multiple sessions are separated and your data won't be shared between sessions or overwritten. \n\n### Implementation on own computer\n\nThe easiest option is to use the docker image or as bioconda package.\n\n#### Docker\n\n`docker pull veitveit/polystest`\n\n`docker run -t -i -p 3838:3838 veitveit/polystest`\n\nand access the shiny app through http://localhost:3838\n\n#### Bioconda\n\nInstall the package\n\n`conda install -c bioconda polystest`\n\n`run_app.sh`\n\nand access the shiny app through http://localhost:3838\n\n\n### Installation\nDownload the files from this repository\n\nInstall the following R libraries in R:\n`library(BiocManager)\n BiocManager::install(c('matrixStats','fdrtool','parallel','qvalue','circlize','DT','UpSetR','heatmaply','gplots','shinyBS','shinydashboard','limma'),ask=F)`\n\nYou can run the shiny app from the server.R or ui.R files using [Rstudio](http://rstudio.com) or run the app on a [shiny-server](https://www.rstudio.com/products/shiny/shiny-server/)\n\nAlternatively, just (in Linux) call the script `run_app.sh` and access the app through  http://localhost:3838\n\n*Be aware that you need to have all files and all necessary R libraries described in the Installation*\n\n\n### Build and use Docker image\nA Dockerfile has been created on the basis of an OpenSuse distribution. Copy the repository to a folder and carry out the following command to build the images (takes a while)\n\n`docker build -t veitveit/polystest .`\n\nYou can run the image by\n\n`docker run -t -i -p 3838:3838 veitveit/polystest`\n\nand access the server through http://localhost:3838\n\n## Command-line version\nYou can run PolySTest via the file _runPolySTestCLI.R_. You need to specify a parameter file (yaml) to set parameters and the input file. See _polystest.yml_ for an example and extensive description of the parameters\n\n### Installation\nThe command-line version comes with all version of PolySTest.\n\n\n## Contact\nFor software issues and general questions, please submit an issue.\n\n## License\nGPL-2 or higher\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/polystest/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:11:14.558731+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\npolystest\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\npolystest\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\npolystest\n:\n<\ntag\n>\n(see\n[polystest/tags](https://quay.io/repository/biocontainers/polystest?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/polystest/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/polystest/README.html)"
+    }
+  ]
+}

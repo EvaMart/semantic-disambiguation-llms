@@ -1,0 +1,154 @@
+{
+  "case_id": "bcbionextgen__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/bcbio-nextgen/script/None",
+    "created_at": "2025-04-02T11:44:42.922683",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:02:53.950307",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/bcbio-nextgen/script/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "bcbio-nextgen",
+      "type": "script",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Bcbio-nextgen"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Python scripts and modules for automated next gen sequencing analysis. These provide a fully automated pipeline for taking sequencing results from an Illumina sequencer, converting them to standard Fastq format, aligning to a reference genome, doing SNP calling, and producing a summary PDF of results."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://bcbio-nextgen.readthedocs.io/en/latest/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Brad Chapman",
+          "email": "chapmanb@fastmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Peak calling",
+          "uri": "http://edamontology.org/operation_3222"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence motif recognition",
+          "uri": "http://edamontology.org/operation_0239"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence trimming",
+          "uri": "http://edamontology.org/operation_3192"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Read mapping",
+          "uri": "http://edamontology.org/operation_3198"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome comparison",
+          "uri": "http://edamontology.org/operation_3209"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Filtering",
+          "uri": "http://edamontology.org/operation_3695"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing quality control",
+          "uri": "http://edamontology.org/operation_3218"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence alignment",
+          "uri": "http://edamontology.org/operation_0292"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c79be8d3b8acd1a2f9b3c1"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/bcbio-nextgen/script/None"
+  },
+  "evidence": [
+    {
+      "url": "https://bcbio-nextgen.readthedocs.io/en/latest/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:28:35.766349+00:00",
+      "content": "In recent years, changes in personnel, advances in the field, and competing project commitments have made it increasingly challenging to support and continue the development and maintenance of bcbio. At the same time, Nextflow and the nf-core community have seen substantial growth, now hosting numerous globally-used bioinformatics pipelines. We are enthusiastic to join this larger community and to share our best practices within the Nextflow/nf-core framework. We have already contributed to the RNA-seq and small RNA-seq nf-core pipelines and plan to transition other bcbio analyses and new pipelines to nf-core."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "case_id": "powsc__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-powsc/lib/1.10.0,bioconda_recipes/bioconductor-powsc/lib/1.14.0,bioconductor/powsc/lib/1.15.0,bioconductor/powsc/lib/1.19.0",
+    "data": {
+      "name": "bioconductor-powsc",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.19.0",
+        "1.14.0",
+        "1.15.0",
+        "1.10.0"
+      ],
+      "label": [
+        "bioconductor-powsc",
+        "POWSC"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/POWSC",
+        "https://bioconductor.org/packages/3.20/bioc/html/POWSC.html",
+        "https://bioconductor.org/packages/3.18/bioc/html/POWSC.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/POWSC/POWSC_1.14.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-powsc/bioconductor-powsc_1.10.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/POWSC_1.10.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/POWSC_1.14.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/POWSC_1.10.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/POWSC/POWSC_1.10.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-powsc/bioconductor-powsc_1.14.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/POWSC_1.14.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/POWSC",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/POWSC/POWSC_1.14.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-powsc/bioconductor-powsc_1.10.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/POWSC_1.10.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/POWSC_1.14.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/POWSC_1.10.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/POWSC/POWSC_1.10.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-powsc/bioconductor-powsc_1.14.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/POWSC_1.14.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Determining the sample size for adequate power to detect statistical significance is a crucial step at the design stage for high-throughput experiments. Even though a number of methods and tools are available for sample size calculation for microarray and RNA-seq in the context of differential expression (DE), this topic in the field of single-cell RNA sequencing is understudied. Moreover, the unique data characteristics present in scRNA-seq such as sparsity and heterogeneity increase the challenge. We propose POWSC, a simulation-based method, to provide power evaluation and sample size recommendation for single-cell RNA sequencing DE analysis. POWSC consists of a data simulator that creates realistic expression data, and a power assessor that provides a comprehensive evaluation and visualization of the power and sample size relationship.",
+        "Determining the sample size for adequate power to detect statistical significance is a crucial step at the design stage for high-throughput experiments.  Even though a number of methods and tools are available for sample size calculation for microarray and RNA-seq in the context of differential expression (DE), this topic in the field of single-cell RNA sequencing is understudied. Moreover, the unique data characteristics present in scRNA-seq such as sparsity and heterogeneity increase the challenge.  We propose POWSC, a simulation-based method, to provide power evaluation and sample size recommendation for single-cell RNA sequencing DE analysis.  POWSC consists of a data simulator that creates realistic expression data, and a power assessor that provides a comprehensive evaluation and visualization of the power and sample size relationship."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "grDevices",
+        "bioconductor-mast >=1.32.0,<1.33.0",
+        "bioconductor-limma >=3.62.0,<3.63.0",
+        "Biobase",
+        "r-rcolorbrewer",
+        "bioconductor-biobase >=2.62.0,<2.63.0",
+        "bioconductor-singlecellexperiment >=1.24.0,<1.25.0",
+        "ggplot2",
+        "limma",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "r-pheatmap",
+        "bioconductor-mast >=1.28.0,<1.29.0",
+        "bioconductor-limma >=3.58.0,<3.59.0",
+        "MAST",
+        "RColorBrewer",
+        "R (>= 4.1)",
+        "bioconductor-summarizedexperiment >=1.36.0,<1.37.0",
+        "SingleCellExperiment",
+        "pheatmap",
+        "bioconductor-biobase >=2.66.0,<2.67.0",
+        "r-base",
+        "bioconductor-singlecellexperiment >=1.28.0,<1.29.0",
+        "SummarizedExperiment"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-powsc/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-powsc/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Kenong Su",
+          "email": "kenong.su@emory.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Hao Wu",
+          "email": "hao.wu@emory.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "powsc"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/POWSC",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:18:09.530935+00:00",
+      "content": "This is the\n**released**\nversion of POWSC; for the devel version, see\n[POWSC](/packages/devel/bioc/html/POWSC.html)\n.\n## Simulation, power evaluation, and sample size recommendation for single cell RNA-seq\n**Bioconductor version:**\nRelease (3.23)\nDetermining the sample size for adequate power to detect statistical significance is a crucial step at the design stage for high-throughput experiments. Even though a number of methods and tools are available for sample size calculation for microarray and RNA-seq in the context of differential expression (DE), this topic in the field of single-cell RNA sequencing is understudied. Moreover, the unique data characteristics present in scRNA-seq such as sparsity and heterogeneity increase the challenge. We propose POWSC, a simulation-based method, to provide power evaluation and sample size recommendation for single-cell RNA sequencing DE analysis. POWSC consists of a data simulator that creates realistic expression data, and a power assessor that provides a comprehensive evaluation and visualization of the power and sample size relationship.\n**Author:**\nKenong Su [aut, cre], Hao Wu [aut]\n**Maintainer:**\nKenong Su <kenong.su at emory.edu>\n**Citation (from within R, entercitation(\"POWSC\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"POWSC\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"POWSC\")\n### Details\nbiocViews\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.20.0\nIn Bioconductor since\nBioC 3.13 (R-4.1) (5 years)\nLicense\nGPL-2\nDepends\nR (>= 4.1),\n[Biobase](../../bioc/html/Biobase.html)\n,\n[SingleCellExperiment](../../bioc/html/SingleCellExperiment.html)\n,\n[MAST](../../bioc/html/MAST.html)\nImports\n[pheatmap](http://cran.rstudio.com/web/packages/pheatmap/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n, grDevices,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[limma](../../bioc/html/limma.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/POWSC.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:18:12.333155+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[POWSC](/packages/POWSC/)\n.\n## Simulation, power evaluation, and sample size recommendation for single cell RNA-seq\n**Bioconductor version:**\n3.20\nDetermining the sample size for adequate power to detect statistical significance is a crucial step at the design stage for high-throughput experiments. Even though a number of methods and tools are available for sample size calculation for microarray and RNA-seq in the context of differential expression (DE), this topic in the field of single-cell RNA sequencing is understudied. Moreover, the unique data characteristics present in scRNA-seq such as sparsity and heterogeneity increase the challenge. We propose POWSC, a simulation-based method, to provide power evaluation and sample size recommendation for single-cell RNA sequencing DE analysis. POWSC consists of a data simulator that creates realistic expression data, and a power assessor that provides a comprehensive evaluation and visualization of the power and sample size relationship.\n**Author:**\nKenong Su [aut, cre], Hao Wu [aut]\n**Maintainer:**\nKenong Su <kenong.su at emory.edu>\n**Citation (from within R, entercitation(\"POWSC\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"POWSC\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"POWSC\")\n### Details\nbiocViews\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.14.0\nIn Bioconductor since\nBioC 3.13 (R-4.1) (4 years)\nLicense\nGPL-2\nDepends\nR (>= 4.1),\n[Biobase](../../bioc/html/Biobase.html)\n,\n[SingleCellExperiment](../../bioc/html/SingleCellExperiment.html)\n,\n[MAST](../../bioc/html/MAST.html)\nImports\n[pheatmap](http://cran.rstudio.com/web/packages/pheatmap/index.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n, grDevices,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[limma](../../bioc/html/limma.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/POWSC.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:18:14.576987+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[POWSC](/packages/POWSC/)\n.\n## Simulation, power evaluation, and sample size recommendation for single cell RNA-seq\n**Bioconductor version:**\n3.18\nDetermining the sample size for adequate power to detect statistical significance is a crucial step at the design stage for high-throughput experiments. Even though a number of methods and tools are available for sample size calculation for microarray and RNA-seq in the context of differential expression (DE), this topic in the field of single-cell RNA sequencing is understudied. Moreover, the unique data characteristics present in scRNA-seq such as sparsity and heterogeneity increase the challenge. We propose POWSC, a simulation-based method, to provide power evaluation and sample size recommendation for single-cell RNA sequencing DE analysis. POWSC consists of a data simulator that creates realistic expression data, and a power assessor that provides a comprehensive evaluation and visualization of the power and sample size relationship.\n**Author:**\nKenong Su [aut, cre], Hao Wu [aut]\n**Maintainer:**\nKenong Su <kenong.su at emory.edu>\n**Citation (from within R, entercitation(\"POWSC\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"POWSC\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"POWSC\")\n### Details\nbiocViews\n[DifferentialExpression](../../BiocViews.html#___DifferentialExpression)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.10.0\nIn Bioconductor since\nBioC 3.13 (R-4.1) (3 years)\nLicense\nGPL-2\nDepends\nR (>= 4.1),\n[Biobase](../../bioc/html/Biobase.html)\n,\n[SingleCellExperiment](../../bioc/html/SingleCellExperiment.html)\n,\n[MAST](../../bioc/html/MAST.html)\nImports\npheatmap, ggplot2, RColorBrewer, grDevices,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[limma](../../bioc/html/limma.html)\nSystem Requirements\nURL\n<>\nSee More\nSuggests\nrmarkdown, knitr, testthat (>= 3.0.0),\n[BiocStyle](../../bioc/html/BiocStyle.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/POWSC/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/POWSC",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:18:17.398417+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-powsc/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:18:17.922789+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\npowsc\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\npowsc\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\npowsc\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\npowsc\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\npowsc\n:\n<\ntag\n>\n(see\n[bioconductor-powsc/tags](https://quay.io/repository/biocontainers/bioconductor-powsc?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-powsc/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-powsc/README.html)"
+    }
+  ]
+}

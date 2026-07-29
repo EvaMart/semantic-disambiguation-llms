@@ -1,0 +1,69 @@
+{
+  "case_id": "edgepro__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/edge_pro/cmd/1.0.2,toolshed/edge_pro/cmd/1.0.2",
+    "data": {
+      "name": "edge_pro",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.2"
+      ],
+      "label": [
+        "EDGE-pro"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Gene expression in Prokaryotes."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does**\n\n`EDGE-pro`_, Estimated Degree of Gene Expression in PROkaryots is an efficient software system to estimate gene expression levels in prokaryotic genomes from RNA-seq data. EDGE-pro uses Bowtie2 for alignment and then estimates expression directly from the alignment results.\nEDGE-pro includes routines to assign reads aligning to overlapping gene regions accurately. 15% or more of bacterial genes overlap other genes, making this a significant problem for bacterial RNA-seq, one that is generally ignored by programs designed for eukaryotic RNA-seq experiments.\n\n**Input files:**\n\n.. class:: infomark\n\nInput files with gene coordinates in PTT and RNT format can be retrieved with the Get EDGE-pro Files tool available in Galaxy, or downloaded from the `NCBI ftp repository`_.\nThis tool accepts files in Sanger FASTQ format (Galaxy *fastqsanger* datatype). Use the FASTQ Groomer tool to prepare your files.\n\n.. _NCBI ftp repository: ftp://ftp.ncbi.nlm.nih.gov/genomes/genbank/bacteria/\n\n.. class:: warningmark\n\nAll 3 types of files (FASTA reference genome, PTT and RNT) must have the same order of chromosomes/plasmids (e.g. if chr1 is before chr2 in genome.fasta file, then chr1 must be before chr2 in ptt and rnt files as well). If there is no PTT or RNT file for one of chromosomes/plasmids, place this chromosome/plasmid at the end of the file.\n\n**License and citation**\n\nThis Galaxy tool is Copyright © 2012-2014 `CRS4 Srl.`_ and is released under the `MIT license`_.\n\n.. _CRS4 Srl.: http://www.crs4.it/\n.. _MIT license: https://opensource.org/licenses/MIT\n\nYou can use this tool only if you agree to the license terms of: `EDGE-pro`_.\n\n.. _EDGE-pro: http://ccb.jhu.edu/software/EDGE-pro/\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c829d710e2f3aa0b3b88b3",
+        "67e2bdf9b57beba26405cec7"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

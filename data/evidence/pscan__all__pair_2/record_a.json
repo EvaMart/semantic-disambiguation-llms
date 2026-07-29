@@ -1,0 +1,257 @@
+{
+  "case_id": "pscan__all__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/pscan/cmd/r6",
+    "created_at": "2025-04-02T12:58:04.186053",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:13:25.727675",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pscan/cmd/r6",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pscan",
+      "type": "cmd",
+      "version": [
+        "r6"
+      ],
+      "label": [
+        "pscan"
+      ],
+      "links": [],
+      "webpage": [
+        "http://emboss.open-bio.org/rel/rel6/apps/pscan.html"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "http://emboss.open-bio.org/html/adm/ch01s01.html",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Scan protein sequence(s) with fingerprints from the PRINTS database."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "EMBOSS"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein sequence record",
+            "uri": "http://edamontology.org/data_2886"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence-profile alignment",
+            "uri": "http://edamontology.org/data_0869"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "citation_instructions",
+          "url": "http://emboss.open-bio.org/html/use/pr02s04.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://emboss.open-bio.org/rel/rel6/apps/pscan.html",
+          "content": null
+        },
+        {
+          "type": "terms_of_use",
+          "url": "http://emboss.open-bio.org/html/dev/ch01s01.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "EMBOSS Contributors",
+          "email": null,
+          "maintainer": false,
+          "url": "http://emboss.open-bio.org/html/use/pr01s01.html",
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "EMBL-EBI",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "UK MRC",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "Wellcome Trust",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "UK BBSRC",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "EMBOSS",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "EMBOSS",
+          "email": "emboss@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "emboss@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "emboss-bug@emboss.open-bio.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Sequence sites",
+          "uri": "http://edamontology.org/topic_0160"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein feature detection",
+          "uri": "http://edamontology.org/operation_3092"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence database search",
+          "uri": "http://edamontology.org/operation_0338"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2c2f2b57beba26405d544"
+        },
+        {
+          "$oid": "67e2c2f1b57beba26405d542"
+        },
+        {
+          "$oid": "67e2c2f2b57beba26405d543"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pscan/cmd/r6"
+  },
+  "evidence": [
+    {
+      "url": "http://emboss.open-bio.org/rel/rel6/apps/pscan.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:44:02.215221+00:00",
+      "content": "</>\n**pscan**\n## Wiki\nThe master copies of EMBOSS documentation are available\nat\n[http://emboss.open-bio.org/wiki/Appdocs](http://emboss.open-bio.org/wiki/Appdocs)\non the EMBOSS Wiki.\nPlease help by correcting and extending the Wiki pages.\n## Function\nScans protein sequence(s) with fingerprints from the PRINTS database\n## Description\npscan reads one or more protein sequences and searches them against the PRINTS database of diagnostic protein signatures (fingerprints).  A fingerprint is a group of conserved motifs or elements that together form a diagnostic signature for a particular protein family.  The minimum and maximum number of elements per fingerprint may be specified.  pscan writes an output file with details of any matches between each input sequence and the fingerprints. It reports various classes of matches:\n* Matches where all elements of a motif exist in the correct order\n* Matches where all elements exist but some are in the incorrect order\n* Matches where some elements match and are in the correct order\n* Miscellaneous matches.\n## Algorithm\nThe matrix information used to scan a sequence is derived from the final motif sets in the PRINTS database. The matrices are of the simple frequency type and contain the number of times a residue occurs in each position of a PRINTS alignment. Each matrix therefore has a highest possible score, being the sum of the maximum score of each column. A match to a window over the input sequence is obtained if it has a score equal to or greater than the percentage of the maximum score of the lowest scoring sequence in the final motif set.\n## Usage\nHere is a sample session with\n**pscan**\n%\n**pscan**\nScans protein sequence(s) with fingerprints from the PRINTS database\nInput protein sequence(s):\n**tsw:opsd_human**\nMinimum number of elements per fingerprint [2]:\n****\nMaximum number of elements per fingerprint [20]:\n****\nOutput file [opsd_human.pscan]:\n****\n[Go to the input files for this example](#input.1)\n[Go to the output files for this example](#output.1)\n## Command line arguments\nScans protein sequence(s) with fingerprints from the PRINTS database\nVersion: EMBOSS:6.4.0.0\n\n   Standard (Mandatory) qualifiers:\n  [-sequence]          seqall     Protein sequence(s) filename and optional\n                                  format, or reference (input USA)\n   -emin               integer    [2] Minimum number of elements per\n                                  fingerprint (Integer from 1 to 20)\n   -emax               integer    [20] Maximum number of elements per\n                                  fingerprint (Integer up to 20)\n  [-outfile]           outfile    [*.pscan] Output file name\n\n   Additional (Optional) qualifiers: (none)\n   Advanced (Unprompted) qualifiers: (none)\n   Associated qualifiers:\n\n   \"-sequence\" associated qualifiers\n   -sbegin1            integer    Start of each sequence to be used\n   -send1              integer    End of each sequence to be used\n   -sreverse1          boolean    Reverse (if DNA)\n   -sask1              boolean    Ask for begin/end/reverse\n   -snucleotide1       boolean    Sequence is nucleotide\n   -sprotein1          boolean    Sequence is protein\n   -slower1            boolean    Make lower case\n   -supper1            boolean    Make upper case\n   -sformat1           string     Input sequence format\n   -sdbname1           string     Database name\n   -sid1               string     Entryname\n   -ufo1               string     UFO features\n   -fformat1           string     Features format\n   -fopenfile1         string     Features file name\n\n   \"-outfile\" associated qualifiers\n   -odirectory2        string     Output directory\n\n   General qualifiers:\n   -auto               boolean    Turn off prompts\n   -stdout             boolean    Write first file to standard output\n   -filter             boolean    Read first file from standard input, write\n                                  first file to standard output\n   -options            boolean    Prompt for standard and additional values\n   -debug              boolean    Write debug output to program.dbg\n   -verbose            boolean    Report some/full command line options\n   -help               boolean    Report command line options and exit. More\n                                  information on associated and general\n                                  qualifiers can be found with -help -verbose\n   -warning            boolean    Report warnings\n   -error              boolean    Report errors\n   -fatal              boolean    Report fatal errors\n   -die                boolean    Report dying program messages\n   -version            boolean    Report version number and exit\nQualifier\nType\nDescription\nAllowed values\nDefault\nStandard (Mandatory) qualifiers\n[-sequence]\n(Parameter 1)\nseqall\nProtein sequence(s) filename and optional format, or reference (input USA)\nReadable sequence(s)\n**Required**\n-emin\ninteger\nMinimum number of elements per fingerprint\nInteger from 1 to 20\n2\n-emax\ninteger\nMaximum number of elements per fingerprint\nInteger up to 20\n20\n[-outfile]\n(Parameter 2)\noutfile\nOutput file name\nOutput file\n_<*>_\n.pscan\nAdditional (Optional) qualifiers\n(none)\nAdvanced (Unprompted) qualifiers\n(none)\nAssociated qualifiers\n\"-sequence\" associated seqall qualifiers\n-sbegin1\n-sbegin_sequence\ninteger\nStart of each sequence to be used\nAny integer value\n0\n-send1\n-send_sequence\ninteger\nEnd of each sequence to be used\nAny integer value\n0\n-sreverse1\n-sreverse_sequence\nboolean\nReverse (if DNA)\nBoolean value Yes/No\nN\n-sask1\n-sask_sequence\nboolean\nAsk for begin/end/reverse\nBoolean value Yes/No\nN\n-snucleotide1\n-snucleotide_sequence\nboolean\nSequence is nucleotide\nBoolean value Yes/No\nN\n-sprotein1\n-sprotein_sequence\nboolean\nSequence is protein\nBoolean value Yes/No\nN\n-slower1\n-slower_sequence\nboolean\nMake lower case\nBoolean value Yes/No\nN\n-supper1\n-supper_sequence\nboolean\nMake upper case\nBoolean value Yes/No\nN\n-sformat1\n-sformat_sequence\nstring\nInput sequence format\nAny string\n-sdbname1\n-sdbname_sequence\nstring\nDatabase name\nAny string\n-sid1\n-sid_sequence\nstring\nEntryname\nAny string\n-ufo1\n-ufo_sequence\nstring\nUFO features\nAny string\n-fformat1\n-fformat_sequence\nstring\nFeatures format\nAny string\n-fopenfile1\n-fopenfile_sequence\nstring\nFeatures file name\nAny string\n\"-outfile\" associated outfile qualifiers\n-odirectory2\n-odirectory_outfile\nstring\nOutput directory\nAny string\nGeneral qualifiers\n-auto\nboolean\nTurn off prompts\nBoolean value Yes/No\nN\n-stdout\nboolean\nWrite first file to standard output\nBoolean value Yes/No\nN\n-filter\nboolean\nRead first file from standard input, write first file to standard output\nBoolean value Yes/No\nN\n-options\nboolean\nPrompt for standard and additional values\nBoolean value Yes/No\nN\n-debug\nboolean\nWrite debug output to program.dbg\nBoolean value Yes/No\nN\n-verbose\nboolean\nReport some/full command line options\nBoolean value Yes/No\nY\n-help\nboolean\nReport command line options and exit. More information on associated and general qualifiers can be found with -help -verbose\nBoolean value Yes/No\nN\n-warning\nboolean\nReport warnings\nBoolean value Yes/No\nY\n-error\nboolean\nReport errors\nBoolean value Yes/No\nY\n-fatal\nboolean\nReport fatal errors\nBoolean value Yes/No\nY\n-die\nboolean\nReport dying program messages\nBoolean value Yes/No\nY\n-version\nboolean\nReport version number and exit\nBoolean value Yes/No\nN\n## Input file format\n**pscan**\nreads one or more protein sequences.\nThe input is a standard EMBOSS sequence query (also known as a 'USA').\nMajor sequence database sources defined as standard in EMBOSS\ninstallations include srs:embl, srs:uniprot and ensembl\nData can also be read from sequence output in any supported format\nwritten by an EMBOSS or third-party application.\nThe input format can be specified by using the\ncommand-line qualifier\n-sformat xxx\n, where 'xxx' is replaced\nby the name of the required format.  The available format names are:\ngff (gff3), gff2, embl (em), genbank (gb, refseq), ddbj, refseqp, pir\n(nbrf), swissprot (swiss, sw), dasgff and debug.\nSee:\n[http://emboss.sf.net/docs/themes/SequenceFormats.html](http://emboss.sf.net/docs/themes/SequenceFormats.html)\nfor further information on sequence formats.\n### Input files for usage example\n'tsw:opsd_human' is a sequence entry in the example protein database 'tsw'\n### Database entry: tsw:opsd_human\nID   OPSD_HUMAN              Reviewed;         348 AA.\nAC   P08100; Q16414; Q2M249;\nDT   01-AUG-1988, integrated into UniProtKB/Swiss-Prot.\nDT   01-AUG-1988, sequence version 1.\nDT   15-JUN-2010, entry version 128.\nDE   RecName: Full=Rhodopsin;\nDE   AltName: Full=Opsin-2;\nGN   Name=RHO; Synonyms=OPN2;\nOS   Homo sapiens (Human).\nOC   Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;\nOC   Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;\nOC   Catarrhini; Hominidae; Homo.\nOX   NCBI_TaxID=9606;\nRN   [1]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA].\nRX   MEDLINE=84272729; PubMed=6589631; DOI=10.1073/pnas.81.15.4851;\nRA   Nathans J., Hogness D.S.;\nRT   \"Isolation and nucleotide sequence of the gene encoding human\nRT   rhodopsin.\";\nRL   Proc. Natl. Acad. Sci. U.S.A. 81:4851-4855(1984).\nRN   [2]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA].\nRA   Suwa M., Sato T., Okouchi I., Arita M., Futami K., Matsumoto S.,\nRA   Tsutsumi S., Aburatani H., Asai K., Akiyama Y.;\nRT   \"Genome-wide discovery and analysis of human seven transmembrane helix\nRT   receptor genes.\";\nRL   Submitted (JUL-2001) to the EMBL/GenBank/DDBJ databases.\nRN   [3]\nRP   NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA].\nRC   TISSUE=Retina;\nRX   PubMed=17974005; DOI=10.1186/1471-2164-8-399;\nRA   Bechtel S., Rosenfelder H., Duda A., Schmidt C.P., Ernst U.,\nRA   Wellenreuther R., Mehrle A., Schuster C., Bahr A., Bloecker H.,\nRA   Heubner D., Hoerlein A., Michel G., Wedler H., Koehrer K.,\nRA   Ottenwaelder B., Poustka A., Wiemann S., Schupp I.;\nRT   \"The full-ORF clone resource of the German cDNA consortium.\";\nRL   BMC Genomics 8:399-399(2007).\nRN   [4]\nRP   NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA].\nRX   PubMed=15489334; DOI=10.1101/gr.2596504;\nRG   The MGC Project Team;\nRT   \"The status, quality, and expansion of the NIH full-length cDNA\nRT   project: the Mammalian Gene Collection (MGC).\";\nRL   Genome Res. 14:2121-2127(2004).\nRN   [5]\nRP   NUCLEOTIDE SEQUENCE [GENOMIC DNA] OF 1-120.\nRX   PubMed=8566799; DOI=10.1016/0378-1119(95)00688-5;\nRA   Bennett J., Beller B., Sun D., Kariko K.;\nRT   \"Sequence analysis of the 5.34-kb 5' flanking region of the human\nRT   rhodopsin-encoding gene.\";\n[Part of this file has been deleted for brevity]\nFT                                /FTId=VAR_004816.\nFT   VARIANT     209    209       V -> M (effect not known).\nFT                                /FTId=VAR_004817.\nFT   VARIANT     211    211       H -> P (in RP4; dbSNP:rs28933993).\nFT                                /FTId=VAR_004818.\nFT   VARIANT     211    211       H -> R (in RP4).\nFT                                /FTId=VAR_004819.\nFT   VARIANT     216    216       M -> K (in RP4).\nFT                                /FTId=VAR_004820.\nFT   VARIANT     220    220       F -> C (in RP4).\nFT                                /FTId=VAR_004821.\nFT   VARIANT     222    222       C -> R (in RP4).\nFT                                /FTId=VAR_004822.\nFT   VARIANT     255    255       Missing (in RP4).\nFT                                /FTId=VAR_004823.\nFT   VARIANT     264    264       Missing (in RP4).\nFT                                /FTId=VAR_004824.\nFT   VARIANT     267    267       P -> L (in RP4).\nFT                                /FTId=VAR_004825.\nFT   VARIANT     267    267       P -> R (in RP4).\nFT                                /FTId=VAR_004826.\nFT   VARIANT     292    292       A -> E (in CSNBAD1).\nFT                                /FTId=VAR_004827.\nFT   VARIANT     296    296       K -> E (in RP4; dbSNP:rs29001653).\nFT                                /FTId=VAR_004828.\nFT   VARIANT     297    297       S -> R (in RP4).\nFT                                /FTId=VAR_004829.\nFT   VARIANT     342    342       T -> M (in RP4).\nFT                                /FTId=VAR_004830.\nFT   VARIANT     345    345       V -> L (in RP4).\nFT                                /FTId=VAR_004831.\nFT   VARIANT     345    345       V -> M (in RP4).\nFT                                /FTId=VAR_004832.\nFT   VARIANT     347    347       P -> A (in RP4).\nFT                                /FTId=VAR_004833.\nFT   VARIANT     347    347       P -> L (in RP4; common variant).\nFT                                /FTId=VAR_004834.\nFT   VARIANT     347    347       P -> Q (in RP4).\nFT                                /FTId=VAR_004835.\nFT   VARIANT     347    347       P -> R (in RP4; dbSNP:rs29001566).\nFT                                /FTId=VAR_004836.\nFT   VARIANT     347    347       P -> S (in RP4; dbSNP:rs29001637).\nFT                                /FTId=VAR_004837.\nSQ   SEQUENCE   348 AA;  38893 MW;  6F4F6FCBA34265B2 CRC64;\n     MNGTEGPNFY VPFSNATGVV RSPFEYPQYY LAEPWQFSML AAYMFLLIVL GFPINFLTLY\n     VTVQHKKLRT PLNYILLNLA VADLFMVLGG FTSTLYTSLH GYFVFGPTGC NLEGFFATLG\n     GEIALWSLVV LAIERYVVVC KPMSNFRFGE NHAIMGVAFT WVMALACAAP PLAGWSRYIP\n     EGLQCSCGID YYTLKPEVNN ESFVIYMFVV HFTIPMIIIF FCYGQLVFTV KEAAAQQQES\n     ATTQKAEKEV TRMVIIMVIA FLICWVPYAS VAFYIFTHQG SNFGPIFMTI PAFFAKSAAI\n     YNPVIYIMMN KQFRNCMLTT ICCGKNPLGD DEASATVSKT ETSQVAPA\n//\n## Output file format\n### Output files for usage example\n### File: opsd_human.pscan\nCLASS 1\nFingerprints with all elements in order\n\nFingerprint GPCRRHODOPSN Elements 7\n    Accession number PR00237\n    Rhodopsin-like GPCR superfamily signature\n  Element 1 Threshold 54% Score 64%\n             Start position 39 Length 25\n  Element 2 Threshold 49% Score 75%\n             Start position 72 Length 22\n  Element 3 Threshold 48% Score 56%\n             Start position 117 Length 23\n  Element 4 Threshold 50% Score 69%\n             Start position 152 Length 22\n  Element 5 Threshold 51% Score 74%\n             Start position 204 Length 24\n  Element 6 Threshold 42% Score 75%\n             Start position 250 Length 25\n  Element 7 Threshold 46% Score 67%\n             Start position 288 Length 27\n\nCLASS 2\nAll elements match but not all in the correct order\n\nCLASS 3\nNot all elements match but those that do are in order\n\nCLASS 4\nRemaining partial matches\nThe program reports hits in four classes.\nClass1:\nMatches where all elements of a motif\n\texist in the correct order\nClass2:\nMatches where all elements exist but some\n        are in the incorrect order\nClass3:\nMatches where some elements match and are\n        in the correct order\nClass4:\nMiscellaneous matches\n## Data files\nThe data file is stored in the PRINTS directory of the standard EMBOSS\ndata directory.\n* prints.mat       Matrices derived from PRINTS\n* Pxxxxx           Information for each fingerprint\nThe column information is described at the top of the matrix data file\n## Notes\nFingerprints are groups of conserved motifs or elements that together form a diagnostic signature for particular protein families. An uncharacterised sequence matching all motifs or elements can then be readily diagnosed as a true match to a particular family fingerprint. They can be used to diagnose family relationships in newly-determined sequences (especially from genome projects).\nUsually the motifs or elements do not overlap, but are separated along a sequence, though they may be contiguous in 3D-space. Fingerprints can encode protein folds and functionalities more flexibly and powerfully than can single motifs, full diagnostic potency deriving from the mutual context provided by motif neighbours. Diagnostically, this is more powerful than using single motifs by virtue of the biological context afforded by matching motif neighbours.\nThe home web page of the PRINTS database is:\n[http://www.bioinf.man.ac.uk/dbbrowser/PRINTS/](http://www.bioinf.man.ac.uk/dbbrowser/PRINTS/)\n## References\n* Attwood, T.K., Flower, D.R., Lewis, A.P., Mabey, J.E., Morgan, S.R., \n   Scordis, P., Selley, J. and Wright, W. (1999) PRINTS prepares for the new\n   millennium. Nucleic Acids Research, 27(1), 220-225.\n* Attwood, T.K., Beck, M.E., Flower, D.R., Scordis, P. and Selley, J. (1998)\n   The PRINTS protein fingerprint database in its fifth year. Nucleic Acids \n   Research, 26(1), 304-308.\n* Attwood, T.K., Beck, M.E., Bleasby, A.J., Degtyarenko, K., Michie, A.D. and \n   Parry-Smith, D.J. (1997) Novel developments with the PRINTS protein motif\n   fingerprint database. Nucleic Acids Research, 25 (1), 212-216.\n* Attwood, T.K. and Beck, M.E. (1994) PRINTS - A protein motif fingerprint\n   database. Protein Engineering, 7(7), 841-848.\n* Bleasby, A.J., Akrigg, D.A. and Attwood, T.K. (1994) OWL - A non-redundant\n   composite protein sequence database. Nucleic Acids Research, 22(17), 3574-77.\n* Bleasby, A.J. and Wootton, J.C. (1990) Constructing validated, non-\n   redundant composite protein sequence databases. Protein Engineering, 3(3), \n   153-159.\n* Parry-Smith, D.J. and Attwood, T.K. (1992) ADSP - A new package for\n   computational sequence analysis. CABIOS, 8(5), 451-459.\n* Attwood, T.K. and Findlay, J.B.C. (1994) Fingerprinting G-protein-coupled\n   receptors. Prot.Engng. 7(2), 195-203.\n* Attwood, T.K. and Findlay, J.B.C. (1993) Design of a discriminating finger-\n   print for G-protein-coupled receptors. Prot.Engng. 6(2) 167-176.\n* Akrigg, D., Attwood, T.K., Bleasby, A.J., Findlay, J.B.C, North, A.C.T.,\n   Maughan, N.A., Parry-Smith, D.J., Perkins, D.N. and Wootton, J.C. (1992)\n   SERPENT - An information storage and analysis resource for protein\n   sequences. CABIOS 8(3) 295-296.\n* Parry-Smith, D.J. and Attwood, T.K. (1991) SOMAP - A novel interactive\n    approach to multiple protein sequence aligment. CABIOS, 7(2), 233-235.\n* Perkins, D.N. and Attwood, T.K. (1995) VISTAS - A package for VIsualising\n    STructures And Sequences of proteins. J.Mol.Graph., 13, 73-75.\n* Parry-Smith, D.J., Payne, A.W.R, Michie, A.D. and Attwood, T.K. (1998) \n    CINEMA - A novel Colour INteractive Editor for Multiple Alignments.\n    Gene, 211(2), GC45-56.\n## Warnings\nThe data files must have been created before running this program. This is done by running the\n**printsextract**\nprogram with the\nprints.dat\nfile from a PRINTS release. You may have to ask your system manager to do this.\n## Diagnostic Error Messages\nIf you get the following EMBOSS FATAL ERROR message:\n\"prints.mat file not found. Create it with printsextract.\"\nthen your local PRINTS data has not been set up correctly in your\nEMBOSS DATA directory.  Use\n['printsextract'](printsextract.html)\nto do this.\n## Exit status\nIt exits with status 0 unless an error is reported.\n## Known bugs\nProgram name\nDescription\n[antigenic](antigenic.html)\nFinds antigenic sites in proteins\n[epestfind](epestfind.html)\nFinds PEST motifs as potential proteolytic cleavage sites\n[fuzzpro](fuzzpro.html)\nSearch for patterns in protein sequences\n[fuzztran](fuzztran.html)\nSearch for patterns in protein sequences (translated)\n[patmatdb](patmatdb.html)\nSearches protein sequences with a sequence motif\n[patmatmotifs](patmatmotifs.html)\nScan a protein sequence with motifs from the PROSITE database\n[preg](preg.html)\nRegular expression search of protein sequence(s)\n[sigcleave](sigcleave.html)\nReports on signal cleavage sites in a protein sequence\n* [printsextract](printsextract.html)- Extract data from\nPRINTS.  pscan uses the PRINTS data.  Until printsextract has been run\nto set up the PRINTS data, pscan will not run correctly.\n## Author(s)\nAlan Bleasby\nEuropean Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK\nPlease report all bugs to the EMBOSS bug team (emboss-bug © emboss.open-bio.org) not to the original author.\n## History\n## Target users\nThis program is intended to be used by everyone and everything, from naive users to embedded scripts.\n## Comments\nNone"
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/adm/ch01s01.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:44:04.075921+00:00",
+      "content": "Change directory to the location in which you wish to download the source code. In this example you will download the source to\n/usr/local/src/EMBOSS\n. Then start your FTP client and point it to\nemboss.open-bio.org\n.\n%\n**ftp emboss.open-bio.org**\nConnected to emboss.open-bio.org (207.154.17.70).\n220 (vsFTPd 2.0.1)\nName (emboss.open-bio.org:username):\nThe FTP server uses anonymous FTP so type in the username\nanonymous\n.\nName (emboss.open-bio.org:username):\n_anonymous_\n331 Please specify the password.\nPassword:\nEnter your\n_email address_\nhere as the password for user\nanonymous\n. You could, in fact, type anything but it is a common courtesy to use your email address so the developers can get some idea of which sites have downloaded the software. Your email address will only be used for gathering such statistics. The FTP server will respond with something similar to the following:\n230 Login successful.\nRemote system type is UNIX.\nUsing binary mode to transfer files.\nftp>\nYou should now set your FTP client to use\n_passive mode_\n. How to do so depends on your FTP client. It is usually done by using the command\n**passive**\nor the command\n**pasv**\n; sometimes the FTP client has no such command and will usually already be in passive mode. To find out which, if any, command to type you can use the\n**help**\ncommand to show which commands your FTP client supports.\nftp>\n**help**\nCommands may be abbreviated.  Commands are:\n!               cr              mdir            proxy           send\n$               delete          mget            sendport        site\naccount         debug           mkdir           put             size\nappend          dir             mls             pwd             status\nascii           disconnect      mode            quit            struct\nbell            form            modtime         quote           system\nbinary          get             mput            recv            sunique\nbye             glob            newer           reget           tenex\ncase            hash            nmap            rstatus         trace\nccc             help            nlist           rhelp           type\ncd              idle            ntrans          rename          user\ncdup            image           open            reset           umask\nchmod           lcd             passive         restart         verbose\nclear           ls              private         rmdir           ?\nclose           macdef          prompt          runique\ncprotect        mdelete         protect         safe\nIn this case the command needed is\n**passive**\n.\nftp>\n**passive**\nPassive mode\nIf the server replies with\n_Passive mode off_\nthen you were already in passive mode. In that case type\n**passive**\nagain to make sure passive mode is on.\nNow move to the directory containing the EMBOSS source code files and list the contents of that directory.\nftp>\n**cd /pub/EMBOSS**\n250 Directory successfully changed.\nftp>\n**ls**\n227 Entering Passive Mode (209,59,5,172,27,195)\n150 Here comes the directory listing.\n-rw-rw-r--    1 501      503        343812 Jul 15 19:45 CBSTOOLS-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        420983 Jul 15 19:45 DOMAINATRIX-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        462156 Jul 15 19:45 DOMALIGN-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        470537 Jul 15 19:45 DOMSEARCH-0.1.0.tar.gz\n-rw-rw-r--    1 501      503      20204153 Jul 16 18:48 EMBOSS-6.0.1.tar.gz\nlrwxrwxrwx    1 501      503            19 Jul 16 19:05 EMBOSS-latest.tar.gz -> EMBOSS-6.0.1.tar.gz\n-rw-rw-r--    1 501      503        390229 Jul 15 19:45 EMNU-1.05.tar.gz\n-rw-rw-r--    1 501      503        431898 Jul 15 19:45 ESIM4-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        565686 Jul 15 19:45 HMMER-2.3.2.tar.gz\n-rw-rw-r--    1 501      503        339939 Jul 15 19:45 IPRSCAN-4.3.1.tar.gz\ndrwxrwsr-x    7 501      503          4096 Feb 01  2006 Jemboss\n-rw-rw-r--    1 501      503        450102 Jul 15 19:45 MEMENEW-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        365566 Jul 15 19:45 MIRA-2.8.2.tar.gz\n-rw-rw-r--    1 501      503        445562 Jul 15 19:45 MSE-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        343305 Jul 15 19:45 MYEMBOSS-6.0.0.tar.gz\n-rw-rw-r--    1 501      503        374766 Jul 15 19:45 MYEMBOSSDEMO-6.0.0.tar.gz\n-rw-rw-r--    1 501      503       1624802 Jul 15 19:45 PHYLIPNEW-3.67.tar.gz\n-rw-rw-r--    1 501      503        574940 Jul 15 19:45 SIGNATURE-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        532035 Jul 15 19:45 STRUCTURE-0.1.0.tar.gz\n-rw-rw-r--    1 501      503        379929 Jul 15 19:45 TOPO-1.0.0.tar.gz\n-rw-rw-r--    1 501      503        682200 Jul 15 19:45 VIENNA-1.7.2.tar.gz\ndrwxrwsr-x    3 522      503          4096 Aug 21  2006 contrib\ndrwxrwsr-x    2 501      503          4096 Nov 11  2005 doc\ndrwxrwsr-x    3 501      503          4096 Dec 15 10:41 fixes\ndrwxrwsr-x   10 501      503          4096 Jul 16 19:00 old\ndrwxrwsr-x    2 501      503          4096 Jul 06  2005 tutorials\ndrwxrwsr-x    3 501      503          4096 Jul 16 19:04 windows\n226 Directory send OK.\nftp>\nIt is essential that you transfer these files as binary. The\n**help**\ncommand above shows that the command to achieve this is\n**binary**\n, so type it:\nftp>\n**binary**\n200 Switching to Binary mode.\nftp>\nNow download the source\ngz\nfiles.\nftp>\n**get EMBOSS-latest.tar.gz**\nlocal: EMBOSS-latest.tar.gz remote: EMBOSS-latest.tar.gz\n227 Entering Passive Mode (209,59,5,172,132,86)\n150 Opening BINARY mode data connection for EMBOSS-latest.tar.gz (20204153 bytes).\n226 File send OK.\n20204153 bytes received in 67 seconds (2.4e+02 Kbytes/s)\nftp>\nThe file\nEMBOSS-latest.tar.gz\nis a link on the FTP server which points to the latest version of the EMBOSS source code. The directory listing from the\n**ls**\ncommand shows that, in this example, it points to\nEMBOSS-6.0.1.tar,gz\n. So, what you've really downloaded is the EMBOSS 6.0.1 source code. The remaining\ngz\nfiles shown in the directory listing are the EMBASSY packages; these are EMBOSS-associated packages which you can optionally install once EMBOSS itself has been installed. If you intend installing the EMBASSY packages then now is a good time to get them too.\nIf you wish, you can download all the\ngz\nfiles using a single command as long as you set the server to turn prompting off. To do this use the\n**prompt**\ncommand\nftp>\n**prompt**\nInteractive mode off\nftp>\nIf, instead, the server responded with\n_Interactive mode on_\n, then the server already had prompting turned off; in that case type\n**prompt**\nagain.\nYou can now download all the\ngz\nfiles using\n**mget *gz**\n. Note, however, that this will download both\nEMBOSS-latest.tar.gz\nand\nEMBOSS-6.0.1.tar.gz\nso there will be some unnecessary bandwidth used.\nftp>\n**mget *gz**\nlocal: DOMAINATRIX-0.1.0.tar.gz remote: DOMAINATRIX-0.1.0.tar.gz\n227 Entering Passive Mode (209,59,5,172,250,142)\n150 Opening BINARY mode data connection for DOMAINATRIX-0.1.0.tar.gz \n(349882 bytes).\n226 File send OK.\n349882 bytes received in 1.7 seconds (2e+02 Kbytes/s)\nlocal: DOMALIGN-0.1.0.tar.gz remote: DOMALIGN-0.1.0.tar.gz\n227 Entering Passive Mode (209,59,5,172,180,127)\n150 Opening BINARY mode data connection for DOMALIGN-0.1.0.tar.gz \n(347672 bytes).\n.\n.\n_output truncated for clarity_\n.\nftp>\nYou can now exit from your FTP session with the command\n**quit**\n."
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/use/pr02s04.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:44:06.088866+00:00",
+      "content": "Please cite EMBOSS where appropriate.\nRice P., Bleasby A and Ison J. The EMBOSS Users Guide. Cambridge University Press\nIson J., Rice P. and Bleasby A. The EMBOSS Developers Guide. Cambridge University Press\nBleasby A., Ison J. and Rice P. The EMBOSS Administrators Guide. Cambridge University Press\nRice P., Longden I. and Bleasby A. EMBOSS: The European Molecular Biology Open Software Suite. Trends in Genetics. 2000 16(6):276-277\nThe EMBOSS Website. http://emboss.open-bio.org/"
+    },
+    {
+      "url": "http://emboss.open-bio.org/html/dev/ch01s01.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:44:07.851964+00:00",
+      "content": "EMBOSS is licensed for use by everyone under the GNU Software licences. The AJAX and NUCLEUS libraries are released under the GNU Lesser General Public Licence (LGPL). The applications are released under the GNU General Public Licence (GPL). If you plan to develop proprietary software using the libraries you should read the full licensing conditions:\nThe licences were chosen to provides maximum flexibility and encourage development. They give you freedom in software development, so long as you preserve those freedoms for others.\nThe GPL allows you to freely modify, copy, and distribute the application source code so long as the source code of the derived work is licensed under GPL and made available. This means you can freely extend and improve the EMBOSS applications.\nIt is important to distinguish a \"derived work\" from entirely new code. Typically, a derived work is either a direct modification of the original source code or is linked (statically or dynamically) to the original. For instance, software using a GPL licensed shared library would be a \"derived work\", which is why the LGPL is used for the EMBOSS libraries to avoid this restriction. Parsing of ACD files does\n_not_\nconstitute a \"derived work\" and would not in itself be subject to the licence. Many developers have done this, for example, when writing an interface to EMBOSS.\n### Important\nThe rules of the GPL licence only take effect when you distribute the code. This means you can use and modify the code for your own internal use without obtaining permission or having to notify anyone.\nThe LGPL requires that all changes to the libraries must be published openly (the source code must be made available). It is possible, however, to develop a completely new application that uses the libraries without the requirement of releasing the source. The libraries can be linked with proprietary software whereas had they been licensed under the GPL the libraries could only be used with free programs.\n### 1.1.3. Licensing under EMBASSY\nDevelopers who do not use the GPL or LGPL licence can still contribute. The EMBASSY collection can include packages that use AJAX or NUCLEUS but under their own licensing conditions. They will be bound by the LGPL of the AJAX and NUCLEUS libraries, but not necessarily by the full GPL."
+    }
+  ]
+}

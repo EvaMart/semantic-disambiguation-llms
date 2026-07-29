@@ -1,0 +1,432 @@
+{
+  "case_id": "miga__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/miga/cmd/1.0.0,bioconda_recipes/miga/lib/1.0.0,github/miga/None/v1.0.0",
+    "data": {
+      "name": "miga",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.0.0",
+        "v1.0.0"
+      ],
+      "label": [
+        "miga"
+      ],
+      "links": [],
+      "webpage": [
+        "http://miga.readthedocs.io/",
+        "https://github.com/caioss/miga"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/m/miga/miga-1.0.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/caioss/miga",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/m/miga/miga-1.0.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Python package to optimize mutual information between two multiple sequence alignment.",
+        "MIGA is a Python package that provides a GPU-accelerated MSA-based mutual information optimizer."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python >=3",
+        "numpy"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/miga/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/miga/README.html",
+          "content": null
+        },
+        {
+          "type": "root",
+          "url": "https://github.com/caioss/miga/blob/main/requirements.readthedocs.txt",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "LGPL-3.0",
+          "url": null
+        },
+        {
+          "name": "GNU Lesser General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/lgpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Caio S. Souza",
+          "email": "caiobiounb@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "python",
+          "uri": "https://github.com/topics/python"
+        },
+        {
+          "vocabulary": "",
+          "term": "c-plus-plus",
+          "uri": "https://github.com/topics/c-plus-plus"
+        },
+        {
+          "vocabulary": "",
+          "term": "sequence-alignment",
+          "uri": "https://github.com/topics/sequence-alignment"
+        },
+        {
+          "vocabulary": "",
+          "term": "mutual-information",
+          "uri": "https://github.com/topics/mutual-information"
+        },
+        {
+          "vocabulary": "",
+          "term": "cython",
+          "uri": "https://github.com/topics/cython"
+        },
+        {
+          "vocabulary": "",
+          "term": "cuda",
+          "uri": "https://github.com/topics/cuda"
+        },
+        {
+          "vocabulary": "",
+          "term": "gpgpu",
+          "uri": "https://github.com/topics/gpgpu"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://miga.readthedocs.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:09:11.489101+00:00",
+      "content": "## Introduction\n**MIGA**\nis a Python package that provides a MSA (Multiple Sequence Alignment) mutual information genetic algorithm optimizer. It sorts two MSAs in a way that maximize or minimize their mutual information. The genetic algorithm solvers may run on both CPU and Nvidia GPUs.\nThis code is available under the GNU Lesser General Public License, version 3 (see\n[LICENSE](https://github.com/caioss/miga/blob/master/LICENSE)\nfile)."
+    },
+    {
+      "url": "https://github.com/caioss/miga",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:09:29.205293+00:00",
+      "repo_metadata": {
+        "id": 138428877,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMzg0Mjg4Nzc=",
+        "name": "miga",
+        "full_name": "caioss/miga",
+        "private": false,
+        "owner": {
+          "login": "caioss",
+          "id": 7918936,
+          "node_id": "MDQ6VXNlcjc5MTg5MzY=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7918936?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/caioss",
+          "html_url": "https://github.com/caioss",
+          "followers_url": "https://api.github.com/users/caioss/followers",
+          "following_url": "https://api.github.com/users/caioss/following{/other_user}",
+          "gists_url": "https://api.github.com/users/caioss/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/caioss/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/caioss/subscriptions",
+          "organizations_url": "https://api.github.com/users/caioss/orgs",
+          "repos_url": "https://api.github.com/users/caioss/repos",
+          "events_url": "https://api.github.com/users/caioss/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/caioss/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/caioss/miga",
+        "description": "MIGA is a Python package that provides a GPU-accelerated MSA-based mutual information optimizer",
+        "fork": false,
+        "url": "https://api.github.com/repos/caioss/miga",
+        "forks_url": "https://api.github.com/repos/caioss/miga/forks",
+        "keys_url": "https://api.github.com/repos/caioss/miga/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/caioss/miga/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/caioss/miga/teams",
+        "hooks_url": "https://api.github.com/repos/caioss/miga/hooks",
+        "issue_events_url": "https://api.github.com/repos/caioss/miga/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/caioss/miga/events",
+        "assignees_url": "https://api.github.com/repos/caioss/miga/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/caioss/miga/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/caioss/miga/tags",
+        "blobs_url": "https://api.github.com/repos/caioss/miga/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/caioss/miga/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/caioss/miga/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/caioss/miga/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/caioss/miga/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/caioss/miga/languages",
+        "stargazers_url": "https://api.github.com/repos/caioss/miga/stargazers",
+        "contributors_url": "https://api.github.com/repos/caioss/miga/contributors",
+        "subscribers_url": "https://api.github.com/repos/caioss/miga/subscribers",
+        "subscription_url": "https://api.github.com/repos/caioss/miga/subscription",
+        "commits_url": "https://api.github.com/repos/caioss/miga/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/caioss/miga/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/caioss/miga/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/caioss/miga/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/caioss/miga/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/caioss/miga/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/caioss/miga/merges",
+        "archive_url": "https://api.github.com/repos/caioss/miga/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/caioss/miga/downloads",
+        "issues_url": "https://api.github.com/repos/caioss/miga/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/caioss/miga/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/caioss/miga/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/caioss/miga/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/caioss/miga/labels{/name}",
+        "releases_url": "https://api.github.com/repos/caioss/miga/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/caioss/miga/deployments",
+        "created_at": "2018-06-23T19:43:07Z",
+        "updated_at": "2025-08-04T21:19:30Z",
+        "pushed_at": "2023-11-06T23:00:18Z",
+        "git_url": "git://github.com/caioss/miga.git",
+        "ssh_url": "git@github.com:caioss/miga.git",
+        "clone_url": "https://github.com/caioss/miga.git",
+        "svn_url": "https://github.com/caioss/miga",
+        "homepage": "http://miga.readthedocs.io/",
+        "size": 302,
+        "stargazers_count": 8,
+        "watchers_count": 8,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 2,
+        "license": {
+          "key": "lgpl-3.0",
+          "name": "GNU Lesser General Public License v3.0",
+          "spdx_id": "LGPL-3.0",
+          "url": "https://api.github.com/licenses/lgpl-3.0",
+          "node_id": "MDc6TGljZW5zZTEy"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "c-plus-plus",
+          "cuda",
+          "cython",
+          "gpgpu",
+          "mutual-information",
+          "python",
+          "sequence-alignment"
+        ],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 2,
+        "watchers": 8,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 2,
+        "subscribers_count": 1
+      },
+      "readme_content": "========\n  MIGA\n========\n**MIGA** is a Python package that provides a MSA (Multiple Sequence Alignment) mutual information genetic algorithm optimizer. It sorts two MSAs in a way that maximize or minimize their mutual information. The genetic algorithm solvers may run on both CPU and Nvidia GPUs.\n\nThis code is available under the GNU Lesser General Public License, version 3 (see LICENSE_ file).\n\nRequirements\n============\n* Python version 3+\n* GCC and G++\n* Numpy\n\nOptional requirements\n=====================\n* CUDA capable GPU with compute capability >= 3.0\n* CUDA Toolkit version 9+\n* Cython 0.22+\n\nInstalation\n===========\nCUDA builds\n-----------\nFor CUDA enabled installation, make sure the :code:`CUDA_HOME` is set and pointing to a valid CUDA 9+ installation root.\n\nPip\n---\nRun :code:`pip install miga`\n\nDistributed packages\n--------------------\n1. Download the latest release_.\n2. Run :code:`pip install miga.version.tar.gz`\n\nFrom source\n-----------\n1. Make sure Cython version 0.22+ is installed\n2. Clone this repository\n3. Run :code:`git submodule update --init --recursive` to update submodules\n4. Optionally set the environment variable :code:`CUDA_HOME` to point to your CUDA Toolkit installation\n5. Run :code:`pip install miga/package`\n\nUsage\n=====\nPlese refer to the examples_ folder and to `online documentation`_ to learn how to use this package.\n\nBugs and feature requests\n=========================\nPlease report bugs and feature requests through the `Issues page`_.\n\nBenchmark\n=========\n\n.. Footnotes\n.. _LICENSE: https://github.com/caioss/miga/blob/master/LICENSE\n.. _release: https://github.com/caioss/miga/releases\n.. _examples: https://github.com/caioss/miga/tree/master/examples\n.. _online documentation: https://miga.readthedocs.io\n.. _Issues page: https://github.com/caioss/miga/issues\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/miga/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:09:30.587814+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmiga\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmiga\n:\n<\ntag\n>\n(see\n[miga/tags](https://quay.io/repository/biocontainers/miga?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/miga/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/miga/README.html)"
+    },
+    {
+      "url": "https://github.com/caioss/miga/blob/main/requirements.readthedocs.txt",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:09:32.723268+00:00",
+      "repo_metadata": {
+        "id": 138428877,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMzg0Mjg4Nzc=",
+        "name": "miga",
+        "full_name": "caioss/miga",
+        "private": false,
+        "owner": {
+          "login": "caioss",
+          "id": 7918936,
+          "node_id": "MDQ6VXNlcjc5MTg5MzY=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7918936?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/caioss",
+          "html_url": "https://github.com/caioss",
+          "followers_url": "https://api.github.com/users/caioss/followers",
+          "following_url": "https://api.github.com/users/caioss/following{/other_user}",
+          "gists_url": "https://api.github.com/users/caioss/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/caioss/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/caioss/subscriptions",
+          "organizations_url": "https://api.github.com/users/caioss/orgs",
+          "repos_url": "https://api.github.com/users/caioss/repos",
+          "events_url": "https://api.github.com/users/caioss/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/caioss/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/caioss/miga",
+        "description": "MIGA is a Python package that provides a GPU-accelerated MSA-based mutual information optimizer",
+        "fork": false,
+        "url": "https://api.github.com/repos/caioss/miga",
+        "forks_url": "https://api.github.com/repos/caioss/miga/forks",
+        "keys_url": "https://api.github.com/repos/caioss/miga/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/caioss/miga/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/caioss/miga/teams",
+        "hooks_url": "https://api.github.com/repos/caioss/miga/hooks",
+        "issue_events_url": "https://api.github.com/repos/caioss/miga/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/caioss/miga/events",
+        "assignees_url": "https://api.github.com/repos/caioss/miga/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/caioss/miga/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/caioss/miga/tags",
+        "blobs_url": "https://api.github.com/repos/caioss/miga/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/caioss/miga/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/caioss/miga/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/caioss/miga/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/caioss/miga/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/caioss/miga/languages",
+        "stargazers_url": "https://api.github.com/repos/caioss/miga/stargazers",
+        "contributors_url": "https://api.github.com/repos/caioss/miga/contributors",
+        "subscribers_url": "https://api.github.com/repos/caioss/miga/subscribers",
+        "subscription_url": "https://api.github.com/repos/caioss/miga/subscription",
+        "commits_url": "https://api.github.com/repos/caioss/miga/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/caioss/miga/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/caioss/miga/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/caioss/miga/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/caioss/miga/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/caioss/miga/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/caioss/miga/merges",
+        "archive_url": "https://api.github.com/repos/caioss/miga/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/caioss/miga/downloads",
+        "issues_url": "https://api.github.com/repos/caioss/miga/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/caioss/miga/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/caioss/miga/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/caioss/miga/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/caioss/miga/labels{/name}",
+        "releases_url": "https://api.github.com/repos/caioss/miga/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/caioss/miga/deployments",
+        "created_at": "2018-06-23T19:43:07Z",
+        "updated_at": "2025-08-04T21:19:30Z",
+        "pushed_at": "2023-11-06T23:00:18Z",
+        "git_url": "git://github.com/caioss/miga.git",
+        "ssh_url": "git@github.com:caioss/miga.git",
+        "clone_url": "https://github.com/caioss/miga.git",
+        "svn_url": "https://github.com/caioss/miga",
+        "homepage": "http://miga.readthedocs.io/",
+        "size": 302,
+        "stargazers_count": 8,
+        "watchers_count": 8,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 2,
+        "license": {
+          "key": "lgpl-3.0",
+          "name": "GNU Lesser General Public License v3.0",
+          "spdx_id": "LGPL-3.0",
+          "url": "https://api.github.com/licenses/lgpl-3.0",
+          "node_id": "MDc6TGljZW5zZTEy"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "c-plus-plus",
+          "cuda",
+          "cython",
+          "gpgpu",
+          "mutual-information",
+          "python",
+          "sequence-alignment"
+        ],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 2,
+        "watchers": 8,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 2,
+        "subscribers_count": 1
+      },
+      "readme_content": "========\n  MIGA\n========\n**MIGA** is a Python package that provides a MSA (Multiple Sequence Alignment) mutual information genetic algorithm optimizer. It sorts two MSAs in a way that maximize or minimize their mutual information. The genetic algorithm solvers may run on both CPU and Nvidia GPUs.\n\nThis code is available under the GNU Lesser General Public License, version 3 (see LICENSE_ file).\n\nRequirements\n============\n* Python version 3+\n* GCC and G++\n* Numpy\n\nOptional requirements\n=====================\n* CUDA capable GPU with compute capability >= 3.0\n* CUDA Toolkit version 9+\n* Cython 0.22+\n\nInstalation\n===========\nCUDA builds\n-----------\nFor CUDA enabled installation, make sure the :code:`CUDA_HOME` is set and pointing to a valid CUDA 9+ installation root.\n\nPip\n---\nRun :code:`pip install miga`\n\nDistributed packages\n--------------------\n1. Download the latest release_.\n2. Run :code:`pip install miga.version.tar.gz`\n\nFrom source\n-----------\n1. Make sure Cython version 0.22+ is installed\n2. Clone this repository\n3. Run :code:`git submodule update --init --recursive` to update submodules\n4. Optionally set the environment variable :code:`CUDA_HOME` to point to your CUDA Toolkit installation\n5. Run :code:`pip install miga/package`\n\nUsage\n=====\nPlese refer to the examples_ folder and to `online documentation`_ to learn how to use this package.\n\nBugs and feature requests\n=========================\nPlease report bugs and feature requests through the `Issues page`_.\n\nBenchmark\n=========\n\n.. Footnotes\n.. _LICENSE: https://github.com/caioss/miga/blob/master/LICENSE\n.. _release: https://github.com/caioss/miga/releases\n.. _examples: https://github.com/caioss/miga/tree/master/examples\n.. _online documentation: https://miga.readthedocs.io\n.. _Issues page: https://github.com/caioss/miga/issues\n"
+    }
+  ]
+}

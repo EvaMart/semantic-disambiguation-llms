@@ -1,0 +1,256 @@
+{
+  "case_id": "chromvar__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-chromvar/lib/1.24.0,bioconda_recipes/bioconductor-chromvar/lib/1.30.1,bioconductor/chromvar/lib/1.29.0,bioconductor/chromvar/lib/1.33.0",
+    "data": {
+      "name": "bioconductor-chromvar",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.30.1",
+        "1.33.0",
+        "1.24.0",
+        "1.29.0"
+      ],
+      "label": [
+        "bioconductor-chromvar",
+        "chromVAR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.21/bioc/html/chromVAR.html",
+        "https://bioconductor.org/packages/3.18/bioc/html/chromVAR.html",
+        "https://bioconductor.org/packages/chromVAR"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/chromVAR_1.24.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-chromvar/bioconductor-chromvar_1.30.1_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/chromVAR_1.30.1.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/chromVAR/chromVAR_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/chromVAR_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.21/bioc/src/contrib/Archive/chromVAR/chromVAR_1.30.1.tar.gz",
+        "https://bioconductor.org/packages/3.21/bioc/src/contrib/chromVAR_1.30.1.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-chromvar/bioconductor-chromvar_1.24.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/chromVAR",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/chromVAR_1.24.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-chromvar/bioconductor-chromvar_1.30.1_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/chromVAR_1.30.1.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/chromVAR/chromVAR_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/chromVAR_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.21/bioc/src/contrib/Archive/chromVAR/chromVAR_1.30.1.tar.gz",
+        "https://bioconductor.org/packages/3.21/bioc/src/contrib/chromVAR_1.30.1.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-chromvar/bioconductor-chromvar_1.24.0_src_all.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Determine variation in chromatin accessibility across sets of annotations or peaks. Designed primarily for single-cell or sparse chromatin accessibility data, e.g. from scATAC-seq or sparse bulk ATAC or DNAse-seq experiments."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "r-ggplot2",
+        "r-shiny",
+        "bioconductor-tfbstools >=1.44.0,<1.45.0",
+        "BiocParallel",
+        "nabor",
+        "methods",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "Rcpp",
+        "BiocGenerics",
+        "grid",
+        "shiny",
+        "bioconductor-genomeinfodb >=1.38.0,<1.39.0",
+        "Matrix",
+        "r-rtsne",
+        "r-miniui",
+        "r-plotly",
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "bioconductor-iranges >=2.40.0,<2.41.0",
+        "GenomeInfoDb",
+        "bioconductor-genomicranges >=1.58.0,<1.59.0",
+        "r-nabor",
+        "r-rcolorbrewer",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "bioconductor-biocparallel >=1.40.0,<1.41.0",
+        "r-dt",
+        "bioconductor-biostrings >=2.74.0,<2.75.0",
+        "utils",
+        "graphics",
+        "plotly",
+        "bioconductor-biocgenerics >=0.52.0,<0.53.0",
+        "bioconductor-rsamtools >=2.22.0,<2.23.0",
+        "ggplot2",
+        "bioconductor-bsgenome >=1.70.0,<1.71.0",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "BSgenome",
+        "bioconductor-biostrings >=2.70.0,<2.71.0",
+        "r-rcpparmadillo",
+        "Rsamtools",
+        "stats",
+        "GenomicRanges",
+        "bioconductor-tfbstools >=1.40.0,<1.41.0",
+        "IRanges",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "R (>= 3.4)",
+        "bioconductor-bsgenome >=1.74.0,<1.75.0",
+        "Biostrings",
+        "DT",
+        "RColorBrewer",
+        "Rtsne",
+        "TFBSTools",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "bioconductor-summarizedexperiment >=1.36.0,<1.37.0",
+        "bioconductor-biocparallel >=1.36.0,<1.37.0",
+        "miniUI",
+        "Seqinfo",
+        "r-base",
+        "r-matrix",
+        "bioconductor-genomeinfodb >=1.42.0,<1.43.0",
+        "bioconductor-rsamtools >=2.18.0,<2.19.0",
+        "S4Vectors",
+        "SummarizedExperiment",
+        "r-rcpp"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-chromvar/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-chromvar/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconductor.org/packages/3.21/bioc/html/chromVAR.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Alicia Schep",
+          "email": "aschep@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Jason Buenrostro",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Caleb Lareau",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "William Greenleaf",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Stanford University",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c78cc1d3b8acd1a2f9b270",
+        "69bb5588544fe2eedb0a3963"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "chromvar"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.21/bioc/html/chromVAR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:38:31.504852+00:00",
+      "content": "This package is for version 3.21 of Bioconductor;\nfor the stable, up-to-date release version, see\n[chromVAR](/packages/chromVAR/)\n.\n## Chromatin Variation Across Regions\n**Bioconductor version:**\n3.21\nDetermine variation in chromatin accessibility across sets of annotations or peaks. Designed primarily for single-cell or sparse chromatin accessibility data, e.g. from scATAC-seq or sparse bulk ATAC or DNAse-seq experiments.\n**Author:**\nAlicia Schep [aut, cre], Jason Buenrostro [ctb], Caleb Lareau [ctb], William Greenleaf [ths], Stanford University [cph]\n**Maintainer:**\nAlicia Schep <aschep at gmail.com>\n**Citation (from within R, entercitation(\"chromVAR\")):**\n### Installation\nTo install this package, start R (version \"4.5\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"chromVAR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"chromVAR\")\n### Details\nbiocViews\n[GeneRegulation](../../BiocViews.html#___GeneRegulation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.30.1\nIn Bioconductor since\nBioC 3.6 (R-3.4) (8 years)\nLicense\nMIT + file\n[LICENSE](../licenses/chromVAR/LICENSE)\nDepends\nR (>= 3.5.0)\nImports\n[IRanges](../../bioc/html/IRanges.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[nabor](http://cran.rstudio.com/web/packages/nabor/index.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[Biostrings](../../bioc/html/Biostrings.html)\n,\n[TFBSTools](../../bioc/html/TFBSTools.html)\n,\n[Rsamtools](../../bioc/html/Rsamtools.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, methods,\n[Rcpp](http://cran.rstudio.com/web/packages/Rcpp/index.html)\n, grid,\n[plotly](http://cran.rstudio.com/web/packages/plotly/index.html)\n,\n[shiny](http://cran.rstudio.com/web/packages/shiny/index.html)\n,\n[miniUI](http://cran.rstudio.com/web/packages/miniUI/index.html)\n, stats, utils, graphics,\n[DT](http://cran.rstudio.com/web/packages/DT/index.html)\n,\n[Rtsne](http://cran.rstudio.com/web/packages/Rtsne/index.html)\n,\n[Matrix](http://cran.rstudio.com/web/packages/Matrix/index.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n,\n[BSgenome](../../bioc/html/BSgenome.html)\nSystem Requirements\nC++11\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/chromVAR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:38:33.704445+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[chromVAR](/packages/chromVAR/)\n.\n## Chromatin Variation Across Regions\n**Bioconductor version:**\n3.18\nDetermine variation in chromatin accessibility across sets of annotations or peaks. Designed primarily for single-cell or sparse chromatin accessibility data, e.g. from scATAC-seq or sparse bulk ATAC or DNAse-seq experiments.\n**Author:**\nAlicia Schep [aut, cre], Jason Buenrostro [ctb], Caleb Lareau [ctb], William Greenleaf [ths], Stanford University [cph]\n**Maintainer:**\nAlicia Schep <aschep at gmail.com>\n**Citation (from within R, entercitation(\"chromVAR\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"chromVAR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"chromVAR\")\n### Details\nbiocViews\n[GeneRegulation](../../BiocViews.html#___GeneRegulation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.24.0\nIn Bioconductor since\nBioC 3.6 (R-3.4) (6.5 years)\nLicense\nMIT + file\n[LICENSE](../licenses/chromVAR/LICENSE)\nDepends\nR (>= 3.5.0)\nImports\n[IRanges](../../bioc/html/IRanges.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n, ggplot2, nabor,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[Biostrings](../../bioc/html/Biostrings.html)\n,\n[TFBSTools](../../bioc/html/TFBSTools.html)\n,\n[Rsamtools](../../bioc/html/Rsamtools.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, methods, Rcpp, grid, plotly, shiny, miniUI, stats, utils, graphics, DT, Rtsne, Matrix,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n, RColorBrewer,\n[BSgenome](../../bioc/html/BSgenome.html)\nSystem Requirements\nC++11\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/chromVAR",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:38:35.842451+00:00",
+      "content": "This is the\n**released**\nversion of chromVAR; for the devel version, see\n[chromVAR](/packages/devel/bioc/html/chromVAR.html)\n.\n## Chromatin Variation Across Regions\n**Bioconductor version:**\nRelease (3.23)\nDetermine variation in chromatin accessibility across sets of annotations or peaks. Designed primarily for single-cell or sparse chromatin accessibility data, e.g. from scATAC-seq or sparse bulk ATAC or DNAse-seq experiments.\n**Author:**\nAlicia Schep [aut, cre], Jason Buenrostro [ctb], Caleb Lareau [ctb], William Greenleaf [ths], Stanford University [cph]\n**Maintainer:**\nAlicia Schep <aschep at gmail.com>\n**Citation (from within R, entercitation(\"chromVAR\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"chromVAR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"chromVAR\")\n### Details\nbiocViews\n[GeneRegulation](../../BiocViews.html#___GeneRegulation)\n,\n[ImmunoOncology](../../BiocViews.html#___ImmunoOncology)\n,\n[Sequencing](../../BiocViews.html#___Sequencing)\n,\n[SingleCell](../../BiocViews.html#___SingleCell)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.34.1\nIn Bioconductor since\nBioC 3.6 (R-3.4) (8.5 years)\nLicense\nMIT + file\n[LICENSE](../licenses/chromVAR/LICENSE)\nDepends\nR (>= 3.5.0)\nImports\n[IRanges](../../bioc/html/IRanges.html)\n,\n[Seqinfo](../../bioc/html/Seqinfo.html)\n,\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[nabor](http://cran.rstudio.com/web/packages/nabor/index.html)\n,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[Biostrings](../../bioc/html/Biostrings.html)\n,\n[pwalign](../../bioc/html/pwalign.html)\n,\n[TFBSTools](../../bioc/html/TFBSTools.html)\n,\n[Rsamtools](../../bioc/html/Rsamtools.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, methods,\n[Rcpp](http://cran.rstudio.com/web/packages/Rcpp/index.html)\n, grid,\n[plotly](http://cran.rstudio.com/web/packages/plotly/index.html)\n,\n[shiny](http://cran.rstudio.com/web/packages/shiny/index.html)\n,\n[miniUI](http://cran.rstudio.com/web/packages/miniUI/index.html)\n, stats, utils, graphics,\n[DT](http://cran.rstudio.com/web/packages/DT/index.html)\n,\n[Rtsne](http://cran.rstudio.com/web/packages/Rtsne/index.html)\n,\n[Matrix](http://cran.rstudio.com/web/packages/Matrix/index.html)\n,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n,\n[BSgenome](../../bioc/html/BSgenome.html)\nSystem Requirements\nC++14\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/chromVAR",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T21:38:38.392542+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-chromvar/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:38:38.913878+00:00",
+      "content": "* **on bioconductor-biocgenerics**>=0.56.0,<0.57.0\n* **on bioconductor-biocgenerics**>=0.56.0,<0.57.0a0\n* **on bioconductor-biocparallel**>=1.44.0,<1.45.0\n* **on bioconductor-biocparallel**>=1.44.0,<1.45.0a0\n* **on bioconductor-biostrings**>=2.78.0,<2.79.0\n* **on bioconductor-biostrings**>=2.78.0,<2.79.0a0\n* **on bioconductor-bsgenome**>=1.78.0,<1.79.0\n* **on bioconductor-bsgenome**>=1.78.0,<1.79.0a0\n* **on bioconductor-genomicranges**>=1.62.0,<1.63.0\n* **on bioconductor-genomicranges**>=1.62.1,<1.63.0a0\n* **on bioconductor-iranges**>=2.44.0,<2.45.0\n* **on bioconductor-iranges**>=2.44.0,<2.45.0a0\n* **on bioconductor-rsamtools**>=2.26.0,<2.27.0\n* **on bioconductor-rsamtools**>=2.26.0,<2.27.0a0\n* **on bioconductor-s4vectors**>=0.48.0,<0.49.0\n* **on bioconductor-s4vectors**>=0.48.0,<0.49.0a0\n* **on bioconductor-seqinfo**>=1.0.0,<1.1.0\n* **on bioconductor-seqinfo**>=1.0.0,<1.1.0a0\n* **on bioconductor-summarizedexperiment**>=1.40.0,<1.41.0\n* **on bioconductor-summarizedexperiment**>=1.40.0,<1.41.0a0\n* **on bioconductor-tfbstools**>=1.48.0,<1.49.0\n* **on bioconductor-tfbstools**>=1.48.0,<1.49.0a0\n* **on libblas**>=3.9.0,<4.0a0\n* **on libcxx**>=19\n* **on liblapack**>=3.9.0,<4.0a0\n* **on liblzma**>=5.8.2,<6.0a0\n* **on libzlib**>=1.3.1,<2.0a0\n* **on r-base**>=4.5,<4.6.0a0\n* **on r-dt**\n* **on r-ggplot2**\n* **on r-matrix**\n* **on r-miniui**\n* **on r-nabor**\n* **on r-plotly**\n* **on r-rcolorbrewer**\n* **on r-rcpp**\n* **on r-rcpparmadillo**\n* **on r-rtsne**\n* **on r-shiny**"
+    }
+  ]
+}

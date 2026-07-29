@@ -1,0 +1,134 @@
+{
+  "case_id": "cleaver__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/cleaver/None/None",
+    "created_at": "2025-04-02T15:43:55.204535",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:34:33.477867",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/cleaver//",
+        "source_url": "https://sourceforge.net/projects/cleaver"
+      }
+    ],
+    "data": {
+      "name": "cleaver",
+      "type": null,
+      "version": [],
+      "label": [
+        "cleaver"
+      ],
+      "links": [],
+      "webpage": [
+        "http://cleaver.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/cleaver"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/cleaver",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Cleaver is a program for comparing restriction endonuclease digests of orthologous DNA sequences from different taxa. It performs virtual restriction digests and searches for endonucleases that cleave DNA fragments from given taxa but not others."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/cleaver/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://cleaver.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:12:22.682344+00:00",
+      "content": "Cleaver\nSoftware for finding differences among restriction\ndigests of orthologous DNA sequences.\n**Introduction**\nRestriction endonuclease digestion is one of the oldest methods\nfor manipulating DNA\n_in vitro_\nand it is still useful in many\nsituations.\n[Restriction\nendonucleases](http://en.wikipedia.org/wiki/Restriction_Enzyme)\n(specifically type II restriction enzymes) are\nenzymes that recognise a specific short DNA sequence, bind to the DNA\nat that sequence and cut the the phosphodiester bonds in the backbone\nof the DNA molecule at that point. Molecular biologists use\nrestriction enzymes to break DNA molecules at predictable points,\neither to then rearrange them into new sequences by re-joining them,\nor to get basic sequence information about the DNA molecule being\ndigested.\nThere are many software packages that produce maps of the\npositions on a DNA sequence where restriction endonucleases will cut.\nThe main focus of existing packages is to provide maps of restriction\nendonuclease recognition sites on single DNA sequences, rather than\ncomparing the patterns of recognition sites on many sequences. The\ngoal of Cleaver is to allow comparisons of the cut patterns of\nendonucleases in several DNA sequences at once; and to provide\noptions for finding restriction patterns that are specific to DNA\nfragments isolated from given taxonomic groups. Cleaver also makes\nrestriction maps, gives lists of restriction fragment sizes, helps to\nsearch for the most informative endonucleases to use in T-RFLP\nanalysis etc...\nIdentification of biological materials by short DNA sequences\ncontained in them has recently become very popular (Hebert\n_et al.,_\n2002; Tautz\n_et al.,_\n2003). A major international project,\nthe 'consortium for the barcoding of life'\n(\n[http://www.barcodinglife.org/](http://www.barcodinglife.org/)\n)\nis attempting to sequence a single mitochondrial DNA region from as\nmany organisms as possible. This is an example of a useful resource\nfor sequence based DNA identification, but it requires access to\nsequencing facilities to obtain identifications. For more discussion\nof DNA based sequence information and some relevant software, go here\n(\n[http://dnaid.sourceforge.net/](http://dnaid.sourceforge.net/)\n).\nIt is also possible to identify organisms from characteristic\nfragment sizes produced after restriction digestion of (generally)\n[Polymerase Chanin Reaction](http://en.wikipedia.org/wiki/PCR)\n(PCR) generated DNA fragments. Examples of procedures for\nidentifying organisms by the sizes of restriction fragments produced\nby digesting PCR products are Wolf\n_et al._\n(1999); Pfeiffer\n_et\nal._\n(2004); Muraji\n_et al._\n(2004); Chakraborty\n_et al_\n.\n(2005).\nAnother procedure that can benefit from having taxon specific\ninformation on restriction digestion patterns is the targeted\ndigestion of PCR products from a restricted taxonomic group, but not\nfrom other taxonomic groups. This is useful for removing one\ncomponent of complex pools of DNA derived from numerous sources. An\nexample is the use of restriction endonucleases in analysis of PCR\nproducts derived from dietary samples like the stomach contents of\nanimals (\nBlankenship & Yayanos,\n2005)\n. A restriction endonuclease can be used to cut DNA\nderived from a predator, but not DNA derived from prey items prior to\nthe PCR step so that the predator DNA does not amplify. This is very\nuseful if the prey DNA is the main fraction of interest and it allows\nthe use of 'universal' PCR primers that target as many taxa as\npossible. Dietary DNA analysis using 'universal' primers is appealing\nbecause it allows a more general overview of animal diet that\napproaches using species-specific or group-specific PCR primers\n(Jarman\n_et al.,_\n2004). Cleaver has an option to search for\nendonucleases that cut a DNA fragment from some taxa, but not others.\n**Usage Overview**\nTo use Cleaver, the user provides a set of sequences from an\n[orthologous](http://en.wikipedia.org/wiki/Orthologous_gene)\nDNA region derived from a range of species of interest. The DNA\ncan be stored either as a FASTA file or an INSDSeqXML file, which is\na sequence format with lots of additional metadata including useful\ninformation like the full taxonomic affiliation of the organism from\nwhich a sequence was derived. It is used by\n[GenBank](http://www.ncbi.nlm.nih.gov/)\n,\nthe\n[EMBL Nucleotide Sequence\nDatabase](http://www.ebi.ac.uk/embl/)\nand the\n[DNA\nDatabase of Japan](http://www.ddbj.nig.ac.jp/)\n. For more details on this, see the Cleaver\nmanual, available online at\n[http://cleaver.sourceforge.net/Cleaver_Manual.html](http://cleaver.sourceforge.net/Cleaver_Manual.html)\n.\nThe\n[interface\nfor Cleaver](http://sourceforge.net/project/screenshots.php?group_id=154581)\nhas two sections. The top one displays a list of\nrestriction endonucleases and their important features, namely the\nsequence which they recognise and cut, the length of the recognition\nsite, what other enzymes also cut at this site, and what other\nenzymes produce cut sites compatible with the cut site produced by\nthe enzyme. The bottom section displays a list of sequences, their\nlength and any 'group' that the user wants to assign them to. For\nINSDSeq XML files, groups can be assigned to all sequences based on\nthe taxonomic information provided for them in the INSDSeq XML file.\nFor sequences taken from FASTA files, groups must be assigned\nmanually. Other fields from INSDSeq XML files may also be displayed.\n**Implementation**\nCleaver is written for\n[Python 2.3](http://www.python.org/)\nand utilises the\n[Qt\n3.3](http://doc.trolltech.com/3.3/index.html)\ngraphics library (Trolltech) mediated by the\n[PyQt](http://www.riverbankcomputing.co.uk/pyqt/)\nwrapper (RiverBank computing). Cleaver is primarily developed on\na Linux platform, but versions converted to run on MacOSX and Win32\nplatforms have been produced.\nThe software is released under the GNU General Public License\nversion 2. This means that anyone is free to copy the software and to\nmodify it or re-distribute it as long as the copyright notice is also\nincluded and credit for the original version is given.\nBug reports, suggestions or requests for features can be directed\nto simon.jarman@aad.gov.au.\nAll files for different versions of Cleaver (Cleaver_b04 (beta\nversion 4) being the current version at 26\nth\nmay 2006) can\nbe downloaded from Cleaver's\n[sourceforge](http://sourceforge.net/)\nproject page:\n[http://sourceforge.net/projects/cleaver](http://sourceforge.net/projects/cleaver)\n**Windows**\nAn installer package is available that allows simple\npoint-and-click installation of Cleaver. The different versions of\nCleaver for Windows will all be called something like\n'Cleaver_Win32_b03.1_setup.zip.' Download this package, then:\n* Unzip the archive.\n* Double click on the file 'Cleaver_Win32_b03.1_setup.exe' and\n\tthe installer program will lead you through the installation\n\tprocess.\nThis package was created using\n[py2exe](http://www.py2exe.org/)\nto transform the script version to an .exe and libraries. The\ninstaller was provided by\n[Inno\nSetup.](http://www.jrsoftware.org/isinfo.php)\nThis package has no requirements for other packages to be\npre-installed. The package contains example files. It must be located\nat the base of your C: drive (not in the 'Program Files' folder) to\nwork correctly. The default values for the installer will put it in\nthe right place.\n**MacOSX**\nA standalone package is available for MacOSX. This was created on\na PPC Mac, so it may not work on newer Intel-based machines (although\nthe author would be interested to have someone try). The different\nversions of Cleaver for MacOSX will all be called something like\n'Cleaver_MacOSX_b04.zip.' Download this package, then:\n* Unzip the archive.\n* Place the folder wherever you like.\n* To launch cleaver, double-click on the file\n\t'Cleaver_MacOSX_b04' If desired, you can create an alias for this\n\tfile and place it in the 'Applications' folder, so that you can run\n\tCleaver from there. However, the original file must be located\n\twithin the folder it came in for the program to run properly.\n**Linux**\nCleaver is primarily developed under Linux, so the python script\nfor Cleaver is likely to be the least buggy and best maintained\nversion, so if you have access to a Linux-type system, this is\nprobably the best option. To run the script on Linux, you must have\nthe following installed:\n[Python 2.3 ,](http://www.python.org/)\nwhich is included\nwith most popular Linux distributions.\n[Qt 3.3](http://doc.trolltech.com/3.3/index.html)\n,\nwhich is included as part of the KDE desktop. Other desktop\nenvironments may require it to be installed.\n[PyQt](http://www.riverbankcomputing.co.uk/pyqt/)\n,\nwhich can be downloaded from\n[here](http://www.riverbankcomputing.co.uk/pyqt/download.php)\n.\nThe Linux version of Cleaver can then be run by:\n* Extracting the downloaded archive and saving the resulting\n\t.py file in a handy location\n* Either opening it from your favourite Python IDE; or opening\n\ta terminal and typing:python /home/simon/Cleaver_Linux.py ...or something similar,\n\tdepending on the location of the file\nBinary packages will be produced for Linux once the author works\nout how to do it.\n**References**\nBlankenship LE, Yayanos AA (2005)\nUniversal primers and PCR of gut contents to study marine\ninvertebrate diets.\n[Molecular\nEcology14: 891-889.](http://www.blackwell-synergy.com/doi/abs/10.1111/j.1365-294X.2005.02448.x;jsessionid=gnkDdZNF1BL79QzuhG?journalCode=MEC)\nChakraborty A, Aranishi F,\nIwatsuki V (2005) Molecular identification of hairtail species\n(Pisces: Trichiuridae) based on PCR-RFLP analysis of the\nmitochondrial 16S rRNA gene. J\n_ournal of Applied Genetics_\n46:\n381 – 385.\nHebert PDN, Cywinska A, Ball SL,\ndeWaard JR (2002) Biological identifications through DNA barcodes.\n_Proceedings of the Royal Society of London_\nB 270: 313-321.\nJarman SN, Deagle BE, Gales NJ\n(2004) Group-specific polymerase chain reaction for DNA-based\nanalysis of species diversity and identity in dietary samples.\n[Molecular\nEcology13: 1313-1322](http://www.blackwell-synergy.com/links/doi/10.1111/j.1365-294X.2004.02109.x/abs/)\n.\nMuraji M, Kawasaki K, Shimizu T,\nNoda T (2004) Discrimination among Japanese species of the\n_Orius_\nFlower Bugs (Heteroptera: Anthocoridae) Based on PCR-RFLP of the\nNuclear and Mitochondrial DNAs.\n[Japan\nAgriculture Research Quarterly38: 91-95](http://ss.jircas.affrc.go.jp/engpage/jarq/38-2/38-02-03.pdf)\n.\nPfeiffer I, Burger J, Brenig B\n(2004) Diagnostic polymorphisms in the mitochondrial cytochrome b\ngene allow discrimination between cattle, sheep, goat, roe buck and\ndeer by PCR-RFLP.\n[BMC\nGenetics5: 30](http://www.biomedcentral.com/1471-2156/5/30)\n.\nTautz D, Arctander P, Minelli A,\nThomas RH, Vogler AP (2003) A plea for DNA taxonomy.\n_Trends in\nEcology and Evolution_\n18: 70-74.\nWolf C, Rentsch I, Hubner P (1999)\nPCR-RFLP analysis of mitochondrial DNA: a reliable method for species\nidentification.\n[Journal\nof Agriculture and Food Chemistry47: 1350-1355](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&list_uids=10563979&dopt=Citation)\n.\n_Last updated 26thMay 2006_\n<http://sourceforge.net/>"
+    },
+    {
+      "url": "https://sourceforge.net/projects/cleaver",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-14T22:12:24.682548+00:00",
+      "project_metadata": {
+        "description": "Cleaver is a program for comparing restriction endonuclease digests of orthologous DNA sequences from different taxa. It performs virtual restriction digests and searches for endonucleases that cleave DNA fragments from given taxa but not others.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/cleaver/activity/",
+              "/p/cleaver/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fcleaver%2F"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\nLicense\nGNU General Public License version 2.0 (GPLv2)",
+            "hrefs": [
+              "/directory/bio-informatics/"
+            ]
+          },
+          {
+            "text": "Follow Cleaver\nCleaver Web Site",
+            "hrefs": [
+              "http://cleaver.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof Cleaver!",
+            "hrefs": [
+              "/projects/cleaver/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nEnd Users/Desktop, Science/Research\nUser Interface\nQt\nProgramming Language\nPython\nRelated Categories\nPython Bio-Informatics Software\nRegistered\n2005-12-06",
+            "hrefs": [
+              "/directory/bio-informatics/python/",
+              "/directory/python/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

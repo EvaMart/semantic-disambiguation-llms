@@ -1,0 +1,138 @@
+{
+  "case_id": "biophp__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/biophp/lib/None",
+    "created_at": "2025-04-02T11:47:05.881534",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:04:36.916966",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/biophp/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "biophp",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "BioPHP"
+      ],
+      "links": [],
+      "webpage": [
+        "http://biophp.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A wiki-like service that gathers tools written in PHP and edited by registered users to be used for solving biological problems or tasks."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://biophp.org/info.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Contact form",
+          "email": null,
+          "maintainer": false,
+          "url": "http://biophp.org/contact_form.php",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Biological databases",
+          "uri": "http://edamontology.org/topic_3071"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Software engineering",
+          "uri": "http://edamontology.org/topic_3372"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Deposition",
+          "uri": "http://edamontology.org/operation_3431"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Aggregation",
+          "uri": "http://edamontology.org/operation_3436"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a7a4d3b8acd1a2f9b792"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/biophp/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "http://biophp.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:52:33.002067+00:00",
+      "content": ""
+    },
+    {
+      "url": "http://biophp.org/info.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:52:35.104522+00:00",
+      "content": "[Introduction](#intro)\n[Project types](#ptypes)\n[Structure of functions](#functions)\n[Structure of minitools](#minitools)\n[New code projects](#newp)\n[Our panel of selected developers](#sdev)\n[Biophp.org: the start](#start)\n[BioPHP license](#licence)\n**Introduction**\nA\n**wiki**\nis a type of website that allows users to add and edit content and is especially suited\nfor constructive collaborative authoring. BioPHP uses a Wiki service to allow this kind of collaboration,\nso that PHP code for biocomputing may be developed.\n\nAs edition of PHP code may easily generated errors, only\n[registered users](/register.php)\nare allowed to edit PHP code.\nRegistered users with no-activity during 2 months are deleted. The original code which started the\nproject is available as a reference, and\n**the codes are regularly updated by a panel of selected\ndevelopers or by the author who originaly submitted the project**\n.\n\nBefore editing and changing a code project, please try its functionality in a website.\n**Project types**\nFour types of projects are available at the moment:\n* **GenePHP**:\nOriginally conceived by S. Gregorio as a rewrite or translation of BioPerl into PHP,\nit nevertheless contains some peculiar ideas of its authors. From the estructure point\nof view, five classes has been created, and each one contains many functions with\npotential to be used in many different PHP projects. New classes may be added to the \nlist on request.\n* **Functions**: one or more related PHP functions are included in each project. The basic idea is\nto generate code that may be included in other application.\n* **Minitools**: the basic idea is to generate a set of complete copy and paste scripts for small tasks.\nA fully functional program will be often available. It will be the reference for both new and\nskilled developers, and although they are fully functional, they have been modified to\navoid overusage of computational power in our server. Users willing to get the complete\nfunctionality ofthose minitools must copy them to a PHP enable webserver. Check[here](/using_php.html)how\nto easily install a webserver with apache/PHP in your computer.\n* **Tools**: Those will be multipage scripts, scripts with special requeriments, as for example\nimages, or programs with a PHP program used as a interface of a non-PHP script (perl, C...).\nCode will not be editable, but a form may be used to contact the author.\n**Structure of functions**\nEach project may include an unique function or a set of related ones. We encourage developers to explain\nthe different parts of the code, so that it will be easily understand by other users. Before adding new\nfunctions to bioPHP, search carefully other projects to avoid their duplication.\n**Structure of minitools**\nMinitools are one page complete scripts developed for simple task for training and demonstration.\nThey may be also used by new users without programming skills for computation.\n\nIn order to homogenize internal structure of minitools, we encourage users to keep a common basic\nstructure in all minitools. A maximum of four different parts for each minitool is proposed,\nalthough this basic structure is open to changes when necessary:\n* a form: for input of data\n* the script: we encourage developers to consider \"the script\" as the basic structure of the program,\nand to use functions for specific tasks. This global structure will allow to easily copy functions\nto be used in other scripts.\n* the functions: they will be used to perform basic calculations. It is convenient to use\nvery descriptive function names, and their behaviour may be explained in the top of each\nfunction when necessary.\n* additional information, as for example references concerning the procedures.\nPlease try to create simple scripts, and avoid unnecessary graphical representations. Our panel\nof selected developers may remove the unnecessary information.\n**New code projects**\nNew projects for functions and minitools may be added to BioPHP by registered users. For minitools,\nno demo programs will be available until the program is reviewed by our panel of selected developers.\n**Our panel of selected developers**\nSome developers are allowed to update or delete code projects. When updating a code project,  original\ncode associated to each project will be updated with the last modified code, so that the list of recent\nchanges associated to each project will be deleted and restarted. For minitools, a demo script will be\ngenerated which limits CPU usage but maintains when possible the functionality of the minitool.\n\nThere are two ways to become a selected developer:\n* Users especially active may be invited to become selected developers. This selection process\nis semiautomatic: activity of developers is recorder, and the system informs the webmaster about\nthe more active ones. This activity is checked before invitation to join us.\n* Users willing to be selected must contact us and request changing their status from normal\ndeveloper to a selected one. Let us know as much information as possible about your skills, and\nwithin a few days you will get a response. An active user is more likely to be included in our\npanel of selected developers.\n**Biophp.org: the start**\nThis project was started in December 2005 by Dr.\n[Joseba Bikandi](/contact_form.php)\n, a lecturer in the Department of\nImmunology, Microbiology and Parasitology, Faculty of Pharmacy, The University of the Basque Country,\nVitoria-Gasteiz, Spain.\n\nJoseba has developed several PHP scripts for simulation of molecular biology techniques, and a website\nhas been developped with those scripts at\n[insilico.ehu.es](http://insilico.ehu.es)\n. The aim of Joseba is to make available\nmost of the source code running at his site throw biophp.org. Simultaneously, biophp.org is open\nto code from other users as described above.\n**BioPHP license**\nCode published at BioPHP.org is covered by the\n[GNU General Public License (GPL) Version 2](http://www.gnu.org/licenses/gpl.txt)\n.\nAll code submitted to BioPHP.org will be covered by this License.\n\nAll information included in this page may be changed to increase the efficiency of the system."
+    }
+  ]
+}

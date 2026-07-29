@@ -1,0 +1,141 @@
+{
+  "case_id": "locater__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/locater/undefined/None",
+    "created_at": "2026-02-23T16:08:44.379511",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:07:32.380800",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/locater/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "locater",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "LOCATER"
+      ],
+      "links": [],
+      "webpage": [
+        "https://ryanchrist.github.io/locater/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "LOCATER is an R package for testing tree structures (represented via discrete clades or relatedness matrices) for association with traits. It leverages genealogy-based methods to improve trait association power, especially in regions with allelic heterogeneity."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ira M. Hall",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "GWAS study",
+          "uri": "http://edamontology.org/topic_3517"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA polymorphism",
+          "uri": "http://edamontology.org/topic_2885"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Whole genome sequencing",
+          "uri": "http://edamontology.org/topic_3673"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Haplotype mapping",
+          "uri": "http://edamontology.org/operation_0487"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Aggregation",
+          "uri": "http://edamontology.org/operation_3436"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Collapsing methods",
+          "uri": "http://edamontology.org/operation_3791"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d7c4393fdfaf890be59"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/locater/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://ryanchrist.github.io/locater/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:35:25.659159+00:00",
+      "content": "locater\nis an R package for testing tree structures (represented via a set of discrete clades and/or a relatedness matrix) for association with traits of interest.\nThis software and the underlying LOCATER methodology is described in a peer reviewed paper accepted and to appear in Genetics:\nChrist R. R., Wang X., Aslett L. J. M., Steinsaltz D., Hall, I. M. (2025). \"Clade Distillation for Genome-wide Association Studies.\" Genetics, to appear.\nAn early pre-print of this paper is available here:\nChrist R. R., Wang X., Aslett L. J. M., Steinsaltz D., Hall, I. M. (2025). \"Clade Distillation for Genome-wide Association Studies.\" bioRxiv. doi:10.1101/2024.09.30.615852.\nWe recently applied\nlocater\nto a richly phenotyped whole genome sequencing described in our pre-print here\n[https://www.medrxiv.org/content/10.1101/2024.11.04.24316696](https://www.medrxiv.org/content/10.1101/2024.11.04.24316696)\n.\nPlease see the package website,\n[https://ryanchrist.github.io/locater/](https://ryanchrist.github.io/locater/)\n, for documentation and an Article presenting toy example for getting started:\n[https://ryanchrist.github.io/locater/articles/simple_gwas_example.html](https://ryanchrist.github.io/locater/articles/simple_gwas_example.html)\n. This article also demonstrates how the locater package API may be used to test inferred clades and relatedness matrices generated by other ancestry inference methods. The scripts, code, and data used to generate the simulation results presented in our paper can be found here:\n[https://github.com/ryanchrist/locater_paper_scripts](https://github.com/ryanchrist/locater_paper_scripts)\n.\nWhile\nlocater\nnatively interacts with the local ancestry inference software package\nkalis\n, available here\n[https://github.com/louisaslett/kalis/](https://github.com/louisaslett/kalis/)\n, the package exports functions exposing all internal testing routines so that LOCATER may be used in conjunction with other local genealogy inference engines/software. The exported function\nTestLoci\nis a wrapper function used for testing target variants along a chromosome; it provides a template for users hoping to adapt\nlocater\nto use a different ancestry inference engine or otherwise customize the testing routine.\n# Try out locater via Docker<#try-out-locater-via-docker>\nTo try out locater immediately, check out our docker image available at\n[https://hub.docker.com/repositories/rchrist7](https://hub.docker.com/repositories/rchrist7)\n. On a system with Docker installed, R can be launched in a interactive session under this image by running:\n{bash docker, eval=FALSE} docker run -it rchrist7/mini-shark /bin/bash R\nCall\n[require(locater)](https://ryanchrist.github.io/locater/)\nin the R session to load locater. To get started, a simple vignette is available under the Articles tab at\n[https://ryanchrist.github.io/locater/](https://ryanchrist.github.io/locater/)\nalongside the documentation.\n# Installation Instructions<#installation-instructions>\nFor those familiar with Docker, the brief Dockerfile below provides a minimal installation of the latest version of\nlocater\nFROM rocker/r-ver:latest\nRUN apt-get update && apt-get install -y --no-install-recommends git zlib1g-dev\nRUN R -e \"install.packages('remotes')\"\nRUN R -e \"remotes::install_bioc('rhdf5'); stopifnot(require(rhdf5))\"\nRUN mkdir ~/.R && echo 'CFLAGS= -march=native -mtune=native -O3' > ~/.R/Makevars\nRUN R -e \"remotes::install_github('louisaslett/kalis'); stopifnot(require(kalis))\"\nRUN R -e \"remotes::install_github('ryanchrist/locater'); stopifnot(require(locater))\"\nFor those unfamiliar with Docker or aiming to install locater on their own system in a more traditional way, please follow the steps below (equivalent to the Dockerfile instructions).\n## Install R<#install-r>\nIf not already installed, please visit\n[https://posit.co/download/rstudio-desktop/](https://posit.co/download/rstudio-desktop/)\nfor guidance. Once R is installed, we suggest installing them in the order below by copying and pasting the following R commands into R.\n## Installkalis<#install-kalis>\nOur default ancestry inference engine\nkalis\nmay be installed from our\n[public Github repository](https://github.com/louisaslett/kalis/)\nas follows.\nif\n(\n!\n[require](https://rdrr.io/r/base/library.html)\n(\n[\"BiocManager\"](https://bioconductor.github.io/BiocManager/)\n, quietly\n=\nTRUE\n)\n)\n{\n[install.packages](https://rdrr.io/r/utils/install.packages.html)\n(\n\"BiocManager\"\n)\n}\n# install rdhf5, this requires zlib (if not already installed, try sudo apt install zlib1g-dev on Linux; brew install zlib on MacOS)\nBiocManager\n::\ninstall\n(\n\"rhdf5\"\n)\n# a suggested dependency for kalis that will be required for running locater\n[install.packages](https://rdrr.io/r/utils/install.packages.html)\n(\n\"remotes\"\n)\nremotes\n::\ninstall_github\n(\n\"louisaslett/kalis\"\n,\nconfigure.vars\n=\n[c](https://rdrr.io/r/base/c.html)\n(\nkalis\n=\n\"PKG_CFLAGS='-march=native -mtune=native -O3'\"\n)\n)\nif\n(\n!\n[require](https://rdrr.io/r/base/library.html)\n(\n[kalis](https://kalis.louisaslett.com/)\n)\n)\n{\n[stop](https://rdrr.io/r/base/stop.html)\n(\n\"kalis was not properly installed\"\n)\n}\n## Install LOCATER from GitHub<#install-locater-from-github>\nremotes\n::\ninstall_github\n(\n\"ryanchrist/locater\"\n)\nif\n(\n!\n[require](https://rdrr.io/r/base/library.html)\n(\n[locater](https://ryanchrist.github.io/locater/)\n)\n)\n{\n[stop](https://rdrr.io/r/base/stop.html)\n(\n\"locater was not properly installed\"\n)\n}\n# Vignettes<#vignettes>\nPlease see the introductory package vignette here\n[https://ryanchrist.github.io/locater/articles/simple_gwas_example.html](https://ryanchrist.github.io/locater/articles/simple_gwas_example.html)\n. This vignette provides a simple example deploying\nlocater\nand a demonstration of how the\nlocater\npackage API can be used to test inferred clades and relatedness matrices generated by other ancestry inference methods. The source code is available in\nvignettes/simple_locater_example.Rmd\n. This vignette can also be built and viewed in R by calling the following.\nremotes\n::\ninstall_github\n(\n\"ryanchrist/locater\"\n, build_vignettes\n=\nTRUE\n)\n[vignette](https://rdrr.io/r/utils/vignette.html)\n(\n\"simple_locater_example\"\n,package\n=\n\"locater\"\n)"
+    }
+  ]
+}

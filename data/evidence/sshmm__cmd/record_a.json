@@ -1,0 +1,118 @@
+{
+  "case_id": "sshmm__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/sshmm/cmd/1.0.7",
+    "created_at": "2025-04-02T11:51:16.512508",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:47:16.125053",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/sshmm/cmd/1.0.7",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "sshmm",
+      "type": "cmd",
+      "version": [
+        "1.0.7"
+      ],
+      "label": [
+        "sshmm"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.molgen.mpg.de/heller/ssHMM"
+      ],
+      "download": [
+        "https://github.molgen.mpg.de/heller/ssHMM/archive/v1.0.7.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://github.molgen.mpg.de/heller/ssHMM/archive/v1.0.7.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "SsHMM is an RNA motif finder that recovers sequence-structure motifs from RNA-binding protein data, such as CLIP-Seq data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python",
+        "weblogo",
+        "bedtools",
+        "numpy",
+        "forgi",
+        "graphviz",
+        "pygraphviz",
+        "rnashapes 2.1.6",
+        "rnastructure",
+        "ghmm",
+        "libxml2"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/sshmm/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/sshmm/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/sshmm/cmd/1.0.7"
+  },
+  "evidence": [
+    {
+      "url": "https://github.molgen.mpg.de/heller/ssHMM",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:18:56.267073+00:00",
+      "content": "You can’t perform that action at this time."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/sshmm/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:18:59.667944+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nsshmm\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nsshmm\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nsshmm\n:\n<\ntag\n>\n(see\n[sshmm/tags](https://quay.io/repository/biocontainers/sshmm?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/sshmm/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/sshmm/README.html)"
+    }
+  ]
+}

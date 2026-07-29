@@ -1,0 +1,130 @@
+{
+  "case_id": "dense__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "sourceforge/dense/None/None",
+    "created_at": "2025-04-02T15:43:41.155538",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:35:42.037856",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/dense//",
+        "source_url": "https://sourceforge.net/projects/dense"
+      }
+    ],
+    "data": {
+      "name": "dense",
+      "type": null,
+      "version": [],
+      "label": [
+        "dense"
+      ],
+      "links": [],
+      "webpage": [
+        "http://dense.sourceforge.net/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/dense"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/dense",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Parallelized (threaded) software to enumerate all maximal subgraphs of a graph that exceed a specified density, even if they overlap."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/dense/None/None"
+  },
+  "evidence": [
+    {
+      "url": "http://dense.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:47:26.211481+00:00",
+      "content": "# ODES: Overlapping DEnse Sub-graphs\n[Download ver 0.4](http://sourceforge.net/projects/dense)\n**News:**\nA paper on ODES has been accepted,\n[Bioinformatics](http://bioinformatics.oxfordjournals.org/content/26/21/2788.abstract)\n, Vol. 26, No. 21. (1 November 2010), pp. 2788-2789; doi: 10.1093/bioinformatics/btq514\n**ODES**\nis a pthreads parallelized exact algorithm to enumerate all maximal \nsub-graphs of a graph that exceed a specified cutoff density of at least 1/2, even \nif they overlap. The following is proved in our paper:\n**Theorem**\nA connected graph\n**G**\n, with density den(\n**G**\n) >= 0.5, and number of \nverticies\n_n_\n>= 3, has at least one non-cut vertex\n_w_\nwhere degree\n_d(w)_\n<= the average degree of vertices in\n**G**\n. \nRemoval of\n_w_\nfrom\n**G**\ndoes not decrease the density of\n**G**\n.\nThe theorem says that vertices can iteratively be removed from a sufficiently \ndense graph, without decreasing its density or cutting it into disconnected \npieces, until all that remains is a single pair of connected vertices. The \nalgorithm goes the other way: Starting with the set\n**S**\nof all connected \npairs of vertices (single-edge sub-graphs), an iteration consists of looking for \nadjacent vertices that can be added to each member of\n**S**\nconsistent with \nthe theorem. A member\n**m**\nof\n**S**\nto which a vertex can be added is \nplaced with the added vertex into a new set\n**S'**\nfor the next iteration, \none for each new vertex that can be added to\n**m**\n. The brute-force search \nspace of a non-clique graph\n**G**\nis thus confined to the actual dense \nsub-graphs of\n**G**\n, and since each iteration is independent, it can be \nhandled by its own thread. During any iteration, a dense subgraph is saved for \noutput if it is of sufficient size, and no more vertices can be added.\nFeatures yet to implement (see paper):\n* run algorithm within a series of density bins that span the interval 0.5 to 1.0\n* replace binary search with a fast hash function\n* output some indication of overlaps\nDue to its high complexity,\n**ODES**\ndoes not scale well to very large dense \nsub-graphs. This can be ameliorated, however, by using\n**ODES**\nin conjunction \nwith a heuristic method. If heuristically determined edges from large dense \nsub-graphs\n**H**\nare excluded from the initial single-edge sub-graph list\n**S**\nfor\n**ODES**\n, but retained in the subsequent search space,\n**ODES**\nwill find all other overlapping dense sub-graphs outside of\n**H**\n, along with \nthose dense sub-graphs that overlap\n**H**\ncontaining at least one edge\n**E**\noutside of\n**H**\nthat can be the last one chosen according to our theorem. \nDense sub-graphs overlapping\n**H**\nthat have no such edge\n**E**\noutside \nof\n**H**\nwill not be found. See the README file for details to turn this \nfeature on.\n<http://sourceforge.net>\nJames Long\nInternational Arctic Research Center\nUniversity of Alaska Fairbanks\nPO Box 757340\nFairbanks, AK 99775-7340\nUSA\nVoice: (907) 474-2440\n[jlong@alaska.edu](mailto:jlong@alaska.edu)\n[International Arctic Research Center](http://www.iarc.uaf.edu)\nChris Hartman\nDepartment of Computer Science\nUniversity of Alaska Fairbanks\nPO Box 756670\nFairbanks, AK 99775-6670\nUSA"
+    },
+    {
+      "url": "https://sourceforge.net/projects/dense",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:47:28.781379+00:00",
+      "project_metadata": {
+        "description": "Parallelized (threaded) software to enumerate all maximal subgraphs of a graph that exceed a specified density, even if they overlap.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/dense/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fdense%2F",
+              "/p/dense/activity/"
+            ]
+          },
+          {
+            "text": "Categories\nBio-Informatics\n,\nMathematics\nLicense\nGNU General Public License version 2.0 (GPLv2)",
+            "hrefs": [
+              "/directory/bio-informatics/",
+              "/directory/mathematics/"
+            ]
+          },
+          {
+            "text": "Follow dense\ndense Web Site",
+            "hrefs": [
+              "http://dense.sourceforge.net"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof dense!",
+            "hrefs": [
+              "/projects/dense/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nIntended Audience\nScience/Research\nUser Interface\nCommand-line\nProgramming Language\nC\nRelated Categories\nC Bio-Informatics Software\n,\nC Mathematics Software\nRegistered\n2008-11-04",
+            "hrefs": [
+              "/directory/mathematics/c/",
+              "/directory/bio-informatics/c/",
+              "/directory/c/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

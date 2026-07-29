@@ -1,0 +1,76 @@
+{
+  "case_id": "picardaddorreplacereadgroups__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/picard_addorreplacereadgroups/undefined/None",
+    "created_at": "2025-04-02T12:57:49.945529",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:06:39.652256",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/picard_addorreplacereadgroups/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "picard_addorreplacereadgroups",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "picard_AddOrReplaceReadGroups"
+      ],
+      "links": [],
+      "webpage": [
+        "https://gatk.broadinstitute.org/hc/en-us/articles/360037226472-AddOrReplaceReadGroups-Picard-"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Assigns all the reads in a file to a single new read-group. This tool accepts INPUT BAM and SAM files or URLs from the Global Alliance for Genomics and Health (GA4GH)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/picard_addorreplacereadgroups/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://gatk.broadinstitute.org/hc/en-us/articles/360037226472-AddOrReplaceReadGroups-Picard-",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:02:03.910456+00:00",
+      "content": "Assigns all the reads in a file to a single new read-group.\n\nThis tool accepts INPUT BAM and SAM files or URLs from the\n[Global Alliance for Genomics and Health (GA4GH)](http://ga4gh.org/#/documentation)\n.\n### Usage example:\njava -jar picard.jar AddOrReplaceReadGroups \\\n      I=input.bam \\\n      O=output.bam \\\n      RGID=4 \\\n      RGLB=lib1 \\\n      RGPL=ILLUMINA \\\n      RGPU=unit1 \\\n      RGSM=20\n### Caveats\nThe value of the tags must adhere (according to the\n[SAM-spec](https://samtools.github.io/hts-specs/SAMv1.pdf)\n) with the regex\n'^[ -~]+$'\n(one or more characters from the ASCII range 32 through 126). In particular <Space> is the only non-printing character allowed.\n\nThe program enables only the wholesale assignment of all the reads in the INPUT to a single read-group. If your file already has reads assigned to multiple read-groups, the original RG value will be lost. \n\nFor more information about read-groups, see the\n[GATK Dictionary entry.](https://www.broadinstitute.org/gatk/guide/article?id=6472)\n### CategoryRead Data Manipulation\n## Overview\nAssigns all the reads in a file to a single new read-group.\n### Summary\nMany tools (Picard and GATK for example) require or assume the presence of at least one\nRG\ntag, defining a \"read-group\"\n to which each read can be assigned (as specified in the\nRG\ntag in the SAM record).\n This tool enables the user to assign all the reads in the #INPUT to a single new read-group.\n For more information about read-groups, see the\n[GATK Dictionary entry.](https://www.broadinstitute.org/gatk/guide/article?id=6472)\nThis tool accepts as INPUT BAM and SAM files or URLs from the\n[Global Alliance for Genomics and Health (GA4GH)](http://ga4gh.org/#/documentation)\n.\n### Usage example:\njava -jar picard.jar AddOrReplaceReadGroups \\\n       I=input.bam \\\n       O=output.bam \\\n       RGID=4 \\\n       RGLB=lib1 \\\n       RGPL=ILLUMINA \\\n       RGPU=unit1 \\\n       RGSM=20\n### Caveats\nThe value of the tags must adhere (according to the\n[SAM-spec](https://samtools.github.io/hts-specs/SAMv1.pdf)\n)\n with the regex\n#READGROUP_ID_REGEX\n(one or more characters from the ASCII range 32 through 126). In\n particular\n<Space>\nis the only non-printing character allowed.\nThe program enables only the wholesale assignment of all the reads in the #INPUT to a single read-group. If your file\n already has reads assigned to multiple read-groups, the original\nRG\nvalue will be lost.\n### AddOrReplaceReadGroups (Picard) specific arguments\nThis table summarizes the command-line arguments that are specific to this tool. For more details on each argument, see the list further down below the table or click on an argument name to jump directly to that entry in the list.\nArgument name(s)\nDefault value\nSummary\nRequired Arguments\n[--INPUT](#--INPUT)\n_-I_\nnull\nInput file (BAM or SAM or a GA4GH url).\n[--OUTPUT](#--OUTPUT)\n_-O_\nnull\nOutput file (BAM or SAM).\n[--RGLB](#--RGLB)\n_-LB_\nnull\nRead-Group library\n[--RGPL](#--RGPL)\n_-PL_\nnull\nRead-Group platform (e.g. ILLUMINA, SOLID)\n[--RGPU](#--RGPU)\n_-PU_\nnull\nRead-Group platform unit (eg. run barcode)\n[--RGSM](#--RGSM)\n_-SM_\nnull\nRead-Group sample name\nOptional Tool Arguments\n[--arguments_file](#--arguments_file)\n[]\nread one or more arguments files and add them to the command line\n[--help](#--help)\n_-h_\nfalse\ndisplay the help message\n[--RGCN](#--RGCN)\n_-CN_\nnull\nRead-Group sequencing center name\n[--RGDS](#--RGDS)\n_-DS_\nnull\nRead-Group description\n[--RGDT](#--RGDT)\n_-DT_\nnull\nRead-Group run date\n[--RGFO](#--RGFO)\n_-FO_\nnull\nRead-Group flow order\n[--RGID](#--RGID)\n_-ID_\n1\nRead-Group ID\n[--RGKS](#--RGKS)\n_-KS_\nnull\nRead-Group key sequence\n[--RGPG](#--RGPG)\n_-PG_\nnull\nRead-Group program group\n[--RGPI](#--RGPI)\n_-PI_\nnull\nRead-Group predicted insert size\n[--RGPM](#--RGPM)\n_-PM_\nnull\nRead-Group platform model\n[--SORT_ORDER](#--SORT_ORDER)\n_-SO_\nnull\nOptional sort order to output in. If not supplied OUTPUT is in the same order as INPUT.\n[--version](#--version)\nfalse\ndisplay the version number for this tool\nOptional Common Arguments\n[--COMPRESSION_LEVEL](#--COMPRESSION_LEVEL)\n5\nCompression level for all compressed files created (e.g. BAM and VCF).\n[--CREATE_INDEX](#--CREATE_INDEX)\nfalse\nWhether to create a BAM index when writing a coordinate-sorted BAM file.\n[--CREATE_MD5_FILE](#--CREATE_MD5_FILE)\nfalse\nWhether to create an MD5 digest for any BAM or FASTQ files created.\n[--GA4GH_CLIENT_SECRETS](#--GA4GH_CLIENT_SECRETS)\nclient_secrets.json\nGoogle Genomics API client_secrets.json file path.\n[--MAX_RECORDS_IN_RAM](#--MAX_RECORDS_IN_RAM)\n500000\nWhen writing files that need to be sorted, this will specify the number of records stored in RAM before spilling to disk. Increasing this number reduces the number of file handles needed to sort the file, and increases the amount of RAM needed.\n[--QUIET](#--QUIET)\nfalse\nWhether to suppress job-summary info on System.err.\n[--REFERENCE_SEQUENCE](#--REFERENCE_SEQUENCE)\n_-R_\nnull\nReference sequence file.\n[--TMP_DIR](#--TMP_DIR)\n[]\nOne or more directories with space available to be used by this program for temporary storage of working files\n[--USE_JDK_DEFLATER](#--USE_JDK_DEFLATER)\n_-use_jdk_deflater_\nfalse\nUse the JDK Deflater instead of the Intel Deflater for writing compressed output\n[--USE_JDK_INFLATER](#--USE_JDK_INFLATER)\n_-use_jdk_inflater_\nfalse\nUse the JDK Inflater instead of the Intel Inflater for reading compressed input\n[--VALIDATION_STRINGENCY](#--VALIDATION_STRINGENCY)\nSTRICT\nValidation stringency for all SAM files read by this program.  Setting stringency to SILENT can improve performance when processing a BAM file in which variable-length data (read, qualities, tags) do not otherwise need to be decoded.\n[--VERBOSITY](#--VERBOSITY)\nINFO\nControl verbosity of logging.\nAdvanced Arguments\n[--showHidden](#--showHidden)\nfalse\ndisplay hidden arguments\n### Argument details\nArguments in this list are specific to this tool. Keep in mind that other arguments are available that are shared with other tools (e.g. command-line GATK arguments); see Inherited arguments above.\n**read one or more arguments files and add them to the command line**\nList[File]\n[]\n**Compression level for all compressed files created (e.g. BAM and VCF).**\nint\n5\n[ [ -∞\n∞ ] ]\n**Whether to create a BAM index when writing a coordinate-sorted BAM file.**\nBoolean\nfalse\n**Whether to create an MD5 digest for any BAM or FASTQ files created.**\nboolean\nfalse\n**Google Genomics API client_secrets.json file path.**\nString\nclient_secrets.json\n**display the help message**\nboolean\nfalse\n**Input file (BAM or SAM or a GA4GH url).**\nR\nString\nnull\n**When writing files that need to be sorted, this will specify the number of records stored in RAM before spilling to disk. Increasing this number reduces the number of file handles needed to sort the file, and increases the amount of RAM needed.**\nInteger\n500000\n[ [ -∞\n∞ ] ]\n**Output file (BAM or SAM).**\nR\nFile\nnull\n**Whether to suppress job-summary info on System.err.**\nBoolean\nfalse\n**Reference sequence file.**\nFile\nnull\n**Read-Group sequencing center name**\nString\nnull\n**Read-Group description**\nString\nnull\n**Read-Group run date**\nIso8601Date\nnull\n**Read-Group flow order**\nString\nnull\n**Read-Group ID**\nString\n1\n**Read-Group key sequence**\nString\nnull\n**Read-Group library**\nR\nString\nnull\n**Read-Group program group**\nString\nnull\n**Read-Group predicted insert size**\nInteger\nnull\n**Read-Group platform (e.g. ILLUMINA, SOLID)**\nR\nString\nnull\n**Read-Group platform model**\nString\nnull\n**Read-Group platform unit (eg. run barcode)**\nR\nString\nnull\n**Read-Group sample name**\nR\nString\nnull\n**display hidden arguments**\nboolean\nfalse\n**Optional sort order to output in. If not supplied OUTPUT is in the same order as INPUT.**\nThe --SORT_ORDER argument is an enumerated type (SortOrder), which can have one of the following values:\nunsorted\nqueryname\ncoordinate\nduplicate\nunknown\nSortOrder\nnull\n**One or more directories with space available to be used by this program for temporary storage of working files**\nList[File]\n[]\n**Use the JDK Deflater instead of the Intel Deflater for writing compressed output**\nBoolean\nfalse\n**Use the JDK Inflater instead of the Intel Inflater for reading compressed input**\nBoolean\nfalse\n**Validation stringency for all SAM files read by this program.  Setting stringency to SILENT can improve performance when processing a BAM file in which variable-length data (read, qualities, tags) do not otherwise need to be decoded.**\nThe --VALIDATION_STRINGENCY argument is an enumerated type (ValidationStringency), which can have one of the following values:\nSTRICT\nLENIENT\nSILENT\nValidationStringency\nSTRICT\n**Control verbosity of logging.**\nThe --VERBOSITY argument is an enumerated type (LogLevel), which can have one of the following values:\nERROR\nWARNING\nINFO\nDEBUG\nLogLevel\nINFO\n**display the version number for this tool**\nboolean\nfalse\n[Return to top](#top)\nGATK version 4.1.4.1 built at Thu, 5 Dec 2019 09:51:56 -0500."
+    }
+  ]
+}

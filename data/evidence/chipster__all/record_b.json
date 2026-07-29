@@ -1,0 +1,134 @@
+{
+  "case_id": "chipster__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/chipster/cmd/1,biotools/chipster/workbench/1,biotools/chipster/app/1",
+    "data": {
+      "name": "chipster",
+      "type": [
+        "cmd",
+        "app",
+        "workbench"
+      ],
+      "version": [
+        "1"
+      ],
+      "label": [
+        "Chipster"
+      ],
+      "links": [],
+      "webpage": [
+        "http://chipster.csc.fi/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "http://chipster.github.io/chipster/",
+          "kind": null,
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Free, open source software for analyzing high-throughput data such as NGS. It is available as a ready-to-run virtual machine (VM) containing a large collection of up-to-date analysis tools and reference data, such as Ensembl genomes indexed for aligners. The tools can be used on command line, or via an intuitive client GUI."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://chipster.csc.fi/manual/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "csc.fi",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "chipster@csc.fi",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7aa05d3b8acd1a2f9bbb3"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://chipster.csc.fi/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:27:41.616911+00:00",
+      "content": "### Welcome to Chipster\nChipster is a user-friendly analysis software for high-throughput data such as\n  Visium, single-cell and bulk RNA-seq. Chipster provides a web interface to over 500 analysis tools, and the actual\n  analysis jobs run on the server side making use of CSC's computing environment (watch\n[introduction video](https://www.youtube.com/watch?v=jlflwigae34)\n).\nIf you would like to use Chipster hosted by CSC, you need a\n[user account](https://chipster.2.rahtiapp.fi/access)\n. Please note\n  that Chipster is also available for\n[local server installation](https://github.com/chipster/chipster-openshift/blob/k3s/k3s/README.md)\nfree of\n  charge.\n**Training:**\n**News and resources:**\n**Maintenance:**\n* Tuesday 26.5.2026 9 - 10 (UTC+3) Chipster service break.\n* Monday 11.5.2026 9 - 10 (UTC+3) Chipster service break. Update: 9:30: completed."
+    },
+    {
+      "url": "http://chipster.github.io/chipster/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:27:43.563287+00:00",
+      "content": "Chipster is a versatile data analysis platform with an intuitive graphical user interface. It currently contains a comprehensive collection of analysis tools for microarray and NGS data. The Chipster platform has also been used for sequence analysis.\nChipster platform is a distributed system with various backend services and an intuitive web app that has been developed in a usability oriented manner. Different analysis tools can be plugged in, while support for R/Bioconductor integration is emphasised. The backend system is written in Java and TypeScript. See the technical documentation for more information.\nChipster has been originally developed by CSC- IT Center for Science. A running Chipster system is available at our Chipster at CSC site.\nChipster is licensed under the MIT License. See license.txt inside the source code repository for details.\n## Documentation\n## Mailing lists\n**chipster-users@lists.sourceforge.net**\nGeneral list for Chipster users. You don't need to be subscribed to send or view messages.\n[Send message](mailto:chipster-users@lists.sourceforge.net)\n|\n[View messages](http://sourceforge.net/mailarchive/forum.php?forum_name=chipster-users)\n|\n[Subscribe](https://lists.sourceforge.net/lists/listinfo/chipster-users)\n**chipster-tech@lists.sourceforge.net**\nTechnical list for people installing, modifying or developing Chipster. You don't need to be subscribed to send or view messages.\n[Send message](mailto:chipster-tech@lists.sourceforge.net)\n|\n[View messages](http://sourceforge.net/mailarchive/forum.php?forum_name=chipster-tech)\n|\n[Subscribe](https://lists.sourceforge.net/lists/listinfo/chipster-tech)\n**chipster-announcements@lists.sourceforge.net**\nA very low traffic list for announcements about new versions etc. Only project administrators can post.\n[View messages](http://sourceforge.net/mailarchive/forum.php?forum_name=chipster-announcements)\n|\n[Subscribe](https://lists.sourceforge.net/lists/listinfo/chipster-announcements)\n## <#contact-information>Contact information\nIf you have questions or ideas regarding Chipster, please join us at Chipster mailing lists. We want to encourage people to use mailing lists instead of contacting\n[developers](developers.html)\ndirectly, as often answers and discussions are useful to many other users also."
+    },
+    {
+      "url": "http://chipster.csc.fi/manual/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:27:45.308641+00:00",
+      "content": "## Chipster manual\nChipster is an easy-to-use analysis software for high-throughput data. There are currently two interfaces: a\n[Web App](https://chipster.rahtiapp.fi/home)\nand a\n[Java client](https://chipster.csc.fi/)\n. The latter requires Java Web Start, and it will be phased out by 15 Nov 2020. \nBoth interfaces offer the same comprehensive collection of analysis tools for\n* RNA-seq\n* Single cell RNA-seq\n* Small RNA-seq (miRNA and VirusDetect)\n* Community analysis of 16S data\n* ChIP-seq and DNase-seq\n* Exome and whole genome seq (variants and copy number aberrations)\n* Microarrays\n**General**\n**NGS data analysis**\n**Microarray data analysis**"
+    }
+  ]
+}

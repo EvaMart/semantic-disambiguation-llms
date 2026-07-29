@@ -1,0 +1,124 @@
+{
+  "case_id": "most__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/most/cmd/None",
+    "created_at": "2025-04-02T12:04:25.232658",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:16:32.066226",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/most/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "most",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MOST"
+      ],
+      "links": [],
+      "webpage": [
+        "http://dlin.web.unc.edu/software/MOST/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Able to analyze all the traits jointly. The framework is flexible in that it can handle both continuous and binary traits, or a mixture of them. In addition, it can accommodate family data, can adjust for covariates (such as ancestry variables, age, gender, etc.), and can be combined efficiently across studies with different designs."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://dlin.web.unc.edu/software/MOST/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "DANYU LIN",
+          "email": "lin@bios.unc.edu",
+          "maintainer": false,
+          "url": "http://dlin.web.unc.edu/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "GWAS study",
+          "uri": "http://edamontology.org/topic_3517"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathology",
+          "uri": "http://edamontology.org/topic_0634"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical calculation",
+          "uri": "http://edamontology.org/operation_2238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8290a10e2f3aa0b3b81b6"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/most/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://dlin.web.unc.edu/software/MOST/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:42:23.469084+00:00",
+      "content": "# MOST: Multivariate Outcome Score Test\nGenetic association studies often collect data on multiple traits that are correlated. Discovery of genetic variants influencing multiple traits can lead to better understanding of the etiology of complex human diseases. Conventional univariate association tests may miss variants which have weak or moderate effects on individual traits. We propose several multivariate test statistics to complement univariate tests. Our framework covers both studies of unrelated individuals and family studies and allows any type/mixture of traits. We construct score-type statistics, which are computationally fast and numerically stable even in the presence of covariates and which can be combined efficiently across studies with different designs and arbitrary patterns of missing data. We also provide a strategy to determine genomewide significance that properly accounts for the linkage disequilibrium (LD) of genetic variants.\n## General information\nOur MOST will output three multivariate statistics, Q, T, and T’. The T test is more powerful when the genetic effect sizes are close to each other across different traits; the T’ test is more powerful when the standardized genetic effects are similar to each other; the Q test is more powerful when the genetic effects vary dramatically (possibly with opposite effects) for different traits. If one already knows that some of the traits are ‘healthy’ traits and the other traits are ‘unhealthy’ traits (for example, HDL versus LDL), the user should arrange the multiple traits in the plausibly same direction (this can be done by multiply each of the ‘unhealthy’ traits by -1). For the user’s convenience, MOST will also output the univariate analysis results for each trait. MOST is written in C.\n## SYNOPSIS\n**MOST**\n[\n**-geno**\ngeno\n] [\n**-ngeno**\nngeno\n] [\n**-pheno**\npheno\n] [\n**-npheno**\nnpheno\n] [\n**-trait**\ntrait\n][\n**-covar**\ncovar\n][\n**-bin**\nbin\n] [\n**-monte**\nmonte\n]\n## INPUT FILES\n### phenotype file\nID\ntrait1\ntrait2\ncovariate1\ncovariate2\nA101\n0\n-0.30\n-1.59\n-0.62\nA102\n1\n4.29\n-0.04\n0.38\n:\n:\n:\n:\n### genotype file\nID\nFID\nrs111\nrs222\nrs333\n…\nA101\nB101\n0\n2\n1\n…\nA102\nB102\n2\n1\n1\n…\n:\n:\n:\n:\n:\n…\nIn the above genotype file, FID refers to Family ID. For data with no family structures, one needs to simply copy the column of ID to the column of FID.\n## EXAMPLE\n### The example files are in the download.\n1) If one is not interested in obtaining the Monte-Carlo threshold, then use the following command\nMOST -geno geno.txt -ngeno 1000 -pheno pheno_and_covariates.txt -npheno 1000 -trait 2 -covar 2 -bin 1 0\nThe “\n-geno geno.txt\n” specifies the name of the genotype file.\nThe “\n-ngeno 1000\n” tells MOST that there are 1000 subjects in the genotype files.\nThe “\n-pheno\n” specifies the name of the phenotype file.\nThe “\n-npheno 1000\n” tells MOST that there are 1000 subjects in the phenotype files. MOST allows that the genotype file and phenotype file to have different number of subjects; it will sort out the subjects and use those overlapping subjects.\nThe “\n-traits 2\n” tells MOST that your pheno file contains 2 traits.\nThe “\n-covar 2\n” tells MOST that your pheno file contains 2 covariates.\nThe “\n-bin 1 0\n” tells MOST that the first trait is binary and the 2nd trait is continuous. If you have, say 4 traits and only the 3rd trait is binary, then you would specify\n“\n-bin 0 0 1 0\n“.\n2) If one wishes to obtain the Monte-Carlo threshold, use the following command\nMOST -geno geno.txt -ngeno 1000 -pheno pheno_and_covariates.txt -npheno 1000 -trait 2 -covar 2 -bin 1 0 -monte 1\nThe “\n-monte 1\n” tells MOST to invoke the Monte-Carlo procedure.\n## RESULTS\n### The example files are in the download.\nThe main results will be saved to Result.txt — this file contains the Q, T^2, T’^2, and the Z_k^2 for all the K traits. The p-values for these statistics are also contained in this file.\nIf the Monte-Carlo procedure was invoked, two files will be generated: Monte_U_and_V.txt — this file is organized in blocks, and each block contains the U-vector and the V-matrix for a SNP. Within each block, the first line is the SNP-ID, the 2nd line is the U-vector, and the remaining lines are for the V-matrix. (for information on U and V, see the Reference Paper.) This file is useful for Meta-analysis (if any).\nT_max.txt — this file contains results from the Monte-Carlo procedure. The first column represents the simulation index. Each of the other columns represents the Monte-Carlo realization of a statistic. This file is useful for determining the Monte-Carlo Threshold for declaring genome-wide significance. We provide a simple R program to use the T_max.txt to get the Monte-Carlo Threshold.\n## REFERENCE\nQianchuan He, Christy L. Avery, Dan-Yu Lin. (2013). A General Framework for Association Tests With Multivariate Traits. To be submitted.\n## DOWNLOAD\n#### MOST for 64-bit x86 based Linux [updated Jan 04, 2013]\n#### Example files [updated Jan 04, 2013]\n## VERSION HISTORY\nVersion\nDate\nDescription\n1\nJanuary 4, 2013\nFirst version released"
+    }
+  ]
+}

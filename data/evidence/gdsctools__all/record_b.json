@@ -1,0 +1,192 @@
+{
+  "case_id": "gdsctools__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/gdsctools/cmd/1.0.1,bioconda_recipes/gdsctools/lib/1.0.1",
+    "data": {
+      "name": "gdsctools",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.0.1"
+      ],
+      "label": [
+        "gdsctools"
+      ],
+      "links": [],
+      "webpage": [
+        "http://pypi.python.org/pypi/gdsctools"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/g/gdsctools/gdsctools-1.0.1.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/g/gdsctools/gdsctools-1.0.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Set of tools and pipelines to analyse GDSC data (cancerrxgene.org)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "biokit ==0.4.1",
+        "matplotlib >=1.4.3",
+        "python",
+        "statsmodels ==0.8.0",
+        "colorlog",
+        "easydev >=0.9.34",
+        "reports ==0.3.1",
+        "numexpr",
+        "pandas ==0.20.1",
+        "scipy ==0.19.1",
+        "xlrd",
+        "colormap ==1.0.1",
+        "jinja2",
+        "scikit-learn ==0.18.2",
+        "numpy"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/gdsctools/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/gdsctools/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "BSD",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://pypi.python.org/pypi/gdsctools",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-15T00:57:42.068678+00:00",
+      "project_metadata": {
+        "author": "Thomas Cokelaer",
+        "author_email": "cokelaer@gmail.com",
+        "classifiers": [
+          "Development Status :: 1 - Planning",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Science/Research",
+          "License :: OSI Approved :: BSD License",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 2.7",
+          "Programming Language :: Python :: 3.5",
+          "Programming Language :: Python :: 3.6",
+          "Topic :: Scientific/Engineering :: Bio-Informatics",
+          "Topic :: Scientific/Engineering :: Information Analysis",
+          "Topic :: Scientific/Engineering :: Mathematics",
+          "Topic :: Scientific/Engineering :: Physics",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "description": "GDSCTools\n============\n\n\n.. image:: https://badge.fury.io/py/gdsctools.svg\n    :target: https://pypi.python.org/pypi/gdsctools\n\n.. image:: https://secure.travis-ci.org/CancerRxGene/gdsctools.png\n    :target: http://travis-ci.org/CancerRxGene/gdsctools\n\n.. image::  https://coveralls.io/repos/CancerRxGene/gdsctools/badge.svg?branch=master&service=github\n    :target: https://coveralls.io/github/CancerRxGene/gdsctools?branch=master\n\n.. image:: https://readthedocs.org/projects/gdsctools/badge/?version=master\n    :target: http://gdsctools.readthedocs.io/en/master/?badge=master\n    :alt: Documentation Status\n\n|License|\n\n:Note: Developed and tested for Python 2.7, 3.5, 3.6\n:Note: The GDSCTools libary works for Python 2.7 and 3.X but the standalone\n       pipeline to be ran on cluster works on Python 3.X only (requires\n       Snakemake).\n:Contributions: Please join https://github.com/CancerRxGene/gdsctools project\n:Documentation: `On ReadTheDocs <http://gdsctools.readthedocs.io/en/master>`_\n:GitHub: `On github <https://github.com/CancerRxGene/gdsctools/issues>`_\n\nOverview\n-----------\nGenomics of Drug Sensitivity in Cancer (GDSC) tools including pipelines related  to http://www.cancerrxgene.org/\n\nInstallation\n---------------\n\n::\n\n  pip install gdsctools\n\nFor beginners, please visit the main documentation `Installation\n<http://gdsctools.readthedocs.io/en/master/installation.html>`_ section.\n\n\nQuickStart\n-------------\n\nYou will need 2 input matrices:\n\n#. an IC50 matrix with COSMIC identifiers as rows and drugs as columns,\n#. a genomic feature matrix with COSMIC identifiers as rows and features as columns.\n\nThen, you can analyse the data with the standalone application::\n\n    gdsctools_anova --input-ic50 ic50.txt --input-features features.txt\n\nor as a script::\n\n  from gdsctools import anova, ic50_test\n  an = ANOVA(ic50_test, features_filename)  # second arg is optional\n  an.anova_all()\n\nMore examples are provided in the `documentation on ReadThedoc <http://gdsctools.readthedocs.io/en/master/index.html>`_.\n\nNote that first versions (ANOVA analysis) were based on https://github.com/francescojm/FI.GDSC.ANOVA repository. New tools have been added (regression based on Ridge, Lasso, OmniBEM tool, ...).\n\n\n.. |License| image:: https://img.shields.io/badge/license-BSD-blue.svg\n   :alt: BSD License\n   :target: https://github.com/CancerRxGene/gdsctools/blob/master/LICENSE\n",
+        "download_url": "http://pypi.python.org/pypi/gdsctools",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "home_page": "http://pypi.python.org/pypi/gdsctools",
+        "keywords": "gdsc",
+        "license": "BSD",
+        "maintainer": "",
+        "maintainer_email": "",
+        "name": "gdsctools",
+        "package_url": "https://pypi.org/project/gdsctools/",
+        "platform": "Linux",
+        "project_url": "https://pypi.org/project/gdsctools/",
+        "project_urls": {
+          "Download": "http://pypi.python.org/pypi/gdsctools",
+          "Homepage": "http://pypi.python.org/pypi/gdsctools"
+        },
+        "release_url": "https://pypi.org/project/gdsctools/1.0.1/",
+        "requires_python": "",
+        "summary": "Set of tools and pipelines to analyse GDSC data (cancerrxgene.org)",
+        "version": "1.0.1",
+        "yanked": false,
+        "releases": [
+          "0.1.0",
+          "0.10.0",
+          "0.10.1",
+          "0.10.2",
+          "0.11.0",
+          "0.11.1",
+          "0.11.2",
+          "0.11.3",
+          "0.12.0",
+          "0.12.1",
+          "0.12.2",
+          "0.13.0",
+          "0.13.1",
+          "0.14.0",
+          "0.15.0",
+          "0.16.0",
+          "0.16.1",
+          "0.16.2",
+          "0.16.3",
+          "0.16.4",
+          "0.17.0",
+          "0.17.1",
+          "0.18.0",
+          "0.19.0",
+          "0.2.0",
+          "0.20.0",
+          "0.20.1",
+          "0.9.10",
+          "0.9.5",
+          "0.9.6",
+          "0.9.7",
+          "0.9.8",
+          "0.9.9",
+          "1.0.0",
+          "1.0.1"
+        ]
+      }
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gdsctools/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:42.724334+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\ngdsctools\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\ngdsctools\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\ngdsctools\n:\n<\ntag\n>\n(see\n[gdsctools/tags](https://quay.io/repository/biocontainers/gdsctools?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/gdsctools/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/gdsctools/README.html)"
+    }
+  ]
+}

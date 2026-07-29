@@ -1,0 +1,120 @@
+{
+  "case_id": "hemdag__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/hemdag/lib/None",
+    "created_at": "2025-04-02T12:00:28.096977",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:54:57.901919",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/hemdag/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "hemdag",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "HEMDAG"
+      ],
+      "links": [],
+      "webpage": [
+        "https://anaconda.org/bioconda/r-hemdag"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A family of modular and scalable hierarchical ensemble methods to improve Gene Ontology term prediction."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Giorgio Valentini",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ontology and terminology",
+          "uri": "http://edamontology.org/topic_0089"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene and protein families",
+          "uri": "http://edamontology.org/topic_0623"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Model organisms",
+          "uri": "http://edamontology.org/topic_0621"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8340610e2f3aa0b3bbbd7"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/hemdag/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://anaconda.org/bioconda/r-hemdag",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:49:23.144229+00:00",
+      "content": "<https://hemdag.readthedocs.io/en/latest/?badge=latest>\nHEMDAG library:\n* implements several Hierarchical Ensemble Methods (HEMs) for Directed Acyclic Graphs (DAGs);\n* reconciles flat predictions with the topology of the ontology;\n* can enhance predictions of virtually any flat learning methods by taking into account the hierarchical relationships between ontology classes;\n* provides biologically meaningful predictions that always obey the true-path-rule, the biological and logical rule that governs the internal coherence of biomedical ontologies;\n* is specifically designed for exploiting the hierarchical relationships of DAG-structured taxonomies, such as the Human Phenotype Ontology (HPO) or the Gene Ontology (GO), but can be safely applied to tree-structured taxonomies as well (e.g. FunCat), since trees are DAGs;\n* scales nicely both in terms of the complexity of the taxonomy and in the cardinality of the examples;\n* provides several utility functions to process and analyze graphs;\n* provides several performance metrics to evaluate HEMs algorithms."
+    }
+  ]
+}

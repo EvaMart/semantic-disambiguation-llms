@@ -1,0 +1,117 @@
+{
+  "case_id": "xtandem__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/xtandem/cmd/15.12.15.2",
+    "created_at": "2025-04-02T11:54:05.221575",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:55:15.079558",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/xtandem/cmd/15.12.15.2",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "xtandem",
+      "type": "cmd",
+      "version": [
+        "15.12.15.2"
+      ],
+      "label": [
+        "xtandem"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.thegpm.org/TANDEM/index.html"
+      ],
+      "download": [
+        "https://depot.galaxyproject.org/software/xtandem/xtandem_15.12.15.2_src_all.zip"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://depot.galaxyproject.org/software/xtandem/xtandem_15.12.15.2_src_all.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "X! Tandem open source is software that can match tandem mass spectra with peptide sequences, in a process that has come to be known as protein identification."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "expat"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/xtandem/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/xtandem/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://www.thegpm.org/TANDEM/index.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "The-Artistic-License",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a6c8d3b8acd1a2f9b634"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/xtandem/cmd/15.12.15.2"
+  },
+  "evidence": [
+    {
+      "url": "https://www.thegpm.org/TANDEM/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:32:07.766228+00:00",
+      "content": "[Home](/TANDEM/index.html)\n|\n[Installation](/TANDEM/instructions.html)\n|\n[FAQ](/TANDEM/tandem_install_faq.html)\n|\n[Release notes](/TANDEM/release.html)\n|\n[Mutations](/TANDEM/pam.html)\n|\n[API](/TANDEM/api/index.html)\n_**Note**: For versions of X! Tandem that have been modified to run on cluster computer systems, \n\t\t\t\t\t\t\tplease see[Parallel Tandem](/parallel/)or[X!!Tandem](http://wiki.thegpm.org/wiki/X!!Tandem)._\nX! Tandem open source is software that can match tandem mass spectra with \n\t\t\t\t\t\t\t\t\tpeptide sequences, in a process that has come to be known as protein \n\t\t\t\t\t\t\t\t\tidentification.\nThis software has a very simple, sophisticated application programming interface \n\t\t\t\t\t\t\t\t\t(API): it simply takes an XML file of instructions on its command line, and \n\t\t\t\t\t\t\t\t\toutputs the results into an XML file, which has been specified in the input XML \n\t\t\t\t\t\t\t\t\tfile. The output format is described\n[here (PDF)](/docs/X_series_output_form.pdf)\n.\n\t\t\t\t\t\t\t\t\tThis format is used for all of the X! series search engines, as well as the GPM and GPMDB.\nUnlike some earlier generation search engines, all of the X! Series search engines\n\t\t\t\t\t\t\t\tcalculate statistical confidence (expectation values) for all of the individual\n\t\t\t\t\t\t\t\tspectrum-to-sequence assignments. They also reassemble all of the peptide assignments\n\t\t\t\t\t\t\t\tin a data set onto the known protein sequences and assign the statistical confidence\n\t\t\t\t\t\t\t\tthat this assembly and alignment is non-random. The formula for which can be found\n[here](/docs/peptide_protein_expect.pdf)\n. Therefore, separate assembly and\n\t\t\t\t\t\t\t\tstatistical analysis software, e.g. PeptideProphet and ProteinProphet, do not need to\n\t\t\t\t\t\t\t\tbe used.\nThis release has numerous small changes to reduce the amount of memory\n\tused by the application when utilizing its expert systems methods for finding PTMs and SAVs. It also adds\n\tseveral mechanisms to reduce the number of false positive assignments, particularly when testing for SAVs.\n* The handling of expert systems information that is loaded from files but is not altered during a search has been\n\t\tchanged so that a single, global data structure is used, rather than individual data structures in each thread. This\n\t\tfeature required significant alteration to the code, so any projects that are \"forks\" of the main\n\t\tX! Tandem project should take some care to assure that their changes are not effected.\n* A parent ion mass peak tolerance detection system has been added that can detect the minimum necessary\n\t\ttolerance as part of the report generation phase of the search.\n* Protein SAVs that can be assigned to non-variant peptides are now excluded from the output.\nThis release improves the precision of handling variable modifications.\n\tSeveral new commands and notational add-ons make specifying how to test modification significantly more nuanced.\n\tThe methods for handling variable modifications have been extensively re-written.\n* The value of the command \"protein, ptm complexity\" (C, a floating point number  0.0–12.0)\n\t\tsets the maximum number of variable modification alternatives that will be tested for a particular\n\t\tpeptide. The number of alternatives is 2.0C. If this number is not specified, the default value C = 6.0 will be used.\n* The specification of a variable modification can include a value for the maximum number of\n\t\tmodification sites to be considered in a single peptide. For example, the modification specification\n\t\t15.994915@M would normally be used to test for M oxidation. If you wish only to consider one such modification\n\t\tper peptide, you can now write \"15.994915@**1**M\". Any number from 1–10 can be used in this notation. If not\n\t\tspecified, a default value of 10 is used.\n* It is possible to specify that a variable modification NOT occur at the C-terminus of a peptide. For\n\t\texample, previously \"42.010565@K\" would have been used to test for K acetylation. Using the new notation,\n\t\t\"42.010565@**]**K\" can be used, which will not test C-terminal lysines for acetylation (which are chemically\n\t\timpossible for tryptic peptides). This notation is useful for most lysine post-translational modifications, as well as dimethyl-arginine.\n\t\tNote: monomethyl-arginine and -lysine are both susceptible to trypsin cleavage, so this notation is not\n\t\trecommended for monomethyl variable modifications. It is also not recommended for use with carbamylation \n\t\t— a urea artifact that can occur during tryptic digestion —\n\t\talthough reducing the number of carbamylations allowed per peptide,_e.g._, \"43.005814@**1**K\", can be quite useful.\n* The legacy command \"spectrum, use noise suppression\" has been removed from the project: the original\n\t\tmethod was created for LCQ spectra and it no longer had any practical utility.\n* Limits have been introduced to the length of peptide that will be considered to be a solution to a mass spectrum.\n\t\tPrevious limits had only been based on the parent ion mass of a fragment ion spectrum. The new limits require a\n\t\tpeptide to be 6–50 residues in length, regardless of the parent ion mass.\n* The Windows version of the code has been updated and adapted for use with_Microsoft Visual Studio Community 2015_.\n\t\tIt has been fully tested for_Windows 8, 8.1 & 10_.\n* The Linux version of the code has been updated and adapted for use with_Red Hat Enterprise Linux Workstation v.6.7_,\n\t\tusing_gcc v. 4.4.7_.\n* This version was designed and tested to work with the_BI GPM Fury_version of the generic GPM interface.\nThis release adds a new output format (mzIdentML) and several variants\n\t\tof the mzML input format (MSNumPress compression). It also corrects an undesired behavior when searching\n\t\tfor protein N-terminal and C-terminal modifications when using a protein modification specification XML file.\n* New files (MSNumPress.cpp, MSNumPress.hpp) were added to the project (Johan Teleman) to implement \n\t\tthe compression modes that have been added to the mzML specification.\n* New files (mzid_report.cpp, mzid_report.hpp) were added to the project to implement\n\t\tthe output of an mzIdentML file, in addition to the existing BIOML output. To generate\n\t\tan mzIdentML output, set the new parameter:\"output, mzid\": if \"yes\" the file will be created with the extention .mzid.\n* The \"score_terminus_single\" method has been removed from mprocess and replaced by an altered version \n\t\tof \"score_terminus\", which corrects the bad behavior associated with searching for protein N- and C-terminal\n\t\tmodifications when using a protein modification specification file. It also improves the display\n\t\tprogress reporting for this type of search.\n_Copyright © 2004-2013, The Global Proteome Machine Organization_\n_Use of all documentation for X! Tandem, X! P3 and X! Hunter is governed by the[Artistic License](http://opensource.org/licenses/artistic-license-1.0)._"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/xtandem/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:32:10.502650+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nxtandem\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nxtandem\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nxtandem\n:\n<\ntag\n>\n(see\n[xtandem/tags](https://quay.io/repository/biocontainers/xtandem?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/xtandem/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/xtandem/README.html)"
+    }
+  ]
+}

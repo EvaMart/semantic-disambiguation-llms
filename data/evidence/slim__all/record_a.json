@@ -1,0 +1,268 @@
+{
+  "case_id": "slim__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/slim/web/None",
+    "created_at": "2025-04-02T12:40:28.822791",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:11:30.761373",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/slim/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "slim",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SLIM"
+      ],
+      "links": [],
+      "webpage": [
+        "https://trtcrd.github.io/SLIM/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Web application for the reproducible processing of environmental DNA metabarcoding data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/yoann-dufresne/SLIM",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Yoann Dufresne",
+          "email": "yoann.dufresne0@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Ecology",
+          "uri": "http://edamontology.org/topic_0610"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Workflows",
+          "uri": "http://edamontology.org/topic_0769"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA barcoding",
+          "uri": "http://edamontology.org/operation_3200"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Base-calling",
+          "uri": "http://edamontology.org/operation_3185"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Chimera detection",
+          "uri": "http://edamontology.org/operation_0450"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82aa010e2f3aa0b3b8f2d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/slim/web/None"
+  },
+  "evidence": [
+    {
+      "url": "https://trtcrd.github.io/SLIM/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:59:53.404466+00:00",
+      "content": "**What is it?**\nThis project has been initiated by the\n[Pawlowski group](https://genev.unige.ch/research/laboratory/Jan-Pawlowski)\nat the University of Geneva, Switzerland. Its aim is to bring easy access to state-of-art bioinfirmatic tools to non-specialist and/or to command-line reluctant for the processing of raw amplicon sequencing data, i.e. DNA metabarcoding, from illumina paired-end FASTQ to an annotated OTU matrix.\nSLIM is a node.js web application providing a Graphical User Interface (GUI) to interact with bioinformatic softwares. It simplifies the creation and deployment of a processing pipeline and is accessible within an internet browser over the internet. It is maintained by\n[Yoann Dufresne](mailto:yoann.dufresne0@gmail.com)\nand\n[Tristan Cordier](mailto:tristan.cordier@gmail.com)\n.\nThe full documentation is available\n[here](https://github.com/yoann-dufresne/SLIM)\n, and on the\n[WIKI](https://github.com/yoann-dufresne/SLIM/wiki)\n—\n**Can I try it?**\nYes! This website is intended to give you a demo of the tool’s possibilities. The demo server has a reduced processing capacity and the upload is\n**limited to 2 Gb per file**\n. This should be enough to process a full illumina MiSeq run.\nTo try it, you can either :\n* download this[exemple tutorial](https://github.com/trtcrd/SLIM/raw/gh-pages/assets/tuto/exemple_tuto.zip)to check by yourself the files and their required format.\nOR\n—\nThe SLIM demo server is » [HERE] «\n**:( The server is down until further notice :(**\n—\nYou are welcome to:\n* make suggestions and report bugs[here](https://github.com/yoann-dufresne/SLIM/issues)\n* send a pull request[here](https://github.com/yoann-dufresne/SLIM)\n**Citation**\nDufresne, Y., Lejzerowicz, F., Apotheloz Perret-Gentil, L., Pawlowski, J., & Cordier, T. (2019). SLIM : a flexible web application for the reproducible processing of environmental DNA metabarcoding data. BMC Bioinformatics, 20(1), 88. https://doi.org/10.1186/s12859-019-2663-2\n**Version history**\n### v0.6\nBUGFIX: resolved issues with the order of module execution when DADA2 is used. \nBUGFIX: resolved issues with the pipeline.conf file that did not included the checkbox and radio buttons.\n### v0.5.3\nDTD: added an option for trimming the primers at the end of the reads in (for fully overlapping pair-end reads) and a contig length filtering\n### v0.5.2\nDADA2 beta integration, small fix on IDATAXA\n### v0.5.1\nBUGFIX of the IDTAXA module, added wiki for the module\n### v0.5\nIntegration of the IDTAXA module\n### v0.4.1\nFixed the Dockerfile to fetch the latest R version and CASPER util.c file\n### v0.4\nAdded timing checkpoints in the logs of the scheduler; Added the third-party software version infos in the email\n### v0.3\nFixed LULU module and the otu table writing is now done by a python script\n### v0.2\nUpdated the get_dependencies script.\n### v0.1\nFirst release, with third-parties versions handled within the get_dependencies_slim.sh script."
+    },
+    {
+      "url": "https://github.com/yoann-dufresne/SLIM",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T23:59:56.323527+00:00",
+      "repo_metadata": {
+        "id": 90745200,
+        "node_id": "MDEwOlJlcG9zaXRvcnk5MDc0NTIwMA==",
+        "name": "SLIM",
+        "full_name": "yoann-dufresne/SLIM",
+        "private": false,
+        "owner": {
+          "login": "yoann-dufresne",
+          "id": 7825228,
+          "node_id": "MDQ6VXNlcjc4MjUyMjg=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7825228?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/yoann-dufresne",
+          "html_url": "https://github.com/yoann-dufresne",
+          "followers_url": "https://api.github.com/users/yoann-dufresne/followers",
+          "following_url": "https://api.github.com/users/yoann-dufresne/following{/other_user}",
+          "gists_url": "https://api.github.com/users/yoann-dufresne/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/yoann-dufresne/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/yoann-dufresne/subscriptions",
+          "organizations_url": "https://api.github.com/users/yoann-dufresne/orgs",
+          "repos_url": "https://api.github.com/users/yoann-dufresne/repos",
+          "events_url": "https://api.github.com/users/yoann-dufresne/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/yoann-dufresne/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/yoann-dufresne/SLIM",
+        "description": "A web app for environmental DNA metabarcoding analysis",
+        "fork": false,
+        "url": "https://api.github.com/repos/yoann-dufresne/SLIM",
+        "forks_url": "https://api.github.com/repos/yoann-dufresne/SLIM/forks",
+        "keys_url": "https://api.github.com/repos/yoann-dufresne/SLIM/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/yoann-dufresne/SLIM/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/yoann-dufresne/SLIM/teams",
+        "hooks_url": "https://api.github.com/repos/yoann-dufresne/SLIM/hooks",
+        "issue_events_url": "https://api.github.com/repos/yoann-dufresne/SLIM/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/yoann-dufresne/SLIM/events",
+        "assignees_url": "https://api.github.com/repos/yoann-dufresne/SLIM/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/yoann-dufresne/SLIM/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/yoann-dufresne/SLIM/tags",
+        "blobs_url": "https://api.github.com/repos/yoann-dufresne/SLIM/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/yoann-dufresne/SLIM/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/yoann-dufresne/SLIM/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/yoann-dufresne/SLIM/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/yoann-dufresne/SLIM/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/yoann-dufresne/SLIM/languages",
+        "stargazers_url": "https://api.github.com/repos/yoann-dufresne/SLIM/stargazers",
+        "contributors_url": "https://api.github.com/repos/yoann-dufresne/SLIM/contributors",
+        "subscribers_url": "https://api.github.com/repos/yoann-dufresne/SLIM/subscribers",
+        "subscription_url": "https://api.github.com/repos/yoann-dufresne/SLIM/subscription",
+        "commits_url": "https://api.github.com/repos/yoann-dufresne/SLIM/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/yoann-dufresne/SLIM/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/yoann-dufresne/SLIM/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/yoann-dufresne/SLIM/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/yoann-dufresne/SLIM/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/yoann-dufresne/SLIM/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/yoann-dufresne/SLIM/merges",
+        "archive_url": "https://api.github.com/repos/yoann-dufresne/SLIM/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/yoann-dufresne/SLIM/downloads",
+        "issues_url": "https://api.github.com/repos/yoann-dufresne/SLIM/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/yoann-dufresne/SLIM/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/yoann-dufresne/SLIM/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/yoann-dufresne/SLIM/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/yoann-dufresne/SLIM/labels{/name}",
+        "releases_url": "https://api.github.com/repos/yoann-dufresne/SLIM/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/yoann-dufresne/SLIM/deployments",
+        "created_at": "2017-05-09T12:50:29Z",
+        "updated_at": "2025-10-07T01:26:03Z",
+        "pushed_at": "2021-12-30T15:41:42Z",
+        "git_url": "git://github.com/yoann-dufresne/SLIM.git",
+        "ssh_url": "git@github.com:yoann-dufresne/SLIM.git",
+        "clone_url": "https://github.com/yoann-dufresne/SLIM.git",
+        "svn_url": "https://github.com/yoann-dufresne/SLIM",
+        "homepage": "",
+        "size": 79420,
+        "stargazers_count": 11,
+        "watchers_count": 11,
+        "language": "JavaScript",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 12,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "amplicon-pipeline",
+          "amplicon-sequencing",
+          "bioinformatics",
+          "illumina",
+          "pipeline",
+          "webserver"
+        ],
+        "visibility": "public",
+        "forks": 12,
+        "open_issues": 0,
+        "watchers": 11,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 12,
+        "subscribers_count": 2
+      },
+      "readme_content": "\n<p align=\"center\">\n  <img src=\"https://github.com/yoann-dufresne/SLIM/blob/master/www/imgs/slim_logo.svg\" alt=\"SLIM logo\" width=\"250px\"/>\n</p>\n\nSLIM is a node.js web app providing an easy Graphical User Interface (GUI) to wrap bioinformatics tools for amplicon sequencing analysis (from illumina paired-end FASTQ to annotated ASV/OTU matrix).\nAll the pipeline is embedded in a [docker](https://www.docker.com/).\n\nWARNING: Due to the lack of engineering time, this project will not be developped further. The bugs will be fixed but no new feature will be added by the former developpers.\n\n# Install and deploy the web app\n\nSee below for full instructions\n\n# Accessing the webserver\n\nThe execution of the `start_slim_v0.6.2.sh` script deploys and start the webserver.\nBy default, the webserver is accessible on the 8080 port.\n\n* To access it on a remote server from your machine, type the server IP address followed by \":8080\" (for example `156.241.0.12:8080`) from an internet browser (prefer Firefox and Google Chrome).\n* If SLIM is deployed on your own machine, type `localhost:8080/`\n\nIf the server is correctly set, you should see this:\n\n<p align=\"left\">\n  <img src=\"https://github.com/trtcrd/SLIM/blob/master/tutos/slim_webpage.png\" alt=\"SLIM homepage\" width=\"800px\"/>\n</p>\n\n# Prepare and upload your data\n\nThe \"file uploader\" section allows you to upload all the required files. Usually it consists of:\n- one (or multiple) pair(s) of FASTQ files corresponding to the library(ies) (can be zipped)\n- a CSV (Comma-separated values) file containing the correspondance between library, tagged-primers pairs and samples (the so-called tag-to-sample file, see below for an example)\n- a FASTA file containing the tagged primers sequences and name (see below for an example)\n- a FASTA file containing sequence reference database (see below for an example)\n\n**Example of tag-to-sample file:**\nThis file must contain at least the four four fields: run, sample, forward and reverse. \"Run\" corresponds to your illumina library identification; \"sample\" corresponds to the names of your samples in the library; \"forward\" and \"reverse\" corresponds to the names of your tagged primers.\n**Samples names MUST be unique, even for replicates sequenced in multiples libraries**\n\n```\nrun,sample,forward,reverse\nlibrary_1,sample_1,forwardPrimer-A,reversePrimer-B\nlibrary_1,sample_2,forwardPrimer-B,reversePrimer-C\nlibrary_2,sample_3,forwardPrimer-A,reversePrimer-B\nlibrary_2,sample_4,forwardPrimer-B,reversePrimer-C\n```\n\n**Example of primers FASTA file:**\nIt contains the names of your tagged primers and their sequences, in a conventional FASTA format. Each primer tag consists of 4 variables nucleotides at the 5' side, prior the template specific part.\nEach primer must contains a specific identifier (by letters in this example). The primers sequences can include IUPAC nucleotide codes, they are taken into account.\n\n```\n>forwardPrimer-A\nACCTGCCTAGCGTYG\n>forwardPrimer-B\nGAATGCCTAGCGTYG\n>reversePrimer-B\nGAATCTYCAAATCGG\n>reversePrimer-C\nACTACTYCAAATCGG\n```\n\n**Example of sequences reference database file**\n\nThis FASTA file contains reference sequences with unique identifier and taxonomic path in the header.\nSuch database can be downloaded for instance from [SILVA](https://www.arb-silva.de/) for both prokaryotes and eukaryotes (16S and 18S), [EUKREF](https://eukref.org/) or [PR2](https://github.com/pr2database/pr2database) for eukaryotes (18S), [UNITE](https://unite.ut.ee/repository.php) for fungi (ITS), [MIDORI](http://www.reference-midori.info/download.php#) for metazoan (COI).\nEach header include a unique identifier (usually the accession),\na space ' ', and the taxonomic path separated by a semi-colon (without any space, please use \"_\" underscore).\n**You should have the same amount of taxonomic rank for each reference sequences**\n\n```\n>AB353770 Eukaryota;Alveolata;Dinophyta;Dinophyceae;Dinophyceae_X;Dinophyceae_XX;Peridiniopsis;Peridiniopsis_kevei\nATGCTTGTCTCAAAGATTAAGCCATGCATGTCTCAGTATAAGCTTTTACATGGCGAAACTGCGAATGGCTCATTAAAACAGTTACAGTTTATTTGAA\nGGTCATTTTCTACATGGATAACTGTGGTAATTCTAGAGCTAATACATGCGCCCAAACCCGACTCCGTGGAAGGGTTGTATTTATTAGTTACAGAACC\nAACCCAGGTTCGCCTGGCCATTTGGTGATTCATAATAAACGAGCGAATTGCACAGCCTCAGCTGGCGATGTATCATTCAAGTTTCTGACCTATCAGC\nTTCCGACGGTAGGGTATTGGCCTACCGTGGCAATGACGGGTAACGGAGAATTAGGGTTCGATTCCGGAGAGGGAGCCTGA\n>KC672520 Eukaryota;Opisthokonta;Fungi;Ascomycota;Pezizomycotina;Leotiomycetes;Leotiomycetes_X;Leotiomycetes_X_sp.\nTACCTGGTTGATTCTGCCCCTATTCATATGCTTGTCTCAAAGATTAAGCCATGCATGTCTAAGTATAAGCAATATATACCGTGAAACTGCGAATGGC\nTCATTATATCAGTTATAGTTTATTTGATAGTACCTTACTACT\n>AB284159 Eukaryota;Alveolata;Dinophyta;Dinophyceae;Dinophyceae_X;Dinophyceae_XX;Protoperidinium;Protoperidinium_bipes\nTGATCCTGCCAGTAGTCATATGCTTGTCTCAAAGATTAAGCCATGCATGTCTCAGTATAAGCTTCAACATGGCAAGACTGTGAATGGCTCATTAAAA\nCAGTTGTAGTTTATTTGGTGGCCTCTTTACATGGATAGCCGTGGTAATTCTAGAACTAATACATGCGCTCAAGCCCGACTTCGCAGAAGGGCTGTGT\nTTATTTGTTACAGAACCATTTCAGGCTCTGCCTGGTTTTTGGTGAATCAAAATACCTTATGGATTGTGTGGCATCAGCTGGTGATGACTCATTCAAG\nCTT\n```\n\n\n# Analyse your data\n\nUsually, a typical workflow would include:\n1. Demultiplexing the libraries (if each library corresponds to a single sample, adapt your tag-to-sample file accordingly, and proceed to the joining step)\n2. Joining the paired-end reads\n3. Chimera removal\n4. ASVs inference / OTUs clustering\n5. Taxonomic assignement\n\nThe \"Add a new module\" section has a drop-down list containing various modules to pick, set and chain.\nPick one and hit the \"+\" button. This will add the module at the bottom of the first section, and prompting you to fill the required fields. For more informations on the modules, you can refer to their manuals on the wiki or by clicking the (i) button on the module interface.\n\n**The use of wildcard '*' for file pointing**\n\nThe chaining between module is made through the files names used as input / output. To avoid having to select mannually all the samples to be included in an analysis, wildcards '*' (meaning 'all') are generated and used by the application.\nSuch wildcards are generated from the compressed libraries fastq files (tar.gz) and by the tag-to-sample file.\n**Users cannot type on their own wildcards in the file names**. Instead, the application has an autocompletion feature and will make wildcards suggestions for the user to select within the GUI.\n\nTo point to a set of samples (all samples from the tag-to-sample, or all the samples from the library_1 for instance), there will be a '*', and the application adds the processing step as a suffix incrementaly:\n- all samples from the tag-to-sample file that have been demultiplexed: 'tag_to_sample*_fwd.fastq' and 'tag_to_sample*_rev.fastq'\n- all samples from the library_1 that have been demultiplexed: 'tag_to_sample_Library_1*_fwd.fastq' and 'tag_to_sample_Library_1*_rev.fastq'\n- all samples from the tag-to-sample file that have been joined: 'tag_to_sample*_merge-vsearch.fasta'\n- all samples from the tag-to-sample file that have been joined and chimera filtered: 'tag_to_sample*_merge-vsearch_uchime.fasta'\n\nThe same principle applies for ASV/OTU matrices, we add the previous processing step as a suffix in the file name.\n\nsee below for the demultiplexing\n\n<p align=\"left\">\n  <img src=\"https://github.com/trtcrd/SLIM/blob/master/tutos/slim_demultiplexer.png\" alt=\"SLIM example\" width=\"800px\"/>\n</p>\n\n\nand below for an OTU clustering using vsearch and taxonomic assignement\n\n<p align=\"left\">\n  <img src=\"https://github.com/trtcrd/SLIM/blob/master/tutos/slim_otu.png\" alt=\"SLIM example\" width=\"800px\"/>\n</p>\n\n\nOnce your workflow is set, please fill the email field and click on the start button.\nYour job will automatically be scheduled on the server.\nYou will receive an email when your job starts, if you job aborted and when your job is over.\nThis email contains a direct link to your job so that the internet browser tab can be closed once the execution started.\n\nWhen the job is over, you will have small icons of download on the right of each output field.\nAll the uploaded, intermediate and results files are available to download.\nYour files will remain available on the server during 24h, after what they will be removed for disk usage optimisation\n\nEach module status is displayed besides its names:\n- waiting: the execution started, the module is waiting for files input.\n- running: the module is busy.\n- warnings: there was some warnings during the execution, but the module is still running.\n- aborted: the module aborted and the pipeline has stopped its execution.\n- ended: the module has finnished its task.\n\nFor more details on the app, you can refer to the [wiki pages](https://github.com/yoann-dufresne/SLIM/wiki)\n\n# Install, deploy and manage the web app\n\nFirst of all, docker needs to be installed on the machine. You can find instructions here :\n* [docker for Debian](https://docs.docker.com/install/linux/docker-ce/debian/)\n* [docker for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)\n* [docker for macOS](https://docs.docker.com/docker-for-mac/install/)\n\nTo install SLIM, get the last stable release [here](https://github.com/trtcrd/SLIM/archive/v0.6.2.tar.gz) or, using terminal :\n```bash\nsudo apt-get update && apt-get install git curl\ncurl -OL https://github.com/trtcrd/SLIM/archive/v0.6.2.tar.gz\ntar -xzvf v0.6.2.tar.gz\ncd SLIM-0.6.2\n```\n\nBefore deploying SLIM, you need to configure the mailing account that will be used for mailing service.\nWe advise to use gmail, as it is already set in the 'server/config.js' file.\nThis file need to be updated with your 'user' and 'pass' credentials on the server:\n\n```\nexports.mailer = {\n\thost: 'smtp.gmail.com',\n    port: 465,\n    secure: true, // true for 465, false for other ports\n    auth: {\n        user: 'username',\n        pass: 'password'\n    }\n}\n```\n\n\nAs soon as docker is installed and running, the SLIM archive downloaded and the mailing account set, it can be deployed by using the two scripts `get_dependencies_slim_v0.6.2.sh` and `start_slim_v0.6.2.sh` as **super user**.\n* `get_dependencies_slim_v0.6.2.sh` fetches all the bioinformatics tools needed from their respective repositories.\n* `start_slim_v0.6.2.sh` destroys the current running webserver to replace it with a new one. **/!\\\\** All the files previously uploaded and the results of analysis will be detroyed during the process.\n\n```bash\nsudo bash get_dependencies_slim_v0.6.2.sh\nsudo bash start_slim_v0.6.2.sh\n```\n\nThe server is configured to use up to 8 CPU cores per job. The amount of available cores will determine the amount of job that can be executed in parallel (1-8 -> 1 job, 16 -> 2 jobs, etc.). To admin and access SLIM logs, please refer to the docker command line [documentation](https://docs.docker.com/engine/reference/commandline/docker/).\n\n\n# Creating your own module\n\nTo contribute by adding new softwares, you will have to know a little bit of HTML and javascript.\nPlease refer to the wiki pages to learn [how to create a module](https://github.com/yoann-dufresne/SLIM/wiki/How-to-write-a-new-module).\n\n# Current modules by category\n\n## Demultiplexing\n* [DTD](https://github.com/yoann-dufresne/DoubleTagDemultiplexer): Demultiplex libraries from illumina outputs\n\n## Paired-end read joiner\n* [Pandaseq](https://github.com/neufeld/pandaseq)\n* [vsearch](https://github.com/torognes/vsearch) mergepair\n* [CASPER](http://best.snu.ac.kr/casper/)\n\n## Chimera detection\n* [vsearch](https://github.com/torognes/vsearch) uchime\n\n## ASVs inference / OTUs clustering\n* [DADA2](https://github.com/benjjneb/dada2)\n* [vsearch](https://github.com/torognes/vsearch) uclust\n* [swarm](https://github.com/torognes/swarm)\n\n## Sequence assignment\n* [vsearch](https://github.com/torognes/vsearch) usearch\n* [IDTAXA](http://www2.decipher.codes/Documentation/Documentation-ClassifySequences.html)\n\n## Post-clustering\n* [LULU](https://github.com/tobiasgf/lulu)\n\n\n# Version history\n\n### v0.6.2\n\nDockerfile: updated systeminformation and docker recipe\n\n### v0.6.1\n\nDockerfile: updated to DADA2 v1.16 and DECIPHER v2.16.0, cleaned the docker recipe\n\n### v0.6\n\nBUGFIX: resolved issues with the order of module execution when DADA2 is used.\nBUGFIX: resolved issues with the pipeline.conf file that did not included the checkbox and radio buttons.\n\n### v0.5.3\n\nDTD: added an option for trimming the primers at the end of the reads in (for fully overlapping pair-end reads) and a contig length filtering\n\n### v0.5.2\n\nDADA2 beta integration, small fix on IDATAXA\n\n### v0.5.1\n\nBUGFIX of the IDTAXA module, added wiki for the module\n\n### v0.5\n\nIntegration of the IDTAXA module\n\n### v0.4.1\n\nFixed the Dockerfile to fetch the latest R version and CASPER util.c file\n\n### v0.4\n\nAdded timing checkpoints in the logs of the scheduler; Added the third-party software version infos in the email\n\n### v0.3\n\nFixed LULU module and the otu table writing is now done by a python script\n\n### v0.2\n\nUpdated the `get_dependencies` script.\n\n### v0.1\n\nFirst release, with third-parties versions handled within the `get_dependencies_slim.sh` script.\n"
+    }
+  ]
+}

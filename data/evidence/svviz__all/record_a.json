@@ -1,0 +1,126 @@
+{
+  "case_id": "svviz__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/svviz/cmd/None",
+    "created_at": "2025-04-02T12:59:23.426595",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:14:34.492935",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/svviz/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "svviz",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "svviz"
+      ],
+      "links": [],
+      "webpage": [
+        "http://svviz.github.io/svviz/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Visualizes high-throughput sequencing data relevant to a structural variant. Only reads supporting the variant or the reference allele will be shown."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://svviz.readthedocs.io/en/latest/install.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://stanford.edu/~nspies/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence visualisation",
+          "uri": "http://edamontology.org/operation_0564"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82b2f10e2f3aa0b3b939d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/svviz/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://svviz.github.io/svviz/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:53:26.796637+00:00",
+      "content": "## Multiple samples\nExample deletion in a trio; based on svviz's output, mother and son appear to be heterozygous for the deletion,\n                        while the father is homozygous (only a single read supports the reference, with minimal overlap with the\n                        deletion)."
+    },
+    {
+      "url": "http://svviz.readthedocs.io/en/latest/install.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:53:29.360272+00:00",
+      "content": "# Installation\nA single command should typically suffice to install\nsvviz\n:\nsudo\npip\ninstall\nsvviz\nMore detailed directions follow for linux and OS X. Try installing into a\n[virtual environment (see below)](#venv)\nif you have difficulty with any of these directions.\nsvviz is not currently supported on Windows, although it should probably work there.\n## Installation on Linux\n* Ensure that the following prerequisites are installed: python and pip. If you are running a Debian-based Linux (for example Ubuntu 12.04 or later), you can use the following commands to ensure they are installed correctly:sudo apt-get install python-dev\nsudo apt-get install python-pip\n* Use pip to install svviz:This should automatically install a number of required python packages (see[below](#required-python-packages)). If you prefer to install the latest development version from github,[install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)and then use this command instead (warning: bleeding edge! may contain bugs!):sudo pip install -U git+git://github.com/svviz/svviz.git\n* To enable PDF export, you will need to install the[libRsvg](https://wiki.gnome.org/action/show/Projects/LibRsvg)package:sudo apt-get install librsvg2-devor the[Inkscape](https://inkscape.org/)application:sudo apt-get install inkscape\nSee the\n[Troubleshooting](#troubleshooting)\nsection if you have difficulties after following the above directions.\n## Installation on Mac OS X\n* Ensure that you have a working compiler by following[these instructions](http://railsapps.github.io/xcode-command-line-tools.html). If you already have gcc or clang installed, you can skip this step.\n* Ensure that you have the python packagepipinstalled. If it is not already installed, follow the directions on[the pypa website](https://pip.pypa.io/en/stable/installing.html#pip-included-with-python)or use the following command (requireseasy_install, which should ship with most versions of OS X):\n* Use pip to install svviz:This should automatically install a number of required python packages (see[below](#required-python-packages)). If you prefer to install the latest development version from github, install git and then use this command instead (warning: bleeding edge! may contain bugs!):sudo pip install -U git+git://github.com/svviz/svviz.git\n* To enable PDF export, you have two options.The first, and recommended option, is to use[webkitToPDF](https://github.com/nspies/webkitToPDF/tree/master), a simple homegrown command-line program that uses OS X’s built-in web rendering engine to convert SVGs (svviz‘s native format) into PDF. As its name implies,webkitToPDFdoes not support PNG support. To usewebkitToPDFwithsvviz, simply[download](https://github.com/nspies/webkitToPDF/releases/latest)the OS X app and add it to your[PATH](http://hathaway.cc/post/69201163472/how-to-edit-your-path-environment-variables-on-mac).The second option is to use[libRsvg](https://wiki.gnome.org/action/show/Projects/LibRsvg)package. First install and update[homebrew](http://brew.sh)and then runbrewinstalllibrsvg. Export usinglibRsvgsupports both PNG and PDF formats.\nSee the\n[Troubleshooting](#troubleshooting)\nsection if you have difficulties after following the above directions.\n## Required python packages\nsvviz\nrequires several python packages in order to run properly. During a normal installation, these packages should be installed automatically:\nSome additional functionality is provided by the following optional python packages (not installed automatically; use\nsudo\npip\ninstall\npandas\n, etc):\n## Running the demos\nSeveral example datasets can be downloaded and run directly from\nsvviz\n. This is a good step to perform in order to make sure everything is installed correctly:\nsvviz\ndemo\n(Additional demos can be run as\nsvviz\ndemo\n2\n,\nsvviz\ndemo\n3\n, etc.)\nThis will prompt you if you would like to download the example datasets into the current working directory. If you type\ny\nto indicate yes, the data will be downloaded, then automatically analyzed and visualized in your web browser. The first line of output (following the download) shows the command line arguments used to analyze the demo; if you wish to play around with parameters (for example adding or removing datasets, or refining the breakpoints), you can copy and edit this command.\nSubsequent lines of output will indicate progress of\nsvviz\nas it processes the data. Once processing is complete (should typically take ~1min),\nsvviz\nwill create a local web-server (accessible only from within your computer) and open your default web browser to a page displaying the example structural variant.\n## Troubleshooting\n**svviz won’t install**\n* Do you have a C compiler installed? You will need to[install the command-line tools](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/)if you are on OS X.\n* Have you tried installing svviz in a[virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/)? This helps rule out problems with incorrect dependencies:Install virtualenv:sudopipinstall-UvirtualenvCreate a virtual environment:virtualenvsvviz_envActivate the environment:sourcesvviz_env/bin/activateInstall svviz:pipinstall-Usvviz(note that when installing to a virtualenv, you should not need to be superuser)\n**I can’t access the web view**\n* Are you running the web browser on the same computer as svviz? For security reasons, the web server is only available within the same computer. To safely get around this, you will need to set up an ssh tunnel from one computer to the other (see[here](faqs.html#tunneling)for directions)\n* Are you accessing the correct URL? The server always runs on localhost, but the port is chosen randomly and may change between runs.\n* Have you tried reloading the page? The server can take a moment to start, and this may take longer than it takes for your web browser to open.\n**The web view opens but only shows summary statistics, no track data**\nIt may take a minute or so to load the data tracks into the browser, depending on how many reads are present in the region of the variant being visualized. The alt tracks will load first, but the view will not become fully interactive until the ambiguous tracks finish loading. If you are having trouble with the loading taking too long, please\n[submit a bug report](https://github.com/svviz/svviz/issues)\n.\n**I can run the demo, but I can’t load my own data**\n* Is your input bam file coordinate-sorted and indexed properly? Try removing your sample.bam.bai file and recreating it usingsamtoolsindexsample.bam.\n* Have you checked that you’ve specified the correct command-line options? The first line of output after you run svviz, if there is not an error parsing the input, shows how svviz interpreted the command line arguments you provided. This can help you track down a potential misspelling or other error in specifying command line arguments.\n* Have you properly specified the variant coordinates on the command-line? Runningsvvizwithout any arguments will output the help, including how to specify the variant coordinates.\n**Other problems**\nSee the\n[FAQs](faqs.html#faqs)\nfor answers to other questions.\nPlease report any other problems on the\n[issues page](https://github.com/svviz/svviz/issues)\nof the github project site."
+    }
+  ]
+}

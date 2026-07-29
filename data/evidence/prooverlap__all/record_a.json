@@ -1,0 +1,186 @@
+{
+  "case_id": "prooverlap__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/prooverlap/undefined/None",
+    "created_at": "2026-02-23T16:09:32.904591",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:52:22.075861",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/prooverlap/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "prooverlap",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "ProOvErlap"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pypi.org/project/prooverlap/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "ProOvErlap is a command-line tool for assessing feature proximity and overlap, and testing for statistical significance using a nonparametric randomization test. It analyzes genomic intervals represented in BED format, providing clear visualizations and publication-quality figures."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Nicolò Gualandi",
+          "email": "nicolo.gualandi@uniud.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Claudio Brancolini",
+          "email": "claudio.brancolini@uniud.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": null,
+          "uri": "http://edamontology.org/topic_4053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Standardisation and normalisation",
+          "uri": "http://edamontology.org/operation_3435"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Visualisation",
+          "uri": "http://edamontology.org/operation_0337"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6dac4393fdfaf890c03c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/prooverlap/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pypi.org/project/prooverlap/",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-15T00:52:16.755858+00:00",
+      "project_metadata": {
+        "author": "Nicolò Gualandi, Alessio Bertozzo, Claudio Brancolini",
+        "author_email": "Nicolò Gualandi <nicolo.gualandi@uniud.it>, Alessio Bertozzo <bertozzo.alessio@spes.uniud.it>, Claudio Brancolini <claudio.brancolini@uniud.it>",
+        "classifiers": [],
+        "description": "# ProOvErlap - Assessing feature proximity/overlap and testing statistical significance from genomic intervals\n# Overview\nGenomic feature overlap plays a crucial role in bioinformatics, occurring when two genomic intervals, often represented as BED files, are positioned within the same genomic regions. In contrast, feature proximity refers to the spatial closeness of genomic elements. For instance, gene promoters frequently overlap with or are located near the genes they regulate. Both overlap and proximity are particularly relevant in epigenetic studies, where regions enriched for specific epigenetic modifications or accessible chromatin can provide insights into complex molecular phenotypes. To facilitate the analysis of these genomic relationships, we introduce a computational tool designed to process BED-format data. This method quantitatively evaluates the extent of overlap or proximity between genomic features while assessing their statistical significance using a non-parametric randomization test. The goal is to determine whether the observed patterns deviate from what would be expected by chance. The tool is user-friendly, requiring only a single command-line execution for efficient analysis. Additionally, it generates clear visualizations and high-quality figures suitable for publication. Overall, this approach enhances the systematic assessment of feature overlap and proximity, offering a valuable resource for identifying meaningful genomic interactions in both normal and disease contexts.\n\n![ProOvErlap Logo](Fig5.jpg)\n\n# How to install:\nProOvErlap does not require installation; simply run it as a Python script using:  \npython3 prooverlap.py --help  \nPlease note that certain Python and R libraries must be installed for the software to function properly. Additionally, ProOvErlap relies on an external R script for specific steps, so always ensure that you execute the code from within the main ProOvErlap directory.\n\n# Needed Libraries\npython Libraries:\n\n- Biopython\n- pandas\n- statistics\n- scipy\n- sys\n- argparse\n- os\n- tempfile\n- time\n- pybedtools\n- random\n- warnings\n- collections\n- subprocess\n- numpy\n- scipy.stats\n- multiprocessing\n\nR Libraries:\n\n- tidyverse\n- argparse\n- ggplot2\n- AnnotationHub\n- GenomicRanges\n- rtracklayer\n- GenomicFeatures\n- Biostrings\n- Argparse\n\n# Input and Outputs:\n\nProOvErlap accepts three input files: two required BED files (input and target) and one optional BED file (background, optional but recommended). The software outputs a main table containing the results of the analysis. Additionally, it generates a second table that can be used as input for generating a density plot, which shows how far the real values deviate from what would be expected by chance. The density plot should be performed using the Density_plot.R script.\n\n# Usage:\n\n```\nusage: prooverlap.py [-h] --mode MODE --input INPUT --targets TARGETS [--background BACKGROUND] [--randomization RANDOMIZATION] [--genome GENOME]\n                     [--tmp TMP] --outfile OUTFILE --outdir OUTDIR [--orientation ORIENTATION] [--ov_fraction OV_FRACTION] [--generate_bg]\n                     [--exclude_intervals EXCLUDE_INTERVALS] [--exclude_ov] [--exclude_upstream] [--exclude_downstream] [--test_AT_GC] [--test_length]\n                     [--GenomicLocalization] [--gtf GTF] [--bed BED] [--RankTest] [--Ascending_RankOrder] [--WeightRanking] [--alpha ALPHA] [--w W]\n                     [--thread THREAD]\n\noptions:\n  -h, --help            show this help message and exit\n  --mode MODE           Define mode: intersect or closest: intersect count the number of overlapping elements while closest test the distance. In closest\n                        mode if a feature overlap a target the distance is 0, use --exclude_ov to test only for non-overlapping regions\n  --input INPUT         Input bed file, must contain 6 or more columns, name and score can be placeholder but score is required in --RankTest mode,\n                        strand is used only if some strandess test are requested\n  --targets TARGETS     Target bed file(s) (must contain 6 or more columns) to test enrichement against, if multiple files are supplied N independent\n                        test against each file are conducted, file names must be comma separated, the name of the file will be use as the name output\n  --background BACKGROUND\n                        Background bed file (must contain 6 or more columns), should be a superset from wich input bed file is derived\n  --randomization RANDOMIZATION\n                        Number of randomization, default: 100\n  --genome GENOME       Genome fasta file used to retrieve sequence features like AT or GC content and length, needed only for length or AT/GC content\n                        tests\n  --tmp TMP             Temporary directory for storing intermediate files. Default is current working directory\n  --outfile OUTFILE     Full path to the output file to store final results in tab format\n  --outdir OUTDIR       Full path to output directory to store tables for plot, it is suggested to use a different directory for each analysis. It will\n                        be created\n  --orientation ORIENTATION\n                        Name of test(s) to be performed: concordant, discordant, strandless, or a combination of them. If multiple tests are required\n                        tests names must be comma separated, no space allowed\n  --ov_fraction OV_FRACTION\n                        Minimum overlap required as a fraction from input BED file to consider 2 features as overlapping. Default is 1E-9 (i.e. 1bp)\n  --generate_bg         This option activatates the generation of random bed intervals to test enrichment against, use this instead of background. Use\n                        only if background file cannot be used or is not available\n  --exclude_intervals EXCLUDE_INTERVALS\n                        Exclude regions overlapping with regions in the supplied BED file\n  --exclude_ov          Exclude overlapping regions between Input and Target file in closest mode\n  --exclude_upstream    Exclude upstream region in closest mode, only for stranded files, not compatible with exclude_downstream\n  --exclude_downstream  Exclude downstream region in closest mode, only for stranded files, not compatible with exclude_upstream\n  --test_AT_GC          Test AT and GC content\n  --test_length         Test feature length\n  --GenomicLocalization\n                        Test also the genomic localization and enrichment of founded overlaps, i.e TSS,Promoter,exons,introns,UTRs - Available only in\n                        intersect mode. Must provide a GTF file to extract genomic regions (--gtf), alternatively directly provide a bed file (--bed)\n                        with custom annotations\n  --gtf GTF             GTF file, only to test genomic localization of founded overlap, gtf file will be used to create genomic regions: promoter, tss,\n                        exons, intron, 3UTR and 5UTR\n  --bed BED             BED file, only to test genomic localization of founded overlap, bed file will be used to test enrichment in different genomic\n                        regions, annotation must be stored as 4th column in bed file, i.e name field\n  --RankTest            Activates the Ranking analyis, require BED to contain numerical value in 4th column\n  --Ascending_RankOrder\n                        Activate the Sort Ascending in RankTest analysis\n  --WeightRanking       Weight the ranking test, this is done by increase or decrease the score value in the BED file based on their relative rank and/or\n                        distance and/or fractional overlap\n  --alpha ALPHA         Relative Influence of the overlap fraction/distance (with respect to ranking) in weightRanked test, only if --WeightRanking is\n                        active, must be between 0 and 1\n  --w W                 Strength of the Weight for the ranking test, only if --WeightRanking is active, must be between 0 and 1\n  --thread THREAD       Number of Threads for parallel computation\n```\n\n# How to plot results?\nProOvErlap supports the creation of two main types of graphical outputs (although you may also perform your own plots, as all data are saved to files). The first one is a density plot (generated by the Density_plot.R script), which shows how far the obtained results deviate from what would be expected by chance. Moreover, ProOvErlap also creates heatmaps of the Z-score for each target and, optionally, genomic regions or custom regions, using the Heatmap.R script.\nIf RankTest is active the plots must be created using the RankPlot.R\n\n```\nDensity_plot.R: Required arguments: \ninput_table: the main output of prooverlap.py \"ex: Results.txt\",\nrandomizations: auto generated output of prooverlap.py containing the randomization table \"ex: Tables.txt\",\ntest: mode used in prooverlap.py, it must be intersect or closest (default: intersect)\noutfile: name of the suffix of output file (default: Density_plot)\nformat: format used to save the output file, could be png, pdf or svg (default: png)\n\nHeatmap.R: Required arguments:\ninput_table: main output of prooverlap.py when the option \"GenomicLocalization\" is set\noutfile: name of output file (default = \"Heatmap\")\nformat: format used to save the output file, could be png, pdf or svg (default: png)\ntitle: title of the plot (default: \"\")\n```\n\n# Development \nProOvErlap was developed by Nicolò Gualandi (former post-doc in the Laboratory of Prof. Claudio Brancolini @ UniUd) and Alessio Bertozzo (PhD student in the Laboratory of Prof. Claudio Brancolini @ UniUd), under the supervision of Prof. Claudio Brancolini (Professor of Cell Biology, Department of Medicine, Università degli Studi di Udine, https://people.uniud.it/page/claudio.brancolini)  \n\nProOvErlap is actively being improved. If you would like to contribute, we welcome your comments and feedback.  \n",
+        "description_content_type": "text/markdown",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "dynamic": [
+          "Author",
+          "Home-Page",
+          "License-File",
+          "Requires-Python"
+        ],
+        "home_page": "https://github.com/ngualand/ProOvErlap",
+        "license": "GPL-3.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "name": "prooverlap",
+        "package_url": "https://pypi.org/project/prooverlap/",
+        "project_url": "https://pypi.org/project/prooverlap/",
+        "project_urls": {
+          "Bug Tracker": "https://github.com/ngualand/ProOvErlap/issues",
+          "Homepage": "https://github.com/ngualand/ProOvErlap",
+          "Source": "https://github.com/ngualand/ProOvErlap"
+        },
+        "release_url": "https://pypi.org/project/prooverlap/0.1.2/",
+        "requires_dist": [
+          "biopython",
+          "pandas",
+          "scipy",
+          "pybedtools",
+          "numpy"
+        ],
+        "requires_python": ">=3.7",
+        "summary": "Assessing feature proximity/overlap and testing statistical significance from genomic intervals",
+        "version": "0.1.2",
+        "yanked": false,
+        "releases": [
+          "0.1.0",
+          "0.1.1",
+          "0.1.2"
+        ]
+      }
+    }
+  ]
+}

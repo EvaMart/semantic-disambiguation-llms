@@ -1,0 +1,102 @@
+{
+  "case_id": "metageneannotator__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/metagene_annotator/cmd/1.0",
+    "created_at": "2025-04-02T11:53:16.060921",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:55:20.962424",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/metagene_annotator/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "metagene_annotator",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "metagene_annotator"
+      ],
+      "links": [],
+      "webpage": [
+        "http://metagene.nig.ac.jp/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "MetaGeneAnnotator is a gene-finding program for prokaryote and phage."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "The software is freely available for academic use",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/metagene_annotator/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "http://metagene.nig.ac.jp/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:14:54.931356+00:00",
+      "content": "MetaGeneAnnotator\n(test version)\nMetaGeneAnnotator is a gene-finding program for prokaryote and phage.\nAnonymous and fragmented genomic sequences (longer than 60 bp) can be accepted.\nThe software is freely available for academic use.\n[(Previous version of MetaGene is here.)](metagene/metagene.html)\nRefference:\n[Noguchi, H., Taniguchi, T. and Itoh, T. :MetaGeneAnnotator: Detecting Species-Specific Patterns of Ribosomal Binding\nSite for Precise Gene Prediction in Anonymous Prokaryotic and Phage Genomes, \nDNA Res. 2008, 15, 387-396.](http://dnaresearch.oxfordjournals.org/cgi/content/abstract/dsn027)\n[Noguchi, H., Park, J. and Takagi, T. :MetaGene: prokaryotic gene finding from environmental genome shotgun\nsequences, \nNucleic Acids Res. 2006, 34, 5623-5630.](http://nar.oxfordjournals.org/cgi/content/short/34/19/5623)\nDownload:\n[Download MetaGeneAnnotator](metagene/download_mga.html)\nCopyright 2008-2012 Hideki Noguchi (hnoguchi @nig.ac.jp)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:15:08.359387+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmetagene_annotator\nto add into an existing workspace instead, run:\npixi\nadd\nmetagene_annotator\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nmetagene_annotator\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmetagene_annotator\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmetagene_annotator\n:\n<\ntag\n>\n(see\n[metagene_annotator/tags](https://quay.io/repository/biocontainers/metagene_annotator?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/metagene_annotator/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/metagene_annotator/README.html)"
+    }
+  ]
+}

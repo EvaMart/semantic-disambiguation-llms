@@ -1,0 +1,66 @@
+{
+  "case_id": "qseq2fastq__all__pair_2",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/qseq2fastq/cmd/0.2,toolshed/qseq2fastq/cmd/0.2",
+    "data": {
+      "name": "qseq2fastq",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.2"
+      ],
+      "label": [
+        "qseq_to_fastq"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Illumina HiSeq QSEQ output to FASTQ format."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**What it does**\n\nThis tool converts Illumina QSEQ files into Phred FASTQ files.\n\nConvert an Illumina QSEQ file into Phred FASTQ format in your Galaxy history for downstream tools that require fastq.\nTypically the output would be aligned with BWA or handled other Galaxy SRS tools.\n\n--------------\n\n**Examples**\n\n- The following data in QSEQ file format::\n\t\n\tHWI-EAS431\t1\t3\t100\t1792\t1317\t0\t1\t................................A...G..............A..GG....G...............\tBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB\t0\n\n- Will be converted to FASTQ file format::\n\n\t@3:100:1792:1317:N\n\tNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNANNNGNNNNNNNNNNNNNNANNGGNNNNGNNNNNNNNNNNNNNN\n\t+3:100:1792:1317:N\n\t############################################################################\n\n--------------\n\n**About formats**\n\n**QSEQ format** QSEQ files are the output of the Illumina pipeline. These files contain the sequence, corresponding qualities, as well as lane, tile and X/Y position of clusters.\n\nAccording to Illumina manual qseq files have the following format:\n\n(1) Machine name: (hopefully) unique identifier of the sequencer.\n(2) Run number: (hopefully) unique number to identify the run on the sequencer.\n(3) Lane number: positive integer (currently 1-8).\n(4) Tile number: positive integer.\n(5) X: x coordinate of the spot. Integer (can be negative).\n(6) Y: y coordinate of the spot. Integer (can be negative).\n(7) Index: positive integer. No indexing should have a value of 1.\n(8) Read Number: 1 for single reads; 1 or 2 for paired ends.\n(9) Sequence\n(10) Quality: the calibrated quality string.\n(11) Filter: Did the read pass filtering? 0 - No, 1 - Yes.\n\n\n**FASTQ format** A FASTQ file normally uses four lines per sequence. Line 1 begins with a '@' character and is followed by a sequence identifier and an optional  description (like a FASTA title line). Line 2 is the raw sequence letters. Line 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again. Line 4 encodes the quality values for the sequence in Line 2, and must contain the same number of symbols as letters in the sequence.\n\t"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

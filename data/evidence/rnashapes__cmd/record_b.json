@@ -1,0 +1,290 @@
+{
+  "case_id": "rnashapes__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/rnashapes/cmd/3.3.2,galaxy_metadata/rnashapes/cmd/3.3.0,toolshed/rnashapes/cmd/3.3.0,bioconda_recipes/rnashapes/cmd/3.4.0,galaxy/rnashapes/cmd/3.3.0",
+    "data": {
+      "name": "rnashapes",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "3.3.2",
+        "3.3.0",
+        "3.4.0"
+      ],
+      "label": [
+        "RNAshapes",
+        "rnashapes"
+      ],
+      "links": [],
+      "webpage": [
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frnashapes%2FRNAshapes%2F3.3.0",
+        "https://bibiserv.cebitec.uni-bielefeld.de/rnashapes"
+      ],
+      "download": [
+        "https://github.com/jlab/fold-grammars/archive/2.3.1.tar.gz",
+        "https://github.com/jlab/fold-grammars/archive/2.2.14.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/jlab/fold-grammars",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/jlab/fold-grammars/archive/2.3.1.tar.gz",
+        "https://github.com/jlab/fold-grammars/archive/2.2.14.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy",
+        "bioconda_recipes",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "RNAshape abstraction maps structures to a tree-like domain of shapes, retaining adjacency and nesting of structural features, but disregarding helix lengths. Shape abstraction integrates well with dynamic programming algorithms, and hence it can be applied during structure prediction rather than afterwards. This avoids exponential explosion and can still give us a non-heuristic and complete account of properties of the molecule's folding space.",
+        "RNA Secondary structure prediction."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [
+        "compiler_cxx",
+        "bellmans-gapc >=2021.04.28",
+        "perl",
+        "libopenblas",
+        "bellmans-gapc >=2024.01.12"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/rnashapes/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/rnashapes/README.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nThis tool predicts RNA secondary structures. RNAshape abstraction maps structures to a tree-like domain of shapes, retaining adjacency and nesting of structural features, but disregarding helix lengths. Shape abstraction integrates well with dynamic programming algorithms, and hence it can be applied during structure prediction rather than afterwards. This avoids exponential explosion and can still give us a non-heuristic and complete account of properties of the molecule's folding space.\n\n\n**Input**\n\nRNA sequence(s): A (multiple) FASTA file, containing RNA primary sequences.\nRNA secondary structure: A Vienna dot-bracket formatted string, representing a seconday RNA structure.\nRNA sequence: Exactly one RNA primary sequence.\nRNA family: A family of at least two potentially related RNA sequences. This is not an alignment, since sequences can have different lengths.\n\n\n**Parameters**  \n\n**Calculation Modes**\n\n- **shapes**: Output of \"subopt\" mode is crowded by many very similar answers, which make it hard to focus to the \"important\" changes. The abstract shape concept groups similar answers together and reports only the best answer within such a group. Due to abstraction, suboptimal analyses can be done more thorough, by ignoring boring differences. (see parameter --shapeLevel)\n\n- **mfe**: Computes the single energetically most stable secondary structure for the given RNA sequence. Co-optimal results will be suppressed, i.e. should different prediction have the same best energy value, just an arbitrary one out of them will be reported. This resembles the function of the program \"RNAfold\" of the Vienna group. If you only use \"mfe\" mode, consider switching to RNAfold, because their implementation is much faster, due to sophisticated low level C optimisations.\n\n- **subopt**: Often, the biological relevant structure is hidden among suboptimal predictions. In \"subopt\" mode, you can also inspect all suboptimal solutions up to a given threshold (see parameters --absoluteDeviation and --relativeDeviation). Duplicates might appear when using grammar \"microstate\", due to its semantic ambiguity according Vienna-Dot-Bracket strings. \n\n- **probs**: Structure probabilities are strictly correlated to their energy values. Grouped together into shape classes, their probabilities add up. Often a shape class with many members of worse energy becomes more probable than the shape containing the mfe structure but not much more members.\n\n- **sample**: Probabilistic sampling based on partition function. This mode combines stochastic sampling with a-posteriori shape abstraction. A sample from the structure space holds M structures together with their shapes, on which classification is performed. The probability of a shape can then be approximated by its frequency in the sample.\n\n- **cast**: This mode is the RNAcast approach. For a family of RNA sequences, this method independently enumerates the near-optimal abstract shape space, and predicts as the consensus an abstract shape common to all sequences. For each sequence, it delivers the thermodynamically best structure which has this common shape. Input is a multiple fasta file, which should contain at least two sequences. Output is sorted by \"score\" of common shapes, i.e. summed free energy of all sequences. R is the rank (= list position) of the shape in individual sequence analysis.\n\n- **eval**: Evaluates the free energy of an RNA molecule in fixed secondary structure, similar to RNAeval from the Vienna group. Multiple answers stem from semantic ambiguity of the underlying grammar. It might happen, that your given structure is not a structure for the sequence. Maybe your settings are too restrictive, e.g. not allowing lonely base-pairs (--allowLP). If you input a (multiple) FASTA file, RNAshapes assumes that exactly first half of the contents of each entry is RNA sequence, second half is the according structure. Whitespaces are ignored.\n\n- **abstract**: Converts a Vienna-Dot-Bracket representation of a secondary structure into a shape string.\n\n- **outside**: Applies the \"outside\"-algorithm to compute probabilities for all base pairs (i,j), based on the partition function. Output is a PostScript file, visualizing these probabilities as a \"dot plot\". The \"dot plot\" shows a matrix of squares with area proportional to the base pair probabilities in the upper right half. For each pair (i,j) with probability above --bppmThreshold there is a line of the form i j sqrt(p) ubox in the PostScript file, so that they can be easily extracted.\n\n- **mea**: Finds the secondary structure with the maximal sum of base-pair probabilities (MEA=maximal expected accuracy). The equivalent Vienna Package name is the 'centroid secondary structure', defined as 'The centroid structure is the structure with the minimum total base-pair distance to all structures in the thermodynamic ensemble.'.\n\n\n**Window Size**\n\nActivates window mode and computes substrings of size i for the input. After computation for the first i bases is done, the window is pushed j bases to the right and the next computation is startet. j is set by --windowIncrement. i must be a non-zero positive integer, smaller than the input length.\n\n\n**windowIncrement**\n\nIf --windowSize is given, this parameter sets the offset for the next window to j bases. j must be a non-zero positive integer, smaller than --windowSize.\n\n\n**Dangling End Energies**\n\nHow to treat \"dangling end\" energies for bases adjacent to helices in free ends and multi-loops. \n\n- **nodangle**: (-d 0 in Vienna package) ignores dangling energies altogether.\n- **overdangle**: (-d 2 in Vienna package) always dangles bases onto helices, even if they are part of neighboring helices themselves. Seems to be wrong, but could perform surprisingly well.\n- **microstate**: (-d 1 in Vienna package) correct optimisation of all dangling possibilities, unfortunately this results in an semantically ambiguous search space regarding Vienna-Dot-Bracket notations.\n- **macrostate**: (no correspondens in Vienna package) same as microstate, while staying unambiguous. Unfortunately, mfe computation violates Bellman's principle of optimality. Default is \"macrostate\".\n\n\nFor more information, visit http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes?id=rnashapes_rnashapes_manual_manual\n\n  "
+        },
+        {
+          "type": "general",
+          "url": "https://bibiserv.cebitec.uni-bielefeld.de/rnashapes",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPLv3",
+          "url": null
+        },
+        {
+          "name": "GPL-3.0-or-later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c7a311d3b8acd1a2f9b545",
+        "69bb5e9c544fe2eedb0a39d7"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frnashapes%2FRNAshapes%2F3.3.0",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:17:26.383419+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    },
+    {
+      "url": "https://bibiserv.cebitec.uni-bielefeld.de/rnashapes",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:17:29.929816+00:00",
+      "content": "The Bielefeld Bioinformatics Server (BiBiServ) is one of the\n[Technology Platforms](http://www.cebitec.uni-bielefeld.de/index.php/technology-platforms)\nwithin the\n[Center for Biotechnology](http://www.cebitec.uni-bielefeld.de)\n(CeBiTec). It is dedicated to provide persistent service to the life-science                community by hosting bioinformatics tools which emerge from the research of the                Bielefeld groups and close collaborators.\n<https://www.youtube.com/watch?v=Y0CpjK1isX4&feature=youtu.be>"
+    },
+    {
+      "url": "https://github.com/jlab/fold-grammars",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:17:34.307570+00:00",
+      "repo_metadata": {
+        "id": 227835935,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMjc4MzU5MzU=",
+        "name": "fold-grammars",
+        "full_name": "jlab/fold-grammars",
+        "private": false,
+        "owner": {
+          "login": "jlab",
+          "id": 58502569,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjU4NTAyNTY5",
+          "avatar_url": "https://avatars.githubusercontent.com/u/58502569?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/jlab",
+          "html_url": "https://github.com/jlab",
+          "followers_url": "https://api.github.com/users/jlab/followers",
+          "following_url": "https://api.github.com/users/jlab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/jlab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/jlab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/jlab/subscriptions",
+          "organizations_url": "https://api.github.com/users/jlab/orgs",
+          "repos_url": "https://api.github.com/users/jlab/repos",
+          "events_url": "https://api.github.com/users/jlab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/jlab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/jlab/fold-grammars",
+        "description": "Collection of bgap code for RNA folding",
+        "fork": false,
+        "url": "https://api.github.com/repos/jlab/fold-grammars",
+        "forks_url": "https://api.github.com/repos/jlab/fold-grammars/forks",
+        "keys_url": "https://api.github.com/repos/jlab/fold-grammars/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/jlab/fold-grammars/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/jlab/fold-grammars/teams",
+        "hooks_url": "https://api.github.com/repos/jlab/fold-grammars/hooks",
+        "issue_events_url": "https://api.github.com/repos/jlab/fold-grammars/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/jlab/fold-grammars/events",
+        "assignees_url": "https://api.github.com/repos/jlab/fold-grammars/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/jlab/fold-grammars/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/jlab/fold-grammars/tags",
+        "blobs_url": "https://api.github.com/repos/jlab/fold-grammars/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/jlab/fold-grammars/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/jlab/fold-grammars/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/jlab/fold-grammars/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/jlab/fold-grammars/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/jlab/fold-grammars/languages",
+        "stargazers_url": "https://api.github.com/repos/jlab/fold-grammars/stargazers",
+        "contributors_url": "https://api.github.com/repos/jlab/fold-grammars/contributors",
+        "subscribers_url": "https://api.github.com/repos/jlab/fold-grammars/subscribers",
+        "subscription_url": "https://api.github.com/repos/jlab/fold-grammars/subscription",
+        "commits_url": "https://api.github.com/repos/jlab/fold-grammars/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/jlab/fold-grammars/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/jlab/fold-grammars/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/jlab/fold-grammars/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/jlab/fold-grammars/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/jlab/fold-grammars/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/jlab/fold-grammars/merges",
+        "archive_url": "https://api.github.com/repos/jlab/fold-grammars/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/jlab/fold-grammars/downloads",
+        "issues_url": "https://api.github.com/repos/jlab/fold-grammars/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/jlab/fold-grammars/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/jlab/fold-grammars/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/jlab/fold-grammars/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/jlab/fold-grammars/labels{/name}",
+        "releases_url": "https://api.github.com/repos/jlab/fold-grammars/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/jlab/fold-grammars/deployments",
+        "created_at": "2019-12-13T12:30:45Z",
+        "updated_at": "2025-02-26T08:38:24Z",
+        "pushed_at": "2025-02-28T13:33:47Z",
+        "git_url": "git://github.com/jlab/fold-grammars.git",
+        "ssh_url": "git@github.com:jlab/fold-grammars.git",
+        "clone_url": "https://github.com/jlab/fold-grammars.git",
+        "svn_url": "https://github.com/jlab/fold-grammars",
+        "homepage": null,
+        "size": 47279,
+        "stargazers_count": 3,
+        "watchers_count": 3,
+        "language": "Perl",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 5,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 13,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 5,
+        "open_issues": 13,
+        "watchers": 3,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "jlab",
+          "id": 58502569,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjU4NTAyNTY5",
+          "avatar_url": "https://avatars.githubusercontent.com/u/58502569?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/jlab",
+          "html_url": "https://github.com/jlab",
+          "followers_url": "https://api.github.com/users/jlab/followers",
+          "following_url": "https://api.github.com/users/jlab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/jlab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/jlab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/jlab/subscriptions",
+          "organizations_url": "https://api.github.com/users/jlab/orgs",
+          "repos_url": "https://api.github.com/users/jlab/repos",
+          "events_url": "https://api.github.com/users/jlab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/jlab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 5,
+        "subscribers_count": 4
+      },
+      "readme_content": "![example branch parameter](https://github.com/jlab/fold-grammars/actions/workflows/c-cpp.yml/badge.svg)\n\n# fold-grammars\nCollection of bgap code for RNA folding\n\nFor rudimentary documentation, consult https://bibiserv.cebitec.uni-bielefeld.de/fold-grammars/\n\n# Install derived software\n## Ubuntu\nRegister janssenlab/software as additional Ubuntu Personal Package Archive (PPA):\n```\nsudo add-apt-repository ppa:janssenlab/software\nsudo apt update\n```\nInstall software one or multiple software packages:\n  - RNAshapes: `sudo apt-get install rnashapes`\n  - RNAalishapes: `sudo apt-get install rnaalishapes`\n  - pKiss: `sudo apt-get install pkiss`\n  - pAliKiss: `sudo apt-get install palikiss`\n  - KnotInFrame: `sudo apt-get install knotinframe`\n  - RapidShapes: `sudo apt-get install rapidshapes`\n  - aCMs: `sudo apt-get install acms`\n\n## conda\nYou can alternatively install precompiled binaries for Linux and OSX through (bio)conda:\n  - RNAshapes: [`conda install bioconda::rnashapes`](https://anaconda.org/bioconda/rnashapes)\n  - RNAalishapes: [`conda install bioconda::rnaalishapes`](https://anaconda.org/bioconda/rnaalishapes)\n  - pKiss: [`conda install bioconda::pkiss`](https://anaconda.org/bioconda/pkiss)\n  - pAliKiss: [`conda install bioconda::palikiss`](https://anaconda.org/bioconda/palikiss)\n  - KnotInFrame: [`conda install bioconda::knotinframe`](https://anaconda.org/bioconda/knotinframe)\n  - RapidShapes: [`conda install bioconda::rapidshapes`](https://anaconda.org/bioconda/rapidshapes)\n  - aCMs: [`conda install bioconda::acms`](https://anaconda.org/bioconda/acms) (no OSX version available)\n\n(We have not (yet) tested the bioconda linux-aarch64 builds!)\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:17:36.017884+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nrnashapes\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nrnashapes\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nrnashapes\n:\n<\ntag\n>\n(see\n[rnashapes/tags](https://quay.io/repository/biocontainers/rnashapes?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/rnashapes/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/rnashapes/README.html)"
+    }
+  ]
+}

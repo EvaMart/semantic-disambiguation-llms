@@ -1,0 +1,110 @@
+{
+  "case_id": "fseq__cmd__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/fseq/cmd/1.84",
+    "created_at": "2025-04-02T11:55:54.963918",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:58:52.861745",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/fseq/cmd/1.84",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "fseq",
+      "type": "cmd",
+      "version": [
+        "1.84"
+      ],
+      "label": [
+        "fseq"
+      ],
+      "links": [],
+      "webpage": [
+        "http://fureylab.web.unc.edu/software/fseq/"
+      ],
+      "download": [
+        "http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/fseq_1.84.tgz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/fseq_1.84.tgz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "F-Seq: A feature density estimator for high-throughput sequence tags."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "openjdk >=6",
+        "python",
+        "perl"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/fseq/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/fseq/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL >=3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/fseq/cmd/1.84"
+  },
+  "evidence": [
+    {
+      "url": "http://fureylab.web.unc.edu/software/fseq/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:53:39.405626+00:00",
+      "content": "Tag sequencing using high-throughput sequencing technologies are now regularly employed to identify specific sequence features such as transcription factor binding sites (ChIP-seq) or regions of open chromatin (DNase-seq). To intuitively summarize and display individual sequence data as an accurate and interpretable signal, we developed F-Seq, a software package that generates a continuous tag sequence density estimation allowing identification of biologically meaningful sites whose output can be displayed directly in the UCSC Genome Browser.\nF-Seq Version 1.81\nusage: fseq [options]... [file(s)]...\n-b <background dir>     background directory (default=none)\n-d <input dir>          input directory (default=current directory)\n-f <arg>                fragment size (default=estimated from data)\n-h                      print usage\n-l <arg>                feature length (default=600)\n-o <output dir>         output directory (default=current directory)\n-of <wig | bed | npf>   output format (default wig)\n-p <ploidy dir>         ploidy/input directory (default=none)\n-s <arg>                wiggle track step (default=1)\n-t <arg>                threshold (standard deviations) (default=4.0)\n-v                      verbose output\nNote: DNase HS data (5' ends) - set -f 0\nNewest Version:\n[Download from github](https://github.com/aboyle/F-seq)\nVersion 1.84:\n[Download](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/fseq_1.84.tgz)\nBioinformatics paper version:\n[Download](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/fseq.1.0.tar)\nSource available:\n[Download](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/fseq_source.tgz)\n## Software requirements\nThis software requires Java version 1.5 or greater.\nTo see your version of java (or if it is installed), type ‘java -version’\nIf java is not installed or you do not have the correct version, download\n[here](http://java.sun.com/javase/downloads/index.jsp)\n.\nCurrent accepted input formats:\n[Bed](http://genome.ucsc.edu/FAQ/FAQformat#format1)\nCurrently accepted output formats:\n[Wiggle](http://genome.ucsc.edu/FAQ/FAQformat#format6)\n[Bed](http://genome.ucsc.edu/FAQ/FAQformat#format1)\n[narrowPeak](http://encodewiki.ucsc.edu/EncodeDCC/index.php/File_Formats#narrowPeak:_Narrow_.28or_Point-Source.29_Peaks_Format)\n## narrowPeak: Narrow (or Point-Source) Peaks Format\nThis format is used to provide called peaks of signal enrichment\nbased on pooled, normalized (interpreted) data. It is a BED6+3 format.\n**field**\n**type**\n**description**\n_**chrom**_\nstring\nName of the chromosome\n_**chromStart**_\nint\nThe starting position of the feature in the chromosome. The first base in a chromosome is numbered 0.\n_**chromEnd**_\nint\nThe ending position\nof the feature in the chromosome or scaffold. The chromEnd base is not\nincluded in the display of the feature. For example, the first 100 bases\nof a chromosome are defined as chromStart=0, chromEnd=100, and span the\nbases numbered 0-99.\n_**name**_\nstring\nName given to a region (preferably unique). Use ‘.’ if no name is assigned.\n_**score**_\nint\nIndicates how\ndark the peak will be displayed in the browser (1-1000). If ‘0’, the\nDCC will assign this based on signal value. Ideally average signalValue\nper base spread between 100-1000.\n_**strand**_\nchar\n+/- to denote strand or orientation (whenever applicable). Use ‘.’ if no orientation is assigned.\ne.g.\nchrX    9091548 9091648 .       0       .       182     5.0945  -1  50\nchrX    9358722 9358822 .       0       .       91      4.6052  -1  40\nchrX    9391082 9391182 .       0       .       182     9.2103  -1  75\n## Usage in Linux\nMake sure ‘bin/fseq’ is executable (chmod 0755 bin/fseq)\nFor a list of options, type ‘fseq -h’\nExample: fseq -v -of wig chr1.bed chr2.bed\nThis takes as input the chr1.bed and chr2.bed files.\nWill use verbose output and outputs the densities in the wiggle format.\nA perl script has been included which converts data from mapview format (MAQ alignment results) to BED format.\nUsage:  mapviewToBed.pl <MIN QUAL> <MAX_HITS> <FILE>\n        MIN_QUAL        = Exclude alignments with <= this mapping quality score.\n        MAX_HITS        = Exclude alignments with > this number of hits.\n        FILE            = Mapview file to convert.\nExample: perl mapviewToBed.pl 0 2 sequence.mapview\nThis takes as input sequence.mapview, only uses sequences aligning in fewer than 2 locations with 0 or 1 mismatches, and only sequences with an alignment score of 0 or better.\n## Features\n**Estimated fragment length.**\nAs F-seq was created initially for DNase-seq data, no shift based on fragment length was actually necessary and a simple command line procedure was used if the user wanted to shift sequence based on strand. To bring F-seq up to speed with other technologies, we implemented a method to determine the distance between positive and negative strand sequence densities using the Wilcoxon-Mann-Whitney Rank Sum Test. This test allows for a non-parametric estimate of the difference in positive-negative sequence distances from the expected value at 0 by ranking all possible positive-negative sequence differences and taking the median difference as the estimate. For practical reasons we limit the fragment shift to less than 500bp. This method also allows for calculating a confidence interval for the median distance but it has not been implemented.\n**Strict enforcement of strand.**\nIn addition to fragment length estimation for shifting sequences based on strand, we have also decided to enforce strandedness. That is, one expects a fragment from ChIP-seq to only be available to be pulled down only if it is pointing toward the bound protein. Because of this, we assume that any other fragments are simply noise and they are discarded.\n**Background model.**\nThe human genome contains a large amount of DNA that exists in multiple copies. To attempt to call peaks in regions which may exist more than once in the genome, we developed a background model which represents how many places a given sequence can align. We have generative alignability tracks by converting a set of all longest unique n-mers at each genomic position into alignment tracks for 20-mers (DNase) and 35-mers (all others). Anything that aligns more than four times is discarded by setting the background track to 0 at this position. The value at each position is then multiplied by the density estimate to correct for peaks that may be diluted by their sequences being placed in different genomic positions by MAQ which randomly assigns locations of reads which align in more than one place.\nBackground directory – This directory must contain a formatted .bff tracks which represents alignability across the genome.\nbff files for sequences of 20bp:\n[HG18](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/unique20bp_hg18.tar.gz)\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/unique20bp_hg19.tgz)\nbff files for sequences of 35bp:\n[HG18](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/unique35bp_hg18.tar.gz)\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/unique35bp_hg19.tgz)\nNEW – test bff files based on\n[CRG mappability annotations](http://genome.ucsc.edu/cgi-bin/hgTrackUi?hgsid=304321051&c=chr2&g=wgEncodeMapability)\nbff files for sequences of 100bp:\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/crg_100bp_hg19.tgz)\nCreating your own bff files (NEW)\nbff files for use with F-Seq can be created for any sequence assembly using our java program\n[bffBuilder](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/bffBuilder.tgz)\n. bffBuilder takes as input a fixed step, step=1 wig file that contains a header and one value on each succeeding line for each base. For assemblies with multiple chromosomes, each chromosome should have a bff file generated separately. Each line of the wig file should contain a value between 0 and 1 that reflects the uniqueness of sequences aligning to that base on either strand. For example, if the sequence tag length is 35 bases, and the 35bp sequence starting at that position on the positive strand occurs 3 times in the genome, and the 35bp sequence starting on the negative strand occurs 5 times in the genome, this could be assigned the value 1/8 or 0.125. We have also been successful in creating bff files from wig files generated by the software program\n[GEM Mapper](http://algorithms.cnag.cat/wiki/The_GEM_library)\n(see files above from the CRG Mappability annotation). Note: input wig files should have exactly one value for every base.\nUsage: bffBuilder chr1.wig\nExample wig input:\nfixedStep chrom=chr1 start=1 step=1\n0\n0\n0.5\n0.25\n1\nA chr1.bff will be generated, based on the “chrom=chr1” parameter in the header line of the wig file.\n**Copy number / karyotype correction.**\nParallel to the issue of alignability in the genome is that of copy number variations. Copy number variations lead to regions of chromosomes being over-represented in the genomic DNA as compared to the genome build. These are especially problematic when performing analysis on cancer cell lines (eg. HelaS3 or K562). We want to remove the effect of regions by normalizing the signal based on a non-enriched input sample. To do this, an estimate of the copy depth of all sequences is computed by running a 10kb window across the aligned input sequences in the genome and comparing the sequence depth to the mean genomic sequencing depth. In a karyotypically normal cell line this value should be close to 1 for the entire genome. As copy number estimates for sequences increase, this value should reflect the actual sample copy number compared to the reference sequence. The Parzen density estimates are then divided by these values to correct for differences in DNase-seq or ChIP-seq data.\nPloidy directory – This directory must contain formatted .iff tracks which represent estimated ploidy information for the cell line of interest. Again, we will shortly provide the script to generate these tracks.\niff files using 10kb windowing for GM12878:\n[HG18](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffGM12878_hg18.tgz)\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffGM12878_hg19.tgz)\niff files using 10kb windowing for K562:\n[HG18](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffK562_hg18.tgz)\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffK562_hg19.tgz)\niff files using 10kb windowing for HelaS3:\n[HG18](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffHelaS3_hg18.tgz)\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffHelaS3_hg19.tgz)\niff files using 10kb windowing for HepG2:\n[HG18](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffHepG2_hg18.tgz)\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffHepG2_hg19.tgz)\niff files using 10kb windowing for MCF7:\n[HG18](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffMCF7_hg18.tgz)\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffMCF7_hg19.tgz)\niff files using 10kb windowing for H54:\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffH54_hg19.tgz)\niff files using 10kb windowing for FB8470:\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffFB8470_hg19.tgz)\niff files using 10kb windowing for FB0167P:\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffFB0167P_hg19.tgz)\niff files using 10kb windowing for A549:\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iffA549_hg19.tgz)\nFor file types for which input data is not available, we have created “generic” iff files based on averages of the above iff files. While these will not correct specifically for copy number changes unique to a particular cell type, it will reduce other biases due to seuqnecing technologies and the DNase experiment.\ngeneric male iff files using 10kb windowing:\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iff_generic_male_hg19.tgz)\ngeneric female iff files using 10kb windowing:\n[HG19](http://html-large-files-dept-fureylab.cloudapps.unc.edu/fureylabfiles/fseq/iff_generic_female_hg19.tgz)\nTo generate ploidy tracks, a series of wiggle files representing ploidy information for each chromosome should be converted into our iff format using\n[iffBuilder](http://trackhubs.its.unc.edu/fureylab/fseq/iffBuilder.tgz)\n. Each position should be a relative ploidy level (a normal cell line would have a 1 in each position). Ploidy level should be < 65.535.\nUsage: iffBuilder chr1.wig\nExample wig input:\nfixedStep chrom=chr22 start=14430371 step=1\n0.0032\n0.0032\n0.0032\n0.0032\n0.0032\n## Troubleshooting\nA likely cause for errors is an “OutOfMemory” exception.\nTo increase the available memory to the java virtual machine, edit\n‘bin/fseq’ file and change the JAVA_OPTS property to increase the heap size."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fseq/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:53:42.306304+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nfseq\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nfseq\n:\n<\ntag\n>\n(see\n[fseq/tags](https://quay.io/repository/biocontainers/fseq?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/fseq/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/fseq/README.html)"
+    }
+  ]
+}

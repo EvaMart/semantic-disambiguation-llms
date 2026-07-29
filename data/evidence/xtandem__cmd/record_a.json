@@ -1,0 +1,259 @@
+{
+  "case_id": "xtandem__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/xtandem/cmd/None",
+    "created_at": "2025-04-02T12:52:11.489472",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:43:22.102797",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/xtandem/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "xtandem",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "XTandem"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.thegpm.org/TANDEM/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Matches tandem mass spectra with peptide sequences."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "ms-utils",
+        "Proteomics"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "dta",
+          "uri": "http://edamontology.org/format_3652",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "pkl",
+          "uri": "http://edamontology.org/format_3653",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzXML",
+          "uri": "http://edamontology.org/format_3654",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzData",
+          "uri": "http://edamontology.org/format_3834",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "MGF",
+          "uri": "http://edamontology.org/format_3651",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "X!Tandem XML",
+          "uri": "http://edamontology.org/format_3711",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzML",
+          "uri": "http://edamontology.org/format_3244",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrum",
+            "uri": "http://edamontology.org/data_0943"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence set",
+            "uri": "http://edamontology.org/data_0850"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "X!Tandem XML",
+          "uri": "http://edamontology.org/format_3711",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzIdentML",
+          "uri": "http://edamontology.org/format_3247",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Peptide identification",
+            "uri": "http://edamontology.org/data_0945"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://www.thegpm.org/TANDEM/tandem_install_faq.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "contact@thegpm.org",
+          "email": "contact@thegpm.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "contact@thegpm.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Blind peptide database search",
+          "uri": "http://edamontology.org/operation_3647"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Spectral analysis",
+          "uri": "http://edamontology.org/operation_3214"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein identification",
+          "uri": "http://edamontology.org/operation_3767"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "PTM identification",
+          "uri": "http://edamontology.org/operation_3645"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide identification",
+          "uri": "http://edamontology.org/operation_3631"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Peptide database search",
+          "uri": "http://edamontology.org/operation_3646"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a6c8d3b8acd1a2f9b634"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/xtandem/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.thegpm.org/TANDEM/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:32:00.629100+00:00",
+      "content": "[Home](/TANDEM/index.html)\n|\n[Installation](/TANDEM/instructions.html)\n|\n[FAQ](/TANDEM/tandem_install_faq.html)\n|\n[Release notes](/TANDEM/release.html)\n|\n[Mutations](/TANDEM/pam.html)\n|\n[API](/TANDEM/api/index.html)\n_**Note**: For versions of X! Tandem that have been modified to run on cluster computer systems, \n\t\t\t\t\t\t\tplease see[Parallel Tandem](/parallel/)or[X!!Tandem](http://wiki.thegpm.org/wiki/X!!Tandem)._\nX! Tandem open source is software that can match tandem mass spectra with \n\t\t\t\t\t\t\t\t\tpeptide sequences, in a process that has come to be known as protein \n\t\t\t\t\t\t\t\t\tidentification.\nThis software has a very simple, sophisticated application programming interface \n\t\t\t\t\t\t\t\t\t(API): it simply takes an XML file of instructions on its command line, and \n\t\t\t\t\t\t\t\t\toutputs the results into an XML file, which has been specified in the input XML \n\t\t\t\t\t\t\t\t\tfile. The output format is described\n[here (PDF)](/docs/X_series_output_form.pdf)\n.\n\t\t\t\t\t\t\t\t\tThis format is used for all of the X! series search engines, as well as the GPM and GPMDB.\nUnlike some earlier generation search engines, all of the X! Series search engines\n\t\t\t\t\t\t\t\tcalculate statistical confidence (expectation values) for all of the individual\n\t\t\t\t\t\t\t\tspectrum-to-sequence assignments. They also reassemble all of the peptide assignments\n\t\t\t\t\t\t\t\tin a data set onto the known protein sequences and assign the statistical confidence\n\t\t\t\t\t\t\t\tthat this assembly and alignment is non-random. The formula for which can be found\n[here](/docs/peptide_protein_expect.pdf)\n. Therefore, separate assembly and\n\t\t\t\t\t\t\t\tstatistical analysis software, e.g. PeptideProphet and ProteinProphet, do not need to\n\t\t\t\t\t\t\t\tbe used.\nThis release has numerous small changes to reduce the amount of memory\n\tused by the application when utilizing its expert systems methods for finding PTMs and SAVs. It also adds\n\tseveral mechanisms to reduce the number of false positive assignments, particularly when testing for SAVs.\n* The handling of expert systems information that is loaded from files but is not altered during a search has been\n\t\tchanged so that a single, global data structure is used, rather than individual data structures in each thread. This\n\t\tfeature required significant alteration to the code, so any projects that are \"forks\" of the main\n\t\tX! Tandem project should take some care to assure that their changes are not effected.\n* A parent ion mass peak tolerance detection system has been added that can detect the minimum necessary\n\t\ttolerance as part of the report generation phase of the search.\n* Protein SAVs that can be assigned to non-variant peptides are now excluded from the output.\nThis release improves the precision of handling variable modifications.\n\tSeveral new commands and notational add-ons make specifying how to test modification significantly more nuanced.\n\tThe methods for handling variable modifications have been extensively re-written.\n* The value of the command \"protein, ptm complexity\" (C, a floating point number  0.0–12.0)\n\t\tsets the maximum number of variable modification alternatives that will be tested for a particular\n\t\tpeptide. The number of alternatives is 2.0C. If this number is not specified, the default value C = 6.0 will be used.\n* The specification of a variable modification can include a value for the maximum number of\n\t\tmodification sites to be considered in a single peptide. For example, the modification specification\n\t\t15.994915@M would normally be used to test for M oxidation. If you wish only to consider one such modification\n\t\tper peptide, you can now write \"15.994915@**1**M\". Any number from 1–10 can be used in this notation. If not\n\t\tspecified, a default value of 10 is used.\n* It is possible to specify that a variable modification NOT occur at the C-terminus of a peptide. For\n\t\texample, previously \"42.010565@K\" would have been used to test for K acetylation. Using the new notation,\n\t\t\"42.010565@**]**K\" can be used, which will not test C-terminal lysines for acetylation (which are chemically\n\t\timpossible for tryptic peptides). This notation is useful for most lysine post-translational modifications, as well as dimethyl-arginine.\n\t\tNote: monomethyl-arginine and -lysine are both susceptible to trypsin cleavage, so this notation is not\n\t\trecommended for monomethyl variable modifications. It is also not recommended for use with carbamylation \n\t\t— a urea artifact that can occur during tryptic digestion —\n\t\talthough reducing the number of carbamylations allowed per peptide,_e.g._, \"43.005814@**1**K\", can be quite useful.\n* The legacy command \"spectrum, use noise suppression\" has been removed from the project: the original\n\t\tmethod was created for LCQ spectra and it no longer had any practical utility.\n* Limits have been introduced to the length of peptide that will be considered to be a solution to a mass spectrum.\n\t\tPrevious limits had only been based on the parent ion mass of a fragment ion spectrum. The new limits require a\n\t\tpeptide to be 6–50 residues in length, regardless of the parent ion mass.\n* The Windows version of the code has been updated and adapted for use with_Microsoft Visual Studio Community 2015_.\n\t\tIt has been fully tested for_Windows 8, 8.1 & 10_.\n* The Linux version of the code has been updated and adapted for use with_Red Hat Enterprise Linux Workstation v.6.7_,\n\t\tusing_gcc v. 4.4.7_.\n* This version was designed and tested to work with the_BI GPM Fury_version of the generic GPM interface.\nThis release adds a new output format (mzIdentML) and several variants\n\t\tof the mzML input format (MSNumPress compression). It also corrects an undesired behavior when searching\n\t\tfor protein N-terminal and C-terminal modifications when using a protein modification specification XML file.\n* New files (MSNumPress.cpp, MSNumPress.hpp) were added to the project (Johan Teleman) to implement \n\t\tthe compression modes that have been added to the mzML specification.\n* New files (mzid_report.cpp, mzid_report.hpp) were added to the project to implement\n\t\tthe output of an mzIdentML file, in addition to the existing BIOML output. To generate\n\t\tan mzIdentML output, set the new parameter:\"output, mzid\": if \"yes\" the file will be created with the extention .mzid.\n* The \"score_terminus_single\" method has been removed from mprocess and replaced by an altered version \n\t\tof \"score_terminus\", which corrects the bad behavior associated with searching for protein N- and C-terminal\n\t\tmodifications when using a protein modification specification file. It also improves the display\n\t\tprogress reporting for this type of search.\n_Copyright © 2004-2013, The Global Proteome Machine Organization_\n_Use of all documentation for X! Tandem, X! P3 and X! Hunter is governed by the[Artistic License](http://opensource.org/licenses/artistic-license-1.0)._"
+    },
+    {
+      "url": "http://www.thegpm.org/TANDEM/tandem_install_faq.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:32:04.422425+00:00",
+      "content": "_6.What types of data files can I use?_\nX! Tandem is set up to use DTA, PKL or MGF files. These formats\n\t\t\t\t\t\t\tare ASCII files that are generated by a mass spectrometer's data handling\n\t\t\t\t\t\t\tsystem.\nThis is an example of a pkl file that contains the values from more than one spectrum.\n415.4407 347.4898 3\n52.8570 1.1043\n57.8380 1.1043\n64.9675 1.1043\n70.0623 1.1043\n....\n....\n....\n\n401.7685 318.7188 3\n49.9661 1.1043\n55.6181 1.1043\n73.7716 1.1043\n76.2013 1.1043\n98.4095 1.1043\n....\n....\n....\nThe first line has 3 values, each separated by a space. The first value (415.4407 and 401.7685)\nis the parent ion mass/charge ratio. The next value (347.4898 and 318.7188) is the parent ion intensity. \nThe last value (3 and 3) is the parent ion charge.\nEach line after, this until there is a blank line, contains 2 values. Again they are separated\nby a space. The value pairs are the daughter ion masses and daughter ion intensities.\nThis is an example of a dta file that contains the values from more than one spectrum.\n929.278 2\n104.997 2\n114.036 2\n133.052 2\n151.593 2\n....\n....\n....\n\n1003.2 2\n108.084 2\n123.007 2\n126.249 4\n142.525 4\n....\n....\n....\nThe first line has 2 values, separated by a space. The first value (929.278 and 1003.2)\nis the parent ion M+H. The next value (2 and 2) is the parent ion charge.\nEach line after, this until there is a blank line, contains 2 values. Again they are separated\nby a space. The value pairs are the daughter ion masses and daughter ion intensities.\nThis is an example of an MGF file that contains the values from more than one spectrum.\nBEGIN IONS\nPEPMASS=820.998855732003\nCHARGE=1+\nTITLE=Elution from: 0.14 to 0.14   period: 0   experiment: 2 cycles:  1\n200.9942 2.3857\n354.9856 2.3857\n370.9314 5.1571\n388.9714 9.6857\n390.9608 2.7429\nEND IONS\n\nBEGIN IONS\nPEPMASS=691.910270874147\nCHARGE=2+\nTITLE=Elution from: 0.03 to 0.03   period: 0   experiment: 1 cycles:  1\n264.8982 30.0286\n264.9944 8.9429\n435.8989 3.2857\n442.9097 4.2571\n478.9086 3.6571\nEND IONS\nEach spectra is contained within a set of BEGIN IONS and END IONS \n              tags. The value following PEPMASS= is the parent ion mass/charge ratio. The value \n              following CHARGE= is the parent ion charge. The lines after the \n              TITLE entry are pairs of daughter ion masses and intensities separated \n              by a space."
+    }
+  ]
+}

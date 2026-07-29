@@ -1,0 +1,219 @@
+{
+  "case_id": "orientationpy__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/orientationpy/cmd/0.2.0.4",
+    "created_at": "2026-03-18T17:28:28.467381",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T00:09:01.470476",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/orientationpy/cmd/0.2.0.4",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "orientationpy",
+      "type": "cmd",
+      "version": [
+        "0.2.0.4"
+      ],
+      "label": [
+        "orientationpy"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pypi.org/project/orientationpy"
+      ],
+      "download": [
+        "https://files.pythonhosted.org/packages/0a/f5/ab88217f2b8a14bf10959de073d0fb2ca631c6ca00a953184cefec66a003/orientationpy-0.2.0.4-py3-none-any.whl"
+      ],
+      "repository": [
+        {
+          "url": "https://gitlab.com/epfl-center-for-imaging/orientationpy",
+          "kind": "gitlab",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://files.pythonhosted.org/packages/0a/f5/ab88217f2b8a14bf10959de073d0fb2ca631c6ca00a953184cefec66a003/orientationpy-0.2.0.4-py3-none-any.whl"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "OrientationPy is the pythonic successor to the well-loved OrientationJ Fiji Plugin. It is a library that takes in 2D images or 3D volumes and computes the orientation of the greylevels."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python >=3.8",
+        "matplotlib-base >=3.1.3",
+        "numpy",
+        "scipy",
+        "numba",
+        "numba-progress"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/orientationpy/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/orientationpy/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://pypi.org/project/orientationpy",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GNU General Public License v3 (GPL-3.0)",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/orientationpy/cmd/0.2.0.4"
+  },
+  "evidence": [
+    {
+      "url": "https://pypi.org/project/orientationpy",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-15T00:56:00.219754+00:00",
+      "project_metadata": {
+        "author_email": "Edward Andò <edward.ando@epfl.ch>, Florian Aymanns <florian.aymanns@epfl.ch>, Daniel Sage <daniel.sage@epfl.ch>, Mallory Wittwer <mallory.wittwer@epfl.ch>, Alexandru Vasile <vasilealexandrupetru@gmail.com>",
+        "classifiers": [
+          "Development Status :: 2 - Pre-Alpha",
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+          "Natural Language :: English",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9"
+        ],
+        "description": "========================================================================\nOrientationPy - greylevel orientation computation for 2D and 3D images\n========================================================================\n\n.. image:: https://badge.fury.io/py/orientationpy.png\n    :target: http://badge.fury.io/py/orientationpy\n\n.. image:: https://gitlab.com/epfl-center-for-imaging/orientationpy/badges/main/pipeline.svg\n    :target: https://gitlab.com/epfl-center-for-imaging/orientationpy/-/commits/main\n\n.. image:: https://gitlab.com/epfl-center-for-imaging/orientationpy/badges/main/coverage.svg\n   :target: https://epfl-center-for-imaging.gitlab.io/orientationpy/coverage/\n\nOrientationPy is the pythonic successor to the well-loved `OrientationJ`_ Fiji Plugin (`github`_) from the BIG (`Biomedical Imaging Group`_) in EPFL.\nIt is a library that takes in 2D images or 3D volumes and computes the orientation of the greylevels.\nA key step is the computation of image gradients, for which we offer a number of different techniques.\n\nPlease visit the `OrientationPy online docs`_.\n\n\nHighlights\n===========\n\nPlease see the `Example Gallery`_ for some small examples of the use of the code, allowing the computation of orientations maps like this:\n\n\n.. figure:: https://epfl-center-for-imaging.gitlab.io/orientationpy/_images/sphx_glr_plot_fibres_2d_005.png\n    :width: 400\n    :align: center\n\n\n\nOther noteworthy python projects\n=================================\n\nOther orientation or structure tensor software that we're aware of in python:\n\n  - `skimage.feature.structure_tensor`_: Sobel filter for gradient\n  - `structure-tensor`_: Only using finite differences for gradient\n  - `pynamix.measure.orientation_map`_: FFT-based approach\n  - `PyTextureAnalysis`_: 2D orientation package with overlay rendering\n\n\nAcknowledgements\n=================\n\n - The initial prototype was coded by Alexandru Vasile during a 6-week visit to the EPFL Center for Imaging, supported by Mariana Verezhak from PSI\n\n - We used some of this data for testing: https://zenodo.org/record/5483719#.Yyra4vFBy2A\n\n - We initialised this repository from a cookie-cutter: https://github.com/Nekroze/cookiecutter-pypackage\n\n.. _OrientationJ: http://bigwww.epfl.ch/demo/orientation/\n.. _github: https://github.com/Biomedical-Imaging-Group/OrientationJ\n.. _Biomedical Imaging Group: https://github.com/Biomedical-Imaging-Group/OrientationJ\n\n.. _OrientationPy online docs: https://epfl-center-for-imaging.gitlab.io/orientationpy/index.html\n.. _Example Gallery: https://epfl-center-for-imaging.gitlab.io/orientationpy/orientationpy_examples/index.html\n\n\n.. _skimage.feature.structure_tensor: https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.structure_tensor\n.. _structure-tensor: https://pypi.org/project/structure-tensor/\n.. _pynamix.measure.orientation_map: https://scigem.github.io/PynamiX/build/html/notebooks/Fibres.html\n.. _PyTextureAnalysis: https://github.com/ajinkya-kulkarni/PyTextureAnalysis\n\n\nHistory\n========\n\n - 0.3.0.0 (2023-08-07) Closed form solution for eigenvalue decomposition\n\n - 0.2.0.4 (2023-01-20) Anisotropy of voxel sizes implemented\n\n - 0.2.0.3 (2023-01-13) Moved code to `/src/orientationpy` so it gets packaged?\n\n - 0.2.0.2 (2023-01-13) Moved code to `/src` so it gets packaged?\n\n - 0.2.0.1 (2023-01-13) Moved to `pyproject.toml`\n\n - 0.2.0.0 (2023-01-13) First version on pip (non-working due to requirements.txt)\n",
+        "description_content_type": "text/x-rst",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "dynamic": [
+          "License-File"
+        ],
+        "keywords": "orientation, structure tensor, greylevel, image analysis",
+        "license": "GPLv3",
+        "license_files": [
+          "LICENSE.md",
+          "AUTHORS.rst"
+        ],
+        "maintainer_email": "Edward Andò <edward.ando@epfl.ch>, Florian Aymanns <florian.aymanns@epfl.ch>",
+        "name": "orientationpy",
+        "package_url": "https://pypi.org/project/orientationpy/",
+        "project_url": "https://pypi.org/project/orientationpy/",
+        "project_urls": {
+          "documentation": "https://readthedocs.org",
+          "homepage": "https://epfl-center-for-imaging.gitlab.io/orientationpy/index.html",
+          "repository": "https://gitlab.com/epfl-center-for-imaging/orientationpy"
+        },
+        "provides_extra": [
+          "test",
+          "examples",
+          "docs",
+          "dev"
+        ],
+        "release_url": "https://pypi.org/project/orientationpy/0.3.1/",
+        "requires_dist": [
+          "matplotlib>=3.1.3",
+          "scipy",
+          "numpy",
+          "numba>=0.57.1",
+          "numba_progress",
+          "pytest; extra == \"test\"",
+          "pytest-cov[all]; extra == \"test\"",
+          "tox; extra == \"test\"",
+          "tifffile; extra == \"examples\"",
+          "pyvista[jupyter]; extra == \"examples\"",
+          "scikit-image; extra == \"examples\"",
+          "orientationpy[examples]; extra == \"docs\"",
+          "sphinx; extra == \"docs\"",
+          "sphinx_rtd_theme; extra == \"docs\"",
+          "sphinx-gallery; extra == \"docs\"",
+          "sphinx_design; extra == \"docs\"",
+          "orientationpy[test]; extra == \"dev\"",
+          "orientationpy[examples]; extra == \"dev\"",
+          "pip-tools; extra == \"dev\"",
+          "twine; extra == \"dev\"",
+          "pre-commit; extra == \"dev\"",
+          "wheel>=0.22; extra == \"dev\"",
+          "setuptools_scm; extra == \"dev\""
+        ],
+        "requires_python": ">=3.7",
+        "summary": "Package for greyscale orientation analysis on 2D and 3D images",
+        "version": "0.3.1",
+        "yanked": false,
+        "releases": [
+          "0.2.0.2",
+          "0.2.0.3",
+          "0.2.0.4",
+          "0.3.0",
+          "0.3.1",
+          "0.3.1a9"
+        ]
+      }
+    },
+    {
+      "url": "https://gitlab.com/epfl-center-for-imaging/orientationpy",
+      "url_type": "gitlab",
+      "retrieved_at": "2026-05-15T00:56:01.828653+00:00",
+      "error": "401 Client Error: Unauthorized for url: https://gitlab.com/api/v4/projects/epfl-center-for-imaging%2Forientationpy"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/orientationpy/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:56:02.728536+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\norientationpy\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\norientationpy\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\norientationpy\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\norientationpy\n:\n<\ntag\n>\n(see\n[orientationpy/tags](https://quay.io/repository/biocontainers/orientationpy?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/orientationpy/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/orientationpy/README.html)"
+    }
+  ]
+}

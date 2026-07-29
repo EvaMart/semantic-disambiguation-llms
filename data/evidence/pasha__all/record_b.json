@@ -1,0 +1,120 @@
+{
+  "case_id": "pasha__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/pasha/cmd/1.0.10",
+    "created_at": "2025-04-02T12:12:07.945668",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:32:25.505725",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/pasha/cmd/1.0.10",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pasha",
+      "type": "cmd",
+      "version": [
+        "1.0.10"
+      ],
+      "label": [
+        "PASHA"
+      ],
+      "links": [],
+      "webpage": [
+        "http://pasha.sourceforge.net/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "It is a parallel short read assembler for large genomes using de Bruijn graphs. Taking advantage of both shared-memory multi-core CPUs and distributed-memory compute clusters, it has demonstrated its potential to perform high-quality de-novo assembly of large genomes in reasonable time with modest computing resources."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://pasha.sourceforge.net/homepage.htm#installation",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://sites.google.com/site/yongchaosoftware/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "De-novo assembly",
+          "uri": "http://edamontology.org/operation_0524"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c829be10e2f3aa0b3b87ec"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/pasha/cmd/1.0.10"
+  },
+  "evidence": [
+    {
+      "url": "http://pasha.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:45:13.135441+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "http://pasha.sourceforge.net/homepage.htm#installation",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:45:15.513974+00:00",
+      "content": "**PASHA**\nis a parallel short read assembler for large genomes using de Bruijn graphs. \nTaking advantage of both shared-memory multi-core CPUs and distributed-memory compute clusters, \nPASHA has demonstrated its potential to perform high-quality de-novo assembly of large genomes \nin reasonable time with modest computing resources. Our evaluation using three small real \npaired-end datasets shows that PASHA is able to produce better assemblies with comparable genome \ncoverage and mis-assembly rates compared to three leading assemblers: Velvet, ABySS and SOAPdenovo. \nMoreover, PASHA achieves the fastest speed for all three datasets on a single CPU. For the human genome, \nPASHA achieves competitive assembly quality with ABySS and is able to complete the assembly in about \n21 hours, which is about 2.38 times faster than ABySS on the same hardware configurations.\n### Other related papers\n### Preparation\nThe algorithm comprises three executable binaries:\n**pasha-kmergen**\n,\n**pasha-pregraph**\nand\n**pasha-graph**\n.\n\tThese three programs are executed in order to perform the assembly. The assembly results are stored in DIRECTORY.\n\tBefore compiling PASHA, you need to install\n[Intel Threading Building Blocks (TBB)](http://threadingbuildingblocks.org/download.php)\nin your system. The header files for Intel TBB and MPI can be modified in the Makefile.\n_NOTE: New GCC versions (from GCC 4.4?) have changed the relative path of the header file \"<ext/hash_fun.h>\" to \"<backward/hash_fun.h>\".\nI have modified the macro \"#define HASH_FUN_H <ext/hash_fun.h>\" in the file \"google/sparsehash/sparseconfig.h\" to \"#define HASH_FUN_H <backward/hash_fun.h>\"\nin order to keep compatible with the new GCC versions. For old versions, users can manually change the macro back._\n### Synopsis\n* **pasha-kmergen**DIRECTORY -fasta in.fasta\n* **pasha-pregraph**DIRECTORY -fasta in.fasta\n* **pasha-graph**DIRECTORY -fastaPaired in_1.fasta in_2.fasta\n### Typical Usage for**PASHA-KMERGEN**\nThis program accepts FASTA and FASTQ input formats to generate k-mers. The following are the typical commands:\n* pasha-kmergen DIRECTORY -fasta in.fasta -k KMER_SIZE\n* pasha-kmergen DIRECTORY -fasta in.fasta -fasta in2.fasta -k KMER_SIZE\n* pasha-kmergen DIRECTORY -fasta in.fasta -fastq in2.fastq -k KMER_SIZE\n* mpirun -np 8 pasha-kmergen DIRECTORY -fasta in.fasta -k KMER_SIZE\n**Note**\n: Since each process of pasha-kmergen uses two threads, we recommend users to use the number of \nprocesses, in a single node, equal to or less than half of the number of CPU cores in that node.\n### Typical Usage for**PASHA-PREGRAPH**\nThis program uses the k-mers generated by pasha-kmergen to build a preliminary de Bruijn graph. This preliminary graph is then simplified by removing tips and low-coverage paths. The following are the typical commands:\n* pasha-pregraph DIRECTORY -fasta in.fasta\n* pasha-pregraph DIRECTORY -fasta in.fasta -fasta in2.fasta\n* pasha-pregraph DIRECTORY -fasta in.fasta -fastq in2.fastq\n* mpirun -np 8 pasha-pregraph DIRECTORY -fasta in.fasta\n**Note**\n: When using multiple MPI processes, the number of processes used by pasha-pregraph must be the same as pasha-kmergen.\n### Typical Usage for**PASHA-GRAPH**\nThis program merges bubbles, generates contigs and performs scaffolding. If the users do not want to perform scaffolding, they must use \"- fasta\" or \"-fastq\" options to specify the input reads. These two options mean that the input reads are considered as single-end reads, even though they are paired-end reads interleaved in single files. The following are the typical commands without the use of scaffolding.\n* pasha-graph DIRECTORY -fasta in.fasta\n* pasha-graph DIRECTORY -fasta in.fasta -fasta in2.fasta\n* pasha-graph DIRECTORY -fasta in.fasta -fastq in2.fastq\n* pasha-graph DIRECTORY -fasta in.fasta -numthreads 4\nIf the uses want to perform scaffolding, they must use \"-fastaPaired\", \"-fastqPaired\", \"-fastaPairedFile\", or \"-fastqPairedFile\" options to specify the input reads. For \"-fastaPaired\" and \"-fastqPaired\" options, the paired-end reads are stored in two separate files, and for \"-fastaPairedFile\" and \"-fastqPairedFile\" options, the paired-end reads are interleaved in a single file. Please note that each option specifies a library, meaning that paired-end reads from a same library must be stored in two separated files or be interleaved in a single file. The following are the typical commands when using scaffolding\n* pasha-graph DIRECTORY -fastaPaired in_1.fasta in_2.fasta\n* pasha-graph DIRECTORY -fastaPaired in_1.fasta in_2.fasta -fastaPaired in2_1.fasta in2_2.fasta\n* pasha-graph DIRECTORY -fastqPaired in_1.fastq in_2.fastq -numthreads 4\n* October 11, 2013 (v1.0.10)fixed a bug in scaffolding problem, which results in 4 instances of array-out-of-bounds accesses, caused by too large limits in for-loops. We thank Lech Nieroda from the University of Cologne to provide a patch for our program.\n* June 20, 2013 (v1.0.9)Fixed a bug in contig scaffolding and made some changes to reduce the mis-assmeby rate of scaffolds.\n* September 01, 2012 (v1.0.6)Fixed a bug when using multiple paired-end libaries with different insert sizes for scaffolding.\n* August 29, 2012 (v1.0.5)Fixed a bug when estimating insert sizes for paired-end reads. This bug can cause the program to crash at times.\n* September 22, 2011 (v1.0.3)adds the support for compressed fasta and fastq formats through the use of zlib to open and to read the input short reads.\nIf any questions or improvements, please feel free to contact\n[Liu, Yongchao](http://yongchao-liu.github.io)\n."
+    }
+  ]
+}

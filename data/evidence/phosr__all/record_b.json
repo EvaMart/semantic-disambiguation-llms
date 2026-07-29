@@ -1,0 +1,240 @@
+{
+  "case_id": "phosr__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-phosr/lib/1.12.0,bioconda_recipes/bioconductor-phosr/lib/1.16.0,bioconductor/phosr/lib/1.17.0,bioconductor/phosr/lib/1.21.0",
+    "data": {
+      "name": "bioconductor-phosr",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.16.0",
+        "1.21.0",
+        "1.17.0",
+        "1.12.0"
+      ],
+      "label": [
+        "bioconductor-phosr",
+        "PhosR"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/bioc/html/PhosR.html",
+        "https://bioconductor.org/packages/3.20/bioc/html/PhosR.html",
+        "https://bioconductor.org/packages/PhosR"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/PhosR/PhosR_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/PhosR_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/PhosR_1.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/PhosR/PhosR_1.16.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/PhosR_1.16.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-phosr/bioconductor-phosr_1.12.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-phosr/bioconductor-phosr_1.16.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/PhosR_1.12.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/PhosR",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/PhosR/PhosR_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/PhosR_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/PhosR_1.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/PhosR/PhosR_1.16.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/PhosR_1.16.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-phosr/bioconductor-phosr_1.12.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-phosr/bioconductor-phosr_1.16.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/PhosR_1.12.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PhosR is a package for the comprenhensive analysis of phosphoproteomic data.  There are two major components to PhosR: processing and downstream analysis.  PhosR consists of various processing tools for phosphoproteomics data including filtering, imputation, normalisation, and functional analysis for inferring active kinases and signalling pathways.",
+        "PhosR is a package for the comprenhensive analysis of phosphoproteomic data. There are two major components to PhosR: processing and downstream analysis. PhosR consists of various processing tools for phosphoproteomics data including filtering, imputation, normalisation, and functional analysis for inferring active kinases and signalling pathways."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "ruv",
+        "r-ggplot2",
+        "R (>= 4.2.0)",
+        "circlize",
+        "grDevices",
+        "r-e1071",
+        "r-dplyr",
+        "methods",
+        "preprocessCore",
+        "r-ggally",
+        "BiocGenerics",
+        "bioconductor-preprocesscore >=1.68.0,<1.69.0",
+        "r-rlang",
+        "bioconductor-pcamethods >=1.94.0,<1.95.0",
+        "bioconductor-limma >=3.62.0,<3.63.0",
+        "bioconductor-biocgenerics >=0.48.0,<0.49.0",
+        "e1071",
+        "reshape2",
+        "ggdendro",
+        "pcaMethods",
+        "r-reshape2",
+        "r-rcolorbrewer",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "utils",
+        "r-igraph",
+        "rlang",
+        "r-ruv",
+        "graphics",
+        "r-dendextend",
+        "bioconductor-biocgenerics >=0.52.0,<0.53.0",
+        "r-ggpubr",
+        "ggplot2",
+        "limma",
+        "r-circlize",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "r-pheatmap",
+        "bioconductor-pcamethods >=1.98.0,<1.99.0",
+        "igraph",
+        "r-stringi",
+        "stats",
+        "r-tidyr",
+        "ggtext",
+        "tidyr",
+        "bioconductor-limma >=3.58.0,<3.59.0",
+        "dendextend",
+        "dplyr",
+        "RColorBrewer",
+        "r-ggtext",
+        "GGally",
+        "ggpubr",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "bioconductor-preprocesscore >=1.64.0,<1.65.0",
+        "r-network",
+        "bioconductor-summarizedexperiment >=1.36.0,<1.37.0",
+        "network",
+        "pheatmap",
+        "stringi",
+        "r-base",
+        "r-ggdendro",
+        "S4Vectors",
+        "SummarizedExperiment"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-phosr/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-phosr/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Pengyi Yang",
+          "email": "pengyi.yang@sydney.edu.au",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Taiyun Kim",
+          "email": "taiyun.kim91@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Hani Jieun Kim",
+          "email": "jieun.kim@sydney.edu.au",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Di Xiao",
+          "email": "di.xiao@sydney.edu.au",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "phosr"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/PhosR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:30:40.880927+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[PhosR](/packages/PhosR/)\n.\n## A set of methods and tools for comprehensive analysis of phosphoproteomics data\n**Bioconductor version:**\n3.18\nPhosR is a package for the comprenhensive analysis of phosphoproteomic data. There are two major components to PhosR: processing and downstream analysis. PhosR consists of various processing tools for phosphoproteomics data including filtering, imputation, normalisation, and functional analysis for inferring active kinases and signalling pathways.\n**Author:**\nPengyi Yang [aut], Taiyun Kim [aut, cre], Hani Jieun Kim [aut]\n**Maintainer:**\nTaiyun Kim <taiyun.kim91 at gmail.com>\n**Citation (from within R, entercitation(\"PhosR\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"PhosR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"PhosR\")\n### Details\nbiocViews\n[Proteomics](../../BiocViews.html#___Proteomics)\n,\n[ResearchField](../../BiocViews.html#___ResearchField)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.12.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (3.5 years)\nLicense\nGPL-3 + file\n[LICENSE](../licenses/PhosR/LICENSE)\nDepends\nR (>= 4.2.0)\nImports\nruv, e1071, dendextend,\n[limma](../../bioc/html/limma.html)\n,\n[pcaMethods](../../bioc/html/pcaMethods.html)\n, stats, RColorBrewer, circlize, dplyr, igraph, pheatmap,\n[preprocessCore](../../bioc/html/preprocessCore.html)\n, tidyr, rlang, graphics, grDevices, utils,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n, methods,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n, ggplot2, GGally, ggdendro, ggpubr, network, reshape2, ggtext, stringi\nSystem Requirements\nURL\n<>\nSee More\nSuggests\ntestthat, knitr, rgl, sna, ClueR, directPA, rmarkdown,\n[org.Rn.eg.db](../../data/annotation/html/org.Rn.eg.db.html)\n,\n[org.Mm.eg.db](../../data/annotation/html/org.Mm.eg.db.html)\n,\n[reactome.db](../../data/annotation/html/reactome.db.html)\n,\n[annotate](../../bioc/html/annotate.html)\n,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n, stringr, calibrate\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/PhosR/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/PhosR.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:30:43.022797+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[PhosR](/packages/PhosR/)\n.\n## A set of methods and tools for comprehensive analysis of phosphoproteomics data\n**Bioconductor version:**\n3.20\nPhosR is a package for the comprenhensive analysis of phosphoproteomic data. There are two major components to PhosR: processing and downstream analysis. PhosR consists of various processing tools for phosphoproteomics data including filtering, imputation, normalisation, and functional analysis for inferring active kinases and signalling pathways.\n**Author:**\nPengyi Yang [aut], Taiyun Kim [aut, cre], Hani Jieun Kim [aut]\n**Maintainer:**\nTaiyun Kim <taiyun.kim91 at gmail.com>\n**Citation (from within R, entercitation(\"PhosR\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"PhosR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"PhosR\")\n### Details\nbiocViews\n[Proteomics](../../BiocViews.html#___Proteomics)\n,\n[ResearchField](../../BiocViews.html#___ResearchField)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.16.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (4.5 years)\nLicense\nGPL-3 + file\n[LICENSE](../licenses/PhosR/LICENSE)\nDepends\nR (>= 4.2.0)\nImports\n[ruv](http://cran.rstudio.com/web/packages/ruv/index.html)\n,\n[e1071](http://cran.rstudio.com/web/packages/e1071/index.html)\n,\n[dendextend](http://cran.rstudio.com/web/packages/dendextend/index.html)\n,\n[limma](../../bioc/html/limma.html)\n,\n[pcaMethods](../../bioc/html/pcaMethods.html)\n, stats,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n,\n[circlize](http://cran.rstudio.com/web/packages/circlize/index.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[igraph](http://cran.rstudio.com/web/packages/igraph/index.html)\n,\n[pheatmap](http://cran.rstudio.com/web/packages/pheatmap/index.html)\n,\n[preprocessCore](../../bioc/html/preprocessCore.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n,\n[rlang](http://cran.rstudio.com/web/packages/rlang/index.html)\n, graphics, grDevices, utils,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n, methods,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[GGally](http://cran.rstudio.com/web/packages/GGally/index.html)\n,\n[ggdendro](http://cran.rstudio.com/web/packages/ggdendro/index.html)\n,\n[ggpubr](http://cran.rstudio.com/web/packages/ggpubr/index.html)\n,\n[network](http://cran.rstudio.com/web/packages/network/index.html)\n,\n[reshape2](http://cran.rstudio.com/web/packages/reshape2/index.html)\n,\n[ggtext](http://cran.rstudio.com/web/packages/ggtext/index.html)\n,\n[stringi](http://cran.rstudio.com/web/packages/stringi/index.html)\nSystem Requirements\nURL\n<>\nSee More\nSuggests\n[testthat](http://cran.rstudio.com/web/packages/testthat/index.html)\n,\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n,\n[rgl](http://cran.rstudio.com/web/packages/rgl/index.html)\n,\n[sna](http://cran.rstudio.com/web/packages/sna/index.html)\n,\n[ClueR](http://cran.rstudio.com/web/packages/ClueR/index.html)\n,\n[directPA](http://cran.rstudio.com/web/packages/directPA/index.html)\n,\n[rmarkdown](http://cran.rstudio.com/web/packages/rmarkdown/index.html)\n,\n[org.Rn.eg.db](../../data/annotation/html/org.Rn.eg.db.html)\n,\n[org.Mm.eg.db](../../data/annotation/html/org.Mm.eg.db.html)\n,\n[reactome.db](../../data/annotation/html/reactome.db.html)\n,\n[annotate](../../bioc/html/annotate.html)\n,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n,\n[stringr](http://cran.rstudio.com/web/packages/stringr/index.html)\n,\n[calibrate](http://cran.rstudio.com/web/packages/calibrate/index.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.20/bioc-LATEST/PhosR/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/PhosR",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:30:45.270830+00:00",
+      "content": "This is the\n**released**\nversion of PhosR; for the devel version, see\n[PhosR](/packages/devel/bioc/html/PhosR.html)\n.\n## A set of methods and tools for comprehensive analysis of phosphoproteomics data\n**Bioconductor version:**\nRelease (3.23)\nPhosR is a package for the comprenhensive analysis of phosphoproteomic data. There are two major components to PhosR: processing and downstream analysis. PhosR consists of various processing tools for phosphoproteomics data including filtering, imputation, normalisation, and functional analysis for inferring active kinases and signalling pathways.\n**Author:**\nPengyi Yang [aut], Di Xiao [aut, cre], Hani Jieun Kim [aut]\n**Maintainer:**\nDi Xiao <di.xiao at sydney.edu.au>\n**Citation (from within R, entercitation(\"PhosR\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"PhosR\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"PhosR\")\n### Details\nbiocViews\n[Proteomics](../../BiocViews.html#___Proteomics)\n,\n[ResearchField](../../BiocViews.html#___ResearchField)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.22.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (5.5 years)\nLicense\nGPL-3 + file\n[LICENSE](../licenses/PhosR/LICENSE)\nDepends\nR (>= 4.2.0)\nImports\n[ruv](http://cran.rstudio.com/web/packages/ruv/index.html)\n,\n[e1071](http://cran.rstudio.com/web/packages/e1071/index.html)\n,\n[dendextend](http://cran.rstudio.com/web/packages/dendextend/index.html)\n,\n[limma](../../bioc/html/limma.html)\n,\n[pcaMethods](../../bioc/html/pcaMethods.html)\n, stats,\n[RColorBrewer](http://cran.rstudio.com/web/packages/RColorBrewer/index.html)\n,\n[circlize](http://cran.rstudio.com/web/packages/circlize/index.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[igraph](http://cran.rstudio.com/web/packages/igraph/index.html)\n,\n[pheatmap](http://cran.rstudio.com/web/packages/pheatmap/index.html)\n,\n[preprocessCore](../../bioc/html/preprocessCore.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n,\n[rlang](http://cran.rstudio.com/web/packages/rlang/index.html)\n, graphics, grDevices, utils,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n, methods,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[BiocGenerics](../../bioc/html/BiocGenerics.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[GGally](http://cran.rstudio.com/web/packages/GGally/index.html)\n,\n[ggdendro](http://cran.rstudio.com/web/packages/ggdendro/index.html)\n,\n[ggpubr](http://cran.rstudio.com/web/packages/ggpubr/index.html)\n,\n[network](http://cran.rstudio.com/web/packages/network/index.html)\n,\n[reshape2](http://cran.rstudio.com/web/packages/reshape2/index.html)\n,\n[ggtext](http://cran.rstudio.com/web/packages/ggtext/index.html)\n,\n[stringi](http://cran.rstudio.com/web/packages/stringi/index.html)\nSystem Requirements\nURL\n<>\nSee More\nSuggests\n[testthat](http://cran.rstudio.com/web/packages/testthat/index.html)\n,\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n,\n[rgl](http://cran.rstudio.com/web/packages/rgl/index.html)\n,\n[sna](http://cran.rstudio.com/web/packages/sna/index.html)\n,\n[ClueR](http://cran.rstudio.com/web/packages/ClueR/index.html)\n,\n[directPA](http://cran.rstudio.com/web/packages/directPA/index.html)\n,\n[rmarkdown](http://cran.rstudio.com/web/packages/rmarkdown/index.html)\n,\n[org.Rn.eg.db](../../data/annotation/html/org.Rn.eg.db.html)\n,\n[org.Mm.eg.db](../../data/annotation/html/org.Mm.eg.db.html)\n,\n[reactome.db](../../data/annotation/html/reactome.db.html)\n,\n[annotate](../../bioc/html/annotate.html)\n,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n,\n[stringr](http://cran.rstudio.com/web/packages/stringr/index.html)\n,\n[calibrate](http://cran.rstudio.com/web/packages/calibrate/index.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\n[SmartPhos](../../bioc/html/SmartPhos.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.23/bioc-LATEST/PhosR/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/PhosR",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T20:30:47.831006+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-phosr/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:30:48.355169+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nphosr\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nphosr\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nphosr\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nphosr\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nphosr\n:\n<\ntag\n>\n(see\n[bioconductor-phosr/tags](https://quay.io/repository/biocontainers/bioconductor-phosr?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-phosr/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-phosr/README.html)"
+    }
+  ]
+}

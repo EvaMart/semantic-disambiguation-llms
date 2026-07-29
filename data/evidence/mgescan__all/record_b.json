@@ -1,0 +1,66 @@
+{
+  "case_id": "mgescan__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/mgescan/cmd/3.0.0,toolshed/mgescan/cmd/3.0.0",
+    "data": {
+      "name": "mgescan",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "3.0.0"
+      ],
+      "label": [
+        "MGEScan"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "MGEScan."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nHow to Run MGEScan\n===================\n\n* Select an input genome data from the select box, and choose a program. Both LTR and nonLTR of MGEScan is default.\n* Click 'Execute' button.\n* MPI will be enabled depending on your system support.\n\nIf you like to have more options to run LTR or nonLTR program, use separated tools on the left panel.\n\nFor example, in LTR > MGEScan-LTR, preprocessing by repeatmasker and setting other variables are available e.g. distance(bp) between LTRs.\n\nOutput\n============\n\nA. MGEScan_LTR:\n\nUpon completion, MGEScan-LTR generates a file \"ltr.out\". This output file has information\nabout clusters and coordinates of LTR retrotransposons identified. Each cluster of LTR\nretrotransposons starts with the head line of \"[cluster_number]---------\", followed by\nthe information of LTR retrotransposons in the cluster. The columns for LTR\nretrotransposons are as follows.\n\n  1. LTR_id: unique id of LTRs identified. It consist of two components, sequence file name and id in the file. For example, chr1_2 is the second LTR retrotransposon in the chr1 file.\n  2. start position of 5’ LTR.\n  3. end position of 5’ LTR.\n  4. start position of 3’ LTR.\n  5. end position of 3’ LTR.\n  6. strand: + or -.\n  7. length of 5’ LTR.\n  8. length of 3’ LTR.\n  9. length of the LTR retrotransposon.\n  10. TSD on the left side of the LTR retotransposons.\n  11. TSD on the right side of the LTR retrotransposons.\n  12. di(tri)nucleotide on the left side of 5’LTR\n  13. di(tri)nucleotide on the right side of 5’LTR\n  14. di(tri)nucleotide on the left side of 3’LTR\n  15. di(tri)nucleotide on the right side of 3’LTR \n\nB. MGEScan_nonLTR:\n   Upon completion, MGEScan-nonLTR generates the directory, \"info\" in the data directory you\n   specified. In this \"info\" directory, two sub-directories (\"full\" and \"validation\") are\n   generated.\n\n   * The \"full\" directory is for storing sequences of elements. Each subdirectory in \"full\"\n   is the name of clade. In each directory of clade, the DNA sequences of nonLTRs identified\n   are listed. Each sequence is in fasta format. The header contains the position\n   information of TEs identified: [genome_file_name]_[start position in the sequence]\n \n   For example, >chr1_333 means that this element start at 333bp in the \"chr1\" file.\n\n   * The \"validation\" directory is for storing Q values. \n   In the files \"en\" and \"rt\", the first column corresponds to the element name and the last column Q value. \n\nLicense\n============\nCopyright 2015.\nYou may redistribute this software under the terms of the GNU General Public License.\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

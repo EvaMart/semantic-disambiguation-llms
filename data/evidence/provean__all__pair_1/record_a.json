@@ -1,0 +1,128 @@
+{
+  "case_id": "provean__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/provean/web/None",
+    "created_at": "2025-04-02T12:17:07.412385",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:43:28.391632",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/provean/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "provean",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "PROVEAN"
+      ],
+      "links": [],
+      "webpage": [
+        "http://provean.jcvi.org/index.php"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A software tool which predicts whether an amino acid substitution or indel has an impact on the biological function of a protein."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://provean.jcvi.org/index.php",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://provean.jcvi.org/contact.php",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein variants",
+          "uri": "http://edamontology.org/topic_3120"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence annotation",
+          "uri": "http://edamontology.org/operation_0361"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation analysis",
+          "uri": "http://edamontology.org/operation_3197"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a1210e2f3aa0b3b8a92"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/provean/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://provean.jcvi.org/index.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:12:48.135228+00:00",
+      "content": "**PROVEAN**\n(\n**Pro**\ntein\n**V**\nariation\n**E**\nffect\n**An**\nalyzer) \nis a software tool which predicts whether an amino acid substitution or indel has an impact on the biological function of a protein.\nPROVEAN is useful for filtering sequence variants to identify nonsynonymous or indel variants that are predicted to be functionally important.\nThe performance of PROVEAN is comparable to popular tools such as SIFT or PolyPhen-2 [1].\n[Read more](/about.php#about_3)\n.\nA fast computation approach to obtain pairwise sequence alignment scores enabled the generation of precomputed PROVEAN predictions for 20 single AA substitutions and a single AA deletion at every amino acid position of all protein sequences in human and mouse [2].\n_This work is funded by the National Institutes of Health [grant number 5R01HG004701-04]._\n**References:**\n* Choi Y, Sims GE, Murphy S, Miller JR, Chan AP (2012)[Predicting the Functional Effect of Amino Acid Substitutions and Indels](http://dx.plos.org/10.1371/journal.pone.0046688)._PLoS ONE_7(10): e46688.\n* Choi Y (2012)[A Fast Computation of Pairwise Sequence Alignment Scores Between a Protein and a Set of Single-Locus Variants of Another Protein](http://doi.acm.org/10.1145/2382936.2382989)._In Proceedings of the ACM Conference on Bioinformatics, Computational Biology and Biomedicine_(BCB '12). ACM, New York, NY, USA, 414-417.(*[This is the author's version of the work](downloads/provean.acmbcb.pdf). It is posted here by permission of ACM for your personal use. Not for redistribution. The definitive version was published in ACM BCB '12.[http://doi.acm.org/10.1145/2382936.2382989](http://doi.acm.org/10.1145/2382936.2382989))\n* Choi Y, Chan AP (2015)[PROVEAN web server: a tool to predict the functional effect of amino acid substitutions and indels](http://bioinformatics.oxfordjournals.org/content/31/16/2745.full)._Bioinformatics_31(16): 2745-2747.\nPROVEAN web server functions are currently using\n[PROVEAN v1.1.3](http://sourceforge.net/projects/provean/)\n.\n[PROVEAN Protein](/seq_submit.php)\nAny species\nThis tool provides\n[PROVEAN](/about.php#about_1)\nprediction for a protein sequence from any organisms. [\n[details](/help.php#protein_how)\n]\n* Input:**A protein sequence from any organism**and amino acid variants of interest.[See example](/help.php#protein_variation_input_format).\n* Output: PROVEAN scores and predictions.[See example](/help.php#protein_variation_output_format).\nPROVEAN Protein Batch\n-\n[Human](/protein_batch_submit.php?species=human)\n-\n[Mouse](/protein_batch_submit.php?species=mouse)\nThis tool provides\n[PROVEAN](/about.php#about_1)\nand\n[SIFT](http://sift.jcvi.org)\npredictions for a list of protein variants. [\n[details](/help.php#protein_batch_how)\n]\n* Input: A list of**protein variants**.[See example](/help.php#protein_batch_input_format).\n* Output: Scores and predictions from PROVEAN and SIFT.[See example](/help.php#protein_batch_output_format).\nPROVEAN Genome Variants\n-\n[Human](/genome_submit_2.php?species=human)\n-\n[Mouse](/genome_submit_2.php?species=mouse)\nThis tool provides\n[PROVEAN](/about.php#about_1)\nand\n[SIFT](http://sift.jcvi.org)\npredictions for a list of genome variants. It is based on the assembly of the species and the Ensembl genome annotation. [\n[details](/help.php#genome_how)\n]\n* Input: A list of**genomic variants**.[See example](/help.php#genome_input_format).\n* Output: Changes at protein level, their scores and predictions from PROVEAN and SIFT, and accessory information (dbSNP rs IDs, gene description, PFAM domain, GO terms, etc.).[See example](/help.php#genome_output_format)."
+    }
+  ]
+}

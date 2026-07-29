@@ -1,0 +1,149 @@
+{
+  "case_id": "trace__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/trace/web/None",
+    "created_at": "2025-04-02T12:59:34.357650",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:15:26.354474",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/trace/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "trace",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "trace"
+      ],
+      "links": [],
+      "webpage": [
+        "https://netbio.bgu.ac.il/trace/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "TRACE (Tissue Risk Assesment of Casuality by Expression) is a tissue-aware machine learning framework enhances the mechanistic understanding and genetic diagnosis of Mendelian and rare diseases."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Rare disease"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://netbio.bgu.ac.il/labwebsite/trace-tutorial/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Esti Yeger-Lotem",
+          "email": "estiyl@bgu.ac.il",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Rare diseases",
+          "uri": "http://edamontology.org/topic_3325"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenomics",
+          "uri": "http://edamontology.org/topic_3173"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant prioritisation",
+          "uri": "http://edamontology.org/operation_3226"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Quantification",
+          "uri": "http://edamontology.org/operation_3799"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c833cc10e2f3aa0b3bb9f2"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/trace/web/None"
+  },
+  "evidence": [
+    {
+      "url": "https://netbio.bgu.ac.il/trace/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:41:42.002954+00:00",
+      "content": "Upload your input Genes with one of the following:"
+    },
+    {
+      "url": "https://netbio.bgu.ac.il/labwebsite/trace-tutorial/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:41:48.781410+00:00",
+      "content": "[To go back to TRACE home page click here.](https://netbio.bgu.ac.il/trace/)\n[Please see our FAQ page.](https://netbio.bgu.ac.il/labwebsite/trace-faq/)\n**TRACE overview**\n****\nThe TRACE webserver takes as input a list of query genes and a tissue, and outputs a TRACE score per query gene the reflects the likelihood that an aberration in that gene could lead to a disease that manifests in the selected tissue\n1\n.\nTRACE is based on a two-layer procedure that employs multiple machine learning methods and results in tissue-specific models\n1\n. Per model, the TRACE scores of genes were precomputed using 10-fold cross validation, as explained in\n1\n. TRACE scores can be used to prioritize the input query genes, with higher scores reflecting higher likelihood.\n**TRACE input**\n****\nUsers should upload query genes and select a tissue model.\nThe query genes can be uploaded in three ways:\nA. A VCF file. VCF files are used in clinical settings, and can be uploaded to facilitate current analytical pipelines. For more details about the format, see\n[https://vcftools.github.io/specs.html](https://vcftools.github.io/specs.html)\n.\nB. Common gene names. Upon typing in a gene name users need to select the correct gene from the menu.\nC. A text file containing a list of query genes. Each line should contain a single common gene name.\nThe tissue model is selected from a menu that includes eight tissue models and two brain sub-region models. The available models are blood, brain (including separate models for cortex and cerebellum), heart, liver, muscle, nerve, skin, and testis. These models represent tissues and brain sub-regions for which at least 60 disease genes that lead to clinical phenotypes in that tissue were curated.\n**TRACE output**\n****\nTRACE reports the TRACE scores of the query genes in the selected tissue model. The report includes a textual table and graphical representations.\nTRACE scores were precomputed per tissue model, as described in\n1\n. TRACE scores range between 0, which means that an aberration in that gene is not likely to lead to a phenotype in the tissue, and 10, which means that an aberration in that gene has a high potential to lead to a phenotype in the tissue.\nThe table reports the TRACE score of each query gene, along with its Ensemble Gene identifier, OMIM entry (if exists), and the rank of its TACE score relative to other query genes (a rank of 100% means top TRACE score in the input gene list).\nTo easily view the scores of the query genes in a different tissue model use the switch at the bottom of the output page.\nThe tabular view includes the following:\nA. Score distribution of the query genes in the selected tissue. Note that you can hover over a point to obtain gene name and score.\nB. A summary of the submitted query.\nC. A gene description tab. Upon selecting a query gene from the table, RefSeq description for that gene will be presented in this tab.\n**References**\n1\nSimonovksy, E. et al. Elucidating the tissue-specific impact of hereditary disease genes through interpretable machine learning models.  (\n_submitted_\n)\n."
+    }
+  ]
+}

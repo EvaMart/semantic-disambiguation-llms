@@ -1,0 +1,183 @@
+{
+  "case_id": "metabcombiner__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-metabcombiner/lib/1.12.0,bioconda_recipes/bioconductor-metabcombiner/lib/1.16.0,bioconductor/metabcombiner/lib/1.17.0,bioconductor/metabcombiner/lib/1.21.0",
+    "data": {
+      "name": "bioconductor-metabcombiner",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.16.0",
+        "1.21.0",
+        "1.17.0",
+        "1.12.0"
+      ],
+      "label": [
+        "metabCombiner",
+        "bioconductor-metabcombiner"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.20/bioc/html/metabCombiner.html",
+        "https://bioconductor.org/packages/metabCombiner",
+        "https://bioconductor.org/packages/3.18/bioc/html/metabCombiner.html"
+      ],
+      "download": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/metabCombiner/metabCombiner_1.12.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-metabcombiner/bioconductor-metabcombiner_1.16.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/metabCombiner/metabCombiner_1.16.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/metabCombiner_1.12.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/metabCombiner_1.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/metabCombiner_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/metabCombiner_1.16.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-metabcombiner/bioconductor-metabcombiner_1.12.0_src_all.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/metabCombiner",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/metabCombiner/metabCombiner_1.12.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-metabcombiner/bioconductor-metabcombiner_1.16.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-metabcombiner/bioconductor-metabcombiner_1.12.0_src_all.tar.gz",
+        "https://bioarchive.galaxyproject.org/metabCombiner_1.12.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/metabCombiner_1.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/metabCombiner_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/metabCombiner_1.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/metabCombiner/metabCombiner_1.16.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This package aligns LC-HRMS metabolomics datasets acquired from biologically similar specimens analyzed under similar, but not necessarily identical, conditions. Peak-picked and simply aligned metabolomics feature tables (consisting of m/z, rt, and per-sample abundance measurements, plus optional identifiers & adduct annotations) are accepted as input. The package outputs a combined table of feature pair alignments, organized into groups of similar m/z, and ranked by a similarity score. Input tables are assumed to be acquired using similar (but not necessarily identical) analytical methods."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "caret",
+        "r-caret",
+        "methods",
+        "r-dplyr >=1.0",
+        "r-rlang",
+        "dplyr (>= 1.0)",
+        "r-mgcv",
+        "utils",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "rlang",
+        "graphics",
+        "R (>= 4.0)",
+        "stats",
+        "tidyr",
+        "r-tidyr",
+        "mgcv",
+        "matrixStats",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "r-matrixstats",
+        "r-base",
+        "S4Vectors"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-metabcombiner/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-metabcombiner/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Hani Habra",
+          "email": "hhabra1@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Alla Karnovsky",
+          "email": "akarnovs@med.umich.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "metabcombiner"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/metabCombiner.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:36:43.453498+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[metabCombiner](/packages/metabCombiner/)\n.\n## Method for Combining LC-MS Metabolomics Feature Measurements\n**Bioconductor version:**\n3.20\nThis package aligns LC-HRMS metabolomics datasets acquired from biologically similar specimens analyzed under similar, but not necessarily identical, conditions. Peak-picked and simply aligned metabolomics feature tables (consisting of m/z, rt, and per-sample abundance measurements, plus optional identifiers & adduct annotations) are accepted as input. The package outputs a combined table of feature pair alignments, organized into groups of similar m/z, and ranked by a similarity score. Input tables are assumed to be acquired using similar (but not necessarily identical) analytical methods.\n**Author:**\nHani Habra [aut, cre], Alla Karnovsky [ths]\n**Maintainer:**\nHani Habra <hhabra1 at gmail.com>\n**Citation (from within R, entercitation(\"metabCombiner\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"metabCombiner\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"metabCombiner\")\nCombine LC-MS Metabolomics Datasets with metabCombiner\n[HTML](../vignettes/metabCombiner/inst/doc/metabCombiner_vignette.html)\n[R Script](../vignettes/metabCombiner/inst/doc/metabCombiner_vignette.R)\nReference Manual\n[PDF](../manuals/metabCombiner/man/metabCombiner.pdf)\nNEWS\n[Text](../news/metabCombiner/NEWS)\n### Details\nbiocViews\n[MassSpectrometry](../../BiocViews.html#___MassSpectrometry)\n,\n[Metabolomics](../../BiocViews.html#___Metabolomics)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.16.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (4.5 years)\nLicense\nGPL-3\nDepends\nR (>= 4.0)\nImports\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n(>= 1.0), methods,\n[mgcv](http://cran.rstudio.com/web/packages/mgcv/index.html)\n,\n[caret](http://cran.rstudio.com/web/packages/caret/index.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, stats, utils,\n[rlang](http://cran.rstudio.com/web/packages/rlang/index.html)\n, graphics,\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\nSystem Requirements\nURL\n<>\nBug Reports\n[https://www.github.com/hhabra/metabCombiner/issues](https://www.github.com/hhabra/metabCombiner/issues)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/metabCombiner",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:36:46.072500+00:00",
+      "content": "This is the\n**released**\nversion of metabCombiner; for the devel version, see\n[metabCombiner](/packages/devel/bioc/html/metabCombiner.html)\n.\n## Method for Combining LC-MS Metabolomics Feature Measurements\n**Bioconductor version:**\nRelease (3.23)\nThis package aligns LC-HRMS metabolomics datasets acquired from biologically similar specimens analyzed under similar, but not necessarily identical, conditions. Peak-picked and simply aligned metabolomics feature tables (consisting of m/z, rt, and per-sample abundance measurements, plus optional identifiers & adduct annotations) are accepted as input. The package outputs a combined table of feature pair alignments, organized into groups of similar m/z, and ranked by a similarity score. Input tables are assumed to be acquired using similar (but not necessarily identical) analytical methods.\n**Author:**\nHani Habra [aut, cre], Alla Karnovsky [ths]\n**Maintainer:**\nHani Habra <hhabra1 at gmail.com>\n**Citation (from within R, entercitation(\"metabCombiner\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"metabCombiner\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"metabCombiner\")\nCombine LC-MS Metabolomics Datasets with metabCombiner\n[HTML](../vignettes/metabCombiner/inst/doc/metabCombiner_vignette.html)\n[R Script](../vignettes/metabCombiner/inst/doc/metabCombiner_vignette.R)\nReference Manual\n[PDF](../manuals/metabCombiner/man/metabCombiner.pdf)\nNEWS\n[Text](../news/metabCombiner/NEWS)\n### Details\nbiocViews\n[MassSpectrometry](../../BiocViews.html#___MassSpectrometry)\n,\n[Metabolomics](../../BiocViews.html#___Metabolomics)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.22.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (5.5 years)\nLicense\nGPL-3\nDepends\nR (>= 4.0)\nImports\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n(>= 1.0), methods,\n[mgcv](http://cran.rstudio.com/web/packages/mgcv/index.html)\n,\n[caret](http://cran.rstudio.com/web/packages/caret/index.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, stats, utils,\n[rlang](http://cran.rstudio.com/web/packages/rlang/index.html)\n, graphics,\n[matrixStats](http://cran.rstudio.com/web/packages/matrixStats/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\nSystem Requirements\nURL\n<>\nBug Reports\n[https://www.github.com/hhabra/metabCombiner/issues](https://www.github.com/hhabra/metabCombiner/issues)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/metabCombiner.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:36:48.588431+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[metabCombiner](/packages/metabCombiner/)\n.\n## Method for Combining LC-MS Metabolomics Feature Measurements\n**Bioconductor version:**\n3.18\nThis package aligns LC-HRMS metabolomics datasets acquired from biologically similar specimens analyzed under similar, but not necessarily identical, conditions. Peak-picked and simply aligned metabolomics feature tables (consisting of m/z, rt, and per-sample abundance measurements, plus optional identifiers & adduct annotations) are accepted as input. The package outputs a combined table of feature pair alignments, organized into groups of similar m/z, and ranked by a similarity score. Input tables are assumed to be acquired using similar (but not necessarily identical) analytical methods.\n**Author:**\nHani Habra [aut, cre], Alla Karnovsky [ths]\n**Maintainer:**\nHani Habra <hhabra1 at gmail.com>\n**Citation (from within R, entercitation(\"metabCombiner\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"metabCombiner\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"metabCombiner\")\nCombine LC-MS Metabolomics Datasets with metabCombiner\n[HTML](../vignettes/metabCombiner/inst/doc/metabCombiner_vignette.html)\n[R Script](../vignettes/metabCombiner/inst/doc/metabCombiner_vignette.R)\nReference Manual\n[PDF](../manuals/metabCombiner/man/metabCombiner.pdf)\nNEWS\n[Text](../news/metabCombiner/NEWS)\n### Details\nbiocViews\n[MassSpectrometry](../../BiocViews.html#___MassSpectrometry)\n,\n[Metabolomics](../../BiocViews.html#___Metabolomics)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.12.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (3.5 years)\nLicense\nGPL-3\nDepends\nR (>= 4.0)\nImports\ndplyr (>= 1.0), methods, mgcv, caret,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, stats, utils, rlang, graphics, matrixStats, tidyr\nSystem Requirements\nURL\n<>\nBug Reports\n[https://www.github.com/hhabra/metabCombiner/issues](https://www.github.com/hhabra/metabCombiner/issues)\nSee More\nSuggests\nknitr, rmarkdown, testthat,\n[BiocStyle](../../bioc/html/BiocStyle.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/metabCombiner/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/metabCombiner",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T18:36:51.239479+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-metabcombiner/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:36:51.762357+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nmetabcombiner\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nmetabcombiner\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nmetabcombiner\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nmetabcombiner\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nmetabcombiner\n:\n<\ntag\n>\n(see\n[bioconductor-metabcombiner/tags](https://quay.io/repository/biocontainers/bioconductor-metabcombiner?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-metabcombiner/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-metabcombiner/README.html)"
+    }
+  ]
+}

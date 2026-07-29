@@ -1,0 +1,134 @@
+{
+  "case_id": "qiime__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/qiime/web/1",
+    "created_at": "2025-04-02T12:27:09.593385",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:48:55.540774",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/qiime/web/1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "qiime",
+      "type": "web",
+      "version": [
+        "1"
+      ],
+      "label": [
+        "QIIME"
+      ],
+      "links": [],
+      "webpage": [
+        "http://qiime.org/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Open-source bioinformatics pipeline for performing microbiome analysis from raw DNA sequencing data. The pipeline is designed to take users from raw sequencing data generated on the Illumina or other platforms through publication quality graphics and statistics. This includes demultiplexing and quality filtering, OTU picking, taxonomic assignment, and phylogenetic reconstruction, and diversity analyses and visualizations."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://qiime.org/tutorials/index.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": "http://qiime.org/",
+          "content": null
+        },
+        {
+          "type": "tutorial",
+          "url": "http://qiime.org/tutorials/index.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "unimelb.edu.au",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Australia",
+          "email": "gavin.huttley@anu.edu.au",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Biology",
+          "uri": "http://edamontology.org/topic_3070"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a471d3b8acd1a2f9b583"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/qiime/web/1"
+  },
+  "evidence": [
+    {
+      "url": "http://qiime.org/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:46:13.520459+00:00",
+      "content": "# QIIME™ has been succeeded by[QIIME 2](https://qiime2.org)™\nAs of 1 January 2018,\n[QIIME 2](https://qiime2.org)\nhas succeeded QIIME 1. Refer to\n[https://qiime2.org](https://qiime2.org)\nto learn how to install and start using QIIME 2.\nQIIME 1 is no longer officially supported; development and support efforts are focused entirely on QIIME 2. Background on the transition is\n[here](https://qiime.wordpress.com/2018/01/03/qiime-2-has-succeeded-qiime-1/)\n.\nIf you're just getting started with QIIME, you should learn\n[QIIME 2](https://qiime2.org)\n, not QIIME 1. QIIME 1 is outdated, and QIIME 2 contains many improvements to analytic functionality, is easier to install, and is easier to use.\n**Citing QIIME 2?**\nIf you used QIIME 2 in your work, cite Bolyen E, Rideout JR, Dillon MR, Bokulich, NA, et al. Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2.\n_Nature Biotechnology_\n. 2019;37(8):852-857. DOI:\n[10.1038/s41587-019-0209-9](https://doi.org/10.1038/s41587-019-0209-9)\n.\n# Where to find QIIME 1 archives\nThe original QIIME 1 source code, full repository history, and documentation website are preserved across three independent public archives. The sections below are organized by what you're looking for.\n## Looking to cite QIIME 1?\nCite the QIIME 1 publication in Nature Methods:\n* Caporaso JG, Kuczynski J, Stombaugh J, et al. QIIME allows analysis of high-throughput community sequencing data._Nature Methods_. 2010;7(5):335-336. DOI:[10.1038/nmeth.f.303](https://doi.org/10.1038/nmeth.f.303)\n## Looking for the QIIME 1 source code (release 1.9.1)?\nThe official archived release is on Zenodo with a permanent DOI:\n* DOI:[10.5281/zenodo.18036](https://doi.org/10.5281/zenodo.18036)\n* Contents:qiime-1.9.1.zip— full source tarball including theqiime/Python package,scripts/,tests/,examples/,doc/(Sphinx source for the documentation),COPYING.txt, andChangeLog.md.\n## Looking for the full git history of QIIME 1?\nThe\nbiocore/qiime\nrepository — including all releases (1.3.0 through 1.9.1), tags, branches, the full commit history from 2009 through the final commit in January 2018, and post-1.9.1 documentation updates that were never tagged as a release — is preserved by Software Heritage:\n* Archive page:[archive.softwareheritage.org → biocore/qiime](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/biocore/qiime)\n* Each commit has a permanent SWHID identifier that can be cited directly. Use this when you need to reference a specific commit, examine history, or verify provenance.\n## Looking for the QIIME 1 documentation website as it appeared at qiime.org?\nThe Internet Archive's Wayback Machine has captures of the live site spanning multiple years:\n* [web.archive.org → qiime.org](https://web.archive.org/web/*/qiime.org)\n* Use this to browse the documentation, tutorials, install instructions, and version-specific docs as they were originally rendered. The underlying Sphinx source for the same content is indoc/within the Zenodo deposit and the Software Heritage archive.\nThe successor project,\n[QIIME 2](https://qiime2.org)\n, is at\n[https://qiime2.org](https://qiime2.org)\nand is actively maintained."
+    },
+    {
+      "url": "http://qiime.org/tutorials/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:46:15.335579+00:00",
+      "content": "# QIIME™ has been succeeded by[QIIME 2](https://qiime2.org)™\nAs of 1 January 2018,\n[QIIME 2](https://qiime2.org)\nhas succeeded QIIME 1. Refer to\n[https://qiime2.org](https://qiime2.org)\nto learn how to install and start using QIIME 2.\nQIIME 1 is no longer officially supported; development and support efforts are focused entirely on QIIME 2. Background on the transition is\n[here](https://qiime.wordpress.com/2018/01/03/qiime-2-has-succeeded-qiime-1/)\n.\nIf you're just getting started with QIIME, you should learn\n[QIIME 2](https://qiime2.org)\n, not QIIME 1. QIIME 1 is outdated, and QIIME 2 contains many improvements to analytic functionality, is easier to install, and is easier to use.\n**Citing QIIME 2?**\nIf you used QIIME 2 in your work, cite Bolyen E, Rideout JR, Dillon MR, Bokulich, NA, et al. Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2.\n_Nature Biotechnology_\n. 2019;37(8):852-857. DOI:\n[10.1038/s41587-019-0209-9](https://doi.org/10.1038/s41587-019-0209-9)\n.\n# Where to find QIIME 1 archives\nThe original QIIME 1 source code, full repository history, and documentation website are preserved across three independent public archives. The sections below are organized by what you're looking for.\n## Looking to cite QIIME 1?\nCite the QIIME 1 publication in Nature Methods:\n* Caporaso JG, Kuczynski J, Stombaugh J, et al. QIIME allows analysis of high-throughput community sequencing data._Nature Methods_. 2010;7(5):335-336. DOI:[10.1038/nmeth.f.303](https://doi.org/10.1038/nmeth.f.303)\n## Looking for the QIIME 1 source code (release 1.9.1)?\nThe official archived release is on Zenodo with a permanent DOI:\n* DOI:[10.5281/zenodo.18036](https://doi.org/10.5281/zenodo.18036)\n* Contents:qiime-1.9.1.zip— full source tarball including theqiime/Python package,scripts/,tests/,examples/,doc/(Sphinx source for the documentation),COPYING.txt, andChangeLog.md.\n## Looking for the full git history of QIIME 1?\nThe\nbiocore/qiime\nrepository — including all releases (1.3.0 through 1.9.1), tags, branches, the full commit history from 2009 through the final commit in January 2018, and post-1.9.1 documentation updates that were never tagged as a release — is preserved by Software Heritage:\n* Archive page:[archive.softwareheritage.org → biocore/qiime](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/biocore/qiime)\n* Each commit has a permanent SWHID identifier that can be cited directly. Use this when you need to reference a specific commit, examine history, or verify provenance.\n## Looking for the QIIME 1 documentation website as it appeared at qiime.org?\nThe Internet Archive's Wayback Machine has captures of the live site spanning multiple years:\n* [web.archive.org → qiime.org](https://web.archive.org/web/*/qiime.org)\n* Use this to browse the documentation, tutorials, install instructions, and version-specific docs as they were originally rendered. The underlying Sphinx source for the same content is indoc/within the Zenodo deposit and the Software Heritage archive.\nThe successor project,\n[QIIME 2](https://qiime2.org)\n, is at\n[https://qiime2.org](https://qiime2.org)\nand is actively maintained."
+    }
+  ]
+}

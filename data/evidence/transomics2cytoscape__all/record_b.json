@@ -1,0 +1,178 @@
+{
+  "case_id": "transomics2cytoscape__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-transomics2cytoscape/lib/1.12.0,bioconda_recipes/bioconductor-transomics2cytoscape/lib/1.16.0,bioconductor/transomics2cytoscape/lib/1.17.0,bioconductor/transomics2cytoscape/lib/1.21.0",
+    "data": {
+      "name": "bioconductor-transomics2cytoscape",
+      "type": [
+        "lib"
+      ],
+      "version": [
+        "1.16.0",
+        "1.21.0",
+        "1.17.0",
+        "1.12.0"
+      ],
+      "label": [
+        "transomics2cytoscape",
+        "bioconductor-transomics2cytoscape"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.20/bioc/html/transomics2cytoscape.html",
+        "https://bioconductor.org/packages/transomics2cytoscape",
+        "https://bioconductor.org/packages/3.18/bioc/html/transomics2cytoscape.html"
+      ],
+      "download": [
+        "https://depot.galaxyproject.org/software/bioconductor-transomics2cytoscape/bioconductor-transomics2cytoscape_1.16.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/transomics2cytoscape/transomics2cytoscape_1.12.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/transomics2cytoscape_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/transomics2cytoscape/transomics2cytoscape_1.16.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/transomics2cytoscape_1.16.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-transomics2cytoscape/bioconductor-transomics2cytoscape_1.12.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/transomics2cytoscape_1.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/transomics2cytoscape_1.12.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/transomics2cytoscape",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://depot.galaxyproject.org/software/bioconductor-transomics2cytoscape/bioconductor-transomics2cytoscape_1.16.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/transomics2cytoscape/transomics2cytoscape_1.12.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/transomics2cytoscape_1.12.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/transomics2cytoscape/transomics2cytoscape_1.16.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/transomics2cytoscape_1.16.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-transomics2cytoscape/bioconductor-transomics2cytoscape_1.12.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/transomics2cytoscape_1.16.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/transomics2cytoscape_1.12.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes",
+        "bioconductor"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Transomics2cytoscape generates a file for 3D transomics visualization by providing input that specifies the IDs of multiple KEGG pathway layers, their corresponding Z-axis heights, and an input that represents the edges between the pathway layers.  The edges are used, for example, to describe the relationships between kinase on a pathway and enzyme on another pathway.  This package automates creation of a transomics network as shown in the figure in Yugi.2014 (https://doi.org/10.1016/j.celrep.2014.07.021) using Cytoscape automation (https://doi.org/10.1186/s13059-019-1758-4).",
+        "Transomics2cytoscape generates a file for 3D transomics visualization by providing input that specifies the IDs of multiple KEGG pathway layers, their corresponding Z-axis heights, and an input that represents the edges between the pathway layers. The edges are used, for example, to describe the relationships between kinase on a pathway and enzyme on another pathway. This package automates creation of a transomics network as shown in the figure in Yugi.2014 (https://doi.org/10.1016/j.celrep.2014.07.021) using Cytoscape automation (https://doi.org/10.1186/s13059-019-1758-4)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "RCy3",
+        "tibble",
+        "bioconductor-keggrest >=1.42.0,<1.43.0",
+        "bioconductor-rcy3 >=2.26.0,<2.27.0",
+        "r-pbapply",
+        "r-dplyr",
+        "KEGGREST",
+        "r-purrr",
+        "pbapply",
+        "r-tibble",
+        "r-base",
+        "purrr",
+        "bioconductor-keggrest >=1.46.0,<1.47.0",
+        "bioconductor-rcy3 >=2.22.0,<2.23.0",
+        "dplyr"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-transomics2cytoscape/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-transomics2cytoscape/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Kozo Nishida",
+          "email": "kozo.nishida@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0001-8501-7319"
+        },
+        {
+          "type": "Person",
+          "name": "Katsuyuki Yugi",
+          "email": "katsuyuki.yugi@riken.jp",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0002-2046-4289"
+        }
+      ],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "transomics2cytoscape"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/transomics2cytoscape.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:52.240456+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[transomics2cytoscape](/packages/transomics2cytoscape/)\n.\n## A tool set for 3D Trans-Omic network visualization with Cytoscape\n**Bioconductor version:**\n3.20\ntransomics2cytoscape generates a file for 3D transomics visualization by providing input that specifies the IDs of multiple KEGG pathway layers, their corresponding Z-axis heights, and an input that represents the edges between the pathway layers. The edges are used, for example, to describe the relationships between kinase on a pathway and enzyme on another pathway. This package automates creation of a transomics network as shown in the figure in Yugi.2014 (https://doi.org/10.1016/j.celrep.2014.07.021) using Cytoscape automation (https://doi.org/10.1186/s13059-019-1758-4).\n**Author:**\nKozo Nishida [aut, cre]\n[ORCID: 0000-0001-8501-7319](https://orcid.org/0000-0001-8501-7319)\n, Katsuyuki Yugi [aut]\n[ORCID: 0000-0002-2046-4289](https://orcid.org/0000-0002-2046-4289)\n**Maintainer:**\nKozo Nishida <kozo.nishida at gmail.com>\n**Citation (from within R, entercitation(\"transomics2cytoscape\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"transomics2cytoscape\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"transomics2cytoscape\")\n### Details\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/transomics2cytoscape",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:54.501365+00:00",
+      "content": "This is the\n**released**\nversion of transomics2cytoscape; for the devel version, see\n[transomics2cytoscape](/packages/devel/bioc/html/transomics2cytoscape.html)\n.\n## A tool set for 3D Trans-Omic network visualization with Cytoscape\n**Bioconductor version:**\nRelease (3.23)\ntransomics2cytoscape generates a file for 3D transomics visualization by providing input that specifies the IDs of multiple KEGG pathway layers, their corresponding Z-axis heights, and an input that represents the edges between the pathway layers. The edges are used, for example, to describe the relationships between kinase on a pathway and enzyme on another pathway. This package automates creation of a transomics network as shown in the figure in Yugi.2014 (https://doi.org/10.1016/j.celrep.2014.07.021) using Cytoscape automation (https://doi.org/10.1186/s13059-019-1758-4).\n**Author:**\nKozo Nishida [aut, cre]\n[ORCID: 0000-0001-8501-7319](https://orcid.org/0000-0001-8501-7319)\n, Katsuyuki Yugi [aut]\n[ORCID: 0000-0002-2046-4289](https://orcid.org/0000-0002-2046-4289)\n**Maintainer:**\nKozo Nishida <kozo.nishida at gmail.com>\n**Citation (from within R, entercitation(\"transomics2cytoscape\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"transomics2cytoscape\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"transomics2cytoscape\")\n### Details\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/transomics2cytoscape.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:56.782117+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[transomics2cytoscape](/packages/transomics2cytoscape/)\n.\n## A tool set for 3D Trans-Omic network visualization with Cytoscape\n**Bioconductor version:**\n3.18\ntransomics2cytoscape generates a file for 3D transomics visualization by providing input that specifies the IDs of multiple KEGG pathway layers, their corresponding Z-axis heights, and an input that represents the edges between the pathway layers. The edges are used, for example, to describe the relationships between kinase on a pathway and enzyme on another pathway. This package automates creation of a transomics network as shown in the figure in Yugi.2014 (https://doi.org/10.1016/j.celrep.2014.07.021) using Cytoscape automation (https://doi.org/10.1186/s13059-019-1758-4).\n**Author:**\nKozo Nishida [aut, cre]\n<https://orcid.org/0000-0001-8501-7319>\n, Katsuyuki Yugi [aut]\n<https://orcid.org/0000-0002-2046-4289>\n**Maintainer:**\nKozo Nishida <kozo.nishida at gmail.com>\n**Citation (from within R, entercitation(\"transomics2cytoscape\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"transomics2cytoscape\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"transomics2cytoscape\")\n### Details\nbiocViews\n[DataImport](../../BiocViews.html#___DataImport)\n,\n[KEGG](../../BiocViews.html#___KEGG)\n,\n[Network](../../BiocViews.html#___Network)\n,\n[Pathways](../../BiocViews.html#___Pathways)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.12.0\nIn Bioconductor since\nBioC 3.12 (R-4.0) (3.5 years)\nLicense\nArtistic-2.0\nDepends\nImports\n[RCy3](../../bioc/html/RCy3.html)\n,\n[KEGGREST](../../bioc/html/KEGGREST.html)\n, dplyr, purrr, tibble, pbapply\nSystem Requirements\nCytoscape >= 3.10.0\nURL\n<>\nSee More\nSuggests\ntestthat, roxygen2, knitr,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n, rmarkdown\nLinking To\nEnhances\nDepends On Me\nImports Me\nSuggests Me\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/transomics2cytoscape/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/transomics2cytoscape",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T19:35:59.205280+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-transomics2cytoscape/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:35:59.732991+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\ntransomics2cytoscape\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\ntransomics2cytoscape\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\ntransomics2cytoscape\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\ntransomics2cytoscape\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\ntransomics2cytoscape\n:\n<\ntag\n>\n(see\n[bioconductor-transomics2cytoscape/tags](https://quay.io/repository/biocontainers/bioconductor-transomics2cytoscape?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-transomics2cytoscape/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-transomics2cytoscape/README.html)"
+    }
+  ]
+}

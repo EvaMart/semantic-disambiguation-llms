@@ -1,0 +1,66 @@
+{
+  "case_id": "footprint__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/footprint/cmd/1.0.0,toolshed/footprint/cmd/1.0.0",
+    "data": {
+      "name": "footprint",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.0"
+      ],
+      "label": [
+        "footprint"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": ".. class:: infomark\n\n**Purpose**\n\nThis is a pipeline to find transcription factor footprints in ATAC-seq or DNase-seq data.\n\n-----\n\n.. class:: infomark\n\n**Inputs**\n\nalignment bam file\n * A bam file from the ATAC-seq or DNase-seq experiment.\n\nchromosome length\n * A tab delimited file with 2 columns.\n * The first column is the chromosome name and the second column is the chromosome length for the appropriate organism and genome build.\n * Example: chr1    10000000\n\ncoordinates of motif\n * A 6-column bed file with the coordinates of motif matches (eg resulting from scanning the genome with a PWM) for the transcription factor of interest.\n * The 6 columns should contain chromosome, start coordinate, end coordinate, name, score and strand information in this order. The coordinates should be closed (1-based).\n * Example: chr1    24782   24800   .       11.60   -\n * There should not be any additional columns.\n\ntranscription factor\n * The name of the transcription factor of interest supplied by the user, e.g. CTCF.\n\ncleavage/transposition bias\n * The cleavage/transposition bias of the different protocols, for all 6-mers.\n * Provided `options`_: ATAC, DNase double hit or DNase single hit protocols.\n\n .. _options: https://ohlerlab.mdc-berlin.de/software/Reproducible_footprinting_139/\n\ncoordinates of ChIP-seq peaks\n * A file with the coordinates of the ChIP-seq peaks for the transcription factor of interest.\n * The format is flexible as long as the first 3 columns (chromosome, start coordinate, end coordinate) are present.\n * Example: chr1    237622  237882\n\nnumber of components\n * Total number of footprint and background components that should be learned from the data.\n * Options are 2 (1 fp and 1 bg) and 3 (2 fp and 1 bg) components.\n\nbackground components\n * The mode of initialization for the background component. Options are \"Flat\" or \"Seq\".\n * Choosing \"Flat\" initializes this component as a uniform distribution.\n * Choosing \"Seq\" initializes it as the signal profile that would be expected solely due to the protocol bias (given by the cleavage/transposition bias file).\n\nfixed background component\n * Whether the background component should be kept fixed.\n * Options are TRUE or FALSE.\n * Setting \"TRUE\" keeps this component fixed, whereas setting \"FALSE\" lets it be reestimated during training.\n * In general, if the background is estimated from bias (option \"Seq\"), it is recommended to keep it fixed.\n\n-----\n\n.. class:: infomark\n\n**Outputs**\n\nresults\n * The results of the footprinting analysis.\n * The first 6 columns harbor the motif information (identical to the 'coordinates of motif').\n * The 7th column has the footprint score (log-odds of footprint versus background) for each motif instance.\n * The following columns show the probabilities for the individual footprint and background components.\n\nparameters\n * Gives the trained parameters for the footprint and background components.\n * It includes as many lines as components (eg the first line has the parameters for the first component).\n\nplot 1\n * A plot with two panels, showing the initial components above and the final trained components below.\n * The plotted values for the final components are given in the 'parameters' output file explained above.\n\nplot 2\n * A plot only with the final trained components.\n * In a model where 2 components are used, this plot is identical to the bottom panel in plot1.\n * When 3 components are used, this plot shows the weighted average of the 2 footprint components as the final footprint profile.\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79439d3b8acd1a2f9b2f9"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

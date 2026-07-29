@@ -1,0 +1,852 @@
+{
+  "case_id": "sesame__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-sesamedata/lib/1.20.0,bioconda_recipes/bioconductor-sesamedata/lib/1.24.0,bioconda_recipes/bioconductor-sesame/lib/1.20.0,bioconda_recipes/bioconductor-sesame/lib/1.24.0,github/sesame/None/None,bioconductor/sesame/lib/1.25.3,bioconductor/sesame/lib/1.29.5,bioconductor/sesamedata/lib/1.25.0,bioconductor/sesamedata/lib/1.29.10,biotools/mliftover/undefined/None",
+    "data": {
+      "name": "bioconductor-sesamedata",
+      "type": [
+        "lib",
+        "undefined"
+      ],
+      "version": [
+        "1.25.3",
+        "1.20.0",
+        "1.29.10",
+        "1.25.0",
+        "None",
+        "1.29.5",
+        "1.24.0"
+      ],
+      "label": [
+        "sesame",
+        "sesameData",
+        "SeSAMe",
+        "bioconductor-sesamedata",
+        "bioconductor-sesame"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioconductor.org/packages/3.18/data/experiment/html/sesameData.html",
+        "https://bioconductor.org/packages/3.20/data/experiment/html/sesameData.html",
+        "https://bioconductor.org/packages/3.18/bioc/html/sesame.html",
+        "https://bioconductor.org/packages/release/bioc/html/sesame.html",
+        "https://bioconductor.org/packages/3.20/bioc/html/sesame.html",
+        "https://github.com/zwdzwd/sesame"
+      ],
+      "download": [
+        "https://bioarchive.galaxyproject.org/sesameData_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/sesameData/sesameData_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/sesame_1.24.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-sesamedata/bioconductor-sesamedata_1.24.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/sesame_1.20.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/sesame/sesame_1.20.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/sesameData_1.20.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/sesameData/sesameData_1.20.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/data/experiment/src/contrib/sesameData_1.20.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-sesame/bioconductor-sesame_1.20.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/sesame/sesame_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/data/experiment/src/contrib/sesameData_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/sesame_1.20.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-sesamedata/bioconductor-sesamedata_1.20.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-sesame/bioconductor-sesame_1.24.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/sesame_1.24.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/zwdzwd/sesame",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://git.bioconductor.org/packages/sesame",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://git.bioconductor.org/packages/sesameData",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/sesameData/sesameData_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/sesame_1.24.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-sesamedata/bioconductor-sesamedata_1.24.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/sesame_1.20.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/sesame/sesame_1.20.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/sesameData_1.20.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-sesame/bioconductor-sesame_1.20.0_src_all.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-sesamedata/bioconductor-sesamedata_1.20.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/sesameData/sesameData_1.20.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/data/experiment/src/contrib/sesameData_1.20.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/sesameData_1.24.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/data/experiment/src/contrib/sesameData_1.24.0.tar.gz",
+        "https://bioarchive.galaxyproject.org/sesame_1.20.0.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/Archive/sesame/sesame_1.24.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-sesame/bioconductor-sesame_1.24.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.20/bioc/src/contrib/sesame_1.24.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Provides supporting annotation and test data for SeSAMe package. This includes chip tango addresses, mapping information, performance annotation, and trained predictor for Infinium array data. This package provides user access to essential annotation data for working with many generations of the Infinium DNA methylation array. Currently we support human array (HM27, HM450, EPIC), mouse array (MM285) and the HorvathMethylChip40 (Mammal40) array.",
+        "Tools For analyzing Illumina Infinium DNA methylation arrays. SeSAMe provides utilities to support analyses of multiple generations of Infinium DNA methylation BeadChips, including preprocessing, quality control, visualization and inference. SeSAMe features accurate detection calling, intelligent inference of ethnicity, sex and advanced quality control routines.",
+        "Provides supporting annotation and test data for SeSAMe package. This includes chip tango addresses, mapping information, performance annotation, and trained predictor for Infinium array data. This package provides user access to essential annotation data for working with many generations of the Infinium DNA methylation array. Current we support human array (HM27, HM450, EPIC), mouse array (MM285) and the HorvathMethylChip40 (Mammal40) array.",
+        "SeSAMe is an R package for analyzing Illumina Infinium DNA methylation arrays, providing utilities for preprocessing, quality control, and inference. It facilitates data integration across different Infinium platforms and is actively maintained.",
+        "🍪 SEnsible Step-wise Analysis of DNA MEthylation BeadChips."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "bioconductor-data-packages >=20241103",
+        "r-ggplot2",
+        "R (>= 4.2.0)",
+        "BiocParallel",
+        "SummarizedExperiment (>= 1.39.1)",
+        "stringr",
+        "bioconductor-data-packages >=20231203",
+        "AnnotationHub",
+        "r-dplyr",
+        "r-stringr",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "R (>= 4.5.0)",
+        "methods",
+        "preprocessCore",
+        "grid",
+        "bioconductor-annotationhub >=3.14.0,<3.15.0",
+        "wheatmap (>= 0.2.0)",
+        "bioconductor-genomeinfodb >=1.38.0,<1.39.0",
+        "bioconductor-preprocesscore >=1.68.0,<1.69.0",
+        "curl",
+        "GenomicRanges (>= 1.61.1)",
+        "bioconductor-iranges >=2.40.0,<2.41.0",
+        "GenomeInfoDb",
+        "reshape2",
+        "R (>= 4.3.0)",
+        "bioconductor-genomicranges >=1.58.0,<1.59.0",
+        "r-tibble",
+        "r-wheatmap >=0.2.0",
+        "r-mass",
+        "r-reshape2",
+        "bioconductor-experimenthub >=2.14.0,<2.15.0",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "bioconductor-biocparallel >=1.40.0,<1.41.0",
+        "utils",
+        "graphics",
+        "bioconductor-illuminaio >=0.44.0,<0.45.0",
+        "bioconductor-annotationhub >=3.10.0,<3.11.0",
+        "BiocFileCache",
+        "bioconductor-sesamedata >=1.20.0,<1.21.0",
+        "MASS",
+        "ggplot2",
+        "tibble",
+        "bioconductor-summarizedexperiment >=1.32.0,<1.33.0",
+        "ExperimentHub",
+        "bioconductor-biocfilecache >=2.14.0,<2.15.0",
+        "stats",
+        "GenomicRanges",
+        "IRanges",
+        "bioconductor-genomicranges >=1.54.0,<1.55.0",
+        "dplyr",
+        "bioconductor-sesamedata >=1.24.0,<1.25.0",
+        "sesameData",
+        "bioconductor-s4vectors >=0.44.0,<0.45.0",
+        "bioconductor-preprocesscore >=1.64.0,<1.65.0",
+        "bioconductor-summarizedexperiment >=1.36.0,<1.37.0",
+        "bioconductor-biocparallel >=1.36.0,<1.37.0",
+        "r-readr",
+        "bioconductor-experimenthub >=2.10.0,<2.11.0",
+        "readr",
+        "Seqinfo",
+        "r-base",
+        "bioconductor-genomeinfodb >=1.42.0,<1.43.0",
+        "S4Vectors",
+        "SummarizedExperiment",
+        "bioconductor-biocfilecache >=2.10.0,<2.11.0"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-sesamedata/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-sesamedata/README.html",
+          "content": null
+        },
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-sesame/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-sesame/README.html",
+          "content": null
+        },
+        {
+          "type": "license",
+          "url": "https://github.com/zwdzwd/sesame/blob/main/LICENSE.md",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/zwdzwd/sesame/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Artistic-2.0",
+          "url": null
+        },
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "Other",
+          "url": "http://choosealicense.com/licenses/other/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Wanding Zhou",
+          "email": "zhouwanding@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0001-9126-1932"
+        },
+        {
+          "type": "Person",
+          "name": "A Wokaty",
+          "email": "andres.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hervé Pagès",
+          "email": "hpages.on.github@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "J Wokaty",
+          "email": "jennifer.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Karl Trygve Kalleberg",
+          "email": "karltk@agelabs.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Wubin Ding",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "David Goldberg",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Ethan Moyer",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Bret Barnes",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Timothy Triche",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": null,
+          "name": "Hui Shen",
+          "email": "Hui.Shen@vai.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "",
+          "term": "dna-methylation",
+          "uri": "https://github.com/topics/dna-methylation"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioinformatics",
+          "uri": "https://github.com/topics/bioinformatics"
+        },
+        {
+          "vocabulary": "",
+          "term": "microarray",
+          "uri": "https://github.com/topics/microarray"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Epigenetics",
+          "uri": "http://edamontology.org/topic_3295"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Microarray experiment",
+          "uri": "http://edamontology.org/topic_3518"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "DNA",
+          "uri": "http://edamontology.org/topic_0654"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Probes and primers",
+          "uri": "http://edamontology.org/topic_0632"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Imputation",
+          "uri": "http://edamontology.org/operation_3557"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Validation",
+          "uri": "http://edamontology.org/operation_2428"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene methylation analysis",
+          "uri": "http://edamontology.org/operation_3207"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "699c6dc54393fdfaf890c12d"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "bioconductor-sesame",
+        "mliftover",
+        "sesame",
+        "sesamedata"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/data/experiment/html/sesameData.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:32.945202+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[sesameData](/packages/sesameData/)\n.\n## Supporting Data for SeSAMe Package\n**Bioconductor version:**\n3.18\nProvides supporting annotation and test data for SeSAMe package. This includes chip tango addresses, mapping information, performance annotation, and trained predictor for Infinium array data. This package provides user access to essential annotation data for working with many generations of the Infinium DNA methylation array. Current we support human array (HM27, HM450, EPIC), mouse array (MM285) and the HorvathMethylChip40 (Mammal40) array.\n**Author:**\nWanding Zhou [aut, cre]\n<https://orcid.org/0000-0001-9126-1932>\n, Hui Shen [aut], Timothy Triche [ctb]\n**Maintainer:**\nWanding Zhou <zhouwanding at gmail.com>\n**Citation (from within R, entercitation(\"sesameData\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"sesameData\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"sesameData\")\n### Details\nbiocViews\n[ExperimentData](../../../BiocViews.html#___ExperimentData)\n,\n[ExperimentHub](../../../BiocViews.html#___ExperimentHub)\n,\n[Genome](../../../BiocViews.html#___Genome)\n,\n[MethylationArrayData](../../../BiocViews.html#___MethylationArrayData)\n,\n[MicroarrayData](../../../BiocViews.html#___MicroarrayData)\nVersion\n1.20.0\nLicense\nArtistic-2.0\nDepends\nR (>= 4.2.0),\n[ExperimentHub](../../../bioc/html/ExperimentHub.html)\n,\n[AnnotationHub](../../../bioc/html/AnnotationHub.html)\nImports\nutils, readr, stringr,\n[GenomicRanges](../../../bioc/html/GenomicRanges.html)\n,\n[S4Vectors](../../../bioc/html/S4Vectors.html)\n,\n[IRanges](../../../bioc/html/IRanges.html)\n,\n[GenomeInfoDb](../../../bioc/html/GenomeInfoDb.html)\nSystem Requirements\nURL\n<>\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/data/experiment/html/sesameData.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:35.140988+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[sesameData](/packages/sesameData/)\n.\n## Supporting Data for SeSAMe Package\n**Bioconductor version:**\n3.20\nProvides supporting annotation and test data for SeSAMe package. This includes chip tango addresses, mapping information, performance annotation, and trained predictor for Infinium array data. This package provides user access to essential annotation data for working with many generations of the Infinium DNA methylation array. Current we support human array (HM27, HM450, EPIC), mouse array (MM285) and the HorvathMethylChip40 (Mammal40) array.\n**Author:**\nWanding Zhou [aut, cre]\n[ORCID: 0000-0001-9126-1932](https://orcid.org/0000-0001-9126-1932)\n, Hui Shen [aut], Timothy Triche [ctb]\n**Maintainer:**\nWanding Zhou <zhouwanding at gmail.com>\n**Citation (from within R, entercitation(\"sesameData\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"sesameData\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"sesameData\")\n### Details\nbiocViews\n[ExperimentData](../../../BiocViews.html#___ExperimentData)\n,\n[ExperimentHub](../../../BiocViews.html#___ExperimentHub)\n,\n[Genome](../../../BiocViews.html#___Genome)\n,\n[MethylationArrayData](../../../BiocViews.html#___MethylationArrayData)\n,\n[MicroarrayData](../../../BiocViews.html#___MicroarrayData)\nVersion\n1.24.0\nLicense\nArtistic-2.0\nDepends\nR (>= 4.2.0),\n[ExperimentHub](../../../bioc/html/ExperimentHub.html)\n,\n[AnnotationHub](../../../bioc/html/AnnotationHub.html)\nImports\nutils,\n[readr](http://cran.rstudio.com/web/packages/readr/index.html)\n,\n[stringr](http://cran.rstudio.com/web/packages/stringr/index.html)\n,\n[GenomicRanges](../../../bioc/html/GenomicRanges.html)\n,\n[S4Vectors](../../../bioc/html/S4Vectors.html)\n,\n[IRanges](../../../bioc/html/IRanges.html)\n,\n[GenomeInfoDb](../../../bioc/html/GenomeInfoDb.html)\nSystem Requirements\nURL\n[https://github.com/zwdzwd/sesame](https://github.com/zwdzwd/sesame)\nBug Reports\n[https://github.com/zwdzwd/sesame/issue](https://github.com/zwdzwd/sesame/issue)\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/sesame.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:37.240042+00:00",
+      "content": "This package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[sesame](/packages/sesame/)\n.\n## SEnsible Step-wise Analysis of DNA MEthylation BeadChips\n**Bioconductor version:**\n3.18\nTools For analyzing Illumina Infinium DNA methylation arrays. SeSAMe provides utilities to support analyses of multiple generations of Infinium DNA methylation BeadChips, including preprocessing, quality control, visualization and inference. SeSAMe features accurate detection calling, intelligent inference of ethnicity, sex and advanced quality control routines.\n**Author:**\nWanding Zhou [aut, cre]\n<https://orcid.org/0000-0001-9126-1932>\n, Wubin Ding [ctb], David Goldberg [ctb], Ethan Moyer [ctb], Bret Barnes [ctb], Timothy Triche [ctb], Hui Shen [aut]\n**Maintainer:**\nWanding Zhou <zhouwanding at gmail.com>\n**Citation (from within R, entercitation(\"sesame\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"sesame\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"sesame\")\n### Details\nbiocViews\n[DNAMethylation](../../BiocViews.html#___DNAMethylation)\n,\n[MethylationArray](../../BiocViews.html#___MethylationArray)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.20.0\nIn Bioconductor since\nBioC 3.8 (R-3.5) (5.5 years)\nLicense\nMIT + file\n[LICENSE](../licenses/sesame/LICENSE)\nDepends\nR (>= 4.3.0),\n[sesameData](../../data/experiment/html/sesameData.html)\nImports\ngraphics,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n, utils, methods, stringr, readr, tibble,\n[illuminaio](../../bioc/html/illuminaio.html)\n, MASS, wheatmap (>= 0.2.0),\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n, grid,\n[preprocessCore](../../bioc/html/preprocessCore.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n, ggplot2,\n[BiocFileCache](../../bioc/html/BiocFileCache.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n, stats,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n, dplyr, reshape2\nSystem Requirements\nURL\n[https://github.com/zwdzwd/sesame](https://github.com/zwdzwd/sesame)\nBug Reports\n[https://github.com/zwdzwd/sesame/issues](https://github.com/zwdzwd/sesame/issues)\nSee More\nSuggests\nscales, BiocManager, knitr,\n[DNAcopy](../../bioc/html/DNAcopy.html)\n, e1071, randomForest, RPMM, rmarkdown, testthat, tidyr,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n, ggrepel, grDevices, KernSmooth, pals\nLinking To\nEnhances\nDepends On Me\nImports Me\n[MethReg](../../bioc/html/MethReg.html)\nSuggests Me\n[RnBeads](../../bioc/html/RnBeads.html)\n,\n[sesameData](../../data/experiment/html/sesameData.html)\n,\n[TCGAbiolinks](../../bioc/html/TCGAbiolinks.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.18/bioc-LATEST/sesame/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/sesame.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:39.198030+00:00",
+      "content": "**Bioconductor version:**\nRelease (3.23)\nTools For analyzing Illumina Infinium DNA methylation arrays. SeSAMe provides utilities to support analyses of multiple generations of Infinium DNA methylation BeadChips, including preprocessing, quality control, visualization and inference. SeSAMe features accurate detection calling, intelligent inference of ethnicity, sex and advanced quality control routines.\n**Author:**\nWanding Zhou [aut, cre, fnd]\n[ORCID: 0000-0001-9126-1932](https://orcid.org/0000-0001-9126-1932)\n, Wubin Ding [ctb], David Goldberg [ctb], Ethan Moyer [ctb], Bret Barnes [ctb], Timothy Triche [ctb], Hui Shen [aut, fnd]\n**Maintainer:**\nWanding Zhou <zhouwanding at gmail.com>\n**Citation (from within R, entercitation(\"sesame\")):**\nTo view documentation for the version of this package installed in your system, start R and enter:"
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/sesame.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:41.266025+00:00",
+      "content": "This package is for version 3.20 of Bioconductor;\nfor the stable, up-to-date release version, see\n[sesame](/packages/sesame/)\n.\n## SEnsible Step-wise Analysis of DNA MEthylation BeadChips\n**Bioconductor version:**\n3.20\nTools For analyzing Illumina Infinium DNA methylation arrays. SeSAMe provides utilities to support analyses of multiple generations of Infinium DNA methylation BeadChips, including preprocessing, quality control, visualization and inference. SeSAMe features accurate detection calling, intelligent inference of ethnicity, sex and advanced quality control routines.\n**Author:**\nWanding Zhou [aut, cre]\n[ORCID: 0000-0001-9126-1932](https://orcid.org/0000-0001-9126-1932)\n, Wubin Ding [ctb], David Goldberg [ctb], Ethan Moyer [ctb], Bret Barnes [ctb], Timothy Triche [ctb], Hui Shen [aut]\n**Maintainer:**\nWanding Zhou <zhouwanding at gmail.com>\n**Citation (from within R, entercitation(\"sesame\")):**\n### Installation\nTo install this package, start R (version \"4.4\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"sesame\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"sesame\")\n### Details\nbiocViews\n[DNAMethylation](../../BiocViews.html#___DNAMethylation)\n,\n[MethylationArray](../../BiocViews.html#___MethylationArray)\n,\n[Preprocessing](../../BiocViews.html#___Preprocessing)\n,\n[QualityControl](../../BiocViews.html#___QualityControl)\n,\n[Software](../../BiocViews.html#___Software)\nVersion\n1.24.0\nIn Bioconductor since\nBioC 3.8 (R-3.5) (6.5 years)\nLicense\nMIT + file\n[LICENSE](../licenses/sesame/LICENSE)\nDepends\nR (>= 4.3.0),\n[sesameData](../../data/experiment/html/sesameData.html)\nImports\ngraphics,\n[BiocParallel](../../bioc/html/BiocParallel.html)\n, utils, methods,\n[stringr](http://cran.rstudio.com/web/packages/stringr/index.html)\n,\n[readr](http://cran.rstudio.com/web/packages/readr/index.html)\n,\n[tibble](http://cran.rstudio.com/web/packages/tibble/index.html)\n,\n[MASS](http://cran.rstudio.com/web/packages/MASS/index.html)\n,\n[wheatmap](http://cran.rstudio.com/web/packages/wheatmap/index.html)\n(>= 0.2.0),\n[GenomicRanges](../../bioc/html/GenomicRanges.html)\n,\n[IRanges](../../bioc/html/IRanges.html)\n, grid,\n[preprocessCore](../../bioc/html/preprocessCore.html)\n,\n[S4Vectors](../../bioc/html/S4Vectors.html)\n,\n[ggplot2](http://cran.rstudio.com/web/packages/ggplot2/index.html)\n,\n[BiocFileCache](../../bioc/html/BiocFileCache.html)\n,\n[GenomeInfoDb](../../bioc/html/GenomeInfoDb.html)\n, stats,\n[SummarizedExperiment](../../bioc/html/SummarizedExperiment.html)\n,\n[dplyr](http://cran.rstudio.com/web/packages/dplyr/index.html)\n,\n[reshape2](http://cran.rstudio.com/web/packages/reshape2/index.html)\nSystem Requirements\nURL\n[https://github.com/zwdzwd/sesame](https://github.com/zwdzwd/sesame)\nBug Reports\n[https://github.com/zwdzwd/sesame/issues](https://github.com/zwdzwd/sesame/issues)\nSee More\nSuggests\n[scales](http://cran.rstudio.com/web/packages/scales/index.html)\n,\n[BiocManager](http://cran.rstudio.com/web/packages/BiocManager/index.html)\n,\n[knitr](http://cran.rstudio.com/web/packages/knitr/index.html)\n,\n[DNAcopy](../../bioc/html/DNAcopy.html)\n,\n[e1071](http://cran.rstudio.com/web/packages/e1071/index.html)\n,\n[randomForest](http://cran.rstudio.com/web/packages/randomForest/index.html)\n,\n[RPMM](http://cran.rstudio.com/web/packages/RPMM/index.html)\n,\n[rmarkdown](http://cran.rstudio.com/web/packages/rmarkdown/index.html)\n,\n[testthat](http://cran.rstudio.com/web/packages/testthat/index.html)\n,\n[tidyr](http://cran.rstudio.com/web/packages/tidyr/index.html)\n,\n[BiocStyle](../../bioc/html/BiocStyle.html)\n,\n[ggrepel](http://cran.rstudio.com/web/packages/ggrepel/index.html)\n, grDevices,\n[KernSmooth](http://cran.rstudio.com/web/packages/KernSmooth/index.html)\n,\n[pals](http://cran.rstudio.com/web/packages/pals/index.html)\nLinking To\nEnhances\nDepends On Me\nImports Me\n[MethReg](../../bioc/html/MethReg.html)\n,\n[CytoMethIC](../../data/experiment/html/CytoMethIC.html)\nSuggests Me\n[knowYourCG](../../bioc/html/knowYourCG.html)\n,\n[RnBeads](../../bioc/html/RnBeads.html)\n,\n[TCGAbiolinks](../../bioc/html/TCGAbiolinks.html)\n,\n[sesameData](../../data/experiment/html/sesameData.html)\nLinks To Me\nBuild Report\n[Build Report](https://bioconductor.org/checkResults/3.20/bioc-LATEST/sesame/)\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://github.com/zwdzwd/sesame",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T20:59:43.851401+00:00",
+      "repo_metadata": {
+        "id": 122086019,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMjIwODYwMTk=",
+        "name": "sesame",
+        "full_name": "zwdzwd/sesame",
+        "private": false,
+        "owner": {
+          "login": "zwdzwd",
+          "id": 7670339,
+          "node_id": "MDQ6VXNlcjc2NzAzMzk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7670339?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/zwdzwd",
+          "html_url": "https://github.com/zwdzwd",
+          "followers_url": "https://api.github.com/users/zwdzwd/followers",
+          "following_url": "https://api.github.com/users/zwdzwd/following{/other_user}",
+          "gists_url": "https://api.github.com/users/zwdzwd/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/zwdzwd/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/zwdzwd/subscriptions",
+          "organizations_url": "https://api.github.com/users/zwdzwd/orgs",
+          "repos_url": "https://api.github.com/users/zwdzwd/repos",
+          "events_url": "https://api.github.com/users/zwdzwd/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/zwdzwd/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/zwdzwd/sesame",
+        "description": "🍪 SEnsible Step-wise Analysis of DNA MEthylation BeadChips",
+        "fork": false,
+        "url": "https://api.github.com/repos/zwdzwd/sesame",
+        "forks_url": "https://api.github.com/repos/zwdzwd/sesame/forks",
+        "keys_url": "https://api.github.com/repos/zwdzwd/sesame/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/zwdzwd/sesame/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/zwdzwd/sesame/teams",
+        "hooks_url": "https://api.github.com/repos/zwdzwd/sesame/hooks",
+        "issue_events_url": "https://api.github.com/repos/zwdzwd/sesame/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/zwdzwd/sesame/events",
+        "assignees_url": "https://api.github.com/repos/zwdzwd/sesame/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/zwdzwd/sesame/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/zwdzwd/sesame/tags",
+        "blobs_url": "https://api.github.com/repos/zwdzwd/sesame/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/zwdzwd/sesame/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/zwdzwd/sesame/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/zwdzwd/sesame/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/zwdzwd/sesame/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/zwdzwd/sesame/languages",
+        "stargazers_url": "https://api.github.com/repos/zwdzwd/sesame/stargazers",
+        "contributors_url": "https://api.github.com/repos/zwdzwd/sesame/contributors",
+        "subscribers_url": "https://api.github.com/repos/zwdzwd/sesame/subscribers",
+        "subscription_url": "https://api.github.com/repos/zwdzwd/sesame/subscription",
+        "commits_url": "https://api.github.com/repos/zwdzwd/sesame/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/zwdzwd/sesame/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/zwdzwd/sesame/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/zwdzwd/sesame/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/zwdzwd/sesame/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/zwdzwd/sesame/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/zwdzwd/sesame/merges",
+        "archive_url": "https://api.github.com/repos/zwdzwd/sesame/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/zwdzwd/sesame/downloads",
+        "issues_url": "https://api.github.com/repos/zwdzwd/sesame/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/zwdzwd/sesame/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/zwdzwd/sesame/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/zwdzwd/sesame/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/zwdzwd/sesame/labels{/name}",
+        "releases_url": "https://api.github.com/repos/zwdzwd/sesame/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/zwdzwd/sesame/deployments",
+        "created_at": "2018-02-19T16:00:34Z",
+        "updated_at": "2026-02-27T06:09:22Z",
+        "pushed_at": "2026-02-06T14:48:25Z",
+        "git_url": "git://github.com/zwdzwd/sesame.git",
+        "ssh_url": "git@github.com:zwdzwd/sesame.git",
+        "clone_url": "https://github.com/zwdzwd/sesame.git",
+        "svn_url": "https://github.com/zwdzwd/sesame",
+        "homepage": "",
+        "size": 19311,
+        "stargazers_count": 81,
+        "watchers_count": 81,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": true,
+        "forks_count": 37,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 121,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "dna-methylation",
+          "microarray"
+        ],
+        "visibility": "public",
+        "forks": 37,
+        "open_issues": 121,
+        "watchers": 81,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 37,
+        "subscribers_count": 6
+      },
+      "readme_content": "# SeSAMe - SEnsible Step-wise Analysis of Methylation data \n\n[![last commit](https://img.shields.io/github/last-commit/zwdzwd/sesame.svg?style=flat-square)](https://github.com/zwdzwd/sesame/commits/master)\n                  \nSeSAMe is an R package for processing Infinium DNA methylation data. SeSAMe currently supports EPIC, HM450 and HM27 platforms and dynamically generated manifest.\n\nTo install from Github,\n```R\nBiocManager::install(\"zwdzwd/sesame\")\n```\n\nSee the package [Home Page on Bioconductor](https://bioconductor.org/packages/release/bioc/html/sesame.html) and the [Developmental Branch](https://bioconductor.org/packages/devel/bioc/html/sesame.html).\n\nIt also has a depended [data package](https://github.com/zwdzwd/sesameData) for annotation and example data.\n\n## Bugs\n    \nBug reports are appreciated. Register issues at the SeSAMe [issue tracker](http://github.com/zwdzwd/sesame/issues).\n    \n    \n## About\n\nPlease cite and reference [SeSAMe: reducing artifactual detection of DNA methylation by Infinium BeadChips in genomic deletions](https://doi.org/10.1093/nar/gky691) for more details.\n"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/sesame",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T20:59:45.495027+00:00"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/sesameData",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T20:59:46.357673+00:00"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-sesamedata/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:46.882592+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\nsesamedata\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\nsesamedata\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\nsesamedata\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\nsesamedata\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\nsesamedata\n:\n<\ntag\n>\n(see\n[bioconductor-sesamedata/tags](https://quay.io/repository/biocontainers/bioconductor-sesamedata?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-sesamedata/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-sesamedata/README.html)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-sesame/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:59:49.390917+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://github.com/zwdzwd/sesame/blob/main/LICENSE.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:00:09.558797+00:00",
+      "repo_metadata": {
+        "id": 122086019,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMjIwODYwMTk=",
+        "name": "sesame",
+        "full_name": "zwdzwd/sesame",
+        "private": false,
+        "owner": {
+          "login": "zwdzwd",
+          "id": 7670339,
+          "node_id": "MDQ6VXNlcjc2NzAzMzk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7670339?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/zwdzwd",
+          "html_url": "https://github.com/zwdzwd",
+          "followers_url": "https://api.github.com/users/zwdzwd/followers",
+          "following_url": "https://api.github.com/users/zwdzwd/following{/other_user}",
+          "gists_url": "https://api.github.com/users/zwdzwd/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/zwdzwd/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/zwdzwd/subscriptions",
+          "organizations_url": "https://api.github.com/users/zwdzwd/orgs",
+          "repos_url": "https://api.github.com/users/zwdzwd/repos",
+          "events_url": "https://api.github.com/users/zwdzwd/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/zwdzwd/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/zwdzwd/sesame",
+        "description": "🍪 SEnsible Step-wise Analysis of DNA MEthylation BeadChips",
+        "fork": false,
+        "url": "https://api.github.com/repos/zwdzwd/sesame",
+        "forks_url": "https://api.github.com/repos/zwdzwd/sesame/forks",
+        "keys_url": "https://api.github.com/repos/zwdzwd/sesame/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/zwdzwd/sesame/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/zwdzwd/sesame/teams",
+        "hooks_url": "https://api.github.com/repos/zwdzwd/sesame/hooks",
+        "issue_events_url": "https://api.github.com/repos/zwdzwd/sesame/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/zwdzwd/sesame/events",
+        "assignees_url": "https://api.github.com/repos/zwdzwd/sesame/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/zwdzwd/sesame/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/zwdzwd/sesame/tags",
+        "blobs_url": "https://api.github.com/repos/zwdzwd/sesame/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/zwdzwd/sesame/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/zwdzwd/sesame/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/zwdzwd/sesame/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/zwdzwd/sesame/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/zwdzwd/sesame/languages",
+        "stargazers_url": "https://api.github.com/repos/zwdzwd/sesame/stargazers",
+        "contributors_url": "https://api.github.com/repos/zwdzwd/sesame/contributors",
+        "subscribers_url": "https://api.github.com/repos/zwdzwd/sesame/subscribers",
+        "subscription_url": "https://api.github.com/repos/zwdzwd/sesame/subscription",
+        "commits_url": "https://api.github.com/repos/zwdzwd/sesame/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/zwdzwd/sesame/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/zwdzwd/sesame/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/zwdzwd/sesame/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/zwdzwd/sesame/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/zwdzwd/sesame/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/zwdzwd/sesame/merges",
+        "archive_url": "https://api.github.com/repos/zwdzwd/sesame/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/zwdzwd/sesame/downloads",
+        "issues_url": "https://api.github.com/repos/zwdzwd/sesame/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/zwdzwd/sesame/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/zwdzwd/sesame/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/zwdzwd/sesame/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/zwdzwd/sesame/labels{/name}",
+        "releases_url": "https://api.github.com/repos/zwdzwd/sesame/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/zwdzwd/sesame/deployments",
+        "created_at": "2018-02-19T16:00:34Z",
+        "updated_at": "2026-02-27T06:09:22Z",
+        "pushed_at": "2026-02-06T14:48:25Z",
+        "git_url": "git://github.com/zwdzwd/sesame.git",
+        "ssh_url": "git@github.com:zwdzwd/sesame.git",
+        "clone_url": "https://github.com/zwdzwd/sesame.git",
+        "svn_url": "https://github.com/zwdzwd/sesame",
+        "homepage": "",
+        "size": 19311,
+        "stargazers_count": 81,
+        "watchers_count": 81,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": true,
+        "forks_count": 37,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 121,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "dna-methylation",
+          "microarray"
+        ],
+        "visibility": "public",
+        "forks": 37,
+        "open_issues": 121,
+        "watchers": 81,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 37,
+        "subscribers_count": 6
+      },
+      "readme_content": "# SeSAMe - SEnsible Step-wise Analysis of Methylation data \n\n[![last commit](https://img.shields.io/github/last-commit/zwdzwd/sesame.svg?style=flat-square)](https://github.com/zwdzwd/sesame/commits/master)\n                  \nSeSAMe is an R package for processing Infinium DNA methylation data. SeSAMe currently supports EPIC, HM450 and HM27 platforms and dynamically generated manifest.\n\nTo install from Github,\n```R\nBiocManager::install(\"zwdzwd/sesame\")\n```\n\nSee the package [Home Page on Bioconductor](https://bioconductor.org/packages/release/bioc/html/sesame.html) and the [Developmental Branch](https://bioconductor.org/packages/devel/bioc/html/sesame.html).\n\nIt also has a depended [data package](https://github.com/zwdzwd/sesameData) for annotation and example data.\n\n## Bugs\n    \nBug reports are appreciated. Register issues at the SeSAMe [issue tracker](http://github.com/zwdzwd/sesame/issues).\n    \n    \n## About\n\nPlease cite and reference [SeSAMe: reducing artifactual detection of DNA methylation by Infinium BeadChips in genomic deletions](https://doi.org/10.1093/nar/gky691) for more details.\n"
+    },
+    {
+      "url": "https://github.com/zwdzwd/sesame/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:00:11.385830+00:00",
+      "repo_metadata": {
+        "id": 122086019,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMjIwODYwMTk=",
+        "name": "sesame",
+        "full_name": "zwdzwd/sesame",
+        "private": false,
+        "owner": {
+          "login": "zwdzwd",
+          "id": 7670339,
+          "node_id": "MDQ6VXNlcjc2NzAzMzk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/7670339?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/zwdzwd",
+          "html_url": "https://github.com/zwdzwd",
+          "followers_url": "https://api.github.com/users/zwdzwd/followers",
+          "following_url": "https://api.github.com/users/zwdzwd/following{/other_user}",
+          "gists_url": "https://api.github.com/users/zwdzwd/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/zwdzwd/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/zwdzwd/subscriptions",
+          "organizations_url": "https://api.github.com/users/zwdzwd/orgs",
+          "repos_url": "https://api.github.com/users/zwdzwd/repos",
+          "events_url": "https://api.github.com/users/zwdzwd/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/zwdzwd/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/zwdzwd/sesame",
+        "description": "🍪 SEnsible Step-wise Analysis of DNA MEthylation BeadChips",
+        "fork": false,
+        "url": "https://api.github.com/repos/zwdzwd/sesame",
+        "forks_url": "https://api.github.com/repos/zwdzwd/sesame/forks",
+        "keys_url": "https://api.github.com/repos/zwdzwd/sesame/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/zwdzwd/sesame/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/zwdzwd/sesame/teams",
+        "hooks_url": "https://api.github.com/repos/zwdzwd/sesame/hooks",
+        "issue_events_url": "https://api.github.com/repos/zwdzwd/sesame/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/zwdzwd/sesame/events",
+        "assignees_url": "https://api.github.com/repos/zwdzwd/sesame/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/zwdzwd/sesame/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/zwdzwd/sesame/tags",
+        "blobs_url": "https://api.github.com/repos/zwdzwd/sesame/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/zwdzwd/sesame/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/zwdzwd/sesame/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/zwdzwd/sesame/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/zwdzwd/sesame/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/zwdzwd/sesame/languages",
+        "stargazers_url": "https://api.github.com/repos/zwdzwd/sesame/stargazers",
+        "contributors_url": "https://api.github.com/repos/zwdzwd/sesame/contributors",
+        "subscribers_url": "https://api.github.com/repos/zwdzwd/sesame/subscribers",
+        "subscription_url": "https://api.github.com/repos/zwdzwd/sesame/subscription",
+        "commits_url": "https://api.github.com/repos/zwdzwd/sesame/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/zwdzwd/sesame/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/zwdzwd/sesame/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/zwdzwd/sesame/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/zwdzwd/sesame/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/zwdzwd/sesame/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/zwdzwd/sesame/merges",
+        "archive_url": "https://api.github.com/repos/zwdzwd/sesame/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/zwdzwd/sesame/downloads",
+        "issues_url": "https://api.github.com/repos/zwdzwd/sesame/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/zwdzwd/sesame/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/zwdzwd/sesame/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/zwdzwd/sesame/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/zwdzwd/sesame/labels{/name}",
+        "releases_url": "https://api.github.com/repos/zwdzwd/sesame/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/zwdzwd/sesame/deployments",
+        "created_at": "2018-02-19T16:00:34Z",
+        "updated_at": "2026-02-27T06:09:22Z",
+        "pushed_at": "2026-02-06T14:48:25Z",
+        "git_url": "git://github.com/zwdzwd/sesame.git",
+        "ssh_url": "git@github.com:zwdzwd/sesame.git",
+        "clone_url": "https://github.com/zwdzwd/sesame.git",
+        "svn_url": "https://github.com/zwdzwd/sesame",
+        "homepage": "",
+        "size": 19311,
+        "stargazers_count": 81,
+        "watchers_count": 81,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": true,
+        "forks_count": 37,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 121,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "dna-methylation",
+          "microarray"
+        ],
+        "visibility": "public",
+        "forks": 37,
+        "open_issues": 121,
+        "watchers": 81,
+        "default_branch": "devel",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 37,
+        "subscribers_count": 6
+      },
+      "readme_content": "# SeSAMe - SEnsible Step-wise Analysis of Methylation data \n\n[![last commit](https://img.shields.io/github/last-commit/zwdzwd/sesame.svg?style=flat-square)](https://github.com/zwdzwd/sesame/commits/master)\n                  \nSeSAMe is an R package for processing Infinium DNA methylation data. SeSAMe currently supports EPIC, HM450 and HM27 platforms and dynamically generated manifest.\n\nTo install from Github,\n```R\nBiocManager::install(\"zwdzwd/sesame\")\n```\n\nSee the package [Home Page on Bioconductor](https://bioconductor.org/packages/release/bioc/html/sesame.html) and the [Developmental Branch](https://bioconductor.org/packages/devel/bioc/html/sesame.html).\n\nIt also has a depended [data package](https://github.com/zwdzwd/sesameData) for annotation and example data.\n\n## Bugs\n    \nBug reports are appreciated. Register issues at the SeSAMe [issue tracker](http://github.com/zwdzwd/sesame/issues).\n    \n    \n## About\n\nPlease cite and reference [SeSAMe: reducing artifactual detection of DNA methylation by Infinium BeadChips in genomic deletions](https://doi.org/10.1093/nar/gky691) for more details.\n"
+    }
+  ]
+}

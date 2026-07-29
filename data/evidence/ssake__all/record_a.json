@@ -1,0 +1,155 @@
+{
+  "case_id": "ssake__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/ssake/cmd/None",
+    "created_at": "2025-04-02T12:42:56.788618",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:15:02.367373",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ssake/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ssake",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SSAKE"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bcgsc.ca/platform/bioinfo/software/ssake"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A program for assemblying short DNA sequences. The program cycles through sequence data stored in a hash table and progressively searches through a prefix tree for the longest possible k-mer between any two sequencis."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA-like",
+          "uri": "http://edamontology.org/format_2546",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence",
+            "uri": "http://edamontology.org/data_2977"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence assembly report",
+            "uri": "http://edamontology.org/data_3181"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence",
+            "uri": "http://edamontology.org/data_2977"
+          }
+        }
+      ],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Rene Warren",
+          "email": "rwarren@bcgsc.ca",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence generation",
+          "uri": "http://edamontology.org/operation_0230"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome assembly",
+          "uri": "http://edamontology.org/operation_0525"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "De-novo assembly",
+          "uri": "http://edamontology.org/operation_0524"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a694d3b8acd1a2f9b605"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ssake/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bcgsc.ca/platform/bioinfo/software/ssake",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:46:45.573578+00:00",
+      "content": "SSAKE is a\n_de novo_\nassembler for short DNA sequence reads. It is designed to help leverage the information from short sequences reads by assembling them into contigs and scaffolds that can be used to characterize novel sequencing targets. SSAKE is the first published algorithm for genome assembly with short DNA sequences. It assembles whole reads (not k-mers) and as such, is well-suited for structural variant assembly/detection.  In 2016,\n**SSAKE**\ncelebrates its\n**10th anniversary**\n!\n**Genomic tools that use SSAKE algorithms**\nAlgorithms of SSAKE are the core of many genomics applications (eg. VCAKE, QSRA, SHARCGS, SSPACE, JR-Assembler) and their design continues to inspire new-generation assemblers (eg. JR-Assembler, PNAS 2013). Applications of SSAKE extend beyond genome assembly and the technology was applied to profiling T-cell metagenomes, targeted de novo assembly, HLA typing and was key to the discovery of Fusobacterium in colon cancer.\n**US National Marrow Donor Program / Be The Match**\nThe\n[US National Marrow Donor Program (NMDP)®/Be The Match®](https://bioinformatics.bethematchclinical.org/)\nrelies on SSAKE for HLA\n[consensus assembly, which is cornerstone to their allele interpretation pipeline](https://github.com/nmdp-bioinformatics)\ndesigned to match Donors and Recipients. The NMDP®/Be The Match® is a global leader in facilitating bone marrow and umbilical cord blood transplants to save the lives of patients with leukemia, lymphoma, genetic disorders, and other diseases.\n**ICGC-TCGA DREAM Challenge**\nSSAKE is the assembly engine in the\n[top-performing cancer genomic structural variant predictor](https://www.synapse.org/#!Synapse:syn312572/wiki/63089)\npipeline software\n_[novoBreak](http://www.nature.com/nmeth/journal/v14/n1/full/nmeth.4084.html)_\nin The\n[ICGC-TCGA DREAM Genomic Mutation Calling Challenge](https://www.synapse.org/#!Synapse:syn312572/wiki/)\n.\n## Summary\nSSAKE is written in PERL and runs on Linux. SSAKE cycles through short sequence reads stored in a hash table and progressively searches through a prefix tree for extension candidates. The algorithm assembled 25 to 300 bp [genome, transcriptome, amplicon] reads from viral, bacterial and fungal genomes.  SSAKE is lightweight, simple to setup & run and robust.\n**Best performance is achieved by quality-trimming your reads before assembly (refer to the tools folder and SSAKE.readme/SSAKE.pdf and example assembly shell scripts in the test directory)**\n_Enjoy SSAKE responsibly!_\n## Experimental, NGS test data\n### **1) Zaire ebolavirus isolate Ebola**\nA genome in a single contig (18.9 kbp) in less than 2 minutes*\n[Experimental Illumina MiSeq sequence dataset (PE254, [SRR2019530]) available for testing SSAKE](https://www.bcgsc.ca/downloads/supplementary/SSAKE/)\n**To download and assemble, run:**\n(cd test; ./MiSeqEbolaAssemblyPIPELINE.sh)\n* Benchmarked on CentOS 7.1 64 dual core Intel(R) Xeon(R) CPU E7-8867 v3 @ 2.50GHz using 350MB RAM\n### **2)Escherichia coliK12**\nA contiguous E.coli K12 assembly of quality-trimmed Illumina MiSeq PE300 in 20minutes*\n**To download and assemble, run:**\n(cd test; ./MiSeqEcoliAssembly250XPE300.sh)\n_E.coli_\nK12 SSAKE assembly scaffold statistics with Illumina MiSeq\nn (500)\nLargest (bp)\nL50\nN50 length (bp)\nReconstruction (bp)\n82\n1,193,524\n5\n204,889\n4,606,049\n* Benchmarked on Intel(R) Xeon(R) CPU E7-8867 v3 @ 2.50GHz 128CPU 2TB RAM CentOS7/ 1 thread per assembly. Wall clock time: 21m50s. Utilized 9 GB RAM\n### **3)Campylobacter showaeCC57C**\n[Experimental, quality-trimmed, Illumina MiSeq sequence dataset (PE150, Colorectal cancer tumor isolate bacteriaC. showaeCC57C [PRJNA189774]) available for testing SSAKE](https://www.bcgsc.ca/downloads/supplementary/SSAKE/)\n**To download and assemble, run:**\n(cd test; ./MiSeqCampylobacterAssembly.sh)\nIf you use the data in your research, please cite:\n**Warren RL, Freeman DJ, Pleasance S, Watson P, Moore RA, Cochrane K, Allen-Vercoe E, Holt RA. 2013.[Co-occurrence of anaerobic bacteria in colorectal carcinomas](http://www.microbiomejournal.com/content/1/1/16).Microbiome1:16**\n### 4)**Fusobacterium nucleatumCC53**\nWe provide quality-trimmed HiSeq reads for a\n_F. nucleatum_\nCRC tumor isolate CC53.\n**To download and assemble**\n**, run:**\n(cd test; ./HiSeqFusobacteriumAssembly.sh)\nIf you use the data in your research, please cite:\n**Castellarin M*,Warren RL*, Freeman JD, Dreolini L, Krzywinski M, Strauss J, Barnes R, Watson P, Allen-Vercoe E, Moore RA, Holt RA.  2012.[Fusobacterium nucleatum infection is prevalent in human colorectal carcinoma](http://genome.cshlp.org/content/early/2011/10/05/gr.126516.111).Genome Res. 22:299**\n### 5)**De Novo Targeted Assembly of a TMPRSS2:ERG fusion in a prostate cancer RNA-Seq dataset**\n**To download and assemble**\n**, run:**\n(cd test; ./runSSAKEtargeted.sh)\n### 6)**C. elegans linked-read de novo assembly**\n**To download and assemble**\n**, run:**\n(cd test; ./CelegansLinkedReadsAssembly.sh)\n## Citing\n### If you use SSAKE in your research, please cite:\nWarren RL, Sutton GG, Jones SJM, Holt RA. 2007 (epub 2006 Dec 8).\n[Assembling millions of short DNA sequences using SSAKE.Bioinformatics23:500](http://bioinformatics.oxfordjournals.org/content/23/4/500.full)\n## License\nCopyright (c) 2006-2020 Canada's Michael Smith Genome Science Centre. All rights reserved.\nThis program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.\n## Current Release\n[GitHub release page for SSAKE](https://github.com/bcgsc/SSAKE/releases)\n## All Releases\nVersion\nReleased\nDescription\nLicenses\nStatus\n[4.0](https://www.bcgsc.ca/platform/bioinfo/software/ssake/releases/4.0/ssake_v4-0.tar.gz)\nJan 20, 2018\nInitial support for linked reads\n[More about this release…](https://github.com/bcgsc/SSAKE/releases/tag/v4.0)\nGPLv3\nfinal\n[3.8.5](https://www.bcgsc.ca/platform/bioinfo/software/ssake/releases/3.8.5/ssake_v3-8-5.tar.gz)\nApr 18, 2017\nImplements targeted de novo assembly. Bug fix (in targeted assembly mode)\n[More about this release…](https://github.com/bcgsc/SSAKE/releases/tag/v3.8.5)\nGPL\nfinal\n[3.8.4](https://www.bcgsc.ca/platform/bioinfo/software/ssake/releases/3.8.4/ssake_v3-8-4.tar.gz)\nJan 01, 2016\nTargeted de novo assembly functionality improvements\nGPL\nfinal\n[3.8.3](https://www.bcgsc.ca/platform/bioinfo/software/ssake/releases/3.8.3/ssake_v3-8-3.tar.gz)\nJun 09, 2015\nIncluded tie-breaker option (-q) when determining consensus from equal-coverage bases, useful when the read coverage is very low. The Zaire ebola virus read data (SRR2019530) is now provided for testing SSAKE.\nGPL\nfinal\n[3.8.2](https://www.bcgsc.ca/platform/bioinfo/software/ssake/releases/3.8.2/ssake_v3-8-2.tar.gz)\nApr 25, 2014\nThis release includes an option (-j) for adjusting the kmer length when running SSAKE in TASR mode (-s).\n[A recent Illumina MiSeq dataset is available for testing SSAKE's performance](https://www.bcgsc.ca/downloads/supplementary/SSAKE/)\nGPL\nfinal"
+    }
+  ]
+}

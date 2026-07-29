@@ -1,0 +1,122 @@
+{
+  "case_id": "cyrface__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/cyrface/plugin/None,biotools/cyrface/lib/None",
+    "data": {
+      "name": "cyrface",
+      "type": [
+        "plugin",
+        "lib"
+      ],
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Cyrface"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.ebi.ac.uk/saezrodriguez/cyrface/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Establishes an interface between R and Cytoscape by using different Java-R libraries, e.g. Rserve, RCaller. It can be used as a plug-in, e.g. to run R commands or to be used as a library to allow your plug-in to connect to R."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "EBI Training Tools"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://saezlab.github.io/cyrface/2_usage/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://www.ebi.ac.uk/research/saez-rodriguez/contact",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Molecular interactions",
+          "uri": "http://edamontology.org/topic_0602"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data visualisation",
+          "uri": "http://edamontology.org/topic_0092"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Network simulation",
+          "uri": "http://edamontology.org/operation_3562"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathway or network visualisation",
+          "uri": "http://edamontology.org/operation_3083"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67e2bd95b57beba26405ce31"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://www.ebi.ac.uk/saezrodriguez/cyrface/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:41:35.150545+00:00",
+      "content": "# Cyrface\n## Overview\nCyrface establishes an interface between R and Cytoscape by using different Java-R libraries, e.g.\n[Rserve](http://www.rforge.net/Rserve/)\n,\n[RCaller](http://www.mhsatman.com/rcaller.php)\n. Cyrface can be used as a Cytoscape plug-in, e.g. to run R commands within Cytoscape, or used as a library to allow your plug-in to connect to R.\n## References\nPlease use this reference to cite Cyrface:\nGonçalves, E., Mirlach, F., & Saez-Rodriguez, J. (2013).\n[Cyrface: An interface from Cytoscape to R that provides a user interface to R packages](https://f1000research.com/articles/2-192/v1)\n.\n_F1000Research_\n, 2.\n@article{gonccalves2014cyrface,\n  title={Cyrface: An interface from Cytoscape to R that provides a user interface to R packages},\n  author={Gon{\\c{c}}alves, Emanuel and Mirlach, Franz and Saez-Rodriguez, Julio},\n  journal={F1000Research},\n  volume={2},\n  year={2013}\n}"
+    },
+    {
+      "url": "https://saezlab.github.io/cyrface/2_usage/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:41:37.081828+00:00",
+      "content": "# Usage\n## **Using Cyrface**\nCyrface tutorial -\n[pdf](/cyrface/public/Cyrface2.0Manual.pdf)\nCyrface Cytoscape App that provides a general interaction between Cytoscape and R. Cyrface offers a way to combine a friendly graphical interface within the Cytoscape environment with any R package. A GUI should benefit beginners and occasional users; as well as being useful for training and illustration purposes, it extends the accessibility of the tool to those not familiar with the R command line interface.\nThis way it’s possible to take advantage of the R environment (e.g. Bioconductor, CRAN, datasets…) all within Cytoscape.\nCyrface takes advantage of the available Cytoscape tools, such as the Command Line. The Command Line offers the users the ability to script basic commands in Cytoscape, such as import, display or modify networks through a simple command line. The great advantage of the Command Line is the ability of performing repetitive tasks automatically. By supporting this tool Cyrface extends the possibility of the users to integrate in their scripts methods developed in R together with common Cytoscape features. The Command Tool Dialog window can be used to dynamically execute the necessary R commands, which for instance can be of particular usefulness when debugging an script.\nThe following figure shows an illustrative example using the Command Line Dialog tool to plot some features of an existing and publicly available data-set termed, iris, using the widely known plotting library ggplot.\nTo check which commands are made available by Cyrface type:\nhelp cyrface\nThen to get more detailed information about a specific command, for instance about the run command, type:\nhelp cyrface run\n## **Implementation**\nRserve and RCaller libraries are supported in Cyrface by the usage of RserveHandler and RCallerHandler Java classes, respectively. Both classes extend the abstract class RHandler that contains the signature of all the necessary methods to establish and maintain a connection with R. Figure 1 depicts the hierarchical structure of the Java classes responsible for handling the connection between Java and R. Moreover, it depicts the connection points between these two different environments.\nDevelopers interface with Cyrface through the RHandler abstract class. RHandler is extended by classes that integrate any java library to interact with R, e.g. RserveHandler class integrates Rserve library. Therefore, all future library implementations will have to extend RHandler (see figure below).\nIn case the handlers supported by Cyrface are not adequate to the user needs, the users can implement their own handler by simply extending the RHandler class using any other library that fits best.\n**Note:**\nIt’s advisable to check first the libraries’ webpages to understand which technology suits best the users needs (Rserve, RCaller).\nBoth RserveHandler or RCallerHandler have methods to run R commands. Therefore, the users should instantiate a handler and then run the desired command."
+    }
+  ]
+}

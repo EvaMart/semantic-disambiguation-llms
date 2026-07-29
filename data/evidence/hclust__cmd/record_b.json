@@ -1,0 +1,68 @@
+{
+  "case_id": "hclust__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/h_clust/cmd/1.0.0,toolshed/h_clust/cmd/1.0.0",
+    "data": {
+      "name": "h_clust",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.0"
+      ],
+      "label": [
+        "Hierarchical clustering"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Generate hierarchical cluster analysis on a numeric data table."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n=======================\nHierarchical Clustering\n=======================\n\n-----------\nDescription\n-----------\n\n - This tool is part of a set of statistical tools made by members of the BIOS4BIOL group (\"Normalization\", \"Summary statistics\", \"Hierarchical clustering\" and \"PCAFactoMineR\").\n - Please use the Normalization module that come with the suite before using this module.\n\nWhat it does :\n - This function allows to generate hierarchical cluster analysis on a numeric data table according to different parameters. \n\nDownload documentation here :\nhttp://genoweb.toulouse.inra.fr/~formation/CATIBIOS4BIOL_stats/Learning_clustering_current.pdf\n\n------\n\n-----------\nInput files\n-----------\n\n+---------------------------+------------+\n| Parameter : num + label   |   Format   |\n+===========================+============+\n| 1 : input file            |   tabular  |\n+---------------------------+------------+\n\n----------\nParameters\n----------\n\nDo you have an input variable/individual group member file ?\n        | if YES the labels are colored. If NO the labels are not colored.\n        |\n\nInput variable/individual group member file\n        | Input variable/individual group member file should be a tabular file, with only one column which correspond to the condition, group you want to color in the hierarchical clustering. No title to the column (look at the example).\n        |\n\nThe distance measure to be used (one choice mandatory)\n        | This must be one of \"euclidean\", \"correlation\" or \"maximum\". The distance measure mostly used is \"euclidean\" and \"correlation\". \n        |\n\nThe agglomeration method to be used (one choice mandatory)\n        | This should be one of \"ward\", \"single\", \"complete\" or \"average\". The distance measure mostly used is \"ward\".\n        |\n\nClustering is performed on the columns\n        | if YES clustering is performed on the columns. if NO clustering is performed on the lines.\n        |\n\nNumber of top elements to use for clustering\n        | Number of columns (or lines) to take into account for the clustering. The top elements will be selected by variance (top 10 elements with the biggest variance). If NULL all the elements will be used to perform clustering. For NGS or microarray data, this allows to perform a clustering on the top n most variables genes.\n        |\n\nLabel used for Missing values\n        | Missing value coding characters\n        |\n\nAn overall title for the plot\n        | enter a title for the plot\n        |\n\nA title for the x axis\n        | enter a title for the x axis\n        |\n\nA title for the y axis\n        | enter a title for the y axis\n        |\n\nThe width of the graphics region in inches\n        | enter a number\n        |\n\nThe height of the graphics region in inches\n        | enter a number\n        |\n\nThe nominal resolution in ppi\n        | enter a number (a higher number means a high resolution which can take times to open)\n        |\n\nGraphic format of the output file\n        | choose a format between \"png\", \"jpeg\", \"tiff\" and \"pdf\"\n        |\n\n------------\nOutput files\n------------\n\nHierarchical_clustering_report\n        |\n\nHierarchical_clustering_log\n        |\n\n------\n\n**Authors** Luc Jouneau (luc.jouneau@inra.fr), Sarah Maman (sarah.maman@inra.fr) and Valentin Marcon (valentin.marcon@inra.fr)\n\nContact : support.sigenae@inra.fr \n\nE-learning available : Not yet.\n\n.. class:: infomark\n\n-------------\nPlease cite :\n-------------\n\n- (Depending on the help provided you can cite us in acknowledgements, references or both.)\n    \nAcknowledgements\n        | We wish to thank SIGENAE group and the statistical CATI BIOS4Biol group : Ignacio Gonzalez, Sophie Lamarre, Sarah Maman, Luc Jouneau, Christophe Klopp\n        | Re-packaging was provided by Valentin Marcon (INRA, Migale platform http://migale.jouy.inra.fr), as part of the IFB project 'Galaxy For Life Science' (http://www.france-bioinformatique.fr/fr)\n        | \n\nReferences\n        | SIGENAE [http://www.sigenae.org/]\n        |\n \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "699c6f834393fdfaf890c412"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

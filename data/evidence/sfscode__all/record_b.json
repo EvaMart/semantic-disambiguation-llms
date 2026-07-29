@@ -1,0 +1,148 @@
+{
+  "case_id": "sfscode__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/sfs_code/cmd/20150910,biotools/sfs_code/cmd/None",
+    "data": {
+      "name": "sfs_code",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "None",
+        "20150910"
+      ],
+      "label": [
+        "SFS_CODE",
+        "sfs_code"
+      ],
+      "links": [],
+      "webpage": [
+        "http://sfscode.sourceforge.net/SFS_CODE/index/index.html"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/sfscode/files/sfscode/sfscode_20150910/sfscode_20150910.tgz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://sourceforge.net/projects/sfscode/files/sfscode/sfscode_20150910/sfscode_20150910.tgz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "This article introduces a new forward population genetic simulation program that can efficiently generate samples from populations with complex demographic histories under various models of natural selection. The program (SFS_CODE) is highly flexible, allowing the user to simulate realistic genomic regions with several loci evolving according to a variety of mutation models (from simple to context-dependent), and allows for insertions and deletions. Each locus can be annotated as either coding or non-coding, sex-linked or autosomal, selected or neutral, and have an arbitrary linkage structure (from completely linked to independent). © The Author 2008. Published by Oxford University Press. All rights reserved.",
+        "This tool can perform forward population genetic simulations under a general Wright-Fisher model with arbitrary migration, demographic, selective, and mutational effects."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/sfs_code/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/sfs_code/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://sfscode.sourceforge.net/SFS_CODE_doc.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "ryan.hernandez@ucsf.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Population genetics",
+          "uri": "http://edamontology.org/topic_3056"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Simulation experiment",
+          "uri": "http://edamontology.org/topic_3524"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Modelling and simulation",
+          "uri": "http://edamontology.org/operation_2426"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Allele frequency distribution analysis",
+          "uri": "http://edamontology.org/operation_0554"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7a4b1d3b8acd1a2f9b597"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://sfscode.sourceforge.net/SFS_CODE/index/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:10:14.398638+00:00",
+      "content": "SFS_CODE can perform forward population genetic simulations under a general Wright-Fisher model with arbitrary migration, demographic, selective, and mutational effects.\nThis program was developed by\n[Ryan Hernandez](http://sourceforge.net/sendmessage.php?touser=1942080)\n(ryan.hernandez [at] ucsf [dot] edu). The project began while he was a graduate student in the\n[Bustamante lab](http://bustamantelab.cb.bscb.cornell.edu/index.php)\nat\n[Cornell University](http://www.cornell.edu/)\n, and maintenance continued through his posdoc with\n[Molly Przeworski](http://mplab.bsd.uchicago.edu/)\nat the\n[University of Chicago](http://www.uchicago.edu/)\n.  Ryan is currently an assistant professor at\n[UCSF](http://bts.ucsf.edu/hernandez_lab/)\n.\nAcknowledgments\n* Many thanks to Lawrence Uricchio (a graduate student in the lab) who created[sfs_coder](https://sourceforge.net/projects/sfscode/files/sfs_coder/), a nice python-based front-end for SFS_CODE!  This allows the user to perform simulations based on any desired region of the human genome, including the inferred local recombination map, as well as a distribution of deleterious selection coefficients on coding and conserved-noncoding loci.\n* Many thanks to myβ-users, especially[Ryan Gutenkunst](http://cnls.lanl.gov/~ryang/), who helped me to debug and stress-test this program, and to the National Science Foundation for support through a Minority Postdoctoral Research Fellowship while at the University of Chicago.  SFS_CODE is now supported by the NIH, grant number[1R01HG007644](http://projectreporter.nih.gov/project_info_description.cfm?aid=8673650&icde=21770666).\nDocumentation\n* [SFS_CODE_doc.pdf](http://sfscode.sourceforge.net/SFS_CODE_doc.pdf)(Also included with source code download)\nDownload\n* [DownloadSFS_CODEfrom the project page.](http://sourceforge.net/project/showfiles.php?group_id=211239)\n* [Downloadsfs_coderand associated genome files from the project page (front-end toSFS_CODE).](https://sourceforge.net/projects/sfscode/files/sfs_coder/)\nMiscellaneous\n* Sourceforge[project page](http://www.sourceforge.net/projects/sfscode/)\n* Join the SFS_CODE[mailing lists](https://sourceforge.net/mail/?group_id=211239)to stay informed about updates and to participate in general discussion about the program.\n* Report a bug or learn about existing problems using the[bug tracker](https://sourceforge.net/tracker/?group_id=211239&atid=1016960).\n* Is SFS_CODE missing a feature that you would like to simulate?[Request it!](https://sourceforge.net/tracker/?group_id=211239&atid=1016963)\n* See[Comparisons & Expectations](../Comparisons_%26_Expectations/Comparisons_%26_Expectations.html)and[Performance](../Performance.html)pages for more information.\n* Back button not working?  Try selecting the desired page from your browser’s history using the pulldown menu next to the back button (often in the shape of a downward pointing triangle).\n* [SFS_CODE in use](http://scholar.google.com/scholar?cites=2458088298357105714&as_sdt=2005&sciodt=0,5&hl=en)!  See a (hopefully growing) list of articles that cite SFS_CODE.\n* Reference: Hernandez, RD. (2008) A flexible forward simulator for populations subject to selection and demography.Bioinformatics,24:2786-2787. ([text](http://dx.doi.org/10.1093/bioinformatics/btn522))\n[News](Archive.html)\n(may not be visible on Chrome or Internet Explorer)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/sfs_code/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:10:16.556862+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nsfs_code\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nsfs_code\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nsfs_code\n:\n<\ntag\n>\n(see\n[sfs_code/tags](https://quay.io/repository/biocontainers/sfs_code?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/sfs_code/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/sfs_code/README.html)"
+    },
+    {
+      "url": "http://sfscode.sourceforge.net/SFS_CODE_doc.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:10:19.324204+00:00",
+      "content": ""
+    }
+  ]
+}

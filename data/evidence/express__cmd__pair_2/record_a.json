@@ -1,0 +1,468 @@
+{
+  "case_id": "express__cmd__pair_2",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/express/cmd/1.5.1",
+    "created_at": "2026-04-13T20:26:30.923550",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:51:47.574314",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/express/cmd/1.5.1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "express",
+      "type": "cmd",
+      "version": [
+        "1.5.1"
+      ],
+      "label": [
+        "eXpress"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pachterlab.github.io/eXpress/index.html"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/adarob/eXpress-d",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Streaming tool for quantifying the abundances of a set of target sequences from sampled subsequences. Example applications include transcript-level RNA-Seq quantification, allele-specific/haplotype expression analysis (from RNA-Seq), transcription factor binding quantification in ChIP-Seq, and analysis of metagenomic data. It can be used to resolve ambiguous mappings in other high-throughput sequencing based applications."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "galaxyPasteur"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence set (nucleic acid)",
+            "uri": "http://edamontology.org/data_1234"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BAM",
+          "uri": "http://edamontology.org/format_2572",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SAM",
+          "uri": "http://edamontology.org/format_2573",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence alignment",
+            "uri": "http://edamontology.org/data_1383"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Data",
+            "uri": "http://edamontology.org/data_0006"
+          }
+        },
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://github.com/adarob/express-d/wiki",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://pachterlab.github.io/eXpress/manual.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Apache-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "ask.xprs@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metagenomics",
+          "uri": "http://edamontology.org/topic_3174"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Imputation",
+          "uri": "http://edamontology.org/operation_3557"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2bc0c57d529f68e72a1ef"
+        },
+        {
+          "$oid": "67c79f1ed3b8acd1a2f9b42b"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/express/cmd/1.5.1"
+  },
+  "evidence": [
+    {
+      "url": "https://pachterlab.github.io/eXpress/index.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:38:49.203421+00:00",
+      "content": "# News\n## 05.22.2017 • Website moved to GitHub.\nThe eXpress website at\nbio.math.berkeley.edu\nis now defunct. This GitHub site now serves as the project archive. Note that the eXpress software is also no longer being developed. We recommend you use\n[kallisto](http://pachterlab.github.io/kallisto/)\ninstead.\n## 02.09.2014 • eXpress Mac 1.5.1 binary updated.\nThe previous 1.5.1 binary for OSX was linked with a dynamic Protobuf library that caused the binary to fail on systems without the library installed. The binary has now been updated.\nThere is no need to update if you were not using this binary or the binary was working for you previously.\n## 12.08.2013 • eXpress now available in the cloud with[eXpress-D](https://github.com/adarob/eXpress-d)!\nThanks in major part to the amazing work of\n[Harvey Feng](https://github.com/harveyfeng)\n, a distributed, batch version of eXpress can now be run on a cluster using\n[Apache Spark](http://spark.incubator.apache.org/)\nto provide a scalable solution for fragment assignment and abundance estimation. Since\n[eXpress-D](https://github.com/adarob/eXpress-d)\nuses the full batch EM algorithm, it provides the most accurate estimates according to our tests.\nFor more details, please read our\n[manuscript](http://www.biomedcentral.com/1471-2105/14/358)\nin BMC Bioinformatics and check out the\n[wiki](https://github.com/adarob/express-d/wiki)\non GitHub.\n## 12.08.2013 • eXpress 1.5.1 released\nThis update is a minor patch containing the following bug fixes:\n* Fixed occasional crash during writing of results.\n* Added support for FASTA files containing empty lines.\n## 11.18.2013 • eXpress is now on GitHub!\nIn order to speed up development, we're excited to announce that the eXpress codebase will now be stored on a public repository at GitHub (\n[https://github.com/adarob/eXpress](https://github.com/adarob/eXpress)\n).\nIf you have a feature you want to add or a bug you want to fix, please feel free to make a pull request.  If you're just interested in helping further the project along but don't have anything specific in mind, check out the\n[Issues](https://github.com/adarob/eXpress/issues)\npage or\n[contact us](mailto:ask.xprs@gmail.com)\n! We always have a few more ideas than we have time to implement.\nThanks to everyone for their contributions so far.  We hope you can help make eXpress even better!\n## 11.17.2013 • eXpress 1.5.0 released\nThis update contains the following fixes and improvements:\n* Now compatible with inputs containing more than 2 haplotypes. Just create a comma-separate list of haplotypes, one set per line, and use the[-H,--haplotype-file](manual.html#options)option._Thanks to Lindy McBride for helping test this feature._\n* Added TPM to output._Thanks to Richard Smith for the implementation!_\n* Made auxiliary parameter updates atomic to correct biases that are most apparent in ASE analyses. Leads to significant improvements in accuracy even in non-ASE settings. See the[user group](https://groups.google.com/forum/#!category-topic/express-users/questions--support/5Dy5KycNjeE)for more details._Thanks to William Nelson for helping squash this bug._\nMore exciting news coming later this week...stay tuned!\n## 09.26.2013 • eXpress 1.4.1 released\nThis update is a minor patch containing the following bug fixes:\n* Fixed bug occasionally causing NaNs to appear in output for single-end datasets.\n* Slight correction to likelihood calculation for very short targets.\n* Fixed crash when using--no-error-model.\n## 07.29.2013 • eXpress 1.4.0 released\nMajor Changes:\n* Added improved support for allele-specific expression for phased transcripts. See the[-H,--haplotype-file](manual.html#options)option for more details.\n* Improved logging, now using stderr by default.\n* Made bundle handling and merging threadsafe.\n* Added max-read-len option and related error message.\n* Optional compilation using GooglePerfTools TCMalloc for improved speed.\n* Various minor bug fixes and performance improvements.\n## 07.21.2013 • Sneak peak at eXpress 2\nWe are presenting a poster at ISMB 2013 highlighting the new \"RNA-DNA Difference/RNA Editing\"\n          detection feature coming in eXpress 2 this fall. If you aren't at the conference, you can\n          view the poster\n[here](http://cs.berkeley.edu/~adarob/posters/xprs_edit_poster.pdf)\n.\n## 06.03.2013 •ReXpress now available!\nThe developers of eXpress along with UC Berkeley MCB graduate student Lorian Schaeffer\n          have developed a new method for updating abundance estimates after a change in the annotation.\n          Details on the method can be found in our recent\n[Bioinformatics paper](http://bioinformatics.oxfordjournals.org/content/early/2013/05/21/bioinformatics.btt197)\n.\nThe method has been implemented in a software tool called\nR\neXpress, which can be found at\n[bio.math.berkeley.edu/ReXpress](http://bio.math.berkeley.edu/ReXpress)\n.\n## 03.15.2013 • User Forum • eXpress 1.3.1 released\nWe have now created a\n[User Forum](https://groups.google.com/d/forum/express-users)\nfor users to ask questions, provide assistance, share best practices, and post useful scripts.  This is a great first stop if you need help using eXpress!\neXpress 1.3.1 Changes:\n* Corrected an issue where output SAM/BAM files were partially truncated.\n* Removed a directional (RF) warning that occurred improperly.\n* '/1' and '/2' are now automatically stripped from the suffix of read names.\n* FPKM is now reported in scientific notation.\n* Online estimates are now rescaled and projected before additional batch rounds.\n## 01.17.2013 • eXpress 1.3.0 released\nChanges:\n* Fixed an issue where indel parameters were not properly used in the likelihood.\n* Added indel parameters to the params.xprs output file.\n* Position indexing in params.xrps is now 1-based.\n* Added the ability to load parameters from a params.xprs file. See the--aux-param-fileoption in[Manual](manual.html#usage)for more details.\n* Corrected minor issue that could effect variance bounding.\n* Added--library-sizeoption for FPKM calculations. See the[Manual](manual.html#usage)for more details.\n* Added warning when dataset is too small for computing bias parameters.\n## 11.26.2012 • eXpress 1.2.2 released\nChanges:\n* Fixed an issue affecting the variance, which led to unreasonably large confidence intervals and invalid ambiguous count distribution parameters. These\n         parameters (alpha and beta) will now always be greater than 0.\n* Fixed an in issue making it impossible to enable additional batch rounds using the-B/--additional-batchoption.\n* Added options for single-end strand-specific protocols (--f-strandedand--r-stranded). See the[Manual](manual.html#usage)for more details.\n* Added a warning message when a library is likely strand-specific but the proper flag has not been given.\n* The beta binomial distribution parameters are now reported in scientific notation in results.xprs.\n## 11.19.2012 • eXpress manuscript now available online!\nThe eXpress manuscript will appear in the January issue of Nature Methods. However, an early\n          online version is now available on the Nature Methods website:\nRoberts A and Pachter L (2012).\n**Streaming fragment assignment for real-time analysis of sequencing experiments.**\n_Nature Methods._\n→\n[doi:10.1038/nmeth.2251](http://dx.doi.org/10.1038/nmeth.2251)\n## 10.19.2012 • eXpress 1.2.1 released\nThis release includes changes to the available options as well as patches for the bugs listed below.\n* Made some previously hidden options available as \"Advanced Options\". See the[Manual](manual.html#usage)for more details.\n* Fixed a rare issue affecting indels whereby indels were not properly being penalized in alignment likelihoods. Added a maximum allowed indel size along with geometrically distributed prior on indel length probabilities to correct this issue. See--max-indel-sizeargument in the[Manual](manual#usage)for more details.\n* Fixed a bug leading to incorrect learning of mismatch parameters (introduced in 1.2.0).\n* Fixed a bug leading to a segfault when using single-end reads (introduced in 1.2.0).\n* Added missing CMake configuration file to source tarball.\n## 09.27.2012 • eXpress 1.2.0 released\nThis maintenance release includes major refactoring and patches for the bugs listed below.\n* Refactored fragment objects for readability and performance improvements.\n* Fully completed source documentation and improved formatting style.\n* Now ignores paired-end fragments where the upstream read is reverse complemented and/or the downstream read is not.\n* Fixed a bug where average bias was computed incorrectly, affecting estimation accuracy.\n* Fixed a bug where soft clipping was ignored, leading to a segfault.\n* Fixed a bug where very long reads (> 200 bp) would cause a segfault.\n* Fixed a bug where small fragment length standard deviations could lead to NaNs.\nThanks to the users who reported and helped fix these bugs.\n## 06.30.2012 • eXpress Walkthrough\n[Harold Pimentel](http://www.eecs.berkeley.edu/~pimentel/)\nhas made an excellent walkthrough for today's\n[*Seq I Meeting](http://qb3.berkeley.edu/qb3/starseq/)\n, which is available\n[here](http://lmcb.wikispaces.com/eXpress+Walkthrough)\n. New users should have a look if you need help getting started with eXpress!\n## 06.24.2012 • eXpress 1.1.1 released\nThis release includes patches for the minor bugs listed below.\n* The stand-specific modes (--fr-strandedand--rf-stranded) were not being enabled by the command-line arguments. This has been corrected.\n* In rare cases, NaN and negative counts were being output in results.xprs. This issue has also been corrected.\n* Linux build is now compiled on CentOS 5 with GCC 4.4.6 for improved compatibility with older installations.\nThanks to the users who reported and helped fix these bugs.\n## 05.22.2012 • eXpress 1.1.0 Released\nThis release brings an important new feature allowing users to combine reads from a single sample sequenced from different library prepartions or using different reads lengths.  Please read the\n[FAQ](faq#seppreps)\nand\n[Manual](manual#sam)\nfor details on how to use this feature.\nThe Bowtie2 \"bug\" we reported previously was actually due to mistakes made by several users in sorting files.  Output from Bowtie and Bowtie2 are already in the correct order with alignments grouped by read and do not need to be re-sorted.  If you are using a different aligner, you\nmay\nneed to sort the alignments.  See the\n[Manual](manual.html#sam)\nfor more details and sorting commands. To help avoid these issues in the future, we have implemented a method that will detect improperly ordered alignments in input files (see Release Notes below).\n**Release Notes:**\n* Added the ability to combine reads sequenced from different library preparations or using different read lengths.  See the[FAQ](faq.html#seppreps)for important details if using this feature.\n* Added a method to detect improperly ordered SAM/BAM files.\n* Fixed bug where it was not possible to enable additional-batch mode.\n## 05.01.2012 • Follow-up for Bowtie2 users\n**UPDATE (05.22.2012):**\nIt has been discovered that this \"bug\" was not related to Bowtie2 but was due to users imporoperly sorting their alignment files.  See the 05.22.2012 announcement for more details.\nSome users have asked questions about the Bowtie2 bug we reported yesterday.  We have developed a way to test if this bug will affect your results and by how much.  You should run one of the pairs of commands below (depending on if you file is in SAM or BAM format).  The first command prints how many reads (+ header lines) eXpress will see due to the bug and the second command prints how many reads (+ header lines) eXpress would see without the bug (the correct number).  The difference between the two will tell you how many reads are being \"double counted\" by eXpress.  If this number is relatively small, there is no cause for alarm.  If it is large, you should sort your file and rerun eXpress.  The commands to do this sorting can be found in the\n[Manual](manual.html#sam)\n.  Please let us know if you have any further questions about this by emailing us at\nask.xprs@gmail.com\n.\n#### Test commands:\n(w/ SAM files)\n* cut -f1 hits.sam | uniq | sort | wc -lcut -f1 hits.sam | uniq | sort | uniq | wc -l\n(w/ BAM files)\n* samtools view hits.bam | cut -f1 | uniq | sort | wc -lsamtools view hits.bam | cut -f1 | uniq | sort | uniq | wc -l\n## 04.30.2012 • Warning for Bowtie2 users (UPDATED)\n**UPDATE (05.22.2012):**\nIt has been discovered that this \"bug\" was not related to Bowtie2 but was due to users imporoperly sorting their alignment files.  See the 05.22.2012 announcement for more details.\nDue to a bug in Bowtie2, the alignments for a given read aren't guaranteed to be in a consecutive block in the SAM output.  Therefore, you must use the --reorder option until the bug is fixed or sort your alignment file using the commands in the\n[Manual](http://bio.math.berkeley.edu/eXpress/manual.html#sam)\n.\nThis bug will cause eXpress to produce incorrect results with no errors or notifications.\n## 04.08.2012 • eXpress 1.0.0 released\nWe are happy to announce the release of eXpress 1.0.0 following numerous tests on simulated and real data, and improvements based on feedback from early users.\n**Release Notes:**\n* New output format (see[Manual](manual.html#output))\n* Indel support including mappings made with[Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2).\n* Bias model improved\n* Minor bug fixes and speed increases\n## 02.16.2012 • eXpress 0.9.5 BETA released\n**Release Notes:**\n* Numerous speed improvements.\n* Reduced memory requirements.\n* Improved bias model.\n* Re-added effective count fields to output.\n* Renamed \"post_count_mean\" field to \"post_count_mode\".\n## 01.05.2012 • eXpress 0.9.4 BETA released\n**Release Notes:**\n* Greatly increased speed of BAM parsing (thanks to improvements in BamTools)\n* Fixed bug where software stalled on first additional EM round in some cases\n* --output-alignments option has been renamed to --output-align-prob\n* Added new option (--output-align-samp) that outputs one alignment for each fragment, sampled at random based on the alignment likelihood\n* Additional EM rounds now defaults to 0 (instead of 1)\n* Removed effective count fields (which can be easily calculated from other fields)\n## 10.19.2011 • eXpress 0.9.3 BETA released\n**Release Notes:**\n* Windows binary now available!\n* Added automatic second round of EM (when input comes from file instead of streaming) that improves results\n* Added new option (--output-alignments) that outputs the alignments in SAM/BAM format along with the probabilistic assignment for each multi-hit\n* No more hash collisions!\n* Fixed bug in polytope projection that led to mean posterior counts outside of the interval between unique and total counts\n## 10.07.2011 • A note to Windows users\nWhile the eXpress code is compatible with Windows, some of its dependencies (Boost, BamTools) have made the compilation on Windows non-trivial.  We know that many users wish to run eXpress on their Window's laptop or desktop since it requires so few resources. We are working to make this a reality and hope to have a Windows 7 binary available in the coming weeks.\nIf you have successfully built eXpress on Windows, please share your magic with us at\n[ask.xprs@gmail.com](mailto:ask.xprs@gmail.com)\n.\n## 09.27.2011 • eXpress 0.9.2 BETA released\n**Release Notes:**\n* Added eff_count_mean and eff_count_var columns to report bias-corrected counts\n* Fixed bug in polytope projection that led to mean posterior counts outside of the interval between unique and total counts\n* Fixed compatibility issue with Linux binary\n## 09.14.2011 • eXpress 0.9.1 BETA released\n**Release Notes:**\n* Fixed bug relating to bias estimation in single-end reads\n* Added variance-covariance file (varcov.xprs)\n* Added parameter (bias, fld, errors, etc.) output file (params.xprs)\n* Added FPKM confidence intervals to results.xprs\n* Column name changes (est_counts->post_counts_mean, est_counts_var->post_counts_var) in results.xprs\n* Estimated (mean posterior) counts are now guaranteed to lay between the total and unique counts using polytope projection\n## 09.01.2011 • eXpress 0.9.0 BETA released\nWe are pleased to announce the release of the first public beta of\n      eXpress! The software is freely available under the\n[OSI](http://www.opensource.org)\n-approved\n[Artistic License 2.0](http://www.opensource.org/licenses/artistic-license-2.0.php)\n.\nPlease send us any comments, suggestions, and bug fixes to\n[ask.xprs@gmail.com](mailto:ask.xprs@gmail.com)\n."
+    },
+    {
+      "url": "https://github.com/adarob/eXpress-d",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:38:52.434069+00:00",
+      "repo_metadata": {
+        "id": 12801219,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMjgwMTIxOQ==",
+        "name": "eXpress-d",
+        "full_name": "adarob/eXpress-d",
+        "private": false,
+        "owner": {
+          "login": "adarob",
+          "id": 1088232,
+          "node_id": "MDQ6VXNlcjEwODgyMzI=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1088232?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/adarob",
+          "html_url": "https://github.com/adarob",
+          "followers_url": "https://api.github.com/users/adarob/followers",
+          "following_url": "https://api.github.com/users/adarob/following{/other_user}",
+          "gists_url": "https://api.github.com/users/adarob/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/adarob/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/adarob/subscriptions",
+          "organizations_url": "https://api.github.com/users/adarob/orgs",
+          "repos_url": "https://api.github.com/users/adarob/repos",
+          "events_url": "https://api.github.com/users/adarob/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/adarob/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/adarob/eXpress-d",
+        "description": "Distributed ambiguous fragment assignment using eXpress and Spark.",
+        "fork": false,
+        "url": "https://api.github.com/repos/adarob/eXpress-d",
+        "forks_url": "https://api.github.com/repos/adarob/eXpress-d/forks",
+        "keys_url": "https://api.github.com/repos/adarob/eXpress-d/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/adarob/eXpress-d/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/adarob/eXpress-d/teams",
+        "hooks_url": "https://api.github.com/repos/adarob/eXpress-d/hooks",
+        "issue_events_url": "https://api.github.com/repos/adarob/eXpress-d/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/adarob/eXpress-d/events",
+        "assignees_url": "https://api.github.com/repos/adarob/eXpress-d/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/adarob/eXpress-d/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/adarob/eXpress-d/tags",
+        "blobs_url": "https://api.github.com/repos/adarob/eXpress-d/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/adarob/eXpress-d/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/adarob/eXpress-d/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/adarob/eXpress-d/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/adarob/eXpress-d/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/adarob/eXpress-d/languages",
+        "stargazers_url": "https://api.github.com/repos/adarob/eXpress-d/stargazers",
+        "contributors_url": "https://api.github.com/repos/adarob/eXpress-d/contributors",
+        "subscribers_url": "https://api.github.com/repos/adarob/eXpress-d/subscribers",
+        "subscription_url": "https://api.github.com/repos/adarob/eXpress-d/subscription",
+        "commits_url": "https://api.github.com/repos/adarob/eXpress-d/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/adarob/eXpress-d/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/adarob/eXpress-d/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/adarob/eXpress-d/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/adarob/eXpress-d/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/adarob/eXpress-d/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/adarob/eXpress-d/merges",
+        "archive_url": "https://api.github.com/repos/adarob/eXpress-d/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/adarob/eXpress-d/downloads",
+        "issues_url": "https://api.github.com/repos/adarob/eXpress-d/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/adarob/eXpress-d/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/adarob/eXpress-d/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/adarob/eXpress-d/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/adarob/eXpress-d/labels{/name}",
+        "releases_url": "https://api.github.com/repos/adarob/eXpress-d/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/adarob/eXpress-d/deployments",
+        "created_at": "2013-09-13T04:09:17Z",
+        "updated_at": "2026-01-04T17:03:37Z",
+        "pushed_at": "2016-01-13T20:34:24Z",
+        "git_url": "git://github.com/adarob/eXpress-d.git",
+        "ssh_url": "git@github.com:adarob/eXpress-d.git",
+        "clone_url": "https://github.com/adarob/eXpress-d.git",
+        "svn_url": "https://github.com/adarob/eXpress-d",
+        "homepage": "",
+        "size": 1823,
+        "stargazers_count": 13,
+        "watchers_count": 13,
+        "language": "Scala",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 1,
+        "watchers": 13,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 3
+      },
+      "readme_content": "## ![eXpress-D](http://bio.math.berkeley.edu/eXpress/img/logo_d.png) eXpress-D\n\nDistributed ambiguous fragment assignment using [eXpress](http://bio.math.berkeley.edu/eXpress) and [Spark](http://spark.incubator.apache.org/).\n\n\n## For current documentation, see the [eXpress-D Wiki](https://github.com/adarob/express-d/wiki).\n"
+    },
+    {
+      "url": "https://github.com/adarob/express-d/wiki",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T18:38:54.720781+00:00",
+      "repo_metadata": {
+        "id": 12801219,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMjgwMTIxOQ==",
+        "name": "eXpress-d",
+        "full_name": "adarob/eXpress-d",
+        "private": false,
+        "owner": {
+          "login": "adarob",
+          "id": 1088232,
+          "node_id": "MDQ6VXNlcjEwODgyMzI=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1088232?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/adarob",
+          "html_url": "https://github.com/adarob",
+          "followers_url": "https://api.github.com/users/adarob/followers",
+          "following_url": "https://api.github.com/users/adarob/following{/other_user}",
+          "gists_url": "https://api.github.com/users/adarob/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/adarob/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/adarob/subscriptions",
+          "organizations_url": "https://api.github.com/users/adarob/orgs",
+          "repos_url": "https://api.github.com/users/adarob/repos",
+          "events_url": "https://api.github.com/users/adarob/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/adarob/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/adarob/eXpress-d",
+        "description": "Distributed ambiguous fragment assignment using eXpress and Spark.",
+        "fork": false,
+        "url": "https://api.github.com/repos/adarob/eXpress-d",
+        "forks_url": "https://api.github.com/repos/adarob/eXpress-d/forks",
+        "keys_url": "https://api.github.com/repos/adarob/eXpress-d/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/adarob/eXpress-d/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/adarob/eXpress-d/teams",
+        "hooks_url": "https://api.github.com/repos/adarob/eXpress-d/hooks",
+        "issue_events_url": "https://api.github.com/repos/adarob/eXpress-d/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/adarob/eXpress-d/events",
+        "assignees_url": "https://api.github.com/repos/adarob/eXpress-d/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/adarob/eXpress-d/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/adarob/eXpress-d/tags",
+        "blobs_url": "https://api.github.com/repos/adarob/eXpress-d/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/adarob/eXpress-d/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/adarob/eXpress-d/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/adarob/eXpress-d/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/adarob/eXpress-d/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/adarob/eXpress-d/languages",
+        "stargazers_url": "https://api.github.com/repos/adarob/eXpress-d/stargazers",
+        "contributors_url": "https://api.github.com/repos/adarob/eXpress-d/contributors",
+        "subscribers_url": "https://api.github.com/repos/adarob/eXpress-d/subscribers",
+        "subscription_url": "https://api.github.com/repos/adarob/eXpress-d/subscription",
+        "commits_url": "https://api.github.com/repos/adarob/eXpress-d/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/adarob/eXpress-d/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/adarob/eXpress-d/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/adarob/eXpress-d/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/adarob/eXpress-d/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/adarob/eXpress-d/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/adarob/eXpress-d/merges",
+        "archive_url": "https://api.github.com/repos/adarob/eXpress-d/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/adarob/eXpress-d/downloads",
+        "issues_url": "https://api.github.com/repos/adarob/eXpress-d/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/adarob/eXpress-d/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/adarob/eXpress-d/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/adarob/eXpress-d/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/adarob/eXpress-d/labels{/name}",
+        "releases_url": "https://api.github.com/repos/adarob/eXpress-d/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/adarob/eXpress-d/deployments",
+        "created_at": "2013-09-13T04:09:17Z",
+        "updated_at": "2026-01-04T17:03:37Z",
+        "pushed_at": "2016-01-13T20:34:24Z",
+        "git_url": "git://github.com/adarob/eXpress-d.git",
+        "ssh_url": "git@github.com:adarob/eXpress-d.git",
+        "clone_url": "https://github.com/adarob/eXpress-d.git",
+        "svn_url": "https://github.com/adarob/eXpress-d",
+        "homepage": "",
+        "size": 1823,
+        "stargazers_count": 13,
+        "watchers_count": 13,
+        "language": "Scala",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 1,
+        "watchers": 13,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 3
+      },
+      "readme_content": "## ![eXpress-D](http://bio.math.berkeley.edu/eXpress/img/logo_d.png) eXpress-D\n\nDistributed ambiguous fragment assignment using [eXpress](http://bio.math.berkeley.edu/eXpress) and [Spark](http://spark.incubator.apache.org/).\n\n\n## For current documentation, see the [eXpress-D Wiki](https://github.com/adarob/express-d/wiki).\n"
+    },
+    {
+      "url": "https://pachterlab.github.io/eXpress/manual.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:38:56.263381+00:00",
+      "content": "# Documentation\nComplete documentation for the source code is available in both\n[html](doc/index.html)\nand\n[pdf](doc/express-doc.pdf)\nformats.\n→\n[Back to top.](#top)\n# Usage\n## Prerequisites\neXpress runs on intel-based computers running Linux, Mac OS X, or Windows.  You can install pre-compiled binaries or build eXpress from the source code. If you wish to build eXpress yourself, you must have a C++ compiler installed (for example,\n[XCode](http://developer.apple.com/tools/xcode)\nfor Mac OS X,\n[Visual C++ Express](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express)\nfor Windows 7) as well as\n[CMake](http://www.cmake.org)\n,\n[BamTools](https://github.com/pezmaster31/bamtools)\n, and the\n[Boost C++ libraries](http://www.boost.org)\n.\n## Running eXpress\nRun\neXpress\nfrom the command line as follows:\n$ express [options]* <target_seqs.fasta> <aligned_reads.(sam/bam)>\nThe following is a detailed description of the options used to control eXpress:\n**Arguments:**\n<target_seqs.fasta>\nA file of target sequences in\n[multi-FASTA](http://en.wikipedia.org/wiki/FASTA_format)\nformat. See\n[Input Files](#fasta)\nfor more details.\n<lib_1.sam,lib_2.sam,...,lib_N.sam>\nA comma-separated list of filenames for reads aligned to the target sequences in\n[SAM format](http://samtools.sourceforge.net)\n. See\n[Input Files](#sam)\nfor more details.\n**Standard Options:**\n-h/--help\nPrints the help message and exits\n-o/--output-dir <string>\nSets the name of the directory in which eXpress will write all of its \n\t\t  output.  The default is \"./\".\n-B/--additional-batch <int>\nSpecifies the number of additional batch EM rounds to perform on the data using the initial results from the online EM as a seed.  Can improve accuracy at the cost of time.\n-O/--additional-online <int>\nSpecifies the number of additional online EM rounds to perform on the data after the initial online round.  Can improve accuracy at the cost of time.\n-m/--frag-len-mean <int>\nSpecifies the mean fragment length.  While the empirical distribution is estimated from paired-end reads on-the-fly, this value paramaterizes the prior distribution.  If only single-end reads are available, this prior distribution is also used to determine the effective length.  Default is 200.\n-s/--frag-len-stddev <int>\nSpecifies the fragment length standard deviation.  While the empirical distribution is estimated from paired-end reads on-the-fly, this value paramaterizes the prior distribution.  If only single-end reads are available, this prior distribution is also used to determine the effective length.  Default is 60.\n-H/--haplotype-file <string>\nSpecifies the location of a comma-separated file of sets of target IDs (one set per line) specifying which targets represent multiple haplotypes of a single feature (ie, transcript). Useful for allele-specific expression.\n--output-align-prob\nWith this option, eXpress outputs an additional file called\nhits.prob.(sam/bam)\ncontaining identical copies of all input alignments with an additional\nXP\ntag that contains the estimated probability that each alignment of the read (pair) is the \"correct\" one.  The\nXP\nvalues for all alignments of of the same read (pair) will sum to 1.\n--output-align-samp\nWith this option, eXpress outputs an additional file called\nhits.samp.(sam/bam)\ncontaining a single alignment for each fragment sampled at random based on the alignment likelihoods calculated by eXpress.\n--fr-stranded\nWith this option, eXpress only accepts alignments (single-end or paired) where the first (or only) read is aligned to the forward target sequence and the second read is aligned to the reverse-complemented target sequence.  In directional sequencing, this is equivalent to second-strand only. If all reads are single-end,\n--f-stranded\nshould be used instead. Disabled by default.\n--rf-stranded\nWith this option, eXpress only accepts alignments (single-end or paired) where the first (or only) read is aligned to the reverse-completemented target sequence and the second read is aligned to the forward target sequence.  In directional sequencing, this is equivalent to first-strand only. If all reads are single-end,\n--r-stranded\nshould be used instead. Disabled by default.\n--f-stranded\nWith this option, eXpress only accepts single-end alignments to the forward target sequence.  In directional sequencing, this is equivalent to second-strand only. Disabled by default.\n--r-stranded\nWith this option, eXpress only accepts single-end alignments to the reverse target sequence.  In directional sequencing, this is equivalent to second-strand only. Disabled by default.\n--no-update-check\nWith this option, eXpress will not ping our server to see if a newer version is available.\n**Advanced Options:**\n-f/--forget-param <float>\nA parameter specifying the rate at which the prior is \"forgotten\" by increasing the mass of fragments during online processing. Larger numbers (max of 1) mean a slower rate, which decreases convergence but improves stability. Smaller numbers (minumum of 0.5) increase the rate, which may lead to faster convergence but can also lead to instability.\n--library-size <int>\nSpecifies the number of fragments in the library to be used in the FPKM calculation. If left unspecified, this number will be computed from the input.\n--max-indel-size <int>\nA parameter specifying the maximum allowed size of a single indel. Alignments with larger indels will be ignored. A geometric prior for indel length is fit so that all but 10e-6 of the probability mass lies within the allowed region. The default is 10.\n--calc-covar\nWith this option, eXpress calculates the covariance between targets and outputs them for use in differential expression analysis. This calculation requires slightly more time and memory.\n--expr-alpha <float>\nA parameter specifying the weight of uniform the target abundance prior, in pseudo-counts per bp. The default is 0.01.\n--stop-at <int>\nA parameter specifying the number of fragments to process before quitting.\n--burn-out <int>\nA parameter specifying the number of fragments after which to stop learning the auxiliary parameters (fragment length, bias, error).\n--no-bias-correct\nWith this option, eXpress will not measure and account for sequence-specific biases. Will lead to a slight initial increase in speed at the expense of accuracy.\n--no-error-model\nWith this option, eXpress will not measure and account for errors in alignments. Will lead to an increase in speed, but may greatly decrease accuracy.\n--aux-param-file <string>\nSpecifies an auxiliary parameter file output by a different run of eXpress to be used as the auxiliary parameters for this round. Greatly improves speed and should be used when a subset of the targets or fragments are being used in a second estimation.\n→\n[Back to top.](#top)\n# Input Files\n## Target Sequences (FASTA)\neXpress requires a\n[multi-FASTA](http://en.wikipedia.org/wiki/FASTA_format)\nfile of target sequences for which the abundances will be measured. In the case of RNA-Seq, these are the transcript sequences.  If\n\t  \tthe transcriptome of your organism is not\n        annotated, you can generate this file from your sequencing\n        reads using a\n_de novo_\ntranscriptome assembler such as\n[Trinity](http://trinityrnaseq.sourceforge.net/)\n,\n[Oases](http://www.ebi.ac.uk/~zerbino/oases/)\n, or\n[Trans-ABySS](http://www.bcgsc.ca/platform/bioinfo/software/trans-abyss)\n.\n        If your organism has a reference genome, you can assemble\n        transcripts directly from mapped reads using\n[Cufflinks](http://cufflinks.cbcb.umd.edu/)\n. If your genome is already annotated (in\n        GTF/GFF), you can generate a multi-FASTA file using the\n[UCSC Genome Browser](http://genome.ucsc.edu/)\nby uploading your annotation as a track and downloading the sequences under the \"Tables\" tab.\n## Read Alignments (SAM/BAM)\neXpress also requires a file, multiple files, or a piped stream of SAM or binary SAM (BAM) alignments as input.  The SAM alignments should be generated by mapping your sequencing reads to the target sequences specified in the multi-FASTA input file described above.  For more details on the SAM format, see the\n[specification](http://samtools.sourceforge.net/SAM1.pdf)\n.  Many short read mappers including\n[Bowtie](http://bowtie-bio.sourceforge.net)\n,\n[Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2)\n,\n[BWA](http://bio-bwa.sourceforge.net/)\n, and\n[MAQ](http://maq.sourceforge.net/)\ncan produce output in this format. It is important that you allow many multi-mappings (preferably unlimited) in order to allow eXpress to select the correct alignment instead of the mapper.\nIf using paired-end reads, the read names must match for each pair, excluding '/1' and '/2' suffix identifiers.  Also, the SAM file supplied to eXpress should be grouped by read id.  If you aligned your reads with Bowtie, your alignments will be properly ordered already.  If you used another tool, you\n\t  should ensure that they are properly sorted.  You can sort your SAM using the following command:\nsort -k 1 hits.sam > hits.sam.sorted\nYou can sort your BAM using this command:\nsamtools sort -n hits.bam hits.sorted\nIf multiple libraries were prepared for the same sample or multiple read lengths were used in different sequencing runs, the alignments for each should be grouped in separate SAM files so that auxiliary parameters can be estimated independently.  The filenames can then be input into eXpress as a comma-separated (with no spaces) list of SAM files.  See\n[above](#running)\nfor an example.  When this feature is used, separate\n[parameter estimates](#param)\nwill be output for each library, but only a single\n[abundance](#expr)\nfile will be produced.\n→\n[Back to top.](#top)\n# Output Files\n## Target Abundances (results.xprs)\nThis file is always output and contains the target abundances and other values calculated based on the input sequences and read alignments. The file has 10 tab-delimited columns, sorted by the bundle_id (column 1). The columns are defined as follows:\n#\nColumn Name\nExample\nDescription\n1\nbundle_id\n10\nID of bundle the target belongs to.  A bundle is defined as the transitive closure of targets that share multi-mapping reads.\n2\ntarget_id\nNM_016467\nThe ID given to the target in the input multi-FASTA file.\n3\nlength\n2182\nThe number of base pairs in the target sequence given in the input multi-FASTA file.\n4\neff_length\n783.136288\nThe length of the target adjusted for fragment biases (length, sequence-specificity, and relative position). This number is what the fragment counts are normalized by to calculate FPKM, not the true length.\n5\ntot_counts\n99\nThe number of fragments mapping (uniquely or ambiguously) to this target.\n6\nuniq_counts\n7\nThe number of fragments uniquely mapping to this target.\n7\nest_counts\n26.702456\nThe estimated number of fragments generated from this target in the sequencing experiment.\n8\neff_counts\n74.399258\nThe estimated number of fragments generated from this target in the sequencing experiment, adjusted for fragment and length biases.  In other words, his is the expected number of reads from the experiment if these biases did not exist.  This is the value recommended for input to count-biased differential expression tools.\n9\nambig_distr_alpha\n3.154652\nThe alpha parameter for the posterior beta-binomial distribution fit to the ambiguous reads.\n10\nambig_distr_beta\n2.293653\nThe beta parameter for the posterior beta-binomial distribution fit to the ambiguous reads.\n11\nfpkm\n3.514176\nThe estimated relative abundance of this target in the sample in units of\n**f**\nragments\n**p**\ner\n**k**\nilobase per\n**m**\nillion mapped. This value is proportional to est_counts divided by eff_length.\n12\nfpkm_conf_low\n2.119151\nThe lower bound of the 95% confidence interval for the FPKM.\n13\nfpkm_conf_high\n4.909200\nThe upper bound of the 95% confidence interval for the FPKM.\n14\nsolvable\nT\nA binary (T/F) value indicating whether the likelihood function has a unique maximum.  If false (F), the reported posterior distribution is uniform.\n15\ntpm\n2.347222e+05\nTranscripts per million. See\n[description](http://lynchlab.uchicago.edu/publications/Wagner,%20Kin,%20and%20Lynch%20(2012).pdf)\n.\nSee the\n[Methods](overview.html#methods)\nfor more details on how these values are calculated.\n## Parameter Estimates (params.xprs)\nThis file contains the values of the other parameters (besides abundances and counts) estimated by eXpress.  The file is separated into sections for each parameter type, beginning with a '>' symbol. Following this symbol is the section header containing a name for the parameter type followed by the values on subsequent lines.  All values belong to this parameter field until the next '>' or the end of the file.  The following parameter types are output to this file:\n#\nParameter Type\nDescription\nOutput Format\n1\nFragment Length Distribution\nThe empirical distribution on fragments lengths.\nThe fragment length range is listed next to the section header in paranthesis (0-800 by default).  The next line contains a tab-delimited list of probabilities for these lengths in order.\n2\nFirst Read Mismatch\nThe first-order Markov model for mismatches between the reference and observed nucleotides for the first read sequenced in a pair.\nEach line begins with the nucleotide position in the read followed by a colon (0-indexed).  The column header denotes the which \"substitution\" the probability is for.  For example, a value in the column labeled \"CG->*T\" in the row labeled 10 is the conditional probability that a read has a 'T' at the 11th position given it is mapped to a reference having a 'C' in the 10th position and a 'G' in the 11th.  Note that since this is a conditional probability, CG->*A, CG->*C, CG->*G, CG->*T will sum to 1.\n3\nSecond Read Mismatch\nThe first-order Markov model for mismatches between the reference and observed nucleotides for the second read sequenced in a pair.\nSame as above.\n4\n5' Sequence-Specific Bias\nParameters relating to the likelihood of the sequence surrounding the 5' end of a fragment in transcript coordinates.  See\n[Roberts, et al. (2010a)](http://genomebiology.com/2011/12/3/R22/abstract)\nfor more details.\nThis section is divided into 3 subsections.  First is a matrix of the empirical nucleotide distribution for observed fragments (\"Observed Marginal Distribution\") at each position in a window surrounding the 5' end of the fragment.  The column headers give the 0-indexed position number with negatives being upstream in the target sequence.  Each row gives the probability for a different nucleotide, which is specified in the first column followed by a colon.  Note that since this is a probability distribution, each column will sum to 1.  The second subsection contains the \"Observed Conditional Probabilities\".  These are the conditional probabilities for the 3rd order Markov model, the columns specifying the conditional event in the observed fragments and the row specifying the window position.  The third matrix is the \"Expected Conditional Probabilities\".  This matrix is similar to the previous, except the probabilities are calculated assuming target sampling based only on fragment length and relative abundance, and fragment sampling within a target dependent only on length (no sequence biases).  Bias weights in eXpress are calculated by taking the ratio of obesrved to expected probability.\n5\n3' Sequence-Specific Bias\nParameters relating to the likelihood of the sequence surrounding the 3' end of a fragment in transcript coordinates.  See\n[Roberts, et al. (2010a)](http://genomebiology.com/2011/12/3/R22/abstract)\nfor more details.\nSame as above, except for the 3' fragment end.\nIf multiple alignment files were provided, a separate parameter output will be output for each with a unique index identifying its position in the command-line argument given by the user (ie, the second SAM file in the argument list will be named 'params.2.xprs').\n## Count Variance-Covariance (varcov.xprs)\nThis file is produced only when the\n[--calc-covars](options)\noption flag is used as described\n[above](#running)\n.  The file contains the estimated variances and covariances on the counts between pairs of targets that shared multi-mapped reads, primarily to be used in differential expression analysis.  Since the covariance between targets in different bundles is always 0, the full sparse matrix is broken up into smaller tab-delimited matrices for each bundle.\nEach bundle's matrix is headed by an identifier line that begins with a greater than symbol (>) followed by the bundle id and a comma-separated list of targets in the bundle.  The ordering of this list provides the indices for the matrix that is to follow.  For example, in bundle 1 of the output above, the fifth value in the second row (-2.862072e+02) is the covariance between NM_153633 and NM_014620. Notice that an identical value is also in the second column of the fifth row, as the variance-covariance matrix will always be symmetric.\nSee the\n[Methods](overview.html#methods)\nfor more details on how these values are calculated.\n→\n[Back to top.](#top)"
+    }
+  ]
+}

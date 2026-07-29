@@ -1,0 +1,66 @@
+{
+  "case_id": "nextalign__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/nextalign/cmd/1.9.0+galaxy0,toolshed/nextalign/cmd/1.9.0+galaxy0",
+    "data": {
+      "name": "nextalign",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.9.0+galaxy0"
+      ],
+      "label": [
+        "NextAlign"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Viral genome sequence alignment."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nNextalign is a viral genome sequence alignment algorithm used in Nextclade.\n\nIt will perform a pairwise alignment of provided sequences against a given reference sequence using banded local alignment algorithm with\naffine gap-cost. Band width and rough relative positions are determined through seed matching.\n\nNextalign will strip insertions relative to the reference and output them in a separate CSV file.\n\nOptionally, when provided with a gene map and a list of genes, Nextalign can perform translation of these genes.\n\nCurrently Nextalign primarily focuses on SARS-CoV-2 genome, but it can be used on any virus, given a sufficiently similar\nreference sequence (less than a 5% divergence).\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

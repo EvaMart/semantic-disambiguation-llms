@@ -1,0 +1,149 @@
+{
+  "case_id": "vsolassobag__lib",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/vsolassobag/lib/None",
+    "created_at": "2025-04-02T12:51:28.020105",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:38:51.348493",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/vsolassobag/lib/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "vsolassobag",
+      "type": "lib",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "VSOLassoBag"
+      ],
+      "links": [],
+      "webpage": [
+        "https://seqworld.com/VSOLassoBag/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A variable-selection oriented LASSO bagging algorithm for biomarker discovery in omic-based translational research."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Jiaqi Liang",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Chaoye Wang",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Di Zhang",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Qi Zhao",
+          "email": "zhaoqi@sysucc.org.cn",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Biomarkers",
+          "uri": "http://edamontology.org/topic_3360"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein expression",
+          "uri": "http://edamontology.org/topic_0108"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Feature selection",
+          "uri": "http://edamontology.org/operation_3936"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67e2c2b7b57beba26405d4fa"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/vsolassobag/lib/None"
+  },
+  "evidence": [
+    {
+      "url": "https://seqworld.com/VSOLassoBag/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:29:45.071685+00:00",
+      "content": "## 1. Introduction\n**VSOLassoBag**\nis a variable-selection oriented Lasso\nbagging algorithm for\n**biomarker development in omics-based\ntranslational research**\n, providing a bagging Lasso framework for\n**selecting significant variables from multiple models**\n. A\nmain application of this package is to screen a limited number of\nvariables that are less dependent to the training data sets. Basically,\nthis package was initially developed to adjust Lasso selected results\nfrom bootstrapped sample sets. The variables with the highest frequency\namong several selected results were considered as the stable variables\nto discriminate different sample sets. However, it is usually difficult\nto determine the cut-off point in terms of frequency when applied in\nreal data sets. In this package, we introduced several methods, namely\n(1)\n**curve elbow point detection**\n, (2)\n**parametric\nstatistical test**\nto help determine the cut-off point for\nvariable selection. The source code and documents are freely available\nthrough Github (\n[https://github.com/likelet/VSOLassoBag](https://github.com/likelet/VSOLassoBag)\n).\n### 1.1 Citation\nIf you find this tool useful, please cite:\n**Liang J, Wang C, Zhang D, Xie Y, Zeng Y, Li T, Zuo Z, Ren J,\nZhao Q. VSOLassoBag: a variable-selection oriented LASSO bagging\nalgorithm for biomarker discovery in omic-based translational research.\nJ Genet Genomics. 2023 Jan 3:S1673-8527(22)00285-5. doi:\n10.1016/j.jgg.2022.12.005. Epub ahead of print. PMID: 36608930.**\n## 2. Installation\nVSOLassoBag can run in both Windows system and most POSIX\nsystems.\n### 2.1 Via CRAN\n<#cb1-1>\ninstall.packages\n(\n\"VSOLassoBag\"\n)\n### 2.2 Via GitHub\nTo the latest version of this package, start R and enter:\n<#cb2-1>\nif\n(\n!\nrequireNamespace\n(\n\"devtools\"\n,\nquietly =\nTRUE\n)) {\n<#cb2-2>\ninstall.packages\n(\n\"devtools\"\n)\n<#cb2-3>\n}\n<#cb2-4>\ndevtools\n::\ninstall_github\n(\n\"likelet/VSOLassoBag\"\n)\n## 3. Prepare input data\nTo perform analysis with\nVSOLassoBag\nfunction, you need\nto provide:\n* **ExpressionData**is an object constructed by\nSummarizedExperiment, including independent variables (e.g., expression\nmatrix) and dependent/outcome variable(s). Please view the[SummarizedExperiment\ndoucumention](https://bioconductor.org/packages/release/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html)for the construction of SummarizedExperiment\nobjects.\n* **character**indicating the type of dependent\nvariables as input to the parametera.family.\n**Note**\n:\n* a.familyis determined entirely by the type ofdependent/outcome variable(s).\n* You can also tune other parameters to better balance the\nperformance and resource required for the analysis. Key parameters\nincludebootNfor bagging times, andbagFreq.sigMethodfor the cut-off point decision\nmethod.\n### 3.1 Independent variables\nIndependent variables\nis a matrix-like object with\nvariables as rows and observations as columns, all the entries should be\nnumeric. It can be obtained by\nSummarizedExperiment::assay\nfunction.\n**ExampleIndependent variablesmatrix**\n[,1]       [,2]       [,3]        [,4]        [,5]       [,6]\nX_1 -1.0059043 -0.5831154  0.5188620  0.08714558  0.45080348  0.1149953\nX_2  1.2907372 -0.1005391  0.3385391  0.28154759 -0.14453034  1.0213830\nX_3 -0.5321077  1.9809263  0.5795232  0.98104200 -0.02066287 -1.0550853\nX_4 -0.9984327  1.4455361  1.3130022  0.47038414 -1.23164279  2.3385465\nX_5 -0.2032319 -0.6088388 -1.3633668 -0.22835534  2.33349367  0.2281900\nX_6  2.4383744  0.7443007  1.7134854  0.62076548  0.07363745 -0.0915762\n### 3.2 dependent/outcome variable(s)\ndependent/outcome variable(s)\nstore sample information\nwith the same rows as the samples in the independent variables matrix\nand can be invoked by\nSummarizedExperiment::colData\nfunction.\n**Exampleout.matvector**\n[1]  0.1580122  0.4223877  4.3253401  3.9309707  1.2470942 -0.4556825\n### 3.3 a.family\na.family\nis a character determined by the data type of\nout.mat\n, including\n**binomial**\n,\n**gaussian**\n,\n**cox**\n,\n**multinomial**\n,\n**mgaussian**\n,\n**poisson**\n.\n## 4. Results\nA list with:\n* results: a dataframe containing**variables**with selection frequency >= 1. If settingbagFreq.sigMethod == \"PST\", the**P.value**and the**P.adjust**of each variable will be provided. If\nsettingbagFreq.sigMethod = \"CEP\"or using the elbow point\nindicators, elbow point(s) will be marked with*****and**thresholds**for each variable will be assigned.\n* permutations: the permutation test results.\n* model: the regression model built on LassoBag\nresults.\n## 5. Usage Example\nFor tutorial purpose, here we used two examples utilizing different\ncut-off point decision methods to exhibit how to interpret results. The\ndata is simulated by Gaussian model and you can obtain it by\ndata(simulated_example)\n### 5.1 Using “CEP” cut-off point decision method\n“CEP” (i.e.\n**“Curve Elbow Point Detection”**\n) is the\ndefault and recommended method for cut-off point decision. This method\nassumes that a sharp decrease of the observed frequency should separate\nimportant features from those unimportant ones, and based on this\ndetects the elbow point(s) on the observed frequency curve. Finally the\nfeatures with observed frequency higher than the elbow point are\ninferred as important features.\n**Note:**\nThere may be\n**more than one elbow\npoint**\ndetected on the curve when using loose threshold,\ntherefore it is recommended to use a stricter threshold first (use a\nlarger\nkneedle.S\n) and the algorithm will automatically\nloosen the S parameter in case no elbow point can be found.\n<#cb5-1>\nlibrary\n(VSOLassoBag)\n<#cb5-2>\ndata\n(ExpressionData)\n<#cb5-3>\nset.seed\n(\n19084\n)\n<#cb5-4>\nVSOLassoBag\n(\nExpressionData =\nExpressionData,\noutcomevariable =\n\"y\"\n,\nbootN =\n100\n,\na.family =\n\"gaussian\"\n,\nbagFreq.sigMethod =\n\"CEP\"\n,\ndo.plot =\nTRUE\n)\n**Results of important variables:**\nSat Jan 14 09:27:06 2023 -- INIT process completed, start analyzing \nSat Jan 14 09:27:06 2023 -- start calculating observed frequency \n2023-01-14 09:28:27--Bagging finished ...\nSat Jan 14 09:28:28 2023 -- Using Non-permutation method to determine a cutoff point \nDetecting Elbow Points on the Observed Frequency Curve...\nUsing S = 10 for elbow point dection.\nSat Jan 14 09:28:28 2023 -- Done\n    variable Frequency elbow.point Diff     Thres\n3        X_3       100                0  0.000000\n7        X_7       100                0  0.000000\n2        X_2        99                1  0.000000\n10      X_10        98                1  0.000000\n6        X_6        97                1  0.000000\n9        X_9        88           *    9  4.822785\n5        X_5        87                1  4.822785\n8        X_8        82                5  4.822785\n4        X_4        62           *   20 15.822785\n1        X_1        45               17 15.822785\n59     X_108        28               17 15.822785\n226    X_468        25                3 15.822785\n86     X_169        21                4 15.822785\n193    X_404        19                2 15.822785\n**CEP Observed Frequency Curve (generated bydo.plot = TRUE):**\n### 5.2 Using “PST” cut-off point decision method\n“PST” (i.e.\n**“Parametric Statistical Test”**\n) is one of\nthe alternative methods for cut-off point decision, which is computed as\nfast and memory-efficient as “CEP”. It assumes the expected selection\nfrequency of all variables follows a binomial distribution, so we can\nfirst model such a theoretical background distribution, and then obtain\nthe statistical significance (p-value) of all variables.\n<#cb7-1>\nlibrary\n(VSOLassoBag)\n<#cb7-2>\ndata\n(ExpressionData)\n<#cb7-3>\nset.seed\n(\n19084\n)\n<#cb7-4>\nVSOLassoBag\n(\nExpressionData =\nExpressionData,\noutcomevariable =\n\"y\"\n,\nbootN =\n100\n,\na.family =\n\"gaussian\"\n,\nbagFreq.sigMethod =\n\"PST\"\n,\ndo.plot =\nTRUE\n)\n**Results of PST method**\nSat Jan 14 09:28:29 2023 -- INIT process completed, start analyzing \nSat Jan 14 09:28:29 2023 -- start calculating observed frequency \n2023-01-14 09:29:51--Bagging finished ...\nSat Jan 14 09:29:52 2023 -- Using Non-permutation method to determine a cutoff point \nUsing Parametric Statistical Test...\nSat Jan 14 09:29:52 2023 -- Done\n    variable Frequency       P.value      P.adjust\n3        X_3       100  0.000000e+00  0.000000e+00\n7        X_7       100  0.000000e+00  0.000000e+00\n2        X_2        99 3.872023e-116 3.071805e-114\n10      X_10        98 5.138189e-113 3.057222e-111\n6        X_6        97 3.375159e-110 1.606576e-108\n9        X_9        88  1.233395e-89  4.892466e-88\n5        X_5        87  1.214149e-87  4.128108e-86\n8        X_8        82  3.167383e-78  9.422964e-77\n4        X_4        62  4.736353e-47  1.252502e-45\n1        X_1        45  1.290263e-26  3.070827e-25\n59     X_108        28  2.930143e-11  6.339763e-10\n226    X_468        25  3.983529e-09  7.900667e-08\n86     X_169        21  1.372018e-06  2.511849e-05\n193    X_404        19  1.836787e-05  3.122538e-04\n**PST Observed Frequency Distribution (generated bydo.plot = TRUE):**\n## 6. Session Info\nR version 4.1.1 (2021-08-10)\nPlatform: x86_64-w64-mingw32/x64 (64-bit)\nRunning under: Windows 10 x64 (build 19044)\n\nMatrix products: default\n\nlocale:\n[1] LC_COLLATE=Chinese (Simplified)_China.936 \n[2] LC_CTYPE=Chinese (Simplified)_China.936   \n[3] LC_MONETARY=Chinese (Simplified)_China.936\n[4] LC_NUMERIC=C                              \n[5] LC_TIME=Chinese (Simplified)_China.936    \n\nattached base packages:\n[1] stats     graphics  grDevices utils     datasets  methods   base     \n\nother attached packages:\n[1] VSOLassoBag_0.99.0\n\nloaded via a namespace (and not attached):\n [1] POT_1.1-10                  lattice_0.20-44            \n [3] assertthat_0.2.1            glmnet_4.1-2               \n [5] digest_0.6.27               foreach_1.5.1              \n [7] utf8_1.2.1                  R6_2.5.1                   \n [9] GenomeInfoDb_1.28.4         stats4_4.1.1               \n[11] evaluate_0.16               ggplot2_3.3.5              \n[13] pillar_1.6.2                zlibbioc_1.38.0            \n[15] rlang_0.4.11                jquerylib_0.1.4            \n[17] S4Vectors_0.30.0            Matrix_1.3-4               \n[19] rmarkdown_2.16              splines_4.1.1              \n[21] stringr_1.4.0               RCurl_1.98-1.5             \n[23] munsell_0.5.0               DelayedArray_0.18.0        \n[25] compiler_4.1.1              xfun_0.33                  \n[27] pkgconfig_2.0.3             BiocGenerics_0.38.0        \n[29] shape_1.4.6                 htmltools_0.5.2            \n[31] tidyselect_1.1.1            SummarizedExperiment_1.22.0\n[33] tibble_3.1.2                GenomeInfoDbData_1.2.6     \n[35] bookdown_0.29               IRanges_2.26.0             \n[37] codetools_0.2-18            matrixStats_0.60.1         \n[39] fansi_0.5.0                 crayon_1.4.1               \n[41] dplyr_1.0.7                 bitops_1.0-7               \n[43] grid_4.1.1                  jsonlite_1.7.2             \n[45] gtable_0.3.0                lifecycle_1.0.0            \n[47] DBI_1.1.1                   magrittr_2.0.1             \n[49] scales_1.1.1                rmdformats_1.0.4           \n[51] stringi_1.7.4               pbapply_1.5-0              \n[53] XVector_0.32.0              bslib_0.3.0                \n[55] ellipsis_0.3.2              generics_0.1.0             \n[57] vctrs_0.3.8                 iterators_1.0.13           \n[59] tools_4.1.1                 Biobase_2.52.0             \n[61] glue_1.4.2                  purrr_0.3.4                \n[63] MatrixGenerics_1.4.3        parallel_4.1.1             \n[65] fastmap_1.1.0               survival_3.2-13            \n[67] yaml_2.2.1                  colorspace_2.0-2           \n[69] GenomicRanges_1.44.0        knitr_1.40                 \n[71] sass_0.4.0\n@ Copyright 2018-2022, Center of\nBioinformatics, Sun Yat-sen University Cancer Center Revision\n322baf5b."
+    }
+  ]
+}

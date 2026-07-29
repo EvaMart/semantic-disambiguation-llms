@@ -1,0 +1,66 @@
+{
+  "case_id": "smalt__all__pair_1",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/smalt/cmd/0.7.6+galaxy1,toolshed/smalt/cmd/0.7.6+galaxy1",
+    "data": {
+      "name": "smalt",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.7.6+galaxy1"
+      ],
+      "label": [
+        "smalt"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Map query reads (FASTA/FASTQ) format onto the reference sequences."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nSMALT is a pairwise sequence alignment program for the experimentingcient mapping of DNA sequencing reads onto genomic reference sequences. It uses a combination of short-word hashing and dynamic programming. Most types of sequencing platforms are supported including paired-end sequencing reads.\n\n\n------\n\n\n**Know what you are doing**\n\n.. class:: warningmark\n\nThere is no such thing (yet) as an automated gearshift in short read mapping. It is all like stick-shift driving in San Francisco. In other words = running this tool with default parameters will probably not give you meaningful results. A way to deal with this is to **understand** the parameters by carefully reading the `documentation`__ and experimenting. Fortunately, Galaxy makes experimenting easy.\n\n .. __: https://www.sanger.ac.uk/tool/smalt-0/\n\n------\n\n**Input formats**\n\nSMALT accepts files in Sanger FASTQ format (galaxy type *fastqsanger* or *fastqsanger.gz*). Use the FASTQ Groomer to prepare your files.\n\n------\n\n\nPlease cite the website \"https://www.sanger.ac.uk/tool/smalt-0/\".\n\n------\n\n\n  -a     Output explicit alignments along with the mapping coordinates.\n\n  -c <mincover INT>\n     Only consider mappings where the k-mer word seeds cover the query read to\n     a minimum extent. If <mincover> is an integer or floating point > 1.0, at\n     least this many bases of the read must be covered by k-mer word seeds. If\n     <mincover> is a floating point <= 1.0, it specifies the fraction of the\n     query read length that must be covered by k-mer word seeds. This option\n     is only valid in conjunction with the '-x' flag.\n\n  -d <scordiff INT>\n     Set a threshold of the Smith-Waterman alignment score relative to the\n     maximum score. When mapping single reads, all alignments are reported\n     that have Smith-Waterman scores within <scorediff> of the maximum.\n     Mappings with lower scores are skipped. If <scorediff> is set to to a\n     value < 0, all alignments are printed that have scores above the\n     threshold specified with the '-m <minscor>' option.\n     For paired reads, only a value of 0 is supported. With the option '-d 0'\n     all aligments (pairings) with the best score are output. By default\n     (without the option '-d 0') single reads/mates with multiple best mappings\n     are reported as 'not mapped'.\n\n  -f <ouform STR>\n     Specifies the output format. <ouform> can be either 'sam'(default),\n     'cigar', 'gff' or 'ssaha'. Optional extension 'sam:nohead,x,clip'\n     (see manual). Support for BAM format is dependent on additional\n     libraries (not installed).\n\n  -F <inform STR>\n     Specifies the input format. The only available format is fastq (default).\n     Support for BAM and SAM formats (see: samtools.sourceforge.net) depends\n     on additional libraries (not installed).\n\n  -g <insfil STR>\n     Use the distribution of insert sizes stored in the file <insfil>. This\n     file is in ASCII format and can be generated using the 'sample' task see\n     'smalt sample -H' for help).\n\n  -H     Print these instructions.\n\n  -i <insert_max INT>\n     Maximum insert size (only in paired-end mode). The default is 500.\n\n  -j <insert_min INT>\n     Minimum insert size (only in paired-end mode). The default is 0.\n\n  -l <pairtyp STR>\n     Type of read pair library. <pairtyp> can be either 'pe', i.e. for\n     the Illumina paired-end library for short inserts ( \\|—> <—\\| ). 'mp'\n     for the Illumina mate-pair library for long inserts ( <—\\| \\|—> ) or\n     'pp' for mates sequenced on the same strand ( \\|—> \\|—> ). 'pe' is the\n     default.\n\n  -m <minscor INT>\n     Sets an absolute threshold of the Smith-Waterman scores. Mappings with\n     scores below that threshold will not be reported. The default is\n     <minscor> = <wordlen> + <stepsiz> - 1.\n\n  -n <nthreads INT>\n     Run smalt using mutiple threads. <nthread> is the number of additional\n     threads forked. The order of the reads in the input files is not preserved\n     for the output unless '-O' is also specified.\n\n  -o <oufilnam STR>\n     Write mapping output (e.g. SAM lines) to a separate file. If this option\n     is not specified, mappings are written to standard output.\n\n  -O     Output mappings in the order of the reads in the input files when using\n     multiple threads (option '-n <nthreads>').\n\n\n  -p     Report partial alignments if they are complementary on the read (split\n     reads).\n\n  -q <minbasq INT>\n     Sets a base quality threshold (0 <= minbasq <= 10, default 0).\n     K-mer words of the read with nucleotides that have a base quality below\n     this threshold are not looked up in the hash index.\n\n  -r <seed INT>\n     If <seed> >= 0 report an alignment selected at random where there are\n     multiple mappings with the same best alignment score. With <seed> = 0\n     (default) a seed is derived from the current calendar time. If <seed>\n     < 0 reads with multiple best mappings are reported as 'not mapped'.\n\n  -S <scorspec STR>\n     Specify alignment penalty scores for a match or mismatch (substitution),\n     or for opening or extending a gap. <scorspec> is a comma speparated\n     list of integer assigments to one or more of the following variables:\n     match, subst, gapopen, gapext, i.e. 'gapopen=-5,gapext=-4' (no spaces\n     allowed in <scorespec>). Default:'match=1,subst=-2,gapopen=-4,gapext=-3'\n\n  -w     Smith-Waterman scores are complexity weighted.\n\n  -x     This flag triggers a more exhaustive search for alignments at the cost\n     of speed. In paired-end mode each mate is mapped independently.(By\n     default the mate with fewer hits in the hash index is mapped first and\n     the vicinity is searched for mappings of its mate.)\n\n  -y <minid FLT>\n     Sets an identity threshold for a mapping to be reported (default: 0).\n     <minid> specifies the number of exactly matching nucleotides either as\n     a positive integer or as a fraction of the read length (<= 1.0).\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

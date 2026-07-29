@@ -1,0 +1,120 @@
+{
+  "case_id": "uropa__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/uropa/cmd/None",
+    "created_at": "2025-04-02T12:51:04.316506",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:36:41.218859",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/uropa/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "uropa",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "UROPA"
+      ],
+      "links": [],
+      "webpage": [
+        "http://uropa-manual.readthedocs.io/introduction.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Intended for universal genomic range (e.g. peaks) annotation. Based on a configuration file, different target features can be prioritized with multiple integrated queries."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://uropa-manual.readthedocs.io/introduction.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Mario Looso",
+          "email": "mario.looso@mpi-bn.mpg.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "ChIP-seq",
+          "uri": "http://edamontology.org/topic_3169"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Peak calling",
+          "uri": "http://edamontology.org/operation_3222"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82b1710e2f3aa0b3b92e1"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/uropa/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://uropa-manual.readthedocs.io/introduction.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T20:35:43.683110+00:00",
+      "content": "# About UROPA\nUROPA (‘Universal RObust Peak Annotator’)  is a command line based tool, intended for universal genomic range (e.g. peaks) annotation.\nBased on a configuration file, different target features can be prioritized with multiple integrated queries.\nThese can be sensitive for feature type, distance, strand specificity, feature attributes (eg. protein_coding) or anchor position relative to the feature.\nUROPA can incorporate reference annotation files (GTF) from different sources, as well as custom reference annotation files produced\nby the user. Statistics and plots transparently summarize the annotation process. UROPA is implemented in Python and R.\n* The user provides a reference annotation file in GTF format\n* The user provides ranges/peaks of interest in BED file format\n* The user provides a configuration file in JavaScript Object Notation (JSON) format\nThe tool permits linkage of individual queries including prioritization (see\n[Configuration file](config.html)\n).\nArbitrary features in the reference annotation file can be addressed in a granular way (see\n[Usage](parameter.html)\n).\nFiltering on additional annotation columns in the reference annotation file is supported.\nUROPA generates publication ready graphical statistics. The output is given in easily-readable tab-delimited tables (see\n[Output files](output.html)\n).\nMany usage examples are presented in the\n[Application examples](uropa-example.html)\n.\n**Run UROPA**\nTo start the UROPA peak annotation, the minimal command is:\nA template of the configuration file is available from our GitHub repository (see\n[sample_config.json](https://github.molgen.mpg.de/loosolab/UROPA/blob/master/sample_config.json)\n). An overview about the usage and available parameters is displayed with"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "planttribesgenefamilyphylogenybuilder__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/plant_tribes_gene_family_phylogeny_builder/cmd/1.0.3.0,toolshed/plant_tribes_gene_family_phylogeny_builder/cmd/1.0.3.0",
+    "data": {
+      "name": "plant_tribes_gene_family_phylogeny_builder",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.3.0"
+      ],
+      "label": [
+        "GeneFamilyPhylogenyBuilder"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Builds phylogenetic trees of aligned orthologous gene family clusters."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nThis tool is one of the PlantTribes collection of automated modular analysis pipelines for comparative and evolutionary\nanalyses of genome-scale gene families and transcriptomes.  This tool performs gene family phylogenetic inference of\nmultiple sequence alignments produced by the GeneFamilyAligner tool.\n\n-----\n\n**Required options**\n\n * **Orthogroup alignments** - orthogroup alignment fasta files produced by the GeneFamilyAligner tool selected from your history.  Depending on how the GeneFamilyAligner tool was executed, these could either be pre-processed alignments, trimmed alignments or both trimmed and filtered alignments.\n * **Phylogenetic inference method** - method for estimating orthogroup maximum likelihood (ML) phylogenetic trees.  PlantTribes estimates ML phylogenetic trees using either RAxML or FastTree algorithms.\n\n  - **Gene family scaffold** - one of the PlantTribes gene family scaffolds installed into Galaxy by the PlantTribes Scaffold Download Data Manager tool.  This is used only if RAxML is selected as the phylogenetic inference method.\n  - **Protein clustering method** - gene family scaffold protein clustering method as described in the AssemblyPostProcessor tool.    This is used only if RAxML is selected as the phylogenetic inference method.\n\n**Other options**\n\n * **Rooting order configuration** - select 'Yes' to enable selection of a rooting order configuration file for RAxML.  Scaffold configuration templates (.rootingOrder.config) of how to customize the RAxML ML tree rooting order can be found in the scaffold data installed into Galaxy via the PlantTribes Scaffolds Download Data Manager tool, and is also available at the PlantTribes GitHub `repository`_.  Phylogenetic tree rooting order settings shown in these templates are used as defaults if 'No' is selected.\n * **Bootstrap replicates** - number of bootstrap replicates for RAxML to conduct a rapid bootstrap analysis and search for the best-scoring ML tree (default = 100).\n * **Maximum orthogroup size** - maximum number of sequences allowed in orthogroup alignments (default = 100).\n * **Minimum orthogroup size** - minimum number of sequences allowed in orthogroup alignments (default = 4).\n\n.. _repository: https://github.com/dePamphilis/PlantTribes/tree/master/config\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c79632d3b8acd1a2f9b344",
+        "67c7962fd3b8acd1a2f9b33b",
+        "67c79633d3b8acd1a2f9b345",
+        "67c79630d3b8acd1a2f9b33e",
+        "67c79632d3b8acd1a2f9b343"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

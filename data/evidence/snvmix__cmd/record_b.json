@@ -1,0 +1,76 @@
+{
+  "case_id": "snvmix__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "toolshed/snvmix/cmd/0.12.1-rc1",
+    "created_at": "2025-04-02T15:08:32.854741",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:21:50.997756",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "galaxy_config/snvmix/cmd/0.12.1-rc1",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "snvmix",
+      "type": "cmd",
+      "version": [
+        "0.12.1-rc1"
+      ],
+      "label": [
+        "SNVMix"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Performs SNV calling on a bam file."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**What it does**\n\nThis tool uses the SNVMix model (Goya et al) to call single nucleotide variants (SNVs) from a bam file.  The various models described in the study are provided (e.g. SNVMix1, MB, Mb etc.).  The most commonly-used models are MB (the default) and SNVMix1.  The former thresholds on base quality and mapping quality and uses both qualities in the variant prediction while the latter filters on both and only uses the allele counts in the model.  The output is a tab-delimited file that should be passed through the accompanying filtering script prior to use.  \n\n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "toolshed/snvmix/cmd/0.12.1-rc1"
+  },
+  "evidence": []
+}

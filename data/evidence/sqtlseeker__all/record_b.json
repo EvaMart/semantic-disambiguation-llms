@@ -1,0 +1,499 @@
+{
+  "case_id": "sqtlseeker__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/sqtlseeker/cmd/1.0.0,github/sqtlseeker2-nf/None/v1.1.1",
+    "data": {
+      "name": "sqtlseeker",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.0",
+        "v1.1.0",
+        "v1.1.1",
+        "v1.0.0"
+      ],
+      "label": [
+        "sqtlseeker2-nf"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/guigolab/sqtlseeker2-nf"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://github.com/guigolab/sqtlseeker2-nf",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Nextflow pipeline for splicing quantitative trait loci (sQTL) mapping based on sQTLseekeR2.\nThe pipeline performs the following analysis steps: 1) Index the genotype file, 2) Preprocess the transcript expression data, 3) Test for association between splicing ratios (a multivariate phenotype) and genetic variants in cis (nominal pass), 4) Obtain an empirical P-value for each phenotype (permutation pass, optional), 5) Control for multiple testing.",
+        "An automated sQTL mapping pipeline using Nextflow."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "RIS3CAT VEIS"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Expression data",
+            "uri": "http://edamontology.org/data_2603"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BED",
+          "uri": "http://edamontology.org/format_3003",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Annotation track",
+            "uri": "http://edamontology.org/data_3002"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Statistical estimate score",
+            "uri": "http://edamontology.org/data_0951"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "readme",
+          "url": "https://github.com/guigolab/sqtlseeker2-nf/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        },
+        {
+          "name": "GNU General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/gpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "R. Guigó Lab: Computational Biology of RNA processing @ CRG, Barcelona.",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Diego Garrido",
+          "email": "diego.garrido@crg.eu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "dgarrimar",
+          "email": "dgarrimar@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Diego Garrido-Martín",
+          "email": "dgarrimar@users.noreply.github.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Computational biology",
+          "uri": "http://edamontology.org/topic_3307"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA splicing",
+          "uri": "http://edamontology.org/topic_3320"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Analysis",
+          "uri": "http://edamontology.org/operation_2945"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression QTL analysis",
+          "uri": "http://edamontology.org/operation_3232"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Alternative splicing prediction",
+          "uri": "http://edamontology.org/operation_0264"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82d5510e2f3aa0b3b9cec",
+        "67c82b1210e2f3aa0b3b92bf"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "sqtlseeker2-nf"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/guigolab/sqtlseeker2-nf",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:40:11.105063+00:00",
+      "repo_metadata": {
+        "id": 112364551,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMTIzNjQ1NTE=",
+        "name": "sqtlseeker2-nf",
+        "full_name": "guigolab/sqtlseeker2-nf",
+        "private": false,
+        "owner": {
+          "login": "guigolab",
+          "id": 13015134,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzMDE1MTM0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13015134?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/guigolab",
+          "html_url": "https://github.com/guigolab",
+          "followers_url": "https://api.github.com/users/guigolab/followers",
+          "following_url": "https://api.github.com/users/guigolab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/guigolab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/guigolab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/guigolab/subscriptions",
+          "organizations_url": "https://api.github.com/users/guigolab/orgs",
+          "repos_url": "https://api.github.com/users/guigolab/repos",
+          "events_url": "https://api.github.com/users/guigolab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/guigolab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/guigolab/sqtlseeker2-nf",
+        "description": "An automated sQTL mapping pipeline using Nextflow",
+        "fork": false,
+        "url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf",
+        "forks_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/forks",
+        "keys_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/teams",
+        "hooks_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/hooks",
+        "issue_events_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/events",
+        "assignees_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/tags",
+        "blobs_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/languages",
+        "stargazers_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/stargazers",
+        "contributors_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/contributors",
+        "subscribers_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/subscribers",
+        "subscription_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/subscription",
+        "commits_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/merges",
+        "archive_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/downloads",
+        "issues_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/labels{/name}",
+        "releases_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/deployments",
+        "created_at": "2017-11-28T17:07:19Z",
+        "updated_at": "2025-10-20T00:33:54Z",
+        "pushed_at": "2023-09-18T12:11:18Z",
+        "git_url": "git://github.com/guigolab/sqtlseeker2-nf.git",
+        "ssh_url": "git@github.com:guigolab/sqtlseeker2-nf.git",
+        "clone_url": "https://github.com/guigolab/sqtlseeker2-nf.git",
+        "svn_url": "https://github.com/guigolab/sqtlseeker2-nf",
+        "homepage": "",
+        "size": 915,
+        "stargazers_count": 7,
+        "watchers_count": 7,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 2,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 2,
+        "watchers": 7,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "guigolab",
+          "id": 13015134,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzMDE1MTM0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13015134?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/guigolab",
+          "html_url": "https://github.com/guigolab",
+          "followers_url": "https://api.github.com/users/guigolab/followers",
+          "following_url": "https://api.github.com/users/guigolab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/guigolab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/guigolab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/guigolab/subscriptions",
+          "organizations_url": "https://api.github.com/users/guigolab/orgs",
+          "repos_url": "https://api.github.com/users/guigolab/repos",
+          "events_url": "https://api.github.com/users/guigolab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/guigolab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 3,
+        "subscribers_count": 3
+      },
+      "readme_content": "# sqtlseeker2-nf\n\n[![nextflow](https://img.shields.io/badge/nextflow-%E2%89%A50.27.0-blue.svg)](http://nextflow.io)\n[![CI-checks](https://github.com/guigolab/sqtlseeker2-nf/actions/workflows/ci.yaml/badge.svg)](https://github.com/guigolab/sqtlseeker2-nf/actions/workflows/ci.yaml)\n\nA pipeline for splicing quantitative trait loci (sQTL) mapping.\n\nThe pipeline performs the following analysis steps:\n\n* Index the genotype file\n* Preprocess the transcript expression data\n* Test for association between splicing ratios and genetic variants in *cis* (nominal pass)\n* Obtain an empirical P-value for each phenotype (permutation pass, optional)\n* Control for multiple testing \n\nFor details on each step, please read [sQTLseekeR2](https://github.com/guigolab/sQTLseekeR2) documentation.\n\nThe pipeline uses [Nextflow](http://www.nextflow.io) as the execution backend. Please check [Nextflow documentation](http://www.nextflow.io/docs/latest/index.html) for more information.\n\n## Requirements\n\n- Unix-like operating system (Linux, MacOS, etc.)\n- Java 8 or later \n- [Docker](https://www.docker.com/) (v1.10.0 or later) or [Singularity](http://singularity.lbl.gov) (v2.5.0 or later)\n\n## Quickstart (~2 min)\n\n1. Install Nextflow:\n    ```\n    curl -fsSL get.nextflow.io | bash\n    ```\n\n2. Make a test run:\n    ```\n    ./nextflow run guigolab/sqtlseeker2-nf -with-docker\n    ```\n\n    **Note**: set `-with-singularity` to use Singularity instead of Docker. \n\n    **Important**: Since release `22.12.0-edge`, DSL1 is not further supported in Nextflow. Until `sqtlseeker2-nf` is migrated to DSL2, the pipeline should be run using an older Nextflow release. This can be done using `NXF_VER` before Nextflow commands, e.g. `NXF_VER=22.04.0 ./nextflow run guigolab/sqtlseeker2-nf -with-docker`.\n\n## Pipeline usage\n\nLaunching the pipeline with the `--help` parameter shows the help message:\n\n```\nnextflow run sqtlseeker2-nf --help\n```\n\n```\nN E X T F L O W  ~  version 0.27.2\nLaunching `sqtlseeker2.nf` [admiring_lichterman] - revision: 28c86caf1c\n\nsqtlseeker2-nf ~ A pipeline for splicing QTL mapping\n----------------------------------------------------\nRun sQTLseekeR2 on a set of data.\n\nUsage: \n    sqtlseeker2-nf [options]\n\nOptions:\n--genotype GENOTYPE_FILE    the genotype file\n--trexp EXPRESSION_FILE     the transcript expression file\n--metadata METADATA_FILE    the metadata file\n--genes GENES_FILE          the gene location file\n--dir DIRECTORY             the output directory\n--mode MODE                 the run mode: nominal or permuted (default: nominal)\n--win WINDOW                the cis window in bp (default: 5000)\n--covariates COVARIATES     include covariates in the model (default: false)\n--fdr FDR                   false discovery rate level (default: 0.05)\n--min_md MIN_MD             minimum effect size reported (default: 0.05)\n--svqtl SVQTLS              report svQTLs (default: false)\n\nAdditional parameters for mode = nominal:\n--ld LD                     threshold for LD-based variant clustering (default: 0, no clustering)\n--kn KN                     number of genes per batch in nominal pass (default: 10)\n\nAdditional parameters for mode = permuted:\n--kp KP                     number of genes per batch in permuted pass (default: 10)\n--max_perm MAX_PERM         maximum number of permutations (default: 1000)\n```\n\n## Input files and format\n\n`sqtlseeker2-nf` takes as input files the following:\n\n* **Genotype file.**\nContains the genotype of each sample, coded as follows: 0 for REF/REF, 1 for REF/ALT, 2 for ALT/ALT, -1 for missing value.\nThe first four columns should be: `chr`, `start`, `end` and `snpId`. This file needs to be sorted by coordinate.\n\n* **Transcript expression file.**\nContains the expression of each transcript in each sample (e.g. read counts, RPKM, TPM).\nIt is not recommended to use transformed (log, quantile, or any non-linear transformation) expression.\nColumns `trId` and `geneId`, corresponding to the transcript and gene IDs, are required. \n\n* **Metadata file.** Contains the covariate information for each sample. \nIn addition, it defines the groups or conditions for which sQTL mapping will be performed.\nThe first columns should be: `indId`, `sampleId`, `group`, followed by the covariates.\nThis file defines which samples will be tested.\n\n* **Gene location file.**\nContains the location of each gene. Columns `chr`, `start`, `end` and `geneId` are required. \nThis file defines which genes will be tested.\n\nExample [data](data) is available for the test run.\n\n## Pipeline results\n\nsQTL mapping results are saved into the folder specified with the `--dir` parameter. By default it is the `result` folder within the current working directory.\n\nOutput files are organinzed into subfolders corresponding to the different `groups` specified in the metadata file: \n\n```\nresult\n└── groups\n    ├── group1                            \n    │   ├── all-tests.nominal.tsv          \n    │   ├── all-tests.permuted.tsv         \n    │   ├── sqtls-${level}fdr.nominal.tsv      \n    │   └── sqtls-${level}fdr.permuted.tsv     \n    ├── group2\n   ...\n```\n\nNote: if only a nominal pass was run, files `*.permuted.tsv` will not be present.\n\nOutput files contain the following information:\n\n`all-tests.nominal.tsv`\n\n* geneId: gene name\t\n* snpId: variant name\n* F: test statistic\n* nb.groups: number of genotype groups\n* md: maximum difference in relative expression between genotype groups (sQTL effect size)\n* tr.first/tr.second: the transcript IDs of the two transcripts that change the most, in opposite directions\n* info: number of individuals in each genotype group, including missing values (-1,0,1,2)\n* pv: nominal P-value\n\nif `--svqtl true`\n* F.svQTL: svQTL test statistic\n* nb.perms.svQTL: number of permutations for svQTL test\n* pv.svQTL: svQTL nominal P-value \n\nif `--ld ${r2}`\n* LD: other variants in linkage disequilibrium with snpId above a given r<sup>2</sup> threshold > 0\n\n`sqtls-${level}fdr.nominal.tsv` (in addition to the previous)\n\n* fdr: false discovery rate (computed across all nominal tests)\n* fdr.svQTL: svQTL FDR\n\n`all-tests.permuted.tsv`\n\n* geneId: gene name\n* variants.cis: number of variants tested in *cis*\n* LD: median linkage disequilibrium in the region (r<sup>2</sup>)\n* best.snp: ID of the top variant\n* best.nominal.pv: P-value of the top variant\n* shape1: first parameter value of the fitted beta distribution\n* shape2: second parameter value of the fitted beta distribution (effective number of independent tests in the region)\n* nb.perm: number of permutations\n* pv.emp.perm: empirical P-value, computed based on permutations\n* pv.emp.beta: empirical P-value, computed based on the fitted beta distribution\n* runtime: run time in minutes\n\n`sqtls-${level}fdr.nominal.tsv` (in addition to the previous)\n\n* fdr: false discovery rate (computed across empirical P-values)\n* p_tn: gene-level threshold for nominal P-values\n\n## Cite sqtlseeker2-nf\n\nIf you find `sqtlseeker2-nf` useful in your research please cite the related publication:\n\nGarrido-Martín, D., Borsari, B., Calvo, M., Reverter, F., Guigó, R. Identification and analysis of splicing quantitative trait loci across multiple tissues in the human genome. *Nat Commun* 12, 727 (2021). [https://doi.org/10.1038/s41467-020-20578-2](https://doi.org/10.1038/s41467-020-20578-2)\n\n"
+    },
+    {
+      "url": "https://github.com/guigolab/sqtlseeker2-nf/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-15T00:40:12.851337+00:00",
+      "repo_metadata": {
+        "id": 112364551,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMTIzNjQ1NTE=",
+        "name": "sqtlseeker2-nf",
+        "full_name": "guigolab/sqtlseeker2-nf",
+        "private": false,
+        "owner": {
+          "login": "guigolab",
+          "id": 13015134,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzMDE1MTM0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13015134?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/guigolab",
+          "html_url": "https://github.com/guigolab",
+          "followers_url": "https://api.github.com/users/guigolab/followers",
+          "following_url": "https://api.github.com/users/guigolab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/guigolab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/guigolab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/guigolab/subscriptions",
+          "organizations_url": "https://api.github.com/users/guigolab/orgs",
+          "repos_url": "https://api.github.com/users/guigolab/repos",
+          "events_url": "https://api.github.com/users/guigolab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/guigolab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/guigolab/sqtlseeker2-nf",
+        "description": "An automated sQTL mapping pipeline using Nextflow",
+        "fork": false,
+        "url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf",
+        "forks_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/forks",
+        "keys_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/teams",
+        "hooks_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/hooks",
+        "issue_events_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/events",
+        "assignees_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/tags",
+        "blobs_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/languages",
+        "stargazers_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/stargazers",
+        "contributors_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/contributors",
+        "subscribers_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/subscribers",
+        "subscription_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/subscription",
+        "commits_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/merges",
+        "archive_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/downloads",
+        "issues_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/labels{/name}",
+        "releases_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/guigolab/sqtlseeker2-nf/deployments",
+        "created_at": "2017-11-28T17:07:19Z",
+        "updated_at": "2025-10-20T00:33:54Z",
+        "pushed_at": "2023-09-18T12:11:18Z",
+        "git_url": "git://github.com/guigolab/sqtlseeker2-nf.git",
+        "ssh_url": "git@github.com:guigolab/sqtlseeker2-nf.git",
+        "clone_url": "https://github.com/guigolab/sqtlseeker2-nf.git",
+        "svn_url": "https://github.com/guigolab/sqtlseeker2-nf",
+        "homepage": "",
+        "size": 915,
+        "stargazers_count": 7,
+        "watchers_count": 7,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 2,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 2,
+        "watchers": 7,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "guigolab",
+          "id": 13015134,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjEzMDE1MTM0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13015134?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/guigolab",
+          "html_url": "https://github.com/guigolab",
+          "followers_url": "https://api.github.com/users/guigolab/followers",
+          "following_url": "https://api.github.com/users/guigolab/following{/other_user}",
+          "gists_url": "https://api.github.com/users/guigolab/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/guigolab/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/guigolab/subscriptions",
+          "organizations_url": "https://api.github.com/users/guigolab/orgs",
+          "repos_url": "https://api.github.com/users/guigolab/repos",
+          "events_url": "https://api.github.com/users/guigolab/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/guigolab/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 3,
+        "subscribers_count": 3
+      },
+      "readme_content": "# sqtlseeker2-nf\n\n[![nextflow](https://img.shields.io/badge/nextflow-%E2%89%A50.27.0-blue.svg)](http://nextflow.io)\n[![CI-checks](https://github.com/guigolab/sqtlseeker2-nf/actions/workflows/ci.yaml/badge.svg)](https://github.com/guigolab/sqtlseeker2-nf/actions/workflows/ci.yaml)\n\nA pipeline for splicing quantitative trait loci (sQTL) mapping.\n\nThe pipeline performs the following analysis steps:\n\n* Index the genotype file\n* Preprocess the transcript expression data\n* Test for association between splicing ratios and genetic variants in *cis* (nominal pass)\n* Obtain an empirical P-value for each phenotype (permutation pass, optional)\n* Control for multiple testing \n\nFor details on each step, please read [sQTLseekeR2](https://github.com/guigolab/sQTLseekeR2) documentation.\n\nThe pipeline uses [Nextflow](http://www.nextflow.io) as the execution backend. Please check [Nextflow documentation](http://www.nextflow.io/docs/latest/index.html) for more information.\n\n## Requirements\n\n- Unix-like operating system (Linux, MacOS, etc.)\n- Java 8 or later \n- [Docker](https://www.docker.com/) (v1.10.0 or later) or [Singularity](http://singularity.lbl.gov) (v2.5.0 or later)\n\n## Quickstart (~2 min)\n\n1. Install Nextflow:\n    ```\n    curl -fsSL get.nextflow.io | bash\n    ```\n\n2. Make a test run:\n    ```\n    ./nextflow run guigolab/sqtlseeker2-nf -with-docker\n    ```\n\n    **Note**: set `-with-singularity` to use Singularity instead of Docker. \n\n    **Important**: Since release `22.12.0-edge`, DSL1 is not further supported in Nextflow. Until `sqtlseeker2-nf` is migrated to DSL2, the pipeline should be run using an older Nextflow release. This can be done using `NXF_VER` before Nextflow commands, e.g. `NXF_VER=22.04.0 ./nextflow run guigolab/sqtlseeker2-nf -with-docker`.\n\n## Pipeline usage\n\nLaunching the pipeline with the `--help` parameter shows the help message:\n\n```\nnextflow run sqtlseeker2-nf --help\n```\n\n```\nN E X T F L O W  ~  version 0.27.2\nLaunching `sqtlseeker2.nf` [admiring_lichterman] - revision: 28c86caf1c\n\nsqtlseeker2-nf ~ A pipeline for splicing QTL mapping\n----------------------------------------------------\nRun sQTLseekeR2 on a set of data.\n\nUsage: \n    sqtlseeker2-nf [options]\n\nOptions:\n--genotype GENOTYPE_FILE    the genotype file\n--trexp EXPRESSION_FILE     the transcript expression file\n--metadata METADATA_FILE    the metadata file\n--genes GENES_FILE          the gene location file\n--dir DIRECTORY             the output directory\n--mode MODE                 the run mode: nominal or permuted (default: nominal)\n--win WINDOW                the cis window in bp (default: 5000)\n--covariates COVARIATES     include covariates in the model (default: false)\n--fdr FDR                   false discovery rate level (default: 0.05)\n--min_md MIN_MD             minimum effect size reported (default: 0.05)\n--svqtl SVQTLS              report svQTLs (default: false)\n\nAdditional parameters for mode = nominal:\n--ld LD                     threshold for LD-based variant clustering (default: 0, no clustering)\n--kn KN                     number of genes per batch in nominal pass (default: 10)\n\nAdditional parameters for mode = permuted:\n--kp KP                     number of genes per batch in permuted pass (default: 10)\n--max_perm MAX_PERM         maximum number of permutations (default: 1000)\n```\n\n## Input files and format\n\n`sqtlseeker2-nf` takes as input files the following:\n\n* **Genotype file.**\nContains the genotype of each sample, coded as follows: 0 for REF/REF, 1 for REF/ALT, 2 for ALT/ALT, -1 for missing value.\nThe first four columns should be: `chr`, `start`, `end` and `snpId`. This file needs to be sorted by coordinate.\n\n* **Transcript expression file.**\nContains the expression of each transcript in each sample (e.g. read counts, RPKM, TPM).\nIt is not recommended to use transformed (log, quantile, or any non-linear transformation) expression.\nColumns `trId` and `geneId`, corresponding to the transcript and gene IDs, are required. \n\n* **Metadata file.** Contains the covariate information for each sample. \nIn addition, it defines the groups or conditions for which sQTL mapping will be performed.\nThe first columns should be: `indId`, `sampleId`, `group`, followed by the covariates.\nThis file defines which samples will be tested.\n\n* **Gene location file.**\nContains the location of each gene. Columns `chr`, `start`, `end` and `geneId` are required. \nThis file defines which genes will be tested.\n\nExample [data](data) is available for the test run.\n\n## Pipeline results\n\nsQTL mapping results are saved into the folder specified with the `--dir` parameter. By default it is the `result` folder within the current working directory.\n\nOutput files are organinzed into subfolders corresponding to the different `groups` specified in the metadata file: \n\n```\nresult\n└── groups\n    ├── group1                            \n    │   ├── all-tests.nominal.tsv          \n    │   ├── all-tests.permuted.tsv         \n    │   ├── sqtls-${level}fdr.nominal.tsv      \n    │   └── sqtls-${level}fdr.permuted.tsv     \n    ├── group2\n   ...\n```\n\nNote: if only a nominal pass was run, files `*.permuted.tsv` will not be present.\n\nOutput files contain the following information:\n\n`all-tests.nominal.tsv`\n\n* geneId: gene name\t\n* snpId: variant name\n* F: test statistic\n* nb.groups: number of genotype groups\n* md: maximum difference in relative expression between genotype groups (sQTL effect size)\n* tr.first/tr.second: the transcript IDs of the two transcripts that change the most, in opposite directions\n* info: number of individuals in each genotype group, including missing values (-1,0,1,2)\n* pv: nominal P-value\n\nif `--svqtl true`\n* F.svQTL: svQTL test statistic\n* nb.perms.svQTL: number of permutations for svQTL test\n* pv.svQTL: svQTL nominal P-value \n\nif `--ld ${r2}`\n* LD: other variants in linkage disequilibrium with snpId above a given r<sup>2</sup> threshold > 0\n\n`sqtls-${level}fdr.nominal.tsv` (in addition to the previous)\n\n* fdr: false discovery rate (computed across all nominal tests)\n* fdr.svQTL: svQTL FDR\n\n`all-tests.permuted.tsv`\n\n* geneId: gene name\n* variants.cis: number of variants tested in *cis*\n* LD: median linkage disequilibrium in the region (r<sup>2</sup>)\n* best.snp: ID of the top variant\n* best.nominal.pv: P-value of the top variant\n* shape1: first parameter value of the fitted beta distribution\n* shape2: second parameter value of the fitted beta distribution (effective number of independent tests in the region)\n* nb.perm: number of permutations\n* pv.emp.perm: empirical P-value, computed based on permutations\n* pv.emp.beta: empirical P-value, computed based on the fitted beta distribution\n* runtime: run time in minutes\n\n`sqtls-${level}fdr.nominal.tsv` (in addition to the previous)\n\n* fdr: false discovery rate (computed across empirical P-values)\n* p_tn: gene-level threshold for nominal P-values\n\n## Cite sqtlseeker2-nf\n\nIf you find `sqtlseeker2-nf` useful in your research please cite the related publication:\n\nGarrido-Martín, D., Borsari, B., Calvo, M., Reverter, F., Guigó, R. Identification and analysis of splicing quantitative trait loci across multiple tissues in the human genome. *Nat Commun* 12, 727 (2021). [https://doi.org/10.1038/s41467-020-20578-2](https://doi.org/10.1038/s41467-020-20578-2)\n\n"
+    }
+  ]
+}

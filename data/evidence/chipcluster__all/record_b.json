@@ -1,0 +1,67 @@
+{
+  "case_id": "chipcluster__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/chip-cluster/cmd/1.0.0,toolshed/chip-cluster/cmd/None",
+    "data": {
+      "name": "chip-cluster",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "None",
+        "1.0.0"
+      ],
+      "label": [
+        "Chip-Cluster: Cluster ChIP-seq peaks and create a heatmap"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Merge multiple ChIP-seq experiments, alligning their peaks to MTLs (Multi\n    Transcription Factor Loci(us)) and optionally incorperate expression."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\nThis tool will merge peaks form multiple chip-seq experiments, creating MTLs for\neach overlapping region. It will then cluster each MTL based on the score of\neach peak within each MTL (using K-means clustering, with k set by user). A\nheatmap is then generated from the resulting cluster along with the MTLs\ngenerated. This module in writin in R and is will be made available on github\nand bioconductor. This work was done by Kieran Mace and Aviv Madar.\n\n**NEED IMPROVEMENT**\n\n-----\n\n**Parameters**\n\n- **Input files** contains either macs or BED files to be merged. This list of files must be two or larger.\n- **Experiment names** contains the name given to each track.\n- **Summit distance** is the cuttoff distance (in BP) to be included in an MTL. This option is not used with the summit option below\n- **Input Format** Either bed of MACS file format, all files must be of one type. Defaults to MACS\n- **MTL Type** Either interval or summit (defaults to summit).\n- **Number clusters** the value of k for kmeans clustering.\n- **Filter top MTLS** The top percentage of MTLs to keep for image and cluster (based on the union of mean, non-zero mean, and variance of the scores).\n-----\n\n**Output**\n\n- **XLS file** is the tab-delimited file containing the MTL data.\n- **PNG file** is the heatmap image generated after clustering the MTL data.\n\n-----\n\n**script parameter list of Chip-Cluster**\n\nOptions:\nDESCRIPTIION:\n\tcluster_peaks.R takes MACS/.bed tab delimited files as input and produces one tab delimeted file (named mtls.xls) where\n\teach row corresponds to a Multi TF Loci (MTL) in which peaks from different experiments (input MACS/.bed files)\n\tfall within a certain distance between summits from eachother.\n\nINPUT:\n\t1.path_input=path to MACS/bed files '::' delim [path_input=f1::f2::f3::...::fk]\n\t2.path_output=path to save generated MTL cluster file (where to save mtls.xls)\n\t3.expt_names=user specified names for MACS files '::' delim [expt_names=n1::n2::n3::...::nk]\n\t4.dist.summits=maximum distance between summits belonging to the same MTL (defaults to 100)\n\t5.input_type=the type of input file used (MACS or .bed; defaults to MACS)\n\t6.mtl_type=interval or summit (defaults to summit)\n\nEXAMPLE RUN:\n\tcluster_peaks.R\n\t--input_macs_files input/SL2870_SL2871_peaks.xls::input/SL2872_SL2876_peaks.xls::input/SL3032_SL2871_peaks.xls::input/SL3037_SL3036_peaks.xls::input/SL3315_SL3319_peaks.xls\n\t--input_type MACS\n\t--path_output results/\n\t--expt_names RORC_Th17::IRF4_Th17::MAF_Th17::BATF_Th17::STAT3_Th17\n\t--dist_summits 100\n\t--mtl_type summit\n\n\tDESCRIPTIION:\n\theatmap.R takes a ...\n\nINPUT:\n\t1.--mtls_file path to mtls file.\n\n\t2.--cluster_file the destination path for the cluster file.\n\n\t3.--heatmap_file the destination path for heatmap image (no extension).\n\n\t4.--heatmap_type choice of image type, currently support png and pdf.\n\n\t5.--n_clusters number of clusters in the heatmap\n\n\t6.--filter_percentage percentage of mtls that will be analysed. for eg. if\n\twe make filter_percentage 30, we will take the union of the top mtls in\n\tmean, non-zero mean and variance.\n\n\nEXAMPLE RUN:\n\tRscript heatmap.R\n\t\t\t\t--mtls_file mtls.xls\n\t\t\t\t--cluster_file output/cluster\n\t\t\t\t--heatmap_file output/heatmap\n\t\t\t\t--heatmap_type png\n\t\t\t\t--n_clusters 13\n\t\t\t\t--filter_percentage 60\n\nPlease cite us if you used this script:\n\tThe transcription factor network regulating Th17 lineage specification and function.\n\tMaria Ciofani, Aviv Madar, Carolina Galan, Kieran Mace, Agarwal, Kim Newberry, Richard M. Myers,\n\tRichard Bonneau and Dan R. Littman et. al. (in preperation)\n\n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

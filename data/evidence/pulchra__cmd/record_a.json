@@ -1,0 +1,112 @@
+{
+  "case_id": "pulchra__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/pulchra/cmd/3.06",
+    "created_at": "2025-04-02T11:33:53.018292",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:37:13.623861",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/pulchra/cmd/3.06",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "pulchra",
+      "type": "cmd",
+      "version": [
+        "3.06"
+      ],
+      "label": [
+        "pulchra"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.pirx.com/pulchra/"
+      ],
+      "download": [
+        "http://www.pirx.com/cgi-bin/download.cgi?pulchra_306.tgz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://www.pirx.com/cgi-bin/download.cgi?pulchra_306.tgz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A tool for all-atom reconstruction and refinement of reduced protein models."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/pulchra/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/pulchra/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/pulchra/cmd/3.06"
+  },
+  "evidence": [
+    {
+      "url": "https://www.pirx.com/pulchra/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:21:00.476473+00:00",
+      "content": "# PULCHRA\nPULCHRA is a simple command-line tool for all-atom reconstruction \nand refinement of reduced protein models. PUCLHRA can correct alpha \ncarbon positions, add backbone and side chain atoms, improve hydrogen \nbonds patterns and check proper protein chirality.\nPULCHRA is distributed under terms of a very liberal MIT license:\n**LICENSE**\nPULCHRA PowerfUL CHain Restoration Algorithm\nVersion 3.06\nCopyright © 2000-2009 Piotr Rotkiewicz\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the \"Software\"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\nIf you are using PULCHRA in your research, please cite the program as follows:\nRotkiewicz P., Skolnick, J.,\n_\"Fast method for reconstruction of full-atom protein models \nfrom reduced representations,\"_\nJ. Comp. Chem., Jul 15,\n**29**\n(9), 1460-5 (2008).\nDownload PULCHRA version 3.06, updated on January 6, 2009:\n[an error occurred while processing this directive] visitors since Dec 1, 2006\nCopyright © 1999-2006\n[Piotr Rotkiewicz](https://www.pirx.com/personal.html)"
+    },
+    {
+      "url": "http://www.pirx.com/cgi-bin/download.cgi?pulchra_306.tgz",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:21:02.707614+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pulchra/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:21:04.942245+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\npulchra\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\npulchra\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\npulchra\n:\n<\ntag\n>\n(see\n[pulchra/tags](https://quay.io/repository/biocontainers/pulchra?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/pulchra/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/pulchra/README.html)"
+    }
+  ]
+}

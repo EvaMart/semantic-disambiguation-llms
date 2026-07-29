@@ -1,0 +1,108 @@
+{
+  "case_id": "art__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/art/cmd/2016.06.05",
+    "created_at": "2025-04-02T11:55:17.279458",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:54:21.020792",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/art/cmd/2016.06.05",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "art",
+      "type": "cmd",
+      "version": [
+        "2016.06.05"
+      ],
+      "label": [
+        "art"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.niehs.nih.gov/research/resources/software/biostatistics/art/"
+      ],
+      "download": [
+        "https://www.niehs.nih.gov/research/resources/assets/docs/artsrcmountrainier2016.06.05linux.tgz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "https://www.niehs.nih.gov/research/resources/assets/docs/artsrcmountrainier2016.06.05linux.tgz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Illumina, 454 and Solid read simulator."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "gsl"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/art/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/art/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0-only",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/art/cmd/2016.06.05"
+  },
+  "evidence": [
+    {
+      "url": "http://www.niehs.nih.gov/research/resources/software/biostatistics/art/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:12:23.427068+00:00",
+      "content": "## Set of Simulation Tools\nART is a set of simulation tools to generate synthetic next-generation sequencing reads. ART simulates sequencing reads by mimicking real sequencing process with empirical error models or quality profiles summarized from large recalibrated sequencing data. ART can also simulate reads using user own read error model or quality profiles. ART supports simulation of single-end, paired-end/mate-pair reads of three major commercial next-generation sequencing platforms: Illumina's Solexa, Roche's 454 and Applied Biosystems' SOLiD. ART can be used to test or benchmark a variety of method or tools for next-generation sequencing data analysis, including read alignment, de novo assembly, SNP and structure variation discovery. ART was used as a primary tool for the simulation study of the\n[1000 Genomes Project](https://www.internationalgenome.org/)\n. ART is implemented in C++ with optimized algorithms and is highly efficient in read simulation. ART outputs reads in the FASTQ format, and alignments in the ALN format. ART can also generate alignments in the SAM alignment or UCSC BED file format. ART can be used together with genome variants simulators (e.g.\n[VarSim](http://bioinform.github.io/varsim/)\n) for evaluating variant calling tools or methods.\n### ART-MountRainier-2016-06-05 (the latest version)\nThis is a minor maintenance release. Thanks to Rene Lujan and other users for their feedback.\n* fixed a bug leading to the indel rates of 2nd reads same as those of 1st reads\n* added a parameter to allow user to set the maximum number of insertions and deletions within a read\n* optimized insertion/deletion simulation\n* other minor changes\n#### Binary Packages\n#### Source Packages\nall ART source codes are released as a single package. The MacOS and Linux source packages are for easy compilation in Mac and Linux OS, respectively. The same source codes can be compiled on Windows systems as well.\n### ART-GreatSmokyMountains-04-17-2016\nThis release added the support of the latest Illumina sequencing systems, fixed a crash bug, and made several other improvements as detailed below. While ART has always been free to the public, the release officially puts all ART codes under the\n[GPL version 3 license](https://www.gnu.org/licenses/gpl-3.0.html)\n. In addition, thanks to Andreas Tille and his Debian Med team, ART is in the process to be included in the Debian operating system. Thanks also to many users for their feedback.\n* added built-in quality profiles for the following Illumina sequencing systemsHSXn - HiSeqX PCR free, v2.5, 150bpHSXt - HiSeqX TruSeq, v2.5, 150bpMinS - MiniSeq TruSeq, 50bp, single-end onlyMSv3 - MiSeq v3, 250bpNS50 - NextSeq500 v2, 75bp\n* added the command line option to set the minimum (--minQ) and maximum (--maxQ) base quality scores for Illumina read simulation\n* fixed a bug related to the crash when simulating Illumina reads with a high error rate\n* updated illumina quality profile builder (art_profiler_illumina) to make it better and more robust The script now works on both MacOS and Linux/Unix systems, and allows users to set the number of threads to run the program\n* put all ART codes under[GPL version 3 license](https://www.gnu.org/licenses/gpl-3.0.html)\n* made several other minor changes and enhancements\n#### Binary Packages\n#### Source Packages\nAll ART source codes are released as a single package. The MacOS and Linux source packages are for easy compilation in Mac and Linux OS, respectively. The same source codes can be compiled on Windows systems as well.\n### ART-ChocolateCherryCake-03-19-2015\nThis is a minor maintenance release with two updates thanks to the feedback from Yancy Lo.\n* art_illumina, art_454, and art_SOLiDcorrect a typo in the HQ tag field of ART SAM alignment filesadd an option to use 'M' instead of the default '=/X' for alignment match/mismatch CIGAR in ART SAM alignment files\n#### Binary Packages\n#### Source Packages\nall ART source codes are now released as a single package. The MacOS and Linux source packages are for easy compilation in Mac and Linux OS, respectively. The source codes can be compiled on Windows systems as well.\n### ART-ChocolateCherries-03-09-2015\nThis release mainly updated ART Illumina simulator with all changes listed below. Thanks many users for their feedback and contributions to make the release possible.\n* art_illuminafix the issue that longer or shorter reads are produced in the new error-free SAM file when the original reads having indelsfix the issue that generates empty reads when a reference sequence is too short by skipping the referenceresolve the problem of doing endless looping when a reference sequence is much shorter than the defined mean fragment lengthfix a bug related to read length in ART_profiler_Illumina (thanks to Thomas Hack)add an option \"-c --rcount\" to specify #number of reads/read pairs to be simulatedadd built-in profiles of HiSeq1000 (100bp), HiSeq 2000(100bp) and HiSeq 2500(125bp and 150bp)add an option to specify a sequencing system of which a built-in profile is used for simulationreport the sequencing system name used for simulation in ART output summary log\n#### Binary Packages\n#### Source Packages\nall ART source codes are now released as a single package. The MacOS and Linux source packages are for easy compilation in Mac and Linux OS, respectively. The source codes can be compiled on Windows systems as well.\n### ART-VanillaIceCream-03-11-2014\nThis is a major update release including several new/enhanced features and bug fixes. All changes are listed blow. In addition, the accessory tools ART_profiler_454 and ART_profiler_illumina for ART read profile generation are included in each distribution package, so it is no need to download them separately. Thanks all users for their feedback and contributions that make the release possible.\n* art_illuminaadd the function of amplicon sequencing simulationadd the support to generate sam file with zero-sequencing errorschange the maximum allowed quality score to be 93 when scaling quality scoresfix a bug related to simulation with a fixed random seed for paired-end simulationsolve the crash issue when running on the newer MacOS X (10.9)allow reference sequences to be both DNA and RNAfix a bug related to masked 'N' regions when having multiple reference sequencesadd a cutoff frequency of \"N\"s of genomic regions for maskingenable turning off the masking of 'N' regionsother small improvements\n* art_454add amplicon sequencing simulation functionallow reference sequences to be RNA sequencesenable using a fixed random seed for simulationfix the paired-end read direction issueenhance log report and other improvements\n* art_SOLiDenable simulation with a fixed random seed to generate identical datasets from two simulationsadd support of F3-F5 paired-end read simulationadd support of amplicon sequencing simulationallow reference sequences to be RNAenable simulation of reads up to 75bp in length with a testing error profilefix the issue of masking \"N\" genomic regionsmake it more user-friendly and some other improvements\n#### Binary Packages\n#### Source Packages\nall ART source codes are now released as a single package. The MacOS and Linux source packages are for easy compilation in Mac and Linux OS, respectively. The source codes can be compiled on Windows systems as well.\n### ART-BananaPancakes-04-02-2013\nThe release mainly fixed a bug related to \"noALN\" option for ART Illumina simulator and added a built-in MiSeq 250bp read profile\n#### Binary Packages\n#### Source Packages\n### ART-GrapeWine-08-15-2012\nThe release mainly fixed bugs for ART 454 simulator and added new features and functions as listed in the following:\n* support GS FLX Titanium platform\n* provide new built-in 454 read profiles for both GS FLX and GS FLX Titaium platforms\n* add a new tool 454_readprofile_art that allows users to generate their own read profiles from new 454 read data\n* add an option to change the default flow cycle number\n* change to not output ALN files by default\n* change the output of DNA sequences from lower case to upper case\n* switch automatically to the default indel error profile when user own profile does not provide it\n#### Binary Packages\n#### Source Packages\n### ART-PeachPie-05-16-2012\n#### Binary Packages\n#### Source Packages\n### ART-CoconutCoffee-01-10-2012\n#### Binary Packages\n#### Source Packages\n### ART-CranberryJuice-11-23-2011\n#### Binary Packages\n#### Source Packages\n### ART-ApplePie-04-21-2011\n#### Binary Packages\n#### Source Packages\n### Installation\n**Compilation and installation from a source package**\nCompilation of ART from its source codes requires the GNU Scientific Library (GSL). The GSL can be freely downloaded from GNU at\n[GSL Software Website](https://www.gnu.org/software/gsl/)\n. To compile under a Linux/Unix-like operating system, please first download and unpack a desired source package, then enter the first directory of the unpacked package, and issue the following commands:\n./configure\n                make\n                make install\n**Installation from a binary package**\nInstallation is to simply unpack the binary package to your installation directory. The executable programs are art_454, art_illumina, and art_SOLiD for 454, Illumina, and SOLiD platforms, respectively. Under Linux or MacOS, please use the following command to unpack a *.tar.gz binary package:\ntar xfz art_*.tar.gz\nART binary package for Windows OS is in a ZIP package. You can right click a ZIP package, and click \"extract\" in the context-menu to unpack the package.\n### Usages\nSimple ART usages and examples are given below. Please refer to the README file in each distribution package for examples and other detail documentation.\n**454 read simulation**\n* Single-end readsart_454 [ -s ] [ -p read_profile ] <INPUT_SEQ_FILE> <OUTPUT_FILE_PREFIX> <FOLD_COVERAGE>Example:art_454 seq_reference.fa ./outdir/dat_single_end 20\n* Paired-end readsart_454 [ -s ] [ -p read_profile ] <INPUT_SEQ_FILE> <OUTPUT_FILE_PREFIX> <FOLD_COVERAGE> <MEAN_FRAG_LEN> <STD_DE>Example:art_454 seq_reference.fa ./outdir/dat_paired_end 20 500 20\n**Illumina read simulation**\n* Single-end readsart_illumina [options] -i <INPUT_SEQ_FILE> -l <READ_LEN> -f <FOLD_COVERAGE> -o <OUTPUT_FILE_PREFIX>Example:art_illumina -sam -i seq_reference.fa -l 50 -f 10 -o ./outdir/dat_single_end\n* Paired-end readsart_illumina [options] -i <INPUT_SEQ_FILE> -l <READ_LEN> -f <FOLD_COVERAGE> -o <OUTPUT_FILE_PREFIX> -m <MEAN_FRAG_LEN> -s <STD_DE>Example:art_illumina -p -sam -i seq_reference.fa -l 50 -f 20 -m 200 -s 10 -o d./outdir/dat_paired_end\n* Mate-pair readsart_illumina [options] -i <INPUT_SEQ_FILE> -l <READ_LEN> -f <FOLD_COVERAGE> -o <OUTPUT_FILE_PREFIX> -m <MEAN_FRAG_LEN> -s <STD_DE>Example:art_illumina -mp -sam -i seq_reference.fa -l 50 -f 20 -m 2050 -s 50 -o d./outdir/dat_paired_end\n**SOLiD read simulation**\n* Single-end readsart_SOLiD [ -s ] [ -p read_profile ] <INPUT_SEQ_FILE> <OUTPUT_FILE_PREFIX> <READ_LEN> <FOLD_COVERAGE>Example:art_SOLiD -s seq_reference.fa ./outdir/dat_single_end 32 10\n* Paired-end readsart_SOLiD [ -s ] [ -p read_profile ] <INPUT_SEQ_FILE> <OUTPUT_FILE_PREFIX> <READ_LEN> <FOLD_COVERAGE> <MEAN_FRAG_LEN> <STD_DE>Example:art_SOLiD seq_reference.fa ./outdir/dat_paired_end 25 10 500 20\nFile Assistance: Free downloads for viewing files"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/art/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:12:26.899723+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nart\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nart\n:\n<\ntag\n>\n(see\n[art/tags](https://quay.io/repository/biocontainers/art?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/art/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/art/README.html)"
+    }
+  ]
+}

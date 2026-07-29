@@ -1,0 +1,210 @@
+{
+  "case_id": "canet__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/canet/undefined/None",
+    "created_at": "2025-04-02T11:49:29.123770",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:07:21.246522",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/canet/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "canet",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "CANet"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/xmengli999/CANet"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Cross-disease Attention Network for Joint Diabetic Retinopathy and Diabetic Macular Edema Grading.\n\nDiabetic retinopathy (DR) and diabetic macular edema (DME) are the leading causes of permanent blindness in the working-age population. Automatic grading of DR and DME helps ophthalmologists design tailored treatments to patients, thus is of vital importance in the clinical practice. However, prior works either grade DR or DME, and ignore the correlation between DR and its complication, i.e., DME. Moreover, the location information, e.g., macula and soft hard exhaust annotations, are widely used as a prior for grading. Such annotations are costly to obtain, hence it is desirable to develop automatic grading methods with only image-level supervision. In this paper, we present a novel cross-disease attention network (CANet) to jointly grade DR and DME by exploring the internal relationship between the diseases with only image-level supervision."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Pathology",
+          "uri": "http://edamontology.org/topic_0634"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Medical informatics",
+          "uri": "http://edamontology.org/topic_3063"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Regression analysis",
+          "uri": "http://edamontology.org/operation_3659"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8331e10e2f3aa0b3bb76f"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/canet/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/xmengli999/CANet",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:09:04.494786+00:00",
+      "repo_metadata": {
+        "id": 219256164,
+        "node_id": "MDEwOlJlcG9zaXRvcnkyMTkyNTYxNjQ=",
+        "name": "CANet",
+        "full_name": "xmengli/CANet",
+        "private": false,
+        "owner": {
+          "login": "xmengli",
+          "id": 19164360,
+          "node_id": "MDQ6VXNlcjE5MTY0MzYw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19164360?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/xmengli",
+          "html_url": "https://github.com/xmengli",
+          "followers_url": "https://api.github.com/users/xmengli/followers",
+          "following_url": "https://api.github.com/users/xmengli/following{/other_user}",
+          "gists_url": "https://api.github.com/users/xmengli/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/xmengli/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/xmengli/subscriptions",
+          "organizations_url": "https://api.github.com/users/xmengli/orgs",
+          "repos_url": "https://api.github.com/users/xmengli/repos",
+          "events_url": "https://api.github.com/users/xmengli/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/xmengli/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/xmengli/CANet",
+        "description": "TMI 19: CANet: Cross-disease Attention Network for Joint Diabetic Retinopathy and Diabetic Macular Edema Grading",
+        "fork": false,
+        "url": "https://api.github.com/repos/xmengli/CANet",
+        "forks_url": "https://api.github.com/repos/xmengli/CANet/forks",
+        "keys_url": "https://api.github.com/repos/xmengli/CANet/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/xmengli/CANet/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/xmengli/CANet/teams",
+        "hooks_url": "https://api.github.com/repos/xmengli/CANet/hooks",
+        "issue_events_url": "https://api.github.com/repos/xmengli/CANet/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/xmengli/CANet/events",
+        "assignees_url": "https://api.github.com/repos/xmengli/CANet/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/xmengli/CANet/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/xmengli/CANet/tags",
+        "blobs_url": "https://api.github.com/repos/xmengli/CANet/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/xmengli/CANet/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/xmengli/CANet/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/xmengli/CANet/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/xmengli/CANet/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/xmengli/CANet/languages",
+        "stargazers_url": "https://api.github.com/repos/xmengli/CANet/stargazers",
+        "contributors_url": "https://api.github.com/repos/xmengli/CANet/contributors",
+        "subscribers_url": "https://api.github.com/repos/xmengli/CANet/subscribers",
+        "subscription_url": "https://api.github.com/repos/xmengli/CANet/subscription",
+        "commits_url": "https://api.github.com/repos/xmengli/CANet/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/xmengli/CANet/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/xmengli/CANet/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/xmengli/CANet/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/xmengli/CANet/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/xmengli/CANet/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/xmengli/CANet/merges",
+        "archive_url": "https://api.github.com/repos/xmengli/CANet/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/xmengli/CANet/downloads",
+        "issues_url": "https://api.github.com/repos/xmengli/CANet/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/xmengli/CANet/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/xmengli/CANet/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/xmengli/CANet/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/xmengli/CANet/labels{/name}",
+        "releases_url": "https://api.github.com/repos/xmengli/CANet/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/xmengli/CANet/deployments",
+        "created_at": "2019-11-03T05:28:58Z",
+        "updated_at": "2025-12-23T06:13:49Z",
+        "pushed_at": "2020-08-12T19:37:27Z",
+        "git_url": "git://github.com/xmengli/CANet.git",
+        "ssh_url": "git@github.com:xmengli/CANet.git",
+        "clone_url": "https://github.com/xmengli/CANet.git",
+        "svn_url": "https://github.com/xmengli/CANet",
+        "homepage": "",
+        "size": 262,
+        "stargazers_count": 83,
+        "watchers_count": 83,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 30,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 5,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 30,
+        "open_issues": 5,
+        "watchers": 83,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 30,
+        "subscribers_count": 2
+      },
+      "readme_content": "## CANet: Cross-disease Attention Network for Joint Diabetic Retinopathy and Diabetic Macular Edema Grading\n\nPytorch implementation of CANet: Cross-disease attention network. <br/>\n\n## Paper\n[CANet: Cross-disease Attention Network for Joint Diabetic Retinopathy and Diabetic Macular Edema Grading](https://arxiv.org/abs/1911.01376)\n<br/>\nIEEE Transactions on Medical Imaging, 2019\n<br/>\n<br/>\n<p align=\"center\">\n  <img src=\"figure/framework.png\">\n</p>\n\n## Installation\n* Install Pytorch 1.1.0 and CUDA 9.0\n* Clone this repo\n```\ngit clone https://github.com/xmengli999/CANet\ncd CANet\n```\n\n## Data Preparation\n* Download [Messidor dataset](http://www.adcis.net/en/third-party/messidor/) <br/>\n* Put the data under `./data/`\n\n\n## Train\n* Download [ImageNet pretrain model](https://download.pytorch.org/models/resnet50-19c8e357.pth) and put it under `./pretrain/`\nor Download the [kaggle DR pretrain model](https://drive.google.com/file/d/1RPnX9G38qQfBI84_nuNWmYpJG5Q2XNvG/view) and put it under `./pretrain/`\n* cd `messidor_scripts` and specify the pretrain model in `train_fold.sh`\n* Run `sh train_fold.sh` to start the training process\n\n## Evaluate\n* Specify the model path in `eval_fold.sh`\n* Run `sh eval_fold.sh` to start the evaluation.\n\n\n## Citation\nIf you find the code useful for your research, please cite our paper.\n```\n@article{li2019canet,\n  title={CANet: Cross-Disease Attention Network for Joint Diabetic Retinopathy and Diabetic Macular Edema Grading},\n  author={Li, Xiaomeng and Hu, Xiaowei and Yu, Lequan and Zhu, Lei and Fu, Chi-Wing and Heng, Pheng-Ann},\n  journal={IEEE transactions on medical imaging},\n  volume={39},\n  number={5},\n  pages={1483--1493},\n  year={2019},\n  publisher={IEEE}\n}\n```\n\n## Acknowledgement\nCBAM module is reused from the [Pytorch implementation of CBAM](https://github.com/Jongchan/attention-module).\n\n## Note\n* Contact: Xiaomeng Li (xmengli999@gmail.com)\n"
+    }
+  ]
+}

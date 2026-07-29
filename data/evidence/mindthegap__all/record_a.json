@@ -1,0 +1,143 @@
+{
+  "case_id": "mindthegap__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/mindthegap/cmd/1.0",
+    "created_at": "2025-04-02T12:05:45.496407",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T18:21:09.213911",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/mindthegap/cmd/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mindthegap",
+      "type": "cmd",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "MindTheGap"
+      ],
+      "links": [],
+      "webpage": [
+        "https://gatb.inria.fr/software/mind-the-gap/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Performs detection and assembly of DNA insertion variants in NGS read datasets with respect to a reference genome."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "GATB"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTQ-like format (text)",
+          "uri": "http://edamontology.org/format_2182",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence (raw)",
+            "uri": "http://edamontology.org/data_2975"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence",
+            "uri": "http://edamontology.org/data_2977"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://gatb.inria.fr/software/mind-the-gap/",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "GenOuest",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Claire Lemaitre",
+          "email": "claire.lemaitre@inria.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c828ea10e2f3aa0b3b8083"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/mindthegap/cmd/1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://gatb.inria.fr/software/mind-the-gap/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:35:28.613185+00:00",
+      "content": "# MindTheGap\nMindTheGap  performs detection and assembly of DNA insertion variants in NGS read datasets with respect to a reference genome. It is designed to call insertions of any size, whether they are novel or duplicated, homozygous or heterozygous in the donor genome. It takes as input a set of reads and a reference genome. It outputs two sets of FASTA sequences: one is the set of breakpoints of detected insertion sites, the other is the set of assembled insertions for each breakpoint.\nSince version 2.1.0, MindTheGap can also be used as a genome assembly finishing tool: it can fill the gaps between a set of input contigs without any a priori on their relative order and orientation. This new feature is available in the Fill module with option -contig.\nMore description, source code and released versions on github :\n[https://github.com/GATB/MindTheGap](https://github.com/GATB/MindTheGap)\n## Reference\nGuillaume Rizk, Anaïs Gouin, Rayan Chikhi and Claire Lemaitre. (2014)\n[MindTheGap: integrated detection and assembly of short and long insertions](http://bioinformatics.oxfordjournals.org/content/30/24/3451)\n. Bioinformatics, 30(24):3451-3457.\n## Ready-to-use executable\nMindTheGap is available as a binary for immediate use on Linux and MacOSX platforms, with the following requirements:\nMacOS-X 10.9 or above.\n_(Intel 64bit processors)_\n[Download](http://gatb-tools.gforge.inria.fr/ci-inria/MindTheGap-master-bin-Darwin.tar.gz)\nLinux running on Intel or AMD 64bit processors.\n_(kernel 2.6.32 or above, GLIBCXX_3.4.13 or above)_\n[Download](http://gatb-tools.gforge.inria.fr/ci-inria/MindTheGap-master-bin-Linux.tar.gz)\nFor all other platforms or configurations, or if above binaries fail to run on your computer, you should download source code and compile it.\n## Source Code\n<https://gatb.inria.fr/files/2014/02/cpp-logo.png>\nMindTheGap tool is fully written in C++.\n[Download](https://github.com/GATB/MindTheGap)\n## Documentation\nHow to use MindTheGap : all is in the\n[README file](https://github.com/GATB/MindTheGap)\n.\nThe algorithms in picture : see the ECCB’14 poster\n[mindthegap_poster.pdf](https://gatb.inria.fr/files/2014/02/mindthegap_poster.pdf)\n## Some results\nSince the publication the software was greatly improved in terms of running time but also in terms of recall and precision. Have a look at the new results\n[here](https://gatb.inria.fr/en/mindthegap-insertion-event-detection/)\n.\n## License\nMindTheGap binaries and source code are covered by the\n[Affero GPL version 3 license](http://www.gnu.org/licenses/agpl-3.0.en.html)\n."
+    }
+  ]
+}

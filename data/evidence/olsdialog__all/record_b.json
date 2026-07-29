@@ -1,0 +1,134 @@
+{
+  "case_id": "olsdialog__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/ols-dialog/app/3.4.3,biotools/ols-dialog/cmd/3.4.3",
+    "data": {
+      "name": "ols-dialog",
+      "type": [
+        "cmd",
+        "app"
+      ],
+      "version": [
+        "3.4.3"
+      ],
+      "label": [
+        "Ols-dialog"
+      ],
+      "links": [],
+      "webpage": [
+        "http://compomics.github.io/projects/ols-dialog.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Java front end to the ontology lookup service (OLS)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Compomics",
+        "VIB",
+        "UGent",
+        "BIG N2N"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Ontology data",
+            "uri": "http://edamontology.org/data_2353"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Ontology data",
+            "uri": "http://edamontology.org/data_2353"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://compomics.github.io/projects/ols-dialog.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "ugent.be",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "lennart.martens@ugent.be",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Biomedical science",
+          "uri": "http://edamontology.org/topic_3344"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Database search",
+          "uri": "http://edamontology.org/operation_2421"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c8296010e2f3aa0b3b84ad"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://compomics.github.io/projects/ols-dialog.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:58:08.006211+00:00",
+      "content": "**The OLS Dialog project is now maintained at[https://github.com/PRIDE-Toolsuite/ols-dialog](https://github.com/PRIDE-Toolsuite/ols-dialog).**\n**The version at this page is deprecated and will not work with the updated version of the OLS.**\n# OLS Dialog\n**OLS Dialog Publications:**\n## What is OLS Dialog?\n**OLS Dialog**\nis a Java front end to the\n[Ontology Lookup Service](http://www.ebi.ac.uk/ols/)\nallowing easy access to an extensive list of biomedical ontologies (see\n[supported ontologies](http://www.ebi.ac.uk/ols/)\nfor a complete list).\n**OLS Dialog**\nis a part of the PRIDE Toolsuite including major projects like\n[PRIDE Converter 2](https://github.com/PRIDE-Toolsuite/pride-converter-2)\n, [PRIDE Inspector] (https://github.com/PRIDE-Toolsuite/pride-inspector).\n and [PX Submission Tool] (https://github.com/proteomexchange/px-submission-tool) Making\n**OLS Dialog**\na standalone project is done to make it more easily available for other projects.\nFive ways of searching the\n**OLS Dialog**\nis supported. See\n[Search Options](#search-options)\n.\n[Go to top of page](#ols-dialog)\n### Search Options\nFive ways of searching the\n**OLS Dialog**\nis supported:\n### Term Name Search\nTerm Name Search simply finds all terms having term names that (partially) match the insert search term. Insert the first letters of the name of the term to locate in the search field. Note that the search is in “real time”. Meaning that a new search is started (and the result list updated) for every character typed. The number behind the search field is the number of currently matching terms.\nNote that in some cases a complete search is not performed until at least four characters have been inserted. If the wanted term is not found, make sure that at least four characters have been inserted.\nThe search results are listed in the table in the middle, and clicking a term displays additional information about the selected term in the “Term Details” section below.\nWhen the wanted term has been found, select the term in the table and click the “Use Selected Term” button at the bottom of the frame. (Or you can double click on the selected term.)\nFor an example see the\n[Screenshots](#screenshots)\nsection.\n[Go to top of page](#ols-dialog)\n### Term ID Search\nTerm ID Search allows you the locate a given term and its details by inserting the term id, e.g., MOD:00425 or GO:0000269.\nThe results are displayed and selected in the same way as for results from a\n[Term Name Search](#term-name-search)\n.\nFor an example see the\n[Screenshots](#screenshots)\nsection.\n[Go to top of page](#ols-dialog)\n### PSI MOD Mass Search\nPSI MOD Mass Search allows you to search the PSI-MOD ontology for specific modifications using the mass of the modification. There are four different mass types: DiffAvg and DiffMono corresponding to the average and mono mass of the mass change the modifications results in, and MassAvg and MassMono corresponding to the mass of the modified residue.\nInsert the mass, the mass accuracy and the mass type and click on “Search” to perform the search. The results are displayed and selected in the same way as for results from a\n[Term Name Search](#term-name-search)\n.\nFor an example see the\n[Screenshots](#screenshots)\nsection.\n[Go to top of page](#ols-dialog)\n### Browse Ontology\nBrowse Ontology makes it possible to find the wanted term by browsing the selected ontology. The ontology is displayed using a tree structure where the relationships between the terms are highlighted. When selecting a term in the tree, details about the selected term is displayed in the “Term Details” section.\nThe results are selected and used in the same way as for results from a\n[Term Name Search](#term-name-search)\n.\nFor an example see the\n[Screenshots](#screenshots)\nsection.\n[Go to top of page](#old-dialog)\n## Using OLS Dialog\n### Running the Jar File\nRunning the jar file (either by double clicking it, or running it from the command line) starts a small example showing how\n**OLS Dialog**\ncan be used. The code for the example can be found in the SVN archive (in the package named no.uib.olsdialog.example).\n### In Other Projects\nTo use\n**OLS Dialog**\nin your project include\n**OLS Dialog**\nand the required libraries as dependencies, and make all classes that are going to access the OLS implement the OLSInputable interface (found in the package named no.uib.olsdialog). See the source code for details.\n[Go to top of page](#ols-dialog)\n## Troubleshooting\n* **Internet Connection**- If you have problems connecting to the Ontology Lookup Service, first make sure that you are connected to the internet. Then check your firewall (and proxy) settings to see if they prevent**OLS Dialog**from accessing the internet. If you are using a proxy server you need to set the proxy settings.\n* **Proxy Settings**- If you are using**OLS Dialog**via PRIDE Converter this is done by updating theJavaOptions.txtfile in the PRIDE ConverterPropertiesfolder. Add: “-Dhttp.proxyHost=my.proxy.domain.com” and “-Dhttp.proxyPort=3128” to the end of this file (on two separate lines). Replace the name of the proxy host (and the proxy port if necessary), save theJavaOptions.txtfile and start PRIDE Converter again. If this does not solve your problem, or you are not using a proxy server, you (or your IT department) has to allow HTTP POST connections to the following URL: http://www.ebi.ac.uk/ontology-lookup/services/OntologyQuery.\n* **Proxy Settings**- If you are using**OLS Dialog**outside of PRIDE Converter you can use the same approach as above but the proxy settings now has to be set on the command line, e.g.java -Dhttp.proxyHost=my.proxy.domain.com -Dhttp.proxyPort=3128 -jar ols-dialog.jar. Replaceols-dialog.jarwith the name of your project.\n* **General Error Diagnosis**- If using**OLS Dialog**via PRIDE Converter check the PRIDE Converter’s Properties folder for a file called ErrorLog.txt. This file contains transcripts of any errors that the application has encountered, and can be very useful in diagnosing your problem. When**OLS Dialog**is used outside of PRIDE Converter all error messages are sent to the default output stream.\n* **Problem Not Solved? Or Problem Not In List Above?**- See[Support](#support).\n[Go to top of page](#ols-dialog)\n## Support\nFor questions or additional help, please contact the authors or, if appropriate, e-mail a support request to the PRIDE team at the EBI:\npride-support at ebi.ac.uk\n(replace\nat\nwith\n@\n).\n[Go to top of page](#ols-dialog)\n## Maven Dependency\n**OLS Dialog**\nis available for use in Maven projects:\n<dependency>\n    <groupId>uk.ac.ebi.pride.toolsuite</groupId>\n    <artifactId>ols-dialog</artifactId>\n    <version>X.Y.Z</version>\n</dependency>\n<repository>\n        <id>nexus-ebi-repo</id>\n        <name>The EBI internal repository</name>\n        <url>http://www.ebi.ac.uk/intact/maven/nexus/content/repositories/ebi-repo/</url>\n        <releases>\n        </releases>\n        <snapshots>\n            <enabled>false</enabled>\n        </snapshots>\n</repository>\nUpdate the version number to latest released version.\n[Go to top of page](#ols-dialog)\n## Screenshots\n[Go to top of page](#ols-dialog)"
+    }
+  ]
+}

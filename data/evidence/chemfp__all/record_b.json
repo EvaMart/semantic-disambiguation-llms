@@ -1,0 +1,102 @@
+{
+  "case_id": "chemfp__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/chemfp/cmd/1.6.1,bioconda_recipes/chemfp/lib/1.6.1",
+    "data": {
+      "name": "chemfp",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.6.1"
+      ],
+      "label": [
+        "chemfp"
+      ],
+      "links": [],
+      "webpage": [
+        "https://chemfp.com/"
+      ],
+      "download": [
+        "https://pypi.io/packages/source/c/chemfp/chemfp-1.6.1.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://pypi.io/packages/source/c/chemfp/chemfp-1.6.1.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Chemfp is a set of command-lines tools for generating cheminformatics fingerprints and searching those\nfingerprints by Tanimoto similarity, as well as a Python library which can be used to build new tools.\n\nThese algorithms are designed for the dense, 100-10,000 bit\nfingerprints which occur in small-molecule/pharmaceutical\nchemisty. The Tanimoto search algorithms are implemented in C for\nperformance and support both threshold and k-nearest searches.\n\nFingerprint generation can be done either by extracting existing\nfingerprint data from an SD file or by using an existing chemistry\ntoolkit. chemfp supports the Python libraries from Open Babel,\nOpenEye, and RDKit toolkits."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "python",
+        "rdkit",
+        "openbabel"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/chemfp/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/chemfp/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67e2dc0cac7ee6cb57891297"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://chemfp.com/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:59:35.405859+00:00",
+      "content": "## A fast and comprehensive Python package for cheminformatics fingerprints.\nchemfp is the package you’ve been looking for, if you work with binary\ncheminformatics fingerprints in Python.\n**NEW!**\nChemfp 5.1 was released on 2 April 2026.  See\n[the\ndocumentation](/docs/whats_new_in_51.html)\nfor the full list of\nnotable changes or go to the\n[download\npage](/download/)\n. To install the latest version for for Linux:\npython -m pip install chemfp -i https://chemfp.com/packages/\nChemfp is perhaps best known for its high-performance\n[fingerprint similarity search](/docs/tools.html#simsearch-knearest-search)\n.\nIts\n[Taylor/Butina clustering](/docs/tools.html#chemfp-butina-intro)\n,\n[MaxMin diversity selection](/docs/tools.html#chemfp-maxmin-intro)\n, and\n[sphere exclusion](/docs/tools.html#chemfp-spherex-intro)\n, (including\n[directed sphere exclusion](/docs/tools.html#chemfp-spherex-dise-intro)\n)\nare equally world-class, and in some cases more than an order of\nmagnitude faster than its competitors. Or, if you simply need a 100K\nby 100K distance array to pass into scikit-learn, chemfp’s\n[simarray](docs/tools.html#chemfp-simarray-intro)\ncan generate that in less than a minute.\nAll of that functionality is available using\n[command-line tools](/docs/tool_help.html#tool-help)\nor,\nfor those who need more customization, through a\n[comprehensive Python API](/docs/chemfp_toplevel.html)\n.\nResearch scientists and IT developers will both enjoy chemfp’s\nextensive integration with NumPy, SciPy, and Pandas.\nDo you want to evaluate the effectiveness of different fingerprint\ntypes? No other system has built-in support for\n[RDKit](/docs/tools.html#chemfp-rdkit2fps-intro)\n,\n[OEChem/OEGraphSim](/docs/tools.html#chemfp-oe2fps-intro)\n[CDK](/docs/tools.html#chemfp-cdk2fps-intro)\n,\n[Open Babel](/docs/tools.html#chemfp-ob2fps-intro)\n, and\n[jCompoundMapper](/docs/whats_new_in_42.html#whats-new-jcompoundmapper)\nfingerprints,\nor you can import your own fingerprints using the text-based\n[FPS format](/fps_format/)\n.\nChemfp even includes tools to extract fingerprints from\n[SDF tag data](/docs/tools.html#pubchem-fingerprints)\nextract or process fields from\n[CSV columns](/docs/tools.html#chemfp-csv2fps-intro)\n,\nand generate\n[LINGO fingerprints](/docs/tools.html#generating-lingo-byte-fingerprints)\n.\nIf you have sparse count fingerprints in\n[FPC\nformat](/fpc_format/)\nand convert them to binary fingerprints using\none of\n[several methods](/docs/count_tools.html#chemfp-fpc2fps-intro)\n,\nor you can\n[use RDKit to generate sparse\nfingerprints](/docs/rdkit2fps_command.html)\n.\nDo you want to develop your own analysis methods? Let chemfp handle\nfingerprint generation and\n[file I/O](/docs/getting_started_api.html#load-fingerprints-intro)\nand give you a\n[NumPy view of the fingerprint\ndata](/docs/chemfp_arena.html#chemfp.arena.FingerprintArena.to_numpy_array)\n.\nYou can also build on chemfp’s own components,\nincluding its\n[cross-toolkit wrapper API](/docs/toolkit.html)\nfor molecule I/O and its\n[text toolkit](docs/text_toolkit.html#text-toolkit-chapter)\nfor processing SDF and SMILES files directly as text records. There\nare also functions for\n[sampling](/docs/chemfp_arena.html#chemfp.arena.FingerprintArena.sample)\n,\n[histogram generation](/docs/getting_started_api.html#direct-histogram-generation)\n,\nand more.\nAt its heart, chemfp is a Python library, designed to be a component\nin a larger system. Do you need to add similarity search to a Django\ncomponent? Create a Jupyter widget? Write a desktop application GUI\nwith PyQt? If you can “import chemfp” then all those are possible.\nIts market-leading performance and comprehensive API make it easy for\nyou to add fast similarity search and fingerprint analysis components\nanywhere you use Python.\n### Licensed for long-term integration\nThe chemfp source license gives you the assurance that you can embed\nchemfp in your systems and workflows while minimizing long-term risk.\nWe all know stories about how a license key expired unexpectedly\ncausing the software to stop working, or about vendors changing their\npricing model to extract more revenue, because they know that changing\nvendors would be more expensive.\nWith chemfp, if you purchase the unlimited source code license, you\nget the full source code (except for the license manager) plus a year\nof support, which includes no-cost updates for any new releases during\nthat time. Most customers opt to renew support, but even if you do\nnot, you may continue to use chemfp, and even modify and maintain it\non your own.\nTime-limited and binary-only licensing are also available, which may\nbe a better fit for a small research group or for short-term\nprojects.\n### If that sounds interesting\nYou can get started by downloading the pre-compiled Linux version of\nchemfp using the following:\npython -m pip install chemfp -i https://chemfp.com/packages/\nA few features are either limited or disabled. Visit the\n[licensing](/license/)\npage to see the licensing terms, to\nrequest an evaluation key to unlock those features, and learn about\nsome of the available licensing options.\nYou do not need to request a license key for Tanimoto searches of the\nlicensed FPB files available from the\n[datasets](/datasets/)\npage, so\nlong as you follow the terms of the\n[Chemfp Base License Agreement](/BaseLicense.txt)\n.\n### More information\nChemfp includes\n[extensive documentation](/docs/)\n. \nFor a more scholarly description, see: Dalke,\nA.\n[The chemfp project](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-019-0398-8)\n. J.\nCheminformatics 11, 76 (2019).\n[doi: 10.1186/s13321-019-0398-8](https://doi.org/10.1186/s13321-019-0398-8)\n### Open source reference baseline for benchmarking\nChemfp 1.6.1 is the latest version of the no-cost/open source chemfp\ndevelopment track. It only supports Python 2.7. It is being maintained\nin order to provide a good reference baseline to evaluate similarity\nsearch performance, and to support the dwindling number of legacy\nusers who haven't moved to Python 3. See the\n[download page](/download/#chemfp-1x)\nfor download details."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/chemfp/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:59:37.450395+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nchemfp\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nchemfp\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nchemfp\n:\n<\ntag\n>\n(see\n[chemfp/tags](https://quay.io/repository/biocontainers/chemfp?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/chemfp/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/chemfp/README.html)"
+    }
+  ]
+}

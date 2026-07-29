@@ -1,0 +1,152 @@
+{
+  "case_id": "tabix__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/tabix/cmd/None",
+    "created_at": "2025-04-02T12:59:27.320366",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:14:53.040565",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/tabix/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "tabix",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "tabix"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.htslib.org/doc/tabix.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Tabix indexes a TAB-delimited genome position file in.tab.bgz and creates an index file (in.tab.bgz.tbi or in.tab.bgz.csi) when region is absent from the command-line. The input data file must be position sorted and compressed by bgzip which has a gzip(1) like interface.\n\nAfter indexing, tabix is able to quickly retrieve data lines overlapping regions specified in the format \"chr:beginPos-endPos\". (Coordinates specified in this region format are 1-based and inclusive.)\n\nFast data retrieval also works over network if URI is given as a file name and in this case the index file will be downloaded if it is not present locally.\n\nThe tabix (.tbi) and BAI index formats can handle individual chromosomes up to 512 Mbp (2^29 bases) in length. If your input file might contain data lines with begin or end positions greater than that, you will need to use a CSI index."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "tabix",
+          "uri": "http://edamontology.org/format_3616",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "URI",
+            "uri": "http://edamontology.org/data_1047"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "BAI",
+          "uri": "http://edamontology.org/format_3327",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "URI",
+            "uri": "http://edamontology.org/data_1047"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "bgzip",
+          "uri": "http://edamontology.org/format_3615",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "URI",
+            "uri": "http://edamontology.org/data_1047"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "TSV",
+          "uri": "http://edamontology.org/format_3475",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "URI",
+            "uri": "http://edamontology.org/data_1047"
+          }
+        }
+      ],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": null,
+          "name": "Heng Li",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Data handling",
+          "uri": "http://edamontology.org/operation_2409"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data retrieval",
+          "uri": "http://edamontology.org/operation_2422"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sorting",
+          "uri": "http://edamontology.org/operation_3802"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/tabix/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://www.htslib.org/doc/tabix.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:25:49.334654+00:00",
+      "content": "Manual page from htslib-1.23\nreleased on 16 December 2025\ntabix – Generic indexer for TAB-delimited genome position files\n**tabix**\n[\n**-0lf**\n]\n[\n**-p**\ngff|bed|sam|vcf]\n[\n**-s**\n_seqCol_\n]\n[\n**-b**\n_begCol_\n]\n[\n**-e**\n_endCol_\n]\n[\n**-S**\n_lineSkip_\n]\n[\n**-c**\n_metaChar_\n]\n_in.tab.bgz_\n[\n_region1_\n[\n_region2_\n[\n_..._\n]]]\nTabix indexes a TAB-delimited genome position file\n_in.tab.bgz_\nand creates an index file\n(\n_in.tab.bgz.tbi_\nor\n_in.tab.bgz.csi_\n)\nwhen\n_region_\nis absent from the command-line. The input data file must be position\nsorted and compressed by\n**bgzip**\nwhich has a\n**gzip**\n(1)\nlike interface.\nAfter indexing, tabix is able to quickly retrieve data lines overlapping\n_regions_\nspecified in the format \"chr:beginPos-endPos\".\n(Coordinates specified in this region format are 1-based and inclusive.)\nFast data retrieval also\nworks over network if URI is given as a file name and in this case the\nindex file will be downloaded if it is not present locally.\nThe tabix\n(\n_.tbi_\n)\nand BAI index formats can handle individual chromosomes up to 512 Mbp\n(2^29 bases) in length.\nIf your input file might contain data lines with begin or end positions\ngreater than that, you will need to use a CSI index.\nMultiple threads can be used for operations except listing of sequence names.\n**-0, --zero-based**\nSpecify that the position in the data file is 0-based half-open\n(e.g. UCSC files) rather than 1-based.\n**-b, --begin**\n_INT_\nColumn of start chromosomal position. [4]\n**-c, --comment**\n_CHAR_\nSkip lines started with character CHAR. [#]\n**-C, --csi**\nProduce CSI format index instead of classical tabix or BAI style indices.\n**-e, --end**\n_INT_\nColumn of end chromosomal position. The end column can be the same as the\nstart column. [5]\n**-f, --force**\nForce to overwrite the index file if it is present.\n**-m, --min-shift**\n_INT_\nSet minimal interval size for CSI indices to 2^INT [14]\n**-p, --preset**\n_STR_\nInput format for indexing. Valid values are: gff, bed, sam, vcf.\nThis option should not be applied together with any of\n**-s**\n,\n**-b**\n,\n**-e**\n,\n**-c**\nand\n**-0**\n;\nit is not used for data retrieval because this setting is stored in\nthe index file. [gff]\n**-s, --sequence**\n_INT_\nColumn of sequence name. Option\n**-s**\n,\n**-b**\n,\n**-e**\n,\n**-S**\n,\n**-c**\nand\n**-0**\nare all stored in the index file and thus not used in data retrieval. [1]\n**-S, --skip-lines**\n_INT_\nSkip first INT lines in the data file. [0]\n**-h, --print-header**\nPrint also the header/meta lines.\n**-H, --only-header**\nPrint only the header/meta lines.\n**-l, --list-chroms**\nList the sequence names stored in the index file.\n**-r, --reheader**\n_FILE_\nReplace the header with the content of FILE\n**-R, --regions**\n_FILE_\nRestrict to regions listed in the FILE. The FILE can be BED file (requires .bed, .bed.gz, .bed.bgz \nfile name extension) or a TAB-delimited file with CHROM, POS, and,  optionally,\nPOS_TO columns, where positions are 1-based and inclusive.  When this option is in use, the input\nfile may not be sorted.\n**-T, --targets**\n_FILE_\nSimilar to\n**-R**\nbut the entire input will be read sequentially and regions not listed in FILE will be skipped.\n**-D**\nDo not download the index file before opening it. Valid for remote files only.\n**--cache**\n_INT_\nSet the BGZF block cache size to INT megabytes. [10]\nThis is of most benefit when the\n**-R**\noption is used, which can cause blocks to be read more than once.\nSetting the size to 0 will disable the cache.\n**--separate-regions**\nThis option can be used when multiple regions are supplied in the command line\nand the user needs to quickly see which file records belong to which region.\nFor this, a line with the name of the region, preceded by the file specific\ncomment symbol, is inserted in the output before its corresponding group of\nrecords.\n**--verbosity**\n_INT_\nSet verbosity of logging messages printed to stderr.\nThe default is 3, which turns on error and warning messages;\n2 reduces warning messages;\n1 prints only error messages and 0 is mostly silent.\nValues higher than 3 produce additional informational and debugging messages.\n**-@, --threads**\n_INT_\nSet number of threads to use for the operation.\nThe default is 0, where no extra threads are in use.\n(grep \"^#\" in.gff; grep -v \"^#\" in.gff | sort -t\"`printf '\\t'`\" -k1,1 -k4,4n) | bgzip > sorted.gff.gz;\ntabix -p gff sorted.gff.gz;\ntabix sorted.gff.gz chr1:10,000,000-20,000,000;\nIt is straightforward to achieve overlap queries using the standard\nB-tree index (with or without binning) implemented in all SQL databases,\nor the R-tree index in PostgreSQL and Oracle. But there are still many\nreasons to use tabix. Firstly, tabix directly works with a lot of widely\nused TAB-delimited formats such as GFF/GTF and BED. We do not need to\ndesign database schema or specialized binary formats. Data do not need\nto be duplicated in different formats, either. Secondly, tabix works on\ncompressed data files while most SQL databases do not. The GenCode\nannotation GTF can be compressed down to 4%.  Thirdly, tabix is\nfast. The same indexing algorithm is known to work efficiently for an\nalignment with a few billion short reads. SQL databases probably cannot\neasily handle data at this scale. Last but not the least, tabix supports\nremote data retrieval. One can put the data file and the index at an FTP\nor HTTP server, and other users or even web services will be able to get\na slice without downloading the entire file.\nTabix was written by Heng Li. The BGZF library was originally\nimplemented by Bob Handsaker and modified by Heng Li for remote file\naccess and in-memory caching.\n[bgzip](bgzip.html)\n(1),\n[samtools](samtools.html)\n(1)"
+    }
+  ]
+}

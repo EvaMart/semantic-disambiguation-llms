@@ -1,0 +1,77 @@
+{
+  "case_id": "express__cmd__pair_1",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/express/cmd/1.1.1,toolshed/express/cmd/1.1.1,galaxy/express/cmd/1.1.1",
+    "data": {
+      "name": "express",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.1.1"
+      ],
+      "label": [
+        "express",
+        "eXpress"
+      ],
+      "links": [],
+      "webpage": [
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Quantify the abundances of a set of target sequences from sampled subsequences."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**eXpress Overview**\n\neXpress is a streaming tool for quantifying the abundances of a set of target sequences from sampled subsequences. Example applications include transcript-level RNA-Seq quantification, allele-specific/haplotype expression analysis (from RNA-Seq), transcription factor binding quantification in ChIP-Seq, and analysis of metagenomic data.\n\n.. _Ensembl: http://bio.math.berkeley.edu/eXpress/\n\n-----\n\n**Input format**\n\neXpress requires two input files:\n\n- A multi-FASTA file containing the transcript sequences.\n- Read alignments to the multi-FASTA file in BAM or SAM format.\n\n------\n\n**Outputs**\n\n- The output for eXpress is saved in a file called results.xprs in an easy-to-parse tab-delimited format.\n\n- Also, params.xprs contains the values of the other parameters (besides abundances and counts) estimated by eXpress.\n\n- If you choose to use to calculate the covariance between targets and outputs, an other output would be : varcov.xprs.\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:38:46.293375+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    }
+  ]
+}

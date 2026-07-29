@@ -1,0 +1,112 @@
+{
+  "case_id": "locater__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/locate-r/soap/None",
+    "created_at": "2025-04-02T12:03:19.667045",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:10:16.676968",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/locate-r/soap/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "locate-r",
+      "type": "soap",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Locate-R"
+      ],
+      "links": [],
+      "webpage": [
+        "http://locate-r.azurewebsites.net/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Subcellular localization of long non-coding RNAs using nucleotide compositions.\n\nPredict the SubCellular Location of lncRNAs by using Nucleotide Compositions.\n\nThe system will take one RNA sequence at a time."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Functional",
+          "uri": "http://edamontology.org/topic_0659"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Machine learning",
+          "uri": "http://edamontology.org/topic_3474"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Subcellular localisation prediction",
+          "uri": "http://edamontology.org/operation_2489"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Feature selection",
+          "uri": "http://edamontology.org/operation_3936"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82df610e2f3aa0b3ba15e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/locate-r/soap/None"
+  },
+  "evidence": [
+    {
+      "url": "http://locate-r.azurewebsites.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:35:30.611469+00:00",
+      "content": "# Predict theSubCellularLocation oflncRNAs\n                    by usingNucleotideCompositions\n### How to use:\n### Input:\nThe system will take one RNA sequence at a time.\n#### Example:\nCAGGCUCAGUCACAGGCUCAGUCACAGGCUCAGUUACAGGCUCAGUUACAG...\n-or-\nCAGGCUCAGUCACAGGCUCAGUCACAGGCUCAGUUACAGGCUCAGUUACAGUAGUUGCCGUGGCACAGGCGCAGGCACACGCACACGCACAUGCUGCCCAGGCCAGGAUACUUAUUCUACGCCACAAACCAUCUGGACGGCAAAGCCCAUGGG...\nFor details data set click\n**[Here](/Content/locate-r.csv)**\n### Output:\nThe output will contain following columns\n* **Rna Sequence:**This column contains inputted RNA sequences.\n* **Predicted Location:**Identified location by the algorithm.\n* **Probabilities for Class \"cytoplasm\":**Confidence of location being cytoplasm.\n* **Probabilities for Class \"exosome\":**Confidence of location being exosome.\n* **Probabilities for Class \"nucleus\":**Confidence of location being nucleus.\n* **Probabilities for Class \"ribosome\":**Confidence of location being ribosome.\n#### Example:\nRna Sequence\nPredicted Location\nProbabilities for Class \"cytoplasm\"\nProbabilities for Class \"exosome\"\nProbabilities for Class \"nucleus\"\nProbabilities for Class \"ribosome\"\nGCTTTGGGCCTGGCTGG...\ncytoplasm\n0.52\n0.16\n0.17\n0.16"
+    }
+  ]
+}

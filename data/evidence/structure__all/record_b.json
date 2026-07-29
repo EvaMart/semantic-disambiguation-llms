@@ -1,0 +1,167 @@
+{
+  "case_id": "structure__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/structure/cmd/1.0.1,galaxy_metadata/structure/cmd/2.3.4+galaxy1,bioconda_recipes/structure/cmd/2.3.4,biotools/structure/cmd/None,toolshed/structure/cmd/2.3.4+galaxy1,toolshed/structure/cmd/1.0.1,galaxy/structure/cmd/2.3.4",
+    "data": {
+      "name": "structure",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "None",
+        "1.0.1",
+        "2.3.4",
+        "2.3.4+galaxy1"
+      ],
+      "label": [
+        "Structure",
+        "structure"
+      ],
+      "links": [],
+      "webpage": [
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fstructure%2Fstructure%2F2.3.4",
+        "https://web.stanford.edu/group/pritchardlab/structure.html"
+      ],
+      "download": [
+        "https://web.stanford.edu/group/pritchardlab/structure_software/release_versions/v2.3.4/structure_kernel_source.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://web.stanford.edu/group/pritchardlab/structure_software/release_versions/v2.3.4/structure_kernel_source.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed",
+        "biotools",
+        "galaxy",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Using multi-locus genotype data to investigate population structure.",
+        "The program structure is a free software package for using multi-locus genotype data to investigate population structure. Its uses include inferring the presence of distinct populations, assigning individuals to populations, studying hybrid zones, identifying migrants and admixed individuals, and estimating population allele frequencies in situations where many individuals are migrants or admixed. It can be applied to most of the commonly-used genetic markers, including SNPS, microsatellites, RFLPs and AFLPs.",
+        "The program structureis a free software package for using multi-locus genotype data to investigate population structure. Its uses include inferring the presence of distinct populations, assigning individuals to populations, studying hybrid zones, identifying migrants and admixed individuals, and estimating population allele frequencies in situations where many individuals are migrants or admixed.",
+        "Model-based clustering method for inferring population structure using genotype data."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/structure/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/structure/README.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://web.stanford.edu/group/pritchardlab/structure_software/release_versions/v2.3.4/html/structure.html",
+          "content": null
+        },
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**Introduction**\n\nThe program structure_ implements a model-based clustering method for inferring population structure\nusing genotype data consisting of unlinked markers. The method was introduced in a paper\nby Pritchard, Stephens and Donnelly (2000a) and extended in sequels by Falush, Stephens and\nPritchard (2003a, 2007). Applications of our method include demonstrating the presence of population\nstructure, identifying distinct genetic populations, assigning individuals to populations, and\nidentifying migrants and admixed individuals.\n\nBriefly, we assume a model in which there are K populations (where K may be unknown),\neach of which is characterized by a set of allele frequencies at each locus. Individuals in the\nsample are assigned (probabilistically) to populations, or jointly to two or more populations if their\ngenotypes indicate that they are admixed. It is assumed that within populations, the loci are at\nHardy-Weinberg equilibrium, and linkage equilibrium. Loosely speaking, individuals are assigned\nto populations in such a way as to achieve this.\n\nOur model does not assume a particular mutation process, and it can be applied to most of the\ncommonly used genetic markers including microsatellites, SNPs and RFLPs. The model assumes\nthat markers are not in linkage disequilibrium (LD) within subpopulations, so we can’t handle\nmarkers that are extremely close together. Starting with version 2.0, we can now deal with weakly\nlinked markers.\n\nWhile the computational approaches implemented here are fairly powerful, some care is needed\nin running the program in order to ensure sensible answers. For example, it is not possible to\ndetermine suitable run-lengths theoretically, and this requires some experimentation on the part of\nthe user. This document describes the use and interpretation of the software and supplements the\npublished papers, which provide more formal descriptions and evaluations of the methods.\n\n.. _structure: https://web.stanford.edu/group/pritchardlab/structure.html\n\n**Documentation**\n\nPlease see the full Sructure documentation_\n\n.. _documentation: https://web.stanford.edu/group/pritchardlab/structure_software/release_versions/v2.3.4/structure_doc.pdf\n\n**Upstream**\n\nInputs can be produced from:\n\n- Microsatellite analysis\n- RADSeq analysis (eg: using populations_ from Stacks suite)\n\n.. _populations: http://catchenlab.life.illinois.edu/stacks/manual/#export\n\n**Input**\n\n=======  ===  =====  =====  =====  =====  =====\n              loc_a  loc_b  loc_c  loc_d  loc_e\n=======  ===  =====  =====  =====  =====  =====\nGeorge   1    -9     145    66     0      92\nGeorge   1    -9     -9     64     0      94\nPaula    1    106    142    68     1      92\nPaula    1    106    148    64     0      94\nMatthew  2    110    145    -9     0      92\nMatthew  2    110    148    66     1      -9\nBob      2    108    142    64     1      94\nBob      2    -9     142    -9     0      94\nAnja     1    112    142    -9     1      -9\nAnja     1    114    142    66     1      94\nPeter    1    -9     145    66     0      -9\nPeter    1    110    145    -9     1      -9\nCarsten  2    108    145    62     0      -9\nCarsten  2    110    145    64     1      92\n=======  ===  =====  =====  =====  =====  =====\n\nYou will find other sample data sets: here_\n\n.. _here: https://web.stanford.edu/group/pritchardlab/structure_software/release_versions/v2.3.4/html/structure-data.html\n\n**Downstream**\n\n- Clumpp_\n- Distruct_\n- Structure-harvester_\n\n.. _Clumpp: https://rosenberglab.stanford.edu/clumpp.html\n.. _Distruct: https://rosenberglab.stanford.edu/distruct.html\n.. _Structure-harvester: http://taylor0.biology.ucla.edu/structureHarvester/\n\n    "
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        },
+        {
+          "name": "Not licensed",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "https://groups.google.com/forum/#!forum/structure-software",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Population genetics",
+          "uri": "http://edamontology.org/topic_3056"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation analysis",
+          "uri": "http://edamontology.org/operation_3197"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Multilocus sequence typing",
+          "uri": "http://edamontology.org/operation_3840"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82aee10e2f3aa0b3b918f",
+        "67c82aef10e2f3aa0b3b9193",
+        "67c82aee10e2f3aa0b3b9191",
+        "67c82aee10e2f3aa0b3b9190",
+        "67c82aef10e2f3aa0b3b9192"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fstructure%2Fstructure%2F2.3.4",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:28:53.171435+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    },
+    {
+      "url": "https://web.stanford.edu/group/pritchardlab/structure.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:28:58.341459+00:00",
+      "content": "# _Structure_Software\n#### Pritchard Lab, Stanford University\nThe program\n_structure_\nis a free software package for using\nmulti-locus genotype data to investigate population structure. Its\nuses include inferring the presence of distinct populations, assigning\nindividuals to populations, studying hybrid zones, identifying\nmigrants and admixed individuals, and estimating population allele\nfrequencies in situations where many individuals are migrants or\nadmixed. It can be applied to most of the commonly-used genetic\nmarkers, including SNPS, microsatellites, RFLPs and AFLPs.\nIn 2016 John Novembre wrote a short\n[historical\n  perspective](http://www.genetics.org/content/genetics/204/2/391.full.pdf)\nof Structure.\n**Download**\n[Structure 2.3.4](structure_software/release_versions/v2.3.4/html/structure.html)\n.\n**fastSTRUCTURE for large SNP datasets**\nis out now!  Links to the\n[preprint](http://biorxiv.org/content/early/2013/12/02/001073)\nand\n[software](http://rajanil.github.io/fastStructure/)\n(beta release) by Anil, Matthew and Jonathan.\n**What to cite:**\nThe basic algorithm was described by Pritchard, Stephens & Donnelly\n[(2000)](publications/pdfs/PritchardEtAl00.pdf)\n. Extensions to the method were published by Falush,\nStephens and Pritchard\n[(2003)](publications/pdfs/FalushEtAl03.pdf)\n,\nand\n[(2007)](publications/pdfs/FalushEtAl07.pdf)\nand Hubisz, Falush, Stephens and Pritchard\n[(2009)](publications/pdfs/HubiszEtAl09.pdf)\n.\n**Contributors:**\nDaniel Falush,\n[Melissa Hubisz](labMembers.html)\n,\n[Matthew Stephens](http://www.genes.uchicago.edu/stephens.html)\n,\n[Jonathan Pritchard](home.html)\n,\n[Peter Donnelly](http://www.stats.ox.ac.uk/people/academic_staff/peter_donnelly/)\n,\n[William Wen](http://www.sph.umich.edu/iscr/faculty/profile.cfm?uniqname=xwen)\n,\n[Mike Trienis](labMembers.html)\n,\n[Pall Melsted](https://notendur.hi.is/pmelsted/)\n.\n**Questions and Discussion:**\nThere is a\n[Structure\ndiscussion forum](http://groups.google.com/group/structure-software)\nto which you can direct\nquestions.  Many thanks to\n[Vikram Chhatre](http://www.crypticlineage.net/)\nwho moderates\nthis discussion group.\n[Bug Reports](structure_software/release_versions/v2.3.4/html/known_issues.html)\n.\n**Plotting programs and other resources:**\nThe \nStructure software performs basic plotting and reporting of results.\n[CLUMPAK](http://clumpak.tau.ac.il/)\nby\nNaama Kopelman and Itay Mayrose builds on Noah Rosenberg's earlier programs\n[CLUMPP](http://www.stanford.edu/group/rosenberglab/clumpp.html)\nand\n[distruct](http://www.stanford.edu/group/rosenberglab/distruct.html)\nfor\nproducing nice\n**graphical displays**\nof\n_structure_\nresults, and computing useful statistics.\n[Structure\nHarvester](http://taylor0.biology.ucla.edu/structureHarvester/)\nby Dent Earl provides additional tools for\n**visualizing Structure output**\n.  Xavier Didelot's program\n[xmfa2struct](http://www2.warwick.ac.uk/fac/sci/statistics/staff/research/didelot/clonalframe/)\n**converts files in eXtended Multi-Fasta (XMFA)**\nformat\ninto Structure input format.  Maike Morrison's\n[FSTruct](https://maikemorrison.com/files/fstruct-intro)\npackage provides a tool to quantify the variability of ancestry (Q) matrices.\n**Genome-wide SNP data:**\n[TreeMix](http://code.google.com/p/treemix/)\nby Joe Pickrell\nand Jonathan uses large numbers of SNPs to estimate the\n**historical relationships among populations**\n, using a\ngraph representation that allows both population splits and migration\nevents.  [Note:  Joe's latest release\n**now allows microsat**\ndata too.]\n[fastSTRUCTURE](http://rajanil.github.io/fastStructure/)\nby Anil Raj, Matthew and Jonathan, for running Structure on very large SNP datasets\n[[Raj et al 2014]](http://www.genetics.org/content/197/2/573.long)\n.\n[fineSTRUCTURE](http://paintmychromosomes.com/)\nby Daniel\nLawson and colleagues enables analyses of very\n**fine scale\nstructure**\nfor genome-wide SNP data.\n**Sample data sets:**\n[available here](software/structure-data_v.2.3.1.html)\n.\n**Taita thrush:**\nAn example of MCMC\nconvergence based on the original paper is shown\n[here](http://pritch.bsd.uchicago.edu/software/timelapse.html)\n.\n**Some miscellaneous applications:**\n_structure_\nhas been widely used for interpreting population\nstructure of humans and other organisms.  A selection of interesting\nreferences (mainly applications) is shown below.\nTraces of human migrations in Helicobacter pylori populations. D. Falush,\nT. Wirth, B. Linz, J.K. Pritchard, M. Stephens and 13 others, 2003.  Science,\n299: 1582-1585.\n[[PDF]](publications/pdfs/FalushEtAl03b.pdf)\nThe genetic structure of human populations. N.A. Rosenberg,\nJ.K.  Pritchard, J.L. Weber, H.M. Cann, K.K. Kidd,\nL.A. Zhivotovsky and M.W.  Feldman, 2002. Science, 298:\n2381-2385. (and technical comment, 2003)\n[[PDF]](publications/pdfs/RosenbergEtAl02.pdf)\nDwarf8 polymorphisms associate with variation in flowering time. \nThornsberry JM, Goodman MM, Doebley J, Kresovich S, Nielsen D, Buckler ES.\nNat Genet. 2001 28:286-9.\n[[PubMed Abstract]](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=11431702)\nOrigin of extant domesticated sunflowers in eastern North America.\nHarter AV, Gardner KA, Falush D, Lentz DL, Bye RA, Rieseberg LH.\nNature. 2004 430:201-5.\n[[PubMed Abstract]](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=15241413)\nEmerging vectors in the Culex pipiens complex.  Fonseca DM,\nKeyghobadi N, Malcolm CA, Mehmet C, Schaffner F, Mogi M, Fleischer RC,\nWilkerson RC.  Science. 2004 303:1535-8.\n[[PubMed Abstract]](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=15001783)\nEmpirical evaluation of genetic clustering methods using multilocus genotypes from 20 chicken breeds.\nRosenberg NA et al. Genetics. 2001 159:699-713.\n[[PubMed Abstract]](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=11606545)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/structure/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:29:01.095526+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nstructure\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nstructure\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nstructure\n:\n<\ntag\n>\n(see\n[structure/tags](https://quay.io/repository/biocontainers/structure?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/structure/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/structure/README.html)"
+    },
+    {
+      "url": "https://web.stanford.edu/group/pritchardlab/structure_software/release_versions/v2.3.4/html/structure.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:29:03.639385+00:00",
+      "content": ""
+    }
+  ]
+}

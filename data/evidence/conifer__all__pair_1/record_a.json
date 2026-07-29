@@ -1,0 +1,244 @@
+{
+  "case_id": "conifer__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/conifer/script/None",
+    "created_at": "2025-04-02T11:53:59.086992",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:20:39.565018",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/conifer/script/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "conifer",
+      "type": "script",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Conifer"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/LeilaBagha/Conifer"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Conifer (ClONal tree Inference For hEterogeneity of tumoR) is proposed which combines aggregated variant allele frequency from bulk sequencing data with branching event information from single-cell sequencing data to more accurately identify clones and their evolutionary relationships."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Bahram Goliaei",
+          "email": "goliaei@ut.ac.ir",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation",
+          "uri": "http://edamontology.org/topic_0199"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Oncology",
+          "uri": "http://edamontology.org/topic_2640"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogeny",
+          "uri": "http://edamontology.org/topic_0084"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotype and phenotype",
+          "uri": "http://edamontology.org/topic_0625"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Exome sequencing",
+          "uri": "http://edamontology.org/topic_3676"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Variant calling",
+          "uri": "http://edamontology.org/operation_3227"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Phylogenetic inference",
+          "uri": "http://edamontology.org/operation_0323"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8345810e2f3aa0b3bbd4c"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/conifer/script/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/LeilaBagha/Conifer",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:26:25.414893+00:00",
+      "repo_metadata": {
+        "id": 367208351,
+        "node_id": "MDEwOlJlcG9zaXRvcnkzNjcyMDgzNTE=",
+        "name": "Conifer",
+        "full_name": "LeilaBagha/Conifer",
+        "private": false,
+        "owner": {
+          "login": "LeilaBagha",
+          "id": 30010355,
+          "node_id": "MDQ6VXNlcjMwMDEwMzU1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/30010355?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/LeilaBagha",
+          "html_url": "https://github.com/LeilaBagha",
+          "followers_url": "https://api.github.com/users/LeilaBagha/followers",
+          "following_url": "https://api.github.com/users/LeilaBagha/following{/other_user}",
+          "gists_url": "https://api.github.com/users/LeilaBagha/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/LeilaBagha/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/LeilaBagha/subscriptions",
+          "organizations_url": "https://api.github.com/users/LeilaBagha/orgs",
+          "repos_url": "https://api.github.com/users/LeilaBagha/repos",
+          "events_url": "https://api.github.com/users/LeilaBagha/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/LeilaBagha/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/LeilaBagha/Conifer",
+        "description": "Conifer: Clonal Tree Inference for Tumor Heterogeneity with Single-Cell and Bulk Sequencing Data",
+        "fork": false,
+        "url": "https://api.github.com/repos/LeilaBagha/Conifer",
+        "forks_url": "https://api.github.com/repos/LeilaBagha/Conifer/forks",
+        "keys_url": "https://api.github.com/repos/LeilaBagha/Conifer/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/LeilaBagha/Conifer/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/LeilaBagha/Conifer/teams",
+        "hooks_url": "https://api.github.com/repos/LeilaBagha/Conifer/hooks",
+        "issue_events_url": "https://api.github.com/repos/LeilaBagha/Conifer/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/LeilaBagha/Conifer/events",
+        "assignees_url": "https://api.github.com/repos/LeilaBagha/Conifer/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/LeilaBagha/Conifer/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/LeilaBagha/Conifer/tags",
+        "blobs_url": "https://api.github.com/repos/LeilaBagha/Conifer/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/LeilaBagha/Conifer/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/LeilaBagha/Conifer/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/LeilaBagha/Conifer/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/LeilaBagha/Conifer/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/LeilaBagha/Conifer/languages",
+        "stargazers_url": "https://api.github.com/repos/LeilaBagha/Conifer/stargazers",
+        "contributors_url": "https://api.github.com/repos/LeilaBagha/Conifer/contributors",
+        "subscribers_url": "https://api.github.com/repos/LeilaBagha/Conifer/subscribers",
+        "subscription_url": "https://api.github.com/repos/LeilaBagha/Conifer/subscription",
+        "commits_url": "https://api.github.com/repos/LeilaBagha/Conifer/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/LeilaBagha/Conifer/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/LeilaBagha/Conifer/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/LeilaBagha/Conifer/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/LeilaBagha/Conifer/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/LeilaBagha/Conifer/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/LeilaBagha/Conifer/merges",
+        "archive_url": "https://api.github.com/repos/LeilaBagha/Conifer/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/LeilaBagha/Conifer/downloads",
+        "issues_url": "https://api.github.com/repos/LeilaBagha/Conifer/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/LeilaBagha/Conifer/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/LeilaBagha/Conifer/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/LeilaBagha/Conifer/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/LeilaBagha/Conifer/labels{/name}",
+        "releases_url": "https://api.github.com/repos/LeilaBagha/Conifer/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/LeilaBagha/Conifer/deployments",
+        "created_at": "2021-05-14T00:34:27Z",
+        "updated_at": "2024-07-15T22:35:43Z",
+        "pushed_at": "2021-08-06T17:39:06Z",
+        "git_url": "git://github.com/LeilaBagha/Conifer.git",
+        "ssh_url": "git@github.com:LeilaBagha/Conifer.git",
+        "clone_url": "https://github.com/LeilaBagha/Conifer.git",
+        "svn_url": "https://github.com/LeilaBagha/Conifer",
+        "homepage": null,
+        "size": 115,
+        "stargazers_count": 3,
+        "watchers_count": 3,
+        "language": "Python",
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 2,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 2,
+        "open_issues": 0,
+        "watchers": 3,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 2,
+        "subscribers_count": 1
+      },
+      "readme_content": "# Conifer\n\n## How to install  \n\nA demo of the method on sample data can be run with the command\npython main.py\n\nfor installing python refer to [python](https://www.python.org/downloads/)\n\n## Input and Output \nsingle-cell matrix, which is ternary matrix D of dimension nxm, where n denotes number of mutations and m denotes number of single cells obtained in sequencing experiment\nSingle cell matrix contains 0,1 and 3, which shows absence, presence or missing value for mutation calls, respectively. \nBulk sequencing derived matrix containing VAFs for each of n mutations in different bulk samples.\nFolder input contains an example input of bulk file (bulk.csv) and single-cell matrix (singlecell.csv).\n\n## Parameters\ninput parameter:\n```\nmcmc_passes: number of MCMC passes to apply to data\nburnIn: number of iteration for throwing away\nmu: prior mean of first moment\nkappa: prior variance of first moment\nnu: prior mean of second moment\nsigma: prior variance of second moment\nddcrp_alpha: concentration parameter of ddcrp prior\n\n```\n\n## How to run \nSimple Python script main.py for running Conifer is provided . Description of the parameters is also provided inside this file. In order to run Conifer it suffices to adjust related parameters in main.py and run command \"python main.py\". Please note that the values of number of iterations and repetitions provided in main.py are set to very small value in order to facilitate verifying the correctness of installation, variable assignments etc. For the real application, these numbers should be significantly higher (we recommend at least 3 repretitions and at least several hundred-thousands of iterations).\n\nIn main.py two function are provided named conifer and clone_identifier, the former is for providing tree based on Conifer algorithm, and the latter is for clustering mutations.\nthe details of parameters are discussed on manuscript. \n\nRepository for paper Conifer: Clonal Tree Inference for Tumor Heterogeneity with Single-Cell and Bulk Sequencing Data \n(code revision in progress).\n\nThis is a package uses the distance-dependent Chinese Restaurant Process (dd-CRP) \nIt is based roughly on code originally written by \n[Christopher Baldassano](https://github.com/cbaldassano/Parcellating-connectivity).\n"
+    }
+  ]
+}

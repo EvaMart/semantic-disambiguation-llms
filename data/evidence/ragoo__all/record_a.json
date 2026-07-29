@@ -1,0 +1,259 @@
+{
+  "case_id": "ragoo__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/ragoo/undefined/None",
+    "created_at": "2025-04-02T12:32:45.300227",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:01:58.376365",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/ragoo/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "ragoo",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "RaGOO"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/malonge/RaGOO"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast and accurate reference-guided scaffolding of draft genomes.\n\nFast Reference-Guided Scaffolding of Genome Assembly Contigs.\n\nIndex of /shares/schatzlab/www-data/ragoo.\n\nA tool to order and orient genome assembly contigs via Minimap2 alignments to a reference genome.\n\nAlonge, Michael, et al. \"RaGOO: fast and accurate reference-guided scaffolding of draft genomes.\" Genome biology 20.1 (2019): 1-17.\n\nContigs and reference fasta files may now be gzipped.\n\nRaGOO is a tool for coalescing genome assembly contigs into pseudochromosomes via minimap2 alignments to a closely related reference genome. The focus of this tool is on practicality and therefore has the following features:."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Michael C. Schatz",
+          "email": "mschatz@cs.jhu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Cell biology",
+          "uri": "http://edamontology.org/topic_2229"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome assembly",
+          "uri": "http://edamontology.org/operation_0525"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence trimming",
+          "uri": "http://edamontology.org/operation_3192"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Scaffolding",
+          "uri": "http://edamontology.org/operation_3216"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome alignment",
+          "uri": "http://edamontology.org/operation_3182"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8314f10e2f3aa0b3ba960"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/ragoo/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/malonge/RaGOO",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T21:08:54.674448+00:00",
+      "repo_metadata": {
+        "id": 119861637,
+        "node_id": "MDEwOlJlcG9zaXRvcnkxMTk4NjE2Mzc=",
+        "name": "RaGOO",
+        "full_name": "malonge/RaGOO",
+        "private": false,
+        "owner": {
+          "login": "malonge",
+          "id": 10554710,
+          "node_id": "MDQ6VXNlcjEwNTU0NzEw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/10554710?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/malonge",
+          "html_url": "https://github.com/malonge",
+          "followers_url": "https://api.github.com/users/malonge/followers",
+          "following_url": "https://api.github.com/users/malonge/following{/other_user}",
+          "gists_url": "https://api.github.com/users/malonge/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/malonge/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/malonge/subscriptions",
+          "organizations_url": "https://api.github.com/users/malonge/orgs",
+          "repos_url": "https://api.github.com/users/malonge/repos",
+          "events_url": "https://api.github.com/users/malonge/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/malonge/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/malonge/RaGOO",
+        "description": "RaGOO is no longer supported. Please use RagTag instead: https://github.com/malonge/RagTag ",
+        "fork": false,
+        "url": "https://api.github.com/repos/malonge/RaGOO",
+        "forks_url": "https://api.github.com/repos/malonge/RaGOO/forks",
+        "keys_url": "https://api.github.com/repos/malonge/RaGOO/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/malonge/RaGOO/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/malonge/RaGOO/teams",
+        "hooks_url": "https://api.github.com/repos/malonge/RaGOO/hooks",
+        "issue_events_url": "https://api.github.com/repos/malonge/RaGOO/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/malonge/RaGOO/events",
+        "assignees_url": "https://api.github.com/repos/malonge/RaGOO/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/malonge/RaGOO/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/malonge/RaGOO/tags",
+        "blobs_url": "https://api.github.com/repos/malonge/RaGOO/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/malonge/RaGOO/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/malonge/RaGOO/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/malonge/RaGOO/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/malonge/RaGOO/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/malonge/RaGOO/languages",
+        "stargazers_url": "https://api.github.com/repos/malonge/RaGOO/stargazers",
+        "contributors_url": "https://api.github.com/repos/malonge/RaGOO/contributors",
+        "subscribers_url": "https://api.github.com/repos/malonge/RaGOO/subscribers",
+        "subscription_url": "https://api.github.com/repos/malonge/RaGOO/subscription",
+        "commits_url": "https://api.github.com/repos/malonge/RaGOO/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/malonge/RaGOO/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/malonge/RaGOO/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/malonge/RaGOO/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/malonge/RaGOO/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/malonge/RaGOO/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/malonge/RaGOO/merges",
+        "archive_url": "https://api.github.com/repos/malonge/RaGOO/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/malonge/RaGOO/downloads",
+        "issues_url": "https://api.github.com/repos/malonge/RaGOO/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/malonge/RaGOO/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/malonge/RaGOO/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/malonge/RaGOO/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/malonge/RaGOO/labels{/name}",
+        "releases_url": "https://api.github.com/repos/malonge/RaGOO/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/malonge/RaGOO/deployments",
+        "created_at": "2018-02-01T16:24:07Z",
+        "updated_at": "2026-03-06T10:18:52Z",
+        "pushed_at": "2021-05-30T18:18:23Z",
+        "git_url": "git://github.com/malonge/RaGOO.git",
+        "ssh_url": "git@github.com:malonge/RaGOO.git",
+        "clone_url": "https://github.com/malonge/RaGOO.git",
+        "svn_url": "https://github.com/malonge/RaGOO",
+        "homepage": "",
+        "size": 146,
+        "stargazers_count": 174,
+        "watchers_count": 174,
+        "language": "Python",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 28,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 20,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioinformatics",
+          "genome-assembly",
+          "genome-scaffolding"
+        ],
+        "visibility": "public",
+        "forks": 28,
+        "open_issues": 20,
+        "watchers": 174,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 28,
+        "subscribers_count": 5
+      },
+      "readme_content": "[![DOI](https://zenodo.org/badge/119861637.svg)](https://zenodo.org/badge/latestdoi/119861637)\n\n\n# RaGOO is no longer supported. Please use [RagTag](https://github.com/malonge/RagTag) instead. \n"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "case_id": "flash__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/flash/cmd/None",
+    "created_at": "2025-04-02T11:57:46.367483",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:40:13.173066",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/flash/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "flash",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "FLASH"
+      ],
+      "links": [],
+      "webpage": [
+        "http://ccb.jhu.edu/software/FLASH/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Identifies paired-end reads which overlap in the middle, converting them to single long reads."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "FLASh team",
+          "email": "flash.comment@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Bioinformatics",
+          "uri": "http://edamontology.org/topic_0091"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Read pre-processing",
+          "uri": "http://edamontology.org/operation_3219"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence merging",
+          "uri": "http://edamontology.org/operation_0232"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7ac28d3b8acd1a2f9bf42"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/flash/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://ccb.jhu.edu/software/FLASH/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:27:33.659384+00:00",
+      "content": "### _About FLASH_\n**FLASH**\n(\n**F**\nast\n**L**\nength\n**A**\ndjustment of\n**SH**\nort reads) is a \n\t    very fast and accurate software tool to merge \n            paired-end reads from next-generation sequencing experiments.  FLASH is designed to merge\n\t    pairs of reads when the original DNA fragments are shorter than twice the length of reads. \n\t    The resulting longer reads can significantly improve genome assemblies.  They can also\n\t    improve transcriptome assembly when FLASH is used to merge RNA-seq data.\n### **Accuracy**\nFLASH merges reads from paired-end sequencing runs with very high accuracy.\nFLASH accuracy on one million 100bp long \n            synthetic pairs generated from fragments with a mean length of 180bp, normaly distributed \n            with a standard deviation of 20bp:\nNo error\n1% error rate\n2% error rate\n3% error rate\n5% error rate\ndefault parameters\n99.73%\n99.68%\n98.43%\n94.76%\n77.91%\nmore aggressive  parameters\n99.73%\n99.68%\n99.06%\n98.30%\n93.65%\nSimulated reads used in the experiments are available here:\n[No error](noError.tar.gz)\n[1% error](error1.tar.gz)\n[2% error](error2.tar.gz)\n[3% error](error3.tar.gz)\n[5% error](error5.tar.gz)\nFLASH accuracy on real data:\n647,052 pairs of 101bp long reads from Staphylococcus aureus\n90.77%\n18,252,400 pairs of 101bp long reads from human\n91.02%\nThe reads are available at the GAGE site:\n[Reads from GAGE](http://gage.cbcb.umd.edu/data/index.html)\n### _Time requirements_\nThe latest version of FLASH includes a multi-threaded mode.\nWhen run in single threaded mode:\n* FLASH takes 120 seconds to process one million 100-bp long pairs on a server with 256GB of RAM \n            and a six-core 2.4GHz AMD Opteron CPU.\n* FLASH takes 129 seconds to process one million 100-bp long pairs on a desktop with 2GB of RAM\n            and a dual-core Intel Xeon 3.00GHz CPU.\nTime is linearly proportional to the read length and the number of reads.\n### _Impact of FLASH on genome assemblies_\nMerging mate pairs by FLASH as a pre-processor for genome assembly yields \n            singificantly higher N50 value of contigs and scaffolds. It also reduces the number of missassembled contigs.\n### _Publication_\n[FLASH: Fast length adjustment of short reads to improve\n           genome assemblies.](FLASH-reprint.pdf)\nT. Magoc and S. Salzberg.\n_Bioinformatics_\n27:21 (2011), 2957-63.\n### _Obtaining the Software_\nThis software is\n[OSI Certified Open \n            Source Software](http://www.opensource.org/docs/definition.php)\n.\n<http://www.opensource.org/docs/definition.php>\nFLASH code or executable can be downloaded from\n[Sourceforge](http://sourceforge.net/projects/flashpage/files)\n. Release \n        packages can also be directly downloaded from here:\n### **Questions/Comments/Requests**\nSend an e-mail to\n[flash.comment@gmail.com](mailto:flash.comment@gmail.com)\n.\n### **Funding**\nThis work has been supported in part by NIH grants R01-LM006845, R01-GM083873, \n\t    and R01-HG006677 to S.L. Salzberg."
+    }
+  ]
+}

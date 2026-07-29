@@ -1,0 +1,115 @@
+{
+  "case_id": "famseq__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/famseq/cmd/1.0.3",
+    "created_at": "2025-04-02T11:33:52.494812",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:37:21.748843",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/famseq/cmd/1.0.3",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "famseq",
+      "type": "cmd",
+      "version": [
+        "1.0.3"
+      ],
+      "label": [
+        "famseq"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioinformatics.mdanderson.org/public-software/famseq"
+      ],
+      "download": [
+        "http://bioinformatics.mdanderson.org/Software/FamSeq/FamSeq1.0.3.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://bioinformatics.mdanderson.org/Software/FamSeq/FamSeq1.0.3.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "FamSeq is a computational tool for calculating probability of variants in family-based sequencing data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/famseq/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/famseq/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioinformatics.mdanderson.org/public-software/famseq",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0-or-later",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "69bacfc52f353da541e3025e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/famseq/cmd/1.0.3"
+  },
+  "evidence": [
+    {
+      "url": "https://bioinformatics.mdanderson.org/public-software/famseq",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:20:51.867769+00:00",
+      "content": ">\n>\nFamSeq\nhidden row\nfor table layout\nDescription\nFamSeq is a computational tool for calculating probability of variants in family-based sequencing data\nGitHub\n__\n[wwylab/FamSeq](https://github.com/wwylab/FamSeq)\nLanguage\nC++\nCurrent version\nV1.0.2\nPlatforms\nPlatform independent\nLicense\nGPL v3\nStatus\nActive\nLast updated\n07/01/2014\nNews\nVersion 1.0.2 includes option for GPU-based computing.\nCitation\nPeng G., Fan Y., Palculict T.B., Shen P., Ruteshouser E.C., Chi A., Davis R.W., Huff V., Scharfe C., Wang W.\n_Rare variant detection using family-based sequencing analysis_\n. PNAS\n**110**\n, p3985 (2013).\n[https://doi.org/10.1073/pnas.1222158110](https://doi.org/10.1073/pnas.1222158110)\nContact\n[Wenyi Wang](mailto:wwang7@mdanderson.org)\n## FamSeq\nIt is still challenging to call rare variants. In family-based sequencing studies, information from all family members should be utilized to more accurately identify new germline mutations. FamSeq serves this purpose by providing the probability of an individual carrying a variant given his/her entire family’s raw measurements. FamSeq accommodates de novo mutations and can perform variant calling at chrX.\nFamSeq takes both likelihood and the widely used vcf files as input.\n### Download\n[FamSeq V1.0.2](http://bioinformatics.mdanderson.org/Software/FamSeq/FamSeq1.0.2.tar.gz)\n[FamSeq V1.0.3](http://bioinformatics.mdanderson.org/Software/FamSeq/FamSeq1.0.3.tar.gz)\nUpdated in v1.0.3: Allows for VCF output from FreeBayes.\n### Build and Run\n**1. Extract files from the compressed file**\nCOPY\ntar xvf FamSeq1.0.2.tar.gz\nFor windows user, please check\n[here](http://windows.microsoft.com/en-us/windows-8/zip-unzip-files)\nto extract the file.\n**2. Build FamSeq**\n_CPU version:_\nCOPY\ncd FamSeq/src/ \nmake\n_GPU version:_\nCOPY\ncd FamSeq/src/\nmake -f makefile.gpu\nIf you use MacOS 10.8 with XCode 5, or an error like “unsupported option ‘-dumpspecs’” occurs when compiling the GPU version, use the following command to compile\nCOPY\nmake -f makefile.gpu.clang\n**3. Run the test data**\n_CPU version:_\nWith VCF file as input:\nCOPY\n./FamSeq vcf -vcfFile ../TestData/test.vcf -pedFile ../TestData/fam01.ped -output test.FamSeq.vcf -v\nWith likelihood only format file as input:\nCOPY\n./FamSeq LK -lkFile ../TestData/loftest.txt -pedFile ../TestData/fam01.ped -output test.FamSeq.txt\n_GPU version:_\nWith VCF file as input:\nCOPY\n./FamSeqCuda vcf -vcfFile ../TestData/test.vcf -pedFile ../TestData/fam01.ped -output test.FamSeq.vcf -v\nWith likelihood only format file as input:\nCOPY\n./FamSeqCuda LK -lkFile ../TestData/loftest.txt -pedFile ../TestData/fam01.ped -output test.FamSeq.txt\n### Documentation\n**Synopsis**\nCOPY\nFamSeq vcf -vcfFile input.vcf -pedFile input.ped -output output.vcf\nFamSeq LK -lkFile lk.txt -pedFile input.ped -output output.txt\n**Commands and Options**\nFirst specify the command according to the input file type. If the input file is a\n[VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)\nfile, the command is vcf. If it is a likelihood only format file, the command is LK.\n**vcf**\nCOPY\nFamSeq vcf [-method 1] [-mRate 1e-7] [-v] [-a]  [-l] [-vcfFile ] [-pedFile ] [-output] [-LRC] [-genoProbN] [-genoProbK] [-genoProbXN] [-genoProbXK] [numBurnIn] [numRep]\n_Options:_\n* -method integerThe method used in variant calling. It is an integer. 1(default): Bayesian network. It works well when family size is less than seven. 2: Elston-Stewart algorithm. Use this method when family size is larger than 7 and the family has no loop. 3: MCMC.\n* -mRate floatMutation rate. It is a float. The default value is 1e-7.\n* -vOnly record the position at which the genotype is not RR in the output file. (R: reference allele, A: alternative allele).\n* -aRecord all the positions in the output file. If there is an indel at one position, FamSeq will write the same line in input vcf file to output vcf file. The number of positions in input vcf file and output vcf file are the same. If option -v is set, option -a will be discarded. If neither ‘v’ or ‘a’ is set, FamSeq will record all the positions except the indel positions.\n* -vcfFile stringThe name of input vcf file. All the individuals must be in one vcf file.\n* -pedFile string\n* -output stringOutput file name. If FamSeq calls a variant at a position, it will add two tags (FGT:genotype called by FamSeq and FPP: posterior probability estimated by FamSeq) at column FORMAT in vcf file.\n* -LRC floatA likelihood ratio cutoff. If likelihood (most likely genotype)/sum(likelihood of all genotypes) is less than the cutoff, we use pedigree information to improve variant calling. The default value is 1, we call all variant using pedigree information. Set it to 0 to only use single individual based method. Any values in between will determine whether FamSeq or single method is used for variant calling at a position.\n* -genoProbN float float floatGenotype probability of three kinds of genotype for autosome in population (Pr(G)) when this position is not in dbSNP. The default values are: 0.9985, 0.001 and 0.0005. The dbSNP position should be provided in column ‘ID’ in input vcf file.\n* -genoProbK float float floatGenotype probability of three kinds of genotype for autosome in population (Pr(G)) when the position is in dbSNP. The default values are: 0.45, 0.1 and 0.45.\n* -genoProbXN float floatGenotype probability of two kinds of genotype for chromosome X for male in population (Pr(G)) when the variant is not in dbSNP. The default values are: 0.999 and 0.001.\n* -genoProbXK float floatGenotype probability of two kinds of genotype for chromosome X for male in population (Pr(G)) when the variant is in dbSNP. The default values are: 0.5 and 0.5.\n* -numBurnIn integerNumber of burn in when the user chooses the MCMC method. The default value is 1,000n, where n is the number of individuals in the pedigree.\n* -numRep integerNumber of iteration times when the user chooses MCMC method. The default value is 20,000n.\n**LK**\nCOPY\nFamSeq LK [-method 1] [-mRate 1e-7] [-lkType n] [-v] [-a]  [-l] [-lkFile ]  [-pedFile ] [-output] [-LRC] [-genoProbN] [-genoProbK] [-genoProbXN] [-genoProbXK]\n_Options:_\n* -lkFile stringNumber of iteration times when the user chooses MCMC method. The default value is 20,000n.\n* -lkType stringThe likelihood type. There are four types of likelihood: Normal (n), log10 scaled (log10), ln scaled (ln) and phred scaled (PS). The figure shown above is type n, without any scale.\n* All other options are similar as in command vcf.\n**Output**\nFamSeq creates a new file by adding three columns to the original input file as the output file: GPP, FPP and FGT. GPP is the posterior probability calculated by single individual based method and FPP is the posterior probability calculated by FamSeq. These probabilities are all Phred-scaled. FGT is the genotype called by FamSeq."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/famseq/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:20:58.357948+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nfamseq\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nfamseq\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nfamseq\n:\n<\ntag\n>\n(see\n[famseq/tags](https://quay.io/repository/biocontainers/famseq?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/famseq/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/famseq/README.html)"
+    }
+  ]
+}

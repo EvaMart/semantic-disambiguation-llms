@@ -1,0 +1,392 @@
+{
+  "case_id": "readseq__all__pair_2",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/rdp-readseq/cmd/2.0.2,biotools/readseq/web/Retired,biotools/readseq/soap/Retired,github/ReadSeq/None/2.0.2",
+    "data": {
+      "name": "rdp-readseq",
+      "type": [
+        "cmd",
+        "web",
+        "soap"
+      ],
+      "version": [
+        "2.0.1",
+        "2.0.2",
+        "2.0.0",
+        "Retired"
+      ],
+      "label": [
+        "Readseq (EBI)",
+        "rdp-readseq",
+        "ReadSeq"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/rdpstaff/ReadSeq",
+        "http://www.ebi.ac.uk/Tools/sfc/readseq/"
+      ],
+      "download": [
+        "https://github.com/rdpstaff/ReadSeq/archive/57c4c3a83e211ddb7aabb264b69196d79c5f57c1.zip"
+      ],
+      "repository": [
+        {
+          "url": "https://github.com/rdpstaff/ReadSeq",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://github.com/rdpstaff/ReadSeq/archive/57c4c3a83e211ddb7aabb264b69196d79c5f57c1.zip"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Java based common sequence file format reader and sequence file manipulation.  Most RDP projects require this package.",
+        "Java based common sequence file format reader and sequence file manipulation.",
+        "Convert biosequences between a selection of common biological sequence formats."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "openjdk"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "EBI Tools"
+      ],
+      "input": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence",
+            "uri": "http://edamontology.org/data_2044"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence",
+            "uri": "http://edamontology.org/data_2044"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+          "content": null
+        },
+        {
+          "type": "terms_of_use",
+          "url": "http://www.ebi.ac.uk/about/terms-of-use",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL",
+          "url": null
+        },
+        {
+          "name": "GNU General Public License v3.0",
+          "url": "http://choosealicense.com/licenses/gpl-3.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Don Gilbert",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "EMBL-EBI",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "Indiana University",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Organization",
+          "name": "Job Dispatcher",
+          "email": null,
+          "maintainer": false,
+          "url": "https://www.ebi.ac.uk/Tools/jdispatcher/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Santosh Kumar G",
+          "email": "gunturu.santosh@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Qiong Wang",
+          "email": "wangqion@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Pavan Mantripragada",
+          "email": "mantripr@lotus.rdp",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Jordan Fish",
+          "email": "fishjord@msu.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Biological databases",
+          "uri": "http://edamontology.org/topic_3071"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Formatting",
+          "uri": "http://edamontology.org/operation_0335"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c7a739d3b8acd1a2f9b6c7",
+        "67c82a3c10e2f3aa0b3b8c03"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "readseq",
+        "ReadSeq"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/rdpstaff/ReadSeq",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T19:59:23.928468+00:00",
+      "repo_metadata": {
+        "id": 5887110,
+        "node_id": "MDEwOlJlcG9zaXRvcnk1ODg3MTEw",
+        "name": "ReadSeq",
+        "full_name": "rdpstaff/ReadSeq",
+        "private": false,
+        "owner": {
+          "login": "rdpstaff",
+          "id": 2041409,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjIwNDE0MDk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2041409?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/rdpstaff",
+          "html_url": "https://github.com/rdpstaff",
+          "followers_url": "https://api.github.com/users/rdpstaff/followers",
+          "following_url": "https://api.github.com/users/rdpstaff/following{/other_user}",
+          "gists_url": "https://api.github.com/users/rdpstaff/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/rdpstaff/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/rdpstaff/subscriptions",
+          "organizations_url": "https://api.github.com/users/rdpstaff/orgs",
+          "repos_url": "https://api.github.com/users/rdpstaff/repos",
+          "events_url": "https://api.github.com/users/rdpstaff/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/rdpstaff/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/rdpstaff/ReadSeq",
+        "description": "Java based common sequence file format reader and sequence file manipulation.  Most RDP projects require this package.",
+        "fork": false,
+        "url": "https://api.github.com/repos/rdpstaff/ReadSeq",
+        "forks_url": "https://api.github.com/repos/rdpstaff/ReadSeq/forks",
+        "keys_url": "https://api.github.com/repos/rdpstaff/ReadSeq/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/rdpstaff/ReadSeq/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/rdpstaff/ReadSeq/teams",
+        "hooks_url": "https://api.github.com/repos/rdpstaff/ReadSeq/hooks",
+        "issue_events_url": "https://api.github.com/repos/rdpstaff/ReadSeq/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/rdpstaff/ReadSeq/events",
+        "assignees_url": "https://api.github.com/repos/rdpstaff/ReadSeq/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/rdpstaff/ReadSeq/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/rdpstaff/ReadSeq/tags",
+        "blobs_url": "https://api.github.com/repos/rdpstaff/ReadSeq/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/rdpstaff/ReadSeq/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/rdpstaff/ReadSeq/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/rdpstaff/ReadSeq/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/rdpstaff/ReadSeq/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/rdpstaff/ReadSeq/languages",
+        "stargazers_url": "https://api.github.com/repos/rdpstaff/ReadSeq/stargazers",
+        "contributors_url": "https://api.github.com/repos/rdpstaff/ReadSeq/contributors",
+        "subscribers_url": "https://api.github.com/repos/rdpstaff/ReadSeq/subscribers",
+        "subscription_url": "https://api.github.com/repos/rdpstaff/ReadSeq/subscription",
+        "commits_url": "https://api.github.com/repos/rdpstaff/ReadSeq/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/rdpstaff/ReadSeq/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/rdpstaff/ReadSeq/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/rdpstaff/ReadSeq/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/rdpstaff/ReadSeq/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/rdpstaff/ReadSeq/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/rdpstaff/ReadSeq/merges",
+        "archive_url": "https://api.github.com/repos/rdpstaff/ReadSeq/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/rdpstaff/ReadSeq/downloads",
+        "issues_url": "https://api.github.com/repos/rdpstaff/ReadSeq/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/rdpstaff/ReadSeq/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/rdpstaff/ReadSeq/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/rdpstaff/ReadSeq/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/rdpstaff/ReadSeq/labels{/name}",
+        "releases_url": "https://api.github.com/repos/rdpstaff/ReadSeq/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/rdpstaff/ReadSeq/deployments",
+        "created_at": "2012-09-20T13:46:20Z",
+        "updated_at": "2020-12-29T22:11:12Z",
+        "pushed_at": "2020-12-29T22:11:09Z",
+        "git_url": "git://github.com/rdpstaff/ReadSeq.git",
+        "ssh_url": "git@github.com:rdpstaff/ReadSeq.git",
+        "clone_url": "https://github.com/rdpstaff/ReadSeq.git",
+        "svn_url": "https://github.com/rdpstaff/ReadSeq",
+        "homepage": "",
+        "size": 32802,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": "Java",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 7,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 3,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 7,
+        "open_issues": 3,
+        "watchers": 1,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "rdpstaff",
+          "id": 2041409,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjIwNDE0MDk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2041409?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/rdpstaff",
+          "html_url": "https://github.com/rdpstaff",
+          "followers_url": "https://api.github.com/users/rdpstaff/followers",
+          "following_url": "https://api.github.com/users/rdpstaff/following{/other_user}",
+          "gists_url": "https://api.github.com/users/rdpstaff/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/rdpstaff/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/rdpstaff/subscriptions",
+          "organizations_url": "https://api.github.com/users/rdpstaff/orgs",
+          "repos_url": "https://api.github.com/users/rdpstaff/repos",
+          "events_url": "https://api.github.com/users/rdpstaff/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/rdpstaff/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 7,
+        "subscribers_count": 5
+      },
+      "readme_content": "Quickstart\n==========\nant jar\njava -jar dist/ReadSeq.jar\n\nDescription\n============\nSequence reading library developed by the Ribosomal Database Project.  Can handle genbank, embl, fasta, fastq, sff and sto files.  Can read from files or streams, and can handle indexing files.\n\nUSAGE: ReadSeqMain <subcommand> <subcommand args ...>\n\trandom-sample  - random select a subset or subregion of sequences\n\treverse-comp   - reverse complement sequences \n\trm-dupseq      - remove identical or substring of sequences\n\tselect-seqs    - select or deselect sequences from a file\n\tsplit          - split sequences\n\tto-fasta       - convert to fasta format\n\tto-fastq       - convert to fastq format\n\n"
+    },
+    {
+      "url": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:59:25.644963+00:00",
+      "content": "Explore Sequence Analysis Tools with\n## Job Dispatcher\nEuropean Bioinformatics Institute (EMBL-EBI)"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:59:28.134172+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nrdp\n-\nreadseq\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nrdp\n-\nreadseq\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nrdp\n-\nreadseq\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nrdp\n-\nreadseq\n:\n<\ntag\n>\n(see\n[rdp-readseq/tags](https://quay.io/repository/biocontainers/rdp-readseq?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/rdp-readseq/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/rdp-readseq/README.html)"
+    },
+    {
+      "url": "http://www.ebi.ac.uk/about/terms-of-use",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:59:30.136957+00:00",
+      "content": "Last revised:      5th February 2024\nGeneral\n* EMBL’s European Bioinformatics Institute (EMBL-EBI) promotes open science through its mission to provide freely available Data Resources and Tools (which includes online services, databases and software) to the largest possible community. Where EMBL-EBI presents scientific data generated by others, EMBL-EBI imposes no additional restriction on the use of the contributed data than those provided by the data owner, unless otherwise specified in these Terms of Use.\n* EMBL-EBI expects attribution (e.g. in publications, services or products) for the use of any of its Data Resources and Tools in accordance with good scientific practice. The expected attribution will be indicated on the relevant web page of the resource.\n* Any feedback provided to EMBL-EBI on its Data Resources and Tools shall be considered as non-confidential.\n* All scientific data will be made available by a time and release mechanism consistent with the data type (e.g. human data where access needs to be reviewed by a Data Access Committee, pre-publication embargoed for a specific time period).\n* EMBL-EBI processes personal data according to its internal policy, which safeguards data for individuals. EMBL-EBI also reserves the right to collect data through cookies and registration. Personal data will be disclosed only in accordance with the applicable[privacy notice](https://www.ebi.ac.uk/data-protection/privacy-notice/embl-ebi-public-website)for the relevant data resource or tool (see also Privacy section below).\n* EMBL-EBI may make information about the total usage of particular Data Resources and Tools, or data available, to the public and third party organisations who supply or fund the Data Resources and Tools without details of any individual’s use. Such information is in the form of aggregated statistics and does not identify any individual.\n* While EMBL-EBI will retain its commitment to Open Science, EMBL-EBI reserves the right to update these Terms of Use at any time. When alterations are inevitable, EMBL-EBI will attempt to give reasonable notice of any changes by placing a notice on its website, but users may wish to check each time they use the website. The date of the most recent revision will appear on this, the ‘EMBL-EBI Terms of Use’ page. If the user does not agree to these changes, please do not continue to use EMBL-EBI Data Resources and Tools. EMBL-EBI will also make available on request an archived copy of the previous Terms of Use for comparison.\n* EMBL-EBI shall not be liable to the user or third parties claiming rights through the user for any losses or damages.\n* For some Data Resources and Tools, additional specific terms and conditions and/or license agreements may apply, which in case of any conflict of inconsistency, will prevail over these Terms of Use.\n* Any questions or comments concerning these Terms of Use can be addressed to:Head of EMBL-EBI Administration and OperationsEMBL’s European Bioinformatics Institute (EMBL-EBI)Wellcome Genome CampusHinxton CB10 1SD"
+    }
+  ]
+}

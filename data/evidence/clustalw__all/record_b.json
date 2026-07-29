@@ -1,0 +1,143 @@
+{
+  "case_id": "clustalw__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/clustalw/app/1.8_-_1.83,galaxy_metadata/clustalw/cmd/2.1+galaxy1,biotools/clustalw/cmd/1.8_-_1.83,toolshed/clustalw/cmd/2.1+galaxy1,galaxy/clustalw/cmd/2.1",
+    "data": {
+      "name": "clustalw",
+      "type": [
+        "cmd",
+        "app"
+      ],
+      "version": [
+        "2.1",
+        "1.8_-_1.83",
+        "2.1+galaxy1"
+      ],
+      "label": [
+        "Clustal 1.8 (Clustal W, Clustal X)",
+        "ClustalW",
+        "clustalw"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.clustal.org/download/1.X/ftp-igbmc.u-strasbg.fr/pub/",
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fclustalw%2Fclustalw%2F2.1"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "galaxy",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Multiple sequence alignment program for DNA or proteins.",
+        "Multiple sequence alignment software. Old deprecated versions. Even older versions were CLUSTAL and CLUSTAL V (ClustalV)."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "clustal"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence",
+            "uri": "http://edamontology.org/data_2044"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence alignment",
+            "uri": "http://edamontology.org/data_0863"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n.. class:: infomark\n\n**Note**\n\nThis tool allows you to run a multiple sequence alignment with ClustalW_.\nYou can align DNA or protein sequences in the input file which should be multiple sequences to be aligned in a FASTA file.\n\nThe alignments will appear as a clustal format file or optionally, as PHYLIP or FASTA format files in your history. If you choose FASTA as\nthe output format, you can create a 'Logo' image using the Sequence Logo tool.\n\nIf Clustal format is chosen, you have the option of adding basepair counts to the output.\n\nA subsequence of the alignment can be output by setting the Output complete parameter to \"Partial\" and defining the offset and end of the subsequence to be output.\n\n----\n\n.. class:: infomark\n\n**Attribution**\n\nThe first iteration of this Galaxy wrapper was written by Hans-Rudolf Hotz.\n\nIt was modified by Ross Lazarus for the rgenetics project - tests and some additional parameters were added. Cristóbal Gallardo included the remaining parameters.\n\nThis wrapper is released licensed under the LGPL_.\n\n.. _ClustalW: http://www.clustal.org/clustal2/\n\n.. _LGPL: https://www.gnu.org/copyleft/lesser.html\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "Clustal helpdesk",
+          "email": "clustalw@ucd.ie",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Multiple sequence alignment",
+          "uri": "http://edamontology.org/operation_0492"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c82c3c10e2f3aa0b3b9720",
+        "67c7aad9d3b8acd1a2f9bd23",
+        "67c7aa26d3b8acd1a2f9bbf4",
+        "67c82c3c10e2f3aa0b3b9721",
+        "67c7aad9d3b8acd1a2f9bd24",
+        "67c7ab17d3b8acd1a2f9bd88"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://www.clustal.org/download/1.X/ftp-igbmc.u-strasbg.fr/pub/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:10.402439+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fclustalw%2Fclustalw%2F2.1",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:57:13.028656+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    }
+  ]
+}

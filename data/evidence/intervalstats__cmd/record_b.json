@@ -1,0 +1,66 @@
+{
+  "case_id": "intervalstats__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/intervalstats/cmd/1.0.0,toolshed/intervalstats/cmd/1.0.0",
+    "data": {
+      "name": "intervalstats",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.0.0"
+      ],
+      "label": [
+        "Compute mean/min/max of intervals"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Of data in a (Big)Wig file."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n  \nThis tool calculates the arithmetic mean, maximum, or minimum value for the Wig data in each interval. For each Wig file provided, an additional column is added to the output file in the order that they are added above.\n  \n.. class:: infomark\n\n**TIP:** If your dataset does not appear in the pulldown menu, it means that it is not in Wig or BigWig format. Use \"edit attributes\" to set the correct format if it was not detected correctly.\n\n-----\n\n**Example**\n\nCalculate the mean change in nucleosome occupancy for each gene in the yeast genome:\n\n- 1. Create a \"change in occupancy\" dataset by subtracting the normalized occupancy Wig files from your two conditions using the WigMath -> Subtract tool.\n- 2. Upload a list of intervals corresponding to the genes in the yeast genome, or pull the data from UCSC using Get Data -> UCSC Main.\n- 3. Calculate the mean change in occupancy for each gene using this tool and the datasets from (1) and (2).\n\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

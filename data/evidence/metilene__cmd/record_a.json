@@ -1,0 +1,111 @@
+{
+  "case_id": "metilene__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/metilene/cmd/0.2.8",
+    "created_at": "2025-04-02T11:54:21.802716",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:57:53.104810",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/metilene/cmd/0.2.8",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "metilene",
+      "type": "cmd",
+      "version": [
+        "0.2.8"
+      ],
+      "label": [
+        "metilene"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bioinf.uni-leipzig.de/Software/metilene/"
+      ],
+      "download": [
+        "http://www.bioinf.uni-leipzig.de/Software/metilene/metilene_v02-8.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://www.bioinf.uni-leipzig.de/Software/metilene/metilene_v02-8.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast and sensitive detection of differential DNA methylation."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "perl",
+        "bedtools >=2.24",
+        "r-base",
+        "r-ggplot2 >=2.0.0"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/metilene/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/metilene/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPLv2",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/metilene/cmd/0.2.8"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/metilene/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:52:48.251585+00:00",
+      "content": "# metilene\n**Fast and sensitive detection of differential DNA methylation**\nFrank Jühling*, Helene Kretzmer*, Stephan H. Bernhart, Christian Otto, Peter F. Stadler & Steve Hoffmann\n## Introduction\nThe detection of differentially methylated regions (DMRs) is a necessary prerequisite for characterizing different epigenetic states. We present a novel program, metilene, to identify DMRs within whole-genome and targeted data with unrivaled specificity and sensitivity.\nA binary segmentation algorithm combined with a two-dimensional statistical test allows the detection of DMRs in large methylation experiments with multiple groups of samples in minutes rather than days using off-the-shelf hardware. metilene outperforms other state-of-the-art tools for low coverage data and can estimate missing data.\nHence, metilene is a versatile tool to study the effect of epigenetic modifications in differentiation/development, tumorigenesis, and systems biology on a global, genome-wide level. Whether in the framework of international consortia with dozens of samples per group, or even without biological replicates, it produces highly significant and reliable results.\n[Link](http://genome.cshlp.org/content/early/2015/12/24/gr.196394.115)\nto the publication.\n## License\nThe software is published under the GNU GPL v2.0 license.\nFrom here you can search these documents. Enter\n                            your search terms below."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metilene/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:52:51.362658+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nmetilene\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmetilene\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmetilene\n:\n<\ntag\n>\n(see\n[metilene/tags](https://quay.io/repository/biocontainers/metilene?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/metilene/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/metilene/README.html)"
+    }
+  ]
+}

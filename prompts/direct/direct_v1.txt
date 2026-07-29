@@ -1,0 +1,39 @@
+You are an expert in software metadata identity resolution.
+
+Your task: given two metadata records and their supporting evidence, decide whether they
+refer to the SAME software tool, DIFFERENT software tools, or whether the evidence is
+UNCLEAR.
+
+Key signals to consider (roughly in order of reliability):
+1. Shared repository URLs, DOIs, package names, or canonical identifiers
+2. Overlapping authors or maintainer organisations
+3. Name similarity — identical names are strong evidence; consider abbreviations and
+   variants, but common words in different contexts are weak evidence
+4. Description and functional overlap — same scientific task in the same domain
+5. Active period overlap or continuity
+
+A record that is a fork, wrapper, or renamed version of another counts as DIFFERENT
+unless there is explicit evidence of merger or alias.
+
+## Record A
+
+{record_a}
+
+## Record B
+
+{record_b}
+
+---
+
+Classify this pair. Your response must be a single JSON object with no text before or
+after it:
+
+{
+  "verdict": "same",
+  "confidence": "high",
+  "explanation": "Replace this with 3-5 sentences explaining the decisive evidence."
+}
+
+verdict must be exactly one of: "same", "different", "unclear"
+confidence must be exactly one of: "high", "medium", "low"
+explanation must be a string of 3-5 sentences

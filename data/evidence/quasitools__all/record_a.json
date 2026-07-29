@@ -1,0 +1,117 @@
+{
+  "case_id": "quasitools__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/quasitools/undefined/None",
+    "created_at": "2025-04-02T12:58:15.656000",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:08:48.755199",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/quasitools/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "quasitools",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "quasitools"
+      ],
+      "links": [],
+      "webpage": [
+        "https://phac-nml.github.io/quasitools/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "A Collection of Tools for Viral Quasispecies Analysis | Abstract Summary quasitools is a collection of newly-developed, open-source tools for analyzing viral quasispcies data. The application suite includes tools with the ability to create consensus sequences, call nucleotide, codon, and amino acid variants, calculate the complexity of a quasispecies, and measure the genetic distance between two similar quasispecies. These tools may be run independently or in user-created workflows. Availability The quasitools suite is a freely available application licensed under the Apache License, Version 2.0. The source code, documentation, and file specifications are available at: https: phac-nml.github.io quasitools Contact gary.vandomselaar@canada.ca."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [
+        {
+          "name": "Apache-2.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Virology",
+          "uri": "http://edamontology.org/topic_0781"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Small molecules",
+          "uri": "http://edamontology.org/topic_0154"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequencing",
+          "uri": "http://edamontology.org/topic_3168"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence trimming",
+          "uri": "http://edamontology.org/operation_3192"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genotyping",
+          "uri": "http://edamontology.org/operation_3196"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Base-calling",
+          "uri": "http://edamontology.org/operation_3185"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8331510e2f3aa0b3bb719"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/quasitools/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://phac-nml.github.io/quasitools/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T18:30:22.218973+00:00",
+      "content": "# Introduction\n<https://opensource.org/licenses/Apache-2.0>\n<https://anaconda.org/bioconda/quasitools>\nQuasitools is a collection of tools for analysing viral quasispecies data. The following tools are currently available in quasitools:\n* **[aacoverage](aacoverage/)**: builds an amino acid consensus and returns its coverage\n* **[call aavr](aavar/)**: call amino acid mutations for a BAM file and a supplied reference file\n* **[call codonvar](codonvar/)**: call codon variants for a BAM file and a supplied reference file\n* **[call ntvar](ntvar/)**: call nucleotide variants for a BAM file and a supplied reference file\n* **[complexity](complexity/)**: reports the complexity of a quasispecies using several measures\n* **[consensus](consensus/)**: generate a consensus sequence from a BAM file\n* **[distance](distance/)**: measures the distance between quasispecies using angular cosine distance\n* **[dnds](dnds/)**: calculates the dn/ds value for each region in a bed file\n* **[drmutations](drmutations/)**: identifies amino acid mutations\n* **[hydra](hydra/)**: identify HIV drug resistance mutations in an NGS dataset\n* **[quality](quality/)**: perform quality control on FASTQ reads\n# Release\n**quasitools 0.7.0**\nThis release provides greater functionality for the complexity tool, including the ability to run on aligned read data and filter out low frequency haplotypes.\n# Resources"
+    }
+  ]
+}

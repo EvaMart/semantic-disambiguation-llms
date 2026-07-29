@@ -1,0 +1,145 @@
+{
+  "case_id": "haploview__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/haploview/cmd/4.2,biotools/haploview/workbench/None",
+    "data": {
+      "name": "haploview",
+      "type": [
+        "cmd",
+        "workbench"
+      ],
+      "version": [
+        "None",
+        "4.2"
+      ],
+      "label": [
+        "haploview",
+        "HaploView"
+      ],
+      "links": [],
+      "webpage": [
+        "https://www.broadinstitute.org/haploview/haploview"
+      ],
+      "download": [
+        "https://www.broadinstitute.org/ftp/pub/mpg/haploview/Haploview.jar"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://www.broadinstitute.org/ftp/pub/mpg/haploview/Haploview.jar"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Haploview is designed to simplify and expedite the process of haplotype analysis by \nproviding a common interface to several tasks relating to such analyses.",
+        "Designed to simplify and expedite the process of haplotype analysis by providing a common interface to several tasks relating to such analyses. Haploview currently supports the following functionalities: LD and haplotype analysis, estimation of haplotype frequencies, single SNP and haplotype tests, permutation teststing and visualization and plotting of PLINK whole genome association results."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "openjdk >=6",
+        "python"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/haploview/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/haploview/README.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "https://www.broadinstitute.org/haploview/user-manual",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "MIT",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "haploview@broadinstitute.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "GWAS study",
+          "uri": "http://edamontology.org/topic_3517"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation analysis",
+          "uri": "http://edamontology.org/operation_3197"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c827e110e2f3aa0b3b76d2"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://www.broadinstitute.org/haploview/haploview",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:13:50.162753+00:00",
+      "content": "### Overview\nHaploview is designed to simplify and expedite the process of haplotype analysis by providing a common interface to several tasks relating to such analyses. Haploview currently supports the following functionalities:\n* LD & haplotype block analysis\n* haplotype population frequency estimation\n* single SNP and haplotype association tests\n* permutation testing for association significance\n* implementation of Paul de Bakker's_[Tagger](/mpg/tagger/)_tag SNP selection algorithm.\n* automatic download of phased genotype data from HapMap\n* visualization and plotting of_[PLINK](http://pngu.mgh.harvard.edu/%7Epurcell/plink/)_whole genome association results including advanced filtering options\nHaploview is fully compatible with data dumps from the\n[HapMap project](http://www.hapmap.org/)\nand the\n[Perlegen Genotype Browser](http://genome.perlegen.com/)\n. It can analyze thousands of SNPs (tens of thousands in command line mode) in thousands of individuals.\nThe best way to become familiar with Haploview is to get the software and go through the\n**[tutorial](http://www.broadinstitute.org/haploview/tutorial)**\n. Additional information is available on the\n**[documentation](http://www.broadinstitute.org/haploview/user-manual)**\npage.\n**Broad Institute Users:**\nYou may run the newest version of the program without administrator privileges on your computer by saving the\n**[Haploview.jar](/ftp/pub/mpg/haploview/Haploview.jar)**\nfile to your local user folder and double clicking on it.\n### Questions and Help Requests\nHaploview is currently on a development and support freeze and so there is no help provided. The team is currently looking at a variety of options in order to provide support for the software.\n### Credits\nHaploview was developed in and is maintained by Mark Daly's lab at the\n**[Broad Institute](/)**\nby Jeffrey Barrett, David Bender, Julian Maller, and Jesse Whitworth.\n* The design of the LD and haplotype interfaces is the work of**Ben Fry**at the**[MIT MediaLab](http://acg.media.mit.edu/people/fry)**.\n* Thanks to**Andrew Kirby and Hin-Tak Leung**for code contributions.\n* Thanks to**Itsik Pe'er and Paul de Bakker**for their extensive contributions to methods development and testing.\n* Hardy-Weinberg calculation code courtesy of**Goncalo Abecasis**and**Jan Wigginton**at the**[University of Michigan Center for Statistical Genetics](http://www.sph.umich.edu/csg/index.html)**\n* The r2and alternative D' color schemes are the work of**Will Fitzhugh**.\n* The interface to the HapMap GBrowse track is courtesy of**Simon Twigger**.\n* **[PLINK](http://pngu.mgh.harvard.edu/%7Epurcell/plink/)**is the work of**Shaun Purcell**at the Center for Human Genetic Research of Massachusetts General Hospital.\n* **[GeneCruiser](http://genecruiser.broad.mit.edu/)**is the work of**The GeneCruiser Team**at the Broad Institute of MIT and Harvard.\n### Source Code\nHaploview is an open source project hosted by\n**[SourceForge](http://sf.net/)**\n. The source can be downloaded at the SourceForge\n**[project site](http://sf.net/projects/haploview/)**\n.\n### Citation\nHaploview can be cited with the following\n**[paper](http://bioinformatics.oupjournals.org/cgi/content/full/bth457?ijkey=54SiAdNbKzbNg&keytype=ref)**\n:\n_Barrett JC, Fry B, Maller J, Daly MJ. Haploview: analysis and visualization of LD and haplotype maps. Bioinformatics. 2005 Jan 15 [PubMed ID: 15297300]_\nInformation about the exact test for HW can be found in the following paper:\n_Wigginton JE, Cutler DJ, Abecasis GR. A note on exact tests of Hardy-Weinberg equilibrium. Am J Hum Genet. 2005 May;76(5):887-93._\nInformation about parenTDT can be found in the following paper:\n_Purcell S, Sham P, Daly MJ. Parental phenotypes in family-based association analysis._\n_Am J Hum Genet. 2005 Feb;76(2):249-59._\nFor a general listing of papers that mention Haploview can be found\n**[HERE](http://scholar.google.com/scholar?q=haploview&hl=en&btnG=Search)**\n.\n_This will link directly to Google Scholar._"
+    },
+    {
+      "url": "https://www.broadinstitute.org/ftp/pub/mpg/haploview/Haploview.jar",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:13:52.766835+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/haploview/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:13:54.546600+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nhaploview\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nhaploview\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nhaploview\n:\n<\ntag\n>\n(see\n[haploview/tags](https://quay.io/repository/biocontainers/haploview?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/haploview/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/haploview/README.html)"
+    },
+    {
+      "url": "https://www.broadinstitute.org/haploview/user-manual",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:13:56.221754+00:00",
+      "content": "Broad Institute's gene-editing technologies—CRISPR-Cas9, base editing, and prime editing—are being tested in more than 25 clinical trials to treat or cure leukemias, rare genetic diseases, high cholesterol, and other conditions.\nThe Broad Institute's Cancer Dependency Map helps cancer researchers and drug developers discover therapeutic targets for new cancer treatments.\ngnomAD, a large human genetic variant reference database developed by the Broad Institute with NIH funding, has contributed to over 13 million genetic disease diagnoses since its launch in 2014.\nBroad Clinical Labs has directly partnered with tens of thousands of cancer patients to analyze their DNA and accelerate research.\nDavid Liu and his team used NIH funding to invent precise gene-editing technologies, including one that may vastly improve access to genetic therapies for patients with rare disease.\nThanks to NIH funding, Broad Clinical Labs is collaborating with scientists across the U.S. to sequence DNA from tens of thousands of children with cancer and birth defects to study common biological pathways.\nDuring the COVID-19 pandemic, Broad Institute launched a large-scale diagnostic testing lab that processed over 37 million tests and saved state and federal programs nearly $2 billion.\nBroad Clinical labs and Mass General Brigham used data from NIH’s All of Us program to develop a genetic test that predicts risk of eight different heart conditions. This test is now available to patients.\nBroad Clinical Labs has partnered with MyOme and Southern Research Institute in Birmingham, Alabama to provide free genetic tests to people in Alabama.\nBroad Clinical Labs is the largest genome sequencing center of its kind in the world.\nUsing NIH funding, the Broad’s Rare Genomes Project has worked with more than 1,300 families from all 50 U.S. states to diagnose rare genetic diseases.\nNIH-funded discoveries from the Broad Institute are powering nearly 20 clinical trials from companies testing new treatments for diseases like cancer and heart disease.\nBroad Institute scientists are using AI to design new antibiotics and other drugs, predict drug toxicity, and pinpoint genes, molecules, and cells that might be causing disease.\nDatasets generated at the Broad Institute were used to train AlphaGenome, a cutting-edge AI model from Google DeepMind that predicts how genetic variants affect gene regulation.\nBroad Clinical Labs has sequenced nearly 900,000 whole human genomes, producing, on average, one human genome sequence every three minutes.\nBroad Clinical Labs holds the world record for fastest DNA sequencing, completing whole genome sequencing and analysis in less than four hours at their facility in Burlington, Massachusetts.\nNIH-funded Broad Institute research is shedding new light on the biological roots of many diseases, including Alzheimer’s, Parkinson’s, and Huntington’s disease.\nthe FDA granted accelerated approval for a lung cancer drug that was developed with Broad Institute science and is for patients who otherwise had few treatment options.\nBroad Institute developed a technology — partly supported by NIH funding —  that can detect trace amounts of cancer DNA from blood tests and help cancer patients find out their risk of disease recurrence earlier.\nBroad Clinical Labs developed a new method for genome sequencing that costs 75 percent less than existing methods.\nScientists with Broad Institute’s Stanley Center for Psychiatric Research have found key genetic factors for schizophrenia and bipolar disorder.\nBroad Clinical Labs has partnered with Mass General Brigham and Everygene to provide no-cost genetic testing to people throughout the US with cardiomyopathy, a disorder that can cause sudden cardiac death."
+    }
+  ]
+}

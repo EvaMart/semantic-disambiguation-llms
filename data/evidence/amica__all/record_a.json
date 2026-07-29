@@ -1,0 +1,157 @@
+{
+  "case_id": "amica__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/amica/web/None",
+    "created_at": "2025-04-02T11:34:23.619545",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:52:17.753224",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/amica/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "amica",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "AMICa"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioalgo.iit.cnr.it/amica"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Web application which provides users with a range of microarray gene expression data clustering algorithms. Algorithms can be run concurrently on the same data sets. Data can be visualized by heat maps and downloaded as a standard clustered data file for further analysis."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "manual",
+          "url": "http://bioalgo.iit.cnr.it/amica/help.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "AMICa Team",
+          "email": "bioalgo@iit.cnr.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Microarray experiment",
+          "uri": "http://edamontology.org/topic_3518"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Software engineering",
+          "uri": "http://edamontology.org/topic_3372"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression",
+          "uri": "http://edamontology.org/topic_0203"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Data architecture",
+          "uri": "http://edamontology.org/topic_3365"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression profile clustering",
+          "uri": "http://edamontology.org/operation_0313"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Clustering",
+          "uri": "http://edamontology.org/operation_3432"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene expression profiling",
+          "uri": "http://edamontology.org/operation_0314"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Expression analysis",
+          "uri": "http://edamontology.org/operation_2495"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Heat map generation",
+          "uri": "http://edamontology.org/operation_0531"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a8bbd3b8acd1a2f9b97a"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/amica/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://bioalgo.iit.cnr.it/amica",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:00:49.754237+00:00",
+      "content": "# Upload Your File\n# ... or try one of our examples:\n**Note that AMIC@ works with JavaScripts.Please, before starting, enable JavaScripts in your web browser properties.**"
+    },
+    {
+      "url": "http://bioalgo.iit.cnr.it/amica/help.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:00:51.557974+00:00",
+      "content": "**AMIC@**\n- Help Page\n**AMIC@ - All Microarray Clusterings @ once,**\nis a web application aiming to provide users with a common user interface to a wide range of microarray gene expression data clustering algorithms.\n**AMIC@**\nallows you to:\n* run several algorithms (and different configurations of them) on the same data set\n* view all the resulting clusterings on-line by means of heatmaps\n* view the clustering homogeneity\n* visualize de expression level of each heatmap cell\n* download the outcome of the clustering activities as a standard clustered data files (CDT), or the hierarchycal dendogram in case of HAC (when executed without k, for obtaining the whole hierarchy)\n* receive via email the clustering results by means of a wizard clustering, that allows you to execute simultaneously all the algorithms on a given data set\nYou can upload an ASCII file containing microarray gene expression data (space or tab delimited) or use one of the data files\n provided as default:\n* [Cho et al.](#cho)data set, with 6601 genes under 17 conditions\n* [Eisen et al.](#eisen)data set, with 2467 genes under 79 conditions\n* [Spellman et al.](#spellman)data set, with 6178 genes under 82 conditions\n**Note:**\nDue to server upload size limitation, for files larger than 10MB we recommend to upload a zipped file.\nIn the uploading page, you have to decide how missing values (if any) have to be set; the choices are: 0, or the average row value.\n**AMIC@**\nfirstly try to interpret the uploaded ascii file in order to automatically distinguish the label columns from the numerical columns,\n asking your confirmation; you can also decide to filter out some experiments; after that, you enter\n**AMIC@**\n' main page, where you can configure and run all the clustering algorithms provided.\nAfter successfully uploaded the data file,\n**AMIC@**\nautomatically starts with determining the number of clusters for the given data set (computed with the\n[K-Boost](#kboost)\nalgorthm*).\nIn the meanwhile you can:\n* wait for the suggested number of clusters provided by**AMIC@**or choose yours\n* choose the clustering algorithm to apply to the data set, among:\n* choose one of the provided metrics to apply during clustering, among the:Euclidean DistancePearson Correlation CoefficientCity-Block DistanceCosine SimilaritySpearman's Rank CorrelationKendall's Similarity\n* view the clustering results by means of heatmap, and visualize the expression level of each cell\n* view the clustering homogeneity\n* download the clustering results by saving them as CDT files, useful for further -off line- inspection\nInstead of executing the clusterings on-line, you can decide to enter the\n_Clustering Wizard_\n, which allows you to set all the clustering algorithms at once, provide an email address, and receive the results by email. This feature is especially useful when input data is too big, or some of the clustering algorithms take too long to be executed (it could happen, for instance, with HAC, under certain parameter configurations).\n* Note that the automatically determination of the number of clusters is the same in\n[K-Boost](#kboost)\nand\n[FPF-SB.](#fpfsb)\n**How to pronounce AMIC@:**\n[a:meeka:]\n**Please, send any comments, bug reports, opinions to:**\n**[BioAlgo Group](mailto:bioalgo@iit.cnr.it)**\nReferences:\n_**A genome-wide transcriptional analysis of the mitotic cell cycle**_\nCho, R., Campbell, M., Winzeler, E., Steinmetz, L., Conway, A., Wodicka, L., Wolfsberg,\nT., Gabrielian, A., Landsman, D., Lockhart, D., and Davis, R.\n_Molecular Cell, 2, pp 65-73_\n, 1998.\n_**Cluster analysis and display of genome-wide expression patterns**_\nEisen, M., Spellman, P., Brown, P., and Botstein, D.\n_In Proc. of National Academy of Science of the United States of America, pp 14863-14868_\n, 1998.\n_**K-Boost: a Scalable Algorithm for High-Quality Clustering of Microarray Gene Expression Data**_\nFilippo Geraci, Mauro Leoncini, Manuela Montangero, Marco Pellegrini, M. Elena Renda\n_Tech. Rep. n. 2007-TR-15_\n, Istituto di Informatica e Telematica - CNR, Pisa, December 2007.\n_**FPF-SB: a Scalable Algorithm for Microarray Gene Expression Data Clustering**_\nFilippo Geraci, Mauro Leoncini, Manuela Montangero, Marco Pellegrini, M. Elena Renda\n_in Proc. 12th International Conference on Human-Computer Interaction_\n(HCI'07), Beijing, P.R. China, July 2007.\n_Tech. Rep. n. 2007-TR-1_\n, Istituto di Informatica e Telematica - CNR, Pisa, February 2007.\n_**Open Source Clustering Software**_\nM.J.L. de Hoon, S. Imoto, J. Nolan, and S. Miyano\n_Bioinformatics, 20(9), pp 1453-1454_\n, 2004.\n_**Comprehensive identification of cell cycleregulated genes \nof the yeast saccharomyces cerevisiae by microarray hybridization**_\nSpellman, P., Sherlock, G., Zhang, M., Iyer, V., Anders, K., Eisen, M., Brown, P.,\nBotstein, D., and Futcher, B.\n_Mol Biol Cell, 9(12), pp 3273-3297_\n, 1998."
+    }
+  ]
+}

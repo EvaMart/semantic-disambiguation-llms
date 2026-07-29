@@ -1,0 +1,138 @@
+{
+  "case_id": "xpyder__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "sourceforge/xpyder/None/None",
+    "created_at": "2025-04-02T15:45:05.474527",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-19T03:39:50.341482",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "sourceforge/xpyder//",
+        "source_url": "https://sourceforge.net/projects/xpyder"
+      }
+    ],
+    "data": {
+      "name": "xpyder",
+      "type": null,
+      "version": [],
+      "label": [
+        "xpyder"
+      ],
+      "links": [],
+      "webpage": [
+        "https://xpyder.sourceforge.io/"
+      ],
+      "download": [
+        "https://sourceforge.net/projects/xpyder"
+      ],
+      "repository": [
+        {
+          "url": "https://sourceforge.net/projects/xpyder",
+          "kind": "sourceforge",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "BSD",
+        "ChromeOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "sourceforge"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "XPyder is a PyMOL plugin to analyze and visualize on the 3D structure dynamical cross-correlation matrices (DCCM), linear mutual information (LMI), communication propensities (CP), intra- and inter-molecular interactions (e.g. PSN), and more, to produce highly customizable publication-quality images. xPyder identifies networks (using concepts from graph theory, such as hubs and shortest path searching), compares matrices and focuses the analysis on relevant information by filtering the data using a modular, user-expandable plugin system that takes advantage of structural and dynamical information, contributing to bridge the gap between dynamical and mechanical properties at the molecular level."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "sourceforge/xpyder/None/None"
+  },
+  "evidence": [
+    {
+      "url": "https://xpyder.sourceforge.io/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-15T00:42:11.066482+00:00",
+      "content": "# Welcome to the xPyder download page!\n### About\nxPyder is a PyMOL plugin to analyze and visualize on the 3D structure dynamical cross-correlation matrices (DCCM), linear mutual information (LMI), communication propensities (CP), intra- and inter-molecular interactions (e.g. PSN), and more, to produce highly customizable publication-quality images. xPyder identifies networks (using concepts from graph theory, such as hubs and shortest path searching), compares matrices and focuses the analysis on relevant information by allowing extensive data filtering. xPyder includes a user-expandable plugin system that takes advantage of structural and dynamical information, contributing to bridge the gap between dynamical and mechanical properties at the molecular level.\n### Download\nThe xPyder binary installers for Linux (32 or 64 bit), Windows and OS X\n      can be downloaded here. Please consult the\n[user\n        manual](http://sourceforge.net/projects/xpyder/files/software/xPyder_user_manual.pdf/download)\nand install the required software and libraries before\n      installing xPyder. While the installers should work fine on most\n      platforms, a plain compressed archive is also available to perform manual\n      installation in case it was necessary.\n### Documentation\nThe user manual is available here:\n### Additional software\n###\nHere are several useful scripts and utilities designed to easy the obtainment of xPyder-compatible input files.\n* [gmx_covar.c](http://sourceforge.net/projects/xpyder/files/software/gmx_covar.c/download)- source code for the modified version of g_covar designed to calculate and save correlation matrices in the xPyder ascii format. Copy this file in the src/tools directory of the GROMACS installation, then build g_covar (run \"make\" in the tools directory).\n* [t_pdssp](t_pdssp)- convert the xpm matrix format, derived\n      by the GROMACS's do_dssp tool, and the dssp output format to the PDSSP\n      format.\n* [wordomdccm2dat](http://sourceforge.net/projects/xpyder/files/software/wordomdccm2dat/download)- convert Wordom's DCCM format to xPyder .dat\n* [wordompsn2dat](wordompsn2dathttp://sourceforge.net/projects/xpyder/files/software/download)- convert Wordom's PSN data to xPyder .dat\n* [theseusdccm2dat](http://sourceforge.net/projects/xpyder/files/software/theseusdccm2dat/download)- convert Theseus matrix data to xPyder.dat\n* [theseuspcs2dat](http://sourceforge.net/projects/xpyder/files/software/theseuspcs2dat/download)- plot Theseus-derived PCs in the diagonal of an empty xPyder matrix\n* [nmrsplit](http://sourceforge.net/projects/xpyder/files/software/nmrsplit/download)- split multi-model NMR pdbs into single PDB files, one model per file\n### Case study\nWe present here the test case of the psychrophilic alpha-amylase from\nPseudoalteromonas haloplanktis\n(AHA)\n      and its mesophilic homolog pancreatic porcine amylase (PPA). Here you can\n      download a dynamical cross correlation matrix (DCCM), which describes the\n      correlated motions between alpha carbons of the proteins, both for AHA and\n      PPA. A pdssp file, which describes the persistence degree of secondary\n      structure in the MD simulation, and a dssp output file are also available.\n      The data were calculated on full-atom molecular dynamics simulations. The\n      crystal structure of AHA (1AQH) is also available to plot the correlations\n      encoded by the matrices, as long as the dssp output file for 1AQH.\n### Citing\nIf you use xPyder for your scientific work, please cite the original scientific publication:\nxPyder: A PyMOL Plugin To Analyze Coupled Residues and Their Networks in Protein Structures.\nMarco Pasi, Matteo Tiberti, Alberto Arrigoni, and Elena Papaleo\nJournal of Chemical Information and Modeling 2012 52 (7), 1865-1874\n### See also\nInterested in structural communication in protein systems? We have devised a software package designed to \nstudy structural communication in protein ensembles by analyzing non-covalent interactions between aminoacid\nside-chains and graph analysis. Nonetheless, it is designed to work in synergy with xPyder to deliver\nclear and beautiful representations of the collected data. For more information please visit the\n[PyInteraph website](http://pyinteraph.sourceforge.net)\n.\n### Contacts\nYou can contact the xPyder authors and developers at xpyder dot pymol at gmail dot com"
+    },
+    {
+      "url": "https://sourceforge.net/projects/xpyder",
+      "url_type": "sourceforge",
+      "retrieved_at": "2026-05-15T00:42:13.306386+00:00",
+      "project_metadata": {
+        "description": "xPyder is a PyMOL plugin to analyze and visualize on the 3D structure dynamical cross-correlation matrices (DCCM), linear mutual information (LMI), communication propensities (CP), intra- and inter-molecular interactions (e.g. PSN), and more, to produce highly customizable publication-quality images. xPyder identifies networks (using concepts from graph theory, such as hubs and shortest path searching), compares matrices and focuses the analysis on relevant information by filtering the data using a modular, user-expandable plugin system that takes advantage of structural and dynamical information, contributing to bridge the gap between dynamical and mechanical properties at the molecular level.",
+        "sections": [
+          {
+            "text": "Project Activity\nSee All Activity >",
+            "hrefs": [
+              "/p/xpyder/activity/",
+              "/p/xpyder/activity/feed",
+              "https://sourceforge.net/auth/?return_to=%2Fprojects%2Fxpyder%2F"
+            ]
+          },
+          {
+            "text": "Categories\nSimulation\n,\nBio-Informatics\n,\nMolecular Mechanics",
+            "hrefs": [
+              "/directory/bio-informatics/",
+              "/directory/simulation/",
+              "/directory/molecular-mechanics/"
+            ]
+          },
+          {
+            "text": "Follow xPyder PyMOL Plugin\nxPyder PyMOL Plugin Web Site",
+            "hrefs": [
+              "https://xpyder.sourceforge.io/"
+            ]
+          },
+          {
+            "text": "User Reviews\nBe the first to\npost a review\nof xPyder PyMOL Plugin!",
+            "hrefs": [
+              "/projects/xpyder/reviews/new"
+            ]
+          },
+          {
+            "text": "Additional Project Details\nUser Interface\nTk\nProgramming Language\nPython\nRelated Categories\nPython Simulation Software\n,\nPython Bio-Informatics Software\n,\nPython Molecular Mechanics Software\nRegistered\n2012-06-14",
+            "hrefs": [
+              "/directory/simulation/python/",
+              "/directory/molecular-mechanics/python/",
+              "/directory/bio-informatics/python/",
+              "/directory/python/"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

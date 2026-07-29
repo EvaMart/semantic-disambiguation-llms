@@ -1,0 +1,69 @@
+{
+  "case_id": "jvenn__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/jvenn/cmd/2019.09.12,galaxy_metadata/jvenn/cmd/1.0,toolshed/jvenn/cmd/2019.09.12,toolshed/jvenn/cmd/1.0",
+    "data": {
+      "name": "jvenn",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2019.09.12",
+        "1.0"
+      ],
+      "label": [
+        "Venn diagram plotter",
+        "Venn diagram"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "[JVenn].",
+        "An integrative tool for comparing up to 6 ID lists with Venn Diagrams (based on Jvenn)."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**Description**\n\nThis tool is used for cross-comparison purpose between several lists having a common key (e.g. IDs) and draw a venn diagram from lists/files using the Jvenn plug-in (see Authors below).\nIt also creates output text file that contain common or specific elements between query and each compared lists/files.\n\n-----\n\n**Input**\n\nCan be either a list entered in a copy/paste mode or a single or multi-columns file (txt, tsv, csv, tab, output from other tools) up to six lists/files\n\n* **List of IDs in a copy/paste mode:** IDs have to be separated by a space (e.g. AMY1A ALB IGKC CSTA IGHA1 ACTG1)\n\t\t\n* **for example an IDs list file** in .txt format, with 1 ID per line\n\n.. csv-table:: tab1\n    :header: \"Ids\"\n\n\n    \"AMY1A\"\n    \"ALB\"\t\n    \"IGKC\"\t\n    \"CSTA\"\t\n    \"IGHA1\"\n\t\t\nIf you use a file as input list, it is necessary to specify the column number on which to apply the comparison.\n\nIds in a line will be split by \";\", so if you have this kind of input : \n\n.. csv-table:: tab with multiple ids per line\n    :header: \"Ids\"\n\n    \"P22531\"\n    \"P04792\"\n    \"P01834\"\n    \"Q96KK5\"\n    \"Q06830;P60709;P13646;P31949\"\n    \"P06702\"\n    \"P14923\"\n    \"Q13835\"\n\nAll ID will be considered (i.e. Q06830,P60709,P13646 and P31949 will be split).\n\n.. class:: warningmark\n\t\nIn copy/paste mode, the number of IDs considered in input is limited to 5000.\n\n-----\n\n**Parameter**\n\n\"Please enter the name of this list\": each list or set should be named, this information will be reported in both output (see below)\n\n-----\n\n**Output**\n\nTwo outputs are generated:\n\t\t\n* **Graphical file**: Venn diagram that you can either display (interactive mode) or download as an image (PNG, SVG format)\n\t\t\n* **Venn text output file** : a text file containing specific elements or shared by lists/files.\n\n-----\n\n.. class:: infomark\n\n**Authors**\n\nPhilippe Bardou, Jérôme Mariette, Frédéric Escudié, Christophe Djemiel and Christophe Klopp. jvenn: an interactive Venn diagram viewer. BMC Bioinformatics 2014, 15:293 doi:10.1186/1471-2105-15-293\n\n.. class:: infomark\n\n**Galaxy integration**\n\nLien Nguyen, David Chistiany, Florence Combes, Yves Vandenbrouck CEA, INSERM, CNRS, Grenoble-Alpes University, BIG Institute, FR\n\nSandra Dérozier, Olivier Rué, Christophe Caron, Valentin Loux INRA, Paris-Saclay University, MAIAGE Unit,Migale Bioinformatics platform\n\nHelp: contact@proteore.org for any questions or concerns about this tool.\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

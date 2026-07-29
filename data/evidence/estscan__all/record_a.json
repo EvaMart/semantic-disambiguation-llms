@@ -1,0 +1,122 @@
+{
+  "case_id": "estscan__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/estscan/web/None",
+    "created_at": "2025-04-02T11:56:53.801554",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:35:14.844859",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/estscan/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "estscan",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "ESTscan"
+      ],
+      "links": [],
+      "webpage": [
+        "http://myhits.isb-sib.ch/cgi-bin/estscan"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "ESTScan can detect coding regions (CDS) in DNA sequences, even if they are of low quality.  It  also detects/corrects sequencing errors that lead to frameshifts.  ESTScan is not a gene prediction program , nor is it an open reading frame detector.  In fact, its strength lies in the fact that it does not require an open reading frame to detect a coding region.  The program may miss a few translated amino acids at termini, but detects coding regions with high selectivity and sensitivity."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://myhits.isb-sib.ch/cgi-bin/estscan",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "ESTScan Support",
+          "email": "myhits@sib.swiss",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcriptomics",
+          "uri": "http://edamontology.org/topic_3308"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Annotation",
+          "uri": "http://edamontology.org/operation_0226"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "69dfe8726ec017e1a420503e"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/estscan/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://myhits.isb-sib.ch/cgi-bin/estscan",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:08:01.745803+00:00",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://myhits.isb-sib.ch/cgi-bin/estscan",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:08:03.235792+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

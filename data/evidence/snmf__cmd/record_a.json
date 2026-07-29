@@ -1,0 +1,123 @@
+{
+  "case_id": "snmf__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/snmf/cmd/None",
+    "created_at": "2025-04-02T12:58:35.194244",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:10:21.814722",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/snmf/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "snmf",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "sNMF"
+      ],
+      "links": [],
+      "webpage": [
+        "http://membres-timc.imag.fr/Olivier.Francois/snmf/index.htm"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast and efficient program for estimating individual admixture coefficients based on sparse non-negative matrix factorization and population genetics."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "Animal and Crop Genomics"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://membres-timc.imag.fr/Olivier.Francois/snmf/files/note.pdf",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Not licensed",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "eric.frichot@imag.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Population genetics",
+          "uri": "http://edamontology.org/topic_3056"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic variation analysis",
+          "uri": "http://edamontology.org/operation_3197"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82a9a10e2f3aa0b3b8f02"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/snmf/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://membres-timc.imag.fr/Olivier.Francois/snmf/index.htm",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:30:23.392619+00:00",
+      "content": "# sNMF: Fast and Efficient Estimation of Individual Ancestry Coefficients.\nInference of individual\n**admixture coefficients**\n, which is important for population genetic and association studies, is commonly performed using compute-intensive likelihood algorithms. With the availability of large population genomic data sets, fast versions of likelihood algorithms have attracted considerable attention. Reducing the computational burden of estimation algorithms however remains a major challenge.\nHere, we present a\n**fast**\nand\n**efficient**\nprogram for estimating individual admixture coefficients based on sparse non-negative matrix factorization and population genetics. We implemented our algorithm in the computer program\n**sNMF**\n.\n\tWe already successfully applied sNMF to large human and plant genomic data sets. The performances of sNMF were then compared to the likelihood algorithm implemented in the computer program ADMIXTURE.  Without loss of accuracy, sNMF computed estimates of admixture coefficients within run-times approximately 10 to 30 times faster than those of ADMIXTURE.\nThis work was supported by a grant (CIBLE-2010) from\n[la région Rhône-Alpes.](http://www.rhonealpes.fr/)\n<http://www.rhonealpes.fr/>\n<http://www.grenoble-univ.fr/>"
+    },
+    {
+      "url": "http://membres-timc.imag.fr/Olivier.Francois/snmf/files/note.pdf",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:30:25.079839+00:00",
+      "content": ""
+    }
+  ]
+}

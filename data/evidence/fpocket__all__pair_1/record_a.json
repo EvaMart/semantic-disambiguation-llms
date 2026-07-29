@@ -1,0 +1,135 @@
+{
+  "case_id": "fpocket__all__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/fpocket/web/1.0",
+    "created_at": "2025-04-02T11:58:22.562411",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T17:27:17.889389",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/fpocket/web/1.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "fpocket",
+      "type": "web",
+      "version": [
+        "1.0"
+      ],
+      "label": [
+        "Fpocket"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Web server which detects small molecule pockets by relying on the geometric alpha sphere theory. It also tracks pockets during molecular dynamics so to provide insight on pocket dynamics (mdpocket) and transposes mdpocket to the combined analysis of homologous structures (hpocket)."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PDB",
+          "uri": "http://edamontology.org/format_1476",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein structure",
+            "uri": "http://edamontology.org/data_1460"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PDB",
+          "uri": "http://edamontology.org/format_1476",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein structural motif",
+            "uri": "http://edamontology.org/data_2878"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "Freeware",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Pierre Tufféry",
+          "email": "pierre.tuffery@univ-paris-diderot.fr",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein structural motifs and surfaces",
+          "uri": "http://edamontology.org/topic_0166"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular surface analysis",
+          "uri": "http://edamontology.org/operation_3351"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82c0a10e2f3aa0b3b96f5"
+        },
+        {
+          "$oid": "67c827c410e2f3aa0b3b75a5"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/fpocket/web/1.0"
+  },
+  "evidence": [
+    {
+      "url": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:33:10.461894+00:00",
+      "content": "### Algorithm\nfpocket is a geometric based pocket detection algorithm\n                        which is based on the concept of alpha spheres,\n                        introduced by Liang and Edelsbrunner [\n[3](#LIANG)\n]\n                        and also used by Chemical Computing Group in the\n                        SiteFinder software [\n[4](#MOE)\n]. It makes use \n                        of the QHULL library [\n[5](#QHULL)\n] to perform\n                        Voronoi tesselation to gather alpha spheres.\nBriefly, an alpha sphere is a sphere that contacts four\n                        atoms on its boundary and contains no internal atom.\n                        Alpha sphere radii reflect the local curvature defined by\n                        the four atoms: 4 atoms in a plane would correspond to\n                        an alpha sphere of infinite radius, and conversely, 4\n                        atoms packed at the apex of a tetrahedron would lead to\n                        a value of radius close to that of the Van der Waals radius.\n                        For a protein, very small spheres are located within the\n                        protein, large spheres at the exterior, and clefts and\n                        cavities correspond to spheres of intermediate radii.\nThe fpocket algorithm can be divided in the following steps:\n* Calculate alpha spheres on the whole protein\n* Filter out alpha spheres with radius m < R < M,\n                            with m = 3.0 and M = 6.0 in the current implementation\n* Cluster alpha sphere using a multiple linkage clustering algorithm\n* Merge nearby pockets\n* Remove small pockets\n* Score and rank pockets\n### Pocket scoring\nOnce all pockets have been clustered, they are ranked\n                        using a simple scoring function making use of several\n                        dpocket descriptors. This scoring function have been\n                        calibrated using a training set of 307 known complexes\n                        (see the\n[paper](http://www.biomedcentral.com/1471-2105/10/168)\nfor more information).\n### MDpocket\nMDpocket is the first official extension of the fpocket\n                        1.0 release, and allows you to track protein pockets\n                        during molecular dynamics.\nBriefly, based on a set of aligned PDB structures, mdpocket\n                        will run fpocket on each of these snapshots and collect\n                        all resulting alpha spheres. Once done, a discrete grid\n                        will be created (1A resolution by default) and superposed\n                        to all alpha spheres. The number of alpha spheres around\n                        each grid point will be counted, resulting in a pocket\n                        density grid, similar to an electron density map.\nFor each grid point, mdpocket counts the number of alpha\n                        spheres located around a sphere of 8A (default parameters).\n                        Thus, the more a cavity is conserved during the MD, the\n                        higher this value will be for a given grid point (alpha\n                        sphere density).\n### Hpocket\nThe hpocket concept is basically the application of\n                        MDpocket to homologous structures. As MDpocket takes\n                        standard PDB files as input, we can apply the\n                        MDpocket methodology to any set of PDB files, with the\n                        necessity of them to be structurally superposed, and\n                        that you know what you are doing (aligning completely\n                        unrelated proteins does not make much sense...)\nBased on this observation, we created a web service,\n                        Hpocket, dedicated to make easier the application of\n                        MDpocket to homologous structures. Note that the\n                        alignement step is even more important to obtain\n                        interpretable results.\n[<Back to top>](index.html#top)"
+    }
+  ]
+}

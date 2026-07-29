@@ -1,0 +1,129 @@
+{
+  "case_id": "mstmap__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/mstmap/cmd/None",
+    "created_at": "2025-04-02T12:04:41.432042",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:18:02.687392",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/mstmap/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mstmap",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "MSTMap"
+      ],
+      "links": [],
+      "webpage": [
+        "http://alumni.cs.ucr.edu/~yonghui/mstmap.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "It is capable of constructing genetic linkage maps efficiently and accurately. It can handle various mapping populations including BC1, DH, Hap, and RIL, among others. The tool builds the genetic linkage map by first constructing a Minimum Spanning Tree, and hence the name MSTMap. The algorithm implemented in MSTMap is very efficient and can handle ultra-dense maps of up to 10,000~100,000 markers."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://alumni.cs.ucr.edu/~yonghui/mstmap.html",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": null,
+          "maintainer": false,
+          "url": "http://alumni.cs.ucr.edu/~yonghui/",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Experimental design and studies",
+          "uri": "http://edamontology.org/topic_3678"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Data quality management",
+          "uri": "http://edamontology.org/topic_3572"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetics",
+          "uri": "http://edamontology.org/topic_3053"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/topic_0102"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Mapping",
+          "uri": "http://edamontology.org/operation_2429"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8293710e2f3aa0b3b8347"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/mstmap/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://alumni.cs.ucr.edu/~yonghui/mstmap.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:32:57.136274+00:00",
+      "content": "* The header always contains the following lines, where<para1>, ..., <para12>are the places for you to specify various parameters.population_type_<para1>_population_name_<para2>_distance_function_<para3>_cut_off_p_value_<para4>_no_map_dist_<para5>_no_map_size_<para6>_missing_threshold_<para7>_estimation_before_clustering_<para8>_detect_bad_data_<para9>_objective_function_<para10>_number_of_loci_<para11>_number_of_individual_<para12>_<para1>specifies the type of mapping population being used. \n        Possible values areDHandRILd,\n        where d is any natural number. For example,RIL6means \n        a RIL population at generation 6. You should useDHfor \n        any population that involves only two distinct genotype states (even if it is not a DH population), \n        which includes BC1, DH, Hap, and advanced RIL.<para2>gives a name for the mapping population. It can be \n        any string of letters (a-z, A-Z) or digits (0-9).<para3>specifies the distance function to be used. \n        Possible choices arekosambiandhaldane,\n        which refers to the commonly used Kosambi's and Haldane's distance functions respectively.<para4>specifies the threshold to be used for clustering the markers into LGs. \n        A reasonable choice of p_value is 0.000001. \n        Alternatively, the user can turn off this feature by setting<para4>to \n        any number larger than 1. If the user does so, our software tool assumes that \n        all markers belong to one single linakge group.<para5>and<para6>together allow one to detect bad markers.        \n        In high density genetic linkage mapping, bad markers appear to be isolated from others. \n        MSTmap will detect isolated marker groups and will place them in seperate LGs. \n        An isolated marker group is a small set of markers of size less than or equal to<para6>and is more than<para5>away from the rest of the markers. \n        A reasonable choice for<para6>is 1 or 2. \n        To disable this feature, simply set<para6>to 0.For example, if<para5>=15and<para6>=2, then any group whose size is less than 2 and is 15 centimorgans away\n        from the rest of the markers will be placed in a linkage group by themselves.Occasionally there are markers with excessive number of missing observations. Those markers can be eliminated by \n        settting<para7>to a proper value. For example,\n        if<para7>=0.25, then any marker with more than 25% missing observations will\n        be removed completely without being mapped.<para8>is a binary flag which can be set toyesorno.\n        If<para8>is set toyes, then our software tool \n        will try to estimate missing data before clustering the markers into linkage groups.<para9>is a binary flag which can be set toyesorno.\n        If<para9>is set toyes, then our software tool \n        will try to detect bad data during the map construction process. Those suspicious genotype data will be \n        printed to the console for user inspection. The error detection feature can be \n        turned off by setting<para9>tono.<para10>specifies the objective function to be used. \n        Possible choices areCOUNTandML.COUNTrefers to the commonly used sum of recombination events objective function\n        andMLrefers to the commonly used maximum likelihood objective function.<para11>specifies the total number of markers in the data set.<para12>specifies the total number of mapping lines in the data set."
+    }
+  ]
+}

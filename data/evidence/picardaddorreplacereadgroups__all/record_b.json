@@ -1,0 +1,80 @@
+{
+  "case_id": "picardaddorreplacereadgroups__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/picard_addorreplacereadgroups/cmd/1.136.0,galaxy_metadata/picard_addorreplacereadgroups/cmd/1.135-gx-1,galaxy_metadata/picard_addorreplacereadgroups/cmd/1.122.0,toolshed/picard_addorreplacereadgroups/cmd/1.136.0,toolshed/picard_addorreplacereadgroups/cmd/1.135-gx-1,toolshed/picard_addorreplacereadgroups/cmd/1.122.0,galaxy/picard_addorreplacereadgroups/cmd/2.7.1.0",
+    "data": {
+      "name": "picard_addorreplacereadgroups",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "1.136.0",
+        "1.122.0",
+        "1.135-gx-1",
+        "2.7.1.0"
+      ],
+      "label": [
+        "AddOrReplaceReadGroups",
+        "picard_AddOrReplaceReadGroups"
+      ],
+      "links": [],
+      "webpage": [
+        "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy",
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Add or replaces read group information."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n.. class:: infomark\n\n**Purpose**\n\nAdd or Replace Read Groups in an input BAM or SAM file.\n\n------\n\n**Dataset collections - processing large numbers of datasets at once**\n\nThis will be added shortly\n\n\n    \n\n-------\n\n**Read Groups are Important!**\n\nSetting read groups correctly from the start will simplify your life greatly because you can merge multiple BAM files into one significantly reducing the number of analysis steps. Below we provide an explanation of read groups fields taken from GATK FAQ webpage:\n\n.. csv-table::\n   :header-rows: 1\n    \n    Tag,Importance,Definition,Meaning\n    \"ID\",\"Required\",\"Read group identifier. Each @RG line must have a unique ID. The value of ID is used in the RG tags of alignment records. Must be unique among all read groups in header section. Read group IDs may be modified when merging SAM files in order to handle collisions.\",\"Ideally, this should be a globally unique identify across all sequencing data in the world, such as the Illumina flowcell + lane name and number.  Will be referenced by each read with the RG:Z field, allowing tools to determine the read group information associated with each read, including the sample from which the read came.  Also, a read group is effectively treated as a separate run of the NGS instrument in tools like base quality score recalibration (a GATK component) -- all reads within a read group are assumed to come from the same instrument run and to therefore share the same error model.\"\n    \"SM\",\"Sample. Use pool name where a pool is being sequenced.\",\"Required.  As important as ID.\",\"The name of the sample sequenced in this read group.  GATK tools treat all read groups with the same SM value as containing sequencing data for the same sample.  Therefore it's critical that the SM field be correctly specified, especially when using multi-sample tools like the Unified Genotyper (a GATK component).\"\n    \"PL\",\"Platform/technology used to produce the read. Valid values: ILLUMINA, SOLID, LS454, HELICOS and PACBIO.\",\"Important.  Not currently used in the GATK, but was in the past, and may return.  The only way to known the sequencing technology used to generate the sequencing data\",\"It's a good idea to use this field.\"\n    \"LB\",\"DNA preparation library identify\",\"Essential for MarkDuplicates\",\"MarkDuplicates uses the LB field to determine which read groups might contain molecular duplicates, in case the same DNA library was sequenced on multiple lanes.\"\n\n**Example of Read Group usage**\n\nSupport we have a trio of samples: MOM, DAD, and KID.  Each has two DNA libraries prepared, one with 400 bp inserts and another with 200 bp inserts.  Each of these libraries is run on two lanes of an illumina hiseq, requiring 3 x 2 x 2 = 12 lanes of data.  When the data come off the sequencer, we would create 12 BAM files, with the following @RG fields in the header::\n\n Dad's data:\n @RG     ID:FLOWCELL1.LANE1      PL:illumina     LB:LIB-DAD-1 SM:DAD      PI:200\n @RG     ID:FLOWCELL1.LANE2      PL:illumina     LB:LIB-DAD-1 SM:DAD      PI:200\n @RG     ID:FLOWCELL1.LANE3      PL:illumina     LB:LIB-DAD-2 SM:DAD      PI:400\n @RG     ID:FLOWCELL1.LANE4      PL:illumina     LB:LIB-DAD-2 SM:DAD      PI:400\n  \n Mom's data:\n @RG     ID:FLOWCELL1.LANE5      PL:illumina     LB:LIB-MOM-1 SM:MOM      PI:200\n @RG     ID:FLOWCELL1.LANE6      PL:illumina     LB:LIB-MOM-1 SM:MOM      PI:200\n @RG     ID:FLOWCELL1.LANE7      PL:illumina     LB:LIB-MOM-2 SM:MOM      PI:400\n @RG     ID:FLOWCELL1.LANE8      PL:illumina     LB:LIB-MOM-2 SM:MOM      PI:400\n \n Kid's data:\n @RG     ID:FLOWCELL2.LANE1      PL:illumina     LB:LIB-KID-1 SM:KID      PI:200\n @RG     ID:FLOWCELL2.LANE2      PL:illumina     LB:LIB-KID-1 SM:KID      PI:200\n @RG     ID:FLOWCELL2.LANE3      PL:illumina     LB:LIB-KID-2 SM:KID      PI:400\n @RG     ID:FLOWCELL2.LANE4      PL:illumina     LB:LIB-KID-2 SM:KID      PI:400\n\nNote the hierarchical relationship between read groups (unique for each lane) to libraries (sequenced on two lanes) and samples (across four lanes, two lanes for each library).\n    \n\n------\n\n**Inputs, outputs, and parameters**\n\nEither a SAM file or a BAM file must be supplied. Galaxy automatically coordinate-sorts all uploaded BAM files.\n\nFrom Picard documentation( http://broadinstitute.github.io/picard/)::\n\n    \n\n  INPUT=File\n  I=File                  Input file (bam or sam).  Required. \n\n  OUTPUT=File\n  O=File                  Output file (bam or sam).  Required. \n\n  SORT_ORDER=SortOrder\n  SO=SortOrder            Optional sort order to output in. If not supplied OUTPUT is in the same order as INPUT.  \n                          Default value: null. Possible values: {unsorted, queryname, coordinate} \n\n  RGID=String\n  ID=String               Read Group ID  Default value: 1. This option can be set to 'null' to clear the default \n                          value. \n\n  RGLB=String\n  LB=String               Read Group Library  Required. \n  \n  RGPL=String\n  PL=String               Read Group platform (e.g. illumina, solid)  Required. \n\n  RGPU=String\n  PU=String               Read Group platform unit (eg. run barcode)  Required. \n\n  RGSM=String\n  SM=String               Read Group sample name  Required. \n\n  RGCN=String\n  CN=String               Read Group sequencing center name  Default value: null. \n\n  RGDS=String\n  DS=String               Read Group description  Default value: null. \n\n  RGDT=Iso8601Date\n  DT=Iso8601Date          Read Group run date  Default value: null. \n\n  RGPI=Integer\n  PI=Integer              Read Group predicted insert size  Default value: null. \n\n------\n\n**Additional information**\n\nAdditional information about Picard tools is available from Picard web site at http://broadinstitute.github.io/picard/.\n    \n  "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:02:06.410585+00:00",
+      "content": "### Javascript Required for Galaxy\nThe Galaxy analysis interface requires a browser with Javascript enabled.\nPlease enable Javascript and refresh this page."
+    }
+  ]
+}

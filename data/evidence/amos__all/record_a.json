@@ -1,0 +1,135 @@
+{
+  "case_id": "amos__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/amos/suite/None",
+    "created_at": "2025-04-02T11:34:24.527255",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T20:52:22.008258",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/amos/suite/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "amos",
+      "type": "suite",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "AMOS"
+      ],
+      "links": [],
+      "webpage": [
+        "http://amos.sourceforge.net/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "AMOS is a Modular, Open-Source whole genome assembler."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://amos.sourceforge.net/wiki/index.php/AMOS",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "AMOS team",
+          "email": "amos-help@lists.sourceforge.net",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genomics",
+          "uri": "http://edamontology.org/topic_0622"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/topic_0196"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly visualisation",
+          "uri": "http://edamontology.org/operation_3184"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Formatting",
+          "uri": "http://edamontology.org/operation_0335"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly",
+          "uri": "http://edamontology.org/operation_0310"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence assembly validation",
+          "uri": "http://edamontology.org/operation_3180"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a828d3b8acd1a2f9b873"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/amos/suite/None"
+  },
+  "evidence": [
+    {
+      "url": "http://amos.sourceforge.net/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:01:01.545011+00:00",
+      "content": "The AMOS consortium is committed to the development of open-source whole genome assembly software. The project acronym (AMOS) represents our primary goal -- to produce A Modular, Open-Source whole genome assembler. Open-source so that everyone is welcome to contribute and help build outstanding assembly tools, and modular in nature so that new contributions can be easily inserted into an existing assembly pipeline. This modular design will foster the development of new assembly algorithms and allow the AMOS project to continually grow and improve in hopes of eventually becoming a widely accepted and deployed assembly infrastructure. In this sense, AMOS is both a design philosophy and a software system.\nQuick links:\n## Announcements\n## Documentation\n### Assemblers\n* [AMOScmp](/wiki/index.php/AMOScmp)- comparative assembler\n* [AMOScmp-shortReads](/wiki/index.php/AMOScmp-shortReads)- comparative assembler for short reads (Solexa,454)\n* [AMOScmp-shortReads-alignmentTrimmed](/wiki/index.php/AMOScmp-shortReads-alignmentTrimmed)- comparative assembler for short reads that uses alignment based trimming\n* [minimus](/wiki/index.php/Minimus)- basic genome assembler for small datasets\n* [Minimo](/wiki/index.php/Minimo)- the minimus assembler with many more options: short read support, variable stringency, strand-specificity, various outputs formats\n* [minimus2](/wiki/index.php/Minimus2)- basic genome assembler for two datasets; can also be used as an assembly merge pipeline\n* [minimus2-blat](/wiki/index.php?title=Minimus2-blat&action=edit&redlink=1)- Same as minimus2 but uses BLAT instead of Nucmer for added speed\n### Validation and Visualization\n### Scaffolding\n* [Bambus](/wiki/index.php/Bambus)- Open source standalone hierarchical scaffolding\n* [Bambus2](/wiki/index.php/Bambus2)- Scaffolding Polymorphic Genomes and Metagenomes\n### Trimming, Overlapping, & Error Correction\n### Utilities\n### AMOS Development\n### Assembly Tutorials\nAdditional documentation in development through the\n[AMOS Documentation Project](/wiki/index.php/AMOS_Documentation_Project)\n## Download\nThe AMOS source if freely available for download from the File Release Section of our SourceForge project page. Please refer to the COPYING license included in the package for a description of the Artistic License, the same OSI certified open source license used by Perl and countless other packages. Not all of the above packages are included with the standard AMOS distribution, please see the homepage for the software you wish to download to verify that it is included with the AMOS source distribution.\n[Download from SourceForge](http://sourceforge.net/project/showfiles.php?group_id=134326)\n## Consortium members\nThere have been numerous positive responses regarding the AMOS initiative, and we expect the list of involved organizations to grow significantly as the project matures. Please contact us if you want to join. The groups currently involved with the development of AMOS are listed below, along with their responsibilities and areas of expertise.\n* University of Maryland, Center for Bioinformatics and Computational Biologyproject organization and directioninfrastructureconsensusautomated sequence editingscaffoldingoverlap detectioncontig construction\n* The Institute for Genomic Researchproduction pipelinesautomated finishing toolserror correction\n* Karolinska Institutetoverlap detectionerror correction\n* Marine Biological Laboratory - Woods Holegraphical interfaceintegration of assembly data with analysis (gene, polymorphism, etc.) information\n## Join the consortium\nAll interested parties are welcome to join or aid the AMOS consortium. Please address all correspondence via Email to:\namos-help (at) lists (dot) sourceforge (dot) net\nTo receive information regarding new releases and developments, please subscribe to our moderated, low-traffic users' mailing list:\namos-users (at) lists (dot) sourceforge (dot) net\n## Bug reports and support\nFor AMOS bug reports or support requests, please browse our SourceForge project page or Email us at:\namos-help (at) lists (dot) sourceforge (dot) net\n## Acknowledgements\nThe AMOS consortium would like to thank the following organizations for their funding and/or support:\n* The National Institutes of Health - grants R01-LM06845, N01-AI-15447\n* The National Science Foundation - grants IIS-9902923, IIS-9820497\n* Department of Homeland Security - cooperative agreement W81XWH-05-2-0051\n* SourceForge.net"
+    },
+    {
+      "url": "http://amos.sourceforge.net/wiki/index.php/AMOS",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:01:06.053927+00:00",
+      "content": "The AMOS consortium is committed to the development of open-source whole genome assembly software. The project acronym (AMOS) represents our primary goal -- to produce A Modular, Open-Source whole genome assembler. Open-source so that everyone is welcome to contribute and help build outstanding assembly tools, and modular in nature so that new contributions can be easily inserted into an existing assembly pipeline. This modular design will foster the development of new assembly algorithms and allow the AMOS project to continually grow and improve in hopes of eventually becoming a widely accepted and deployed assembly infrastructure. In this sense, AMOS is both a design philosophy and a software system.\nQuick links:\n## Announcements\n## Documentation\n### Assemblers\n* [AMOScmp](/wiki/index.php/AMOScmp)- comparative assembler\n* [AMOScmp-shortReads](/wiki/index.php/AMOScmp-shortReads)- comparative assembler for short reads (Solexa,454)\n* [AMOScmp-shortReads-alignmentTrimmed](/wiki/index.php/AMOScmp-shortReads-alignmentTrimmed)- comparative assembler for short reads that uses alignment based trimming\n* [minimus](/wiki/index.php/Minimus)- basic genome assembler for small datasets\n* [Minimo](/wiki/index.php/Minimo)- the minimus assembler with many more options: short read support, variable stringency, strand-specificity, various outputs formats\n* [minimus2](/wiki/index.php/Minimus2)- basic genome assembler for two datasets; can also be used as an assembly merge pipeline\n* [minimus2-blat](/wiki/index.php?title=Minimus2-blat&action=edit&redlink=1)- Same as minimus2 but uses BLAT instead of Nucmer for added speed\n### Validation and Visualization\n### Scaffolding\n* [Bambus](/wiki/index.php/Bambus)- Open source standalone hierarchical scaffolding\n* [Bambus2](/wiki/index.php/Bambus2)- Scaffolding Polymorphic Genomes and Metagenomes\n### Trimming, Overlapping, & Error Correction\n### Utilities\n### AMOS Development\n### Assembly Tutorials\nAdditional documentation in development through the\n[AMOS Documentation Project](/wiki/index.php/AMOS_Documentation_Project)\n## Download\nThe AMOS source if freely available for download from the File Release Section of our SourceForge project page. Please refer to the COPYING license included in the package for a description of the Artistic License, the same OSI certified open source license used by Perl and countless other packages. Not all of the above packages are included with the standard AMOS distribution, please see the homepage for the software you wish to download to verify that it is included with the AMOS source distribution.\n[Download from SourceForge](http://sourceforge.net/project/showfiles.php?group_id=134326)\n## Consortium members\nThere have been numerous positive responses regarding the AMOS initiative, and we expect the list of involved organizations to grow significantly as the project matures. Please contact us if you want to join. The groups currently involved with the development of AMOS are listed below, along with their responsibilities and areas of expertise.\n* University of Maryland, Center for Bioinformatics and Computational Biologyproject organization and directioninfrastructureconsensusautomated sequence editingscaffoldingoverlap detectioncontig construction\n* The Institute for Genomic Researchproduction pipelinesautomated finishing toolserror correction\n* Karolinska Institutetoverlap detectionerror correction\n* Marine Biological Laboratory - Woods Holegraphical interfaceintegration of assembly data with analysis (gene, polymorphism, etc.) information\n## Join the consortium\nAll interested parties are welcome to join or aid the AMOS consortium. Please address all correspondence via Email to:\namos-help (at) lists (dot) sourceforge (dot) net\nTo receive information regarding new releases and developments, please subscribe to our moderated, low-traffic users' mailing list:\namos-users (at) lists (dot) sourceforge (dot) net\n## Bug reports and support\nFor AMOS bug reports or support requests, please browse our SourceForge project page or Email us at:\namos-help (at) lists (dot) sourceforge (dot) net\n## Acknowledgements\nThe AMOS consortium would like to thank the following organizations for their funding and/or support:\n* The National Institutes of Health - grants R01-LM06845, N01-AI-15447\n* The National Science Foundation - grants IIS-9902923, IIS-9820497\n* Department of Homeland Security - cooperative agreement W81XWH-05-2-0051\n* SourceForge.net"
+    }
+  ]
+}

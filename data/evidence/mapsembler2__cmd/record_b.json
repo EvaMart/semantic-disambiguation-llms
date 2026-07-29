@@ -1,0 +1,69 @@
+{
+  "case_id": "mapsembler2__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/mapsembler2/cmd/2.2.4+galaxy0,toolshed/mapsembler2/cmd/2.2.4+galaxy0,galaxy_metadata/mapsembler2/cmd/2.2.4+galaxy1",
+    "data": {
+      "name": "mapsembler2",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "2.2.4+galaxy0",
+        "2.2.4+galaxy1"
+      ],
+      "label": [
+        "Mapsembler2"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Is a targeted assembly software."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n\n**Description**\n\nMapsembler2 is a targeted assembly software. It takes as input a set of NGS raw reads (fasta or fastq, gzipped or not) and a set of input sequences (starters). It first determines if each starter is read-coherent, e.g. whether reads confirm the presence of each starter in the original sequence. Then for each read-coherent starter, Mapsembler2 outputs its sequence neighborhood as a linear sequence or as a graph, depending on the user choice.\nMapsembler2 may be used for (not limited to):\n\n· Validate an assembled sequence (input as starter), e.g. from a de Bruijn graph assembly where read-coherence was not enforced.\n\n· Checks if a gene (input as starter) has an homolog in a set of reads.\n\n· Checks if a known enzyme is present in a metagenomic NGS read set.\n\n· Enrich unmappable reads by extending them, possibly making them mappable.\n\n· Checks what happens at the extremities of a contig.\n\n· Remove contaminants or symbiont reads from a read set\n\n-------\n\n**Web site**\n\nhttp://colibread.inria.fr/mapsembler2/\n\n\n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        "67c7ab75d3b8acd1a2f9be1a"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,670 @@
+{
+  "case_id": "cleaver__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconda_recipes/bioconductor-cleaver/lib/1.40.0,biotools/cleaver/cmd/1.12.0,biotools/cleaver/lib/1.12.0,bioconductor/cleaver/lib/1.45.0,bioconductor/cleaver/lib/1.49.0,github/cleaver/None/None",
+    "data": {
+      "name": "bioconductor-cleaver",
+      "type": [
+        "lib",
+        "cmd"
+      ],
+      "version": [
+        "1.40.0",
+        "1.49.0",
+        "1.45.0",
+        "1.12.0"
+      ],
+      "label": [
+        "cleaver",
+        "bioconductor-cleaver"
+      ],
+      "links": [],
+      "webpage": [
+        "http://bioconductor.org/packages/release/bioc/html/cleaver.html",
+        "https://codeberg.org/sgibb/cleaver",
+        "https://bioconductor.org/packages/3.18/bioc/html/cleaver.html",
+        "https://github.com/sgibb/cleaver/",
+        "https://codeberg.org/sgibb/cleaver/"
+      ],
+      "download": [
+        "https://bioarchive.galaxyproject.org/cleaver_1.40.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-cleaver/bioconductor-cleaver_1.40.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/cleaver_1.40.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/cleaver/cleaver_1.40.0.tar.gz"
+      ],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/cleaver",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/sgibb/cleaver",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [
+        "https://bioarchive.galaxyproject.org/cleaver_1.40.0.tar.gz",
+        "https://depot.galaxyproject.org/software/bioconductor-cleaver/bioconductor-cleaver_1.40.0_src_all.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/cleaver_1.40.0.tar.gz",
+        "https://bioconductor.org/packages/3.18/bioc/src/contrib/Archive/cleaver/cleaver_1.40.0.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconda_recipes",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Cleavage of polypeptide sequences.",
+        "In-silico cleavage of polypeptide sequences.",
+        "In-silico cleavage of polypeptide sequences. The cleavage rules are taken from: http://web.expasy.org/peptide_cutter/peptidecutter_enzymes.html."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "S4Vectors",
+        "R (>= 3.0.0)",
+        "Biostrings (>= 1.29.8)",
+        "methods",
+        "bioconductor-iranges >=2.36.0,<2.37.0",
+        "bioconductor-biostrings >=2.70.0,<2.71.0",
+        "r-base",
+        "bioconductor-s4vectors >=0.40.0,<0.41.0",
+        "IRanges"
+      ],
+      "contribution_policy": false,
+      "tags": [
+        "BioConductor"
+      ],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/bioconductor-cleaver/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/bioconductor-cleaver/README.html",
+          "content": null
+        },
+        {
+          "type": "manual",
+          "url": "http://bioconductor.org/packages/release/bioc/html/cleaver.html",
+          "content": null
+        },
+        {
+          "type": "readme",
+          "url": "https://github.com/sgibb/cleaver/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL (>= 3)",
+          "url": null
+        },
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Sebastian Gibb",
+          "email": "mail@sebastiangibb.de",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "J Wokaty",
+          "email": "jennifer.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Nitesh Turaga",
+          "email": "nitesh.turaga@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "vobencha",
+          "email": "vobencha@gmail.com",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Hervé Pagès",
+          "email": "hpages@fredhutch.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "s.gibb",
+          "email": "unknown",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Herve Pages",
+          "email": "hpages@fhcrc.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Dan Tenenbaum",
+          "email": "dtenenba@fhcrc.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Marc Carlson",
+          "email": "mcarlson@fhcrc.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Protein sites",
+          "uri": "http://edamontology.org/topic_3510"
+        },
+        {
+          "vocabulary": "",
+          "term": "r",
+          "uri": "https://github.com/topics/r"
+        },
+        {
+          "vocabulary": "",
+          "term": "bioc",
+          "uri": "https://github.com/topics/bioc"
+        },
+        {
+          "vocabulary": "",
+          "term": "cleavage",
+          "uri": "https://github.com/topics/cleavage"
+        },
+        {
+          "vocabulary": "",
+          "term": "peptides",
+          "uri": "https://github.com/topics/peptides"
+        },
+        {
+          "vocabulary": "",
+          "term": "digest",
+          "uri": "https://github.com/topics/digest"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein cleavage site prediction",
+          "uri": "http://edamontology.org/operation_0422"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c79b54d3b8acd1a2f9b394"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "cleaver"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/cleaver.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:12:27.428373+00:00",
+      "content": "# cleaver\nThis is the\n**released**\nversion of cleaver; for the devel version, see\n[cleaver](/packages/devel/bioc/html/cleaver.html)\n.\n## Cleavage of Polypeptide Sequences\n**Bioconductor version:**\nRelease (3.23)\nIn-silico cleavage of polypeptide sequences. The cleavage rules are taken from: http://web.expasy.org/peptide_cutter/peptidecutter_enzymes.html\n**Author:**\nSebastian Gibb [aut, cre]\n[ORCID: 0000-0001-7406-4443](https://orcid.org/0000-0001-7406-4443)\n**Maintainer:**\nSebastian Gibb <mail at sebastiangibb.de>\n**Citation (from within R, entercitation(\"cleaver\")):**\n### Installation\nTo install this package, start R (version \"4.6\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"cleaver\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"cleaver\")\n### Details\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://codeberg.org/sgibb/cleaver",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:12:30.409714+00:00",
+      "content": "# <#cleaver>cleaver\n<https://www.repostatus.org/#active>\n<https://www.gnu.org/licenses/gpl-3.0.html>\n<https://bioconductor.org/packages/release/bioc/html/cleaver.html>\n<https://bioconductor.org/packages/stats/bioc/cleaver/>\nRelease:\n<https://bioconductor.org/checkResults/release/bioc-LATEST/cleaver/>\nDevel:\n<https://bioconductor.org/checkResults/devel/bioc-LATEST/cleaver/>\n## <#description>Description\nThis package cleaves polypeptide sequences. The\ncleavage rules are taken from:\n[https://web.expasy.org/peptide_cutter/peptidecutter_enzymes.html](https://web.expasy.org/peptide_cutter/peptidecutter_enzymes.html)\ncleaver is part of\n[Bioconductor](https://bioconductor.org/packages/release/bioc/html/cleaver.html)\n.\n## <#install-development-version-not-recommended>Install development version (not recommended)\ninstall.packages\n(\n\"remotes\"\n)\nremotes\n::\ninstall_git\n(\n\"https://codeberg.org/sgibb/cleaver\"\n)\n## <#usage>Usage\n## load library\nlibrary\n(\n\"cleaver\"\n)\n## Gastric juice peptide 1 (UniProtKB/Swiss-Prot: GAJU_HUMAN/P01358)\ngaju\n<-\n\"LAAGKVEDSD\"\ncleave\n(\ngaju\n,\n\"trypsin\"\n)\n# $LAAGKVEDSD\n# [1] \"LAAGK\" \"VEDSD\"\ncleave\n(\ngaju\n,\n\"trypsin\"\n,\nmissedCleavages\n=\n1\n)\n# $LAAGKVEDSD\n# [1] \"LAAGKVEDSD\"\ncleave\n(\ngaju\n,\n\"trypsin\"\n,\nmissedCleavages\n=\n0\n:\n1\n)\n# $LAAGKVEDSD\n# [1] \"LAAGK\" \"VEDSD\" \"LAAGKVEDSD\"\ncleave\n(\ngaju\n,\n\"pepsin\"\n)\n# $LAAGKVEDSD\n# [1] \"LAAGKVEDSD\"\n# (no cleavage)"
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/cleaver.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:12:33.299083+00:00",
+      "content": "# cleaver\nThis package is for version 3.18 of Bioconductor;\nfor the stable, up-to-date release version, see\n[cleaver](/packages/cleaver/)\n.\n## Cleavage of Polypeptide Sequences\n**Bioconductor version:**\n3.18\nIn-silico cleavage of polypeptide sequences. The cleavage rules are taken from: http://web.expasy.org/peptide_cutter/peptidecutter_enzymes.html\n**Author:**\nSebastian Gibb [aut, cre]\n<https://orcid.org/0000-0001-7406-4443>\n**Maintainer:**\nSebastian Gibb <mail at sebastiangibb.de>\n**Citation (from within R, entercitation(\"cleaver\")):**\n### Installation\nTo install this package, start R (version \"4.3\") and enter:\nif\n(!\nrequire\n(\n\"BiocManager\"\n, quietly =\nTRUE\n))\n    install.\npackages\n(\n\"BiocManager\"\n)\nBiocManager\n::\ninstall\n(\n\"cleaver\"\n)\nFor older versions of R, please refer to the appropriate\n[Bioconductor release](/about/release-announcements/)\n.\n### Documentation\nTo view documentation for the version of this package installed in your system, start R and enter:\nbrowseVignettes\n(\"cleaver\")\n### Details\nSee More\n### Package Archives\nFollow\n[Installation](/install/#install-bioconductor-packages)\ninstructions to use this package in your R session."
+    },
+    {
+      "url": "https://github.com/sgibb/cleaver/",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:12:35.743571+00:00",
+      "repo_metadata": {
+        "id": 9280227,
+        "node_id": "MDEwOlJlcG9zaXRvcnk5MjgwMjI3",
+        "name": "cleaver",
+        "full_name": "sgibb/cleaver",
+        "private": false,
+        "owner": {
+          "login": "sgibb",
+          "id": 1828443,
+          "node_id": "MDQ6VXNlcjE4Mjg0NDM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1828443?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/sgibb",
+          "html_url": "https://github.com/sgibb",
+          "followers_url": "https://api.github.com/users/sgibb/followers",
+          "following_url": "https://api.github.com/users/sgibb/following{/other_user}",
+          "gists_url": "https://api.github.com/users/sgibb/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/sgibb/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/sgibb/subscriptions",
+          "organizations_url": "https://api.github.com/users/sgibb/orgs",
+          "repos_url": "https://api.github.com/users/sgibb/repos",
+          "events_url": "https://api.github.com/users/sgibb/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/sgibb/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/sgibb/cleaver",
+        "description": "Cleavage of polypeptide sequences",
+        "fork": false,
+        "url": "https://api.github.com/repos/sgibb/cleaver",
+        "forks_url": "https://api.github.com/repos/sgibb/cleaver/forks",
+        "keys_url": "https://api.github.com/repos/sgibb/cleaver/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/sgibb/cleaver/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/sgibb/cleaver/teams",
+        "hooks_url": "https://api.github.com/repos/sgibb/cleaver/hooks",
+        "issue_events_url": "https://api.github.com/repos/sgibb/cleaver/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/sgibb/cleaver/events",
+        "assignees_url": "https://api.github.com/repos/sgibb/cleaver/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/sgibb/cleaver/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/sgibb/cleaver/tags",
+        "blobs_url": "https://api.github.com/repos/sgibb/cleaver/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/sgibb/cleaver/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/sgibb/cleaver/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/sgibb/cleaver/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/sgibb/cleaver/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/sgibb/cleaver/languages",
+        "stargazers_url": "https://api.github.com/repos/sgibb/cleaver/stargazers",
+        "contributors_url": "https://api.github.com/repos/sgibb/cleaver/contributors",
+        "subscribers_url": "https://api.github.com/repos/sgibb/cleaver/subscribers",
+        "subscription_url": "https://api.github.com/repos/sgibb/cleaver/subscription",
+        "commits_url": "https://api.github.com/repos/sgibb/cleaver/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/sgibb/cleaver/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/sgibb/cleaver/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/sgibb/cleaver/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/sgibb/cleaver/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/sgibb/cleaver/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/sgibb/cleaver/merges",
+        "archive_url": "https://api.github.com/repos/sgibb/cleaver/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/sgibb/cleaver/downloads",
+        "issues_url": "https://api.github.com/repos/sgibb/cleaver/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/sgibb/cleaver/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/sgibb/cleaver/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/sgibb/cleaver/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/sgibb/cleaver/labels{/name}",
+        "releases_url": "https://api.github.com/repos/sgibb/cleaver/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/sgibb/cleaver/deployments",
+        "created_at": "2013-04-07T17:27:23Z",
+        "updated_at": "2025-10-14T06:43:01Z",
+        "pushed_at": "2025-10-14T06:40:24Z",
+        "git_url": "git://github.com/sgibb/cleaver.git",
+        "ssh_url": "git@github.com:sgibb/cleaver.git",
+        "clone_url": "https://github.com/sgibb/cleaver.git",
+        "svn_url": "https://github.com/sgibb/cleaver",
+        "homepage": "https://codeberg.org/sgibb/cleaver",
+        "size": 362,
+        "stargazers_count": 12,
+        "watchers_count": 12,
+        "language": null,
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": true,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioc",
+          "cleavage",
+          "digest",
+          "peptides",
+          "r"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 0,
+        "watchers": 12,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 1
+      },
+      "readme_content": "This repository has moved to https://codeberg.org/sgibb/cleaver.\n"
+    },
+    {
+      "url": "https://codeberg.org/sgibb/cleaver/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:12:37.276379+00:00",
+      "content": "# <#cleaver>cleaver\n<https://www.repostatus.org/#active>\n<https://www.gnu.org/licenses/gpl-3.0.html>\n<https://bioconductor.org/packages/release/bioc/html/cleaver.html>\n<https://bioconductor.org/packages/stats/bioc/cleaver/>\nRelease:\n<https://bioconductor.org/checkResults/release/bioc-LATEST/cleaver/>\nDevel:\n<https://bioconductor.org/checkResults/devel/bioc-LATEST/cleaver/>\n## <#description>Description\nThis package cleaves polypeptide sequences. The\ncleavage rules are taken from:\n[https://web.expasy.org/peptide_cutter/peptidecutter_enzymes.html](https://web.expasy.org/peptide_cutter/peptidecutter_enzymes.html)\ncleaver is part of\n[Bioconductor](https://bioconductor.org/packages/release/bioc/html/cleaver.html)\n.\n## <#install-development-version-not-recommended>Install development version (not recommended)\ninstall.packages\n(\n\"remotes\"\n)\nremotes\n::\ninstall_git\n(\n\"https://codeberg.org/sgibb/cleaver\"\n)\n## <#usage>Usage\n## load library\nlibrary\n(\n\"cleaver\"\n)\n## Gastric juice peptide 1 (UniProtKB/Swiss-Prot: GAJU_HUMAN/P01358)\ngaju\n<-\n\"LAAGKVEDSD\"\ncleave\n(\ngaju\n,\n\"trypsin\"\n)\n# $LAAGKVEDSD\n# [1] \"LAAGK\" \"VEDSD\"\ncleave\n(\ngaju\n,\n\"trypsin\"\n,\nmissedCleavages\n=\n1\n)\n# $LAAGKVEDSD\n# [1] \"LAAGKVEDSD\"\ncleave\n(\ngaju\n,\n\"trypsin\"\n,\nmissedCleavages\n=\n0\n:\n1\n)\n# $LAAGKVEDSD\n# [1] \"LAAGK\" \"VEDSD\" \"LAAGKVEDSD\"\ncleave\n(\ngaju\n,\n\"pepsin\"\n)\n# $LAAGKVEDSD\n# [1] \"LAAGKVEDSD\"\n# (no cleavage)"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/cleaver",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T22:12:40.067587+00:00"
+    },
+    {
+      "url": "https://github.com/sgibb/cleaver",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:12:40.885816+00:00",
+      "repo_metadata": {
+        "id": 9280227,
+        "node_id": "MDEwOlJlcG9zaXRvcnk5MjgwMjI3",
+        "name": "cleaver",
+        "full_name": "sgibb/cleaver",
+        "private": false,
+        "owner": {
+          "login": "sgibb",
+          "id": 1828443,
+          "node_id": "MDQ6VXNlcjE4Mjg0NDM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1828443?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/sgibb",
+          "html_url": "https://github.com/sgibb",
+          "followers_url": "https://api.github.com/users/sgibb/followers",
+          "following_url": "https://api.github.com/users/sgibb/following{/other_user}",
+          "gists_url": "https://api.github.com/users/sgibb/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/sgibb/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/sgibb/subscriptions",
+          "organizations_url": "https://api.github.com/users/sgibb/orgs",
+          "repos_url": "https://api.github.com/users/sgibb/repos",
+          "events_url": "https://api.github.com/users/sgibb/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/sgibb/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/sgibb/cleaver",
+        "description": "Cleavage of polypeptide sequences",
+        "fork": false,
+        "url": "https://api.github.com/repos/sgibb/cleaver",
+        "forks_url": "https://api.github.com/repos/sgibb/cleaver/forks",
+        "keys_url": "https://api.github.com/repos/sgibb/cleaver/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/sgibb/cleaver/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/sgibb/cleaver/teams",
+        "hooks_url": "https://api.github.com/repos/sgibb/cleaver/hooks",
+        "issue_events_url": "https://api.github.com/repos/sgibb/cleaver/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/sgibb/cleaver/events",
+        "assignees_url": "https://api.github.com/repos/sgibb/cleaver/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/sgibb/cleaver/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/sgibb/cleaver/tags",
+        "blobs_url": "https://api.github.com/repos/sgibb/cleaver/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/sgibb/cleaver/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/sgibb/cleaver/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/sgibb/cleaver/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/sgibb/cleaver/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/sgibb/cleaver/languages",
+        "stargazers_url": "https://api.github.com/repos/sgibb/cleaver/stargazers",
+        "contributors_url": "https://api.github.com/repos/sgibb/cleaver/contributors",
+        "subscribers_url": "https://api.github.com/repos/sgibb/cleaver/subscribers",
+        "subscription_url": "https://api.github.com/repos/sgibb/cleaver/subscription",
+        "commits_url": "https://api.github.com/repos/sgibb/cleaver/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/sgibb/cleaver/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/sgibb/cleaver/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/sgibb/cleaver/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/sgibb/cleaver/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/sgibb/cleaver/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/sgibb/cleaver/merges",
+        "archive_url": "https://api.github.com/repos/sgibb/cleaver/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/sgibb/cleaver/downloads",
+        "issues_url": "https://api.github.com/repos/sgibb/cleaver/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/sgibb/cleaver/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/sgibb/cleaver/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/sgibb/cleaver/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/sgibb/cleaver/labels{/name}",
+        "releases_url": "https://api.github.com/repos/sgibb/cleaver/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/sgibb/cleaver/deployments",
+        "created_at": "2013-04-07T17:27:23Z",
+        "updated_at": "2025-10-14T06:43:01Z",
+        "pushed_at": "2025-10-14T06:40:24Z",
+        "git_url": "git://github.com/sgibb/cleaver.git",
+        "ssh_url": "git@github.com:sgibb/cleaver.git",
+        "clone_url": "https://github.com/sgibb/cleaver.git",
+        "svn_url": "https://github.com/sgibb/cleaver",
+        "homepage": "https://codeberg.org/sgibb/cleaver",
+        "size": 362,
+        "stargazers_count": 12,
+        "watchers_count": 12,
+        "language": null,
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": true,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioc",
+          "cleavage",
+          "digest",
+          "peptides",
+          "r"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 0,
+        "watchers": 12,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 1
+      },
+      "readme_content": "This repository has moved to https://codeberg.org/sgibb/cleaver.\n"
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-cleaver/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:12:42.126490+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\npixi\nglobal\ninstall\nbioconductor\n-\ncleaver\nto add into an existing workspace instead, run:\npixi\nadd\nbioconductor\n-\ncleaver\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nconda\ninstall\nbioconductor\n-\ncleaver\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nbioconductor\n-\ncleaver\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nbioconductor\n-\ncleaver\n:\n<\ntag\n>\n(see\n[bioconductor-cleaver/tags](https://quay.io/repository/biocontainers/bioconductor-cleaver?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/bioconductor-cleaver/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/bioconductor-cleaver/README.html)"
+    },
+    {
+      "url": "https://github.com/sgibb/cleaver/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:12:44.265995+00:00",
+      "repo_metadata": {
+        "id": 9280227,
+        "node_id": "MDEwOlJlcG9zaXRvcnk5MjgwMjI3",
+        "name": "cleaver",
+        "full_name": "sgibb/cleaver",
+        "private": false,
+        "owner": {
+          "login": "sgibb",
+          "id": 1828443,
+          "node_id": "MDQ6VXNlcjE4Mjg0NDM=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1828443?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/sgibb",
+          "html_url": "https://github.com/sgibb",
+          "followers_url": "https://api.github.com/users/sgibb/followers",
+          "following_url": "https://api.github.com/users/sgibb/following{/other_user}",
+          "gists_url": "https://api.github.com/users/sgibb/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/sgibb/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/sgibb/subscriptions",
+          "organizations_url": "https://api.github.com/users/sgibb/orgs",
+          "repos_url": "https://api.github.com/users/sgibb/repos",
+          "events_url": "https://api.github.com/users/sgibb/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/sgibb/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/sgibb/cleaver",
+        "description": "Cleavage of polypeptide sequences",
+        "fork": false,
+        "url": "https://api.github.com/repos/sgibb/cleaver",
+        "forks_url": "https://api.github.com/repos/sgibb/cleaver/forks",
+        "keys_url": "https://api.github.com/repos/sgibb/cleaver/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/sgibb/cleaver/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/sgibb/cleaver/teams",
+        "hooks_url": "https://api.github.com/repos/sgibb/cleaver/hooks",
+        "issue_events_url": "https://api.github.com/repos/sgibb/cleaver/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/sgibb/cleaver/events",
+        "assignees_url": "https://api.github.com/repos/sgibb/cleaver/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/sgibb/cleaver/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/sgibb/cleaver/tags",
+        "blobs_url": "https://api.github.com/repos/sgibb/cleaver/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/sgibb/cleaver/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/sgibb/cleaver/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/sgibb/cleaver/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/sgibb/cleaver/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/sgibb/cleaver/languages",
+        "stargazers_url": "https://api.github.com/repos/sgibb/cleaver/stargazers",
+        "contributors_url": "https://api.github.com/repos/sgibb/cleaver/contributors",
+        "subscribers_url": "https://api.github.com/repos/sgibb/cleaver/subscribers",
+        "subscription_url": "https://api.github.com/repos/sgibb/cleaver/subscription",
+        "commits_url": "https://api.github.com/repos/sgibb/cleaver/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/sgibb/cleaver/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/sgibb/cleaver/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/sgibb/cleaver/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/sgibb/cleaver/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/sgibb/cleaver/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/sgibb/cleaver/merges",
+        "archive_url": "https://api.github.com/repos/sgibb/cleaver/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/sgibb/cleaver/downloads",
+        "issues_url": "https://api.github.com/repos/sgibb/cleaver/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/sgibb/cleaver/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/sgibb/cleaver/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/sgibb/cleaver/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/sgibb/cleaver/labels{/name}",
+        "releases_url": "https://api.github.com/repos/sgibb/cleaver/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/sgibb/cleaver/deployments",
+        "created_at": "2013-04-07T17:27:23Z",
+        "updated_at": "2025-10-14T06:43:01Z",
+        "pushed_at": "2025-10-14T06:40:24Z",
+        "git_url": "git://github.com/sgibb/cleaver.git",
+        "ssh_url": "git@github.com:sgibb/cleaver.git",
+        "clone_url": "https://github.com/sgibb/cleaver.git",
+        "svn_url": "https://github.com/sgibb/cleaver",
+        "homepage": "https://codeberg.org/sgibb/cleaver",
+        "size": 362,
+        "stargazers_count": 12,
+        "watchers_count": 12,
+        "language": null,
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": false,
+        "has_pages": true,
+        "has_discussions": false,
+        "forks_count": 3,
+        "mirror_url": null,
+        "archived": true,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "bioc",
+          "cleavage",
+          "digest",
+          "peptides",
+          "r"
+        ],
+        "visibility": "public",
+        "forks": 3,
+        "open_issues": 0,
+        "watchers": 12,
+        "default_branch": "master",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "network_count": 3,
+        "subscribers_count": 1
+      },
+      "readme_content": "This repository has moved to https://codeberg.org/sgibb/cleaver.\n"
+    }
+  ]
+}

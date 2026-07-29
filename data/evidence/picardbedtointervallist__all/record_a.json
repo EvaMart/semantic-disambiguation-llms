@@ -1,0 +1,76 @@
+{
+  "case_id": "picardbedtointervallist__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/picard_bedtointervallist/undefined/None",
+    "created_at": "2025-04-02T12:57:50.100040",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-16T00:06:39.973248",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/picard_bedtointervallist/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "picard_bedtointervallist",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "picard_bedtointervallist"
+      ],
+      "links": [],
+      "webpage": [
+        "https://gatk.broadinstitute.org/hc/en-us/articles/360036883931-BedToIntervalList-Picard-"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Converts a BED file to a Picard Interval List. This tool provides easy conversion from BED to the Picard interval_list format which is required by many Picard processing tools. Note that the coordinate system of BED files is such that the first base or position in a sequence is numbered \"0\", while in interval_list files it is numbered \"1\"."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/picard_bedtointervallist/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://gatk.broadinstitute.org/hc/en-us/articles/360036883931-BedToIntervalList-Picard-",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:01:29.736581+00:00",
+      "content": "Converts a BED file to a Picard Interval List.  This tool provides easy conversion from BED to the Picard interval_list format which is required by many Picard processing tools. Note that the coordinate system of BED files is such that the first base or position in a sequence is numbered \"0\", while in interval_list files it is numbered \"1\".\nBED files contain sequence data displayed in a flexible format that includes nine optional fields, in addition to three required fields within the annotation tracks. The required fields of a BED file include:\nchrom - The name of the chromosome (e.g. chr20) or scaffold (e.g. scaffold10671)\nchromStart - The starting position of the feature in the chromosome or scaffold. The first base in a chromosome is numbered \"0\"\nchromEnd - The ending position of the feature in the chromosome or scaffold.  The chromEnd base is not included in the display of the feature. For example, the first 100 bases of a chromosome are defined as chromStart=0, chromEnd=100, and span the bases numbered 0-99.\nIn each annotation track, the number of fields per line must be consistent throughout a data set. For additional information regarding BED files and the annotation field options, please see: http://genome.ucsc.edu/FAQ/FAQformat.html#format1.\nInterval_list files contain sequence data distributed into intervals. The interval_list file format is relatively simple and reflects the SAM alignment format to a degree.  A SAM style header must be present in the file that lists the sequence records against which the intervals are described.  After the header, the file then contains records, one per line in plain text format with the following values tab-separated::\n-Sequence name (SN) - The name of the sequence in the file for identification purposes, can be chromosome number e.g. chr20\n-Start position - Interval start position (starts at +1)\n-End position - Interval end position (1-based, end inclusive)\n-Strand - Indicates +/- strand for the interval (either + or -)\n-Interval name - (Each interval should have a unique name)\nThis tool requires a sequence dictionary, provided with the SEQUENCE_DICTIONARY or SD argument. The value given to this argument can be any of the following:\n- A file with .dict extension generated using Picard's CreateSequenceDictionaryTool\n- A reference.fa or reference.fasta file with a reference.dict in the same directory\n- Another IntervalList with @SQ lines in the header from which to generate a dictionary\n- A VCF that contains #contig lines from which to generate a sequence dictionary\n- A SAM or BAM file with @SQ lines in the header from which to generate a dictionary\n#### Usage example:\njava -jar picard.jar BedToIntervalList \\\nI=input.bed \\\nO=list.interval_list \\\nSD=reference_sequence.dict\n### CategoryIntervals Manipulation\n## Overview\n### BedToIntervalList (Picard) specific arguments\nThis table summarizes the command-line arguments that are specific to this tool. For more details on each argument, see the list further down below the table or click on an argument name to jump directly to that entry in the list.\nArgument name(s)\nDefault value\nSummary\nRequired Arguments\n[--INPUT](#--INPUT)\n_-I_\nnull\nThe input BED file\n[--OUTPUT](#--OUTPUT)\n_-O_\nnull\nThe output Picard Interval List\n[--SEQUENCE_DICTIONARY](#--SEQUENCE_DICTIONARY)\n_-SD_\nnull\nThe sequence dictionary, or BAM/VCF/IntervalList from which a dictionary can be extracted.\nOptional Tool Arguments\n[--arguments_file](#--arguments_file)\n[]\nread one or more arguments files and add them to the command line\n[--help](#--help)\n_-h_\nfalse\ndisplay the help message\n[--SORT](#--SORT)\ntrue\nIf true, sort the output interval list before writing it.\n[--UNIQUE](#--UNIQUE)\nfalse\nIf true, unique the output interval list by merging overlapping regions, before writing it (implies sort=true).\n[--version](#--version)\nfalse\ndisplay the version number for this tool\nOptional Common Arguments\n[--COMPRESSION_LEVEL](#--COMPRESSION_LEVEL)\n5\nCompression level for all compressed files created (e.g. BAM and VCF).\n[--CREATE_INDEX](#--CREATE_INDEX)\nfalse\nWhether to create a BAM index when writing a coordinate-sorted BAM file.\n[--CREATE_MD5_FILE](#--CREATE_MD5_FILE)\nfalse\nWhether to create an MD5 digest for any BAM or FASTQ files created.\n[--GA4GH_CLIENT_SECRETS](#--GA4GH_CLIENT_SECRETS)\nclient_secrets.json\nGoogle Genomics API client_secrets.json file path.\n[--MAX_RECORDS_IN_RAM](#--MAX_RECORDS_IN_RAM)\n500000\nWhen writing files that need to be sorted, this will specify the number of records stored in RAM before spilling to disk. Increasing this number reduces the number of file handles needed to sort the file, and increases the amount of RAM needed.\n[--QUIET](#--QUIET)\nfalse\nWhether to suppress job-summary info on System.err.\n[--REFERENCE_SEQUENCE](#--REFERENCE_SEQUENCE)\n_-R_\nnull\nReference sequence file.\n[--TMP_DIR](#--TMP_DIR)\n[]\nOne or more directories with space available to be used by this program for temporary storage of working files\n[--USE_JDK_DEFLATER](#--USE_JDK_DEFLATER)\n_-use_jdk_deflater_\nfalse\nUse the JDK Deflater instead of the Intel Deflater for writing compressed output\n[--USE_JDK_INFLATER](#--USE_JDK_INFLATER)\n_-use_jdk_inflater_\nfalse\nUse the JDK Inflater instead of the Intel Inflater for reading compressed input\n[--VALIDATION_STRINGENCY](#--VALIDATION_STRINGENCY)\nSTRICT\nValidation stringency for all SAM files read by this program.  Setting stringency to SILENT can improve performance when processing a BAM file in which variable-length data (read, qualities, tags) do not otherwise need to be decoded.\n[--VERBOSITY](#--VERBOSITY)\nINFO\nControl verbosity of logging.\nAdvanced Arguments\n[--showHidden](#--showHidden)\nfalse\ndisplay hidden arguments\n### Argument details\nArguments in this list are specific to this tool. Keep in mind that other arguments are available that are shared with other tools (e.g. command-line GATK arguments); see Inherited arguments above.\n**read one or more arguments files and add them to the command line**\nList[File]\n[]\n**Compression level for all compressed files created (e.g. BAM and VCF).**\nint\n5\n[ [ -∞\n∞ ] ]\n**Whether to create a BAM index when writing a coordinate-sorted BAM file.**\nBoolean\nfalse\n**Whether to create an MD5 digest for any BAM or FASTQ files created.**\nboolean\nfalse\n**Google Genomics API client_secrets.json file path.**\nString\nclient_secrets.json\n**display the help message**\nboolean\nfalse\n**The input BED file**\nR\nFile\nnull\n**When writing files that need to be sorted, this will specify the number of records stored in RAM before spilling to disk. Increasing this number reduces the number of file handles needed to sort the file, and increases the amount of RAM needed.**\nInteger\n500000\n[ [ -∞\n∞ ] ]\n**The output Picard Interval List**\nR\nFile\nnull\n**Whether to suppress job-summary info on System.err.**\nBoolean\nfalse\n**Reference sequence file.**\nFile\nnull\n**The sequence dictionary, or BAM/VCF/IntervalList from which a dictionary can be extracted.**\nR\nFile\nnull\n**display hidden arguments**\nboolean\nfalse\n**If true, sort the output interval list before writing it.**\nboolean\ntrue\n**One or more directories with space available to be used by this program for temporary storage of working files**\nList[File]\n[]\n**If true, unique the output interval list by merging overlapping regions, before writing it (implies sort=true).**\nboolean\nfalse\n**Use the JDK Deflater instead of the Intel Deflater for writing compressed output**\nBoolean\nfalse\n**Use the JDK Inflater instead of the Intel Inflater for reading compressed input**\nBoolean\nfalse\n**Validation stringency for all SAM files read by this program.  Setting stringency to SILENT can improve performance when processing a BAM file in which variable-length data (read, qualities, tags) do not otherwise need to be decoded.**\nThe --VALIDATION_STRINGENCY argument is an enumerated type (ValidationStringency), which can have one of the following values:\nSTRICT\nLENIENT\nSILENT\nValidationStringency\nSTRICT\n**Control verbosity of logging.**\nThe --VERBOSITY argument is an enumerated type (LogLevel), which can have one of the following values:\nERROR\nWARNING\nINFO\nDEBUG\nLogLevel\nINFO\n**display the version number for this tool**\nboolean\nfalse\n[Return to top](#top)\nGATK version 4.0.10.0 built at 25-30-2019 05:30:15."
+    }
+  ]
+}

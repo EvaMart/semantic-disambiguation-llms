@@ -1,0 +1,120 @@
+{
+  "case_id": "biovizconnect__web",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/bioviz_connect/web/None",
+    "created_at": "2025-04-02T11:47:29.301551",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:05:04.401059",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/bioviz_connect/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "bioviz_connect",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "BioViz Connect"
+      ],
+      "links": [],
+      "webpage": [
+        "https://bioviz.org/connect.html"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "BioViz Connect, a middleware Web application that links CyVerse science gateway resources to the Integrated Genome Browser (IGB), a highly interactive native application implemented in Java that runs on the user’s personal computer."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Ann E. Loraine",
+          "email": "aloraine@uncc.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Plant biology",
+          "uri": "http://edamontology.org/topic_0780"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "RNA-Seq",
+          "uri": "http://edamontology.org/topic_3170"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Imaging",
+          "uri": "http://edamontology.org/topic_3382"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Informatics",
+          "uri": "http://edamontology.org/topic_0605"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genome visualisation",
+          "uri": "http://edamontology.org/operation_3208"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c836d710e2f3aa0b3bc8af"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/bioviz_connect/web/None"
+  },
+  "evidence": [
+    {
+      "url": "https://bioviz.org/connect.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:00:24.314956+00:00",
+      "content": "BioViz\n_Connect_\nis a new way to view and interact with data files in your CyVerse account. It shows exactly\n\t    the same files and folders you see when you're logged into CyVerse Discovery Environment, but with\n\t    extra attributes and buttons specific to visualizing these data in Integrated Genome Browser, as shown above.\nFor example, BioViz\n_Connect_\ndisplays a \"View in IGB\" button next each file that IGB can open and display. When you click the \"View in IGB\" button,\n\t    IGB will load the data file so that you can visualize and interact with it.\nWhen logged in to BioViz\n_Connect_\n, you can add IGB-specific meta-data\n\t    to files, such track color, that will control how the data file looks in IGB. You can specify the genome version for a file, which ensures that when\n\t    you open it in IGB, the gene models and other datasets important for interpreting your data are available for loading. Bioviz\n_Connect_\nlets you add notes\n\t    to files and also make entirely new files useful for visual analysis, such as genome coverage graphs, and then view\n\t    those files in IGB by clicking the \"View in IGB\" button.\n**How this works**\n: Bioviz\n_Connect_\nworks by exchanging messages with what are called \"endpoints\" (Web addresses) managed by the Terrain API, the same infrastructure that CyVerse Discovery Environment uses. In fact, Bioviz\n_Connect_\nand Discovery Environment are nothing but different ways of listing and presenting files in your Cyverse account Home folder and other locations your user identity has access to.\nHowever, this means that BioViz Connect only works if the \"endpoints\" are working! If you use BioViz\n_Connect_\nand notice weird behavior, one possible reason is that CyVerse is undergoing maintenance or an outage. Use the link below to check the CyVerse maintenance schedule. Also, please let us know by emailing nfreese@uncc.edu (Nowlan Freese), aloraine@uncc.edu (Ann Loraine) and kraveend@uncc.edu (Karthik Raveendran)."
+    }
+  ]
+}

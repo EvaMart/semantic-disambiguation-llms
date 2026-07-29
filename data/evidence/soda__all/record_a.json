@@ -1,0 +1,139 @@
+{
+  "case_id": "soda__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/soda/web/None",
+    "created_at": "2025-04-02T12:41:49.798515",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T23:13:16.335430",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/soda/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "soda",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "SODa"
+      ],
+      "links": [],
+      "webpage": [
+        "http://babylone.ulb.ac.be/SODa/index3.php"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Predict if a target sequence corresponds to an Fe/Mn Superoxide dismutases (SODs) ."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://babylone.ulb.ac.be/SODa/index3.php",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": null,
+          "email": "mrooman@ulb.ac.be",
+          "maintainer": false,
+          "url": "http://babylone.ulb.ac.be/",
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "dgilis@ulb.ac.be",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Data submission",
+          "uri": "http://edamontology.org/topic_0219"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteins",
+          "uri": "http://edamontology.org/topic_0078"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Protein sites",
+          "uri": "http://edamontology.org/topic_3510"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein binding sites",
+          "uri": "http://edamontology.org/topic_3534"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein sequence analysis",
+          "uri": "http://edamontology.org/operation_2479"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Protein interaction prediction",
+          "uri": "http://edamontology.org/operation_2492"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c82ae910e2f3aa0b3b9163"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/soda/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://babylone.ulb.ac.be/SODa/index3.php",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:06:14.271070+00:00",
+      "content": "## SODaSUPEROXIDE DISMUTASE ANNOTATION TOOL\n**predicts whether or not a sequence is an Fe/Mn superoxide\ndismutase (sod). If so, it predicts in addition its metal ion specificity (Fe, Mn, or cambialistic),\nand its oligomeric mode (dimeric or tetrameric).SODa also proposes a list of residue mutations likely to modulate or improve\nthe sod-characteristics or the preference \nfor the metal cofactor or oligomerization mode.**\nThe prediction method is based on a series of residue and interaction\nfingerprints, derived from a set of aligned sod sequences and structures. \nSeveral types of fingerprints can be distinguished:\n(1) Residues and interacting residue pairs\nthat are conserved across the whole set of aligned sod sequences. A necessary\ncondition for a target sequence to be predicted as sod is that it contains all\nthese fingerprints.\n(2) Residues and interacting residue pairs\nthat are conserved in at least 80% of the aligned sod sequences. A necessary\ncondition for a target sequence to be predicted as sod is that it contains a\nsufficient number of these fingerprints.\n(3)  Residues and interacting residue pairs that occur in at least 80% of the\naligned sod sequences of a given type, and in less than 20% of the\nothers. The sod types considered are Fe-specific, Mn-specific, dimer,\ntetramer, Fe dimer, Fe tetramer, Mn dimer, Mn tetramer, all but Fe dimer, all\nbut Fe tetramer, all but Mn dimer, all but Mn tetramer. A target sequence is \npredicted to be of the sod type with the most matching fingerprints.\nThe complete list of fingerprints used by SODa is given\n[here.](Template3.html)\nAll further details can be found in the articles:\n* _Mn/Fe superoxide dismutase interaction fingerprints and prediction of oligomerization and metal cofactor from sequence._Wintjens R, Gilis D, Rooman M.Proteins, 70:1564-77  (2008).[Medline](http://www.ncbi.nlm.nih.gov/pubmed/17912757?dopt=Abstract)\n* _SODa: an Mn/Fe SuperOxide Dismutase annotation tool._Kwasigroch JM, Wintjens R, Gilis D, Rooman M.BMC Bioinformatics. 2008 Jun 2;9:257.[Medline](http://www.ncbi.nlm.nih.gov/pubmed/18518943?dopt=Abstract)"
+    }
+  ]
+}

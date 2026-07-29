@@ -1,0 +1,115 @@
+{
+  "case_id": "btrim__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/btrim/cmd/None",
+    "created_at": "2025-04-02T11:48:54.002212",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:06:33.969663",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/btrim/cmd/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "btrim",
+      "type": "cmd",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "Btrim"
+      ],
+      "links": [],
+      "webpage": [
+        "http://graphics.med.yale.edu/trim/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Fast and lightweight software to trim adapters and low quality regions in reads."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://graphics.med.yale.edu/trim/readme",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Yong Kong",
+          "email": "yong.kong@yale.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence analysis",
+          "uri": "http://edamontology.org/topic_0080"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence trimming",
+          "uri": "http://edamontology.org/operation_3192"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a779d3b8acd1a2f9b73d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/btrim/cmd/None"
+  },
+  "evidence": [
+    {
+      "url": "http://graphics.med.yale.edu/trim/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:07:42.672615+00:00",
+      "content": "# Index of /trim"
+    },
+    {
+      "url": "http://graphics.med.yale.edu/trim/readme",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:07:44.764688+00:00",
+      "content": "Btrim is a fast and lightweight tool to trim adapters and low quality\nregions in reads from ultra high-throughput next-generation sequencing\nmachines. It was used in the largest genetic sequencing study of human \ndiseases (Nature, 2013, 498, 232-235: \"Negligible impact of rare autoimmune-locus coding-region \nvariants on missing heritability\").\n\nTwo Linux executables can be downloaded: Btrim32 for 32-bit machine, \nand Btrim64 for 64-bit machine.  If the program does not run\non your Linux machine, try btrim32-static or btrim64-static.\n\nIf you use these programs in your research, please cite:\n\nKong, Y (2011) Btrim: A fast, lightweight adapter and quality trimming program \nfor next-generation sequencing technologies, Genomics, 98, 152-153.\nhttp://dx.doi.org/10.1016/j.ygeno.2011.05.009\n\nSome major changes were introduced in version 0.3.0. See details in \"changelog\".\n\nSome examples are listed below.  More instructions and examples can be found in the file \"howto\", including a better way to handle barcodes and the \"N\" letter in Illumina sequences, and how to trim Illumina AGATCGGAAGAGC adapter.\n\nOptions (the same will be printed if the program is run without any options):\n\nbtrim: -q -p <pattern file> -t <fastq file> -o <trim file> [-u 5'-error -v 3'-error -l minlen -b <5'-cut> -e <3'-cut> -w <window> -a <average> -f <5'-trim> -I]\n\nRequired for pattern trimming:\n        -p <pattern file>       each line contains one pair of 5'- and 3'-adaptors; ignored if -q in effect\n        -t <sequence file>      fastq file to be trimmed\n        -o <output file>        fastq file of trimmed sequences\n\nRequired for quality trimming (-q in effect):\n        -t <sequence file>      fastq file to be trimmed\n        -o <output file>        fastq file of trimmed sequences\n\nOptional:\n        -q      toggle to quality trimming [default=adaptor trimming]\n        -3      3'-adaptor trimming only [default=off]\n        -P      pass if no adaptor is found [default=off]\n        -Q      do a quality trimming even if adaptor is found [default=off]\n        -s <summary file>       detailed trimming info for each sequence\n        -u <5'-error>   maximum number of errors in 5'-adaptor [default=3]\n        -v <3'-error>   maximum number of errors in 3'-adaptor [default=4]\n        -l <minimal length>     minimal insert size [default=25]\n        -b <5'-range>   the length of sequence to look for 5'-adaptor at the beginning of the sequence [default=1.3 x adaptor length]\n        -e <3'-range>   the starting position to look for 3'-adaptor at the end of the sequence [default: the 5'-trimming point]\n        -w <window size>        size of moving window for quality trimming [default=5]\n        -a <average quality>    cutoff for average quality scores within the moving window for quality trimming [default=15]\n        -f <5'-trim>    number of bases to be trimmed at 5'-end [default=0]\n        -I      toggle to case sensitive search [default=case insensitive]\n        -c      toggle to check fastq file [default=no check]\n        -i      toggle to fastq format with phred_offset=64 [default=phred_offset=33]\n        -B      barcode assignment\n        -k      keep all reads in the same output file specified by -o, even for failed reads (if -B is used, the reads are put in a file named \"failed_reads_pid.fastq\" (where pid is the process id) in the current directory; -K can be used for another file name) [default=no] \n        -K <output file>        keep failed reads in a separate output file (overwrites -k)\n        -z      compress the output file [default=no]\n        -Z <zip command + options>      zip command and options (put the entire command and option within quotes) [default=\"/bin/gzip -f\"]\n        -T      3'-end search first, then the best match's 5'-adaptor is used for 5'-end search [default=5'-end search first]\n        -C      when this option is used, don't check input sequence file and assume it is not zipped; useful if named pipe is used, such as -t <(gunzip -c *.gz) [default: check zipped or unzipped automatically]\n\nExamples:\n\n(1) Btrim -w 10 -a 25 -p illumina_adapter.txt -3 -P -o output.fastq -l 40\\\n\t-t <(gunzip -c path_to_your_fastq/*.gz ) -C -z\n    Use the \"pattern\" file in this same web site to trim Illumina AGATCGGAAGAGC adapter.\n\n    This setting can routinely achieve 97-99% mapping rate. \n\n(2) Btrim64 -t input_sequence.txt -p adapters.txt -o output.txt\n    Trim FASTQ file \"input_sequence.txt\" using the adapters in \"adapters.txt\",\n    write the output in \"output.txt\".  Each line in \"adapters.txt\" contains\n    two tab-delimited columns: the first is 5'-adapter, the second 3'-adapter.\n\n(3) Btrim64 -p adapters.txt -t s_1_sequence.txt -o s_1.out -s s_1.sum -P -3 -Q -v 1 \n    Trim FASTQ file \"s_1_sequence.txt\" using the adapters in \"adapters.txt\",\n    write the output in \"s_1.out\" and detailed trimming information in \"s_1.sum\".\n    Only 3'-adaptor will be used (the 5'-adapter in \"adapters.txt\" are ignored),\n    and the maximum number of errors in 3'-adaptor is set as 1.  No matter whether\n    the adapters are found or not, the read is passed to quality trimming (-P -Q).\n\nYong Kong\nYale University\n\nContact: yong.kong@yale.edu"
+    }
+  ]
+}

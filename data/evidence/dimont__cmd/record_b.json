@@ -1,0 +1,66 @@
+{
+  "case_id": "dimont__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/dimont/cmd/0.1,toolshed/dimont/cmd/0.1",
+    "data": {
+      "name": "dimont",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.1"
+      ],
+      "label": [
+        "Dimont"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "- a universal tool for de-novo motif discovery."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n**Dimont** is a universal tool for de-novo motif discovery. Dimont has successfully been applied to ChIP-seq, ChIP-exo and protein-binding microarray (PBM) data.\n\nInput sequences must be supplied in an annotated FastA format as a file uploaded by the \"Upload File\" task in section \"Get Data\" of Galaxy or generated using the \"Dimont Data Extractor\" tool.\nIn the annotation of each sequence, you need to provide a value that reflects the confidence that this sequence is bound by the factor of interest.\nSuch confidences may be peak statistics (e.g., number of fragments under a peak) for ChIP data or signal intensities for PBM data. In addition, you need to provide an anchor position within the sequence. \nIn case of ChIP data, this anchor position could for instance be the peak summit.\nFor instance, an annotated FastA file for ChIP-exo data comprising sequences of length 100 centered around the peak summit could look like::\n\t\n\t> peak: 50; signal: 515\n\tggccatgtgtatttttttaaatttccac...\n\t> peak: 50; signal: 199\n\tGGTCCCCTGGGAGGATGGGGACGTGCTG...\n\t...\n\nwhere the anchor point is given as 50 for the first two sequences, and the confidence amounts to 515 and 199, respectively.\nThe FastA comment may contain additional annotations of the format ``key1 : value1; key2: value2;...``.\nWe also provide an example_ input file and a Perl script_ for preparing data in the format required by Dimont.\n\nAccordingly, you would need to set the parameter \"Position tag\" to ``peak`` and the parameter \"Value tag\" to ``signal`` for the input file.\n\nFor the standard deviation of the position prior, the initial motif length and the number of pre-optimization runs, we provide default values that worked well in our studies on ChIP and PBM data. \nHowever, you may want adjust these parameters to meet your prior information.\n\nThe parameter \"Markov order of the motif model\" sets the order of the inhomogeneous Markov model used for modeling the motif. If this parameter is set to ``0``, you obtain a position weight matrix (PWM) model. \nIf it is set to ``1``, you obtain a weight array matrix (WAM) model. You can set the order of the motif model to at most ``3``.\n\nThe parameter \"Markov order of the background model\" sets the order of the homogeneous Markov model used for modeling positions not covered by a motif. \nIf this parameter is set to ``-1``, you obtain a uniform distribution, which worked well for ChIP data. For PBM data, orders of up to ``4`` resulted in an increased prediction performance in our case studies. The maximum allowed value is ``5``.\n\nThe parameter \"Weighting factor\" defines the proportion of sequences that you expect to be bound by the targeted factor with high confidence. For ChIP data, the default value of ``0.2`` typically works well. \nFor PBM data, containing a large number of unspecific probes, this parameter should be set to a lower value, e.g. ``0.01``.\n\nThe \"Equivalent sample size\" reflects the strength of the influence of the prior on the model parameters, where higher values smooth out the parameters to a greater extent.\n\nThe parameter \"Delete BSs from profile\" defines if BSs of already discovered motifs should be deleted, i.e., \"blanked out\", from the sequence before searching for futher motifs.\n\nYou can also install this web-application within your local Galaxy server. Instructions can be found at the Dimont_ page of Jstacs. \nThere you can also download a command line version of Dimont.\n\nIf you use Dimont, please cite\n\n \\J. Grau, S. Posch, I. Grosse, and J. Keilwagen. A general approach for discriminative de-novo motif discovery from high-throughput data. *Nucleic Acids Research*, 41(21):e197, 2013.\n\nIf you experience problems using Dimont, please contact_ us.\n\n.. _example: http://www.jstacs.de/downloads/dimont-example.fa\n.. _script: http://www.jstacs.de/index.php/Dimont#Data_preparation\n.. _Dimont: http://jstacs.de/index.php/Dimont\n.. _contact: mailto:grau@informatik.uni-halle.de\n"
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

@@ -1,0 +1,171 @@
+{
+  "case_id": "weeder__cmd",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/weeder/cmd/2.0",
+    "created_at": "2025-04-02T12:52:00.122041",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T19:27:51.059926",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/weeder/cmd/2.0",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "weeder",
+      "type": "cmd",
+      "version": [
+        "2.0"
+      ],
+      "label": [
+        "Weeder"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.beaconlab.it/modtools"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "De novo motif (transcription factor binding sites) discovery in sequences from coregulated genes of a single species. This is a new release rewritten to be faster and optimized for large ChIP-Seq data."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "MoD Tools"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "FASTA",
+          "uri": "http://edamontology.org/format_1929",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Nucleic acid sequence",
+            "uri": "http://edamontology.org/data_2977"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Textual format",
+          "uri": "http://edamontology.org/format_2330",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence motif (nucleic acid)",
+            "uri": "http://edamontology.org/data_2070"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Matrix format",
+          "uri": "http://edamontology.org/format_3033",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Sequence motif (nucleic acid)",
+            "uri": "http://edamontology.org/data_2070"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://159.149.160.51/modtools/",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-3.0",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "ELIXIR-ITA-MILANO",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Giulio Pavesi",
+          "email": "giulio.pavesi@unimi.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "Federico Zambelli",
+          "email": "federico.zambelli@unimi.it",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "\"Sequence sites",
+          "uri": "http://edamontology.org/topic_0160"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Sequence motif discovery",
+          "uri": "http://edamontology.org/operation_0238"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c7a699d3b8acd1a2f9b60a"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/weeder/cmd/2.0"
+  },
+  "evidence": [
+    {
+      "url": "http://www.beaconlab.it/modtools",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:09:43.786795+00:00",
+      "content": ""
+    },
+    {
+      "url": "http://159.149.160.51/modtools/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:10:00.984309+00:00",
+      "error": "fetch failed"
+    }
+  ]
+}

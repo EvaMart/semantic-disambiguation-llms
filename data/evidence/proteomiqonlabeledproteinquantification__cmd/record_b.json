@@ -1,0 +1,66 @@
+{
+  "case_id": "proteomiqonlabeledproteinquantification__cmd",
+  "record": "b",
+  "original_metadata": {
+    "_id": "galaxy_metadata/proteomiqon_labeledproteinquantification/cmd/0.0.1,toolshed/proteomiqon_labeledproteinquantification/cmd/0.0.1",
+    "data": {
+      "name": "proteomiqon_labeledproteinquantification",
+      "type": [
+        "cmd"
+      ],
+      "version": [
+        "0.0.1"
+      ],
+      "label": [
+        "Proteomiqon LabeledProteinQuantification"
+      ],
+      "links": [],
+      "webpage": [],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "galaxy_metadata",
+        "toolshed"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Estimates protein abundances using quantified peptide ions."
+      ],
+      "test": true,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "help",
+          "url": null,
+          "content": "\n    \nWhat It Does\n------------\n**Disclaimer** this tool needs a quantAndProt file, which combines the results from ProteinInference and PSMBasedQuantification.\n\nAfter quantification and protein inference are performed, it is known which peptide originated from which protein, as well as the intensity of each peptide.\nThe information available for each peptide now needs to be aggragated for their proteins.\n\nThis tool performs the aggregation from the peptides to the protein in several steps. \nThe first step for the labeled protein quantification is the aggregation of the differently labeled peptides. Peptides with the same sequence, modifications and \ncharge are aggregated and the ratio between the intensity from the light and heavy version is calculated.\nThe next two aggregation steps are optional. One of them is the aggregation based on charge state. Similarily to the first step, peptides with the same sequence and \nmodifications, but different charge states are being aggregated. \nThe next optional step does the same for peptides with the same sequence, but different modifications. Those steps build upon each other.\nThe last step is the aggregation of all peptides of a protein. The result of each aggregation step is given as a tab separated file.\nThe aggregation is performed according to the given parameters for each step. If an optional aggregation is not performed, the next step takes the result from \nthe prior aggregation. For example, if aggregation by charge and modification are skipped, the protein aggregation gets a collection of peptides, where a peptidesequence can occur with different charge states and modifications.\n\nFurther Reading\n---------------\nAdditional information about the tool can be found in the `documentation <https://csbiology.github.io/ProteomIQon/tools/LabeledProteinQuantification.html>`_.  \n    \n    "
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": []
+}

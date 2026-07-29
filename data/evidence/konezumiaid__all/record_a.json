@@ -1,0 +1,148 @@
+{
+  "case_id": "konezumiaid__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/konezumi-aid/undefined/None",
+    "created_at": "2026-02-23T16:08:42.104712",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T22:05:06.416683",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/konezumi-aid/undefined/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "konezumi-aid",
+      "type": "undefined",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "KOnezumi-AID"
+      ],
+      "links": [],
+      "webpage": [
+        "https://pypi.org/project/KOnezumiAID/"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "KOnezumi-AID is a command-line tool designed for gRNA design in Target-AID mediated genome editing, facilitating the creation of multiplex knockouts by inducing premature termination codons or exon skipping. It supports both mouse and human genomes and offers batch processing capabilities."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [],
+      "license": [],
+      "termsUse": false,
+      "authors": [],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Genetic engineering",
+          "uri": "http://edamontology.org/topic_3912"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Gene transcripts",
+          "uri": "http://edamontology.org/topic_3512"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Transcription factors and regulatory sites",
+          "uri": "http://edamontology.org/topic_0749"
+        }
+      ],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "699c6d7a4393fdfaf890be43"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/konezumi-aid/undefined/None"
+  },
+  "evidence": [
+    {
+      "url": "https://pypi.org/project/KOnezumiAID/",
+      "url_type": "pypi",
+      "retrieved_at": "2026-05-15T00:51:34.268816+00:00",
+      "project_metadata": {
+        "author": "Taki Taito",
+        "author_email": "s2110307@u.tsukuba.ac.jp",
+        "classifiers": [
+          "Intended Audience :: Science/Research",
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: MacOS",
+          "Operating System :: POSIX :: Linux",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.9",
+          "Topic :: Scientific/Engineering :: Bio-Informatics"
+        ],
+        "description": "[![License](https://img.shields.io/badge/License-MIT-9cf.svg)](https://choosealicense.com/licenses/mit/)\n[![DOI](https://zenodo.org/badge/673151657.svg)](https://zenodo.org/badge/latestdoi/673151657)\n![KOnezumi-AID](KOnezumi-AID_logo.png)\n\n**KOnezumi-AID** is the command-line tool to automate the gRNA design for multiplex KO mouse using Target-AID\n\n## Installation\n### Prerequisits\n- Python 3.9 or later\n- Unix-like environment (Linux, macOS, WSL2, etc.)\n\n### Installation🔨\n#### From [Bioconda](https://anaconda.org/bioconda/konezumiaid) (Recommended)  \n```bash\nconda install -c conda-forge -c bioconda konezumiaid\n```\n\n#### From [PyPI](https://libraries.io/pypi/KOnezumiAID):\n```bash\npip install KOnezumiAID\n```\n\n#### Required Packages (Not needed if installed via Bioconda)\n- bedtools  \nFollow the [official instruction](https://bedtools.readthedocs.io/en/latest/content/installation.html)\n\n- bowtie  \nFollow the [official instruction](https://bowtie-bio.sourceforge.net/manual.shtml#:~:text=is%20future%20work.-,Obtaining%20Bowtie,-You%20may%20download)\n\n\n### Input data set (e.g. Mus musculus mm39)\n#### Locus information\n`refFlat.txt.gz` from [UCSC](\nhttps://hgdownload.soe.ucsc.edu/goldenPath/mm39/database/\n)\n\n#### genomic sequence\n`mm39.fa.gz` from [UCSC](\nhttps://hgdownload.soe.ucsc.edu/goldenPath/mm39/bigZips/\n)\n\n#### Download scripts (bash)\n\n```bash\nmkdir -p data\ncurl https://hgdownload.soe.ucsc.edu/goldenPath/mm39/database/refFlat.txt.gz |\n    gzip -dc > data/refFlat.txt\ncurl https://hgdownload.soe.ucsc.edu/goldenPath/mm39/bigZips/mm39.fa.gz |\n    gzip -dc > data/mm39.fa\n```\n\n\n\n## Usage\n### KOnezumi-AID's output   \n- gRNAs to generate PTC (premature termination codon)\n- gRNAs to disrupt splice acceptor site\n- gRNAs to disrupt splice donor site\n\nKOnezumi-AID provides these gRNAs in standerd output and CSV format.   \nThe CSV file is located in `data/output` directory and named as  \n`<gene symbol|transcript name>_ptc_gRNA.csv`  \nor  \n`<gene symbol|transcript name>_splice_gRNA.csv`.\n\n### Create data set for KOnezumi-AID\n\n```text\nkonezumiaid preprocess <your refFlat.txt Path> <your mm39.fa Path>\n```\n\n### Example\n\n```bash\nkonezumiaid preprocess data/refFlat.txt data/mm39.fa\n```\n\n### Search candidate by gene symbol or transcript name (Refseq ID)\n\nKOnezumi-AID accepts a gene symbol or a transcript name.  \n```text\nkonezumiaid <-n|--name> <gene symbol|ranscript name>\n```\n\n#### Search by gene symbol\nYou can obtain the gRNAs that are present in all transcript variants.  \n> [!NOTE]  \n> If the gene has one transcript, the result is the same as searching by the transcript name\n\n#### Search by transcript name\nYou can obtain the transcript's gRNAs and access more information about the gRNAs.  \n- Recommended: whether the gRNA is recommended or not.\n- Target amino acid: the amino acid that the gRNA targets.\n- Exon　index: the index of the exon where the gRNA is located.\n\n> [!NOTE]\n> KOnezumi-AID ignores the minor version of the RefSeq ID (e.g., NM_111111.2 → NM_111111) because the refFlat file does not support version numbers.\n\n### Batch processing\nKOnezumi-AID can process multiple search queries at once using the `batch` command. \nFor this purpose, a CSV or Excel file containing gene symbols or transcript names is required.\n\n```text\nkonezumiaid batch <-f|--file> <gene symbols or transcripts list CSV or Excel file>\n```\n\n> [!NOTE]\n> The CSV or Excel file must follow the format below.\n> - The file should consist of a **single column**.\n> - **No header row is required**. Data should start from the first row.\n> - Each row should contain only **one gene or transcript**.\n>\n> e.g. CSV file\n> ```text\n>Xkr4\n>Rp1\n>Sox17\n>```\n> e.g. Excel file\n> |  |\n> |---|\n> | Xkr4 |\n> | Rp1 |\n> | Sox17 |\n\n### Examples\n#### Search candidate by the gene symbol (gene symbol with multiple transcripts)\n```bash\n$konezumiaid -n Rp1     \nProcessing NM_001370921...\nProcessing NM_001195662...\nProcessing NM_011283...\nList of gRNAs to generate PTC (premature termination codon)\n  Target sequence (20mer + PAM) Target amino acid                                                      link to CRISPRdirect\n0       ACAGTTTGGCGGCGTTCGGGTGG                 Q  https://crispr.dbcls.jp/?userseq=ACAGTTTGGCGGCGTTCGGGTGG&pam=NGG&db=mm39\n1       ACGACACAGCATCACCAGGCTGG                 R  https://crispr.dbcls.jp/?userseq=ACGACACAGCATCACCAGGCTGG&pam=NGG&db=mm39\n2       ACAGGTTATGCAGTGTCCTGTGG                 Q  https://crispr.dbcls.jp/?userseq=ACAGGTTATGCAGTGTCCTGTGG&pam=NGG&db=mm39\n3       CCAGGGCCGAGGGCGCCTGCGGG                 W  https://crispr.dbcls.jp/?userseq=CCAGGGCCGAGGGCGCCTGCGGG&pam=NGG&db=mm39\n4       GCCAGGGCCGAGGGCGCCTGCGG                 W  https://crispr.dbcls.jp/?userseq=GCCAGGGCCGAGGGCGCCTGCGG&pam=NGG&db=mm39\nList of gRNAs to disrupt splice acceptor site\nNo gRNA found.\nList of gRNAs to disrupt splice donor site\nNo gRNA found.\n```\n#### Search candidate by the gene symbol (gene symbol with single transcript)  \n```bash\n$konezumiaid -n Mafa    \nList of gRNAs to generate PTC (premature termination codon)\n  Target sequence (20mer + PAM)  Recommended Target amino acid                                                      link to CRISPRdirect\n0       CTCAGGCCGGGGGCGCCCCGGGG         True               87Q  https://crispr.dbcls.jp/?userseq=CTCAGGCCGGGGGCGCCCCGGGG&pam=NGG&db=mm39\n1       GCTCAGGCCGGGGGCGCCCCGGG         True               87Q  https://crispr.dbcls.jp/?userseq=GCTCAGGCCGGGGGCGCCCCGGG&pam=NGG&db=mm39\n2       CCAGCACCACCTGAACCCCGAGG         True              121Q  https://crispr.dbcls.jp/?userseq=CCAGCACCACCTGAACCCCGAGG&pam=NGG&db=mm39\n3       GGTCAGAGCTTCGCGGGCGGCGG         True              167Q  https://crispr.dbcls.jp/?userseq=GGTCAGAGCTTCGCGGGCGGCGG&pam=NGG&db=mm39\nList of gRNAs to disrupt splice acceptor site\nNo gRNA found.\nList of gRNAs to disrupt splice donor site\nNo gRNA found.\n```\n\n#### Search candidate by the transcript name  \n```bash\n$ konezumiaid -n NM_001370921\nList of gRNAs to generate PTC (premature termination codon)\n   Target sequence (20mer + PAM)  Recommended Target amino acid                                                      link to CRISPRdirect\n0        ACAGTTTGGCGGCGTTCGGGTGG        False               46Q  https://crispr.dbcls.jp/?userseq=ACAGTTTGGCGGCGTTCGGGTGG&pam=NGG&db=mm39\n1        ACGACACAGCATCACCAGGCTGG         True               88R  https://crispr.dbcls.jp/?userseq=ACGACACAGCATCACCAGGCTGG&pam=NGG&db=mm39\n2        ACAGGTTATGCAGTGTCCTGTGG         True              192Q  https://crispr.dbcls.jp/?userseq=ACAGGTTATGCAGTGTCCTGTGG&pam=NGG&db=mm39\n3        ACAACCTGTCCTTCCAGGTAAGG         True              389Q  https://crispr.dbcls.jp/?userseq=ACAACCTGTCCTTCCAGGTAAGG&pam=NGG&db=mm39\n4        ACCAATCAGAACAATCCCACTGG         True              698Q  https://crispr.dbcls.jp/?userseq=ACCAATCAGAACAATCCCACTGG&pam=NGG&db=mm39\n5        ACGAATGTATCTGAGGATTAAGG         True              723R  https://crispr.dbcls.jp/?userseq=ACGAATGTATCTGAGGATTAAGG&pam=NGG&db=mm39\n6        TCAGGCCAATGTCACATTGTGGG         True              861Q  https://crispr.dbcls.jp/?userseq=TCAGGCCAATGTCACATTGTGGG&pam=NGG&db=mm39\n7        CTCAGGCCAATGTCACATTGTGG         True              861Q  https://crispr.dbcls.jp/?userseq=CTCAGGCCAATGTCACATTGTGG&pam=NGG&db=mm39\n8        CCAGGGCCGAGGGCGCCTGCGGG         True              126W  https://crispr.dbcls.jp/?userseq=CCAGGGCCGAGGGCGCCTGCGGG&pam=NGG&db=mm39\n9        GCCAGGGCCGAGGGCGCCTGCGG         True              126W  https://crispr.dbcls.jp/?userseq=GCCAGGGCCGAGGGCGCCTGCGG&pam=NGG&db=mm39\n10       TCCAGTGGGATTGTTCTGATTGG         True              704W  https://crispr.dbcls.jp/?userseq=TCCAGTGGGATTGTTCTGATTGG&pam=NGG&db=mm39\n11       CCAGTACTGGGATTTGTCACTGG         True             1052W  https://crispr.dbcls.jp/?userseq=CCAGTACTGGGATTTGTCACTGG&pam=NGG&db=mm39\nList of gRNAs to disrupt splice acceptor site\n  Target sequence (20mer + PAM)  Exon index                                                      link to CRISPRdirect\n0       ACCTGGGATTGAAAGGAACAAGG          20  https://crispr.dbcls.jp/?userseq=ACCTGGGATTGAAAGGAACAAGG&pam=NGG&db=mm39\n1       TCTGTTGGAGAAAAGCCCCATGG          22  https://crispr.dbcls.jp/?userseq=TCTGTTGGAGAAAAGCCCCATGG&pam=NGG&db=mm39\n2       ACCTGAAGAAAATGGAAAACAGG          23  https://crispr.dbcls.jp/?userseq=ACCTGAAGAAAATGGAAAACAGG&pam=NGG&db=mm39\nList of gRNAs to disrupt splice donor site\n  Target sequence (20mer + PAM)  Exon index                                                      link to CRISPRdirect\n0       TACCTTGCCCAAGTCCATCATGG           8  https://crispr.dbcls.jp/?userseq=TACCTTGCCCAAGTCCATCATGG&pam=NGG&db=mm39\n1       TTACCTCTCACAGGTGAAGATGG          22  https://crispr.dbcls.jp/?userseq=TTACCTCTCACAGGTGAAGATGG&pam=NGG&db=mm39\n```\n\n### Version check\n```bash\n$ konezumiaid <-v|--version>\n```\n\n",
+        "description_content_type": "text/markdown",
+        "downloads": {
+          "last_day": -1,
+          "last_month": -1,
+          "last_week": -1
+        },
+        "home_page": "https://github.com/aki2274/KOnezumi-AID",
+        "license": "MIT",
+        "name": "KOnezumiAID",
+        "package_url": "https://pypi.org/project/KOnezumiAID/",
+        "project_url": "https://pypi.org/project/KOnezumiAID/",
+        "project_urls": {
+          "Homepage": "https://github.com/aki2274/KOnezumi-AID"
+        },
+        "release_url": "https://pypi.org/project/KOnezumiAID/0.3.6.1/",
+        "requires_dist": [
+          "numpy<2.0.0,>=1.26.0",
+          "pandas<3.0.0,>=2.2.2",
+          "primer3-py<3.0.0,>=2.0.1",
+          "regex<2025.0.0,>=2024.11.6"
+        ],
+        "requires_python": "<4.0,>=3.9",
+        "summary": "This is used for automatically designing gRNAs for genome editing by Target-AID.",
+        "version": "0.3.6.1",
+        "yanked": false,
+        "releases": [
+          "0.1.1",
+          "0.1.2",
+          "0.2.1",
+          "0.2.2",
+          "0.3.0",
+          "0.3.1",
+          "0.3.5",
+          "0.3.6.1"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "case_id": "mea__cmd__pair_1",
+  "record": "a",
+  "original_metadata": {
+    "_id": "bioconda_recipes/mea/cmd/0.6.4",
+    "created_at": "2025-04-02T11:36:18.941354",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-03-18T23:40:30.075463",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "bioconda_recipes/mea/cmd/0.6.4",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "mea",
+      "type": "cmd",
+      "version": [
+        "0.6.4"
+      ],
+      "label": [
+        "mea"
+      ],
+      "links": [],
+      "webpage": [
+        "http://www.bioinf.uni-leipzig.de/Software/mea/"
+      ],
+      "download": [
+        "http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz"
+      ],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_code": [
+        "http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz"
+      ],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "bioconda_recipes"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Mea was developed as part of the lab class parameters."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [],
+      "output": [],
+      "documentation": [
+        {
+          "type": "installation_instructions",
+          "url": "https://bioconda.github.io/recipes/mea/README.html",
+          "content": null
+        },
+        {
+          "type": "general",
+          "url": "https://bioconda.github.io/recipes/mea/README.html",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPLv3",
+          "url": null
+        }
+      ],
+      "termsUse": false,
+      "authors": [],
+      "topics": [],
+      "operations": [],
+      "sources_labels": {},
+      "publication": [],
+      "languages": [],
+      "citation": []
+    },
+    "id": "bioconda_recipes/mea/cmd/0.6.4"
+  },
+  "evidence": [
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/mea/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:21:22.265389+00:00",
+      "content": "## Mea - Prediction of maximum expected accuracy RNA secondary structures\nSupplemental material of manuscript \"The Trouble with Long Range Base Pairs in RNA Folding\" by\n_The Students of the Bioinformatics Computer Lab 2013,\n  Fabian Amman,\n  Stephan H. Bernhart,\n  Gero Dose,\n  Jing Qin,\n  Peter F. Stadler, and\n  Sebastian Will_\n__\nSoftware written by\n_Sarah Berkemer and Sebastian Will_\nMea was developed as part of the lab class \"Bioinformatik von RNA- und Proteinstrukturen (Praktikum, Modul 10-202-2208)\".\n\nThe package predicts maximum expected accuracy (MEA) RNA secondary\nstructures from dot plots of RNAs while correcting the score in\ndependence of base pair span. Furthermore, it provides tools to\nevaluate predictions and optimize parameters.\n### Download\nMea is free software (GNU GPL 3).\n\nPlease use the newest release unless you know what you are\ndoing. Older releases are available below for reference.\n[mea-0.6.4 source [tar.gz]](mea-0.6.4.tar.gz)\nVersion 0.6.x adds slide rule and conflicts rule for comparisons to\n   the reference structure; these are turned on by default. 0.6.4\n   corrects major bugs in the structure comparison of 0.6; the\n   prediction itself is unchanged.\nThe package can be\ncompiled and installed in the common autotool's way by\n./configure; make; make install.\n#### Old releases\n[mea-0.5 source [tar.gz]](mea-0.5.tar.gz)\nVersion 0.5 enables comparing two structures w/o folding\n(option --structure). Structure comparison is buggy:(\n[mea-0.4 source [tar.gz]](mea-0.4.tar.gz)\nVersion 0.4 has been used to produce the published results.\n### Mea package tools\n* mea [options] dotplotpredict mea structure from dot plot; control base pair penalty by\n  parameters alpha, beta, gamma, and delta\n* mea_evalevaluate mea prediction in decpendence of parameters, given reference data\n* mea_mix [options] dotplot1 dotplot2predict mea structure by mixing two dot plots; control mixing weights by gamma1 and gamma2\nSince release 0.5 the tool supports the general comparison of a given \"predicted\" structure to a \"reference\" structure by confusion matrix, F1-score, and MCC (Mathew's correlation coefficient.)\nFurthermore, the package allows to compile a library mea-eval-R.so;\nthis lib can be imported into R, where it enables optimizing\nparameters using R functionality.\nPlease call tools with help option to learn more about their parameters. Dot\nplots are generally read from files in ViennaRNA's \"dp.ps\" format."
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mea/README.html",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T19:21:24.396236+00:00",
+      "content": "## Installation\nYou need a conda-compatible package manager\n(currently either\n[pixi](https://pixi.sh)\n,\n[conda](https://docs.conda.io/projects/conda)\n, or\n[micromamba](https://mamba.readthedocs.io)\n)\nand the Bioconda channel already activated (see\n[Usage](../../index.html#bioconda-setup)\n).\nBelow, we show how to install with either pixi or conda (for micromamba and mamba, commands are essentially the same as with conda).\n### Pixi\nWith\n[pixi](https://pixi.sh)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n),\nto install globally, run:\nto add into an existing workspace instead, run:\nIn the latter case, make sure to first add bioconda and conda-forge to the channels considered by the workspace:\npixi\nworkspace\nchannel\nadd\nconda\n-\nforge\npixi\nworkspace\nchannel\nadd\nbioconda\n### Conda\nWith\n[conda](https://conda.io)\ninstalled and the Bioconda channel set up (see\n[Usage](../../index.html#bioconda-setup)\n), to install into an existing and activated environment, run:\nAlternatively, to install into a new environment, run:\nconda\ncreate\n-\nn\nenvname\nmea\nwith\nenvname\nbeing the name of the desired environment.\n### Container\nAlternatively, every Bioconda package is available as a container image for usage with your preferred container runtime.\nFor e.g. docker, run:\ndocker\npull\nquay\n.\nio\n/\nbiocontainers\n/\nmea\n:\n<\ntag\n>\n(see\n[mea/tags](https://quay.io/repository/biocontainers/mea?tab=tags)\nfor valid values for\n<tag>\n).\n### Integrated deployment\nFinally, note that many scientific workflow management systems directly integrate both conda and container based software deployment.\nThus, workflow steps can be often directly annotated to use the package, leading to automatic deployment by the respective workflow management system, thereby improving reproducibility and transparency.\nCheck the documentation of your workflow management system to find out about the integration.\n## Link to this page\nRender an\n<http://bioconda.github.io/recipes/mea/README.html>\nbadge with the following MarkDown:\n[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/mea/README.html)"
+    }
+  ]
+}

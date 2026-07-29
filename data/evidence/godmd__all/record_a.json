@@ -1,0 +1,145 @@
+{
+  "case_id": "godmd__all",
+  "record": "a",
+  "original_metadata": {
+    "_id": "biotools/godmd/web/None",
+    "created_at": "2025-04-02T11:59:07.205357",
+    "created_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "created_logs": "local",
+    "last_updated_at": "2026-04-15T21:47:31.758683",
+    "updated_by": "https://gitlab.bsc.es/None/None/-/commit/None",
+    "updated_logs": null,
+    "source": [
+      {
+        "collection": "alambiqueDev",
+        "id": "biotools/godmd/web/None",
+        "source_url": null
+      }
+    ],
+    "data": {
+      "name": "godmd",
+      "type": "web",
+      "version": [
+        "None"
+      ],
+      "label": [
+        "GOdMD"
+      ],
+      "links": [],
+      "webpage": [
+        "http://mmb.irbbarcelona.org/GOdMD"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "Web portal for determining pathways for conformational transitions in macromolecules based on the use of discrete molecular dynamics and biasing techniques based on a combination of essential dynamics and Maxwell-Demon sampling techniques."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "BioExcel",
+        "ELIXIR-ES"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "PDB",
+          "uri": "http://edamontology.org/format_1476",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Protein structure",
+            "uri": "http://edamontology.org/data_1460"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "",
+          "term": "",
+          "uri": null,
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Structure",
+            "uri": "http://edamontology.org/data_0883"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "http://mmb.irbbarcelona.org/GOdMD/index.php?id=about",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Institute for Research in Biomedicine Barcelona",
+          "email": "adam.hospital@irbbarcelona.org",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular dynamics",
+          "uri": "http://edamontology.org/topic_0176"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Molecular dynamics",
+          "uri": "http://edamontology.org/operation_2476"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        {
+          "$oid": "67c8276b10e2f3aa0b3b729a"
+        },
+        {
+          "$oid": "67c8276c10e2f3aa0b3b729d"
+        }
+      ],
+      "languages": [],
+      "citation": []
+    },
+    "id": "biotools/godmd/web/None"
+  },
+  "evidence": [
+    {
+      "url": "http://mmb.irbbarcelona.org/GOdMD",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:20:44.849391+00:00",
+      "content": ""
+    },
+    {
+      "url": "http://mmb.irbbarcelona.org/GOdMD/index.php?id=about",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T21:20:46.526480+00:00",
+      "content": "# GOdMD Conformational Transitions -- About\n### <http://mmb.irbbarcelona.org/GOdMD/>GOdMD is a new method for determining pathways for conformational transitions in macromolecules based on the use of discrete molecular dynamics and biasing techniques based on a combination of essential dynamics and Maxwell-Demon sampling techniques. The method can work with high efficiency at different levels of resolution, including the atomistic one, and can help to define initial pathways for further exploration by means of more accurate atomistic molecular dynamics simulations.\n[Pedro Sfriso, Adam Hospital, Agustí Emperador, Modesto Orozco.Exploration of Conformational Transition Pathways from Coarse-Grained Simulations.Bioinformatics. (2013) 29(16):1980-6.](http://bioinformatics.oxfordjournals.org/content/early/2013/06/05/bioinformatics.btt324.short&sa=U&ei=JBW3Udr6Esre7AaemIGIBA&ved=0CBgQFjAA&usg=AFQjCNEirsOQsDTL8jR0ciYMqpe7-sqSuQ)\n## Related Molecular Modeling and Bioinformatics Group Servers:\n<http://mmb.irbbarcelona.org/MoDEL/>\nMore than 1700 trajectories of proteins representative of monomeric soluble structures in the protein data bank (PDB) have been obtained by means of state-of-the-art atomistic molecular dynamics simulations in near-physiological conditions. The trajectories and analyses are stored in a large data warehouse, which can be queried for dynamic information on proteins, including interactions. Here, we describe the project and the structure and contents of our database, and provide examples of how it can be used to describe the global flexibility properties of proteins. Basic analyses and trajectories stripped of solvent molecules at a reduced resolution level are available from our web server.\n[Tim Meyer, Marco D'Abramo, Adam Hospital, Manuel Rueda, Carles Ferrer-Costa, Alberto Pérez, Oliver Carrillo, Jordi Camps, Carles Fenollosa, Dmitry Repchevsky, Josep Lluís Gelpí, Modesto Orozco.MoDEL (Molecular Dynamics Extended Library): a database of atomistic molecular dynamics trajectories.Structure. (2010) 18(11), 1399-1409.](http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B6VSR-51F2C49-5&_user=145085&_coverDate=11%2F10%2F2010&_rdoc=1&_fmt=high&_orig=gateway&_origin=gateway&_sort=d&_docanchor=&view=c&_acct=C000012098&_version=1&_urlVersion=0&_userid=145085&md5=cd521846115873701dcd028a34837393&searchtype=a)\n<http://mmb.irbbarcelona.org/FlexServ/>\n**FlexServ**\nis a web-based tool for the analysis of protein flexibility. The server incorporates powerful protocols for the coarse-grained determination of protein dynamics using different versions of Normal Mode Analysis (NMA), Brownian dynamics (BD) and Discrete Dynamics (DMD). It can also analyze user provided trajectories. The server allows a complete analysis of flexibility using a large variety of metrics, including basic geometrical analysis, B-factors, essential dynamics, stiffness analysis, collectivity measures, Lindemann's indexes, residue correlation, chain-correlations, dynamic domain determination, hinge point detections, etc. Data is presented through a web interface as plain text, 2D and 3D graphics.\n[Jordi Camps, Oliver Carrillo, Agustí Emperador, Laura Orellana, Adam Hospital, Manuel Rueda, Damjan Cicin-Sain, Marco D'Abramo, Josep Lluís Gelpí, Modesto Orozco.FlexServ: An integrated tool for the analysis of protein flexibility.Bioinformatics. (2009) 25(13), 1709-1710.](http://bioinformatics.oxfordjournals.org/content/25/13/1709.long)\n<http://mmb.irbbarcelona.org/MDWeb/>\n**MDWeb and MDMoby**\nconstitute a web-based platform to help access to molecular dynamics (MD) in the standard and high-throughput regime. The platform provides tools to prepare systems from PDB structures mimicking the procedures followed by human experts. It provides inputs and can send simulations for three of the most popular MD packages (Amber, NAMD and Gromacs). Tools for analysis of trajectories, either provided by the user or retrieved from our MoDEL database (http://mmb.irbbarcelona.org/MoDEL) are also incorporated. The platform has two ways of access, a set of web-services based on the BioMoby framework (MDMoby), programmatically accessible and a web portal (MDWeb).\n[Adam Hospital, Pau Andrio, Carles Fenollosa, Damjan Cicin-Sain, Modesto Orozco and Josep Lluís Gelpí.MDWeb and MDMoby: an integrated web-based platform for molecular dynamics simulations.Bioinformatics. (2012) 28(9), 1278-1279.](http://bioinformatics.oxfordjournals.org/content/28/9/1278.long)\n<http://mmb.irbbarcelona.org/NAFlex/>\n**NAFlex**\nis a web-tool for the analysis of flexibility of nucleic acids, both isolated and protein-bound. NAFlex allows the user to incorporate structures from the Protein Data Bank, filling gaps and removing structural inconsistencies if any. It also allows to build canonical (average or sequence-adapted) nucleic acid structures using a variety of predefined internal libraries and to create specific nucleic acids conformations. NAFlex: Nucleic Acids Flexibility NAFlex offers a variety of methods to explore nucleic acids flexibility, from a colour-less worm-like chain model to a base-pair resolution elastic model of flexibility and even atomistic molecular dynamics (MD) simulation. Within the MD-framework NAFlex uses the MDWeb platform to perform all the set-up of the simulation (structural validation and correction, solvation, minimization, thermalization, pre-equilibration, and equilibration) following well-tested procedures. Simulations can be prepared to launch GROMACS, NAMD or AMBER calculations with any of the commonly used force-fields and solvent models. Trajectories, obtained either in situ or provided by the user, can be visualized and analyzed using a large number of tools, including helical analysis, principal component analysis, local and global stiffness, energy decomposition and NMR-observable predictions. The website is free and open to all users and there are no login requirements.\n[Adam Hospital, Ignacio Faustino, Rosana Collepardo-Guevara, Carlos González, Josep Lluís Gelpí, Modesto Orozco.NAFlex: A web server for the study of nucleic acid flexibility.Nucleic Acids Research. (2013) Advance Access.](http://nar.oxfordjournals.org/content/early/2013/05/17/nar.gkt378.full)\n<http://mmb.irbbarcelona.org/MDdMD/>\n**MDdMD**\nis a new method for determining pathways for conformational transitions in macromolecules based on the use of discrete molecular dynamics and biasing techniques based on a combination of essential dynamics and Maxwell-Demon sampling techniques. The method can work with high efficiency at different levels of resolution, including the atomistic one, and can help to define initial pathways for further exploration by means of more accurate atomistic molecular dynamics simulations.\n[Pedro Sfriso, Agusti Emperador, Laura Orellana, Adam Hospital, Josep Lluis Gelpi and Modesto Orozco.Finding conformational pathways from discrete molecular dynamics simulations.J. Chem. Theory Comput., 2012, 8(11): 4707-4718.](http://pubs.acs.org/doi/abs/10.1021/ct300494q)"
+    }
+  ]
+}

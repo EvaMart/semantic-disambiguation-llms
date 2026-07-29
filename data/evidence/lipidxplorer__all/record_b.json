@@ -1,0 +1,185 @@
+{
+  "case_id": "lipidxplorer__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "biotools/lipidxplorer/app/1.2.8,biotools/lipidxplorer/app/1.2.8.1,biotools/lipidxplorer/app/1.2.9",
+    "data": {
+      "name": "lipidxplorer",
+      "type": [
+        "app"
+      ],
+      "version": [
+        "1.2.8.1",
+        "1.2.9",
+        "1.2.8"
+      ],
+      "label": [
+        "LipidXplorer"
+      ],
+      "links": [],
+      "webpage": [
+        "https://lifs-tools.org/lipidxplorer"
+      ],
+      "download": [],
+      "repository": [],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "LipidXplorer is a software that supports the quantitative characterization of complex lipidomes by interpreting large datasets of shotgun mass spectra."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [],
+      "contribution_policy": false,
+      "tags": [
+        "LIFS",
+        "de.NBI",
+        "BioInfra.Prot"
+      ],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "dta",
+          "uri": "http://edamontology.org/format_3652",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzXML",
+          "uri": "http://edamontology.org/format_3654",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "mzML",
+          "uri": "http://edamontology.org/format_3244",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "xlsx",
+          "uri": "http://edamontology.org/format_3620",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Mass spectrometry data",
+            "uri": "http://edamontology.org/data_2536"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "general",
+          "url": "https://lifs-tools.org/wiki/index.php/LipidXplorer_Documentation",
+          "content": null
+        }
+      ],
+      "license": [],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Organization",
+          "name": "BioInfra.Prot",
+          "email": null,
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": null,
+          "email": "dominik.kopczynski@univie.ac.at",
+          "maintainer": false,
+          "url": "http://groups.google.com/group/lipidxplorer-discussion-group",
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Lipids",
+          "uri": "http://edamontology.org/topic_0153"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Metabolomics",
+          "uri": "http://edamontology.org/topic_3172"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Deisotoping",
+          "uri": "http://edamontology.org/operation_3629"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Mass spectrum visualisation",
+          "uri": "http://edamontology.org/operation_3694"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Natural product identification",
+          "uri": "http://edamontology.org/operation_3803"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67c8285610e2f3aa0b3b7b40"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": []
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://lifs-tools.org/lipidxplorer",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:33:18.813551+00:00",
+      "content": "December 11, 2019\n**Citing LipidXplorer**\nIf you use this software release in your own work, please cite it with the following DOI:\n<https://doi.org/10.5281/zenodo.3570469>\nPlease reference LipidXplorer in general by citing the following publications:\n_Herzog R, Schuhmann K, Schwudke D, Sampaio JL, Bornstein SR, Schroeder M, et al. (2012) LipidXplorer: A Software for Consensual Cross-Platform Lipidomics. PLoS ONE 7(1): e29851._\n[https://doi.org/10.1371/journal.pone.0029851](https://doi.org/10.1371/journal.pone.0029851)\n_Herzog R, Schwudke D, Schuhmann K, Sampaio JL, Bornstein SR, Schroeder M, Shevchenko A (2011) A novel informatics concept for high-throughput shotgun lipidomics based on the molecular fragmentation query language. Genome Biol. 2011;12(1):R8._\n[https://doi.org/10.1186/gb-2011-12-1-r8](https://doi.org/10.1186/gb-2011-12-1-r8)\nAdditionally, if you are using a particular version of LipidXplorer, from version 1.2.8 onwards, each release has a citable\n[DOI for LipidXplorer@Zenodo.](https://zenodo.org/search?page=1&size=20&q=lipidxplorer)\n**Bugfix Release**\nFadi Al Machot, Nils Hoffmann, Jacobo Miranda Ackerman and Dominik Schwudke\n**Aim:**\nThis release fixes\n[issue #25](https://gitlab.isas.de/lifs-public/lipidxplorer/issues/25)\n, which prevented users from adding or deleting custom configurations in the import settings dialog. It also adds logging output to the console window concerning the effective time range used for scan filtering.\n**Download:**\n**[v1.2.8.1 for Windows](/releases/lipidxplorer/1.2.8.1/LipidXplorer-1.2.8.1.zip)**\n**[v1.2.8.1 benchmark data](/releases/lipidxplorer/1.2.8/LipidXplorer-1.2.8-benchmark-data.zip)**\n[Read more: Release Note: LipidXplorer 1.2.8.1](/tools/lipidxplorer/release-note-lipidxplorer-1-2-8-1.html)"
+    },
+    {
+      "url": "https://lifs-tools.org/wiki/index.php/LipidXplorer_Documentation",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T23:33:21.219589+00:00",
+      "content": "**Cookies:**\nThis website uses first-party cookies for anonymized tracking with Matomo to collect anonymized usage statistics. By clicking on 'Accept', you are agreeing to the use of our site cookies and anonymized tracking with Matomo. By clicking on 'Deny', you are disabling tracking cookies. To find out more, please consult our\n[privacy policy.](https://lifs-tools.org/further-information.html)\nAccept\nDeny"
+    }
+  ]
+}

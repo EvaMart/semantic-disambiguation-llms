@@ -1,0 +1,637 @@
+{
+  "case_id": "polystest__all",
+  "record": "b",
+  "original_metadata": {
+    "_id": "bioconductor/polystest/lib/1.1.0,bioconductor/polystest/lib/1.5.2,biotools/polystest/web/None,github/PolySTest/None/None",
+    "data": {
+      "name": "polystest",
+      "type": [
+        "lib",
+        "web"
+      ],
+      "version": [
+        "1.1.0",
+        "None",
+        "1.5.2"
+      ],
+      "label": [
+        "PolySTest"
+      ],
+      "links": [],
+      "webpage": [
+        "https://github.com/computproteomics/PolySTest",
+        "http://computproteomics.bmb.sdu.dk/app_direct/PolySTest",
+        "https://computproteomics.bmb.sdu.dk/app_direct/PolySTest/"
+      ],
+      "download": [],
+      "repository": [
+        {
+          "url": "https://git.bioconductor.org/packages/PolySTest",
+          "kind": "bioconductor",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        },
+        {
+          "url": "https://github.com/computproteomics/PolySTest",
+          "kind": "github",
+          "source_hasAnonymousAccess": null,
+          "source_isDownloadRegistered": null,
+          "source_isFree": null,
+          "source_isRepoAccessible": null
+        }
+      ],
+      "operating_system": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "source_code": [],
+      "https": false,
+      "ssl": false,
+      "operational": false,
+      "bioschemas": false,
+      "source": [
+        "biotools",
+        "bioconductor",
+        "github"
+      ],
+      "edam_topics": [],
+      "edam_operations": [],
+      "description": [
+        "PolySTest: Statistical testing with missing values.",
+        "Robust statistical testing of quantitative proteomics data. The tool comprises and combines different tests and includes a new method for combined statistics of quantitative and missing values.",
+        "The complexity of high-throughput quantitative omics experiments often leads to low replicates numbers and many missing values. We implemented a new test to simultaneously consider missing values and quantitative changes, which we combined with well-performing statistical tests for high confidence detection of differentially regulated features. The package contains functions to run the test and to visualize the results."
+      ],
+      "test": false,
+      "inst_instr": false,
+      "dependencies": [
+        "UpSetR (>= 1.4.0)",
+        "SummarizedExperiment (>= 1.20.0)",
+        "circlize (>= 0.4.12)",
+        "parallel (>= 4.1.0)",
+        "limma (>= 3.61.3)",
+        "plotly (>= 4.9.4)",
+        "gplots (>= 3.1.1)",
+        "graphics (>= 4.1.0)",
+        "grDevices (>= 4.1.0)",
+        "shiny (>= 1.5.0)",
+        "matrixStats (>= 0.57.0)",
+        "knitr (>= 1.33)",
+        "qvalue (>= 2.22.0)",
+        "stats (>= 4.1.0)",
+        "S4Vectors (>= 0.30.0)",
+        "R (>= 4.4.0)",
+        "heatmaply (>= 1.1.1)",
+        "utils (>= 4.1.0)",
+        "fdrtool (>= 1.2.15)"
+      ],
+      "contribution_policy": false,
+      "tags": [],
+      "input": [
+        {
+          "vocabulary": "EDAM",
+          "term": "DSV",
+          "uri": "http://edamontology.org/format_3751",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Expression data",
+            "uri": "http://edamontology.org/data_2603"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Expression data",
+            "uri": "http://edamontology.org/data_2603"
+          }
+        }
+      ],
+      "output": [
+        {
+          "vocabulary": "EDAM",
+          "term": "CSV",
+          "uri": "http://edamontology.org/format_3752",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Q-value",
+            "uri": "http://edamontology.org/data_3932"
+          }
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "SVG",
+          "uri": "http://edamontology.org/format_3604",
+          "datatype": {
+            "vocabulary": "EDAM",
+            "term": "Heat map",
+            "uri": "http://edamontology.org/data_1636"
+          }
+        }
+      ],
+      "documentation": [
+        {
+          "type": "readme",
+          "url": "https://github.com/computproteomics/PolySTest/blob/main/README.md",
+          "content": null
+        }
+      ],
+      "license": [
+        {
+          "name": "GPL-2",
+          "url": null
+        },
+        {
+          "name": "GPL-2.0",
+          "url": null
+        },
+        {
+          "name": "GNU General Public License v2.0",
+          "url": "http://choosealicense.com/licenses/gpl-2.0/"
+        }
+      ],
+      "termsUse": false,
+      "authors": [
+        {
+          "type": "Person",
+          "name": "Veit Schwämmle",
+          "email": "veits@bmb.sdu.dk",
+          "maintainer": false,
+          "url": null,
+          "orcid": "https://orcid.org/0000-0002-9708-6722"
+        },
+        {
+          "type": "Person",
+          "name": "A Wokaty",
+          "email": "andres.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        },
+        {
+          "type": "Person",
+          "name": "J Wokaty",
+          "email": "jennifer.wokaty@sph.cuny.edu",
+          "maintainer": false,
+          "url": null,
+          "orcid": null
+        }
+      ],
+      "topics": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics",
+          "uri": "http://edamontology.org/topic_0121"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Proteomics experiment",
+          "uri": "http://edamontology.org/topic_3520"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistics and probability",
+          "uri": "http://edamontology.org/topic_2269"
+        },
+        {
+          "vocabulary": "",
+          "term": "csv",
+          "uri": "https://github.com/topics/csv"
+        },
+        {
+          "vocabulary": "",
+          "term": "dsv",
+          "uri": "https://github.com/topics/dsv"
+        },
+        {
+          "vocabulary": "",
+          "term": "gene-expression-profile",
+          "uri": "https://github.com/topics/gene-expression-profile"
+        },
+        {
+          "vocabulary": "",
+          "term": "heat-map",
+          "uri": "https://github.com/topics/heat-map"
+        },
+        {
+          "vocabulary": "",
+          "term": "histogram",
+          "uri": "https://github.com/topics/histogram"
+        },
+        {
+          "vocabulary": "",
+          "term": "p-value",
+          "uri": "https://github.com/topics/p-value"
+        },
+        {
+          "vocabulary": "",
+          "term": "proteomics",
+          "uri": "https://github.com/topics/proteomics"
+        },
+        {
+          "vocabulary": "",
+          "term": "q-value",
+          "uri": "https://github.com/topics/q-value"
+        },
+        {
+          "vocabulary": "",
+          "term": "statistical-modelling",
+          "uri": "https://github.com/topics/statistical-modelling"
+        },
+        {
+          "vocabulary": "",
+          "term": "statistics-and-probability",
+          "uri": "https://github.com/topics/statistics-and-probability"
+        },
+        {
+          "vocabulary": "",
+          "term": "svg",
+          "uri": "https://github.com/topics/svg"
+        },
+        {
+          "vocabulary": "",
+          "term": "differential-protein-expression-profiling",
+          "uri": "https://github.com/topics/differential-protein-expression-profiling"
+        },
+        {
+          "vocabulary": "",
+          "term": "expression-data",
+          "uri": "https://github.com/topics/expression-data"
+        },
+        {
+          "vocabulary": "",
+          "term": "proteomics-experiment",
+          "uri": "https://github.com/topics/proteomics-experiment"
+        }
+      ],
+      "operations": [
+        {
+          "vocabulary": "EDAM",
+          "term": "Statistical modelling",
+          "uri": "http://edamontology.org/operation_3664"
+        },
+        {
+          "vocabulary": "EDAM",
+          "term": "Differential protein expression profiling",
+          "uri": "http://edamontology.org/operation_3741"
+        }
+      ],
+      "sources_labels": {},
+      "publication": [
+        "67e2dcbbac7ee6cb57891329"
+      ],
+      "languages": [],
+      "citation": [],
+      "other_names": [
+        "PolySTest"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/computproteomics/PolySTest",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:11:17.061845+00:00",
+      "repo_metadata": {
+        "id": 769216930,
+        "node_id": "R_kgDOLdlRog",
+        "name": "PolySTest",
+        "full_name": "computproteomics/PolySTest",
+        "private": false,
+        "owner": {
+          "login": "computproteomics",
+          "id": 158178001,
+          "node_id": "O_kgDOCW2a0Q",
+          "avatar_url": "https://avatars.githubusercontent.com/u/158178001?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/computproteomics",
+          "html_url": "https://github.com/computproteomics",
+          "followers_url": "https://api.github.com/users/computproteomics/followers",
+          "following_url": "https://api.github.com/users/computproteomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/computproteomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/computproteomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/computproteomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/computproteomics/orgs",
+          "repos_url": "https://api.github.com/users/computproteomics/repos",
+          "events_url": "https://api.github.com/users/computproteomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/computproteomics/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/computproteomics/PolySTest",
+        "description": "PolySTest: Statistical testing with missing values",
+        "fork": false,
+        "url": "https://api.github.com/repos/computproteomics/PolySTest",
+        "forks_url": "https://api.github.com/repos/computproteomics/PolySTest/forks",
+        "keys_url": "https://api.github.com/repos/computproteomics/PolySTest/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/computproteomics/PolySTest/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/computproteomics/PolySTest/teams",
+        "hooks_url": "https://api.github.com/repos/computproteomics/PolySTest/hooks",
+        "issue_events_url": "https://api.github.com/repos/computproteomics/PolySTest/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/computproteomics/PolySTest/events",
+        "assignees_url": "https://api.github.com/repos/computproteomics/PolySTest/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/computproteomics/PolySTest/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/computproteomics/PolySTest/tags",
+        "blobs_url": "https://api.github.com/repos/computproteomics/PolySTest/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/computproteomics/PolySTest/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/computproteomics/PolySTest/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/computproteomics/PolySTest/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/computproteomics/PolySTest/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/computproteomics/PolySTest/languages",
+        "stargazers_url": "https://api.github.com/repos/computproteomics/PolySTest/stargazers",
+        "contributors_url": "https://api.github.com/repos/computproteomics/PolySTest/contributors",
+        "subscribers_url": "https://api.github.com/repos/computproteomics/PolySTest/subscribers",
+        "subscription_url": "https://api.github.com/repos/computproteomics/PolySTest/subscription",
+        "commits_url": "https://api.github.com/repos/computproteomics/PolySTest/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/computproteomics/PolySTest/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/computproteomics/PolySTest/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/computproteomics/PolySTest/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/computproteomics/PolySTest/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/computproteomics/PolySTest/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/computproteomics/PolySTest/merges",
+        "archive_url": "https://api.github.com/repos/computproteomics/PolySTest/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/computproteomics/PolySTest/downloads",
+        "issues_url": "https://api.github.com/repos/computproteomics/PolySTest/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/computproteomics/PolySTest/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/computproteomics/PolySTest/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/computproteomics/PolySTest/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/computproteomics/PolySTest/labels{/name}",
+        "releases_url": "https://api.github.com/repos/computproteomics/PolySTest/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/computproteomics/PolySTest/deployments",
+        "created_at": "2024-03-08T15:27:21Z",
+        "updated_at": "2026-03-17T06:31:57Z",
+        "pushed_at": "2026-04-29T09:03:03Z",
+        "git_url": "git://github.com/computproteomics/PolySTest.git",
+        "ssh_url": "git@github.com:computproteomics/PolySTest.git",
+        "clone_url": "https://github.com/computproteomics/PolySTest.git",
+        "svn_url": "https://github.com/computproteomics/PolySTest",
+        "homepage": "https://computproteomics.bmb.sdu.dk/app_direct/PolySTest/",
+        "size": 4698,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "gpl-2.0",
+          "name": "GNU General Public License v2.0",
+          "spdx_id": "GPL-2.0",
+          "url": "https://api.github.com/licenses/gpl-2.0",
+          "node_id": "MDc6TGljZW5zZTg="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "csv",
+          "differential-protein-expression-profiling",
+          "dsv",
+          "expression-data",
+          "gene-expression-profile",
+          "heat-map",
+          "histogram",
+          "p-value",
+          "proteomics",
+          "proteomics-experiment",
+          "q-value",
+          "statistical-modelling",
+          "statistics-and-probability",
+          "svg"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 1,
+        "watchers": 0,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "computproteomics",
+          "id": 158178001,
+          "node_id": "O_kgDOCW2a0Q",
+          "avatar_url": "https://avatars.githubusercontent.com/u/158178001?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/computproteomics",
+          "html_url": "https://github.com/computproteomics",
+          "followers_url": "https://api.github.com/users/computproteomics/followers",
+          "following_url": "https://api.github.com/users/computproteomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/computproteomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/computproteomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/computproteomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/computproteomics/orgs",
+          "repos_url": "https://api.github.com/users/computproteomics/repos",
+          "events_url": "https://api.github.com/users/computproteomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/computproteomics/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 1,
+        "subscribers_count": 2
+      },
+      "readme_content": "[![Conda Version](https://img.shields.io/conda/v/bioconda/polystest.svg?style=flat-square)](https://anaconda.org/bioconda/polystest)\n[![bio.tools](https://img.shields.io/badge/bio.tools-PolySTest-005472)](https://bio.tools/polystest)\n\n\n**Welcome to the repository of PolySTest**\ndeveloped at the [Protein Research Group](http://www.sdu.dk/en/Om_SDU/Institutter_centre/Bmb_biokemi_og_molekylaer_biologi/Forskning/Forskningsgrupper/Protein.aspx)  \nDepartment of Biochemistry and Molecular Biology  \n[University of Southern Denmark](http://www.sdu.dk)  \n\n## Citation\nWhen using PolySTest, please cite our paper:  \nVeit Schwämmle, Christina E Hagensen, Adelina Rogowska-Wrzesinska, and Ole N. Jensen, doi: https://doi.org/10.1074/mcp.RA119.001777\n\nPolySTest can be run as shiny app on our server or using the docker version of the tool to avoid installation issues and computational bottlenecks.\n\nA command-line version is available to run PolySTest as workflow component (see below).\n\n## Shiny app\n\n### Web service\n\nYou can use our web server http://computproteomics.bmb.sdu.dk:\n\nhttp://computproteomics.bmb.sdu.dk/Apps/PolySTest\n\nBe aware that the tool does allow only one user to run the background R calculations at a time. Therefore the app might become temporarily irresponsive. However, multiple sessions are separated and your data won't be shared between sessions or overwritten. \n\n### Implementation on own computer\n\nThe easiest option is to use the docker image or as bioconda package.\n\n#### Docker\n\n`docker pull veitveit/polystest`\n\n`docker run -t -i -p 3838:3838 veitveit/polystest`\n\nand access the shiny app through http://localhost:3838\n\n#### Bioconda\n\nInstall the package\n\n`conda install -c bioconda polystest`\n\n`run_app.sh`\n\nand access the shiny app through http://localhost:3838\n\n\n### Installation\nDownload the files from this repository\n\nInstall the following R libraries in R:\n`library(BiocManager)\n BiocManager::install(c('matrixStats','fdrtool','parallel','qvalue','circlize','DT','UpSetR','heatmaply','gplots','shinyBS','shinydashboard','limma'),ask=F)`\n\nYou can run the shiny app from the server.R or ui.R files using [Rstudio](http://rstudio.com) or run the app on a [shiny-server](https://www.rstudio.com/products/shiny/shiny-server/)\n\nAlternatively, just (in Linux) call the script `run_app.sh` and access the app through  http://localhost:3838\n\n*Be aware that you need to have all files and all necessary R libraries described in the Installation*\n\n\n### Build and use Docker image\nA Dockerfile has been created on the basis of an OpenSuse distribution. Copy the repository to a folder and carry out the following command to build the images (takes a while)\n\n`docker build -t veitveit/polystest .`\n\nYou can run the image by\n\n`docker run -t -i -p 3838:3838 veitveit/polystest`\n\nand access the server through http://localhost:3838\n\n## Command-line version\nYou can run PolySTest via the file _runPolySTestCLI.R_. You need to specify a parameter file (yaml) to set parameters and the input file. See _polystest.yml_ for an example and extensive description of the parameters\n\n### Installation\nThe command-line version comes with all version of PolySTest.\n\n\n## Contact\nFor software issues and general questions, please submit an issue.\n\n## License\nGPL-2 or higher\n"
+    },
+    {
+      "url": "http://computproteomics.bmb.sdu.dk/app_direct/PolySTest",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:11:21.487632+00:00",
+      "content": "This figure compares the number of regulated features for all statistical tests across comparisons.\n                                This applies the given thresholds for FDR and log-ratios above. Here, you can compare overlap between\n                                performance and between conditions.\n[Download as pdf]()"
+    },
+    {
+      "url": "https://computproteomics.bmb.sdu.dk/app_direct/PolySTest/",
+      "url_type": "generic",
+      "retrieved_at": "2026-05-14T22:11:29.464858+00:00",
+      "content": "This figure compares the number of regulated features for all statistical tests across comparisons.\n                                This applies the given thresholds for FDR and log-ratios above. Here, you can compare overlap between\n                                performance and between conditions.\n[Download as pdf]()"
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/PolySTest",
+      "url_type": "bioconductor_git",
+      "retrieved_at": "2026-05-14T22:11:35.538064+00:00"
+    },
+    {
+      "url": "https://github.com/computproteomics/PolySTest/blob/main/README.md",
+      "url_type": "github",
+      "retrieved_at": "2026-05-14T22:11:36.681184+00:00",
+      "repo_metadata": {
+        "id": 769216930,
+        "node_id": "R_kgDOLdlRog",
+        "name": "PolySTest",
+        "full_name": "computproteomics/PolySTest",
+        "private": false,
+        "owner": {
+          "login": "computproteomics",
+          "id": 158178001,
+          "node_id": "O_kgDOCW2a0Q",
+          "avatar_url": "https://avatars.githubusercontent.com/u/158178001?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/computproteomics",
+          "html_url": "https://github.com/computproteomics",
+          "followers_url": "https://api.github.com/users/computproteomics/followers",
+          "following_url": "https://api.github.com/users/computproteomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/computproteomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/computproteomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/computproteomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/computproteomics/orgs",
+          "repos_url": "https://api.github.com/users/computproteomics/repos",
+          "events_url": "https://api.github.com/users/computproteomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/computproteomics/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/computproteomics/PolySTest",
+        "description": "PolySTest: Statistical testing with missing values",
+        "fork": false,
+        "url": "https://api.github.com/repos/computproteomics/PolySTest",
+        "forks_url": "https://api.github.com/repos/computproteomics/PolySTest/forks",
+        "keys_url": "https://api.github.com/repos/computproteomics/PolySTest/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/computproteomics/PolySTest/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/computproteomics/PolySTest/teams",
+        "hooks_url": "https://api.github.com/repos/computproteomics/PolySTest/hooks",
+        "issue_events_url": "https://api.github.com/repos/computproteomics/PolySTest/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/computproteomics/PolySTest/events",
+        "assignees_url": "https://api.github.com/repos/computproteomics/PolySTest/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/computproteomics/PolySTest/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/computproteomics/PolySTest/tags",
+        "blobs_url": "https://api.github.com/repos/computproteomics/PolySTest/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/computproteomics/PolySTest/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/computproteomics/PolySTest/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/computproteomics/PolySTest/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/computproteomics/PolySTest/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/computproteomics/PolySTest/languages",
+        "stargazers_url": "https://api.github.com/repos/computproteomics/PolySTest/stargazers",
+        "contributors_url": "https://api.github.com/repos/computproteomics/PolySTest/contributors",
+        "subscribers_url": "https://api.github.com/repos/computproteomics/PolySTest/subscribers",
+        "subscription_url": "https://api.github.com/repos/computproteomics/PolySTest/subscription",
+        "commits_url": "https://api.github.com/repos/computproteomics/PolySTest/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/computproteomics/PolySTest/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/computproteomics/PolySTest/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/computproteomics/PolySTest/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/computproteomics/PolySTest/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/computproteomics/PolySTest/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/computproteomics/PolySTest/merges",
+        "archive_url": "https://api.github.com/repos/computproteomics/PolySTest/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/computproteomics/PolySTest/downloads",
+        "issues_url": "https://api.github.com/repos/computproteomics/PolySTest/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/computproteomics/PolySTest/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/computproteomics/PolySTest/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/computproteomics/PolySTest/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/computproteomics/PolySTest/labels{/name}",
+        "releases_url": "https://api.github.com/repos/computproteomics/PolySTest/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/computproteomics/PolySTest/deployments",
+        "created_at": "2024-03-08T15:27:21Z",
+        "updated_at": "2026-03-17T06:31:57Z",
+        "pushed_at": "2026-04-29T09:03:03Z",
+        "git_url": "git://github.com/computproteomics/PolySTest.git",
+        "ssh_url": "git@github.com:computproteomics/PolySTest.git",
+        "clone_url": "https://github.com/computproteomics/PolySTest.git",
+        "svn_url": "https://github.com/computproteomics/PolySTest",
+        "homepage": "https://computproteomics.bmb.sdu.dk/app_direct/PolySTest/",
+        "size": 4698,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "R",
+        "has_issues": true,
+        "has_projects": true,
+        "has_downloads": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 1,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 1,
+        "license": {
+          "key": "gpl-2.0",
+          "name": "GNU General Public License v2.0",
+          "spdx_id": "GPL-2.0",
+          "url": "https://api.github.com/licenses/gpl-2.0",
+          "node_id": "MDc6TGljZW5zZTg="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "csv",
+          "differential-protein-expression-profiling",
+          "dsv",
+          "expression-data",
+          "gene-expression-profile",
+          "heat-map",
+          "histogram",
+          "p-value",
+          "proteomics",
+          "proteomics-experiment",
+          "q-value",
+          "statistical-modelling",
+          "statistics-and-probability",
+          "svg"
+        ],
+        "visibility": "public",
+        "forks": 1,
+        "open_issues": 1,
+        "watchers": 0,
+        "default_branch": "main",
+        "permissions": {
+          "admin": false,
+          "maintain": false,
+          "push": false,
+          "triage": false,
+          "pull": true
+        },
+        "temp_clone_token": "",
+        "custom_properties": {},
+        "organization": {
+          "login": "computproteomics",
+          "id": 158178001,
+          "node_id": "O_kgDOCW2a0Q",
+          "avatar_url": "https://avatars.githubusercontent.com/u/158178001?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/computproteomics",
+          "html_url": "https://github.com/computproteomics",
+          "followers_url": "https://api.github.com/users/computproteomics/followers",
+          "following_url": "https://api.github.com/users/computproteomics/following{/other_user}",
+          "gists_url": "https://api.github.com/users/computproteomics/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/computproteomics/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/computproteomics/subscriptions",
+          "organizations_url": "https://api.github.com/users/computproteomics/orgs",
+          "repos_url": "https://api.github.com/users/computproteomics/repos",
+          "events_url": "https://api.github.com/users/computproteomics/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/computproteomics/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "network_count": 1,
+        "subscribers_count": 2
+      },
+      "readme_content": "[![Conda Version](https://img.shields.io/conda/v/bioconda/polystest.svg?style=flat-square)](https://anaconda.org/bioconda/polystest)\n[![bio.tools](https://img.shields.io/badge/bio.tools-PolySTest-005472)](https://bio.tools/polystest)\n\n\n**Welcome to the repository of PolySTest**\ndeveloped at the [Protein Research Group](http://www.sdu.dk/en/Om_SDU/Institutter_centre/Bmb_biokemi_og_molekylaer_biologi/Forskning/Forskningsgrupper/Protein.aspx)  \nDepartment of Biochemistry and Molecular Biology  \n[University of Southern Denmark](http://www.sdu.dk)  \n\n## Citation\nWhen using PolySTest, please cite our paper:  \nVeit Schwämmle, Christina E Hagensen, Adelina Rogowska-Wrzesinska, and Ole N. Jensen, doi: https://doi.org/10.1074/mcp.RA119.001777\n\nPolySTest can be run as shiny app on our server or using the docker version of the tool to avoid installation issues and computational bottlenecks.\n\nA command-line version is available to run PolySTest as workflow component (see below).\n\n## Shiny app\n\n### Web service\n\nYou can use our web server http://computproteomics.bmb.sdu.dk:\n\nhttp://computproteomics.bmb.sdu.dk/Apps/PolySTest\n\nBe aware that the tool does allow only one user to run the background R calculations at a time. Therefore the app might become temporarily irresponsive. However, multiple sessions are separated and your data won't be shared between sessions or overwritten. \n\n### Implementation on own computer\n\nThe easiest option is to use the docker image or as bioconda package.\n\n#### Docker\n\n`docker pull veitveit/polystest`\n\n`docker run -t -i -p 3838:3838 veitveit/polystest`\n\nand access the shiny app through http://localhost:3838\n\n#### Bioconda\n\nInstall the package\n\n`conda install -c bioconda polystest`\n\n`run_app.sh`\n\nand access the shiny app through http://localhost:3838\n\n\n### Installation\nDownload the files from this repository\n\nInstall the following R libraries in R:\n`library(BiocManager)\n BiocManager::install(c('matrixStats','fdrtool','parallel','qvalue','circlize','DT','UpSetR','heatmaply','gplots','shinyBS','shinydashboard','limma'),ask=F)`\n\nYou can run the shiny app from the server.R or ui.R files using [Rstudio](http://rstudio.com) or run the app on a [shiny-server](https://www.rstudio.com/products/shiny/shiny-server/)\n\nAlternatively, just (in Linux) call the script `run_app.sh` and access the app through  http://localhost:3838\n\n*Be aware that you need to have all files and all necessary R libraries described in the Installation*\n\n\n### Build and use Docker image\nA Dockerfile has been created on the basis of an OpenSuse distribution. Copy the repository to a folder and carry out the following command to build the images (takes a while)\n\n`docker build -t veitveit/polystest .`\n\nYou can run the image by\n\n`docker run -t -i -p 3838:3838 veitveit/polystest`\n\nand access the server through http://localhost:3838\n\n## Command-line version\nYou can run PolySTest via the file _runPolySTestCLI.R_. You need to specify a parameter file (yaml) to set parameters and the input file. See _polystest.yml_ for an example and extensive description of the parameters\n\n### Installation\nThe command-line version comes with all version of PolySTest.\n\n\n## Contact\nFor software issues and general questions, please submit an issue.\n\n## License\nGPL-2 or higher\n"
+    }
+  ]
+}
